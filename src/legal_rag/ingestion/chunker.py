@@ -19,25 +19,12 @@ def _get_token_count(text: str, encoding_name: str = "cl100k_base") -> int:
 
 
 def _get_bge_token_count(text: str) -> int:
-    """
-    Count tokens using BGE's own tokenizer, not tiktoken.
-
-    This is the count that actually determines whether a chunk gets
-    silently truncated during embedding. tiktoken (used everywhere else
-    in this file for chunk-size targeting) is the right tool for LLM
-    prompt-budget math, but it is the wrong ruler for this specific
-    question — BAAI/bge-large-en-v1.5 has a hard 512-token ceiling in
-    its own BertTokenizerFast, and sentence-transformers truncates
-    silently past that point with no error raised.
-    """
+    # tiktoken counts differently than BGE's own tokenizer, and BGE has a hard 512 limit that silently truncates past it with no error. need this separate count to actually catch that.
     from src.legal_rag.retrieval.embedder import get_embeddings
     tokenizer = get_embeddings()._client.tokenizer
     return len(tokenizer.encode(text))
 
 
-# BGE's real hard ceiling is 512. Leave margin for [CLS]/[SEP] special
-# tokens the tokenizer adds automatically, and for normal variance in
-# how dense legal text tokenizes compared to plain prose.
 _BGE_SAFE_TOKEN_LIMIT = 480
 
 
@@ -86,32 +73,16 @@ def _clean_page_markers(text: str) -> str:
     return re.sub(r'\[PAGE \d+\]\n?', '', text).strip()
 
 
-# Matches the start of a new numbered legal provision — e.g.
-# "14. Equality before law.—" or "103.(1) Whoever commits murder" or
-# "11 . Res judicata.—" (space before the period). Handles optional
-# single-letter suffixes ("21A.") and the period-space, period-openparen,
-# and period-then-capital-letter formats seen across all 20 Acts in
-# this corpus.
+# matches "14. Equality before law.-" and "103.(1) Whoever..." had to add the space-before-period case later bc CPC does "11 . Res judicata"
 _SECTION_BOUNDARY_RE = re.compile(r'\n(?=\d{1,3}[A-Z]?\s?\.(?:\s|\(|[A-Z]))')
 
-# Footnote/amendment-history markers use the identical "digit + period"
-# format as real section numbers (e.g. "2. Ins. by s. 94, ibid." or
-# "5. Clause (n) omitted by Act 7 of 2017") but describe the Act's own
-# amendment history rather than starting a substantive provision. Left
-# unfiltered, these get misread as section boundaries and corrupt
-# whatever real section they land inside.
+# footnotes like "2. Ins. by s. 94, ibid." look identical to real section numbers and were getting picked up as boundaries, messing up whatever section they landed inside
 _FOOTNOTE_MARKER_RE = re.compile(
     r'^(?:Ins\.|Subs\.|Omitted|ibid|w\.e\.f\.|vide Notif|Rep\. by|Clause)',
     re.IGNORECASE,
 )
 
-# No hard-split block from section-boundary splitting may exceed this
-# many tiktoken tokens, however confident the boundary detector was.
-# Schedules, forms, and appendices at the end of an Act often use
-# formatting the boundary regex was never designed to recognise —
-# without this ceiling, everything after the last recognised section
-# silently merges into one unbounded chunk. Observed in practice: a
-# 49,000+ token BNSS chunk swallowing the entire First Schedule.
+# without this, schedules/forms at the end of a doc that the regex above doesn't catch just keep merging into one giant chunk. found one that hit 49k tokens before i added this cap
 _MAX_SECTION_BLOCK_TOKENS_MULTIPLIER = 3
 
 
@@ -124,7 +95,7 @@ def _split_by_section_boundary(text: str) -> List[str]:
         peek = text[pos:pos + 120].lstrip('\n')
         after_number = re.sub(r'^\d{1,3}[A-Z]?\s?\.\s*', '', peek)
         if _FOOTNOTE_MARKER_RE.match(after_number):
-            continue  # footnote, not a real section start — skip it
+            continue
         real_positions.append(pos)
 
     if not real_positions:
@@ -161,8 +132,6 @@ def chunk_documents(
         full_text = doc.page_content
         offset_index = _build_page_offset_index(full_text)
 
-        # Hard split on section/article boundaries first — never merged
-        # back together, regardless of how short an individual piece is.
         section_blocks = _split_by_section_boundary(full_text)
         raw_chunks: List[str] = []
         max_block_tokens = chunk_size * _MAX_SECTION_BLOCK_TOKENS_MULTIPLIER
@@ -170,10 +139,6 @@ def chunk_documents(
             if _get_token_count(block) <= max_block_tokens:
                 raw_chunks.append(block)
             else:
-                # Either a genuinely oversized section, or — more likely —
-                # unrecognised trailing structure (schedules, forms) the
-                # boundary regex couldn't segment. Either way, never let
-                # a block through unbounded.
                 raw_chunks.extend(splitter.split_text(block))
 
         logger.info(
@@ -182,18 +147,11 @@ def chunk_documents(
             f"→ {len(raw_chunks)} section-level blocks"
         )
 
-        # Collected separately per document so chunk_index/total_chunks
-        # can be numbered correctly AFTER the BGE safety-net pass below —
-        # one raw_chunk can expand into several final chunks, and
-        # total_chunks must reflect this document's true final count,
-        # not a count taken before that expansion happens.
         doc_chunks: List[Document] = []
-
         cursor = 0
+
         for chunk_text in raw_chunks:
-            # Locate this chunk's true position in the original text using
-            # a prefix as the search key — the splitter strips outer
-            # whitespace from chunks, so an exact full-text match can fail.
+            # splitter strips whitespace so an exact match can fail, use a prefix instead to find where this chunk sits in the original
             search_key = chunk_text[:80]
             start = full_text.find(search_key, cursor)
             if start == -1:
@@ -202,19 +160,11 @@ def chunk_documents(
                 start = cursor
 
             page_num = _page_for_offset(offset_index, start)
-            cursor = start + 1   # keep subsequent searches moving forward
+            cursor = start + 1
 
             clean_text = _clean_page_markers(chunk_text)
 
-            # Final safety net, measured against BGE's own tokenizer, not
-            # tiktoken. tiktoken is the right tool for LLM prompt-budget
-            # math elsewhere in this file, but the wrong ruler for this
-            # question specifically: BAAI/bge-large-en-v1.5 has a hard
-            # 512-token ceiling in its own BertTokenizerFast, and
-            # sentence-transformers truncates silently past that point
-            # with no error raised. Every chunk is checked here regardless
-            # of how it was produced upstream — section boundary, footnote
-            # filtering, or the tiktoken-based fallback above.
+            # a chunk can pass the tiktoken check above and still be too big for BGE, so double check against its actual tokenizer
             if _get_bge_token_count(clean_text) > _BGE_SAFE_TOKEN_LIMIT:
                 bge_splitter = RecursiveCharacterTextSplitter(
                     chunk_size=_BGE_SAFE_TOKEN_LIMIT,
@@ -236,9 +186,7 @@ def chunk_documents(
                     },
                 ))
 
-        # Now that this document's true final chunk count is known —
-        # after BGE-driven expansion — number chunk_index/total_chunks
-        # correctly, scoped to this document only.
+        # has to happen after the BGE split above since one raw chunk can turn into several final ones
         for i, c in enumerate(doc_chunks):
             c.metadata["chunk_index"] = i
             c.metadata["total_chunks"] = len(doc_chunks)
