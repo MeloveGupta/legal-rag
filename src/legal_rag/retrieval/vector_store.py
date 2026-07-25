@@ -9,46 +9,38 @@ from src.legal_rag.config.settings import (
     CHROMA_DB_PATH,
     TOP_K_RESULTS,
 )
-
 from src.legal_rag.retrieval.embedder import get_embeddings
 
 logger = logging.getLogger(__name__)
 
-def get_vector_store() -> Chroma:
-    embeddings = get_embeddings()
 
-    vector_store = Chroma(
+def get_vector_store() -> Chroma:
+    return Chroma(
         collection_name=CHROMA_COLLECTION_NAME,
-        embedding_function=embeddings,
+        embedding_function=get_embeddings(),
         persist_directory=CHROMA_DB_PATH,
     )
 
-    return vector_store
 
 def add_documents(chunks: List[Document]) -> int:
     if not chunks:
-        logger.warning("add_documents called with empty list. Nothing stored.")
+        logger.warning("add_documents called with empty list")
         return 0
-    
-    logger.info(f"Embedding and storing {len(chunks)} chunks...")
-    vector_store = get_vector_store()
-    vector_store.add_documents(chunks)
-    logger.info(f"Successfully stores {len(chunks)} chunks in ChromaDB.")
+
+    logger.info(f"embedding and storing {len(chunks)} chunks...")
+    get_vector_store().add_documents(chunks)
     return len(chunks)
+
 
 def similarity_search(
     query: str,
     k: int = TOP_K_RESULTS,
     file_name_filter: Optional[str] = None,
 ) -> List[Document]:
-    """Retrieve top-k chunks, optionally filtered to a specific document."""
     vector_store = get_vector_store()
     where = {"file_name": file_name_filter} if file_name_filter else None
     results = vector_store.similarity_search(query, k=k, filter=where)
-    logger.info(
-        f"Vector search: {len(results)} results "
-        f"(filter={file_name_filter or 'none'})"
-    )
+    logger.info(f"vector search: {len(results)} results (filter={file_name_filter or 'none'})")
     return results
 
 
@@ -57,11 +49,11 @@ def similarity_search_with_scores(
     k: int = TOP_K_RESULTS,
     file_name_filter: Optional[str] = None,
 ) -> List[Tuple[Document, float]]:
-    """Same as similarity_search but returns (Document, score) tuples."""
+    # need the actual scores for this one, used in the RRF merge in hybrid.py
     vector_store = get_vector_store()
     where = {"file_name": file_name_filter} if file_name_filter else None
-    results = vector_store.similarity_search_with_score(query, k=k, filter=where)
-    return results
+    return vector_store.similarity_search_with_score(query, k=k, filter=where)
+
 
 def get_collection_stats() -> dict:
     vector_store = get_vector_store()
@@ -72,10 +64,7 @@ def get_collection_stats() -> dict:
         "db_path": CHROMA_DB_PATH,
     }
 
+
 def reset_collection() -> None:
-    vector_store = get_vector_store()
-    vector_store.delete_collection()
-    logger.warning(
-        "Vector store collection deleted. "
-        "All stored chunks have been removed."
-    )
+    get_vector_store().delete_collection()
+    logger.warning("vector store wiped, all chunks gone")
