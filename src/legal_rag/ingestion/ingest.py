@@ -22,12 +22,9 @@ logger = logging.getLogger(__name__)
 
 
 def ingest_file(path: Path) -> int:
-    """
-    Ingest a single file into ChromaDB.
-    Returns the number of chunks stored.
-    """
+    # returns how many chunks got stored
     logger.info(f"Ingesting: {path.name}")
-    docs   = load_documents(path)
+    docs = load_documents(path)
     chunks = chunk_documents(docs)
     add_documents(chunks)
     logger.info(f"Done: {path.name} → {len(chunks)} chunks")
@@ -36,21 +33,9 @@ def ingest_file(path: Path) -> int:
 
 def main():
     parser = argparse.ArgumentParser(description="Ingest legal documents into ChromaDB")
-    parser.add_argument(
-        "files",
-        nargs="*",
-        help="Specific file paths to ingest",
-    )
-    parser.add_argument(
-        "--all",
-        action="store_true",
-        help="Ingest all PDFs and Markdown files in data/raw/",
-    )
-    parser.add_argument(
-        "--reset",
-        action="store_true",
-        help="Clear the vector store before ingesting",
-    )
+    parser.add_argument("files", nargs="*", help="specific files to ingest")
+    parser.add_argument("--all", action="store_true", help="ingest everything in data/raw/")
+    parser.add_argument("--reset", action="store_true", help="wipe the vector store first")
     args = parser.parse_args()
 
     if not args.files and not args.all:
@@ -58,10 +43,9 @@ def main():
         sys.exit(1)
 
     if args.reset:
-        logger.warning("Resetting vector store - all existing chunks will be deleted.")
+        logger.warning("resetting vector store, deleting everything currently in it")
         reset_collection()
 
-    # Collect files to ingest
     if args.all:
         raw_dir = PROJECT_ROOT / "data" / "raw"
         files = sorted(
@@ -76,7 +60,6 @@ def main():
     else:
         files = [Path(f) for f in args.files]
 
-    # Ingest
     total_chunks = 0
     for f in files:
         try:
@@ -84,13 +67,8 @@ def main():
         except Exception as e:
             logger.error(f"Failed to ingest {f}: {e}")
 
-    # Final stats
     stats = get_collection_stats()
-    logger.info("=" * 50)
-    logger.info(f"Ingestion complete.")
-    logger.info(f"Chunks added this run : {total_chunks}")
-    logger.info(f"Total chunks in store : {stats['total_chunks']}")
-    logger.info("=" * 50)
+    logger.info(f"done — added {total_chunks} chunks this run, {stats['total_chunks']} total in store")
 
 
 if __name__ == "__main__":
