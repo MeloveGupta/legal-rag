@@ -1,4 +1,5 @@
 import logging
+import re
 from dataclasses import dataclass
 from pathlib import Path
 from typing import List, Optional
@@ -28,7 +29,7 @@ def _load_prompt_config(version: str = "v1") -> dict:
         raise FileNotFoundError(f"Prompt config not found at {prompt_path}")
     with open(prompt_path, "r") as f:
         config = yaml.safe_load(f)
-    logger.info(f"Loaded prompt: {config['name']} v{config['version']}")
+    logger.info(f"loaded prompt: {config['name']} v{config['version']}")
     return config
 
 
@@ -43,6 +44,7 @@ class CitedSource:
     content_preview: str
     rerank_score: float = 0.0
 
+
 @dataclass
 class RAGResponse:
     answer: str
@@ -51,6 +53,7 @@ class RAGResponse:
     retrieved_chunks: List[Document]
     answered: bool = True
     prompt_version: str = "v1"
+
 
 def _build_prompt(query: str, chunks: List[Document], config: dict) -> str:
     context_block = ""
@@ -66,15 +69,14 @@ def _build_prompt(query: str, chunks: List[Document], config: dict) -> str:
         context_block += "-" * 60 + "\n"
 
     rules = config.get("rules", [])
-    rules_formatted = "\n".join(
-        f"{i+1}. {rule}" for i, rule in enumerate(rules)
-    )
+    rules_formatted = "\n".join(f"{i+1}. {rule}" for i, rule in enumerate(rules))
     return config["template"].format(
         system=config["system"].strip(),
         rules_formatted=rules_formatted,
         context_block=context_block,
         query=query,
     )
+
 
 _REASONING_MODELS = {
     "nvidia/nemotron-3-ultra-550b-a55b",
@@ -95,10 +97,8 @@ def _get_llm() -> ChatOpenAI:
         kwargs["extra_body"] = {"chat_template_kwargs": {"enable_thinking": False}}
     return ChatOpenAI(**kwargs)
 
-def _extract_sources(
-    chunks: List[Document],
-    scores: List[float],
-) -> List[CitedSource]:
+
+def _extract_sources(chunks: List[Document], scores: List[float]) -> List[CitedSource]:
     sources = []
     for chunk, score in zip(chunks, scores):
         meta = chunk.metadata
@@ -114,23 +114,15 @@ def _extract_sources(
         ))
     return sources
 
-def _is_refusal(answer_text: str, refusal_phrase: str) -> bool:
-    """
-    Detect whether the model refused to answer.
 
-    Uses three layers in order:
-    1. Exact configured refusal phrase
-    2. Pattern matching on common refusal variants
-    3. Heuristic: no citation + short-to-medium length answer
-    """
-    import re
+def _is_refusal(answer_text: str, refusal_phrase: str) -> bool:
+    # checking a few different ways since the model doesn't always use
+    # the exact refusal phrase from the prompt
     text_lower = answer_text.lower().strip()
 
-    # Layer 1: exact configured phrase
     if refusal_phrase.lower() in text_lower:
         return True
 
-    # Layer 2: common refusal variants across model sizes and temperatures
     refusal_patterns = [
         "cannot answer based on the provided",
         "cannot answer this question based on the provided",
@@ -154,57 +146,45 @@ def _is_refusal(answer_text: str, refusal_phrase: str) -> bool:
     if any(pattern in text_lower for pattern in refusal_patterns):
         return True
 
-    # Layer 3: no citation + no meaningful content
-    # Every legitimate answer must cite at least one source [N].
-    # Threshold raised to 250 chars to catch longer refusal sentences.
+    # short answer + no citation = probably a refusal worded differently
+    # than anything above
     has_citation = bool(re.search(r'\[\d+\]', answer_text))
     if not has_citation and len(answer_text.strip()) < 250:
         return True
 
     return False
 
+
 def _detect_document_filter(query: str) -> Optional[str]:
-    """
-    Detect if the query is about a specific act and return its file_name.
-
-    Why source filtering?
-    When multiple acts are in the corpus, BNSS (which constantly references
-    BNS section numbers in its schedules) dominates retrieval for BNS queries.
-    When a query clearly names a specific act, restricting retrieval to that
-    document eliminates cross-document noise and surfaces the right chunks.
-
-    Order matters: check BNSS before BNS to avoid matching "bns" in "bnss".
-    Returns None if no specific act is detected -> search all documents.
-    """
+    # restrict search to one doc when the query clearly names an act -
+    # otherwise bnss's constant references to bns section numbers in its
+    # own schedules drown out the actual bns content
     q = query.lower()
 
-    # BNSS - check before BNS to avoid substring match
+    # bnss first, since "bns" is literally inside "bnss"
     if any(term in q for term in [
         "bharatiya nagarik suraksha sanhita", "bnss",
         "nagarik suraksha", "code of criminal procedure",
     ]):
         return "bnss.pdf"
 
-    # BNS - avoid matching "bnss" by checking after BNSS
     if any(term in q for term in [
         "bharatiya nyaya sanhita", "nyaya sanhita",
     ]) or " bns " in f" {q} ":
         return "bns.pdf"
 
-    # BSA
     if any(term in q for term in [
         "bharatiya sakshya", "sakshya adhiniyam",
     ]) or " bsa " in f" {q} ":
         return "bsa.pdf"
 
-    # Constitution
     if any(term in q for term in [
         "constitution", "article ", "fundamental rights",
         "directive principles", "preamble",
     ]):
         return "constitution_of_india.pdf"
-    
-    # Labour Codes
+
+    # labour codes
     if any(term in q for term in ["code on wages", "wage code"]):
         return "code_on_wages_2019.pdf"
 
@@ -216,8 +196,8 @@ def _detect_document_filter(query: str) -> Optional[str]:
 
     if any(term in q for term in ["occupational safety", "osh code", "health and working conditions"]):
         return "osh_code_2020.pdf"
-    
-    # Civil law foundations
+
+    # civil law
     if any(term in q for term in ["contract act", "indian contract act"]):
         return "contract_act_1872.pdf"
 
@@ -237,8 +217,8 @@ def _detect_document_filter(query: str) -> Optional[str]:
 
     if "general clauses act" in q:
         return "general_clauses_act_1897.pdf"
-    
-    # High practical utility
+
+    # practical/utility acts
     if "motor vehicle" in q:
         return "motor_vehicles_act_1988.pdf"
 
@@ -264,30 +244,23 @@ def _detect_document_filter(query: str) -> Optional[str]:
     ]):
         return "dpdp_act_2023.pdf"
 
-    return None   # No filter -> search all documents
+    return None
+
 
 def answer_query(
     query: str,
     k: int = TOP_K_RESULTS,
     prompt_version: str = "v2",
 ) -> RAGResponse:
-    """
-    Full RAG pipeline: hybrid search -> rerank -> LLM -> cited answer.
-    """
-    logger.info(f"Query: '{query[:80]}'")
+    logger.info(f"query: '{query[:80]}'")
 
     config = _load_prompt_config(prompt_version)
 
     fetch_k = max(k * 6, 30)
     file_filter = _detect_document_filter(query)
     if file_filter:
-        logger.info(f"Source filter detected: {file_filter}")
-    candidates = hybrid_search(
-        query,
-        k=fetch_k,
-        fetch_k=fetch_k,
-        file_name_filter=file_filter,
-    )
+        logger.info(f"filter: {file_filter}")
+    candidates = hybrid_search(query, k=fetch_k, fetch_k=fetch_k, file_name_filter=file_filter)
 
     if not candidates:
         return RAGResponse(
@@ -296,13 +269,13 @@ def answer_query(
             answered=False, prompt_version=prompt_version,
         )
 
-    reranked   = rerank(query, candidates, top_k=k)
-    chunks     = [doc   for doc,  _score in reranked]
-    scores     = [score for _doc, score  in reranked]
+    reranked = rerank(query, candidates, top_k=k)
+    chunks = [doc for doc, _score in reranked]
+    scores = [score for _doc, score in reranked]
     best_score = scores[0] if scores else float("-inf")
 
     if best_score < RERANK_RELEVANCE_THRESHOLD:
-        logger.info(f"Rerank threshold: {best_score:.4f} < {RERANK_RELEVANCE_THRESHOLD}. Refusing.")
+        logger.info(f"rerank score {best_score:.4f} below threshold, refusing")
         return RAGResponse(
             answer="I cannot answer this question based on the available documents.",
             sources=_extract_sources(chunks, scores),
@@ -311,17 +284,16 @@ def answer_query(
         )
 
     prompt = _build_prompt(query, chunks, config)
-    llm    = _get_llm()
+    llm = _get_llm()
 
-    logger.info(f"Calling {NVIDIA_MODEL_NAME}...")
-    response    = llm.invoke(prompt)
+    logger.info(f"calling {NVIDIA_MODEL_NAME}")
+    response = llm.invoke(prompt)
     answer_text = response.content.strip()
 
-    # Safety net: strip any <think>...</think> block that slips through
-    import re
+    # in case reasoning leaks through anyway
     answer_text = re.sub(r'<think>.*?</think>', '', answer_text, flags=re.DOTALL).strip()
 
-    # Replace em dashes and en dashes from source legal text with spaced hyphens.
+    # source pdfs use em/en dashes as punctuation, swap for something normal
     answer_text = answer_text.replace('\u2014', ' - ').replace('\u2013', ' - ')
 
     refusal_phrase = config.get(
