@@ -1,34 +1,20 @@
-from pydantic import BaseModel, Field
 from typing import List
+
+from pydantic import BaseModel, Field
 
 
 class QueryRequest(BaseModel):
-    """
-    What the client sends to /api/query.
-    """
     query: str = Field(
         ...,
         min_length=5,
         max_length=1000,
-        description="The legal question to answer",
         examples=["What does Article 21 say about right to life?"],
     )
-    k: int = Field(
-        default=5,
-        ge=1,
-        le=10,
-        description="Number of chunks to retrieve",
-    )
-    prompt_version: str = Field(
-        default="v2",
-        description="Which prompt version to use",
-    )
+    k: int = Field(default=5, ge=1, le=10)
+    prompt_version: str = Field(default="v2")
 
 
 class SourceSchema(BaseModel):
-    """
-    A single cited source chunk returned with the answer.
-    """
     file_name: str
     source: str
     page: int
@@ -39,9 +25,6 @@ class SourceSchema(BaseModel):
 
 
 class QueryResponse(BaseModel):
-    """
-    What the API returns for every query.
-    """
     query: str
     answer: str
     answered: bool
