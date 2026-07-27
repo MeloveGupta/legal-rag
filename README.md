@@ -13,10 +13,10 @@ Pramaan: Under Section 103 of the BNS, whoever commits murder shall be
 punished with death or imprisonment for life [1]. Murder is defined in
 Section 101 as culpable homicide committed with intent to cause death [2].
 
-Sources: [1] bns.pdf, p.33  [2] bns.pdf, p.32
+Sources: [1] bns.pdf, p.33  [2] bns.pdf, p.34
 ```
 
-*(screenshot/gif of the chat UI goes here)*
+<img width="1863" height="964" alt="Screenshot from 2026-07-28 00-03-28" src="https://github.com/user-attachments/assets/11494b54-9609-4718-8edd-cb66cd6ea3f6" />
 
 ## How it works
 
