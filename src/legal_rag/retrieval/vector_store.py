@@ -29,6 +29,11 @@ def add_documents(chunks: List[Document]) -> int:
 
     logger.info(f"embedding and storing {len(chunks)} chunks...")
     get_vector_store().add_documents(chunks)
+
+    # Invalidate BM25 cache so it rebuilds with new documents
+    from src.legal_rag.retrieval.bm25 import invalidate_bm25_cache
+    invalidate_bm25_cache()
+
     return len(chunks)
 
 
@@ -67,4 +72,9 @@ def get_collection_stats() -> dict:
 
 def reset_collection() -> None:
     get_vector_store().delete_collection()
+
+    # Invalidate BM25 cache since all documents are gone
+    from src.legal_rag.retrieval.bm25 import invalidate_bm25_cache
+    invalidate_bm25_cache()
+
     logger.warning("vector store wiped, all chunks gone")

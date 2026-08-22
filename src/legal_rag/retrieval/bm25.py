@@ -18,13 +18,15 @@ def _tokenize(text: str) -> List[str]:
 
 class BM25Index:
     def __init__(self, documents: List[Document]):
-        if not documents:
-            raise ValueError("no documents to index")
-
         self.documents = documents
-        self.tokenized_corpus = [_tokenize(doc.page_content) for doc in documents]
-        self.index = BM25Okapi(self.tokenized_corpus)
-        logger.info(f"BM25 index built with {len(documents)} docs")
+        if documents:
+            self.tokenized_corpus = [_tokenize(doc.page_content) for doc in documents]
+            self.index = BM25Okapi(self.tokenized_corpus)
+            logger.info(f"BM25 index built with {len(documents)} docs")
+        else:
+            self.tokenized_corpus = []
+            self.index = None
+            logger.warning("BM25 index created with zero documents")
 
     def search(
         self,
@@ -32,6 +34,10 @@ class BM25Index:
         k: int = 10,
         file_name_filter: Optional[str] = None,
     ) -> List[Tuple[Document, float]]:
+        if self.index is None:
+            logger.warning("BM25 search on empty index")
+            return []
+
         query_tokens = _tokenize(query)
         if not query_tokens:
             logger.warning("empty query after tokenization")
@@ -77,6 +83,12 @@ def _fetch_all_documents_from_store() -> List[Document]:
 def get_bm25_index() -> BM25Index:
     documents = _fetch_all_documents_from_store()
     return BM25Index(documents)
+
+
+def invalidate_bm25_cache() -> None:
+    """Clear the BM25 index cache so it rebuilds on next search."""
+    get_bm25_index.cache_clear()
+    logger.info("BM25 cache invalidated - will rebuild on next search")
 
 
 def bm25_search(
