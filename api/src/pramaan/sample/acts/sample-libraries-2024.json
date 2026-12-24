@@ -1,0 +1,275 @@
+{
+  "id": "sample-libraries-2024",
+  "title": "The Sample Lending Libraries Act, 2024",
+  "cite_as": "SLLA",
+  "aliases": [
+    "Sample Libraries Act",
+    "Lending Libraries Act"
+  ],
+  "act_number": "99 of 2024",
+  "year": 2024,
+  "status": "in_force",
+  "in_force_from": "2024-07-01",
+  "repealed_on": null,
+  "source": {
+    "url": "https://example.com/sample-libraries-2024.pdf",
+    "publisher": "Invented for development",
+    "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+    "retrieved_on": "2026-12-24"
+  },
+  "printed_contents": [
+    {
+      "number": "1",
+      "heading": "Short title and commencement"
+    },
+    {
+      "number": "2",
+      "heading": "Definitions"
+    },
+    {
+      "number": "3",
+      "heading": "Right to borrow"
+    },
+    {
+      "number": "4",
+      "heading": "Loan period"
+    },
+    {
+      "number": "5",
+      "heading": "Late return"
+    },
+    {
+      "number": "6",
+      "heading": "Damage to a book"
+    },
+    {
+      "number": "7",
+      "heading": "Appeals"
+    }
+  ],
+  "provisions": [
+    {
+      "id": "sample-libraries-2024/ch1",
+      "kind": "chapter",
+      "number": "I",
+      "heading": "Preliminary",
+      "pdf_page": 1,
+      "children": [
+        {
+          "id": "sample-libraries-2024/s1",
+          "kind": "section",
+          "number": "1",
+          "heading": "Short title and commencement",
+          "pdf_page": 1,
+          "children": [
+            {
+              "id": "sample-libraries-2024/s1/1",
+              "kind": "subsection",
+              "number": "1",
+              "text": "This Act may be called the Sample Lending Libraries Act, 2024.",
+              "pdf_page": 1
+            },
+            {
+              "id": "sample-libraries-2024/s1/2",
+              "kind": "subsection",
+              "number": "2",
+              "text": "It shall come into force on the 1st day of July, 2024.",
+              "pdf_page": 1
+            }
+          ]
+        },
+        {
+          "id": "sample-libraries-2024/s2",
+          "kind": "section",
+          "number": "2",
+          "heading": "Definitions",
+          "text": "In this Act, unless the context otherwise requires,—",
+          "pdf_page": 1,
+          "children": [
+            {
+              "id": "sample-libraries-2024/s2/a",
+              "kind": "clause",
+              "number": "a",
+              "text": "“book” includes a periodical, a map and an audio recording;",
+              "pdf_page": 1
+            },
+            {
+              "id": "sample-libraries-2024/s2/b",
+              "kind": "clause",
+              "number": "b",
+              "text": "“borrower” means a person to whom a library has lent a book;",
+              "pdf_page": 1
+            },
+            {
+              "id": "sample-libraries-2024/s2/c",
+              "kind": "clause",
+              "number": "c",
+              "text": "“library” means a lending library listed in the Schedule.",
+              "pdf_page": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sample-libraries-2024/ch2",
+      "kind": "chapter",
+      "number": "II",
+      "heading": "Borrowing",
+      "pdf_page": 2,
+      "children": [
+        {
+          "id": "sample-libraries-2024/s3",
+          "kind": "section",
+          "number": "3",
+          "heading": "Right to borrow",
+          "text": "Every person who resides within the area served by a library may borrow a book from it free of charge.",
+          "pdf_page": 2,
+          "children": [
+            {
+              "id": "sample-libraries-2024/s3/proviso-1",
+              "kind": "proviso",
+              "text": "Provided that a library may refuse to lend a rare book.",
+              "pdf_page": 2
+            }
+          ]
+        },
+        {
+          "id": "sample-libraries-2024/s4",
+          "kind": "section",
+          "number": "4",
+          "heading": "Loan period",
+          "pdf_page": 2,
+          "children": [
+            {
+              "id": "sample-libraries-2024/s4/1",
+              "kind": "subsection",
+              "number": "1",
+              "text": "A borrower shall return a book within twenty-one days of borrowing it.",
+              "pdf_page": 2
+            },
+            {
+              "id": "sample-libraries-2024/s4/2",
+              "kind": "subsection",
+              "number": "2",
+              "text": "The library shall extend the period once by fourteen days on request, unless another person has reserved the book.",
+              "pdf_page": 2,
+              "amendment_notes": [
+                "Subs. by Act 12 of 2025, s. 2, for “seven days”."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sample-libraries-2024/ch3",
+      "kind": "chapter",
+      "number": "III",
+      "heading": "Penalties and appeals",
+      "pdf_page": 3,
+      "children": [
+        {
+          "id": "sample-libraries-2024/s5",
+          "kind": "section",
+          "number": "5",
+          "heading": "Late return",
+          "pdf_page": 3,
+          "children": [
+            {
+              "id": "sample-libraries-2024/s5/1",
+              "kind": "subsection",
+              "number": "1",
+              "text": "A borrower who returns a book after the loan period shall pay a charge of two rupees for each day of delay.",
+              "pdf_page": 3
+            },
+            {
+              "id": "sample-libraries-2024/s5/2",
+              "kind": "subsection",
+              "number": "2",
+              "text": "The charge under sub-section (1) shall not exceed the price of the book.",
+              "pdf_page": 3
+            },
+            {
+              "id": "sample-libraries-2024/s5/3",
+              "kind": "subsection",
+              "number": "3",
+              "text": "No charge is payable by a borrower who—",
+              "pdf_page": 3,
+              "children": [
+                {
+                  "id": "sample-libraries-2024/s5/3/a",
+                  "kind": "clause",
+                  "number": "a",
+                  "text": "is under the age of fourteen years; or",
+                  "pdf_page": 3
+                },
+                {
+                  "id": "sample-libraries-2024/s5/3/b",
+                  "kind": "clause",
+                  "number": "b",
+                  "text": "could not return the book because of illness.",
+                  "pdf_page": 3
+                }
+              ]
+            },
+            {
+              "id": "sample-libraries-2024/s5/explanation-1",
+              "kind": "explanation",
+              "text": "A day on which the library is closed is not a day of delay.",
+              "pdf_page": 3
+            }
+          ]
+        },
+        {
+          "id": "sample-libraries-2024/s6",
+          "kind": "section",
+          "number": "6",
+          "heading": "Damage to a book",
+          "text": "A borrower who damages a book beyond ordinary wear shall repair it or pay for its replacement.",
+          "pdf_page": 4,
+          "children": [
+            {
+              "id": "sample-libraries-2024/s6/illustration-a",
+              "kind": "illustration",
+              "number": "a",
+              "text": "A spills ink on a borrowed atlas. A must repair it or pay for its replacement.",
+              "pdf_page": 4
+            }
+          ]
+        },
+        {
+          "id": "sample-libraries-2024/s7",
+          "kind": "section",
+          "number": "7",
+          "heading": "Appeals",
+          "text": "A person aggrieved by a decision of a library may appeal to the District Librarian within thirty days.",
+          "pdf_page": 4
+        }
+      ]
+    },
+    {
+      "id": "sample-libraries-2024/sch1",
+      "kind": "schedule",
+      "heading": "Lending libraries",
+      "pdf_page": 5,
+      "children": [
+        {
+          "id": "sample-libraries-2024/sch1/1",
+          "kind": "entry",
+          "number": "1",
+          "text": "The Central Lending Library.",
+          "pdf_page": 5
+        },
+        {
+          "id": "sample-libraries-2024/sch1/2",
+          "kind": "entry",
+          "number": "2",
+          "text": "Every district library.",
+          "pdf_page": 5
+        }
+      ]
+    }
+  ],
+  "is_sample": true
+}
