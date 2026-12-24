@@ -1,0 +1,449 @@
+{
+ "id": "criminal-procedure-identification-2022",
+ "title": "The Criminal Procedure (Identification) Act, 2022",
+ "cite_as": "Criminal Procedure (Identification) Act, 2022",
+ "aliases": [
+  "Criminal Procedure (Identification) Act"
+ ],
+ "act_number": "11 of 2022",
+ "year": 2022,
+ "status": "in_force",
+ "in_force_from": "2022-08-04",
+ "source": {
+  "url": "https://indiacode.gov.in/server/api/core/bitstreams/3a510b51-0cba-4336-9200-80dc207d0d2a/content",
+  "publisher": "India Code, Legislative Department, Government of India",
+  "sha256": "40699486598650ea2a4d5992181b98e81633f6864351e5778eec1481946bdbc2",
+  "retrieved_on": "2026-12-24"
+ },
+ "printed_contents": [
+  {
+   "number": "1",
+   "heading": "Short title and commencement"
+  },
+  {
+   "number": "2",
+   "heading": "Definitions"
+  },
+  {
+   "number": "3",
+   "heading": "Taking of measurement"
+  },
+  {
+   "number": "4",
+   "heading": "Collection, storing, preservation of measurements and storing, sharing, dissemination, destruction and disposal of records"
+  },
+  {
+   "number": "5",
+   "heading": "Power of Magistrate to direct a person to give measurements"
+  },
+  {
+   "number": "6",
+   "heading": "Resistance to allow taking of measurements"
+  },
+  {
+   "number": "7",
+   "heading": "Bar of suit"
+  },
+  {
+   "number": "8",
+   "heading": "Power to make rules"
+  },
+  {
+   "number": "9",
+   "heading": "Power to remove difficulties"
+  },
+  {
+   "number": "10",
+   "heading": "Repeal and saving"
+  }
+ ],
+ "provisions": [
+  {
+   "id": "criminal-procedure-identification-2022/preamble",
+   "kind": "preamble",
+   "text": "An Act to authorise for taking measurements of convicts and other persons for the purposes of identification and investigation in criminal matters and to preserve records and for matters connected therewith and incidental thereto. BE it enacted by Parliament in the Seventy-third Year of the Republic of India as follows:—",
+   "pdf_page": 4
+  },
+  {
+   "id": "criminal-procedure-identification-2022/s1",
+   "kind": "section",
+   "number": "1",
+   "heading": "Short title and commencement",
+   "pdf_page": 4,
+   "children": [
+    {
+     "id": "criminal-procedure-identification-2022/s1/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "This Act may be called the Criminal Procedure (Identification) Act, 2022.",
+     "pdf_page": 4
+    },
+    {
+     "id": "criminal-procedure-identification-2022/s1/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "It shall come into force on such date as the Central Government may, by notification in the Official Gazette, appoint.",
+     "pdf_page": 4,
+     "amendment_notes": [
+      "4th August, 2022, vide notification No. S.O. 3653(E), dated 3rd August, 2022, see Gazette of India, Extraordinary, Part II, sec. 3(ii)."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "criminal-procedure-identification-2022/s2",
+   "kind": "section",
+   "number": "2",
+   "heading": "Definitions",
+   "pdf_page": 4,
+   "children": [
+    {
+     "id": "criminal-procedure-identification-2022/s2/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "In this Act, unless the context otherwise requires,—",
+     "pdf_page": 4,
+     "children": [
+      {
+       "id": "criminal-procedure-identification-2022/s2/1/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "“Magistrate” means,—",
+       "pdf_page": 4,
+       "children": [
+        {
+         "id": "criminal-procedure-identification-2022/s2/1/a/i",
+         "kind": "subclause",
+         "number": "i",
+         "text": "in relation to a metropolitan area, the Metropolitan Magistrate;",
+         "pdf_page": 4
+        },
+        {
+         "id": "criminal-procedure-identification-2022/s2/1/a/ii",
+         "kind": "subclause",
+         "number": "ii",
+         "text": "in relation to any other area, the Judicial Magistrate of the first class; or",
+         "pdf_page": 4
+        },
+        {
+         "id": "criminal-procedure-identification-2022/s2/1/a/iii",
+         "kind": "subclause",
+         "number": "iii",
+         "text": "in relation to ordering someone to give security for his good behaviour or maintaining peace, the Executive Magistrate;",
+         "pdf_page": 4
+        }
+       ]
+      },
+      {
+       "id": "criminal-procedure-identification-2022/s2/1/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "“measurements” includes finger-impressions, palm-print impressions, foot-print impressions, photographs, iris and retina scan, physical, biological samples and their analysis, behavioural attributes including signatures, handwriting or any other examination referred to in section 53 or section 53A of the Code of Criminal Procedure, 1973 (2 of 1974);",
+       "pdf_page": 4
+      },
+      {
+       "id": "criminal-procedure-identification-2022/s2/1/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "“police officer” means the officer-in-charge of a police station or an officer not below the rank of Head Constable;",
+       "pdf_page": 4
+      },
+      {
+       "id": "criminal-procedure-identification-2022/s2/1/d",
+       "kind": "clause",
+       "number": "d",
+       "text": "“prescribed” means prescribed by rules made under this Act;",
+       "pdf_page": 4
+      },
+      {
+       "id": "criminal-procedure-identification-2022/s2/1/e",
+       "kind": "clause",
+       "number": "e",
+       "text": "“prison officer” means an officer of prison not below the rank of Head Warder.",
+       "pdf_page": 4
+      }
+     ]
+    },
+    {
+     "id": "criminal-procedure-identification-2022/s2/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "Words and expressions used herein and not defined but defined in the Indian Penal Code (45 of 1860) and the Code of Criminal Procedure, 1973 (2 of 1974) shall have the same meanings respectively assigned to them in those Codes.",
+     "pdf_page": 4
+    }
+   ]
+  },
+  {
+   "id": "criminal-procedure-identification-2022/s3",
+   "kind": "section",
+   "number": "3",
+   "heading": "Taking of measurement",
+   "text": "Any person, who has been,—",
+   "pdf_page": 4,
+   "children": [
+    {
+     "id": "criminal-procedure-identification-2022/s3/a",
+     "kind": "clause",
+     "number": "a",
+     "text": "convicted of an offence punishable under any law for the time being in force; or",
+     "pdf_page": 4
+    },
+    {
+     "id": "criminal-procedure-identification-2022/s3/b",
+     "kind": "clause",
+     "number": "b",
+     "text": "ordered to give security for his good behaviour or maintaining peace under section 117 of the Code of Criminal Procedure, 1973 (2 of 1974) for a proceeding under section 107 or section 108 or section 109 or section 110 of the said Code; or",
+     "pdf_page": 4
+    },
+    {
+     "id": "criminal-procedure-identification-2022/s3/c",
+     "kind": "clause",
+     "number": "c",
+     "text": "arrested in connection with an offence punishable under any law for the time being in force or detained under any preventive detention law, shall, if so required, allow his measurement to be taken by a police officer or a prison officer in such manner as may be prescribed by the Central Government or the State Government:",
+     "pdf_page": 4
+    },
+    {
+     "id": "criminal-procedure-identification-2022/s3/proviso-1",
+     "kind": "proviso",
+     "text": "Provided that any person arrested for an offence committed under any law for the time being in force (except for an offence committed against a woman or a child or for any offence punishable with imprisonment for a period not less than seven years) may not be obliged to allow taking of his biological samples under the provisions of this section.",
+     "pdf_page": 5
+    }
+   ]
+  },
+  {
+   "id": "criminal-procedure-identification-2022/s4",
+   "kind": "section",
+   "number": "4",
+   "heading": "Collection, storing, preservation of measurements and storing, sharing, dissemination, destruction and disposal of records",
+   "pdf_page": 5,
+   "children": [
+    {
+     "id": "criminal-procedure-identification-2022/s4/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "The National Crime Records Bureau shall, in the interest of prevention, detection, investigation and prosecution of any offence under any law for the time being in force,—",
+     "pdf_page": 5,
+     "children": [
+      {
+       "id": "criminal-procedure-identification-2022/s4/1/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "collect the record of measurements from State Government or Union territory Administration or any other law enforcement agencies;",
+       "pdf_page": 5
+      },
+      {
+       "id": "criminal-procedure-identification-2022/s4/1/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "store, preserve and destroy the record of measurements at national level;",
+       "pdf_page": 5
+      },
+      {
+       "id": "criminal-procedure-identification-2022/s4/1/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "process such record with relevant crime and criminal records; and",
+       "pdf_page": 5
+      },
+      {
+       "id": "criminal-procedure-identification-2022/s4/1/d",
+       "kind": "clause",
+       "number": "d",
+       "text": "share and disseminate such records with any law enforcement agency, in such manner as may be prescribed.",
+       "pdf_page": 5
+      }
+     ]
+    },
+    {
+     "id": "criminal-procedure-identification-2022/s4/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "The record of measurements shall be retained in digital or electronic form for a period of seventy-five years from the date of collection of such measurement:",
+     "pdf_page": 5,
+     "children": [
+      {
+       "id": "criminal-procedure-identification-2022/s4/2/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that where any person, who has not been previously convicted of an offence punishable under any law with imprisonment for any term, has had his measurements taken according to the provisions of this Act, is released without trial or discharged or acquitted by the court, after exhausting all legal remedies, all records of measurements so taken shall, unless the court or Magistrate, for reasons to be recorded in writing otherwise directs, be destroyed from records.",
+       "pdf_page": 5
+      }
+     ]
+    },
+    {
+     "id": "criminal-procedure-identification-2022/s4/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "The State Government and Union territory Administration may notify an appropriate agency to collect, preserve and share the measurements in their respective jurisdictions.",
+     "pdf_page": 5
+    }
+   ]
+  },
+  {
+   "id": "criminal-procedure-identification-2022/s5",
+   "kind": "section",
+   "number": "5",
+   "heading": "Power of Magistrate to direct a person to give measurements",
+   "text": "Where the Magistrate is satisfied that, for the purpose of any investigation or proceeding under the Code of Criminal Procedure, 1973 (2 of 1974) or any other law for the time being in force, it is expedient to direct any person to give measurements under this Act, the Magistrate may make an order to that effect and in that case, the person to whom the order relates shall allow the measurements to be taken in conformity with such directions.",
+   "pdf_page": 5
+  },
+  {
+   "id": "criminal-procedure-identification-2022/s6",
+   "kind": "section",
+   "number": "6",
+   "heading": "Resistance to allow taking of measurements",
+   "pdf_page": 5,
+   "children": [
+    {
+     "id": "criminal-procedure-identification-2022/s6/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "If any person who is required to allow the measurements to be taken under this Act resists or refuses to allow taking of such measurements, it shall be lawful for the police officer or prison officer to take such measurements in such manner as may be prescribed.",
+     "pdf_page": 5
+    },
+    {
+     "id": "criminal-procedure-identification-2022/s6/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "Resistance to or refusal to allow the taking of measurements under this Act shall be deemed to be an offence under section 186 of the Indian Penal Code (45 of 1860).",
+     "pdf_page": 5
+    }
+   ]
+  },
+  {
+   "id": "criminal-procedure-identification-2022/s7",
+   "kind": "section",
+   "number": "7",
+   "heading": "Bar of suit",
+   "text": "No suit or any other proceeding shall lie against any person for anything done, or intended to be done in good faith under this Act or any rule made thereunder.",
+   "pdf_page": 5
+  },
+  {
+   "id": "criminal-procedure-identification-2022/s8",
+   "kind": "section",
+   "number": "8",
+   "heading": "Power to make rules",
+   "pdf_page": 6,
+   "children": [
+    {
+     "id": "criminal-procedure-identification-2022/s8/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "The Central Government or the State Government may, by notification in the Official Gazette, make rules for carrying out the purposes of this Act.",
+     "pdf_page": 6
+    },
+    {
+     "id": "criminal-procedure-identification-2022/s8/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "In particular, and without prejudice to the generality of the foregoing provisions, such rules may provide for all or any of the following matters, namely:—",
+     "pdf_page": 6,
+     "children": [
+      {
+       "id": "criminal-procedure-identification-2022/s8/2/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "the manner of taking measurements under section 3;",
+       "pdf_page": 6
+      },
+      {
+       "id": "criminal-procedure-identification-2022/s8/2/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "the manner of collection, storing, preservation of measurements and sharing, dissemination, destruction and disposal of records under sub-section (1) of section 4;",
+       "pdf_page": 6
+      },
+      {
+       "id": "criminal-procedure-identification-2022/s8/2/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "the manner of taking of measurements under sub-section (1) of section 6;",
+       "pdf_page": 6
+      },
+      {
+       "id": "criminal-procedure-identification-2022/s8/2/d",
+       "kind": "clause",
+       "number": "d",
+       "text": "any other matter which is to be prescribed, or in respect of which provision is to be made.",
+       "pdf_page": 6
+      }
+     ]
+    },
+    {
+     "id": "criminal-procedure-identification-2022/s8/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "Every rule made by the Central Government under this Act shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty days which may be comprised in one session or two or more successive sessions, and if, before the expiry of the session immediately following the session or the successive sessions aforesaid, both Houses agree in making any modification in the rule or both Houses agree that the rule should not be made, the rule shall thereafter have effect only in such modified form or be of no effect, as the case may be; so, however, that any such modification or annulment shall be without prejudice to the validity of anything previously done under that rule.",
+     "pdf_page": 6
+    },
+    {
+     "id": "criminal-procedure-identification-2022/s8/4",
+     "kind": "subsection",
+     "number": "4",
+     "text": "Every rule made by the State Government under this Act shall be laid, as soon as may be after it is made, before each House of the State Legislature where it consists of two Houses, or where such Legislature consists of one House, before that House.",
+     "pdf_page": 6
+    }
+   ]
+  },
+  {
+   "id": "criminal-procedure-identification-2022/s9",
+   "kind": "section",
+   "number": "9",
+   "heading": "Power to remove difficulties",
+   "pdf_page": 6,
+   "children": [
+    {
+     "id": "criminal-procedure-identification-2022/s9/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "If any difficulty arises in giving effect to the provisions of this Act, the Central Government may, by order, published in the Official Gazette, make such provisions not inconsistent with the provisions of this Act as appear to it to be necessary for removing the difficulty:",
+     "pdf_page": 6,
+     "children": [
+      {
+       "id": "criminal-procedure-identification-2022/s9/1/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that no such order shall be made under this section after the expiry of three years from the commencement of this Act.",
+       "pdf_page": 6
+      }
+     ]
+    },
+    {
+     "id": "criminal-procedure-identification-2022/s9/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "Every order made under this section shall be laid, as soon as may be after it is made, before each House of Parliament.",
+     "pdf_page": 6
+    }
+   ]
+  },
+  {
+   "id": "criminal-procedure-identification-2022/s10",
+   "kind": "section",
+   "number": "10",
+   "heading": "Repeal and saving",
+   "pdf_page": 6,
+   "children": [
+    {
+     "id": "criminal-procedure-identification-2022/s10/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "The Identification of Prisoners Act, 1920 (33 of 1920) is hereby repealed.",
+     "pdf_page": 6
+    },
+    {
+     "id": "criminal-procedure-identification-2022/s10/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "Notwithstanding such repeal, anything done or any action taken or purported to have done or taken including any rule, regulation, or any proceedings taken, any rule made or any direction given or any proceedings taken or any penalty or fine imposed under the repealed Act shall, in so far as it is not inconsistent with the provisions of this Act, be deemed to have been done or taken under the corresponding provisions of this Act.",
+     "pdf_page": 6
+    },
+    {
+     "id": "criminal-procedure-identification-2022/s10/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "The mention of particular matters in sub-section (2) shall not be held to prejudice or affect the general application of section 6 of the General Clauses Act, 1897 (10 of 1897) with regard to the effect of repeal.",
+     "pdf_page": 6
+    }
+   ]
+  }
+ ]
+}

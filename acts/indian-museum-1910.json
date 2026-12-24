@@ -1,0 +1,821 @@
+{
+ "id": "indian-museum-1910",
+ "title": "The Indian Museum Act, 1910",
+ "cite_as": "Indian Museum Act, 1910",
+ "aliases": [
+  "Indian Museum Act",
+  "Museum Act"
+ ],
+ "act_number": "10 of 1910",
+ "year": 1910,
+ "status": "in_force",
+ "in_force_from": "1910-06-01",
+ "source": {
+  "url": "https://indiacode.gov.in/server/api/core/bitstreams/14a686b0-21f5-46ee-a439-8e040576c843/content",
+  "publisher": "India Code, Legislative Department, Government of India",
+  "sha256": "3860399b8051204e226c66b0edbf307eebdc653ba8d73adcb3fda58b8137f6da",
+  "retrieved_on": "2026-12-24"
+ },
+ "printed_contents": [
+  {
+   "number": "1",
+   "heading": "Short title and commencement"
+  },
+  {
+   "number": "2",
+   "heading": "Constitution and incorporation of the Trustees of the Indian Museum"
+  },
+  {
+   "number": "3",
+   "heading": "Minimum number of Trustees and quorum"
+  },
+  {
+   "number": "4",
+   "heading": "Power to appoint new Trustees"
+  },
+  {
+   "number": "5",
+   "heading": "[Omitted.]"
+  },
+  {
+   "number": "6",
+   "heading": "Property vested in or placed under the control of the Trustees"
+  },
+  {
+   "number": "7",
+   "heading": "Power to Trustees to exchange, sell and destroy articles in collections"
+  },
+  {
+   "number": "8",
+   "heading": "Power to Trustees to make bye-laws"
+  },
+  {
+   "number": "9",
+   "heading": "Power of Trustees to appoint officers and servants"
+  },
+  {
+   "number": "10",
+   "heading": "Budget"
+  },
+  {
+   "number": "10A",
+   "heading": "Annual report and accounts"
+  },
+  {
+   "number": "11",
+   "heading": "Collections of Asiatic Society to be kept distinguished in the museum"
+  },
+  {
+   "number": "12",
+   "heading": "Articles received in exchange or purchased and moneys realised from sale to be held on trust"
+  },
+  {
+   "number": "12A",
+   "heading": "Power of Central Government to issue directions to Trustees"
+  },
+  {
+   "number": "13",
+   "heading": "Officers under Act to be public servants"
+  },
+  {
+   "number": "14",
+   "heading": "Power to Trustees to keep collections not belonging to them"
+  },
+  {
+   "number": "15",
+   "heading": "Power to Trustees to part with certain property in their possession"
+  },
+  {
+   "number": "15A",
+   "heading": "Power to make rules"
+  },
+  {
+   "number": "16",
+   "heading": "Property in collections on determination of trust"
+  },
+  {
+   "number": "17",
+   "heading": "[Repealed.]"
+  }
+ ],
+ "provisions": [
+  {
+   "id": "indian-museum-1910/preamble",
+   "kind": "preamble",
+   "text": "An Act to consolidate and amend the law relating to the Indian Museum. WHEREAS it is expedient to consolidate and amend the law relating to the Indian Museum; It is hereby enacted as follows:— PRELIMINARY",
+   "pdf_page": 2
+  },
+  {
+   "id": "indian-museum-1910/s1",
+   "kind": "section",
+   "number": "1",
+   "heading": "Short title and commencement",
+   "pdf_page": 2,
+   "children": [
+    {
+     "id": "indian-museum-1910/s1/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "This Act may be called the Indian Museum Act, 1910.",
+     "pdf_page": 2
+    },
+    {
+     "id": "indian-museum-1910/s1/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "It shall come into force on such date as the Central Government, by notification in the Official Gazette, may direct.",
+     "pdf_page": 2,
+     "amendment_notes": [
+      "1st June, 1910, see Gazette of India, 1910, Pt. I, p. 411."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "indian-museum-1910/heading-1",
+   "kind": "heading",
+   "heading": "INCORPORATION OF THE-TRUSTEES",
+   "pdf_page": 2,
+   "children": [
+    {
+     "id": "indian-museum-1910/s2",
+     "kind": "section",
+     "number": "2",
+     "heading": "Constitution and incorporation of the Trustees of the Indian Museum",
+     "pdf_page": 2,
+     "children": [
+      {
+       "id": "indian-museum-1910/s2/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The Trustees of the Indian Museum (hereinafter referred to as the Trustees) shall be—",
+       "pdf_page": 2,
+       "amendment_notes": [
+        "Subs. by Act 45 of 1960, s. 2, for sub-section (1)."
+       ],
+       "children": [
+        {
+         "id": "indian-museum-1910/s2/1/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "the Governor of West Bengal, ex officio Chairman;",
+         "pdf_page": 2
+        },
+        {
+         "id": "indian-museum-1910/s2/1/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "the Secretary to the. Government of India in the Ministry concerned with matters relating to the Indian Museum, ex officio;",
+         "pdf_page": 2
+        },
+        {
+         "id": "indian-museum-1910/s2/1/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "the Mayor of the Corporation of Calcutta, ex officio;",
+         "pdf_page": 2
+        },
+        {
+         "id": "indian-museum-1910/s2/1/d",
+         "kind": "clause",
+         "number": "d",
+         "text": "the Vice-Chancellor of the University of Calcutta, ex officio;",
+         "pdf_page": 2
+        },
+        {
+         "id": "indian-museum-1910/s2/1/e",
+         "kind": "clause",
+         "number": "e",
+         "text": "the Accountant-General, West Bengal, ex officio;",
+         "pdf_page": 2
+        },
+        {
+         "id": "indian-museum-1910/s2/1/f",
+         "kind": "clause",
+         "number": "f",
+         "text": "four persons to be nominated by the Central Government, one of whom shall be a representative of commerce and industry chosen in consultation with the Government of West Bengal;",
+         "pdf_page": 2
+        },
+        {
+         "id": "indian-museum-1910/s2/1/g",
+         "kind": "clause",
+         "number": "g",
+         "text": "one person to be nominated by the Government of West Bengal;",
+         "pdf_page": 2
+        },
+        {
+         "id": "indian-museum-1910/s2/1/h",
+         "kind": "clause",
+         "number": "h",
+         "text": "one person to be nominated by the Council of the Asiatic Society, Calcutta:",
+         "pdf_page": 2
+        },
+        {
+         "id": "indian-museum-1910/s2/1/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that if any of the Trustees referred to in clauses (b), (c) (d) and (e) is unable to attend any meeting of the Trustees, he may, with the previous approval of the Chairman, authorise a person in writing to do so.",
+         "pdf_page": 2
+        }
+       ]
+      },
+      {
+       "id": "indian-museum-1910/s2/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The Trustees shall be a body corporate, by the name of “The Trustees of the Indian Museum”, with perpetual succession and a common seal, and in that name shall sue and be sued, and shall have power to acquire and hold property, to enter into contracts, and to do all acts necessary for and consistent with the purposes of this Act.",
+       "pdf_page": 2
+      },
+      {
+       "id": "indian-museum-1910/s2/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "The nominated Trustees shall, save as herein otherwise provided, hold office for a period of three years:",
+       "pdf_page": 2,
+       "children": [
+        {
+         "id": "indian-museum-1910/s2/3/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that the authority nominating a Trustee may extend his term of office for one or more like periods.",
+         "pdf_page": 2
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "indian-museum-1910/s3",
+     "kind": "section",
+     "number": "3",
+     "heading": "Minimum number of Trustees and quorum",
+     "pdf_page": 2,
+     "children": [
+      {
+       "id": "indian-museum-1910/s3/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The powers of the said body corporate may only be exercised so long and so often as there are six members thereof.",
+       "pdf_page": 2,
+       "amendment_notes": [
+        "Subs. by s. 3, ibid., for “nine”."
+       ]
+      },
+      {
+       "id": "indian-museum-1910/s3/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The quorum necessary for the transaction of business at a meeting of the Trustees shall not be less than four.",
+       "pdf_page": 2,
+       "amendment_notes": [
+        "Subs. by s. 3, ibid., for “six”."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "indian-museum-1910/s4",
+     "kind": "section",
+     "number": "4",
+     "heading": "Power to appoint stew Trustees",
+     "text": "If a nominated Trustee—",
+     "pdf_page": 3,
+     "children": [
+      {
+       "id": "indian-museum-1910/s4/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "dies, or",
+       "pdf_page": 3
+      },
+      {
+       "id": "indian-museum-1910/s4/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "is absent from the meetings of the Trustees for more than twelve consecutive months, or",
+       "pdf_page": 3
+      },
+      {
+       "id": "indian-museum-1910/s4/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "desires to be discharged, or",
+       "pdf_page": 3
+      },
+      {
+       "id": "indian-museum-1910/s4/d",
+       "kind": "clause",
+       "number": "d",
+       "text": "refuses or becomes incapable to act, or",
+       "pdf_page": 3
+      },
+      {
+       "id": "indian-museum-1910/s4/e",
+       "kind": "clause",
+       "number": "e",
+       "text": "is appointed to perform the duties of any of the offices specified in clauses (a) to (e) of sub-section (1) of section 2, the authority which nominated the Trustee may nominate a new Trustee in his place.",
+       "pdf_page": 3,
+       "amendment_notes": [
+        "Subs. by Act 45 of 1960, s. 4, ibid., for “any office specified in section 2, clause (a)”."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "indian-museum-1910/s5",
+     "kind": "section",
+     "number": "5",
+     "heading": "Vacation of office by existing Trustees",
+     "text": "omitted by the Indian Museum (Amendment) Act, 1960 (45 of 1960), s. 5.",
+     "pdf_page": 3,
+     "status": "omitted"
+    }
+   ]
+  },
+  {
+   "id": "indian-museum-1910/heading-2",
+   "kind": "heading",
+   "heading": "PROPERTY AND POWERS OF THE TRUSTEES",
+   "pdf_page": 3,
+   "children": [
+    {
+     "id": "indian-museum-1910/s6",
+     "kind": "section",
+     "number": "6",
+     "heading": "Property vested in or placed under the control of the Trustees",
+     "pdf_page": 3,
+     "children": [
+      {
+       "id": "indian-museum-1910/s6/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "All the property, whether movable or immovable, which at the commencement of this Act is held by the Trustees of the Indian Museum constituted by the Indian Museum Act, 1876 (22 of 1876) on trust for the purposes of the said Museum shall, together with any such property which may hereinafter be given, bequeathed, transferred or acquired for the said purposes, vest in the Trustees of the Indian Museum constituted by this Act on trust for the purposes of the said Museum:",
+       "pdf_page": 3,
+       "amendment_notes": [
+        "Rep. by this Act, s. 17."
+       ],
+       "children": [
+        {
+         "id": "indian-museum-1910/s6/1/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that the Trustees may expend the capital of any portion of such property which may consist of money on the maintenance, improvement and enlargement of the collections deposited in, presented to or purchased for, the said Museum or otherwise for the purposes of the same as they may think fit.",
+         "pdf_page": 3
+        }
+       ]
+      },
+      {
+       "id": "indian-museum-1910/s6/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The Trustees shall have the exclusive possession, occupation and control, for the purposes of such trust, of the land specified in the schedule, including any buildings which may have been, or may hereafter be, erected thereon, other than those portions thereof which have been set apart by the Trustees for the records and offices of the Geological Survey of India.",
+       "pdf_page": 3
+      }
+     ]
+    },
+    {
+     "id": "indian-museum-1910/s7",
+     "kind": "section",
+     "number": "7",
+     "heading": "Power to Trustees to exchange, sell and destroy articles in collections",
+     "text": "Subject to the provisions of any bye-laws made in this behalf, the Trustees may, from time to time,—",
+     "pdf_page": 3,
+     "children": [
+      {
+       "id": "indian-museum-1910/s7/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "deliver, by way of loan, to any person the whole or any portion of, or any article contained in, any collection vested in them under this Act;",
+       "pdf_page": 3
+      },
+      {
+       "id": "indian-museum-1910/s7/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "exchange or sell duplicates of articles contained in any such collection and take or purchase, in the place of such duplicates, such articles as may in their opinion be worthy of preservation in the Museum;",
+       "pdf_page": 3
+      },
+      {
+       "id": "indian-museum-1910/s7/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "present duplicates of articles contained in any such collection to other Museums in India; and",
+       "pdf_page": 3,
+       "amendment_notes": [
+        "Subs. by the A. O. 1950, for “the Provinces”."
+       ]
+      },
+      {
+       "id": "indian-museum-1910/s7/d",
+       "kind": "clause",
+       "number": "d",
+       "text": "remove and destroy any article contained in any such collection.",
+       "pdf_page": 3
+      }
+     ]
+    },
+    {
+     "id": "indian-museum-1910/s8",
+     "kind": "section",
+     "number": "8",
+     "heading": "Power to Trustees to make bye-laws",
+     "pdf_page": 3,
+     "children": [
+      {
+       "id": "indian-museum-1910/s8/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "the Trustees may from time to time, with the previous sanction of the Central Government, make by notification in the Official Gazette, bye-laws consistent with this Act and the rules made thereunder for any purpose necessary for the execution of their trust.",
+       "pdf_page": 3,
+       "amendment_notes": [
+        "Subs. by Act 20 of 1983, s. 2 and the Schedule, for “make bye-laws” (w.e.f. 15-3-1984).",
+        "Ins. by Act 45 of 1960, s. 6."
+       ]
+      },
+      {
+       "id": "indian-museum-1910/s8/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "In particular and without prejudice to the generality of the foregoing power, such bye-laws may provide for—",
+       "pdf_page": 4,
+       "amendment_notes": [
+        "Subs. by Act 45 of 1960, s. 6 for “rules”."
+       ],
+       "children": [
+        {
+         "id": "indian-museum-1910/s8/2/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "the summoning, holding and adjournment of general and special meetings of the Trustees;",
+         "pdf_page": 4
+        },
+        {
+         "id": "indian-museum-1910/s8/2/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "the securing of the attendance of Trustees at such meetings;",
+         "pdf_page": 4
+        },
+        {
+         "id": "indian-museum-1910/s8/2/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "the provision and keeping of minute-books and account-books;",
+         "pdf_page": 4
+        },
+        {
+         "id": "indian-museum-1910/s8/2/d",
+         "kind": "clause",
+         "number": "d",
+         "text": "the compiling of catalogues;",
+         "pdf_page": 4
+        },
+        {
+         "id": "indian-museum-1910/s8/2/e",
+         "kind": "clause",
+         "number": "e",
+         "text": "the lending of articles contained in the collections vested in the Trustees;",
+         "pdf_page": 4
+        },
+        {
+         "id": "indian-museum-1910/s8/2/f",
+         "kind": "clause",
+         "number": "f",
+         "text": "the exchange and sale, and the presentation to other Museums in India, of duplicates of articles contained in such collections;",
+         "pdf_page": 4,
+         "amendment_notes": [
+          "Subs. by the A. O. 1950, for “the Provinces”."
+         ]
+        },
+        {
+         "id": "indian-museum-1910/s8/2/g",
+         "kind": "clause",
+         "number": "g",
+         "text": "the removal and destruction of articles contained in such collections; and",
+         "pdf_page": 4
+        },
+        {
+         "id": "indian-museum-1910/s8/2/h",
+         "kind": "clause",
+         "number": "h",
+         "text": "the general management of the Museum.",
+         "pdf_page": 4
+        }
+       ]
+      },
+      {
+       "id": "indian-museum-1910/s8/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "The Central Government shall cause every bye-law made under this section to be laid as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty days which may be comprised in one session or in two or more successive sessions, and if, before the expiry of the session immediately following the session or the successive sessions aforesaid, both Houses agree in making any modification in the bye-law or both Houses agree that the bye-law should not be made, the bye-law shall thereafter have effect only in such modified form or be of no effect, as the case may be; so, however, that any such modification or annulment shall be without prejudice to the validity of anything previously done under that bye-law.",
+       "pdf_page": 4,
+       "amendment_notes": [
+        "Ins. by Act 20 of 1983, s. 2 and the Schedule (w.e.f. 15-3-1984)."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "indian-museum-1910/s9",
+     "kind": "section",
+     "number": "9",
+     "heading": "Power of Trustees to appoint officers and servants",
+     "pdf_page": 4,
+     "amendment_notes": [
+      "Subs. by Act 45 of 1960, s. 7, for section 9."
+     ],
+     "children": [
+      {
+       "id": "indian-museum-1910/s9/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "Subject to the provisions of sub-section (2), the Trustees may appoint such officers and servants as they may consider necessary or proper for the care or management of the trust-property, and determine their functions.",
+       "pdf_page": 4
+      },
+      {
+       "id": "indian-museum-1910/s9/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The recruitment and the conditions of service of such officers and servants shall be regulated by rules made under this Act.",
+       "pdf_page": 4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "indian-museum-1910/heading-3",
+   "kind": "heading",
+   "heading": "DUTIES OF THE TRUSTEES",
+   "pdf_page": 4,
+   "children": [
+    {
+     "id": "indian-museum-1910/s10",
+     "kind": "section",
+     "number": "10",
+     "heading": "Budget",
+     "text": "The Trustees shall, by such date in each financial year as may be specified by the Central Government, submit to that Government for approval, in the form specified by that Government in consultation with the Comptroller and Auditor-General of India, the budget of the next financial year, showing the estimated receipts and expenditure during the next financial year.",
+     "pdf_page": 4,
+     "amendment_notes": [
+      "Subs. by s. 8, ibid., for section 10."
+     ]
+    },
+    {
+     "id": "indian-museum-1910/s10a",
+     "kind": "section",
+     "number": "10A",
+     "heading": "Annual report and accounts",
+     "pdf_page": 4,
+     "children": [
+      {
+       "id": "indian-museum-1910/s10a/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The Trustees shall, as soon as possible after the commencement of each financial year, submit—",
+       "pdf_page": 4,
+       "children": [
+        {
+         "id": "indian-museum-1910/s10a/1/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "to the Central Government within such time or date as may be specified by the Central Government, a report giving a true and full account of their activities during the previous financial year and an account of the activities likely to be undertaking during the current financial year;",
+         "pdf_page": 4
+        },
+        {
+         "id": "indian-museum-1910/s10a/1/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "to such auditor as the Central Government may appoint in this behalf, accounts of all moneys expended by the Trustees during the previous financial year, supported by the necessary vouchers.",
+         "pdf_page": 4
+        }
+       ]
+      },
+      {
+       "id": "indian-museum-1910/s10a/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The Trustees shall cause such report and accounts to be published annually for general information.",
+       "pdf_page": 4
+      }
+     ]
+    },
+    {
+     "id": "indian-museum-1910/s11",
+     "kind": "section",
+     "number": "11",
+     "heading": "Collections of Asiatic Society to be kept distinguished in the Museum",
+     "pdf_page": 4,
+     "children": [
+      {
+       "id": "indian-museum-1910/s11/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The Trustees shall cause every article in the collections in the said Indian Museum formerly belonging to the Asiatic Society of Bengal (now known as the Asiatic Society, Calcutta) and all additions that may hereafter be made thereto otherwise than by purchase under section 6, to be marked and numbered and (subject to the provisions contained in sections 7 and 16) to be kept and preserved in the said Museum with such marks and numbers.",
+       "pdf_page": 4,
+       "amendment_notes": [
+        "Ins. by s. 9, ibid."
+       ]
+      },
+      {
+       "id": "indian-museum-1910/s11/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "An inventory of such additions shall be made by the said Society, one copy whereof shall be signed by the Trustees and delivered to the said society, and another copy shall be signed by the Council of the said Society and delivered to the Trustees, and shall be kept by them along with the inventory delivered to the predecessors in office of the Trustees when the said collections were deposited in the said Museum.",
+       "pdf_page": 5
+      }
+     ]
+    },
+    {
+     "id": "indian-museum-1910/s12",
+     "kind": "section",
+     "number": "12",
+     "heading": "Articles received in exchange or purchased and moneys realised from sale to be held on trust",
+     "text": "All objects taken in exchange and articles purchased under section 7 and all moneys realised from sales made in accordance with the terms of the same section shall be held on trust and subject to powers and declarations corresponding as nearly as may be with the trusts, powers and declarations by this Act limited and declared.",
+     "pdf_page": 5
+    }
+   ]
+  },
+  {
+   "id": "indian-museum-1910/heading-4",
+   "kind": "heading",
+   "heading": "SUPPLEMENTAL PROVISIONS",
+   "pdf_page": 5,
+   "children": [
+    {
+     "id": "indian-museum-1910/s12a",
+     "kind": "section",
+     "number": "12A",
+     "heading": "Power of Central Government to issue directions to Trustees",
+     "pdf_page": 5,
+     "amendment_notes": [
+      "Ins. by Act 45 of 1960, s. 10."
+     ],
+     "children": [
+      {
+       "id": "indian-museum-1910/s12a/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "In the discharge of their functions under this Act, the Trustees shall be bound by such directions on questions of policy as the Central Government may give to them from time to time:",
+       "pdf_page": 5,
+       "children": [
+        {
+         "id": "indian-museum-1910/s12a/1/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that the Trustees shall be given an opportunity to express their views before any direction is given under this sub-section.",
+         "pdf_page": 5
+        }
+       ]
+      },
+      {
+       "id": "indian-museum-1910/s12a/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The decision of the Central Government whether a question is one of policy or not shall be final.",
+       "pdf_page": 5
+      }
+     ]
+    },
+    {
+     "id": "indian-museum-1910/s13",
+     "kind": "section",
+     "number": "13",
+     "heading": "Officers under Act to be public servants",
+     "text": "All officers and servants appointed under this Act shall be deemed to be public servants within the meaning of the Indian Penal Code (45 of 1860); .",
+     "pdf_page": 5,
+     "amendment_notes": [
+      "Certain words omitted by s. 11, ibid."
+     ]
+    },
+    {
+     "id": "indian-museum-1910/s14",
+     "kind": "section",
+     "number": "14",
+     "heading": "Power to Trustees to keep collections not belonging to them",
+     "text": "Notwithstanding anything hereinbefore contained, the Trustees may, if they think fit, with the previous sanction of the Central Government and subject in each case to such conditions as it may approve and to such rules as it may prescribe, assume the custody and administration of collections which are not the property of the Trustees for the purposes of their trust under this Act, and keep and preserve such collections either in the Indian Museum or elsewhere:",
+     "pdf_page": 5,
+     "children": [
+      {
+       "id": "indian-museum-1910/s14/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that if the trust constituted by this Act is at any time determined, any such collections shall not by reason of their then being in the Indian Museum become the property of Government.",
+       "pdf_page": 5
+      }
+     ]
+    },
+    {
+     "id": "indian-museum-1910/s15",
+     "kind": "section",
+     "number": "15",
+     "heading": "Power to Trustees to part with certain property in their possession",
+     "text": "Subject to such conditions as the Central Government may approve, the Trustees may deliver possession of the whole or any part of the property described in the schedule to such person as that Government may appoint.",
+     "pdf_page": 5,
+     "amendment_notes": [
+      "Subs. by the A.O. 1937, for the original section."
+     ]
+    },
+    {
+     "id": "indian-museum-1910/s15a",
+     "kind": "section",
+     "number": "15A",
+     "heading": "Power to make rules",
+     "pdf_page": 5,
+     "amendment_notes": [
+      "Ins. by Act 45 of 1960, s. 12."
+     ],
+     "children": [
+      {
+       "id": "indian-museum-1910/s15a/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The Central Government may, in consultation with the Trustees, by notification in the Official Gazette, make rules to carry out the purposes of this Act.",
+       "pdf_page": 5
+      },
+      {
+       "id": "indian-museum-1910/s15a/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "In particular, and without prejudice to the generality of the foregoing power, such rules may provide for all or any of the following matters, namely:—",
+       "pdf_page": 5,
+       "children": [
+        {
+         "id": "indian-museum-1910/s15a/2/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "the recruitment and the conditions of service of the officers and servants of the Museum;",
+         "pdf_page": 5
+        },
+        {
+         "id": "indian-museum-1910/s15a/2/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "the form and manner in which the accounts of the Museum may be maintained and the manner in which such accounts may be audited;",
+         "pdf_page": 5
+        },
+        {
+         "id": "indian-museum-1910/s15a/2/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "the circumstances in which and the conditions subject to which the Trustees may assume the custody and administration of any collections referred to in section 14 and keep and preserve such collections;",
+         "pdf_page": 5
+        },
+        {
+         "id": "indian-museum-1910/s15a/2/d",
+         "kind": "clause",
+         "number": "d",
+         "text": "the conditions subject to which the Trustees may deliver possession of any property in their possession to any other person.",
+         "pdf_page": 5
+        }
+       ]
+      },
+      {
+       "id": "indian-museum-1910/s15a/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "Every rule made under this section shall be laid as soon as may be after it is made before each House of Parliament while it is in session for a total period of thirty days which may be comprised in one session or in two or more successive sessions, and if, before the expiry of the session immediately following the session or the successive sessions aforesaid, both Houses agree in making any modification in the rule, or both Houses agree that the rule should not be made, the rule shall thereafter have effect only in such modified form or be of no effect, as the case may be; so however that any such modification or annulment shall be without prejudice to the validity of anything previously done under that rule.",
+       "pdf_page": 5,
+       "amendment_notes": [
+        "Subs. by Act 20 of 1983, s. 2 and the Schedule, for certain words (w.e.f. 15-3-1984)."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "indian-museum-1910/s16",
+     "kind": "section",
+     "number": "16",
+     "heading": "Property in collections on determination of trust",
+     "text": "If the trust constituted by this Act is at any time determined,—",
+     "pdf_page": 6,
+     "children": [
+      {
+       "id": "indian-museum-1910/s16/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "the collections and additions mentioned in section 11 shall become the property of the said Asiatic Society or their assigns, and",
+       "pdf_page": 6
+      },
+      {
+       "id": "indian-museum-1910/s16/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "all the other collections then in the said Indian Museum shall, save as otherwise provided by section 14, become the property of Government.",
+       "pdf_page": 6
+      }
+     ]
+    },
+    {
+     "id": "indian-museum-1910/s17",
+     "kind": "section",
+     "number": "17",
+     "heading": "Repeals",
+     "text": "Rep. by the Repealing and Amending Act, 1914 (10 of 1914), s. 3 and the Second Schedule.",
+     "pdf_page": 6,
+     "status": "repealed"
+    }
+   ]
+  },
+  {
+   "id": "indian-museum-1910/sch1",
+   "kind": "schedule",
+   "text": "(See sections 6 and 15) Land bounded— on the north side by the premises No. 2, Sudder Street, and by Sudder Street; on the west side by Chowringhee Road and by the premises No. 29, Chowringhee Road (occupied by the Bengal United Service Club); on the south side by the premises No. 29, Chowringhee Road, by Kyd Street, and by the premises No. 4, Chowringhee Lane, and on the east, side by the premises No. 15, Kyd Street, and the premises Nos. 4, 3, 2 and 1, Chowringhee Lane. together with all bluildings, roads and tanks existing or erected thereon, and all casements appertaining thereto. ________",
+   "pdf_page": 7
+  }
+ ]
+}

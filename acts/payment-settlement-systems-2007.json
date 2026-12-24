@@ -1,0 +1,2055 @@
+{
+ "id": "payment-settlement-systems-2007",
+ "title": "The Payment and Settlement Systems Act, 2007",
+ "cite_as": "Payment and Settlement Systems Act, 2007",
+ "aliases": [
+  "Payment and Settlement Systems Act"
+ ],
+ "act_number": "51 of 2007",
+ "year": 2007,
+ "status": "in_force",
+ "in_force_from": "2008-08-12",
+ "source": {
+  "url": "https://indiacode.gov.in/server/api/core/bitstreams/6d220cca-0252-4de0-855a-f32ad720ab35/content",
+  "publisher": "India Code, Legislative Department, Government of India",
+  "sha256": "1165a8338087191d11abcbf511d47278fdc45e039040c44a4494c94014f72411",
+  "retrieved_on": "2026-12-24"
+ },
+ "printed_contents": [
+  {
+   "number": "1",
+   "heading": "Short title, extent and commencement"
+  },
+  {
+   "number": "2",
+   "heading": "Definitions"
+  },
+  {
+   "number": "3",
+   "heading": "Designated authority"
+  },
+  {
+   "number": "4",
+   "heading": "Payment system not to operate without authorisation"
+  },
+  {
+   "number": "5",
+   "heading": "Application for authorisation"
+  },
+  {
+   "number": "6",
+   "heading": "Inquiry by the Reserve Bank"
+  },
+  {
+   "number": "7",
+   "heading": "Issue or refusal of authorisation"
+  },
+  {
+   "number": "8",
+   "heading": "Revocation of authorisation"
+  },
+  {
+   "number": "9",
+   "heading": "Appeal to the Central Government"
+  },
+  {
+   "number": "10",
+   "heading": "Power to determine standards"
+  },
+  {
+   "number": "10A",
+   "heading": "Bank, etc., not to impose charge for using electronic modes of payment"
+  },
+  {
+   "number": "11",
+   "heading": "Notice of change in the payment system"
+  },
+  {
+   "number": "12",
+   "heading": "Power to call for returns, documents or other information"
+  },
+  {
+   "number": "13",
+   "heading": "Access to information"
+  },
+  {
+   "number": "14",
+   "heading": "Power to enter and inspect"
+  },
+  {
+   "number": "15",
+   "heading": "Information, etc., to be confidential"
+  },
+  {
+   "number": "16",
+   "heading": "Power to carry out audit and inspection"
+  },
+  {
+   "number": "17",
+   "heading": "Power to issue directions"
+  },
+  {
+   "number": "18",
+   "heading": "Power of Reserve Bank to give directions generally"
+  },
+  {
+   "number": "19",
+   "heading": "Directions of Reserve Bank to be complied with"
+  },
+  {
+   "number": "20",
+   "heading": "System provider to act in accordance with the Act, regulations, etc"
+  },
+  {
+   "number": "21",
+   "heading": "Duties of a system provider"
+  },
+  {
+   "number": "22",
+   "heading": "Duty to keep documents in the payment system confidential"
+  },
+  {
+   "number": "23",
+   "heading": "Settlement and netting"
+  },
+  {
+   "number": "23A",
+   "heading": "Protection of funds collected from customers"
+  },
+  {
+   "number": "24",
+   "heading": "Settlement of disputes"
+  },
+  {
+   "number": "25",
+   "heading": "Dishonour of electronic funds transfer for insufficiency, etc., of funds in the account"
+  },
+  {
+   "number": "26",
+   "heading": "Penalties"
+  },
+  {
+   "number": "27",
+   "heading": "Offences by companies"
+  },
+  {
+   "number": "28",
+   "heading": "Cognizance of offences"
+  },
+  {
+   "number": "29",
+   "heading": "Application of fine"
+  },
+  {
+   "number": "30",
+   "heading": "Power of Reserve Bank to impose penalties"
+  },
+  {
+   "number": "31",
+   "heading": "Power to compound offences"
+  },
+  {
+   "number": "32",
+   "heading": "Act to have overriding effect"
+  },
+  {
+   "number": "33",
+   "heading": "Mode of recovery of penalty"
+  },
+  {
+   "number": "34",
+   "heading": "Act not to apply to stock exchanges or clearing corporations of stock exchanges"
+  },
+  {
+   "number": "34A",
+   "heading": "Act to apply to designated trade repository and issuer"
+  },
+  {
+   "number": "34B",
+   "heading": "Powers of Reserve Bank not to apply to International Financial Services Centre"
+  },
+  {
+   "number": "35",
+   "heading": "Certain persons deemed to be public servants"
+  },
+  {
+   "number": "36",
+   "heading": "Protection of action taken in good faith"
+  },
+  {
+   "number": "37",
+   "heading": "Power to remove difficulties"
+  },
+  {
+   "number": "38",
+   "heading": "Power of Reserve Bank to make regulations"
+  }
+ ],
+ "provisions": [
+  {
+   "id": "payment-settlement-systems-2007/preamble",
+   "kind": "preamble",
+   "text": "An Act to provide for the regulation and supervision of payment systems in India and to designate the Reserve Bank of India as the authority for that purpose and for matters connected therewith or incidental thereto. BE it enacted by Parliament in the Fifty-eighth Year of the Republic of India as follows:—",
+   "pdf_page": 5
+  },
+  {
+   "id": "payment-settlement-systems-2007/ch1",
+   "kind": "chapter",
+   "number": "I",
+   "heading": "PRELIMINARY",
+   "pdf_page": 5,
+   "children": [
+    {
+     "id": "payment-settlement-systems-2007/s1",
+     "kind": "section",
+     "number": "1",
+     "heading": "Short title, extent and commencement",
+     "pdf_page": 5,
+     "children": [
+      {
+       "id": "payment-settlement-systems-2007/s1/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "This Act may be called the Payment and Settlement Systems Act, 2007.",
+       "pdf_page": 5
+      },
+      {
+       "id": "payment-settlement-systems-2007/s1/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "It extends to the whole of India.",
+       "pdf_page": 5
+      },
+      {
+       "id": "payment-settlement-systems-2007/s1/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "It shall come into force on such date as the Central Government may, by notification in the Official Gazette, appoint and different dates may be appointed for different provisions of this Act, and any reference to the commencement in any such provision of this Act shall be construed as a reference to the commencement of that provision.",
+       "pdf_page": 5,
+       "amendment_notes": [
+        "12th August, 2008, vide Notifn. No. S.O. 2032(E), dated 12th August, 2008, see Gazette of India, Extraordinary, Part II, sec. 3(ii)."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "payment-settlement-systems-2007/s2",
+     "kind": "section",
+     "number": "2",
+     "heading": "Definitions",
+     "pdf_page": 5,
+     "children": [
+      {
+       "id": "payment-settlement-systems-2007/s2/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "In this Act, unless the context otherwise requires,—",
+       "pdf_page": 5,
+       "children": [
+        {
+         "id": "payment-settlement-systems-2007/s2/1/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "“bank” means,—",
+         "pdf_page": 5,
+         "children": [
+          {
+           "id": "payment-settlement-systems-2007/s2/1/a/i",
+           "kind": "subclause",
+           "number": "i",
+           "text": "a bank included in the Second Schedule to the Reserve Bank of India Act, 1934 (2 of 1934);",
+           "pdf_page": 5
+          },
+          {
+           "id": "payment-settlement-systems-2007/s2/1/a/ii",
+           "kind": "subclause",
+           "number": "ii",
+           "text": "a post office savings bank;",
+           "pdf_page": 5
+          },
+          {
+           "id": "payment-settlement-systems-2007/s2/1/a/iii",
+           "kind": "subclause",
+           "number": "iii",
+           "text": "a banking company as defined in clause (c) of section 5 of the Banking Regulation Act, 1949 (10 of 1949);",
+           "pdf_page": 5
+          },
+          {
+           "id": "payment-settlement-systems-2007/s2/1/a/iv",
+           "kind": "subclause",
+           "number": "iv",
+           "text": "a co-operative bank as defined in clause (cci) of section 5, as inserted by section 56, of the Banking Regulation Act, 1949 (10 of 1949); and",
+           "pdf_page": 5
+          },
+          {
+           "id": "payment-settlement-systems-2007/s2/1/a/v",
+           "kind": "subclause",
+           "number": "v",
+           "text": "such other bank as the Reserve Bank may, by notification, specify for the purposes of this Act;",
+           "pdf_page": 5
+          }
+         ]
+        },
+        {
+         "id": "payment-settlement-systems-2007/s2/1/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "“derivative” means an instrument, to be settled at a future date, whose value is derived from change in interest rate, foreign exchange rate, credit rating or credit index, price of securities (also called “underlying”), or any other underlying or a combination of more than one of them and includes interest rate swaps, forward rate agreements, foreign currency swaps, foreign currency rupee swaps, foreign currency options, foreign currency rupee options or any other instrument, as may be specified by the Reserve Bank from time to time;",
+         "pdf_page": 5
+        },
+        {
+         "id": "payment-settlement-systems-2007/s2/1/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "“electronic funds transfer” means any transfer of funds which is initiated by a person by way of instruction, authorisation or order to a bank to debit or credit an account maintained with that bank through electronic means and includes point of sale transfers, automated teller machine transactions, direct deposits or withdrawal of funds, transfers initiated by telephone, internet and card payment;",
+         "pdf_page": 5
+        },
+        {
+         "id": "payment-settlement-systems-2007/s2/1/d",
+         "kind": "clause",
+         "number": "d",
+         "text": "“gross settlement system” means a payment system in which each settlement of funds or securities occurs on the basis of separate or individual instructions;",
+         "pdf_page": 5
+        },
+        {
+         "id": "payment-settlement-systems-2007/s2/1/da",
+         "kind": "clause",
+         "number": "da",
+         "text": "“issuer” means a person who issues a legal entity identifier or such other unique identification (by whatever name called), as may be specified by the Reserve Bank from time to time;",
+         "pdf_page": 5,
+         "amendment_notes": [
+          "Ins. by Act 18 of 2015, s. 2 (w.e.f. 1-6-2015)."
+         ]
+        },
+        {
+         "id": "payment-settlement-systems-2007/s2/1/db",
+         "kind": "clause",
+         "number": "db",
+         "text": "“legal entity identifier” means a unique identity code assigned to a person by an issuer for the purpose of identifying that person in such derivatives or financial transactions, as may be specified by the Reserve Bank from time to time;",
+         "pdf_page": 6
+        },
+        {
+         "id": "payment-settlement-systems-2007/s2/1/e",
+         "kind": "clause",
+         "number": "e",
+         "text": "“netting” means the determination by the system provider of the amount of money or securities, due or payable or deliverable, as a result of setting off or adjusting, the payment obligations or delivery obligations among the system participants, including the claims and obligations arising out of the termination by the system provider, on the insolvency or dissolution or winding up of any system participant or such other circumstances as the system provider may specify in its rules or regulations or bye-laws (by whatever name called), of the transactions admitted for settlement at a future date so that only a net claim be demanded or a net obligation be owned;",
+         "pdf_page": 6
+        },
+        {
+         "id": "payment-settlement-systems-2007/s2/1/f",
+         "kind": "clause",
+         "number": "f",
+         "text": "“notification” means a notification published in the Official Gazette;",
+         "pdf_page": 6
+        },
+        {
+         "id": "payment-settlement-systems-2007/s2/1/g",
+         "kind": "clause",
+         "number": "g",
+         "text": "“payment instruction” means any instrument, authorisation or order in any form, including electronic means, to effect a payment,—",
+         "pdf_page": 6,
+         "children": [
+          {
+           "id": "payment-settlement-systems-2007/s2/1/g/i",
+           "kind": "subclause",
+           "number": "i",
+           "text": "by a person to a system participant; or",
+           "pdf_page": 6
+          },
+          {
+           "id": "payment-settlement-systems-2007/s2/1/g/ii",
+           "kind": "subclause",
+           "number": "ii",
+           "text": "by a system participant to another system participant;",
+           "pdf_page": 6
+          }
+         ]
+        },
+        {
+         "id": "payment-settlement-systems-2007/s2/1/h",
+         "kind": "clause",
+         "number": "h",
+         "text": "“payment obligation” means an indebtedness that is owned by one system participant to another system participant as a result of clearing or settlement of one or more payment instructions relating to funds, securities or foreign exchange or derivatives or other transactions;",
+         "pdf_page": 6
+        },
+        {
+         "id": "payment-settlement-systems-2007/s2/1/i",
+         "kind": "clause",
+         "number": "i",
+         "text": "“payment system” means a system that enables payment to be effected between a payer and a beneficiary, involving clearing, payment or settlement service or all of them, but does not include a stock exchange.",
+         "pdf_page": 6,
+         "children": [
+          {
+           "id": "payment-settlement-systems-2007/s2/1/i/explanation-1",
+           "kind": "explanation",
+           "text": "For the purposes of this clause, “payment system” includes the systems enabling credit card operations, debit card operations, smart card operations, money transfer operations or similar operations;",
+           "pdf_page": 6
+          }
+         ]
+        },
+        {
+         "id": "payment-settlement-systems-2007/s2/1/j",
+         "kind": "clause",
+         "number": "j",
+         "text": "“prescribed” means prescribed by regulations made under this Act;",
+         "pdf_page": 6
+        },
+        {
+         "id": "payment-settlement-systems-2007/s2/1/k",
+         "kind": "clause",
+         "number": "k",
+         "text": "“regulation” means a regulation made under this Act;",
+         "pdf_page": 6
+        },
+        {
+         "id": "payment-settlement-systems-2007/s2/1/l",
+         "kind": "clause",
+         "number": "l",
+         "text": "“Reserve Bank” means the Reserve Bank of India, constituted under the Reserve Bank of India Act, 1934 (2 of 1934);",
+         "pdf_page": 6
+        },
+        {
+         "id": "payment-settlement-systems-2007/s2/1/m",
+         "kind": "clause",
+         "number": "m",
+         "text": "“securities” means the Government securities as defined in the Public Debt Act, 1944 (18 of 1944) or such other securities as may be notified by the Central Government from time to time under that Act;",
+         "pdf_page": 6
+        },
+        {
+         "id": "payment-settlement-systems-2007/s2/1/n",
+         "kind": "clause",
+         "number": "n",
+         "text": "“settlement” means settlement of payment instructions and includes the settlement of securities, foreign exchange or derivatives or other transactions which involve payment obligations;",
+         "pdf_page": 6
+        },
+        {
+         "id": "payment-settlement-systems-2007/s2/1/o",
+         "kind": "clause",
+         "number": "o",
+         "text": "“systemic risk” means the risk arising from—",
+         "pdf_page": 6,
+         "children": [
+          {
+           "id": "payment-settlement-systems-2007/s2/1/o/i",
+           "kind": "subclause",
+           "number": "i",
+           "text": "the inability of a system participant to meet his payment obligations under the payment system as and when they become due; or",
+           "pdf_page": 6
+          },
+          {
+           "id": "payment-settlement-systems-2007/s2/1/o/ii",
+           "kind": "subclause",
+           "number": "ii",
+           "text": "any disruption in the system, which may cause other participants to fail to meet their obligations when due and is likely to have an impact on the stability of the system:",
+           "pdf_page": 6,
+           "children": [
+            {
+             "id": "payment-settlement-systems-2007/s2/1/o/ii/proviso-1",
+             "kind": "proviso",
+             "text": "Provided that if any doubt or difference arises as to whether a particular risk is likely to have an impact on the stability of the system, the decision of the Reserve Bank shall be final;",
+             "pdf_page": 6
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "id": "payment-settlement-systems-2007/s2/1/p",
+         "kind": "clause",
+         "number": "p",
+         "text": "“system participant” means a bank or any other person participating in a payment system and includes the system provider;",
+         "pdf_page": 6
+        },
+        {
+         "id": "payment-settlement-systems-2007/s2/1/q",
+         "kind": "clause",
+         "number": "q",
+         "text": "“system provider” means a person who operates an authorised payment system;",
+         "pdf_page": 6
+        },
+        {
+         "id": "payment-settlement-systems-2007/s2/1/r",
+         "kind": "clause",
+         "number": "r",
+         "text": "“trade repository” means a person who is engaged in the business of collecting, collating, storing, maintaining, processing or disseminating electronic records or data relating to such derivatives or financial transactions, as may be specified by the Reserve Bank from time to time.",
+         "pdf_page": 7,
+         "amendment_notes": [
+          "Ins. by Act 18 of 2015, s. 2 (w.e.f. 1-6-2015)."
+         ]
+        }
+       ]
+      },
+      {
+       "id": "payment-settlement-systems-2007/s2/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Words and expressions used, but not defined in this Act and defined in the Reserve Bank of India Act, 1934 (2 of 1934) or the Banking Regulation Act, 1949 (10 of 1949), shall have the meanings respectively assigned to them in those Acts.",
+       "pdf_page": 7
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "payment-settlement-systems-2007/ch2",
+   "kind": "chapter",
+   "number": "II",
+   "heading": "DESIGNATED AUTHORITY",
+   "pdf_page": 7,
+   "children": [
+    {
+     "id": "payment-settlement-systems-2007/s3",
+     "kind": "section",
+     "number": "3",
+     "heading": "Designated authority",
+     "pdf_page": 7,
+     "children": [
+      {
+       "id": "payment-settlement-systems-2007/s3/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The Reserve Bank shall be the designated authority for the regulation and supervision of payment systems under this Act.",
+       "pdf_page": 7
+      },
+      {
+       "id": "payment-settlement-systems-2007/s3/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The Reserve Bank shall exercise the powers, perform the functions and discharge the duties conferred on it under this Act through a Board to be known as the “Payments Regulatory Board”.",
+       "pdf_page": 7
+      },
+      {
+       "id": "payment-settlement-systems-2007/s3/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "The Board shall consist of the following members, namely:—",
+       "pdf_page": 7,
+       "children": [
+        {
+         "id": "payment-settlement-systems-2007/s3/3/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "the Governor of the Reserve Bank—Chairperson, ex officio;",
+         "pdf_page": 7
+        },
+        {
+         "id": "payment-settlement-systems-2007/s3/3/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "the Deputy Governor of the Reserve Bank in-charge of the Payment and Settlement Systems—Member, ex officio;",
+         "pdf_page": 7
+        },
+        {
+         "id": "payment-settlement-systems-2007/s3/3/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "one officer of the Reserve Bank to be nominated by the Central Board of the Reserve Bank—Member, ex officio; and",
+         "pdf_page": 7
+        },
+        {
+         "id": "payment-settlement-systems-2007/s3/3/d",
+         "kind": "clause",
+         "number": "d",
+         "text": "three persons to be nominated by the Central Government—Members.",
+         "pdf_page": 7
+        }
+       ]
+      },
+      {
+       "id": "payment-settlement-systems-2007/s3/4",
+       "kind": "subsection",
+       "number": "4",
+       "text": "The powers and functions of the Board referred to in sub-section (2), the time and venue of its meetings, the procedures to be followed in such meetings (including the quorum at such meetings) and other matters incidental thereto shall be such as may be prescribed.]",
+       "pdf_page": 7
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "payment-settlement-systems-2007/ch3",
+   "kind": "chapter",
+   "number": "III",
+   "heading": "AUTHORISATION OF PAYMENT SYSTEMS",
+   "pdf_page": 7,
+   "children": [
+    {
+     "id": "payment-settlement-systems-2007/s4",
+     "kind": "section",
+     "number": "4",
+     "heading": "Payment system not to operate without authorisation",
+     "pdf_page": 7,
+     "children": [
+      {
+       "id": "payment-settlement-systems-2007/s4/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "No person, other than the Reserve Bank, shall commence or operate a payment system except under and in accordance with an authorisation issued by the Reserve Bank under the provisions of this Act:",
+       "pdf_page": 7,
+       "children": [
+        {
+         "id": "payment-settlement-systems-2007/s4/1/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that nothing contained in this section shall apply to— (a) the continued operation of an existing payment system on commencement of this Act for a period not exceeding six months from such commencement, unless within such period, the operator of such payment system obtains an authorisation under this Act or the application for authorisation made under section 7 of this Act is refused by the Reserve Bank; (b) any person acting as the duly appointed agent of another person to whom the payment is due; (c) a company accepting payments either from its holding company or any of its subsidiary companies or from any other company which is also a subsidiary of the same holding company; (d) any other person whom the Reserve Bank may, after considering the interests of monetary policy or efficient operation of payment systems, the size of any payment system or for any other reason, by notification, exempt from the provisions of this section.",
+         "pdf_page": 7
+        }
+       ]
+      },
+      {
+       "id": "payment-settlement-systems-2007/s4/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The Reserve Bank may, under sub-section (1) of this section, authorise a company or corporation to operate or regulate the existing clearing houses or new clearing houses of banks in order to have a common retail clearing house system for the banks throughout the country:",
+       "pdf_page": 7,
+       "children": [
+        {
+         "id": "payment-settlement-systems-2007/s4/2/proviso-1",
+         "kind": "proviso",
+         "text": "Provided, however, that not less than fifty-one per cent. of the equity of such company or corporation shall be held by public sector banks.",
+         "pdf_page": 7
+        },
+        {
+         "id": "payment-settlement-systems-2007/s4/2/explanation-1",
+         "kind": "explanation",
+         "text": "For the purposes of this clause, “public sector banks” shall include a “corresponding new bank”, “State Bank of India” and “subsidiary bank” as defined in section 5 of the Banking Regulation Act, 1949 (10 of 1949).",
+         "pdf_page": 8
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "payment-settlement-systems-2007/s5",
+     "kind": "section",
+     "number": "5",
+     "heading": "Application for authorisation",
+     "pdf_page": 8,
+     "children": [
+      {
+       "id": "payment-settlement-systems-2007/s5/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "Any person desirous of commencing or carrying on a payment system may apply to the Reserve Bank for an authorisation under this Act.",
+       "pdf_page": 8
+      },
+      {
+       "id": "payment-settlement-systems-2007/s5/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "An application under sub-section (1) shall be made in such form and in such manner and shall be accompanied by such fees as may be prescribed.",
+       "pdf_page": 8
+      }
+     ]
+    },
+    {
+     "id": "payment-settlement-systems-2007/s6",
+     "kind": "section",
+     "number": "6",
+     "heading": "Inquiry by the Reserve Bank",
+     "text": "After the receipt of an application under section 5, and before an authorisation is issued under this Act, the Reserve Bank may make such inquiries as it may consider necessary for the purpose of satisfying itself about the genuineness of the particulars furnished by the applicant, his capacity to operate the payment system, the credentials of the participants or for any other reason and when such an inquiry is conducted by any person authorised by it in this behalf, it may require a report from such person in respect of the inquiry.",
+     "pdf_page": 8
+    },
+    {
+     "id": "payment-settlement-systems-2007/s7",
+     "kind": "section",
+     "number": "7",
+     "heading": "Issue or refusal of authorisation",
+     "pdf_page": 8,
+     "children": [
+      {
+       "id": "payment-settlement-systems-2007/s7/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The Reserve Bank may, if satisfied, after any inquiry under section 6 or otherwise, that the application is complete in all respects and that it conforms to the provisions of this Act and the regulations issue an authorisation for operating the payment system under this Act having regard to the following considerations, namely:—",
+       "pdf_page": 8,
+       "children": [
+        {
+         "id": "payment-settlement-systems-2007/s7/1/i",
+         "kind": "subclause",
+         "number": "i",
+         "text": "the need for the proposed payment system or the services proposed to be undertaken by it;",
+         "pdf_page": 8
+        },
+        {
+         "id": "payment-settlement-systems-2007/s7/1/ii",
+         "kind": "subclause",
+         "number": "ii",
+         "text": "the technical standards or the design of the proposed payment system;",
+         "pdf_page": 8
+        },
+        {
+         "id": "payment-settlement-systems-2007/s7/1/iii",
+         "kind": "subclause",
+         "number": "iii",
+         "text": "the terms and conditions of operation of the proposed payment system including any security procedure;",
+         "pdf_page": 8
+        },
+        {
+         "id": "payment-settlement-systems-2007/s7/1/iv",
+         "kind": "subclause",
+         "number": "iv",
+         "text": "the manner in which transfer of funds may be effected within the payment system;",
+         "pdf_page": 8
+        },
+        {
+         "id": "payment-settlement-systems-2007/s7/1/v",
+         "kind": "subclause",
+         "number": "v",
+         "text": "the procedure for netting of payment instructions effecting the payment obligations under the payment system;",
+         "pdf_page": 8
+        },
+        {
+         "id": "payment-settlement-systems-2007/s7/1/vi",
+         "kind": "subclause",
+         "number": "vi",
+         "text": "the financial status, experience of management and integrity of the applicant;",
+         "pdf_page": 8
+        },
+        {
+         "id": "payment-settlement-systems-2007/s7/1/vii",
+         "kind": "subclause",
+         "number": "vii",
+         "text": "interests of consumers, including the terms and conditions governing their relationship with payment system providers;",
+         "pdf_page": 8
+        },
+        {
+         "id": "payment-settlement-systems-2007/s7/1/viii",
+         "kind": "subclause",
+         "number": "viii",
+         "text": "monetary and credit policies; and",
+         "pdf_page": 8
+        },
+        {
+         "id": "payment-settlement-systems-2007/s7/1/ix",
+         "kind": "subclause",
+         "number": "ix",
+         "text": "such other factors as may be considered relevant by the Reserve Bank.",
+         "pdf_page": 8
+        }
+       ]
+      },
+      {
+       "id": "payment-settlement-systems-2007/s7/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "An authorisation issued under sub-section (1) shall be in such form as may be prescribed and shall—",
+       "pdf_page": 8,
+       "children": [
+        {
+         "id": "payment-settlement-systems-2007/s7/2/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "state the date on which it takes effect;",
+         "pdf_page": 8
+        },
+        {
+         "id": "payment-settlement-systems-2007/s7/2/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "state the conditions subject to which the authorisation shall be in force;",
+         "pdf_page": 8
+        },
+        {
+         "id": "payment-settlement-systems-2007/s7/2/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "indicate the payment of fees, if any, to be paid for the authorisation to be in force;",
+         "pdf_page": 8
+        },
+        {
+         "id": "payment-settlement-systems-2007/s7/2/d",
+         "kind": "clause",
+         "number": "d",
+         "text": "if it considers necessary, require the applicant to furnish such security for the proper conduct of the payment system under the provisions of this Act;",
+         "pdf_page": 8
+        },
+        {
+         "id": "payment-settlement-systems-2007/s7/2/e",
+         "kind": "clause",
+         "number": "e",
+         "text": "continue to be in force till the authorisation is revoked.",
+         "pdf_page": 8
+        }
+       ]
+      },
+      {
+       "id": "payment-settlement-systems-2007/s7/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "Where the Reserve Bank considers that the application for authorisation should be refused, it shall give the applicant a written notice to that effect stating the reasons for the refusal:",
+       "pdf_page": 8,
+       "children": [
+        {
+         "id": "payment-settlement-systems-2007/s7/3/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that no such application shall be refused unless the applicant is given a reasonable opportunity of being heard.",
+         "pdf_page": 8
+        }
+       ]
+      },
+      {
+       "id": "payment-settlement-systems-2007/s7/4",
+       "kind": "subsection",
+       "number": "4",
+       "text": "Every application for authorisation shall be processed by the Reserve Bank as soon as possible and an endeavour shall be made to dispose of such application within six months from the date of filing of such application.",
+       "pdf_page": 8
+      }
+     ]
+    },
+    {
+     "id": "payment-settlement-systems-2007/s8",
+     "kind": "section",
+     "number": "8",
+     "heading": "Revocation of authorisation",
+     "pdf_page": 9,
+     "children": [
+      {
+       "id": "payment-settlement-systems-2007/s8/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "If a system provider,—",
+       "pdf_page": 9,
+       "children": [
+        {
+         "id": "payment-settlement-systems-2007/s8/1/i",
+         "kind": "subclause",
+         "number": "i",
+         "text": "contravenes any provisions of this Act, or",
+         "pdf_page": 9
+        },
+        {
+         "id": "payment-settlement-systems-2007/s8/1/ii",
+         "kind": "subclause",
+         "number": "ii",
+         "text": "does not comply with the regulations, or",
+         "pdf_page": 9
+        },
+        {
+         "id": "payment-settlement-systems-2007/s8/1/iii",
+         "kind": "subclause",
+         "number": "iii",
+         "text": "fails to comply with the orders or directions issued by the designated authority, or",
+         "pdf_page": 9
+        },
+        {
+         "id": "payment-settlement-systems-2007/s8/1/iv",
+         "kind": "subclause",
+         "number": "iv",
+         "text": "operates the payment system contrary to the conditions subject to which the authorisation was issued, the Reserve Bank may, by order, revoke the authorisation given to such system provider under this Act:",
+         "pdf_page": 9
+        },
+        {
+         "id": "payment-settlement-systems-2007/s8/1/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that no order of revocation under sub-section (1) shall be made— (i) except after giving the system provider a reasonable opportunity of being heard; and (ii) without prejudice to the direction of the Reserve Bank to the system provider that the operation of the payment system shall not be carried out till the order of revocation is issued.",
+         "pdf_page": 9
+        }
+       ]
+      },
+      {
+       "id": "payment-settlement-systems-2007/s8/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Nothing contained in sub-section (1) shall apply to a case where the Reserve Bank considers it necessary to revoke the authorisation given to a payment system in the interest of the monetary policy of the country or for any other reasons to be specified by it in the order.",
+       "pdf_page": 9
+      },
+      {
+       "id": "payment-settlement-systems-2007/s8/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "The order of revocation issued under sub-section (1) shall include necessary provisions to protect and safeguard the interests of persons affected by such order of revocation.",
+       "pdf_page": 9
+      },
+      {
+       "id": "payment-settlement-systems-2007/s8/4",
+       "kind": "subsection",
+       "number": "4",
+       "text": "Where a system provider becomes insolvent or dissolved or wound up, such system provider shall inform that fact to the Reserve Bank and thereupon the Reserve Bank shall take such steps as deemed necessary to revoke the authorisation issued to such system provider to operate the payment system.",
+       "pdf_page": 9
+      }
+     ]
+    },
+    {
+     "id": "payment-settlement-systems-2007/s9",
+     "kind": "section",
+     "number": "9",
+     "heading": "Appeal to the Central Government",
+     "pdf_page": 9,
+     "children": [
+      {
+       "id": "payment-settlement-systems-2007/s9/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "Any applicant for an authorisation whose application for the operation of the payment system is refused under sub-section (3) of section 7 or a system provider who is aggrieved by an order of revocation under section 8 may, within thirty days from the date on which the order is communicated to him, appeal to the Central Government.",
+       "pdf_page": 9
+      },
+      {
+       "id": "payment-settlement-systems-2007/s9/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The Central Government shall endeavour to dispose of an appeal under sub-section (1) within a period of three months.",
+       "pdf_page": 9
+      },
+      {
+       "id": "payment-settlement-systems-2007/s9/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "The decision of the Central Government on the appeal under sub-section (1) shall be final.",
+       "pdf_page": 9
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "payment-settlement-systems-2007/ch4",
+   "kind": "chapter",
+   "number": "IV",
+   "heading": "REGULATION AND SUPERVISION BY THE RESERVE BANK",
+   "pdf_page": 9,
+   "children": [
+    {
+     "id": "payment-settlement-systems-2007/s10",
+     "kind": "section",
+     "number": "10",
+     "heading": "Power to determine standards",
+     "pdf_page": 9,
+     "children": [
+      {
+       "id": "payment-settlement-systems-2007/s10/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The Reserve Bank may, from time to time, prescribe—",
+       "pdf_page": 9,
+       "children": [
+        {
+         "id": "payment-settlement-systems-2007/s10/1/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "the format of payment instructions and the size and shape of such instructions;",
+         "pdf_page": 9
+        },
+        {
+         "id": "payment-settlement-systems-2007/s10/1/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "the timings to be maintained by payment systems;",
+         "pdf_page": 9
+        },
+        {
+         "id": "payment-settlement-systems-2007/s10/1/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "the manner of transfer of funds within the payment system, either through paper, electronic means or in any other manner, between banks or between banks and other system participants;",
+         "pdf_page": 9
+        },
+        {
+         "id": "payment-settlement-systems-2007/s10/1/d",
+         "kind": "clause",
+         "number": "d",
+         "text": "such other standards to be complied with the payment systems generally;",
+         "pdf_page": 9
+        },
+        {
+         "id": "payment-settlement-systems-2007/s10/1/e",
+         "kind": "clause",
+         "number": "e",
+         "text": "the criteria for membership of payment systems including continuation, termination and rejection of membership;",
+         "pdf_page": 9
+        },
+        {
+         "id": "payment-settlement-systems-2007/s10/1/f",
+         "kind": "clause",
+         "number": "f",
+         "text": "the conditions subject to which the system participants shall participate in such fund transfers and the rights and obligations of the system participants in such funds.",
+         "pdf_page": 9
+        }
+       ]
+      },
+      {
+       "id": "payment-settlement-systems-2007/s10/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Without prejudice to the provisions of sub-section (1), the Reserve Bank may, from time to time, issue such guidelines, as it may consider necessary for the proper and efficient management of the payment systems generally or with reference to any particular payment system.",
+       "pdf_page": 9
+      }
+     ]
+    },
+    {
+     "id": "payment-settlement-systems-2007/s10a",
+     "kind": "section",
+     "number": "10A",
+     "heading": "Bank, etc., not to impose charge for using electronic modes of payment",
+     "text": "Notwithstanding anything contained in this Act, no bank or system provider shall impose, whether directly or indirectly, any charge upon a person making or receiving a payment by using one or more electronic modes of payment as the Central Government may, by notification, specify.",
+     "pdf_page": 10,
+     "amendment_notes": [
+      "Ins. by Act 23 of 2019, s. 204 (w.e.f. 1-11-2019).",
+      "Subs. by Act 21 of 2026, s. 2, for “the electronic modes of payment prescribed under section 269SU of the Income-tax Act, 1961 (43 of 1961)” (w.e.f. 17-8-2026)."
+     ]
+    },
+    {
+     "id": "payment-settlement-systems-2007/s11",
+     "kind": "section",
+     "number": "11",
+     "heading": "Notice of change in the payment system",
+     "pdf_page": 10,
+     "children": [
+      {
+       "id": "payment-settlement-systems-2007/s11/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "No system provider shall cause any change in the system which would affect the structure or the operation of the payment system without—",
+       "pdf_page": 10,
+       "children": [
+        {
+         "id": "payment-settlement-systems-2007/s11/1/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "the prior approval of the Reserve Bank; and",
+         "pdf_page": 10
+        },
+        {
+         "id": "payment-settlement-systems-2007/s11/1/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "giving notice of not less than thirty days to the system participants after the approval of the Reserve Bank:",
+         "pdf_page": 10
+        },
+        {
+         "id": "payment-settlement-systems-2007/s11/1/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that in the interest of monetary policy of the country or in public interest, the Reserve Bank may permit the system provider to make any changes in a payment system without giving notice to the system participants under clause (b) or requiring the system provider to give notice for a period longer than thirty days.",
+         "pdf_page": 10
+        }
+       ]
+      },
+      {
+       "id": "payment-settlement-systems-2007/s11/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Where the Reserve Bank has any objection, to the proposed change for any reason, it shall communicate such objection to the systems provider within two weeks of receipt of the intimation of the proposed changes from the system provider.",
+       "pdf_page": 10
+      },
+      {
+       "id": "payment-settlement-systems-2007/s11/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "The system provider shall, within a period of two weeks of the receipt of the objections from the Reserve Bank forward his comments to the Reserve Bank and the proposed changes may be effected only after the receipt of approval from the Reserve Bank.",
+       "pdf_page": 10
+      }
+     ]
+    },
+    {
+     "id": "payment-settlement-systems-2007/s12",
+     "kind": "section",
+     "number": "12",
+     "heading": "Power to call for returns, documents or other information",
+     "text": "The Reserve Bank may call for from any system provider such returns or documents as it may require or other information in regard to the operation of his payment system at such intervals, in such form and in such manner, as the Reserve Bank may require from time to time or as may be prescribed and such order shall be complied with.",
+     "pdf_page": 10
+    },
+    {
+     "id": "payment-settlement-systems-2007/s13",
+     "kind": "section",
+     "number": "13",
+     "heading": "Access to information",
+     "text": "The Reserve Bank shall have right to access any information relating to the operation of any payment system and system provider and all the system participants shall provide access to such information to the Reserve Bank.",
+     "pdf_page": 10
+    },
+    {
+     "id": "payment-settlement-systems-2007/s14",
+     "kind": "section",
+     "number": "14",
+     "heading": "Power to enter and inspect",
+     "text": "Any officer of the Reserve Bank duly authorised by it in writing in this behalf, may for ensuring compliance with the provisions of this Act or any regulations, enter any premises where a payment system is being operated and may inspect any equipment, including any computer system or other documents situated at such premises and call upon any employee of such system provider or participant thereof or any other person working in such premises to furnish such information or documents as may be required by such officer.",
+     "pdf_page": 10
+    },
+    {
+     "id": "payment-settlement-systems-2007/s15",
+     "kind": "section",
+     "number": "15",
+     "heading": "Information, etc., to be confidential",
+     "pdf_page": 10,
+     "children": [
+      {
+       "id": "payment-settlement-systems-2007/s15/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "Subject to the provisions of sub-section (2), any document or information obtained by the Reserve Bank under sections 12 to 14 (both inclusive) shall be kept confidential.",
+       "pdf_page": 10
+      },
+      {
+       "id": "payment-settlement-systems-2007/s15/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Notwithstanding anything contained in sub-section (1), the Reserve Bank may disclose any document or information obtained by it under sections 12 to 14 (both inclusive) to any person to whom the disclosure of such document or information is considered necessary for protecting the integrity, effectiveness or security of the payment system, or in the interest of banking or monetary policy or the operation of the payment systems generally or in the public interest.",
+       "pdf_page": 10
+      }
+     ]
+    },
+    {
+     "id": "payment-settlement-systems-2007/s16",
+     "kind": "section",
+     "number": "16",
+     "heading": "Power to carry out audit and inspection",
+     "text": "The Reserve Bank may, for the purpose of carrying out its functions under this Act, conduct or get conducted audits and inspections of a payment system or participants thereof and it shall be the duty of the system provider and the system participants to assist the Reserve Bank to carry out such audit or inspection, as the case may be.",
+     "pdf_page": 10
+    },
+    {
+     "id": "payment-settlement-systems-2007/s17",
+     "kind": "section",
+     "number": "17",
+     "heading": "Power to issue directions",
+     "text": "Where the Reserve Bank is of the opinion that,—",
+     "pdf_page": 11,
+     "children": [
+      {
+       "id": "payment-settlement-systems-2007/s17/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "a payment system or a system participant is engaging in, or is about to engage in, any act, omission or course of conduct that results, or is likely to result, in systemic risk being inadequately controlled; or",
+       "pdf_page": 11
+      },
+      {
+       "id": "payment-settlement-systems-2007/s17/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "any action under clause (a) is likely to affect the payment system, the monetary policy or the credit policy of the country, the Reserve Bank may issue directions in writing to such payment system or system participant requiring it, within such time as the Reserve Bank may specify—",
+       "pdf_page": 11,
+       "children": [
+        {
+         "id": "payment-settlement-systems-2007/s17/b/i",
+         "kind": "subclause",
+         "number": "i",
+         "text": "to cease and desist from engaging in the act, omission or course of conduct or to ensure the system participants to cease and desist from the act, omission or course of conduct; or",
+         "pdf_page": 11
+        },
+        {
+         "id": "payment-settlement-systems-2007/s17/b/ii",
+         "kind": "subclause",
+         "number": "ii",
+         "text": "to perform such acts as may be necessary, in the opinion of the Reserve Bank, to remedy the situation.",
+         "pdf_page": 11
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "payment-settlement-systems-2007/s18",
+     "kind": "section",
+     "number": "18",
+     "heading": "Power of Reserve Bank to give directions generally",
+     "text": "Without prejudice to the provisions of the foregoing, the Reserve Bank may, if it is satisfied that for the purpose of enabling it to regulate the payment systems or in the interest of management or operation of any of the payment systems or in public interest, it is necessary so to do, lay down policies relating to the regulation of payment systems including electronic, non-electronic, domestic and international payment systems affecting domestic transactions and give such directions in writing as it may consider necessary to system providers or the system participants or any other person either generally or to any such agency and in particular, pertaining to the conduct of business relating to payment systems.",
+     "pdf_page": 11
+    },
+    {
+     "id": "payment-settlement-systems-2007/s19",
+     "kind": "section",
+     "number": "19",
+     "heading": "Directions of Reserve Bank to be complied with",
+     "text": "Every person to whom a direction has been issued by the Reserve Bank under this Act shall comply with such direction without any delay and a report of compliance shall be furnished to the Reserve Bank within the time allowed by it.",
+     "pdf_page": 11
+    }
+   ]
+  },
+  {
+   "id": "payment-settlement-systems-2007/ch5",
+   "kind": "chapter",
+   "number": "V",
+   "heading": "RIGHTS AND DUTIES OF A SYSTEM PROVIDER",
+   "pdf_page": 11,
+   "children": [
+    {
+     "id": "payment-settlement-systems-2007/s20",
+     "kind": "section",
+     "number": "20",
+     "heading": "System provider to act in accordance with the Act, regulations, etc",
+     "text": "Every system provider shall operate the payment system in accordance with the provisions of this Act, the regulations, the contract governing the relationship among the system participants, the rules and regulations which deal with the operation of the payment system and the conditions subject to which the authorisation is issued, and the directions given by the Reserve Bank from time to time.",
+     "pdf_page": 11
+    },
+    {
+     "id": "payment-settlement-systems-2007/s21",
+     "kind": "section",
+     "number": "21",
+     "heading": "Duties of a system provider",
+     "pdf_page": 11,
+     "children": [
+      {
+       "id": "payment-settlement-systems-2007/s21/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "Every system provider shall disclose to the existing or potential system participants, the terms and conditions including the charges and the limitations of liability under the payment system, supply them with copies of the rules and regulations governing the operation of the payment system, netting arrangements and other relevant documents.",
+       "pdf_page": 11
+      },
+      {
+       "id": "payment-settlement-systems-2007/s21/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "It shall be the duty of every system provider to maintain the standards determined under this Act.",
+       "pdf_page": 11
+      }
+     ]
+    },
+    {
+     "id": "payment-settlement-systems-2007/s22",
+     "kind": "section",
+     "number": "22",
+     "heading": "Duty to keep documents in the payment system confidential",
+     "pdf_page": 11,
+     "children": [
+      {
+       "id": "payment-settlement-systems-2007/s22/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "A system provider shall not disclose to any other person the existence or contents of any document or part thereof or other information given to him by a system participant, except where such disclosure is required under the provisions of this Act or the disclosure is made with the express or implied consent of the system participant concerned or where such disclosure is in obedience to the orders passed by a court of competent jurisdiction or a statutory authority in exercise of the powers conferred by a statute.",
+       "pdf_page": 11
+      },
+      {
+       "id": "payment-settlement-systems-2007/s22/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The provisions of the Bankers’ Book Evidence Act, 1891 (18 of 1891) shall apply in relation to the information or documents or other books in whatever form maintained by the system provider.",
+       "pdf_page": 11
+      }
+     ]
+    },
+    {
+     "id": "payment-settlement-systems-2007/s23",
+     "kind": "section",
+     "number": "23",
+     "heading": "Settlement and netting",
+     "pdf_page": 11,
+     "children": [
+      {
+       "id": "payment-settlement-systems-2007/s23/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The payment obligations and settlement instructions among the system participants shall be determined in accordance with the gross or netting procedure, as the case may be, approved by the Reserve Bank while issuing authorisation to a payment system under section 7, or, such gross or netting procedure as may be approved by it under any other provisions of this Act.",
+       "pdf_page": 11,
+       "amendment_notes": [
+        "Ins. by Act 18 of 2015, s.3 (w.e.f. 1-6-2015)."
+       ]
+      },
+      {
+       "id": "payment-settlement-systems-2007/s23/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Where the rules providing for the operation of a payment system indicates a procedure for the distribution of losses between the system participants and the payment system, such procedure shall have effect notwithstanding anything to the contrary contained in any other law for the time being in force.",
+       "pdf_page": 12
+      },
+      {
+       "id": "payment-settlement-systems-2007/s23/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "A settlement effected under such procedure shall be final and irrevocable.",
+       "pdf_page": 12
+      },
+      {
+       "id": "payment-settlement-systems-2007/s23/4",
+       "kind": "subsection",
+       "number": "4",
+       "text": "Where, by an order of a court, Tribunal or authority––",
+       "pdf_page": 12,
+       "amendment_notes": [
+        "Subs. by Act 18 of 2015, s.3 for sub-section (4) (w.e.f. 1-6-2015)."
+       ],
+       "children": [
+        {
+         "id": "payment-settlement-systems-2007/s23/4/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "a system participant is declared as insolvent or is dissolved or wound up; or",
+         "pdf_page": 12
+        },
+        {
+         "id": "payment-settlement-systems-2007/s23/4/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "a liquidator or receiver or assignee (by whatever name called), whether provisional or otherwise, is appointed in a proceeding relating to insolvency or dissolution or winding up of a system participant, then, notwithstanding anything contained in the Banking Regulation Act, 1949 (10 of 1949) or the Companies Act, 1956 (1 of 1956) or the Companies Act, 2013 (18 of 2013) or the Insolvency and Bankruptcy Code, 2016 (31 of 2016) or any other law for the time being in force, such order shall not affect any settlement that has become final and irrevocable prior to such order or immediately thereafter, and the right of the system provider to appropriate any collaterals contributed by the system participants towards its settlement or other obligations in accordance with the rules, regulations or bye-laws relating to such system provider.",
+         "pdf_page": 12,
+         "amendment_notes": [
+          "Ins. by Act 31 of 2016, s. 253 and Ninth Sch. (w.e.f. 15-11-2016)."
+         ]
+        }
+       ]
+      },
+      {
+       "id": "payment-settlement-systems-2007/s23/5",
+       "kind": "subsection",
+       "number": "5",
+       "text": "Where an order referred to in sub-section (4) is made with respect to a central counter party, then, notwithstanding such order or anything contained in the Banking Regulation Act, 1949 (10 of 1949) or the Companies Act, 1956 (1 of 1956) or the Companies Act, 2013 (18 of 2013) or the Insolvency and Bankruptcy Code, 2016 or any other law for the time being in force, the payment obligations and settlement instructions between the central counter party and the system participants including those arising from transactions admitted for settlement at a future date, shall be determined forthwith by such central counter party in accordance with the gross or netting procedure, as the case may be, approved by the Reserve Bank, while issuing authorisation or under any other provisions of this Act, and such determination shall be final and irrevocable.",
+       "pdf_page": 12,
+       "amendment_notes": [
+        "Subs. by Act 18 of 2015, s.3 for sub-section (4) (w.e.f. 1-6-2015).",
+        "Ins. by Act 31 of 2016, s. 253 and Ninth Sch. (w.e.f. 15-11-2016)."
+       ]
+      },
+      {
+       "id": "payment-settlement-systems-2007/s23/6",
+       "kind": "subsection",
+       "number": "6",
+       "text": "Notwithstanding anything contained in the Banking Regulation Act, 1949 (10 of 1949) or the Companies Act, 1956 (1 of 1956) or the Companies Act, 2013 (18 of 2013) or the Insolvency and Bankruptcy Code, 2016 (31 of 2016) or any other law for the time being in force, the liquidator or receiver or assignee (by whatever name called) of the central counter party, whether appointed as provisional or otherwise, shall—",
+       "pdf_page": 12,
+       "amendment_notes": [
+        "Ins. by Act 31 of 2016, s. 253 and Ninth Sch. (w.e.f. 15-11-2016)."
+       ],
+       "children": [
+        {
+         "id": "payment-settlement-systems-2007/s23/6/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "not re-open any determination that has become final and irrevocable;",
+         "pdf_page": 12
+        },
+        {
+         "id": "payment-settlement-systems-2007/s23/6/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "after appropriating in accordance with the rules, regulations or bye-laws of the central counter party, the collaterals provided by the system participants towards their settlement or other obligations, return the collaterals held in excess to the system participants concerned. Explanation 1.—For the removal of doubts, it is hereby declared that the settlement, whether gross or net, referred to in this section is final and irrevocable as soon as the money, securities, foreign exchange or derivatives or other transactions payable as a result of such settlement is determined, whether or not such money, securities or foreign exchange or derivatives or other transactions is actually paid.",
+         "pdf_page": 12,
+         "amendment_notes": [
+          "Existing Explanation numbered as Explanation 1 by Act 18 of 2015, s. 3 (w.e.f. 1-6-2015)."
+         ]
+        }
+       ]
+      },
+      {
+       "id": "payment-settlement-systems-2007/s23/explanation-2",
+       "kind": "explanation",
+       "number": "2",
+       "text": "For the purposes of this section, the expression “central counter party” means a system provider who by way of novation interposes between system participants in the transactions admitted for settlement, thereby becoming the buyer to every seller and the seller to every buyer, for the purpose of effecting settlement of their transactions.",
+       "pdf_page": 12,
+       "amendment_notes": [
+        "The Explanation 2 ins. by s. 3, ibid. (w.e.f. 1-6-2015)."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "payment-settlement-systems-2007/s23a",
+     "kind": "section",
+     "number": "23A",
+     "heading": "Protection of funds collected from customers",
+     "pdf_page": 12,
+     "amendment_notes": [
+      "Ins. by Act 18 of 2015, s. 4 (w.e.f. 1-6-2015)."
+     ],
+     "children": [
+      {
+       "id": "payment-settlement-systems-2007/s23a/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The Reserve Bank may, in public interest or in the interest of the customers of designated payment systems or to prevent the affairs of such designated payment system from being conducted in a manner prejudicial to the interests of its customers, require system provider of such payment system to—",
+       "pdf_page": 12,
+       "children": [
+        {
+         "id": "payment-settlement-systems-2007/s23a/1/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "deposit and keep deposited in a separate account or accounts held in a scheduled commercial bank; or",
+         "pdf_page": 13
+        },
+        {
+         "id": "payment-settlement-systems-2007/s23a/1/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "maintain liquid assets in such manner and form as it may specify from time to time, of an amount equal to such percentage of the amounts collected by the system provider of designated payment system from its customers and remaining outstanding, as maybe specified by the Reserve Bank from time to time:",
+         "pdf_page": 13
+        },
+        {
+         "id": "payment-settlement-systems-2007/s23a/1/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that the Reserve Bank may specify different percentages and the manner and forms for different categories of designated payment systems.",
+         "pdf_page": 13
+        }
+       ]
+      },
+      {
+       "id": "payment-settlement-systems-2007/s23a/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The balance held in the account or accounts, referred to in sub-section (1), shall not be utilised for any purpose other than for discharging the liabilities arising on account of the usage of the payment service by the customers or for repaying to the customers or for such other purpose as may be specified by the Reserve Bank from time to time.",
+       "pdf_page": 13
+      },
+      {
+       "id": "payment-settlement-systems-2007/s23a/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "Notwithstanding anything contained in the Banking Regulation Act, 1949 (10 of 1949), or the Companies Act, 1956 (1 of 1956) or the Companies Act, 2013 (18 of 2013) or the Insolvency and Bankruptcy Code, 2016 (31 of 2016) or any other law for the time being in force, the persons entitled to receive payment under sub-section (2) shall have a first and paramount charge on the balance held in that account and the liquidator or receiver or assignee (by whatever name called) of the system provider of the designated payment system or the scheduled commercial bank concerned, whether appointed as provisional or otherwise, shall not utilise the said balances for any other purposes until all such persons are paid in full or adequate provision is made therefor.",
+       "pdf_page": 13,
+       "amendment_notes": [
+        "Ins. by Act 31 of 2016, s. 253 and Ninth Sch. (w.e.f. 15-11-2016)."
+       ]
+      },
+      {
+       "id": "payment-settlement-systems-2007/s23a/explanation-1",
+       "kind": "explanation",
+       "text": "For the purposes of this section, the expressions— (a) “designated payment system” shall mean a payment system or a class of payment system, as may be specified by the Reserve Bank from time to time, engaged in collection of funds from their customers for rendering payment service; (b) “scheduled commercial bank” shall mean a “banking company”, “corresponding new bank”, “State Bank of India” and “subsidiary bank” as defined in section 5 of the Banking Regulation Act, 1949 (10 of 1949) and included in the Second Schedule to the Reserve Bank of India Act,1934 (2 of 1934).",
+       "pdf_page": 13
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "payment-settlement-systems-2007/ch6",
+   "kind": "chapter",
+   "number": "VI",
+   "heading": "SETTLEMENT OF DISPUTES",
+   "pdf_page": 13,
+   "children": [
+    {
+     "id": "payment-settlement-systems-2007/s24",
+     "kind": "section",
+     "number": "24",
+     "heading": "Settlement of disputes",
+     "pdf_page": 13,
+     "children": [
+      {
+       "id": "payment-settlement-systems-2007/s24/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The system provider shall make provision in its rules or regulations for creation of panel consisting of not less than three system participants other than the system participants who are parties to the dispute to decide the disputes between system participants in respect of any matter connected with the operation of the payment system.",
+       "pdf_page": 13
+      },
+      {
+       "id": "payment-settlement-systems-2007/s24/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Where any dispute in respect of any matter connected with the operation of the payment system arises between two or more system participants, the system provider shall refer the dispute to the panel referred to in sub-section (1).",
+       "pdf_page": 13
+      },
+      {
+       "id": "payment-settlement-systems-2007/s24/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "Where any dispute arises between any system participant and the system provider or between system providers or where any of the system participants is not satisfied with the decision of the panel referred to in sub-section (1), the dispute shall be referred to the Reserve Bank.",
+       "pdf_page": 13
+      },
+      {
+       "id": "payment-settlement-systems-2007/s24/4",
+       "kind": "subsection",
+       "number": "4",
+       "text": "The dispute referred to the Reserve Bank for adjudication under sub-section (3) shall be disposed of by an officer of the Reserve Bank generally or specially authorised in this behalf and the decision of the Reserve Bank shall be final and binding.",
+       "pdf_page": 13
+      },
+      {
+       "id": "payment-settlement-systems-2007/s24/5",
+       "kind": "subsection",
+       "number": "5",
+       "text": "Where a dispute arises between the Reserve Bank, while acting in its capacity as system provider or as system participant, and another system provider or system participant, the matter shall be referred to the Central Government which may authorise an officer not below the rank of Joint Secretary for settlement of the dispute and the decision of such officer shall be final.",
+       "pdf_page": 14
+      }
+     ]
+    },
+    {
+     "id": "payment-settlement-systems-2007/s25",
+     "kind": "section",
+     "number": "25",
+     "heading": "Dishonour of electronic funds transfer for insufficiency, etc., of funds in the account",
+     "pdf_page": 14,
+     "children": [
+      {
+       "id": "payment-settlement-systems-2007/s25/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "Where an electronic funds transfer initiated by a person from an account maintained by him cannot be executed on the ground that the amount of money standing to the credit of that account is insufficient to honour the transfer instruction or that it exceeds the amount arranged to be paid from that account by an agreement made with a bank, such person shall be deemed to have committed an offence and shall, without prejudice to any other provisions of this Act, be punished with imprisonment for a term which may extend to two years, or with fine which may extend to twice the amount of the electronic funds transfer, or with both:",
+       "pdf_page": 14,
+       "children": [
+        {
+         "id": "payment-settlement-systems-2007/s25/1/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that nothing contained in this section shall apply unless— (a) the electronic funds transfer was initiated for payment of any amount of money to another person for the discharge, in whole or in part, of any debt or other liability; (b) the electronic funds transfer was initiated in accordance with the relevant procedural guidelines issued by the system provider; (c) the beneficiary makes a demand for the payment of the said amount of money by giving a notice in writing to the person initiating the electronic funds transfer within thirty days of the receipt of information by him from the bank concerned regarding the dishonour of the electronic funds transfer; and (d) the person initiating the electronic funds transfer fails to make the payment of the said money to the beneficiary within fifteen days of the receipt of the said notice.",
+         "pdf_page": 14
+        }
+       ]
+      },
+      {
+       "id": "payment-settlement-systems-2007/s25/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "It shall be presumed, unless the contrary is proved, that the electronic funds transfer was initiated for the discharge, in whole or in part, of any debt or other liability.",
+       "pdf_page": 14
+      },
+      {
+       "id": "payment-settlement-systems-2007/s25/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "It shall not be a defence in a prosecution for an offence under sub-section (1) that the person, who initiated the electronic funds transfer through an instruction, authorisation, order or agreement, did not have reason to believe at the time of such instruction, authorisation, order or agreement that the credit of his account is insufficient to effect the electronic funds transfer.",
+       "pdf_page": 14
+      },
+      {
+       "id": "payment-settlement-systems-2007/s25/4",
+       "kind": "subsection",
+       "number": "4",
+       "text": "The Court shall, in respect of every proceeding under this section, on production of a communication from the bank denoting the dishonour of electronic funds transfer, presume the fact of dishonour of such electronic funds transfer, unless and until such fact is disproved.",
+       "pdf_page": 14
+      },
+      {
+       "id": "payment-settlement-systems-2007/s25/5",
+       "kind": "subsection",
+       "number": "5",
+       "text": "The provisions of Chapter XVII of the Negotiable Instruments Act, 1881 (26 of 1881) shall apply to the dishonour of electronic funds transfer to the extent the circumstances admit.",
+       "pdf_page": 14
+      },
+      {
+       "id": "payment-settlement-systems-2007/s25/explanation-1",
+       "kind": "explanation",
+       "text": "For the purposes of this section, “debt or other liability” means a legally enforceable debt or other liability, as the case may be.",
+       "pdf_page": 14
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "payment-settlement-systems-2007/ch7",
+   "kind": "chapter",
+   "number": "VII",
+   "heading": "OFFENCES AND PENALTIES",
+   "pdf_page": 14,
+   "children": [
+    {
+     "id": "payment-settlement-systems-2007/s26",
+     "kind": "section",
+     "number": "26",
+     "heading": "Penalties",
+     "pdf_page": 14,
+     "children": [
+      {
+       "id": "payment-settlement-systems-2007/s26/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "Where a person contravenes the provisions of section 4 or fails to comply with the terms and conditions subject to which the authorisation has been issued under section 7, he shall be punishable with imprisonment for a term which shall not be less than one month but which may extend to ten years or with fine which may extend to one crore rupees or with both and with a further fine which may extend to one lakh rupees for every day, after the first during which the contravention or failure to comply continues.",
+       "pdf_page": 14
+      },
+      {
+       "id": "payment-settlement-systems-2007/s26/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Whoever in any application for authorisation or in any return or other document or on any information required to be furnished by or under, or for the purpose of, any provision of this Act, wilfully makes a statement which is false in any material particular, knowing it to be false or wilfully omits to make a material statement, shall be punishable with imprisonment for a term which may extend to three years and shall also be liable to fine which shall not be less than ten lakh rupees and which may extend to fifty lakh rupees.",
+       "pdf_page": 14
+      },
+      {
+       "id": "payment-settlement-systems-2007/s26/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "If any person fails to produce any statement, information, returns or other documents, or to furnish any statement, information, returns or other documents, which under section 12 or under section 13, it is his duty to furnish or to answer any question relating to the operation of a payment system which is required by an officer making inspection under section 14, he shall be liable to penalty as may be imposed in accordance with the provisions of section 30.",
+       "pdf_page": 15,
+       "amendment_notes": [
+        "Subs. by Act 18 of 2023, s. 2 and Sch., for certain words (w.e.f. 22-1-2024)."
+       ]
+      },
+      {
+       "id": "payment-settlement-systems-2007/s26/4",
+       "kind": "subsection",
+       "number": "4",
+       "text": "If any person discloses any information, the disclosure of which is prohibited under section 22, he shall be punishable with imprisonment for a term which may extend to six months, or with fine which may extend to five lakh rupees or an amount equal to twice the amount of the damages incurred by the act of such disclosure, whichever is higher or with both.",
+       "pdf_page": 15
+      },
+      {
+       "id": "payment-settlement-systems-2007/s26/5",
+       "kind": "subsection",
+       "number": "5",
+       "text": "Where a direction issued under this Act is not complied with within the period stipulated by the Reserve Bank or where no such period is stipulated, within a reasonable time or where the penalty imposed by the Reserve Bank under section 30 is not paid within a period of thirty days from the date of the order, the system provider or the system participant which has failed to comply with the direction or to pay the penalty shall be punishable with imprisonment for a term which shall not be less than one month but which may extend to ten years, or with fine which may extend to one crore rupees or with both and where the failure to comply with the direction continues, with further fine which may extend to one lakh rupees for every day, after the first during which the contravention continues.",
+       "pdf_page": 15
+      },
+      {
+       "id": "payment-settlement-systems-2007/s26/6",
+       "kind": "subsection",
+       "number": "6",
+       "text": "If any provision of this Act is contravened, or if any default is made in complying with any other requirement of this Act, or of any regulation, order or direction made or given or condition imposed thereunder and in respect of which no penalty has been specified, then, the person guilty of such contravention or default, as the case may be, shall be liable to penalty as may be imposed in accordance with the provisions of section 30.",
+       "pdf_page": 15,
+       "amendment_notes": [
+        "Subs. by Act 18 of 2023, s. 2 and Sch., for certain words (w.e.f. 22-1-2024)."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "payment-settlement-systems-2007/s27",
+     "kind": "section",
+     "number": "27",
+     "heading": "Offences by companies",
+     "pdf_page": 15,
+     "children": [
+      {
+       "id": "payment-settlement-systems-2007/s27/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "Where a person committing a contravention of any of the provisions of this Act or any regulation, direction or order made thereunder is a company, every person who, at the time of the contravention, was in-charge of, and was responsible to, the company for the conduct of business of the company, as well as the company, shall be guilty of the contravention and shall be liable to be proceeded against and punished accordingly:",
+       "pdf_page": 15,
+       "children": [
+        {
+         "id": "payment-settlement-systems-2007/s27/1/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that nothing contained in this sub-section shall render any such person liable to punishment if he proves that the contravention took place without his knowledge or that he exercised all due diligence to prevent such contravention.",
+         "pdf_page": 15
+        }
+       ]
+      },
+      {
+       "id": "payment-settlement-systems-2007/s27/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Notwithstanding anything contained in sub-section (1), where a contravention of any of the provisions of this Act or of any regulation, direction or order made thereunder has been committed by a company and it is proved that the contravention has taken place with the consent or connivance of, or is attributable to any neglect on the part of any director, manager, secretary or other officer of the company, such director, manager, secretary or other officer shall also be deemed to be guilty of the contravention and shall be liable to be proceeded against and punished accordingly.",
+       "pdf_page": 15
+      },
+      {
+       "id": "payment-settlement-systems-2007/s27/explanation-1",
+       "kind": "explanation",
+       "text": "For the purposes of this section,— (a) “company” means any body corporate and includes a firm or other association of individuals; and (b) “director”, in relation to a firm, means a partner in the firm.",
+       "pdf_page": 15
+      }
+     ]
+    },
+    {
+     "id": "payment-settlement-systems-2007/s28",
+     "kind": "section",
+     "number": "28",
+     "heading": "Cognizance of offences",
+     "pdf_page": 15,
+     "children": [
+      {
+       "id": "payment-settlement-systems-2007/s28/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "No court shall take cognizance of an offence punishable under this Act except upon a complaint in writing made by an officer of the Reserve Bank generally or specially authorised by it in writing in this behalf, and no court, lower than that of a Metropolitan Magistrate or a Judicial Magistrate of the first class shall try any such offence:",
+       "pdf_page": 15,
+       "children": [
+        {
+         "id": "payment-settlement-systems-2007/s28/1/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that the Court may take cognizance of an offence punishable under section 25 upon a complaint in writing made by the person aggrieved by the dishonour of the electronic funds transfer.",
+         "pdf_page": 15
+        }
+       ]
+      },
+      {
+       "id": "payment-settlement-systems-2007/s28/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Notwithstanding anything contained in the Code of Criminal Procedure, 1973 (2 of 1974), a Magistrate may dispense with the personal attendance of the officer of the Reserve Bank filing the complaint, but the Magistrate may, in his discretion, at any stage of the proceedings, direct the personal attendance of the complainant.",
+       "pdf_page": 16
+      }
+     ]
+    },
+    {
+     "id": "payment-settlement-systems-2007/s29",
+     "kind": "section",
+     "number": "29",
+     "heading": "Application of fine",
+     "text": "A court imposing any fine under this Act may direct that the whole or any part thereof shall be applied in, or towards payment of, the costs of the proceedings.",
+     "pdf_page": 16
+    },
+    {
+     "id": "payment-settlement-systems-2007/s30",
+     "kind": "section",
+     "number": "30",
+     "heading": "Power of Reserve Bank to impose penalties",
+     "pdf_page": 16,
+     "amendment_notes": [
+      "Subs. by Act 18 of 2023, s. 2 and Sch., for “fines” (w.e.f. 22-1-2024)."
+     ],
+     "children": [
+      {
+       "id": "payment-settlement-systems-2007/s30/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "Notwithstanding anything contained in section 26, if a contravention or default of the nature referred to in sub-section (2) or sub-section (3) or sub-section (6) of section 26, as the case may be, the Reserve Bank may impose on the person contravening or committing default a penalty not exceeding ten lakh rupees or twice the amount involved in such contravention or default where such amount is quantifiable, whichever is more, and where such contravention or default is a continuing one, a further penalty which may extend to twenty-five thousand rupees for every day after the first during which the contravention or default continues.",
+       "pdf_page": 16,
+       "amendment_notes": [
+        "Ins. by s. 2 and Sch., ibid. (w.e.f. 22-1-2024).",
+        "Subs. by s. 2 and Sch., ibid., for “five lakh” (w.e.f. 22-1-2024)."
+       ]
+      },
+      {
+       "id": "payment-settlement-systems-2007/s30/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "For the purpose of imposing penalty under sub-section (1), the Reserve Bank shall serve a notice on the defaulter requiring him to show cause why the amount specified in the notice should not be imposed as a penalty and a reasonable opportunity of being heard shall also be given to such defaulter.",
+       "pdf_page": 16
+      },
+      {
+       "id": "payment-settlement-systems-2007/s30/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "Any penalty imposed by the Reserve Bank under this section shall be payable within a period of thirty days from the date on which notice issued by the Reserve Bank demanding payment of the sum is served on the defaulter and, in the event of failure of the person to pay the sum within such period, may be recovered on a direction made by the principal civil court having jurisdiction in the area where the registered office of the defaulter company or the official business of the person is situated:",
+       "pdf_page": 16,
+       "children": [
+        {
+         "id": "payment-settlement-systems-2007/s30/3/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that no such direction shall be made, except on an application made by an officer of the Reserve Bank authorised by it in this behalf.",
+         "pdf_page": 16
+        }
+       ]
+      },
+      {
+       "id": "payment-settlement-systems-2007/s30/4",
+       "kind": "subsection",
+       "number": "4",
+       "text": "The Reserve Bank may recover the amount of penalty by debiting the current account, if any, of the defaulter or by liquidating the securities held to the credit of the defaulter or in accordance with the provisions of this Act.",
+       "pdf_page": 16
+      },
+      {
+       "id": "payment-settlement-systems-2007/s30/5",
+       "kind": "subsection",
+       "number": "5",
+       "text": "The court which makes a direction under sub-section (3) shall issue a certificate specifying the sum payable by the defaulter and every such certificate shall be enforceable in the same manner as it were a decree made by the court in a civil suit.",
+       "pdf_page": 16
+      },
+      {
+       "id": "payment-settlement-systems-2007/s30/6",
+       "kind": "subsection",
+       "number": "6",
+       "text": "Where any complaint has been filed against any person in any court in respect of the contravention or default of the nature referred to in sub-section (2), or, as the case may be, sub-section (4) of section 26, then, no proceeding for the imposition of any penalty on the person shall be taken under this section.",
+       "pdf_page": 16
+      }
+     ]
+    },
+    {
+     "id": "payment-settlement-systems-2007/s31",
+     "kind": "section",
+     "number": "31",
+     "heading": "Power to compound offences",
+     "pdf_page": 16,
+     "children": [
+      {
+       "id": "payment-settlement-systems-2007/s31/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "Notwithstanding anything contained in the Code of Criminal Procedure, 1973 (2 of 1974), any offence punishable under this Act for any contravention, not being an offence punishable with imprisonment only, or with imprisonment and also with fine, may, on receipt of an application from the person committing such contravention either before or after the institution of any proceeding, be compounded by an officer of the Reserve Bank duly authorised by it in this behalf.",
+       "pdf_page": 16
+      },
+      {
+       "id": "payment-settlement-systems-2007/s31/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Where a contravention has been compounded under sub-section (1), no proceeding or further proceeding, as the case may be, shall be initiated or continued, as the case may be, against the person committing such contravention under that section, in respect of the contravention so compounded.",
+       "pdf_page": 16
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "payment-settlement-systems-2007/ch8",
+   "kind": "chapter",
+   "number": "VIII",
+   "heading": "MISCELLANEOUS",
+   "pdf_page": 16,
+   "children": [
+    {
+     "id": "payment-settlement-systems-2007/s32",
+     "kind": "section",
+     "number": "32",
+     "heading": "Act to have overriding effect",
+     "text": "The provisions of this Act shall have effect notwithstanding anything inconsistent therewith contained in any other law for the time being in force.",
+     "pdf_page": 16
+    },
+    {
+     "id": "payment-settlement-systems-2007/s33",
+     "kind": "section",
+     "number": "33",
+     "heading": "Mode of recovery of penalty",
+     "pdf_page": 17,
+     "children": [
+      {
+       "id": "payment-settlement-systems-2007/s33/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The penalty imposed on the defaulter by the Reserve Bank under section 30 may be recovered by issuing a notice to any person from whom any amount is due to the defaulter, by requiring such person to deduct from the amount payable by him to the defaulter, the amount payable to the Reserve Bank by way of penalty and pay to the Reserve Bank.",
+       "pdf_page": 17
+      },
+      {
+       "id": "payment-settlement-systems-2007/s33/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Save as otherwise provided in this section, every person to whom a notice is issued under this sub-section shall be bound to comply with such notice, and, in particular, where such notice is issued to a post office, bank or an insurer, it shall not be necessary for any passbook, deposit receipt, policy or any other document to be produced for the purpose of any entry, endorsement or the like being made before payment is made notwithstanding that any rule, practice or requirement to the contrary.",
+       "pdf_page": 17
+      },
+      {
+       "id": "payment-settlement-systems-2007/s33/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "Any claim respecting any property in relation to which a notice under this sub-section has been issued arising after the date of the notice shall be void as against any demand contained in the notice.",
+       "pdf_page": 17
+      },
+      {
+       "id": "payment-settlement-systems-2007/s33/4",
+       "kind": "subsection",
+       "number": "4",
+       "text": "Where a person to whom the notice under this sub-section is sent objects to it by a statement on oath that the sum demanded or any part thereof is not due to the defaulter or that he does not hold any money for or on account of the defaulter, then, nothing contained in this sub-section shall be deemed to require such person to pay any such sum or part thereof, as the case may be, but if it is discovered that such statement was false in any material particular, such person shall be personally liable to the Reserve Bank to the extent of his own liability to the defaulter on the date of the notice, or to the extent of the penalty imposed on the defaulter by the Reserve Bank, whichever is less.",
+       "pdf_page": 17
+      },
+      {
+       "id": "payment-settlement-systems-2007/s33/5",
+       "kind": "subsection",
+       "number": "5",
+       "text": "The Reserve Bank may at any time or from time to time, amend or revoke any notice issued under this section or extend the time for making the payment in pursuance of such notice.",
+       "pdf_page": 17
+      },
+      {
+       "id": "payment-settlement-systems-2007/s33/6",
+       "kind": "subsection",
+       "number": "6",
+       "text": "The Reserve Bank shall grant a receipt for any amount paid to it in compliance with a notice issued under this section and the person so paying shall be fully discharged from his liability to the defaulter to the extent of the amount so paid.",
+       "pdf_page": 17
+      },
+      {
+       "id": "payment-settlement-systems-2007/s33/7",
+       "kind": "subsection",
+       "number": "7",
+       "text": "Any person discharging any liability to the defaulter after the receipt of a notice under this section shall be personally liable to the Reserve Bank to the extent of his own liability to the defaulter so discharged or to the extent of the penalty imposed on the defaulter by the Reserve Bank, whichever is less.",
+       "pdf_page": 17
+      },
+      {
+       "id": "payment-settlement-systems-2007/s33/8",
+       "kind": "subsection",
+       "number": "8",
+       "text": "If the person to whom the notice under this section is sent fails to make payment in pursuance thereof to the Reserve Bank, he shall be deemed to be the defaulter in respect of the amount specified in the notice and further proceedings may be taken against him for the realisation of the amount as if it were an arrear due from him in the manner provided in this section.",
+       "pdf_page": 17
+      },
+      {
+       "id": "payment-settlement-systems-2007/s33/explanation-1",
+       "kind": "explanation",
+       "text": "For the purposes of this section, “defaulter” means any person or system provider or system participant on whom the Reserve Bank has imposed a penalty under section 30.",
+       "pdf_page": 17
+      }
+     ]
+    },
+    {
+     "id": "payment-settlement-systems-2007/s34",
+     "kind": "section",
+     "number": "34",
+     "heading": "Act not to apply to stock exchanges or clearing corporations of stock exchanges",
+     "text": "Nothing contained in this Act shall apply to stock exchanges or the clearing corporations of the stock exchanges.",
+     "pdf_page": 17
+    },
+    {
+     "id": "payment-settlement-systems-2007/s34a",
+     "kind": "section",
+     "number": "34A",
+     "heading": "Act to apply to designated trade repository and issuer",
+     "pdf_page": 17,
+     "amendment_notes": [
+      "Ins. by Act 18 of 2015, s. 5 (w.e.f. 1-6-2015)."
+     ],
+     "children": [
+      {
+       "id": "payment-settlement-systems-2007/s34a/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The provisions of this Act shall apply to, or in relation to, a designated trade repository or issuer, as they apply to, or in relation to, payment systems to the extent applicable, subject to the modification that, throughout this Act, unless the context otherwise requires,—",
+       "pdf_page": 17,
+       "children": [
+        {
+         "id": "payment-settlement-systems-2007/s34a/1/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "references to a “payment system” or “system provider” shall be construed as references to a “designated trade repository” or “issuer”, as the case may be;",
+         "pdf_page": 17
+        },
+        {
+         "id": "payment-settlement-systems-2007/s34a/1/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "references to “commencement of this Act” shall be construed with reference to––",
+         "pdf_page": 17,
+         "children": [
+          {
+           "id": "payment-settlement-systems-2007/s34a/1/b/i",
+           "kind": "subclause",
+           "number": "i",
+           "text": "a designated trade repository, as references to the date on which a trade repository is specified by the Reserve Bank as a designated trade repository; and",
+           "pdf_page": 17
+          },
+          {
+           "id": "payment-settlement-systems-2007/s34a/1/b/ii",
+           "kind": "subclause",
+           "number": "ii",
+           "text": "an issuer, as references to commencement of the Payment and Settlement Systems (Amendment) Act, 2015 (18 of 2015).",
+           "pdf_page": 17
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "payment-settlement-systems-2007/s34a/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The Reserve Bank may, on an application by a designated trade repository or otherwise, permit or direct the designated trade repository to provide such other services as are deemed necessary from time to time.",
+       "pdf_page": 18
+      },
+      {
+       "id": "payment-settlement-systems-2007/s34a/explanation-1",
+       "kind": "explanation",
+       "text": "For the purposes of this section, the expression “designated trade repository” shall mean a trade repository or a class of trade repositories, as may be specified by the Reserve Bank from time to time.",
+       "pdf_page": 18
+      }
+     ]
+    },
+    {
+     "id": "payment-settlement-systems-2007/s34b",
+     "kind": "section",
+     "number": "34B",
+     "heading": "Powers of Reserve Bank not to apply to International Financial Services Centre",
+     "text": "Notwithstanding anything contained in any other law for the time being in force, the powers exercisable by the Reserve Bank under this Act,—",
+     "pdf_page": 18,
+     "amendment_notes": [
+      "Ins. by Act 50 of 2019, s. 33 and II Sch. (w.e.f. 1-10-2020)."
+     ],
+     "children": [
+      {
+       "id": "payment-settlement-systems-2007/s34b/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "shall not extend to an International Financial Services Centre set up under sub-section (1) of section 18 of the Special Economic Zones Act, 2005 (28 of 2005);",
+       "pdf_page": 18
+      },
+      {
+       "id": "payment-settlement-systems-2007/s34b/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "shall be exercisable by the International Financial Services Centres Authority established under sub-section (1) of section 4 of the International Financial Services Centres Authority Act, 2019 (50 of 2019), in so far as regulation of financial products, financial services and financial institutions that are permitted in the International Financial Services Centres are concerned.",
+       "pdf_page": 18
+      }
+     ]
+    },
+    {
+     "id": "payment-settlement-systems-2007/s35",
+     "kind": "section",
+     "number": "35",
+     "heading": "Certain persons deemed to be public servants",
+     "text": "Every officer of the Reserve Bank who has been entrusted with any power under this Act, shall be deemed to be a public servant within the meaning of section 21 of the Indian Penal Code (45 of 1860).",
+     "pdf_page": 18
+    },
+    {
+     "id": "payment-settlement-systems-2007/s36",
+     "kind": "section",
+     "number": "36",
+     "heading": "Protection of action taken in good faith",
+     "text": "No suit or other legal proceedings shall lie against the Central Government, the Reserve Bank, or any officer thereof for any damage caused or likely to be caused by anything which is in good faith done or intended to be done in pursuance of this Act, any regulations, order or direction made or given thereunder.",
+     "pdf_page": 18
+    },
+    {
+     "id": "payment-settlement-systems-2007/s37",
+     "kind": "section",
+     "number": "37",
+     "heading": "Power to remove difficulties",
+     "pdf_page": 18,
+     "children": [
+      {
+       "id": "payment-settlement-systems-2007/s37/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "If any difficulty arises in giving effect to the provisions of this Act, the Central Government may, by order published in the Official Gazette, make such provision is not inconsistent with the provisions of this Act as appear to it to be necessary or expedient for removing the difficulty:",
+       "pdf_page": 18,
+       "children": [
+        {
+         "id": "payment-settlement-systems-2007/s37/1/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that no order shall be made under this section after the expiry of a period of two years from the commencement of this Act.",
+         "pdf_page": 18
+        }
+       ]
+      },
+      {
+       "id": "payment-settlement-systems-2007/s37/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Every order made under this section shall be laid, as soon as may be after it is made, before each House of Parliament.",
+       "pdf_page": 18
+      }
+     ]
+    },
+    {
+     "id": "payment-settlement-systems-2007/s38",
+     "kind": "section",
+     "number": "38",
+     "heading": "Power of Reserve Bank to make regulations",
+     "pdf_page": 18,
+     "children": [
+      {
+       "id": "payment-settlement-systems-2007/s38/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The Reserve Bank may, by notification, make regulations consistent with this Act to carry out the provisions of this Act.",
+       "pdf_page": 18
+      },
+      {
+       "id": "payment-settlement-systems-2007/s38/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "In particular, and without prejudice to the generality of the foregoing provision, such regulations may provide for all or any of the following matters, namely:—",
+       "pdf_page": 18,
+       "children": [
+        {
+         "id": "payment-settlement-systems-2007/s38/2/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "the powers and functions of the Board referred to in sub-section (2), the time and venue of its meetings and the procedure to be followed by it at its meetings (including the quorum at such meetings) under sub-section (4) of section 3;",
+         "pdf_page": 18,
+         "amendment_notes": [
+          "Subs. by Act 7 of 2017, s. 153, for “Committee constituted under sub-section (2)” (w.e.f. 9-5-2025)."
+         ]
+        },
+        {
+         "id": "payment-settlement-systems-2007/s38/2/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "the form and manner in which an application for authorisation for commencing or carrying on a payment system shall be made and the fees which shall accompany such application under sub-section (2) of section 5;",
+         "pdf_page": 18
+        },
+        {
+         "id": "payment-settlement-systems-2007/s38/2/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "the form in which an authorisation to operate a payment system under this Act shall be issued under sub-section (2) of section 7;",
+         "pdf_page": 18
+        },
+        {
+         "id": "payment-settlement-systems-2007/s38/2/d",
+         "kind": "clause",
+         "number": "d",
+         "text": "the format of payment instructions and other matters relating to determination of standards to be complied with by the payment systems under sub-section (1) of section 10;",
+         "pdf_page": 18
+        },
+        {
+         "id": "payment-settlement-systems-2007/s38/2/e",
+         "kind": "clause",
+         "number": "e",
+         "text": "the intervals, at which and the form and manner in which the information or returns required by the Reserve Bank shall be furnished under section 12;",
+         "pdf_page": 19
+        },
+        {
+         "id": "payment-settlement-systems-2007/s38/2/f",
+         "kind": "clause",
+         "number": "f",
+         "text": "such other matters as are required to be, or may be, prescribed.",
+         "pdf_page": 19
+        }
+       ]
+      },
+      {
+       "id": "payment-settlement-systems-2007/s38/2-2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Any regulation made under this section shall have effect from such earlier or later date (nor earlier than the date of commencement of this Act) as may be specified in the regulation.",
+       "pdf_page": 19
+      },
+      {
+       "id": "payment-settlement-systems-2007/s38/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "Every regulation shall, as soon as may be after it is made by the Reserve Bank, be forwarded to the Central Government and that Central Government shall cause a copy of the same to be laid before each House of Parliament, while it is in session, for a total period of thirty days which may be comprised in one session or in two or more successive sessions, and if, before the expiry of the session immediately following the session or the successive sessions aforesaid, both Houses agree in making any modification in the regulation, or both Houses agree that the regulation should not be made, the regulation shall, thereafter, have effect only in such modified form or be of no effect, as the case may be; so, however, that any such modification or annulment shall be without prejudice to the validity of anything previously done under that regulation. _____________",
+       "pdf_page": 19
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

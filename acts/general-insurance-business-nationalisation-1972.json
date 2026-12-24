@@ -1,0 +1,2477 @@
+{
+ "id": "general-insurance-business-nationalisation-1972",
+ "title": "The General Insurance Business (Nationalisation) Act, 1972",
+ "cite_as": "General Insurance Business (Nationalisation) Act, 1972",
+ "aliases": [
+  "General Insurance Business (Nationalisation) Act"
+ ],
+ "act_number": "57 of 1972",
+ "year": 1972,
+ "status": "in_force",
+ "in_force_from": "1972-09-20",
+ "source": {
+  "url": "https://indiacode.gov.in/server/api/core/bitstreams/b9ce2298-fab4-4ebe-97de-645cfdd9bd34/content",
+  "publisher": "India Code, Legislative Department, Government of India",
+  "sha256": "607509bd69715a6ee642062a09268e8ff922614e5b40dee53d5d36938fe30b95",
+  "retrieved_on": "2026-12-24"
+ },
+ "printed_contents": [
+  {
+   "number": "1",
+   "heading": "Short title"
+  },
+  {
+   "number": "2",
+   "heading": "Declaration as to the policy of the State"
+  },
+  {
+   "number": "3",
+   "heading": "Definitions"
+  },
+  {
+   "number": "4",
+   "heading": "Transfer of shares of Indian insurance companies"
+  },
+  {
+   "number": "5",
+   "heading": "Transfer of undertakings of other existing insurers"
+  },
+  {
+   "number": "6",
+   "heading": "Effect of transfer of undertakings"
+  },
+  {
+   "number": "7",
+   "heading": "Transfer of service of existing employees in certain cases"
+  },
+  {
+   "number": "8",
+   "heading": "Provident, superannuation, welfare and other funds"
+  },
+  {
+   "number": "9",
+   "heading": "Formation of General Insurance Corporation of India"
+  },
+  {
+   "number": "10",
+   "heading": "Transfer to Corporation of shares vested in Central Government"
+  },
+  {
+   "number": "10A",
+   "heading": "Transfer to Central Government of shares vested in Corporation"
+  },
+  {
+   "number": "10B",
+   "heading": "Enhancement of equity capital of General Insurance companies"
+  },
+  {
+   "number": "11",
+   "heading": "Amounts to be paid for transfer and vesting of shares or undertakings"
+  },
+  {
+   "number": "12",
+   "heading": "Disbursement of amounts by Corporation"
+  },
+  {
+   "number": "13",
+   "heading": "Mode of payment"
+  },
+  {
+   "number": "14",
+   "heading": "Amount payable to shareholders may be paid to named persons instead in certain cases"
+  },
+  {
+   "number": "15",
+   "heading": "Payment into court in case of rival claims"
+  },
+  {
+   "number": "16",
+   "heading": "Schemes for mergers of companies, etc"
+  },
+  {
+   "number": "17",
+   "heading": "Laying of schemes and notifications before Parliament"
+  },
+  {
+   "number": "17A",
+   "heading": "Power of Central Government to regulate the terms and conditions of service of officers and other employees"
+  },
+  {
+   "number": "18",
+   "heading": "Functions of Corporation"
+  },
+  {
+   "number": "19",
+   "heading": "Functions of acquiring companies"
+  },
+  {
+   "number": "20",
+   "heading": "Balance of profit how to be utilised"
+  },
+  {
+   "number": "21",
+   "heading": "Interim provisions for management of Indian insurance companies"
+  },
+  {
+   "number": "22",
+   "heading": "Power of Central Government to transfer employees"
+  },
+  {
+   "number": "23",
+   "heading": "Power of Central Government to issue directions"
+  },
+  {
+   "number": "24",
+   "heading": "Acquiring companies to have the exclusive privilege of carrying on general insurance business"
+  },
+  {
+   "number": "24A",
+   "heading": "Exclusive privilege of Corporation and acquiring companies to cease"
+  },
+  {
+   "number": "24B",
+   "heading": "Cessation of application of Act"
+  },
+  {
+   "number": "25",
+   "heading": "[Omitted.]"
+  },
+  {
+   "number": "26",
+   "heading": "Acquiring companies and income-tax"
+  },
+  {
+   "number": "27",
+   "heading": "Power to reduce amounts of insurance in certain eases"
+  },
+  {
+   "number": "28",
+   "heading": "Right of acquiring company to seek relief in respect of certain transactions"
+  },
+  {
+   "number": "29",
+   "heading": "Duty to deliver possession of property and documents relating thereto"
+  },
+  {
+   "number": "30",
+   "heading": "Penalty for withholding property, etc"
+  },
+  {
+   "number": "30A",
+   "heading": "Adjudication of penalties"
+  },
+  {
+   "number": "31",
+   "heading": "Officers and employees of Corporation or of acquiring companies to be public servants"
+  },
+  {
+   "number": "31A",
+   "heading": "Liability of director of specified insurer"
+  },
+  {
+   "number": "32",
+   "heading": "Indemnity"
+  },
+  {
+   "number": "33",
+   "heading": "Dissolution of Corporation and acquiring companies"
+  },
+  {
+   "number": "34",
+   "heading": "Reference to existing insurer in other laws"
+  },
+  {
+   "number": "35",
+   "heading": "Application of Insurance Act"
+  },
+  {
+   "number": "35A",
+   "heading": "[Omitted.]"
+  },
+  {
+   "number": "36",
+   "heading": "Exemptions"
+  },
+  {
+   "number": "37",
+   "heading": "Vacancies, etc., not to invalidate proceedings"
+  },
+  {
+   "number": "38",
+   "heading": "Protection of action taken in good faith"
+  },
+  {
+   "number": "38A",
+   "heading": "Powers of Insurance Regulatory and Development Authority of India not to apply to International Financial Services Centre"
+  },
+  {
+   "number": "39",
+   "heading": "Power to make rules"
+  },
+  {
+   "number": "40",
+   "heading": "[Repealed.]"
+  }
+ ],
+ "provisions": [
+  {
+   "id": "general-insurance-business-nationalisation-1972/preamble",
+   "kind": "preamble",
+   "text": "An Act to provide for the acquisition and transfer of shares of Indian insurance companies and undertakings of other existing insurers in order to serve better the needs of the economy by securing the development of general insurance business in the best interests of the community and to ensure that the operation of the economic system does not result in the concentration of wealth to the common detriment, for the regulation and control of such business and for matters connected therewith or incidental thereto. BE it enacted by Parliament in the Twenty-third Year of the Republic of India as follows:—",
+   "pdf_page": 5
+  },
+  {
+   "id": "general-insurance-business-nationalisation-1972/ch1",
+   "kind": "chapter",
+   "number": "I",
+   "heading": "PRELIMINARY",
+   "pdf_page": 5,
+   "children": [
+    {
+     "id": "general-insurance-business-nationalisation-1972/s1",
+     "kind": "section",
+     "number": "1",
+     "heading": "Short title",
+     "text": "This Act may be called the General Insurance Business (Nationalisation) Act, 1972.",
+     "pdf_page": 5
+    },
+    {
+     "id": "general-insurance-business-nationalisation-1972/s2",
+     "kind": "section",
+     "number": "2",
+     "heading": "Declaration as to the policy of the State",
+     "text": "It is hereby declared that this Act is for giving effect to the policy of the State towards securing the principles specified in clause (c) of article 39 of the Constitution.",
+     "pdf_page": 5,
+     "children": [
+      {
+       "id": "general-insurance-business-nationalisation-1972/s2/explanation-1",
+       "kind": "explanation",
+       "text": "In this section, “State” has the same meaning as in article 12 of the Constitution.",
+       "pdf_page": 5
+      }
+     ]
+    },
+    {
+     "id": "general-insurance-business-nationalisation-1972/s3",
+     "kind": "section",
+     "number": "3",
+     "heading": "Definitions",
+     "text": "In this Act, unless the context otherwise requires,—",
+     "pdf_page": 5,
+     "children": [
+      {
+       "id": "general-insurance-business-nationalisation-1972/s3/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "“acquiring company” means any Indian insurance company and, where a scheme has been framed involving the merger of one Indian insurance company in another or the amalgamation of two or more such companies, means the Indian insurance company in which any other company has been merged or the company which has been formed as a result of the amalgamation;",
+       "pdf_page": 5
+      },
+      {
+       "id": "general-insurance-business-nationalisation-1972/s3/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "“appointed day” means such day not being a day later than the 2nd day of January, 1973, as the Central Government may, by notification, appoint;",
+       "pdf_page": 5
+      },
+      {
+       "id": "general-insurance-business-nationalisation-1972/s3/ba",
+       "kind": "clause",
+       "number": "ba",
+       "text": "“board of directors” or “board”, in relation to a specified insurer, shall have the same meaning as assigned to it in clause (10) of section 2 of the Companies Act, 2013 (18 of 2013);",
+       "pdf_page": 5,
+       "amendment_notes": [
+        "Ins. by Act 37 of 2021, s. 2 (w.e.f. 27-8-2021)."
+       ]
+      },
+      {
+       "id": "general-insurance-business-nationalisation-1972/s3/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "“Companies Act” means the Companies Act, 2013 (18 of 2013);",
+       "pdf_page": 5,
+       "amendment_notes": [
+        "Subs. by s. 2, ibid., for “the Companies Act, 1956 (1 of 1956)” (w.e.f. 27-8-2021)."
+       ]
+      },
+      {
+       "id": "general-insurance-business-nationalisation-1972/s3/d",
+       "kind": "clause",
+       "number": "d",
+       "text": "“Corporation” means the General Insurance Corporation of India formed under section 9;",
+       "pdf_page": 5
+      },
+      {
+       "id": "general-insurance-business-nationalisation-1972/s3/e",
+       "kind": "clause",
+       "number": "e",
+       "text": "“existing insurer” means every insurer the management of whose undertaking has vested in the Central Government under section 3 of the General Insurance (Emergency Provisions) Act, 1971 (17 of 1971), and includes the undertaking of the Life Insurance Corporation in so far as it relates to the general insurance business carried on by it;",
+       "pdf_page": 5
+      },
+      {
+       "id": "general-insurance-business-nationalisation-1972/s3/f",
+       "kind": "clause",
+       "number": "f",
+       "text": "“foreign insurer” means an existing insurer incorporated under the law of any country outside India;",
+       "pdf_page": 5
+      },
+      {
+       "id": "general-insurance-business-nationalisation-1972/s3/g",
+       "kind": "clause",
+       "number": "g",
+       "text": "“general insurance business” shall have the same meaning as assigned to it in the Insurance Act, 1938 (4 of 1938);",
+       "pdf_page": 5,
+       "amendment_notes": [
+        "Subs. by s. 2, ibid., for cl. (g) (w.e.f. 27-8-2021)."
+       ]
+      },
+      {
+       "id": "general-insurance-business-nationalisation-1972/s3/h",
+       "kind": "clause",
+       "number": "h",
+       "text": "“Government company” means a Government company as defined in clause (45) of section 2 of the Companies Act;",
+       "pdf_page": 5,
+       "amendment_notes": [
+        "Subs. by s. 2, ibid., for “section 617” (w.e.f. 27-8-2021)."
+       ]
+      },
+      {
+       "id": "general-insurance-business-nationalisation-1972/s3/i",
+       "kind": "clause",
+       "number": "i",
+       "text": "“Indian insurance company” means an existing insurer having a share capital who is a company within the meaning of the Companies Act;",
+       "pdf_page": 5
+      },
+      {
+       "id": "general-insurance-business-nationalisation-1972/s3/j",
+       "kind": "clause",
+       "number": "j",
+       "text": "“Insurance Act” means the Insurance Act, 1938 (4 of 1938);",
+       "pdf_page": 5
+      },
+      {
+       "id": "general-insurance-business-nationalisation-1972/s3/k",
+       "kind": "clause",
+       "number": "k",
+       "text": "“Life Insurance Corporation” means the Life Insurance Corporation of India established under the Life Insurance Corporation Act, 1956 (31 of 1956);",
+       "pdf_page": 6
+      },
+      {
+       "id": "general-insurance-business-nationalisation-1972/s3/l",
+       "kind": "clause",
+       "number": "l",
+       "text": "“notification” means a notification published in the Official Gazette;",
+       "pdf_page": 6
+      },
+      {
+       "id": "general-insurance-business-nationalisation-1972/s3/m",
+       "kind": "clause",
+       "number": "m",
+       "text": "“prescribed” means prescribed by rules made under this Act;",
+       "pdf_page": 6
+      },
+      {
+       "id": "general-insurance-business-nationalisation-1972/s3/n",
+       "kind": "clause",
+       "number": "n",
+       "text": "“Schedule” means the Schedule to this Act;",
+       "pdf_page": 6
+      },
+      {
+       "id": "general-insurance-business-nationalisation-1972/s3/o",
+       "kind": "clause",
+       "number": "o",
+       "text": "“scheme” means the scheme framed under section 16 and also includes a scheme framed under section 17A;",
+       "pdf_page": 6,
+       "amendment_notes": [
+        "Ins. by Act 3 of 1985, s. 2 (w.e.f. 17-9-1984)."
+       ]
+      },
+      {
+       "id": "general-insurance-business-nationalisation-1972/s3/oa",
+       "kind": "clause",
+       "number": "oa",
+       "text": "“specified insurer” means the Corporation as defined in clause (d) or any of the insurance companies specified in section 10A;",
+       "pdf_page": 6,
+       "amendment_notes": [
+        "Ins. by Act 37 of 2021, s. 2 (w.e.f. 27-8-2021)."
+       ]
+      },
+      {
+       "id": "general-insurance-business-nationalisation-1972/s3/p",
+       "kind": "clause",
+       "number": "p",
+       "text": "words and expressions used in this Act but not defined herein and defined in the Insurance Act, shall have the meanings respectively assigned to them in that Act;",
+       "pdf_page": 6
+      },
+      {
+       "id": "general-insurance-business-nationalisation-1972/s3/q",
+       "kind": "clause",
+       "number": "q",
+       "text": "words and expressions used in this Act but not defined herein or in the Insurance Act and defined in the Companies Act, shall have the meanings respectively assigned to them in the Companies Act.",
+       "pdf_page": 6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "general-insurance-business-nationalisation-1972/ch2",
+   "kind": "chapter",
+   "number": "II",
+   "heading": "TRANSFER TO PUBLIC OWNERSHIP OF GENERAL INSURANCE BUSINESS",
+   "pdf_page": 6,
+   "children": [
+    {
+     "id": "general-insurance-business-nationalisation-1972/s4",
+     "kind": "section",
+     "number": "4",
+     "heading": "Transfer of shares of Indian insurance companies",
+     "pdf_page": 6,
+     "children": [
+      {
+       "id": "general-insurance-business-nationalisation-1972/s4/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "On the appointed day, all the shares in the capital of every Indian insurance company shall, by virtue of this Act, stand transferred to and vested in the Central Government free of all trusts, liabilities and encumbrances affecting them.",
+       "pdf_page": 6
+      },
+      {
+       "id": "general-insurance-business-nationalisation-1972/s4/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Out of the shares so transferred and vested, the Central Government shall, immediately thereafter, by notification, provide for the transfer of not less than ten shares of every such company to such persons as may be specified in the notification to enable the Indian insurance company to function as a Government company.",
+       "pdf_page": 6
+      },
+      {
+       "id": "general-insurance-business-nationalisation-1972/s4/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "Every notification made under sub-section (2) shall specify the names and description of the persons to whom the shares are transferred and the particulars of the shares which are transferred to each such person.",
+       "pdf_page": 6
+      },
+      {
+       "id": "general-insurance-business-nationalisation-1972/s4/4",
+       "kind": "subsection",
+       "number": "4",
+       "text": "A copy of every notification made under sub-section (2) shall, as soon as may be after it is made, be sent by the Central Government to the concerned Indian insurance company, who shall, on receipt of such copy, and notwithstanding anything contained in the Companies Act or in its articles of association, forthwith rectify its register of members by including therein the persons mentioned in the notification as the holders of the shares specified therein.",
+       "pdf_page": 6
+      },
+      {
+       "id": "general-insurance-business-nationalisation-1972/s4/5",
+       "kind": "subsection",
+       "number": "5",
+       "text": "For the removal of doubts it is hereby declared that the transfer and vesting of shares effected under sub-section (1) shall not be deemed to affect any right of the Indian insurance company subsisting immediately before the appointed day against any shareholder to recover from him any sum of money on the ground that that shareholder has not paid or credited to the insurer the whole or any part of the value of the shares held by him or on any other ground whatsoever.",
+       "pdf_page": 6
+      }
+     ]
+    },
+    {
+     "id": "general-insurance-business-nationalisation-1972/s5",
+     "kind": "section",
+     "number": "5",
+     "heading": "Transfer of undertakings of other existing insurers",
+     "pdf_page": 6,
+     "children": [
+      {
+       "id": "general-insurance-business-nationalisation-1972/s5/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "On the appointed day, the undertaking of every existing insurer who is not an Indian insurance company shall stand transferred to and vested in the Central Government and the Central Government shall immediately thereafter provide, by notification, for the transfer to and vesting in such Indian insurance company, as it may specify in the notification, of that undertaking.",
+       "pdf_page": 6
+      },
+      {
+       "id": "general-insurance-business-nationalisation-1972/s5/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Any notification made under sub-section (1) may provide that any of the undertakings aforesaid may be transferred to and vested in more than one Indian insurance company in such manner and subject to such conditions as may be specified in the notification.",
+       "pdf_page": 6
+      }
+     ]
+    },
+    {
+     "id": "general-insurance-business-nationalisation-1972/s6",
+     "kind": "section",
+     "number": "6",
+     "heading": "Effect of transfer of undertakings",
+     "pdf_page": 6,
+     "children": [
+      {
+       "id": "general-insurance-business-nationalisation-1972/s6/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The undertaking of every such existing insurer as is referred to in section 5 shall be deemed to include all assets, rights, powers, authorities and privileges and all property, movable and immovable, cash balances, reserve funds, investments and all other rights and interests in, or arising out of, such property as were immediately before the appointed day in the ownership, possession, power or control of such existing insurer in relation to the undertaking, whether within or without India, and all books of accounts, registers, records and all other documents of whatever nature relating thereto, and shall also be deemed to include all borrowings, liabilities and obligations of whatever kind then subsisting of the existing insurer in relation to the undertaking.",
+       "pdf_page": 6
+      },
+      {
+       "id": "general-insurance-business-nationalisation-1972/s6/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Unless otherwise expressly provided by this Act, all deeds, bonds, agreements, powers of attorney, grants of legal representation and other instruments of whatever nature subsisting or having effect immediately before the appointed day and to which any such insurer as is referred to in section 5 is a party or which are in favour of such existing insurer shall be of as full force and effect against or in favour of the Indian insurance company in which the undertaking or the part to which the instrument relates has vested and may be enforced or acted upon as fully and effectually as if, in the place of the existing insurer referred to in section 5, the Indian insurance company in which the undertaking or any part thereof has vested had been a party thereto, or as if they had been issued in its favour.",
+       "pdf_page": 7
+      },
+      {
+       "id": "general-insurance-business-nationalisation-1972/s6/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "If, on the appointed day, any suit, appeal or other proceeding of whatever nature in relation to any business of the undertaking which has been transferred under section 5 is pending by or against any such existing insurer as is referred to in that section, the same shall not abate, be discontinued or be in any way prejudicially affected by reason of the transfer of the undertaking or of anything contained in this Act, but the suit, appeal or other proceeding may be continued, prosecuted and enforced by or against the Indian insurance company in which the undertaking or the part to which the proceeding relates has vested.",
+       "pdf_page": 7
+      },
+      {
+       "id": "general-insurance-business-nationalisation-1972/s6/4",
+       "kind": "subsection",
+       "number": "4",
+       "text": "For the removal of doubts it is hereby declared that in the case of a foreign insurer or, as the case may be, the Life Insurance Corporation, the provisions of section 5 and of the preceding sub-sections shall only apply to the extent to which any property appertains, in the former case, to the general insurance business carried on in India and, in the latter case, to the general insurance business carried on, whether within or without India, and to rights and powers acquired, and to debts, liabilities and obligations incurred and to contracts, agreements and other instruments made by the foreign insurer or the Life Insurance Corporation, as the case may be, for the purpose of such general insurance business and to legal proceedings relating to those purposes, and the said provisions shall be construed accordingly.",
+       "pdf_page": 7
+      },
+      {
+       "id": "general-insurance-business-nationalisation-1972/s6/5",
+       "kind": "subsection",
+       "number": "5",
+       "text": "If any question arises as to whether any property appertains to any such general insurance business as is referred to in this section or whether any rights, powers, liabilities or obligations were acquired or incurred or any contract, agreement or other instrument was made by the foreign insurer or the Life Insurance Corporation, as the case may be, for the purposes of any such business or whether any documents relate to those purposes, the question shall be referred to the Central Government which shall, after giving an opportunity of being heard to the persons interested in the matter, decide it in such manner as it thinks fit.",
+       "pdf_page": 7
+      }
+     ]
+    },
+    {
+     "id": "general-insurance-business-nationalisation-1972/s7",
+     "kind": "section",
+     "number": "7",
+     "heading": "Transfer of service of existing employees in certain cases",
+     "pdf_page": 7,
+     "children": [
+      {
+       "id": "general-insurance-business-nationalisation-1972/s7/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "Every whole-time officer or other employee of an existing insurer other than an Indian insurance company who was employed by that insurer wholly or mainly in connection with his general insurance business immediately before the appointed day shall, on the appointed day, become an officer or other employee, as the case may be, of the Indian insurance company in which the undertaking of that insurer or that part of the undertaking to which the service of the officer or other employee relates has vested, and shall hold his office or service under the Indian insurance company on the same terms and conditions and with the same rights to pension, gratuity and other matters as would have been admissible to him if there had been no such vesting, and shall continue to do so unless and until his employment in the Indian insurance company in which the undertaking or part has vested is terminated or until his remuneration, terms and conditions are duly altered by that Indian insurance company:",
+       "pdf_page": 7,
+       "children": [
+        {
+         "id": "general-insurance-business-nationalisation-1972/s7/1/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that nothing in this sub-section shall apply to any such officer or other employee who has given, in writing, notice to the Central Government or to any person nominated in this behalf by that Government before the appointed day intimating his intention of not becoming an officer or employee of the Indian insurance company in whom the undertaking or part thereof to which his service relates has vested.",
+         "pdf_page": 7
+        }
+       ]
+      },
+      {
+       "id": "general-insurance-business-nationalisation-1972/s7/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "If any question arises as to whether any person was a whole-time officer or employee, or as to whether any officer or employee, was employed wholly or mainly in connection with the general insurance business of the existing insurer referred to in sub-section (1) immediately before the appointed day, the question shall be referred within a period of two years from the appointed day and not thereafter, to the Central Government which shall, after giving an opportunity of being heard to the person concerned in the matter, decide it in such manner as it thinks fit and such decision shall be final.",
+       "pdf_page": 7
+      },
+      {
+       "id": "general-insurance-business-nationalisation-1972/s7/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "Notwithstanding anything contained in the Industrial Disputes Act, 1947 (14 of 1947) or in any other law for the time being in force, the transfer of the services of any officer or other employee under sub-section (1) shall not entitle any such officer or other employee to any compensation under that Act or such other law, and no such claim shall be entertained by any court, tribunal or other authority.",
+       "pdf_page": 8
+      }
+     ]
+    },
+    {
+     "id": "general-insurance-business-nationalisation-1972/s8",
+     "kind": "section",
+     "number": "8",
+     "heading": "Provident, superannuation, welfare and other funds",
+     "pdf_page": 8,
+     "children": [
+      {
+       "id": "general-insurance-business-nationalisation-1972/s8/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "Where an existing insurer has established a provident, superannuation, welfare or any other fund for the benefit of his employees and constituted a trust in respect thereof (hereafter in this section referred to as an existing trust), the moneys standing to the credit of such fund on the appointed day, together with any other assets belonging to such fund, shall stand transferred to and vested in the Indian insurance company on the appointed day free from any such trust.",
+       "pdf_page": 8
+      },
+      {
+       "id": "general-insurance-business-nationalisation-1972/s8/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Where all the employees of the Life Insurance Corporation or any other existing insurer do not become employees of an Indian insurance company, the monies and other assets belonging to any such fund as is referred to in sub-section (1), shall be apportioned between the trustees of the fund and the Indian insurance company in the prescribed manner; and in case of any dispute about such apportionment the decision of the Central Government thereon shall be final.",
+       "pdf_page": 8
+      },
+      {
+       "id": "general-insurance-business-nationalisation-1972/s8/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "Where the undertaking of an existing insurer has vested in more than one Indian insurance company, the Central Government may, by order, provide for the apportionment among such Indian insurance companies of monies and other assets belonging to any existing trust relating to that undertaking in such manner as in its opinion may be appropriate.",
+       "pdf_page": 8
+      },
+      {
+       "id": "general-insurance-business-nationalisation-1972/s8/4",
+       "kind": "subsection",
+       "number": "4",
+       "text": "The Indian insurance company shall as soon as may be after the appointed day constitute in respect of the moneys and other assets which are transferred to and vested in it under this section one or more trusts having objects as similar to the objects of the existing trusts as in the circumstances may be practicable.",
+       "pdf_page": 8
+      },
+      {
+       "id": "general-insurance-business-nationalisation-1972/s8/5",
+       "kind": "subsection",
+       "number": "5",
+       "text": "Where all the moneys and other assets belonging to an existing trust are transferred to and vested in an Indian insurance company under this section, the trustees of such trust shall, as from the appointed day, stand discharged from the trust, except as respects things done or omitted to be done before the appointed day.",
+       "pdf_page": 8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "general-insurance-business-nationalisation-1972/ch3",
+   "kind": "chapter",
+   "number": "III",
+   "heading": "GENERAL INSURANCE CORPORATION OF INDIA",
+   "pdf_page": 8,
+   "children": [
+    {
+     "id": "general-insurance-business-nationalisation-1972/s9",
+     "kind": "section",
+     "number": "9",
+     "heading": "Formation of General Insurance Corporation of India",
+     "pdf_page": 8,
+     "children": [
+      {
+       "id": "general-insurance-business-nationalisation-1972/s9/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "As soon as may be after the commencement of this Act, the Central Government shall form a Government company in accordance with the provisions of the Companies Act, to be known as the General Insurance Corporation of India for the purpose of superintending, controlling and carrying on the business of general insurance:",
+       "pdf_page": 8,
+       "children": [
+        {
+         "id": "general-insurance-business-nationalisation-1972/s9/1/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that on and from the commencement of the General Insurance Business (Nationalisation) Amendment Act, 2002, the provisions of this sub-section shall have effect as if for the words “superintending, controlling and carrying on the business of general insurance”, the words “carrying on re-insurance business” had been substituted.",
+         "pdf_page": 8
+        }
+       ]
+      },
+      {
+       "id": "general-insurance-business-nationalisation-1972/s9/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The authorised capital of the Corporation shall be rupees two hundred and fifty crores, divided into two hundred and fifty lakhs fully paid-up shares of one hundred rupees each, out of which rupees five crores shall be the initial subscribed capital of the Corporation:",
+       "pdf_page": 8,
+       "amendment_notes": [
+        "Subs. by Act 38 of 1989, s. 2, for “rupees seventy-five crores, divided into seventy-five lakhs fully paid-up shares” (w.e.f. 22-10-1989)."
+       ],
+       "children": [
+        {
+         "id": "general-insurance-business-nationalisation-1972/s9/2/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that the Central Government may, by notification, increase or reduce the authorised capital or subscribed capital, as the case may be, as it deems fit.",
+         "pdf_page": 8
+        }
+       ]
+      },
+      {
+       "id": "general-insurance-business-nationalisation-1972/s9/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "Notwithstanding anything contained in the Companies Act, 2013 (18 of 2013), it shall not be necessary to add the word “Limited” as the last word of the name of the Corporation. 1.The proviso inserted by Act 40 of 2002, s. 2 (w.e.f. 21-3-2003).",
+       "pdf_page": 8,
+       "amendment_notes": [
+        "Subs. by Act 37 of 2021, s. 3, for “the Companies Act, 1956 (1 of 1956)” (w.e.f. 27-8-2021)."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "general-insurance-business-nationalisation-1972/s10",
+     "kind": "section",
+     "number": "10",
+     "heading": "Transfer to Corporation of shares vested in Central Government",
+     "text": "All the shares in the capital of every Indian insurance company which stand transferred to and vested in the Central Government by virtue of section 4 [with the exception of the shares transferred to any person under sub-section (2) of that section] shall, immediately after such vesting, stand transferred to and vested in the Corporation and every Indian insurance company shall forthwith give effect to such transfer of shares and rectify its register of members by including therein the Corporation as the holder of such shares.",
+     "pdf_page": 9
+    },
+    {
+     "id": "general-insurance-business-nationalisation-1972/s10a",
+     "kind": "section",
+     "number": "10A",
+     "heading": "Transfer to Central Government of shares vested in Corporation",
+     "text": "All the shares in the capital of the acquiring companies, being—",
+     "pdf_page": 9,
+     "amendment_notes": [
+      "Ins. by Act 40 of 2002, s. 3(w.e.f. 21-3-2003)."
+     ],
+     "children": [
+      {
+       "id": "general-insurance-business-nationalisation-1972/s10a/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "the National Insurance Company Limited;",
+       "pdf_page": 9
+      },
+      {
+       "id": "general-insurance-business-nationalisation-1972/s10a/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "the New India Assurance Company Limited;",
+       "pdf_page": 9
+      },
+      {
+       "id": "general-insurance-business-nationalisation-1972/s10a/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "the Oriental Insurance Company Limited;",
+       "pdf_page": 9
+      },
+      {
+       "id": "general-insurance-business-nationalisation-1972/s10a/d",
+       "kind": "clause",
+       "number": "d",
+       "text": "the United India Insurance Company Limited, and vested in the Corporation before the commencement of the General Insurance Business (Nationalisation) Amendment Act, 2002 (40 of 2002) shall, on such commencement, stand transferred to the Central Government.",
+       "pdf_page": 9
+      }
+     ]
+    },
+    {
+     "id": "general-insurance-business-nationalisation-1972/s10b",
+     "kind": "section",
+     "number": "10B",
+     "heading": "Enhancement of equity capital of General Insurance companies",
+     "text": "The General Insurance Corporation and the insurance companies specified in section 10A may, raise their capital for increasing their business in rural and social sectors, to meet solvency margin and such other purposes, as the Central Government may empower in this behalf.",
+     "pdf_page": 9,
+     "amendment_notes": [
+      "Ins. by Act 5 of 2015, s. 103 (w.e.f. 26-12-2014).",
+      "The proviso omitted by Act 37 of 2021, s. 4 (w.e.f. 27-8-2021)."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "general-insurance-business-nationalisation-1972/ch4",
+   "kind": "chapter",
+   "number": "IV",
+   "heading": "AMOUNTS TO BE PAID FOR ACQUISITIONS",
+   "pdf_page": 9,
+   "children": [
+    {
+     "id": "general-insurance-business-nationalisation-1972/s11",
+     "kind": "section",
+     "number": "11",
+     "heading": "Amounts to be paid for transfer and vesting of shares or undertakings",
+     "pdf_page": 9,
+     "children": [
+      {
+       "id": "general-insurance-business-nationalisation-1972/s11/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "For the transfer of the shares of each Indian insurance company to, and vesting in, the Central Government, under section 4, there shall be paid by the Central Government to the Corporation, for distribution to the shareholders of each such company, the amount specified against such company in the corresponding entry under column (3) of Part A of the Schedule.",
+       "pdf_page": 9
+      },
+      {
+       "id": "general-insurance-business-nationalisation-1972/s11/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "For the transfer to, and vesting in, the Central Government, under section 5, of the undertaking of each existing insurer, who is not an Indian insurance company, there shall be paid by the Central Government to the Corporation, for payment to each such existing insurer, the amount specified against such insurer in the corresponding entry under column (3) of Part B of the Schedule.",
+       "pdf_page": 9
+      }
+     ]
+    },
+    {
+     "id": "general-insurance-business-nationalisation-1972/s12",
+     "kind": "section",
+     "number": "12",
+     "heading": "Disbursement of amounts by Corporation",
+     "pdf_page": 9,
+     "children": [
+      {
+       "id": "general-insurance-business-nationalisation-1972/s12/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The total amount paid by the Central Government under section 11 shall be treated as additional contribution to the subscribed capital of the Corporation and such additional subscribed capital shall stand allotted to, and vested in, the Central Government.",
+       "pdf_page": 9
+      },
+      {
+       "id": "general-insurance-business-nationalisation-1972/s12/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The Corporation shall distribute the amount paid to it under section 11, to the shareholders of each Indian insurance company and to each existing insurer, who is not an Indian insurance company, in accordance with their rights and interests, and, if there is any doubt or dispute as to the right, or extent of the right, of any person to receive the whole or any part of such amount, refer such doubt or dispute to the Central Government for determination and thereafter, act in accordance with the determination made by that Government.",
+       "pdf_page": 9
+      },
+      {
+       "id": "general-insurance-business-nationalisation-1972/s12/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "Save as otherwise provided in sub-section (2), the amount referred to in section 11 shall be given in accordance with the provisions of section 13, section 14 or section 15, as the case may be.",
+       "pdf_page": 9
+      }
+     ]
+    },
+    {
+     "id": "general-insurance-business-nationalisation-1972/s13",
+     "kind": "section",
+     "number": "13",
+     "heading": "Mode of payment",
+     "pdf_page": 9,
+     "children": [
+      {
+       "id": "general-insurance-business-nationalisation-1972/s13/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "Where the amount referred to in section 11 is to be given—",
+       "pdf_page": 9,
+       "children": [
+        {
+         "id": "general-insurance-business-nationalisation-1972/s13/1/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "to the members of an Indian insurance company, the amount due to each such member shall be paid in full, where it does not exceed twenty-five thousand rupees, and where it exceeds twenty-five thousand rupees, each such member shall be paid twenty-five thousand rupees and the balance of the amount due to such member shall be paid to him in three equal annual instalments, the first of which shall fall due on the appointed day;",
+         "pdf_page": 9
+        },
+        {
+         "id": "general-insurance-business-nationalisation-1972/s13/1/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "to a foreign insurer, it shall be given to him in cash within three months from the appointed day;",
+         "pdf_page": 10
+        },
+        {
+         "id": "general-insurance-business-nationalisation-1972/s13/1/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "to the Life Insurance Corporation, it shall be given to it in three equal annual instalments, the first of which shall fall due on the appointed day;",
+         "pdf_page": 10
+        },
+        {
+         "id": "general-insurance-business-nationalisation-1972/s13/1/d",
+         "kind": "clause",
+         "number": "d",
+         "text": "to an existing insurer who is a co-operative society, it shall be distributed as soon as may be after the appointed day in accordance with the rules of the society which will apply in case of dissolution of the society;",
+         "pdf_page": 10
+        },
+        {
+         "id": "general-insurance-business-nationalisation-1972/s13/1/e",
+         "kind": "clause",
+         "number": "e",
+         "text": "to an existing insurer not falling within any of the foregoing provisions, it shall be apportioned by the acquiring company among the individual policy-holders of the insurer whose policies with that insurer were in force on the appointed day and were comprised in the undertaking of such insurer in proportion to the premiums paid by the policy-holders under such policies and every such payment shall be made either—",
+         "pdf_page": 10,
+         "children": [
+          {
+           "id": "general-insurance-business-nationalisation-1972/s13/1/e/i",
+           "kind": "subclause",
+           "number": "i",
+           "text": "in cash, to be sent by postal money order; or",
+           "pdf_page": 10
+          },
+          {
+           "id": "general-insurance-business-nationalisation-1972/s13/1/e/ii",
+           "kind": "subclause",
+           "number": "ii",
+           "text": "at the option of the policy-holder, as a deduction in the premium due at the time of the renewal of the policy and such option shall be exercised by the policy-holder before the expiry of three months from the appointed day (or within such further time not exceeding three months as the Central Government may, on the application of the policy-holder, allow); and the option so exercised shall be final and shall not be altered or rescinded after it has been exercised:",
+           "pdf_page": 10
+          }
+         ]
+        },
+        {
+         "id": "general-insurance-business-nationalisation-1972/s13/1/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that if any policy-holder fails to exercise his option within the time allowed, he shall be deemed to have exercised his option in favour of payment in cash by postal money order.",
+         "pdf_page": 10
+        }
+       ]
+      },
+      {
+       "id": "general-insurance-business-nationalisation-1972/s13/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Where any amount is payable whether in instalments or otherwise under the provisions of this section, the unpaid amount, where its payment has become due, shall carry interest at the rate of four per cent. per annum from the appointed day.",
+       "pdf_page": 10
+      }
+     ]
+    },
+    {
+     "id": "general-insurance-business-nationalisation-1972/s14",
+     "kind": "section",
+     "number": "14",
+     "heading": "Amount payable to shareholders may be paid to named persons instead in certain cases",
+     "pdf_page": 10,
+     "children": [
+      {
+       "id": "general-insurance-business-nationalisation-1972/s14/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "Notwithstanding anything contained elsewhere in this Act, if a majority in number of the persons, who, immediately before the appointed day, were registered in the books of an Indian insurance company as the members thereof, and representing two-thirds in value of the amount payable to the Indian insurance company, agree either in person or by proxy at a meeting specially convened for the purpose that the amount so payable instead of being distributed among the members, shall be given to any such person or body of persons as the members may nominate either at that meeting or subsequently for the purpose of carrying on any business, and the Central Government is satisfied that due provision has been or will be made for the payment of the value of their respective shares to persons who have dissented from the resolution, the amount may be given to the person or body of persons so nominated in such manner and subject to such conditions as the Central Government may think fit.",
+       "pdf_page": 10
+      },
+      {
+       "id": "general-insurance-business-nationalisation-1972/s14/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "No resolution passed at any such meeting as is referred to in sub-section (1) held after the appointed day shall have any effect unless the meeting has been convened after obtaining the approval of the Central Government.",
+       "pdf_page": 10
+      }
+     ]
+    },
+    {
+     "id": "general-insurance-business-nationalisation-1972/s15",
+     "kind": "section",
+     "number": "15",
+     "heading": "Payment into court in case of rival claims",
+     "text": "Where a claim to the amount payable under section 11 is made by two or more persons adversely to one another, the corporation may cause the amount to be deposited in any civil court having jurisdiction in that behalf and the court shall decide as to whom the payment shall be made.",
+     "pdf_page": 10
+    }
+   ]
+  },
+  {
+   "id": "general-insurance-business-nationalisation-1972/ch5",
+   "kind": "chapter",
+   "number": "V",
+   "heading": "SCHEME FOR REORGANISATION OF GENERAL INSURANCE BUSINESS",
+   "pdf_page": 10,
+   "children": [
+    {
+     "id": "general-insurance-business-nationalisation-1972/s16",
+     "kind": "section",
+     "number": "16",
+     "heading": "Schemes for mergers of companies, etc",
+     "pdf_page": 10,
+     "children": [
+      {
+       "id": "general-insurance-business-nationalisation-1972/s16/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "If the Central Government is of opinion that for the more efficient carrying on of general insurance business it is necessary so to do, it may, by notification, frame one or more schemes providing for all or any of the following matters:—",
+       "pdf_page": 10,
+       "children": [
+        {
+         "id": "general-insurance-business-nationalisation-1972/s16/1/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "the merger in one Indian insurance company of any other Indian insurance company, or the formation of a new company by the amalgamation of two or more Indian insurance companies;",
+         "pdf_page": 11
+        },
+        {
+         "id": "general-insurance-business-nationalisation-1972/s16/1/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "the transfer to and vesting in the acquiring company of the undertaking (including all its business, properties, assets and liabilities) of any Indian insurance company which ceases to exist by reason of the scheme;",
+         "pdf_page": 11
+        },
+        {
+         "id": "general-insurance-business-nationalisation-1972/s16/1/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "the constitution, name and registered office and the capital structure of the acquiring company and the issue and allotment of shares;",
+         "pdf_page": 11
+        },
+        {
+         "id": "general-insurance-business-nationalisation-1972/s16/1/d",
+         "kind": "clause",
+         "number": "d",
+         "text": "the constitution of a board of management by whatever name called for the management of the acquiring company;",
+         "pdf_page": 11
+        },
+        {
+         "id": "general-insurance-business-nationalisation-1972/s16/1/e",
+         "kind": "clause",
+         "number": "e",
+         "text": "the alteration of the memorandum and articles of association of the acquiring company for such purposes as may be necessary to give effect to the scheme;",
+         "pdf_page": 11
+        },
+        {
+         "id": "general-insurance-business-nationalisation-1972/s16/1/f",
+         "kind": "clause",
+         "number": "f",
+         "text": "the continuance in the acquiring company of the services of all officers and other employees of the Indian insurance company which has ceased to exist by reason of the scheme, on the same terms and conditions which they were getting or, as the case may be, by which they were governed immediately before the commencement of the scheme;",
+         "pdf_page": 11
+        },
+        {
+         "id": "general-insurance-business-nationalisation-1972/s16/1/g",
+         "kind": "clause",
+         "number": "g",
+         "text": "the rationalisation or revision of pay scales and other terms and conditions of service of officers and other employees wherever necessary;",
+         "pdf_page": 11
+        },
+        {
+         "id": "general-insurance-business-nationalisation-1972/s16/1/h",
+         "kind": "clause",
+         "number": "h",
+         "text": "the transfer to the acquiring company of the provident, superannuation, welfare and other funds relating to the officers and other employees of the Indian insurance company which has ceased to exist by reason of the scheme;",
+         "pdf_page": 11
+        },
+        {
+         "id": "general-insurance-business-nationalisation-1972/s16/1/i",
+         "kind": "clause",
+         "number": "i",
+         "text": "the continuance by or against the acquiring company of legal proceedings pending by or against any Indian insurance company which has ceased to exist by reason of the scheme, and the initiation of such legal proceedings, civil or criminal, as the Indian insurance company might have initiated if it had not ceased to exist;",
+         "pdf_page": 11
+        },
+        {
+         "id": "general-insurance-business-nationalisation-1972/s16/1/j",
+         "kind": "clause",
+         "number": "j",
+         "text": "such incidental, consequential and supplemental matters as are necessary to give full effect to the scheme.",
+         "pdf_page": 11
+        }
+       ]
+      },
+      {
+       "id": "general-insurance-business-nationalisation-1972/s16/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "In framing schemes under sub-section (1), the object of the Central Government shall be to ensure that ultimately there are up to four companies (excluding the Corporation) in existence and that they are so situate as to render their combined services effective in all parts of India.",
+       "pdf_page": 11,
+       "amendment_notes": [
+        "Subs. by Act 23 of 2019, s. 149, for the words “only four companies” (w.e.f. 1-8-2019.)"
+       ]
+      },
+      {
+       "id": "general-insurance-business-nationalisation-1972/s16/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "Where a scheme under sub-section (1) provides for the transfer of any property or liabilities, then, by virtue of the scheme, the property shall stand transferred to and vested in, and those liabilities shall be transferred to and become the liabilities of, the acquiring company.",
+       "pdf_page": 11
+      },
+      {
+       "id": "general-insurance-business-nationalisation-1972/s16/4",
+       "kind": "subsection",
+       "number": "4",
+       "text": "If the rationalisation or revision of any pay scale or other terms and conditions of service under any scheme is not acceptable to any officer or other employee, the acquiring company may terminate his employment by giving him compensation equivalent to three months remuneration, unless the contract of service with such employee provides for a shorter notice of termination.",
+       "pdf_page": 11,
+       "children": [
+        {
+         "id": "general-insurance-business-nationalisation-1972/s16/4/explanation-1",
+         "kind": "explanation",
+         "text": "The compensation payable to an officer or other employee under this sub-section shall be in addition to, and shall not affect, any pension, gratuity, provident fund or other benefit to which the employee may be entitled under his contract of service.",
+         "pdf_page": 11
+        }
+       ]
+      },
+      {
+       "id": "general-insurance-business-nationalisation-1972/s16/5",
+       "kind": "subsection",
+       "number": "5",
+       "text": "Notwithstanding anything contained in the Industrial Disputes Act, 1947 (14 of 1947) or in any other law for the time being in force, the transfer of the services of any officer or other employee of an Indian insurance company to the acquiring company shall not entitled any such officer or other employee to any compensation under that Act or other law, and no such claim shall be entertained by any court, tribunal or other authority.",
+       "pdf_page": 11
+      },
+      {
+       "id": "general-insurance-business-nationalisation-1972/s16/6",
+       "kind": "subsection",
+       "number": "6",
+       "text": "The Central Government may, by notification, add to, amend or vary any scheme framed under this section.",
+       "pdf_page": 11
+      },
+      {
+       "id": "general-insurance-business-nationalisation-1972/s16/7",
+       "kind": "subsection",
+       "number": "7",
+       "text": "The provisions of this section and of any scheme framed under it shall have effect notwithstanding anything to the contrary contained in any other law or any agreement, award or other instrument for the time being in force.",
+       "pdf_page": 12
+      },
+      {
+       "id": "general-insurance-business-nationalisation-1972/s16/8",
+       "kind": "subsection",
+       "number": "8",
+       "text": "The power to frame a scheme under sub-section (1), and the power conferred by sub-section (6) to add to, amend or vary any scheme framed under this section, shall include the power to frame such scheme with retrospective effect from a date not earlier than the appointed day.",
+       "pdf_page": 12,
+       "amendment_notes": [
+        "Ins. by Act 3 of 1985, s. 3 (w.e.f. 17-9-1984)."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "general-insurance-business-nationalisation-1972/s17",
+     "kind": "section",
+     "number": "17",
+     "heading": "Laying of schemes and notifications before Parliament",
+     "text": "Every scheme framed under sub-section (1) of section 16 and every notification issued under sub-section (3) of that section shall be laid, as soon as may be after it is framed or issued, before each House of Parliament, while it is in session, for a total period of thirty days which may be comprised in one session or in two or more successive sessions, and if, before the expiry of the session immediately following the session or the successive sessions aforesaid, both Houses agree in making any modification in the scheme or notification or both Houses agree that the scheme or notification should not be framed or issued, the scheme or notification shall thereafter have effect only in such modified form or be of no effect, as the case may be; so, however, that any such modification or annulment shall be without prejudice to the validity of anything previously done under that scheme or notification.",
+     "pdf_page": 12,
+     "amendment_notes": [
+      "Subs. by Act 4 of 1986, s. 2 and Sch., for s. 17 (w.e.f. 15-5-1986)."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "general-insurance-business-nationalisation-1972/ch5a",
+   "kind": "chapter",
+   "number": "VA",
+   "heading": "TERMS AND CONDITIONS OF SERVICE OF OFFICERS AND OTHER EMPLOYEES",
+   "pdf_page": 12,
+   "children": [
+    {
+     "id": "general-insurance-business-nationalisation-1972/s17a",
+     "kind": "section",
+     "number": "17A",
+     "heading": "Power of Central Government to regulate the terms and conditions of service of officers and other employees",
+     "pdf_page": 12,
+     "children": [
+      {
+       "id": "general-insurance-business-nationalisation-1972/s17a/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The Central Government may, by notification in the Official Gazette, frame one or more schemes for regulating the pay scales and other terms and conditions of service of officers and other employees of the Corporation or of any acquiring company.",
+       "pdf_page": 12
+      },
+      {
+       "id": "general-insurance-business-nationalisation-1972/s17a/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "A scheme framed under sub-section (1) may add to, amend or vary any scheme framed under section 16 [including any addition, amendment or variation made therein by notification under sub-section (6) of section 16] with respect to rationalisation or revision of pay scales and other terms and conditions of service of officers and other employees of the Corporation or of any acquiring company, to provide for further rationalisation or revision of such pay scales and other terms and conditions of service notwithstanding that such further rationalisation or revision is unrelated to, or unconnected with, the amalgamation of insurance companies or merger consequent on nationalisation of general insurance business.",
+       "pdf_page": 12
+      },
+      {
+       "id": "general-insurance-business-nationalisation-1972/s17a/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "The Central Government may, by notification, add to, amend or vary any scheme framed under this section.",
+       "pdf_page": 12
+      },
+      {
+       "id": "general-insurance-business-nationalisation-1972/s17a/4",
+       "kind": "subsection",
+       "number": "4",
+       "text": "The power to frame a scheme under sub-section (1), and the power conferred by sub-section (3) to add to, amend or vary any scheme framed under this section, shall include the power to frame such scheme, or, as the case may be, to make such addition, amendment or variation in any scheme framed under this section, with retrospective effect from a date not earlier than the appointed day.",
+       "pdf_page": 12
+      },
+      {
+       "id": "general-insurance-business-nationalisation-1972/s17a/5",
+       "kind": "subsection",
+       "number": "5",
+       "text": "A copy of every scheme, and every amendment thereto, framed under this section shall be laid, as soon as may be after it is made, before each House of Parliament.",
+       "pdf_page": 12
+      },
+      {
+       "id": "general-insurance-business-nationalisation-1972/s17a/6",
+       "kind": "subsection",
+       "number": "6",
+       "text": "The provisions of this section and of any scheme framed under it shall have effect notwithstanding anything to the contrary contained in any other law or any agreement, award or other instrument for the time being in force.]",
+       "pdf_page": 12
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "general-insurance-business-nationalisation-1972/ch6",
+   "kind": "chapter",
+   "number": "VI",
+   "heading": "FUNCTIONS OF CORPORATION AND ACQUIRING COMPANIES AND THEIR MANAGEMENT",
+   "pdf_page": 12,
+   "children": [
+    {
+     "id": "general-insurance-business-nationalisation-1972/s18",
+     "kind": "section",
+     "number": "18",
+     "heading": "Functions of Corporation",
+     "pdf_page": 12,
+     "children": [
+      {
+       "id": "general-insurance-business-nationalisation-1972/s18/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The functions of the Corporation shall include—",
+       "pdf_page": 12,
+       "children": [
+        {
+         "id": "general-insurance-business-nationalisation-1972/s18/1/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "the carrying on of any part of the general insurance business, if it thinks it desirable to do so;",
+         "pdf_page": 12
+        },
+        {
+         "id": "general-insurance-business-nationalisation-1972/s18/1/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "aiding, assisting and advising the acquiring companies in the matter of setting up of standards of conduct and sound practice in general insurance business and in the matter of rendering efficient service to holders of policies of general insurance;",
+         "pdf_page": 13
+        },
+        {
+         "id": "general-insurance-business-nationalisation-1972/s18/1/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "advising the acquiring companies in the matter of controlling their expenses including the payment of commission and other expenses;",
+         "pdf_page": 13
+        },
+        {
+         "id": "general-insurance-business-nationalisation-1972/s18/1/d",
+         "kind": "clause",
+         "number": "d",
+         "text": "advising the acquiring companies in the matter of the investment of their funds;",
+         "pdf_page": 13
+        },
+        {
+         "id": "general-insurance-business-nationalisation-1972/s18/1/e",
+         "kind": "clause",
+         "number": "e",
+         "text": "issuing directions to acquiring companies in relation to the conduct of general insurance business:",
+         "pdf_page": 13
+        },
+        {
+         "id": "general-insurance-business-nationalisation-1972/s18/1/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that all the functions of the Corporation specified in this sub-section, on and from the commencement of the General Insurance Business (Nationalisation) Amendment Act, 2002 (40 of 2002), shall be performed by the Central Government.",
+         "pdf_page": 13
+        }
+       ]
+      },
+      {
+       "id": "general-insurance-business-nationalisation-1972/s18/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "In issuing any directions under sub-section (1), the Central Government shall keep in mind the desirability of encouraging competition amongst the acquiring companies as far as possible in order to render their services more efficient.",
+       "pdf_page": 13,
+       "amendment_notes": [
+        "Subs. by s. 4, ibid., for “Corporation” (w.e.f. 21-3-2003)."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "general-insurance-business-nationalisation-1972/s19",
+     "kind": "section",
+     "number": "19",
+     "heading": "Functions of acquiring companies",
+     "pdf_page": 13,
+     "children": [
+      {
+       "id": "general-insurance-business-nationalisation-1972/s19/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "Subject to the rules, if any, made by the Central Government in this behalf and to its memorandum and articles of association, it shall be the duty of every acquiring company to carry on general insurance business.",
+       "pdf_page": 13
+      },
+      {
+       "id": "general-insurance-business-nationalisation-1972/s19/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Each acquiring company shall so function under this Act as to secure that general insurance business is developed to the best advantage of the community.",
+       "pdf_page": 13
+      },
+      {
+       "id": "general-insurance-business-nationalisation-1972/s19/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "In the discharge of any of its functions, each acquiring company shall act so far as may be on business principles and where any directions have been issued by the Central Government or the Insurance Regulatory and Development Authority established under sub-section (1) of section 3 of the Insurance Regulatory and Development Authority Act, 1999 (41 of 1999), shall be guided by such directions.",
+       "pdf_page": 13,
+       "amendment_notes": [
+        "Subs. by s. 5, ibid., for “Corporation” (w.e.f. 21-3-2003)."
+       ]
+      },
+      {
+       "id": "general-insurance-business-nationalisation-1972/s19/4",
+       "kind": "subsection",
+       "number": "4",
+       "text": "For the removal of doubts it is hereby declared that the Corporation and any acquiring company may, subject to the rules, if any, made by the Central Government in this behalf, enter into such contracts of reinsurance or reinsurance treaties as it may think fit for the protection of its interests.",
+       "pdf_page": 13
+      }
+     ]
+    },
+    {
+     "id": "general-insurance-business-nationalisation-1972/s20",
+     "kind": "section",
+     "number": "20",
+     "heading": "Balance of profit how to be utilised",
+     "pdf_page": 13,
+     "children": [
+      {
+       "id": "general-insurance-business-nationalisation-1972/s20/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "After making provision for bad and doubtful debts, depreciation in assets, provident, superannuation, welfare and other funds, debts due to Government and all other matters for which provision is necessary under any law or which are usually provided for by insurance companies, every acquiring company shall distribute the balance of profit as dividends.",
+       "pdf_page": 13
+      },
+      {
+       "id": "general-insurance-business-nationalisation-1972/s20/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Any profit made by the Corporation and any sums received by the Corporation by way of dividends or otherwise shall be dealt with by it in such manner as may be prescribed.",
+       "pdf_page": 13
+      }
+     ]
+    },
+    {
+     "id": "general-insurance-business-nationalisation-1972/s21",
+     "kind": "section",
+     "number": "21",
+     "heading": "Interim provisions for management of Indian insurance companies",
+     "pdf_page": 13,
+     "children": [
+      {
+       "id": "general-insurance-business-nationalisation-1972/s21/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "Notwithstanding anything contained in the Companies Act or in the memorandum and articles of association of any Indian insurance company, on and from the appointed day and until a new board of directors of the Indian insurance company is duly constituted, the management of the company shall continue to vest in the Custodian in charge of the management of the undertaking of that company immediately before the appointed day by virtue of the provisions contained in the General Insurance (Emergency Provisions) Act, 1971 (17 of 1971), and the Custodian shall be entitled, subject to such directions as the Central Government may issue in this behalf, to exercise all the powers and do all acts and things as may be exercised or done by the company or by its board of directors.",
+       "pdf_page": 13
+      },
+      {
+       "id": "general-insurance-business-nationalisation-1972/s21/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Nothing contained in sub-section (1) shall be deemed to prevent the Central Government from appointing any other person to take charge of the management of the undertaking of any Indian insurance company during the period referred to in that sub-section if for any reason it becomes necessary so to do, 1.Ins. by Act 40 of 2002, s. 4 (w.e.f. 21-3-2003). and any person so appointed may exercise all the powers and do all acts and things which a Custodian may exercise or do under sub-section (1).",
+       "pdf_page": 13
+      },
+      {
+       "id": "general-insurance-business-nationalisation-1972/s21/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "The Custodian referred to in sub-section (1) and the person appointed under sub-section (2) shall be entitled to such salaries and other allowances as the Central Government may specify in this behalf and shall hold office during the pleasure of the Central Government.",
+       "pdf_page": 14
+      }
+     ]
+    },
+    {
+     "id": "general-insurance-business-nationalisation-1972/s22",
+     "kind": "section",
+     "number": "22",
+     "heading": "Power of Central Government to transfer employees",
+     "text": "The Central Government or any person authorised by it may at any time transfer any officer or employee from an acquiring company or the Corporation to any other acquiring company or the Corporation, as the case may be, and the officer or employee so transferred, shall continue to have the same terms and conditions of service as were applicable to him immediately before such transfer.",
+     "pdf_page": 14,
+     "amendment_notes": [
+      "Subs. by Act 40 of 2002, s. 6, for “The Corporation may at any time transfer any officer” (w.e.f. 21-3-2003)."
+     ]
+    },
+    {
+     "id": "general-insurance-business-nationalisation-1972/s23",
+     "kind": "section",
+     "number": "23",
+     "heading": "Power of Central Government to issue directions",
+     "text": "The Corporation and every acquiring company shall, in the discharge of its functions, be guided by such directions in regard to matters of policy involving public interest as the Central Government may give.",
+     "pdf_page": 14
+    }
+   ]
+  },
+  {
+   "id": "general-insurance-business-nationalisation-1972/ch7",
+   "kind": "chapter",
+   "number": "VII",
+   "heading": "MISCELLANEOUS",
+   "pdf_page": 14,
+   "children": [
+    {
+     "id": "general-insurance-business-nationalisation-1972/s24",
+     "kind": "section",
+     "number": "24",
+     "heading": "Acquiring companies to have the exclusive privilege of carrying on general insurance business",
+     "pdf_page": 14,
+     "children": [
+      {
+       "id": "general-insurance-business-nationalisation-1972/s24/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "Except to the extent expressly provided in this Act, on and from the appointed day, the Corporation and the acquiring companies shall have the exclusive privilege of carrying on general insurance business in India.",
+       "pdf_page": 14
+      },
+      {
+       "id": "general-insurance-business-nationalisation-1972/s24/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Subject to the provisions of section 36, any certificate of registration granted under the Insurance Act to any insurer other than an insurer referred to in sub-section (1) shall, on and from the appointed day, cease to have effect:",
+       "pdf_page": 14,
+       "children": [
+        {
+         "id": "general-insurance-business-nationalisation-1972/s24/2/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that nothing in this sub-section shall apply to the carrying on by the Life Insurance Corporation of life insurance business and capital redemption and annuity certain business.",
+         "pdf_page": 14
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "general-insurance-business-nationalisation-1972/s24a",
+     "kind": "section",
+     "number": "24A",
+     "heading": "Exclusive privilege of Corporation and acquiring companies to cease",
+     "text": "Notwithstanding anything contained in this Act, the exclusive privilege of the Corporation and the acquiring companies of carrying on general insurance business in India shall cease on and from the commencement of the Insurance Regulatory and Development Authority Act, 1999 and the Corporation and the acquiring companies shall, thereafter, carry on general insurance business in India in accordance with the provisions of the Insurance Act, 1938 (4 of 1938):",
+     "pdf_page": 14,
+     "amendment_notes": [
+      "Ins. by Act 41 of 1999, s. 32 and Sch. III (w.e.f. 19-4-2000)."
+     ],
+     "children": [
+      {
+       "id": "general-insurance-business-nationalisation-1972/s24a/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that the Corporation shall, on and from the commencement of the General Insurance Business (Nationalisation) Amendment Act, 2002 (40 of 2002), cease to carry on general insurance busi-ness.",
+       "pdf_page": 14,
+       "amendment_notes": [
+        "Ins. by Act 40 of 2002, s. 7 (w.e.f. 21-3-2003)."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "general-insurance-business-nationalisation-1972/s24b",
+     "kind": "section",
+     "number": "24B",
+     "heading": "Cessation of application of Act",
+     "pdf_page": 14,
+     "amendment_notes": [
+      "Ins. by Act 37 of 2021, s. 5 (w.e.f. 27-8-2021)."
+     ],
+     "children": [
+      {
+       "id": "general-insurance-business-nationalisation-1972/s24b/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "On and from the date on which the Central Government ceases to control any specified insurer, after the commencement of the General Insurance Business (Nationalisation) Amendment Act, 2021 (37 of 2021), the provisions of this Act shall cease to apply in respect of that specified insurer.",
+       "pdf_page": 14
+      },
+      {
+       "id": "general-insurance-business-nationalisation-1972/s24b/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Notwithstanding anything contained in sub-section (1), on the date of cessation of applicability referred to in sub-section (1),—",
+       "pdf_page": 14,
+       "children": [
+        {
+         "id": "general-insurance-business-nationalisation-1972/s24b/2/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "any scheme framed by the Central Government under sub-section (1) of section 17A in respect of the specified insurer referred to in sub-section (1) shall be deemed to have been adopted by the board of directors of such specified insurer:",
+         "pdf_page": 14,
+         "children": [
+          {
+           "id": "general-insurance-business-nationalisation-1972/s24b/2/a/proviso-1",
+           "kind": "proviso",
+           "text": "Provided that the board of directors may make such additions, amendments or variations thereto, or frame new policy in place of such scheme, as it may deem appropriate;",
+           "pdf_page": 14
+          }
+         ]
+        },
+        {
+         "id": "general-insurance-business-nationalisation-1972/s24b/2/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "without prejudice to the generality of the power of the board of directors of the specified insurer under clause (a), all powers exercisable by the Central Government under a scheme framed by it in sub-section (1) of section 17A shall be exercisable by that board of directors.",
+         "pdf_page": 15
+        }
+       ]
+      },
+      {
+       "id": "general-insurance-business-nationalisation-1972/s24b/explanation-1",
+       "kind": "explanation",
+       "number": "1",
+       "text": "For the purposes of this section, the expression “control” means the right of the Central Government, in relation to a specified insurer,— (i) to appoint a majority of its directors; or (ii) to have power over its management or policy decisions, by virtue of its shareholding rights or management rights under its articles of association or shareholders agreements or voting agreements or any other agreements executed with the specified insurer or any other person in relation to the specified insurer.",
+       "pdf_page": 15
+      },
+      {
+       "id": "general-insurance-business-nationalisation-1972/s24b/explanation-2",
+       "kind": "explanation",
+       "number": "2",
+       "text": "For the removal of doubts, it is hereby clarified that— (i) the provisions of this section shall also apply to any rule, scheme, direction or notification made under this Act before the cessation of applicability; (ii) the cessation of applicability shall not revive anything that was not already in force or in existence under this Act or affect anything previously done or suffered under this Act; (iii) the board of directors of the specified insurer shall exercise the powers referred to in sub-section (2), subject to any requirement under any law for the time being in force.",
+       "pdf_page": 15
+      }
+     ]
+    },
+    {
+     "id": "general-insurance-business-nationalisation-1972/s25",
+     "kind": "section",
+     "number": "25",
+     "heading": "Properties in India not to be insured with foreign insurers except with permission of Central Government",
+     "text": "Omitted by the Insurance Laws (Amendment) Act, 2015 (5 of 2015), s. 104 (w.e.f. 26-12-2014).",
+     "pdf_page": 15,
+     "status": "omitted"
+    },
+    {
+     "id": "general-insurance-business-nationalisation-1972/s26",
+     "kind": "section",
+     "number": "26",
+     "heading": "Acquiring companies and income-tax",
+     "text": "For the purposes of the Income-tax Act, 1961 (43 of 1961), every acquiring company shall be deemed to be an Indian company and a company in which the public are substantially interested.",
+     "pdf_page": 15
+    },
+    {
+     "id": "general-insurance-business-nationalisation-1972/s27",
+     "kind": "section",
+     "number": "27",
+     "heading": "Power to reduce amounts of insurance in certain cases",
+     "text": "An acquiring company may, having regard to its financial condition on the 13th day of May, 1971 or the financial condition on the said date of any existing insurer whose undertaking has been transferred to and vested in it under this Act reduce the liabilities which have arisen under contracts of general insurance entered into before the said date in such manner and subject to such conditions as it thinks fit:",
+     "pdf_page": 15,
+     "children": [
+      {
+       "id": "general-insurance-business-nationalisation-1972/s27/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that no such reduction shall be made except in accordance with specific proposals made by the acquiring company in this behalf and approved by the Central Government.",
+       "pdf_page": 15
+      }
+     ]
+    },
+    {
+     "id": "general-insurance-business-nationalisation-1972/s28",
+     "kind": "section",
+     "number": "28",
+     "heading": "Right of acquiring company to seek relief in respect of certain transactions",
+     "pdf_page": 15,
+     "children": [
+      {
+       "id": "general-insurance-business-nationalisation-1972/s28/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "Where an existing insurer has at any time within five years before the 13th day of May, 1971—",
+       "pdf_page": 15,
+       "children": [
+        {
+         "id": "general-insurance-business-nationalisation-1972/s28/1/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "made any payment to any person without consideration;",
+         "pdf_page": 15
+        },
+        {
+         "id": "general-insurance-business-nationalisation-1972/s28/1/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "sold or disposed of any property of the insurer without consideration or for an inadequate consideration,",
+         "pdf_page": 15
+        },
+        {
+         "id": "general-insurance-business-nationalisation-1972/s28/1/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "acquired any property or rights for an excessive consideration;",
+         "pdf_page": 15
+        },
+        {
+         "id": "general-insurance-business-nationalisation-1972/s28/1/d",
+         "kind": "clause",
+         "number": "d",
+         "text": "entered into or varied any agreement so as to require an excessive consideration to be paid or given by the insurer;",
+         "pdf_page": 15
+        },
+        {
+         "id": "general-insurance-business-nationalisation-1972/s28/1/e",
+         "kind": "clause",
+         "number": "e",
+         "text": "entered into any other transaction of such an onerous nature as to cause a loss to, or impose a liability on, the insurer exceeding any benefit accruing to the insurer, and the payment, sale, disposal, acquisition, agreement or variation thereof or other transaction was not reasonably necessary for the purpose of the general insurance business of the insurer or was made with an unreasonable lack of prudence on the part of the insurer, regard being had in either case to the circumstances at the time, the acquiring company may apply for relief to the court in respect of such transaction, and all parties to the transaction shall, unless the court otherwise directs, be made parties to the application.",
+         "pdf_page": 15
+        }
+       ]
+      },
+      {
+       "id": "general-insurance-business-nationalisation-1972/s28/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The court may make such order against any of the parties to the application as it thinks just having regard to the extent to which those parties were respectively responsible for the transaction or benefited from it and all the circumstances of the case.",
+       "pdf_page": 16
+      },
+      {
+       "id": "general-insurance-business-nationalisation-1972/s28/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "Where an application is made to the court under this section in respect of any transaction and the application is determined in favour of the acquiring company, the court shall have exclusive jurisdiction to determine any claim outstanding in respect of the transaction.",
+       "pdf_page": 16
+      }
+     ]
+    },
+    {
+     "id": "general-insurance-business-nationalisation-1972/s29",
+     "kind": "section",
+     "number": "29",
+     "heading": "Duty to deliver possession of property and documents relating thereto",
+     "pdf_page": 16,
+     "children": [
+      {
+       "id": "general-insurance-business-nationalisation-1972/s29/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "Where any property appertaining to an existing insurer has been transferred to and vested in an Indian insurance company under section 5,—",
+       "pdf_page": 16,
+       "children": [
+        {
+         "id": "general-insurance-business-nationalisation-1972/s29/1/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "every person in whose possession, custody or control any such property may be, shall deliver the property to the Indian insurance company forthwith;",
+         "pdf_page": 16
+        },
+        {
+         "id": "general-insurance-business-nationalisation-1972/s29/1/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "any person who immediately before such vesting has in his possession, custody or control any books, documents or other papers relating to an existing insurer shall be liable to account for the said books, documents and papers to the Indian insurance company, and shall deliver them to that company or to such person as that company may direct.",
+         "pdf_page": 16
+        }
+       ]
+      },
+      {
+       "id": "general-insurance-business-nationalisation-1972/s29/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "In particular, all the assets of an existing insurer appertaining to the undertaking held in deposit by the Reserve Bank of India under the Insurance Act or by trustees in trust shall be delivered to the Indian insurance company.",
+       "pdf_page": 16
+      },
+      {
+       "id": "general-insurance-business-nationalisation-1972/s29/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "Without prejudice to the other provisions contained in this section, it shall be lawful for each Indian Insurance company to take all necessary steps for taking possession of all properties which have been transferred to and vested in it under this Act.",
+       "pdf_page": 16
+      }
+     ]
+    },
+    {
+     "id": "general-insurance-business-nationalisation-1972/s30",
+     "kind": "section",
+     "number": "30",
+     "heading": "Penalty for withholding property, etc",
+     "text": "If any person wilfully withholds or fails to deliver to an Indian insurance company as required by section 29 any property or any books, documents or other papers which may be in his possession or unlawfully retains possession of any property of an existing insurer which has been transferred to and vested in an Indian insurance company under section 5 or wilfully applies any such property to purposes other than those expressed in or authorised by this Act, he shall, on the complaint of the Indian insurance company, be liable to penalty which may extend to fifty lakh rupees or the value of the property, whichever is higher, in respect of each contravention, and if he persists in such contravention, to a further penalty which may extend to fifty thousand rupees for every day during which the contravention continues.",
+     "pdf_page": 16,
+     "amendment_notes": [
+      "Subs.by Act 8 of 2026, s. 2 and Sch., for certain words (w.e.f. 23-6-2026)."
+     ]
+    },
+    {
+     "id": "general-insurance-business-nationalisation-1972/s30a",
+     "kind": "section",
+     "number": "30A",
+     "heading": "Adjudication of penalties",
+     "pdf_page": 16,
+     "amendment_notes": [
+      "Ins. by s. 2 and Sch., ibid. (w.e.f. 23-6-2026)."
+     ],
+     "children": [
+      {
+       "id": "general-insurance-business-nationalisation-1972/s30a/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "For the purpose of adjudicating penalties under section 30, the Central Government shall appoint an officer not below the rank of Joint Secretary to the Government of India as an adjudicating officer for holding an inquiry and imposing penalties in such manner as may be prescribed:",
+       "pdf_page": 16,
+       "children": [
+        {
+         "id": "general-insurance-business-nationalisation-1972/s30a/1/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that the Central Government may appoint as many adjudicating officers as may be required:",
+         "pdf_page": 16
+        },
+        {
+         "id": "general-insurance-business-nationalisation-1972/s30a/1/proviso-2",
+         "kind": "proviso",
+         "text": "Provided further that no such penalty shall be imposed without giving the person concerned a reasonable opportunity of being heard.",
+         "pdf_page": 16
+        }
+       ]
+      },
+      {
+       "id": "general-insurance-business-nationalisation-1972/s30a/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Any person aggrieved by an order of the adjudicating officer under sub-section (1) may, within thirty days from the date of receipt of such order, prefer an appeal to such officer, at least one rank higher than the adjudicating officer, as may be appointed by the Central Government as an appellate authority, in such form and manner as may be prescribed.",
+       "pdf_page": 16
+      },
+      {
+       "id": "general-insurance-business-nationalisation-1972/s30a/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "The appellate authority may admit an appeal after the expiry of the said period of thirty days, if the appellant satisfies the appellate authority that he had sufficient cause for not preferring the appeal within that period.",
+       "pdf_page": 16
+      },
+      {
+       "id": "general-insurance-business-nationalisation-1972/s30a/4",
+       "kind": "subsection",
+       "number": "4",
+       "text": "The appellate authority may, after giving the parties to the appeal an opportunity of being heard, pass such an order as he may deem fit.",
+       "pdf_page": 16
+      },
+      {
+       "id": "general-insurance-business-nationalisation-1972/s30a/5",
+       "kind": "subsection",
+       "number": "5",
+       "text": "An appeal under sub-section (2) shall be disposed of within sixty days from the date of filing.",
+       "pdf_page": 16
+      },
+      {
+       "id": "general-insurance-business-nationalisation-1972/s30a/6",
+       "kind": "subsection",
+       "number": "6",
+       "text": "If a penalty imposed by the adjudicating officer under sub-section (1) or by an order of the appellate authority under sub-section (4), as the case may be, is not deposited, the amount shall be recovered as an arrear of land revenue.",
+       "pdf_page": 17
+      }
+     ]
+    },
+    {
+     "id": "general-insurance-business-nationalisation-1972/s31",
+     "kind": "section",
+     "number": "31",
+     "heading": "Officers and employees of Corporation or of acquiring companies to be public servants",
+     "text": "Every officer or other employee of the Corporation or of an acquiring company shall be deemed to be a public servant for the purposes of Chapter IX of the Indian Penal Code (45 of 1860).",
+     "pdf_page": 17
+    },
+    {
+     "id": "general-insurance-business-nationalisation-1972/s31a",
+     "kind": "section",
+     "number": "31A",
+     "heading": "Liability of director of specified insurer",
+     "text": "A director of a specified insurer who is not its whole-time director shall be held liable only in respect of such acts of omission or commission of the specified insurer which had been committed with his knowledge, attributable through board processes, and with his consent or connivance or where he had not acted diligently.",
+     "pdf_page": 17,
+     "amendment_notes": [
+      "Ins. by Act 37 of 2021, s. 6 (w.e.f. 27-8-2021)."
+     ],
+     "children": [
+      {
+       "id": "general-insurance-business-nationalisation-1972/s31a/explanation-1",
+       "kind": "explanation",
+       "text": "For the purposes of this section, the reference to “board” shall include committees of the board.",
+       "pdf_page": 17
+      }
+     ]
+    },
+    {
+     "id": "general-insurance-business-nationalisation-1972/s32",
+     "kind": "section",
+     "number": "32",
+     "heading": "Indemnity",
+     "text": "Every officer of the Central Government and every officer or other employee of the Corporation and of any acquiring company shall be indemnified by the Central Government or the Corporation or the acquiring company, as the case may be, against all losses and expenses incurred by him in, or in relation to, the discharge of his duties under this Act except such as have been caused by his own wilful act or default.",
+     "pdf_page": 17
+    },
+    {
+     "id": "general-insurance-business-nationalisation-1972/s33",
+     "kind": "section",
+     "number": "33",
+     "heading": "Dissolution of Corporation and acquiring companies",
+     "text": "No provision of law relating to the winding up of companies shall apply to the Corporation or to an acquiring company, and neither the Corporation nor any such company shall be placed in liquidation save by order of the Central Government and in such manner as it may direct.",
+     "pdf_page": 17
+    },
+    {
+     "id": "general-insurance-business-nationalisation-1972/s34",
+     "kind": "section",
+     "number": "34",
+     "heading": "Reference to existing insurer in other laws",
+     "text": "Any reference to an existing insurer in any law other than this Act or any contract or other instrument shall, in so far as it relates to an acquiring company, be construed as a reference to that company.",
+     "pdf_page": 17
+    },
+    {
+     "id": "general-insurance-business-nationalisation-1972/s35",
+     "kind": "section",
+     "number": "35",
+     "heading": "Application of Insurance Act",
+     "text": "Subject to such exceptions, restrictions and limitations, if any, as the Central Government may, by notification, specify in this behalf, the Insurance Act shall apply to or in relation to the Corporation and every acquiring company as if the Corporation or the acquiring company, as the case may be, were an insurer carrying on general insurance business within the meaning of that Act.",
+     "pdf_page": 17
+    },
+    {
+     "id": "general-insurance-business-nationalisation-1972/s35a",
+     "kind": "section",
+     "number": "35A",
+     "heading": "Deduction of income-tax not to be made on interest or dividend payable to the Corporation, etc",
+     "text": "Omitted by the Finance Act 2002 (20 of 2002), s. 158 (w.e.f. 1-6-2002).",
+     "pdf_page": 17,
+     "status": "omitted"
+    },
+    {
+     "id": "general-insurance-business-nationalisation-1972/s36",
+     "kind": "section",
+     "number": "36",
+     "heading": "Exemptions",
+     "pdf_page": 17,
+     "children": [
+      {
+       "id": "general-insurance-business-nationalisation-1972/s36/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "Nothing contained in this Act shall apply in relation to—",
+       "pdf_page": 17,
+       "children": [
+        {
+         "id": "general-insurance-business-nationalisation-1972/s36/1/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "any general insurance business carried on by a State Government, to the extent to which such insurance relates to properties belonging to it or undertakings owned wholly or mainly by the State Government or to properties belonging to semi-government bodies, or any Board or body corporate established by the State Government under any statute or any industrial or commercial undertaking in which the State Government has substantial financial interest, whether as shareholder, lender or guarantor;",
+         "pdf_page": 17
+        },
+        {
+         "id": "general-insurance-business-nationalisation-1972/s36/1/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "any general insurance business not falling within clause (a) which has been carried on by a State Government before the commencement of this Act, to the extent to which it is necessary to allow such business to run off:",
+         "pdf_page": 17,
+         "children": [
+          {
+           "id": "general-insurance-business-nationalisation-1972/s36/1/b/proviso-1",
+           "kind": "proviso",
+           "text": "Provided that nothing contained in this clause shall be deemed to authorise the State Government to issue any new policies or renew any existing policies;",
+           "pdf_page": 17
+          }
+         ]
+        },
+        {
+         "id": "general-insurance-business-nationalisation-1972/s36/1/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "any insurer whose business is being voluntarily wound up or is being wound up by a court;",
+         "pdf_page": 17
+        },
+        {
+         "id": "general-insurance-business-nationalisation-1972/s36/1/d",
+         "kind": "clause",
+         "number": "d",
+         "text": "the insurance business carried on by the Calcutta Hospital and Nursing Home Benefits Association Limited;",
+         "pdf_page": 17
+        },
+        {
+         "id": "general-insurance-business-nationalisation-1972/s36/1/e",
+         "kind": "clause",
+         "number": "e",
+         "text": "the insurance business carried on by the Export Credit and Guarantee Corporation Limited and the Deposit Insurance Corporation established under section 3 of the Deposit Insurance Corporation Act, 1961 (47 of 1961);",
+         "pdf_page": 17
+        },
+        {
+         "id": "general-insurance-business-nationalisation-1972/s36/1/f",
+         "kind": "clause",
+         "number": "f",
+         "text": "any scheme in existence immediately before the 14th day of May, 1971 or any scheme framed after the said day with the approval of the Central Government for the insurance of crops or of cattle or of flood risks or of war or emergency risks.",
+         "pdf_page": 18
+        }
+       ]
+      },
+      {
+       "id": "general-insurance-business-nationalisation-1972/s36/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "If the Central Government is satisfied that an insurer, whether established before or after the appointed day, carries on only such general insurance business as is not carried on ordinarily by insurers, it may, by notification, direct that nothing contained in this Act shall apply to such insurer.",
+       "pdf_page": 18
+      }
+     ]
+    },
+    {
+     "id": "general-insurance-business-nationalisation-1972/s37",
+     "kind": "section",
+     "number": "37",
+     "heading": "Vacancies, etc., not to invalidate proceedings",
+     "text": "No act or proceeding of the Corporation or of an acquiring company shall be called in question merely on the ground of the existence of any vacancy in, or defect in the constitution of, the Corporation or the company.",
+     "pdf_page": 18
+    },
+    {
+     "id": "general-insurance-business-nationalisation-1972/s38",
+     "kind": "section",
+     "number": "38",
+     "heading": "Protection of action taken in good faith",
+     "text": "No suit, prosecution or other legal proceeding shall lie against any officer of the Central Government or officer or other employee of the Corporation or of the acquiring company for anything which is in good faith done or intended to be done under this Act.",
+     "pdf_page": 18
+    },
+    {
+     "id": "general-insurance-business-nationalisation-1972/s38a",
+     "kind": "section",
+     "number": "38A",
+     "heading": "Powers of Insurance Regulatory and Development Authority of India not to apply to International Financial Services Centre",
+     "text": "Notwithstanding anything contained in any other law for the time being in force, the powers exercisable by the Insurance Regulatory and Development Authority of India under this Act,—",
+     "pdf_page": 18,
+     "amendment_notes": [
+      "Ins. by Act 50 of 2019, s. 33 and Sch II (w.e.f. 1-10-2020)."
+     ],
+     "children": [
+      {
+       "id": "general-insurance-business-nationalisation-1972/s38a/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "shall not extend to an International Financial Services Centre set up under sub-section (1) of section 18 of the Special Economic Zones Act, 2005 (28 of 2005);",
+       "pdf_page": 18
+      },
+      {
+       "id": "general-insurance-business-nationalisation-1972/s38a/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "shall be exercisable by the International Financial Services Centres Authority established under sub-section (1) of section 4 of the International Financial Services Centres Authority Act, 2019, in so far as regulation of financial products, financial services and financial institutions that are permitted in the International Financial Services Centres are concerned.",
+       "pdf_page": 18
+      }
+     ]
+    },
+    {
+     "id": "general-insurance-business-nationalisation-1972/s39",
+     "kind": "section",
+     "number": "39",
+     "heading": "Power to make rules",
+     "pdf_page": 18,
+     "children": [
+      {
+       "id": "general-insurance-business-nationalisation-1972/s39/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The Central Government may, by notification, make rules to carry out the provisions of this Act.",
+       "pdf_page": 18
+      },
+      {
+       "id": "general-insurance-business-nationalisation-1972/s39/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "In particular, and without prejudice to the generality of the foregoing power, rules made under this section may provide for—",
+       "pdf_page": 18,
+       "children": [
+        {
+         "id": "general-insurance-business-nationalisation-1972/s39/2/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "the manner in which the profits, if any, and other moneys received by the Corporation may be dealt with;",
+         "pdf_page": 18
+        },
+        {
+         "id": "general-insurance-business-nationalisation-1972/s39/2/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "the conditions, if any, subject to which the Corporation shall carry on re-insurance business;",
+         "pdf_page": 18,
+         "amendment_notes": [
+          "Subs. by Act 40 of 2002, s. 8, for cl. (b) (w.e.f. 21-3-2003)."
+         ]
+        },
+        {
+         "id": "general-insurance-business-nationalisation-1972/s39/2/ba",
+         "kind": "clause",
+         "number": "ba",
+         "text": "the conditions, if any, subject to which the acquiring companies shall carry on general insurance business;",
+         "pdf_page": 18
+        },
+        {
+         "id": "general-insurance-business-nationalisation-1972/s39/2/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "the terms and conditions subject to which any reinsurance contracts or treaties may be entered into;",
+         "pdf_page": 18
+        },
+        {
+         "id": "general-insurance-business-nationalisation-1972/s39/2/d",
+         "kind": "clause",
+         "number": "d",
+         "text": "the form and manner in which any notice or application may be given or made to the Central Government;",
+         "pdf_page": 18
+        },
+        {
+         "id": "general-insurance-business-nationalisation-1972/s39/2/e",
+         "kind": "clause",
+         "number": "e",
+         "text": "the reports which may be called for by the Central Government from the Corporation and the acquiring companies;",
+         "pdf_page": 18
+        },
+        {
+         "id": "general-insurance-business-nationalisation-1972/s39/2/ea",
+         "kind": "clause",
+         "number": "ea",
+         "text": "the manner of holding an inquiry and imposing penalties under sub-section (1) of section 30A;",
+         "pdf_page": 18,
+         "amendment_notes": [
+          "Ins. by Act 8 of 2026, s. 2 and Sch. (w.e.f. 23-6-2026)."
+         ]
+        },
+        {
+         "id": "general-insurance-business-nationalisation-1972/s39/2/eb",
+         "kind": "clause",
+         "number": "eb",
+         "text": "the form and manner of preferring appeal to the appellate authority against the order of adjudicating officer under sub-section (2) of section 30A;",
+         "pdf_page": 18
+        },
+        {
+         "id": "general-insurance-business-nationalisation-1972/s39/2/f",
+         "kind": "clause",
+         "number": "f",
+         "text": "any other matter which is required to be, or may be, prescribed.",
+         "pdf_page": 18
+        }
+       ]
+      },
+      {
+       "id": "general-insurance-business-nationalisation-1972/s39/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "Every rule made under this section and every notification issued under section 35 shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty days which may be comprised in one session or in two or more successive sessions, and if, before the expiry of the session immediately following the session or the successive sessions aforesaid, both Houses agree in making any modification in the rule or notification or both Houses agree that the rule or notification should not be made, the rule or notification shall thereafter have effect only in such modified form or be of no effect, as the case may be; so, however, that any such modification or annulment shall be without prejudice to the validity of anything previously done under that rule or notification.",
+       "pdf_page": 18
+      }
+     ]
+    },
+    {
+     "id": "general-insurance-business-nationalisation-1972/s40",
+     "kind": "section",
+     "number": "40",
+     "heading": "Omission of section 14 of Act 17 of 1971",
+     "text": "Rep. by the Repealing and Amending Act, 1978 (38 of 1978), s. 2 and the First Schedule (w.e.f. 26-11-1978).",
+     "pdf_page": 19,
+     "status": "repealed"
+    }
+   ]
+  },
+  {
+   "id": "general-insurance-business-nationalisation-1972/sch1",
+   "kind": "schedule",
+   "text": "(See section 11) Amounts to be paid PART A Serial Name of Indian insurance company Amount to Number be paid",
+   "pdf_page": 20,
+   "children": [
+    {
+     "id": "general-insurance-business-nationalisation-1972/sch1/1",
+     "kind": "subsection",
+     "number": "1",
+     "pdf_page": 20
+    },
+    {
+     "id": "general-insurance-business-nationalisation-1972/sch1/2",
+     "kind": "subsection",
+     "number": "2",
+     "pdf_page": 20
+    },
+    {
+     "id": "general-insurance-business-nationalisation-1972/sch1/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "Rs. . . . 10,00,000",
+     "pdf_page": 20
+    },
+    {
+     "id": "general-insurance-business-nationalisation-1972/sch1/1-2",
+     "kind": "entry",
+     "number": "1",
+     "text": "All India General Insurance Company Ltd. Preference",
+     "pdf_page": 20
+    },
+    {
+     "id": "general-insurance-business-nationalisation-1972/sch1/2-2",
+     "kind": "entry",
+     "number": "2",
+     "text": "Anand Insurance Company Ltd. Shares 3,50,000 Equity Shares 2,00,000 . . . 54,448",
+     "pdf_page": 20
+    },
+    {
+     "id": "general-insurance-business-nationalisation-1972/sch1/3-2",
+     "kind": "entry",
+     "number": "3",
+     "text": "Bhabha Marine Insurance Company Ltd. Preference",
+     "pdf_page": 20
+    },
+    {
+     "id": "general-insurance-business-nationalisation-1972/sch1/4",
+     "kind": "entry",
+     "number": "4",
+     "text": "Bharat General Reinsurance Ltd. Shares 8,18,000 Ordinary Shares 13,49,844 . . . 37,50,000",
+     "pdf_page": 20
+    },
+    {
+     "id": "general-insurance-business-nationalisation-1972/sch1/5",
+     "kind": "entry",
+     "number": "5",
+     "text": "British India General Insurance Company Ltd. . . . 7,49,442",
+     "pdf_page": 20
+    },
+    {
+     "id": "general-insurance-business-nationalisation-1972/sch1/6",
+     "kind": "entry",
+     "number": "6",
+     "text": "Calcutta Insurance Company Limited . . . 3,38,499",
+     "pdf_page": 20
+    },
+    {
+     "id": "general-insurance-business-nationalisation-1972/sch1/7",
+     "kind": "entry",
+     "number": "7",
+     "text": "Central Mercantile Assurance Company Ltd. . . . 26,12,600",
+     "pdf_page": 20
+    },
+    {
+     "id": "general-insurance-business-nationalisation-1972/sch1/8",
+     "kind": "entry",
+     "number": "8",
+     "text": "Clive Insurance Company Ltd. . . . 1,000",
+     "pdf_page": 20
+    },
+    {
+     "id": "general-insurance-business-nationalisation-1972/sch1/9",
+     "kind": "entry",
+     "number": "9",
+     "text": "Commonwealth Assurance Company Ltd. . . . 39,77,100",
+     "pdf_page": 20
+    },
+    {
+     "id": "general-insurance-business-nationalisation-1972/sch1/10",
+     "kind": "entry",
+     "number": "10",
+     "text": "Concord of India Insurance Company Ltd. . . . 16,80,000",
+     "pdf_page": 20
+    },
+    {
+     "id": "general-insurance-business-nationalisation-1972/sch1/11",
+     "kind": "entry",
+     "number": "11",
+     "text": "Devkaran Nanjee Insurance Company Ltd. . . . 8,06,000",
+     "pdf_page": 20
+    },
+    {
+     "id": "general-insurance-business-nationalisation-1972/sch1/12",
+     "kind": "entry",
+     "number": "12",
+     "text": "General Assurance Society Ltd. . . . 87,48,000",
+     "pdf_page": 20
+    },
+    {
+     "id": "general-insurance-business-nationalisation-1972/sch1/13",
+     "kind": "entry",
+     "number": "13",
+     "text": "Hercules Insurance Company Ltd. . . . 15,52,500",
+     "pdf_page": 20
+    },
+    {
+     "id": "general-insurance-business-nationalisation-1972/sch1/14",
+     "kind": "entry",
+     "number": "14",
+     "text": "Hindusthan General Insurance Society Ltd. . . . 25,20,605",
+     "pdf_page": 20
+    },
+    {
+     "id": "general-insurance-business-nationalisation-1972/sch1/15",
+     "kind": "entry",
+     "number": "15",
+     "text": "Hindusthan Ideal Insurance Company Ltd. . . . 975",
+     "pdf_page": 20
+    },
+    {
+     "id": "general-insurance-business-nationalisation-1972/sch1/16",
+     "kind": "entry",
+     "number": "16",
+     "text": "Howrah Insurance Company Ltd. . . . 10,00,000",
+     "pdf_page": 20
+    },
+    {
+     "id": "general-insurance-business-nationalisation-1972/sch1/17",
+     "kind": "entry",
+     "number": "17",
+     "text": "Hukumchand Insurance Company Ltd. . . . 2,05,02,200",
+     "pdf_page": 20
+    },
+    {
+     "id": "general-insurance-business-nationalisation-1972/sch1/18",
+     "kind": "entry",
+     "number": "18",
+     "text": "India Reinsurance Corporation Ltd. . . . 1,95,69,760",
+     "pdf_page": 20
+    },
+    {
+     "id": "general-insurance-business-nationalisation-1972/sch1/19",
+     "kind": "entry",
+     "number": "19",
+     "text": "Indian Guarantee & General Insurance Company Ltd. Serial Name of Indian insurance company Amount to Number be paid",
+     "pdf_page": 20,
+     "children": [
+      {
+       "id": "general-insurance-business-nationalisation-1972/sch1/19/1",
+       "kind": "subsection",
+       "number": "1",
+       "pdf_page": 21
+      },
+      {
+       "id": "general-insurance-business-nationalisation-1972/sch1/19/2",
+       "kind": "subsection",
+       "number": "2",
+       "pdf_page": 21
+      },
+      {
+       "id": "general-insurance-business-nationalisation-1972/sch1/19/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "Rs.",
+       "pdf_page": 21
+      }
+     ]
+    },
+    {
+     "id": "general-insurance-business-nationalisation-1972/sch1/20",
+     "kind": "entry",
+     "number": "20",
+     "text": "Indian Mercantile Insurance . . . 50,33,195 Company Ltd.",
+     "pdf_page": 21
+    },
+    {
+     "id": "general-insurance-business-nationalisation-1972/sch1/21",
+     "kind": "entry",
+     "number": "21",
+     "text": "Indian Merchants’ Marine . . . 2,28,753 Insurance Company Ltd.",
+     "pdf_page": 21
+    },
+    {
+     "id": "general-insurance-business-nationalisation-1972/sch1/22",
+     "kind": "entry",
+     "number": "22",
+     "text": "Indian Ocean Insurance Company . . . 1,00,000 Ltd.",
+     "pdf_page": 21
+    },
+    {
+     "id": "general-insurance-business-nationalisation-1972/sch1/23",
+     "kind": "entry",
+     "number": "23",
+     "text": "Indian Trade & General Insurance . . . 61,21,200 Company Ltd.",
+     "pdf_page": 21
+    },
+    {
+     "id": "general-insurance-business-nationalisation-1972/sch1/24",
+     "kind": "entry",
+     "number": "24",
+     "text": "Jalanath Insurance Ltd. . . . 10,42,955",
+     "pdf_page": 21
+    },
+    {
+     "id": "general-insurance-business-nationalisation-1972/sch1/25",
+     "kind": "entry",
+     "number": "25",
+     "text": "Jupiter General Insurance Company . . . 26,24,445 Ltd.",
+     "pdf_page": 21
+    },
+    {
+     "id": "general-insurance-business-nationalisation-1972/sch1/26",
+     "kind": "entry",
+     "number": "26",
+     "text": "Kalyan Marine Insurance Company . . . 1,79,880 Ltd.",
+     "pdf_page": 21
+    },
+    {
+     "id": "general-insurance-business-nationalisation-1972/sch1/27",
+     "kind": "entry",
+     "number": "27",
+     "text": "Liberty Insurance Company Ltd. . . . 1,000",
+     "pdf_page": 21
+    },
+    {
+     "id": "general-insurance-business-nationalisation-1972/sch1/28",
+     "kind": "entry",
+     "number": "28",
+     "text": "Madras Motor and General . . . 1,77,69,600 Insurance Company Ltd.",
+     "pdf_page": 21
+    },
+    {
+     "id": "general-insurance-business-nationalisation-1972/sch1/29",
+     "kind": "entry",
+     "number": "29",
+     "text": "Madura Insurance Company Ltd. Preference Shares 700 Ordinary Shares 15,83,900 Deferred Shares 12,500",
+     "pdf_page": 21
+    },
+    {
+     "id": "general-insurance-business-nationalisation-1972/sch1/30",
+     "kind": "entry",
+     "number": "30",
+     "text": "Marine & General Insurance . . . 8,95,300 Company Ltd.",
+     "pdf_page": 21
+    },
+    {
+     "id": "general-insurance-business-nationalisation-1972/sch1/31",
+     "kind": "entry",
+     "number": "31",
+     "text": "Mother India Fire & General . . . 7,44,345 Insurance Company Ltd.",
+     "pdf_page": 21
+    },
+    {
+     "id": "general-insurance-business-nationalisation-1972/sch1/32",
+     "kind": "entry",
+     "number": "32",
+     "text": "Motor Owners’ Insurance Company . . . 1,65,575 Ltd.",
+     "pdf_page": 21
+    },
+    {
+     "id": "general-insurance-business-nationalisation-1972/sch1/33",
+     "kind": "entry",
+     "number": "33",
+     "text": "Naranji Bhanabhai & Company . . . 49,200 Ltd.",
+     "pdf_page": 21
+    },
+    {
+     "id": "general-insurance-business-nationalisation-1972/sch1/34",
+     "kind": "entry",
+     "number": "34",
+     "text": "Narhari Marine Insurance Company . . . 2,36,400 Ltd.",
+     "pdf_page": 21
+    },
+    {
+     "id": "general-insurance-business-nationalisation-1972/sch1/35",
+     "kind": "entry",
+     "number": "35",
+     "text": "National Insurance Company Ltd. . . 60,58,150",
+     "pdf_page": 21
+    },
+    {
+     "id": "general-insurance-business-nationalisation-1972/sch1/36",
+     "kind": "entry",
+     "number": "36",
+     "text": "Neptune Assurance Company Ltd. . . . 10,00,000",
+     "pdf_page": 21
+    },
+    {
+     "id": "general-insurance-business-nationalisation-1972/sch1/37",
+     "kind": "entry",
+     "number": "37",
+     "text": "New Great Insurance Company of . . . 43,50,000 India Ltd.",
+     "pdf_page": 21
+    },
+    {
+     "id": "general-insurance-business-nationalisation-1972/sch1/38",
+     "kind": "entry",
+     "number": "38",
+     "text": "New India Assurance Company . . . 8,20,37,678 Limited.",
+     "pdf_page": 21
+    },
+    {
+     "id": "general-insurance-business-nationalisation-1972/sch1/39",
+     "kind": "entry",
+     "number": "39",
+     "text": "New Merchants Insurance . . 68,918. Company Ltd. Serial Name of Indian insurance company Amount to Number be paid",
+     "pdf_page": 21,
+     "children": [
+      {
+       "id": "general-insurance-business-nationalisation-1972/sch1/39/1",
+       "kind": "subsection",
+       "number": "1",
+       "pdf_page": 22
+      },
+      {
+       "id": "general-insurance-business-nationalisation-1972/sch1/39/2",
+       "kind": "subsection",
+       "number": "2",
+       "pdf_page": 22
+      },
+      {
+       "id": "general-insurance-business-nationalisation-1972/sch1/39/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "Rs.",
+       "pdf_page": 22
+      }
+     ]
+    },
+    {
+     "id": "general-insurance-business-nationalisation-1972/sch1/40",
+     "kind": "entry",
+     "number": "40",
+     "text": "New Premier Insurance Company . . . 1,21,110 Ltd.",
+     "pdf_page": 22
+    },
+    {
+     "id": "general-insurance-business-nationalisation-1972/sch1/41",
+     "kind": "entry",
+     "number": "41",
+     "text": "Northern India General Insurance . . . 998 Company Ltd.",
+     "pdf_page": 22
+    },
+    {
+     "id": "general-insurance-business-nationalisation-1972/sch1/42",
+     "kind": "entry",
+     "number": "42",
+     "text": "Oriental Fire & General Insurance . . . 2,43,98,000 Company Ltd.",
+     "pdf_page": 22
+    },
+    {
+     "id": "general-insurance-business-nationalisation-1972/sch1/43",
+     "kind": "entry",
+     "number": "43",
+     "text": "Pandyan Insurance Company Ltd. . . . 90,00,000",
+     "pdf_page": 22
+    },
+    {
+     "id": "general-insurance-business-nationalisation-1972/sch1/44",
+     "kind": "entry",
+     "number": "44",
+     "text": "Pioneer Fire & General Insurance . . . 11,82,610 Company Ltd.",
+     "pdf_page": 22
+    },
+    {
+     "id": "general-insurance-business-nationalisation-1972/sch1/45",
+     "kind": "entry",
+     "number": "45",
+     "text": "Porbandar Insurance Company Ltd. . . . 59,194",
+     "pdf_page": 22
+    },
+    {
+     "id": "general-insurance-business-nationalisation-1972/sch1/46",
+     "kind": "entry",
+     "number": "46",
+     "text": "Prachi Insurance Company Ltd. . . . 21,375 47 Ruby General Insurance Company . . . 1,38,74,000 Ltd. 48. Shree Mahasagar Vima Company . . . 1,18,252 Ltd. 49. South Indian Insurance Company . . . 60,63,000 Ltd. 50. Sterling General Insurance Preference Shares 23,000 Company Ltd. Ordinary Shares 16,08,139 51 Triton Insurance Company Ltd. . . . 47,07,180 52. United India Fire & General . . . 21,39,991 Insurance Company Ltd. 53. Universal Fire & General Insurance . . . 24,71,618 Company Ltd. 54. Vanguard Insurance Company Ltd. . . . 896 55. Vulcan Insurance Company Ltd. . . . 32,49,617 PART B Serial Name of insurer Amount to Number be paid",
+     "pdf_page": 22,
+     "children": [
+      {
+       "id": "general-insurance-business-nationalisation-1972/sch1/46/1",
+       "kind": "subsection",
+       "number": "1",
+       "pdf_page": 22
+      },
+      {
+       "id": "general-insurance-business-nationalisation-1972/sch1/46/2",
+       "kind": "subsection",
+       "number": "2",
+       "pdf_page": 22
+      },
+      {
+       "id": "general-insurance-business-nationalisation-1972/sch1/46/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "Rs. 1. Co-operative Fire & General . . . 18,69,000 Insurance Society Ltd. 2. Co-operative General Insurance . . . 5,93,000 Society Ltd. Serial Name of insurer Amount to Number be paid",
+       "pdf_page": 22
+      },
+      {
+       "id": "general-insurance-business-nationalisation-1972/sch1/46/1-2",
+       "kind": "subsection",
+       "number": "1",
+       "pdf_page": 23
+      },
+      {
+       "id": "general-insurance-business-nationalisation-1972/sch1/46/2-2",
+       "kind": "subsection",
+       "number": "2",
+       "pdf_page": 23
+      },
+      {
+       "id": "general-insurance-business-nationalisation-1972/sch1/46/3-2",
+       "kind": "subsection",
+       "number": "3",
+       "text": "Rs. 3. Indian Mutual General Insurance . . . 1,40,000 Society Ltd. 4. Life Insurance Corporation of India . . . 2,81,34,000 5. Millowners’ Mutual Insurance . . . 12,89,000 Association Ltd. 6. Orissa Co-operative Insurance . . . 2,83,000 Society Ltd. 7. Reinsurance Association of India . . . 13,000 (International) Ltd. 8. Union Co-operative Insurance . . . 37,60,000 Society Ltd. 9. Alliance Assurance Company Ltd. . . . 36,65,000 10. American Insurance Company . . . 3,30,000 11. Atlas Assurance Company Ltd. . . 64,85,000 12. Baloise Insurance Company Ltd. . . . 22,67,000 13. British Aviation Insurance . . . 1,000 Company Ltd. 14. Caledonian Insurance Company . . . 81,000 15. Century Insurance Company Ltd. . . . 6,04,000 16. Commercial Union Assurance . . . 85,20,000 Company Ltd. 17. Eagle Star Insurance Company Ltd. . . . 37,12,000 18. Gerling Global Reinsurance . . . 1,000 Company Ltd. 19. Great American Insurance . . . 3,81,000 Company 20. Guardian Assurance Company Ltd. . . . 19,98,000 21. Hanover Insurance Company . . . 42,13,00 22. Hartford Fire Insurance Company . . . 2,96,000 23. Home Insurance Company . . . 3,73,000 24. Legal & General Assurance Society . . . 5,28,000 Ltd. 25. Liverpool and London and Globe . . . 8,23,000 Insurance Company Ltd. 26. London Assurance . . . 12,30,000 27. London Guarantee & Accident . . . 40,000 Company Ltd. Serial Name of insurer Amount to Number be paid",
+       "pdf_page": 23
+      },
+      {
+       "id": "general-insurance-business-nationalisation-1972/sch1/46/1-3",
+       "kind": "subsection",
+       "number": "1",
+       "pdf_page": 24
+      },
+      {
+       "id": "general-insurance-business-nationalisation-1972/sch1/46/2-3",
+       "kind": "subsection",
+       "number": "2",
+       "pdf_page": 24
+      },
+      {
+       "id": "general-insurance-business-nationalisation-1972/sch1/46/3-3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "Rs. 28. London & Lancashire Insurance . . . 47,70,000 Company Ltd. 29. L’Union Fire, Accident and General . . . 1,000 Insurance Company Ltd. 30. National Employers’ Mutual . . . 3,17,003 General Insurance Association Ltd. 31. National Insurance Company of . . . 1,000 New Zealand Ltd. 32. New Hampshire Insurance . . . 19,08,000 Company 33. New Zealand Insurance Company . . . 10,84,000 Ltd. 34. Norwich Union Fire Insurance . . . 31,43,000 Society Ltd. 35. Phoenix Assurance Company Ltd. . . . 2,63,000 36. Provincial Insurance Company Ltd. . . . 1,000 37. Queensland Insurance Company . . . 10,31,000 Ltd. 38. Royal Exchange Assurance . . . 49,62,000 39. Royal Insurance Company Ltd. . . . 73,28,000 40. Scottish Union & National . . . 43,15,000 Insurance Company 41. Skandia Insurance Company Ltd. . . . 1,000 42. South British Insurance Company . . . 18,42,000 Ltd. 43. Sun Insurance Office Ltd. . . . 25,86,000 44. Switzerland General Insurance . . . 6,35,000 Company Ltd. 45. Threadneedle Insurance Company . . . 1,000 Ltd. 46. Tokio Marine & Fire Insurance . . . 92,000 Company Ltd.",
+       "pdf_page": 24
+      }
+     ]
+    },
+    {
+     "id": "general-insurance-business-nationalisation-1972/sch1/47",
+     "kind": "entry",
+     "number": "47",
+     "text": "Union Insurance Society of Canton . . . 5,89,000 Ltd.",
+     "pdf_page": 24
+    },
+    {
+     "id": "general-insurance-business-nationalisation-1972/sch1/48",
+     "kind": "entry",
+     "number": "48",
+     "text": "United Scottish Insurance Company . . . 83,000 Ltd.",
+     "pdf_page": 24
+    },
+    {
+     "id": "general-insurance-business-nationalisation-1972/sch1/49",
+     "kind": "entry",
+     "number": "49",
+     "text": "Welfare Insurance Company Ltd. . . . 1,000",
+     "pdf_page": 24
+    },
+    {
+     "id": "general-insurance-business-nationalisation-1972/sch1/50",
+     "kind": "entry",
+     "number": "50",
+     "text": "Western Assurance Company . . . 13,92,000",
+     "pdf_page": 24
+    },
+    {
+     "id": "general-insurance-business-nationalisation-1972/sch1/51",
+     "kind": "entry",
+     "number": "51",
+     "text": "Yorkshire Insurance Company Ltd. . . . 16,31,000",
+     "pdf_page": 24
+    },
+    {
+     "id": "general-insurance-business-nationalisation-1972/sch1/52",
+     "kind": "entry",
+     "number": "52",
+     "text": "Zurich Insurance Company Ltd. . . . 1,000",
+     "pdf_page": 24
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,465 @@
+{
+ "id": "disturbed-areas-special-courts-1976",
+ "title": "The Disturbed Areas (Special Courts) Act, 1976",
+ "cite_as": "Disturbed Areas (Special Courts) Act, 1976",
+ "aliases": [
+  "Disturbed Areas (Special Courts) Act"
+ ],
+ "act_number": "77 of 1976",
+ "year": 1976,
+ "status": "in_force",
+ "in_force_from": "1976-08-15",
+ "source": {
+  "url": "https://indiacode.gov.in/server/api/core/bitstreams/89caf046-7dcd-424f-ad5f-e93aad4f93fa/content",
+  "publisher": "India Code, Legislative Department, Government of India",
+  "sha256": "71f8d63d7ec2882a6d94f7f6f93700e723e0b5eab2e0e458fea961aa70baa0a7",
+  "retrieved_on": "2026-12-24"
+ },
+ "printed_contents": [
+  {
+   "number": "1",
+   "heading": "Short title, extent and commencement"
+  },
+  {
+   "number": "2",
+   "heading": "Definitions"
+  },
+  {
+   "number": "3",
+   "heading": "Declaration of an area as disturbed area"
+  },
+  {
+   "number": "4",
+   "heading": "Constitution of Special Courts"
+  },
+  {
+   "number": "5",
+   "heading": "Jurisdiction of Special Courts"
+  },
+  {
+   "number": "6",
+   "heading": "Procedure and powers of Special Courts"
+  },
+  {
+   "number": "7",
+   "heading": "Power to transfer cases to regular courts"
+  },
+  {
+   "number": "8",
+   "heading": "Appeal and revision"
+  },
+  {
+   "number": "9",
+   "heading": "Overriding effect of Act"
+  },
+  {
+   "number": "10",
+   "heading": "Saving"
+  }
+ ],
+ "provisions": [
+  {
+   "id": "disturbed-areas-special-courts-1976/preamble",
+   "kind": "preamble",
+   "text": "An Act to provide for the speedy trial of certain offences in certain areas and for matters connected therewith. BE it enacted by Parliament in the Twenty-seventh Year of the Republic of India as follows:—",
+   "pdf_page": 4
+  },
+  {
+   "id": "disturbed-areas-special-courts-1976/s1",
+   "kind": "section",
+   "number": "1",
+   "heading": "Short title, extent and commencement",
+   "pdf_page": 4,
+   "children": [
+    {
+     "id": "disturbed-areas-special-courts-1976/s1/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "This Act may be called the Disturbed Areas (Special Courts) Act, 1976.",
+     "pdf_page": 4
+    },
+    {
+     "id": "disturbed-areas-special-courts-1976/s1/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "It extends to the whole of India .",
+     "pdf_page": 4,
+     "amendment_notes": [
+      "The words “except the State of Jammu and Kashmir” omitted by Act 34 of 2019, s. 95 and Sch. V (w.e.f. 31-10-2019)."
+     ]
+    },
+    {
+     "id": "disturbed-areas-special-courts-1976/s1/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "It shall come into force on such date as the Central Government may, by notification in the Official Gazette, appoint and different dates may be appointed for different States or for different parts thereof.",
+     "pdf_page": 4,
+     "amendment_notes": [
+      "15th August, 1976, vide Notifn. No. S.O. 549(E), dated 13th August, 1976, see Gazette of India, Extraordinary, Part II, sec. 3(ii)."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "disturbed-areas-special-courts-1976/s2",
+   "kind": "section",
+   "number": "2",
+   "heading": "Definitions",
+   "text": "In this Act, unless the context otherwise requires,—",
+   "pdf_page": 4,
+   "children": [
+    {
+     "id": "disturbed-areas-special-courts-1976/s2/a",
+     "kind": "clause",
+     "number": "a",
+     "text": "“Code” means the Code of Criminal Procedure, 1973 (2 of 1974);",
+     "pdf_page": 4
+    },
+    {
+     "id": "disturbed-areas-special-courts-1976/s2/b",
+     "kind": "clause",
+     "number": "b",
+     "text": "“disturbed area” means an area declared as a disturbed area under section 3;",
+     "pdf_page": 4
+    },
+    {
+     "id": "disturbed-areas-special-courts-1976/s2/c",
+     "kind": "clause",
+     "number": "c",
+     "text": "period of disturbance, in relation to a disturbed area, means the period during which it is to be a disturbed area for the purposes of section 3;",
+     "pdf_page": 4
+    },
+    {
+     "id": "disturbed-areas-special-courts-1976/s2/d",
+     "kind": "clause",
+     "number": "d",
+     "text": "“scheduled offence” means an offence specified in the Schedule being an offence forming part or arising out of, or connected with, any such disturbance as is referred to in section 3;",
+     "pdf_page": 4
+    },
+    {
+     "id": "disturbed-areas-special-courts-1976/s2/e",
+     "kind": "clause",
+     "number": "e",
+     "text": "“Special Court” means a Special Court constituted under section 4;",
+     "pdf_page": 4
+    },
+    {
+     "id": "disturbed-areas-special-courts-1976/s2/f",
+     "kind": "clause",
+     "number": "f",
+     "text": "words and expressions used but not defined in this Act, and defined in the Code shall have the meanings respectively assigned to them in the Code.",
+     "pdf_page": 4
+    }
+   ]
+  },
+  {
+   "id": "disturbed-areas-special-courts-1976/s3",
+   "kind": "section",
+   "number": "3",
+   "heading": "Declaration of an area as disturbed area",
+   "pdf_page": 4,
+   "children": [
+    {
+     "id": "disturbed-areas-special-courts-1976/s3/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "Where a State Government is satisfied that—",
+     "pdf_page": 4,
+     "children": [
+      {
+       "id": "disturbed-areas-special-courts-1976/s3/1/i",
+       "kind": "subclause",
+       "number": "i",
+       "text": "there was, or",
+       "pdf_page": 4
+      },
+      {
+       "id": "disturbed-areas-special-courts-1976/s3/1/ii",
+       "kind": "subclause",
+       "number": "ii",
+       "text": "there is, in any area within a State extensive disturbance of the public peace and tranquillity, by reason of differences or disputes between members of different religious, racial, language or regional groups or castes or communities, it may, by notification in the Official Gazette, declare such area to be a disturbed area.",
+       "pdf_page": 4
+      }
+     ]
+    },
+    {
+     "id": "disturbed-areas-special-courts-1976/s3/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "A notification issued under sub-section (1) in respect of any area shall specify the period during which the area shall, for the purposes of this section, be a disturbed area and where the State Government is satisfied that there was such disturbance of public peace and tranquillity as is referred to in sub-section (1) in that area from any date prior to the issue of such notification, the period specified in the notification may commence from that date:",
+     "pdf_page": 4,
+     "children": [
+      {
+       "id": "disturbed-areas-special-courts-1976/s3/2/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that— (a) no period commencing from a date earlier than three months before the date of publication of the notification shall be specified therein; and (b) so much of the period specified in such notification as is subsequent to the date of publication of the notification shall not, in the first instance, exceed three months but the State Government may amend such notification to extend such period from time to time by any period not exceeding three months at any one time if in the opinion of the State Government there continues to be in such area such disturbance of public peace and tranquillity as is referred to in sub-section (1):",
+       "pdf_page": 4
+      },
+      {
+       "id": "disturbed-areas-special-courts-1976/s3/2/proviso-2",
+       "kind": "proviso",
+       "text": "Provided further that where the State Government is satisfied that there is no longer such disturbance of public peace and tranquillity as is referred to in sub-section (1) in such area, it shall amend the notification issued under that sub-section in respect of that area to limit the period specified therein (whether originally or by amendment under the preceding proviso) accordingly.",
+       "pdf_page": 5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "disturbed-areas-special-courts-1976/s4",
+   "kind": "section",
+   "number": "4",
+   "heading": "Constitution of Special Courts",
+   "pdf_page": 5,
+   "children": [
+    {
+     "id": "disturbed-areas-special-courts-1976/s4/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "The State Government may, for the purpose of providing speedy trial of scheduled offences committed in disturbed areas, by notification in the Official Gazette, constitute as many Special Courts as may be necessary in or in relation to such disturbed area or areas as may be specified in the notification.",
+     "pdf_page": 5
+    },
+    {
+     "id": "disturbed-areas-special-courts-1976/s4/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "A Special Court shall consist of a single judge who shall be appointed by the High Court upon a request made by the State Government.",
+     "pdf_page": 5,
+     "children": [
+      {
+       "id": "disturbed-areas-special-courts-1976/s4/2/explanation-1",
+       "kind": "explanation",
+       "text": "In this sub-section, the word “appoint” shall have the meaning given to it in the Explanation to section 9 of the Code.",
+       "pdf_page": 5
+      }
+     ]
+    },
+    {
+     "id": "disturbed-areas-special-courts-1976/s4/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "A person shall not be qualified for appointment as a judge of a Special Court unless—",
+     "pdf_page": 5,
+     "children": [
+      {
+       "id": "disturbed-areas-special-courts-1976/s4/3/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "he is qualified for appointment as a judge of a High Court, or",
+       "pdf_page": 5
+      },
+      {
+       "id": "disturbed-areas-special-courts-1976/s4/3/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "he has, for a period of not less than one year, been a Sessions Judge or an Additional Sessions Judge.",
+       "pdf_page": 5
+      }
+     ]
+    },
+    {
+     "id": "disturbed-areas-special-courts-1976/s4/4",
+     "kind": "subsection",
+     "number": "4",
+     "text": "Notwithstanding anything contained in sub-section (3), a person shall not be eligible for being appointed as, and for being, a Judge of a Special Court in any State after he has attained the age at which Sessions Judges in that State have to retire from service.",
+     "pdf_page": 5
+    }
+   ]
+  },
+  {
+   "id": "disturbed-areas-special-courts-1976/s5",
+   "kind": "section",
+   "number": "5",
+   "heading": "Jurisdiction of Special Courts",
+   "pdf_page": 5,
+   "children": [
+    {
+     "id": "disturbed-areas-special-courts-1976/s5/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "Notwithstanding anything contained in the Code or any other law, a scheduled offence committed in any disturbed area at any time during the period during which it is a disturbed area shall be triable, whether during or after such period, only by the Special Court constituted in or in relation to the disturbed area in which the offence has been committed.",
+     "pdf_page": 5
+    },
+    {
+     "id": "disturbed-areas-special-courts-1976/s5/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "When trying any scheduled offence, a Special Court may also try any offence other than the scheduled offence with which the accused may, under the Code, be charged at the same trial if the offence is connected with the scheduled offence.",
+     "pdf_page": 5
+    }
+   ]
+  },
+  {
+   "id": "disturbed-areas-special-courts-1976/s6",
+   "kind": "section",
+   "number": "6",
+   "heading": "Procedure and powers of Special Courts",
+   "pdf_page": 5,
+   "children": [
+    {
+     "id": "disturbed-areas-special-courts-1976/s6/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "Every scheduled offence shall be cognizable.",
+     "pdf_page": 5
+    },
+    {
+     "id": "disturbed-areas-special-courts-1976/s6/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "A Special Court may take cognizance of any scheduled offence,—",
+     "pdf_page": 5,
+     "children": [
+      {
+       "id": "disturbed-areas-special-courts-1976/s6/2/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "where under the Code such offence is an offence triable exclusively by a Court of Session, upon its being committed to it under section 209 of the Code as if the Special Court were a Court of Session;",
+       "pdf_page": 5
+      },
+      {
+       "id": "disturbed-areas-special-courts-1976/s6/2/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "in any other case, upon a police report of the facts together with a certificate from the public prosecutor to the effect that the offence is triable exclusively by the Special Court.",
+       "pdf_page": 5
+      }
+     ]
+    },
+    {
+     "id": "disturbed-areas-special-courts-1976/s6/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "Where a scheduled offence is an offence triable exclusively by a Court of Session under the Code, a Special Court shall have all the powers of a Court of Session and shall try such offence as if it were a Court of Session, so far as may be in accordance with the procedure prescribed in the Code for trial before a Court of Session.",
+     "pdf_page": 5
+    },
+    {
+     "id": "disturbed-areas-special-courts-1976/s6/4",
+     "kind": "subsection",
+     "number": "4",
+     "text": "Where a scheduled offence is an offence which is punishable with imprisonment for a term exceeding three years but which, according to the provisions of the Code, is not an offence triable exclusively by a Court of Session, a Special Court may on taking cognizance of the offences perform the functions of a Magistrate under section 207 of the Code and thereafter try such offence so far as may be in accordance with the procedure prescribed in the Code for trial before a Court of Session as if the Special Court were a Court of Session and the case had been committed to it for trial under the provisions of the Code.",
+     "pdf_page": 6
+    },
+    {
+     "id": "disturbed-areas-special-courts-1976/s6/5",
+     "kind": "subsection",
+     "number": "5",
+     "text": "Where a scheduled offence is punishable with imprisonment for a term not exceeding three years or with fine or with both, a Special Court may, notwithstanding anything contained in sub-section (1) of section 260 or section 262 of the Code, try the offence in a summary way in accordance with the procedure prescribed in the Code and the provisions of sections 263 to 265 of the Code, shall so far as may be, apply to such trial:",
+     "pdf_page": 6,
+     "children": [
+      {
+       "id": "disturbed-areas-special-courts-1976/s6/5/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that when, in the course of a summary trial under this sub-section, it appears to the Special Court that the nature of the case is such that it is undesirable to try it summarily, the Special Court shall recall any witnesses who may have been examined and proceed to re-hear the case in the manner provided by the provisions of the Code for the trial of such offence and the said provisions shall apply to and in relation to a Special Court as they apply to and in relation to a Magistrate:",
+       "pdf_page": 6
+      },
+      {
+       "id": "disturbed-areas-special-courts-1976/s6/5/proviso-2",
+       "kind": "proviso",
+       "text": "Provided further that in the case of any conviction in a summary trial under this section, it shall be lawful for a Special Court to pass a sentence of imprisonment for a term not exceeding two years.",
+       "pdf_page": 6
+      }
+     ]
+    },
+    {
+     "id": "disturbed-areas-special-courts-1976/s6/6",
+     "kind": "subsection",
+     "number": "6",
+     "text": "A Special Court may, with a view to obtaining the evidence of any person suspected to have been directly or indirectly concerned in, or privy to, an offence, tender a pardon to such person on condition of his making a full and true disclosure of the whole circumstances within his knowledge relating to the offence and to every other person concerned whether as principal or abettor in the commission thereof and any pardon so tendered shall, for the purposes of section 308 of the Code, be deemed to have been tendered under section 307 thereof.",
+     "pdf_page": 6
+    }
+   ]
+  },
+  {
+   "id": "disturbed-areas-special-courts-1976/s7",
+   "kind": "section",
+   "number": "7",
+   "heading": "Power to transfer cases to regular courts",
+   "text": "Where, after taking cognizance of any offence, a Special Court is of opinion that the offence is not a scheduled offence, it shall, notwithstanding that it has no Jurisdiction to try the case, transfer the case for trial to any court having jurisdiction under the Code and the court to which the case is transferred may proceed with the case as if it had taken cognizance of the offence.",
+   "pdf_page": 6
+  },
+  {
+   "id": "disturbed-areas-special-courts-1976/s8",
+   "kind": "section",
+   "number": "8",
+   "heading": "Appeal and revision",
+   "text": "The High Court may exercise, so far as they may be applicable, all the powers conferred by Chapters XXIX and XXX of the Code on a High Court, as if a Special Court is a Court of Session trying cases within the local limits of the jurisdiction of the High Court.",
+   "pdf_page": 6
+  },
+  {
+   "id": "disturbed-areas-special-courts-1976/s9",
+   "kind": "section",
+   "number": "9",
+   "heading": "Overriding effect of Act",
+   "pdf_page": 6,
+   "children": [
+    {
+     "id": "disturbed-areas-special-courts-1976/s9/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "The provisions of this Act shall have notwithstanding anything contained in the Code or any other law, but save as expressly provided in this Act, the provisions of the Code shall, in so far as they are not inconsistent with the provisions of this Act, apply to the proceedings before a Special Court; and for the purposes of the said provisions of the Code, the Special Court shall be deemed to be a Court of Session and the person conducting a prosecution before a Special Court shall be deemed to be a public prosecutor.",
+     "pdf_page": 6
+    },
+    {
+     "id": "disturbed-areas-special-courts-1976/s9/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "In particular and without prejudice to the generality of the provisions contained in sub-section (1), the provisions of sections 326 and 475 of the Code shall, so far as may be, apply to the proceedings before a Special Court, and for this purpose references in those provisions to a Magistrate shall be construed as references to the Special Court.",
+     "pdf_page": 6
+    }
+   ]
+  },
+  {
+   "id": "disturbed-areas-special-courts-1976/s10",
+   "kind": "section",
+   "number": "10",
+   "heading": "Saving",
+   "pdf_page": 6,
+   "children": [
+    {
+     "id": "disturbed-areas-special-courts-1976/s10/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "Nothing in this Act shall affect the jurisdiction exercisable by, or the procedure applicable to, any court or other authority under any law relating to the naval, military or air forces or any other armed forces of the Union.",
+     "pdf_page": 6
+    },
+    {
+     "id": "disturbed-areas-special-courts-1976/s10/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "For the removal of doubts, it is hereby declared that for the purposes of any such law as is referred to in sub-section (1), a Special Court shall be deemed to be a court of ordinary criminal justice.",
+     "pdf_page": 6
+    }
+   ]
+  },
+  {
+   "id": "disturbed-areas-special-courts-1976/sch1",
+   "kind": "schedule",
+   "text": "[See section 2(d)]",
+   "pdf_page": 7,
+   "children": [
+    {
+     "id": "disturbed-areas-special-courts-1976/sch1/1",
+     "kind": "entry",
+     "number": "1",
+     "text": "Offences under the following provisions of the Indian Penal Code (45 of 1860):— Section 120B; Sections 143 to 145, 147, 148, 151 to 155, 157, 158 and 160; Sections 182, 183, 186 to 190; Sections 193 to 195, 199, 201 to 203, 211 to 214, 216, 216A and 225; Sections 295 to 298; Sections 302, 303, 304, 307, 308, 323 to 335, 341 to 348, 352 to 358, 363 to 369 and 376; Sections 379, 380, 382, 384 to 387, 392 to 399, 402, 411, 412, 426, 427, 431, 435, 436, 440, 447 to 462; Sections 504 to 506 and 509.",
+     "pdf_page": 7
+    },
+    {
+     "id": "disturbed-areas-special-courts-1976/sch1/2",
+     "kind": "entry",
+     "number": "2",
+     "text": "Offences under the following provisions of the Arms Act, 1959 (54 of 1959):— Sections 25 to 30.",
+     "pdf_page": 7
+    },
+    {
+     "id": "disturbed-areas-special-courts-1976/sch1/3",
+     "kind": "entry",
+     "number": "3",
+     "text": "Offences under the following provisions of the Indian Explosives Act, 1884 (4 of 1884):— Sections 6(3) and 8(2).",
+     "pdf_page": 7
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1245 @@
+{
+ "id": "coir-industry-1953",
+ "title": "The Coir Industry Act, 1953",
+ "cite_as": "Coir Industry Act, 1953",
+ "aliases": [
+  "Coir Industry Act"
+ ],
+ "act_number": "45 of 1953",
+ "year": 1953,
+ "status": "in_force",
+ "in_force_from": "1954-02-09",
+ "source": {
+  "url": "https://indiacode.gov.in/server/api/core/bitstreams/75a261a9-00cb-490f-af35-172332b37d55/content",
+  "publisher": "India Code, Legislative Department, Government of India",
+  "sha256": "4e2aea5693411a4e045d8bc43446fdec0c777dbf62d43ee758383afaf9951eb4",
+  "retrieved_on": "2026-12-24"
+ },
+ "printed_contents": [
+  {
+   "number": "1",
+   "heading": "Short title, extent and commencement"
+  },
+  {
+   "number": "2",
+   "heading": "Declaration as to expediency of control by the Union"
+  },
+  {
+   "number": "3",
+   "heading": "Definitions"
+  },
+  {
+   "number": "4",
+   "heading": "Establishment and constitution of the Coir Board"
+  },
+  {
+   "number": "5",
+   "heading": "Vacancies, etc., not to invalidate acts and proceedings"
+  },
+  {
+   "number": "6",
+   "heading": "Salary and allowances of Chairman"
+  },
+  {
+   "number": "7",
+   "heading": "Vice-Chairman"
+  },
+  {
+   "number": "8",
+   "heading": "Executive and other Committees"
+  },
+  {
+   "number": "9",
+   "heading": "Secretary and staff"
+  },
+  {
+   "number": "10",
+   "heading": "Functions of the Board"
+  },
+  {
+   "number": "11",
+   "heading": "Dissolution of the Board"
+  },
+  {
+   "number": "12",
+   "heading": "Control of export of coir fibre, coir yarn and coir products"
+  },
+  {
+   "number": "13",
+   "heading": "Imposition of a duty of customs on export of coir fibre, coir yarn and coir products"
+  },
+  {
+   "number": "14",
+   "heading": "Payment of proceeds of cess to the Board"
+  },
+  {
+   "number": "14A",
+   "heading": "Grant by the Central Government to the Board"
+  },
+  {
+   "number": "15",
+   "heading": "Constitution of Fund"
+  },
+  {
+   "number": "16",
+   "heading": "Borrowing powers of Board"
+  },
+  {
+   "number": "17",
+   "heading": "Accounts and audit"
+  },
+  {
+   "number": "18",
+   "heading": "General control over acts and proceedings of the Board"
+  },
+  {
+   "number": "19",
+   "heading": "Report and returns"
+  },
+  {
+   "number": "20",
+   "heading": "[Omitted.]"
+  },
+  {
+   "number": "21",
+   "heading": "[Omitted.]"
+  },
+  {
+   "number": "22",
+   "heading": "[Omitted.]"
+  },
+  {
+   "number": "23",
+   "heading": "Protection of action taken in good faith"
+  },
+  {
+   "number": "24",
+   "heading": "Power to delegate"
+  },
+  {
+   "number": "25",
+   "heading": "Suspension of operation of Act"
+  },
+  {
+   "number": "26",
+   "heading": "Power of Central Government to make rules"
+  },
+  {
+   "number": "27",
+   "heading": "Power of Board to make by-laws"
+  }
+ ],
+ "provisions": [
+  {
+   "id": "coir-industry-1953/preamble",
+   "kind": "preamble",
+   "text": "BE it enacted by Parliament as follows:—",
+   "pdf_page": 5
+  },
+  {
+   "id": "coir-industry-1953/ch1",
+   "kind": "chapter",
+   "number": "I",
+   "heading": "PRELIMANARY",
+   "pdf_page": 5,
+   "children": [
+    {
+     "id": "coir-industry-1953/s1",
+     "kind": "section",
+     "number": "1",
+     "heading": "Short title, extent and commencement",
+     "pdf_page": 5,
+     "children": [
+      {
+       "id": "coir-industry-1953/s1/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "This Act may be called the Coir Industry Act, 1953.",
+       "pdf_page": 5
+      },
+      {
+       "id": "coir-industry-1953/s1/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "It extends to the whole of India except the State of Jammu and Kashmir*.",
+       "pdf_page": 5
+      },
+      {
+       "id": "coir-industry-1953/s1/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "It shall come into force on such date as the Central Government may, by notification in the Official Gazette, appoint.",
+       "pdf_page": 5,
+       "amendment_notes": [
+        "9th February, 1954, vide notification No. S.R.O. 470, dated 9th February, 1954, see Gazette of India, Extraordinary Part I, s. 3(ii), this Act has been extended in its application to the Union territory Goa, Daman and Diu by the Act 11 of 1963, s. 3 and the Sch. (w.e.f. 1-2-1965)."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "coir-industry-1953/s2",
+     "kind": "section",
+     "number": "2",
+     "heading": "Declaration as to expediency of control by the Union",
+     "text": "It is hereby declared that it is expedient in the public interest that the Union should take under its control the coir industry.",
+     "pdf_page": 5
+    },
+    {
+     "id": "coir-industry-1953/s3",
+     "kind": "section",
+     "number": "3",
+     "heading": "Definitions",
+     "text": "In this Act, unless the context otherwise requires,—",
+     "pdf_page": 5,
+     "children": [
+      {
+       "id": "coir-industry-1953/s3/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "“Board” means the Coir Board constituted under section 4;",
+       "pdf_page": 5
+      },
+      {
+       "id": "coir-industry-1953/s3/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "“cess” means the customs duty imposed by section 13;",
+       "pdf_page": 5
+      },
+      {
+       "id": "coir-industry-1953/s3/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "“coir” or “coir fiber” means the fiber extracted from the husk of the coconut;",
+       "pdf_page": 5
+      },
+      {
+       "id": "coir-industry-1953/s3/d",
+       "kind": "clause",
+       "number": "d",
+       "text": "“coir products” means mats and mattings, rugs and carpets, ropes and other articles manufactured wholly or partly from coir or coir yarn;",
+       "pdf_page": 5
+      },
+      {
+       "id": "coir-industry-1953/s3/e",
+       "kind": "clause",
+       "number": "e",
+       "text": "“coir yarn” means yarn obtained by the spinning of coir;",
+       "pdf_page": 5
+      },
+      {
+       "id": "coir-industry-1953/s3/f",
+       "kind": "clause",
+       "number": "f",
+       "text": "“export” with its grammatical variations and cognate expressions means to take out of the territories to which this Act extends by land, sea or air to any place outside India other than a country or territory notified in this behalf by the Central Government by notification in the Official Gazette;",
+       "pdf_page": 5
+      },
+      {
+       "id": "coir-industry-1953/s3/g",
+       "kind": "clause",
+       "number": "g",
+       "text": "“Fund” means the Coir Fund referred to in section 15;",
+       "pdf_page": 5
+      },
+      {
+       "id": "coir-industry-1953/s3/h",
+       "kind": "clause",
+       "number": "h",
+       "text": "“husks” means coconut husks, both raw and retied;",
+       "pdf_page": 5
+      },
+      {
+       "id": "coir-industry-1953/s3/i",
+       "kind": "clause",
+       "number": "i",
+       "text": "“member” means a member of the Board;",
+       "pdf_page": 5
+      },
+      {
+       "id": "coir-industry-1953/s3/j",
+       "kind": "clause",
+       "number": "j",
+       "text": "“prescribed” means prescribed by rules made under this Act.",
+       "pdf_page": 5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "coir-industry-1953/ch2",
+   "kind": "chapter",
+   "number": "II",
+   "heading": "THE COIR BOARD",
+   "pdf_page": 5,
+   "children": [
+    {
+     "id": "coir-industry-1953/s4",
+     "kind": "section",
+     "number": "4",
+     "heading": "Establishment and constitution of the Coir Board",
+     "pdf_page": 5,
+     "children": [
+      {
+       "id": "coir-industry-1953/s4/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "With effect from such date as the Central Government may, by notification in the Official Gazette, specify in this behalf, there shall be established for the purposes of this Act a Board to be called the Coir Board.",
+       "pdf_page": 5
+      },
+      {
+       "id": "coir-industry-1953/s4/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The Board shall be a body corporate by the name aforesaid, having perpetual succession and a common seal with power to acquire, hold and dispose of property, both movable and immovable, and to contract, and shall, by the said name, sue and be sued.",
+       "pdf_page": 5
+      },
+      {
+       "id": "coir-industry-1953/s4/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "The Board shall consist of a Chairman and such number of other members not exceeding forty as the Central Government may think expedient, to be appointed by that Government by notification in the Official Gazette from among persons who are in its opinion capable of representing—",
+       "pdf_page": 5,
+       "children": [
+        {
+         "id": "coir-industry-1953/s4/3/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "growers of coconuts and producers of husks and coir yarn;",
+         "pdf_page": 6
+        },
+        {
+         "id": "coir-industry-1953/s4/3/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "persons engaged in the production of husks, coir and coir yarn and in the manufacture of coir products;",
+         "pdf_page": 6
+        },
+        {
+         "id": "coir-industry-1953/s4/3/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "manufacturers of coir products;",
+         "pdf_page": 6
+        },
+        {
+         "id": "coir-industry-1953/s4/3/d",
+         "kind": "clause",
+         "number": "d",
+         "text": "dealers in coir, coir yarn and coir products, including both exporters and internal traders;",
+         "pdf_page": 6
+        },
+        {
+         "id": "coir-industry-1953/s4/3/e",
+         "kind": "clause",
+         "number": "e",
+         "text": "Parliament;",
+         "pdf_page": 6
+        },
+        {
+         "id": "coir-industry-1953/s4/3/f",
+         "kind": "clause",
+         "number": "f",
+         "text": "the Governments of the principal coconut growing States;",
+         "pdf_page": 6
+        },
+        {
+         "id": "coir-industry-1953/s4/3/g",
+         "kind": "clause",
+         "number": "g",
+         "text": "such other persons or class of persons who, in the opinion of the Central Government, ought to be represented on the Board.",
+         "pdf_page": 6
+        }
+       ]
+      },
+      {
+       "id": "coir-industry-1953/s4/4",
+       "kind": "subsection",
+       "number": "4",
+       "text": "The number of persons to be appointed as members from each of the categories specified in sub-section (3), the term of offices of, the procedure to be followed in the discharge of their functions by, and the manner of filling vacancies among, the members of the Board shall be such as may be prescribed.",
+       "pdf_page": 6
+      },
+      {
+       "id": "coir-industry-1953/s4/5",
+       "kind": "subsection",
+       "number": "5",
+       "text": "Any officer of the Central Government when deputed by that Government in this behalf shall have the right to attend meetings of the Board and take part in the proceedings thereof but shall not be entitled to vote.",
+       "pdf_page": 6
+      }
+     ]
+    },
+    {
+     "id": "coir-industry-1953/s5",
+     "kind": "section",
+     "number": "5",
+     "heading": "Vacancies, etc., not to invalidate acts and proceedings",
+     "text": "No act or proceeding taken by the Board under this Act shall be questioned on the ground merely of—",
+     "pdf_page": 6,
+     "children": [
+      {
+       "id": "coir-industry-1953/s5/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "the existence of any vacancy in, or defect in the Constitution of, the Board; or",
+       "pdf_page": 6
+      },
+      {
+       "id": "coir-industry-1953/s5/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "any omission, defect or irregularity not affecting the merits of the case.",
+       "pdf_page": 6
+      }
+     ]
+    },
+    {
+     "id": "coir-industry-1953/s6",
+     "kind": "section",
+     "number": "6",
+     "heading": "Salary and allowances of Chairman",
+     "text": "The Chairman shall be entitled to such salary and allowances and shall be subject to such conditions of service in respect of leave, pension, provident fund and other matters as may from time to time be fixed by the Central Government.",
+     "pdf_page": 6
+    },
+    {
+     "id": "coir-industry-1953/s7",
+     "kind": "section",
+     "number": "7",
+     "heading": "Vice-Chairman",
+     "text": "The Board shall elect from among its members a Vice-Chairman, who shall exercise such of the powers and discharge such of the duties of the Chairman as may be prescribed or as may be delegated to him by the Chairman.",
+     "pdf_page": 6
+    },
+    {
+     "id": "coir-industry-1953/s8",
+     "kind": "section",
+     "number": "8",
+     "heading": "Executive and other Committees",
+     "pdf_page": 6,
+     "children": [
+      {
+       "id": "coir-industry-1953/s8/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "There shall be an Executive Committee of the Board for the purpose of exercising such of the powers and performing such of the duties of the Board as may be prescribed or as the Board may delegate to it.",
+       "pdf_page": 6
+      },
+      {
+       "id": "coir-industry-1953/s8/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The Executive Committee shall consist of—",
+       "pdf_page": 6,
+       "children": [
+        {
+         "id": "coir-industry-1953/s8/2/i",
+         "kind": "subclause",
+         "number": "i",
+         "text": "the Chairman,",
+         "pdf_page": 6
+        },
+        {
+         "id": "coir-industry-1953/s8/2/ii",
+         "kind": "subclause",
+         "number": "ii",
+         "text": "the Vice-Chairman, and",
+         "pdf_page": 6
+        },
+        {
+         "id": "coir-industry-1953/s8/2/iii",
+         "kind": "subclause",
+         "number": "iii",
+         "text": "five other members elected by the members of the Board, from among themselves of whom not more than two shall be Government officials and one shall be from among the members representing persons engaged in the production of husks, coir and coir yarn and in the manufacture of coir products.",
+         "pdf_page": 6
+        }
+       ]
+      },
+      {
+       "id": "coir-industry-1953/s8/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "Subject to such control and restrictions as may be prescribed, the Board may constitute other standing committees or ad hoc committes for exercising any power or discharging any duty of the Board or for enquiring into or reporting and advising on any matter which the Board may refer to them.",
+       "pdf_page": 6
+      },
+      {
+       "id": "coir-industry-1953/s8/4",
+       "kind": "subsection",
+       "number": "4",
+       "text": "A Standing Committee shall consist exclusively of members of the Board.",
+       "pdf_page": 6
+      },
+      {
+       "id": "coir-industry-1953/s8/5",
+       "kind": "subsection",
+       "number": "5",
+       "text": "An ad hoc Committee may include persons who are not members of the Board, but their number shall be less than one-half of its strength.",
+       "pdf_page": 6
+      }
+     ]
+    },
+    {
+     "id": "coir-industry-1953/s9",
+     "kind": "section",
+     "number": "9",
+     "heading": "Secretary and staff",
+     "pdf_page": 6,
+     "children": [
+      {
+       "id": "coir-industry-1953/s9/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The Central Government shall, after consulting the Board, appoint a Secretary to the Board who shall exercise such powers and perform such duties as may be prescribed or as may be delegated to him by the Board or the Chairman.",
+       "pdf_page": 6
+      },
+      {
+       "id": "coir-industry-1953/s9/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Subject to such control and restrictions as may be prescribed, the Board may appoint such officers and employees as may be necessary for the efficient performance of its functions and pay them such salaries and allowances as it may determine from time to time.",
+       "pdf_page": 7
+      },
+      {
+       "id": "coir-industry-1953/s9/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "The Chairman, Secretary and other officers and employees of the Board shall not undertake any work unconnected with their duties under this Act except with the permission of the Central Government.",
+       "pdf_page": 7
+      }
+     ]
+    },
+    {
+     "id": "coir-industry-1953/s10",
+     "kind": "section",
+     "number": "10",
+     "heading": "Functions of the Board",
+     "pdf_page": 7,
+     "children": [
+      {
+       "id": "coir-industry-1953/s10/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "It shall be the duty of the Board to promote by such measures as it thinks fit the development under the control of the Central Government of the coir industry.",
+       "pdf_page": 7
+      },
+      {
+       "id": "coir-industry-1953/s10/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Without prejudice to the generality of the provisions of sub-section (1), the measures referred to therein may relate to—",
+       "pdf_page": 7,
+       "children": [
+        {
+         "id": "coir-industry-1953/s10/2/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "promoting exports of coir yarn and coir products, and carrying on propaganda for that purpose;",
+         "pdf_page": 7
+        },
+        {
+         "id": "coir-industry-1953/s10/2/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "regulating under the supervision of the Central Government the production of husks, coir yarn and coir products by registering coir spindles and looms for manufacturing coir products as also manufacturers of coir products, licensing exporters of coir, coir yarn and coir products and taking such other appropriate steps as may be prescribed;",
+         "pdf_page": 7
+        },
+        {
+         "id": "coir-industry-1953/s10/2/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "undertaking, assisting or encouraging scientific, technological and economic research and maintaining and assisting in the maintenance of one or more research institutes;",
+         "pdf_page": 7
+        },
+        {
+         "id": "coir-industry-1953/s10/2/d",
+         "kind": "clause",
+         "number": "d",
+         "text": "collecting statistics from manufacturers of, and dealers in, coir products and from such other persons as may be prescribed, on any matter relating to the coir industry; the publication of statistics so collected or portions thereof or extracts therefrom;",
+         "pdf_page": 7
+        },
+        {
+         "id": "coir-industry-1953/s10/2/e",
+         "kind": "clause",
+         "number": "e",
+         "text": "fixing grade standards and arranging when necessary for inspection of coir fibre, coir yarn and coir products;",
+         "pdf_page": 7
+        },
+        {
+         "id": "coir-industry-1953/s10/2/f",
+         "kind": "clause",
+         "number": "f",
+         "text": "improving the marketing of coconut husk, coir fibre, coir yarn and coir products in India and elsewhere and preventing unfair competition;",
+         "pdf_page": 7
+        },
+        {
+         "id": "coir-industry-1953/s10/2/ff",
+         "kind": "clause",
+         "number": "ff",
+         "text": "setting up or assisting in the setting up of factories for the production of coir products with the aid of power;",
+         "pdf_page": 7,
+         "amendment_notes": [
+          "Ins. by Act 25 of 1964, s. 3 (w.e.f. 16-6-1964)."
+         ]
+        },
+        {
+         "id": "coir-industry-1953/s10/2/g",
+         "kind": "clause",
+         "number": "g",
+         "text": "promoting co-operative organisation among producers of husks, coir fibre and coir yarn and manufacturers of coir products;",
+         "pdf_page": 7
+        },
+        {
+         "id": "coir-industry-1953/s10/2/h",
+         "kind": "clause",
+         "number": "h",
+         "text": "ensuring remunerative returns to producers of husks, coir fibre and coir yarn and manufacturers of coir products;",
+         "pdf_page": 7
+        },
+        {
+         "id": "coir-industry-1953/s10/2/i",
+         "kind": "clause",
+         "number": "i",
+         "text": "licensing of retting places and warehouses and otherwise regulating the stocking and sale of coir fibre, coir yarn and coir products both for the internal market and for exports;",
+         "pdf_page": 7
+        },
+        {
+         "id": "coir-industry-1953/s10/2/j",
+         "kind": "clause",
+         "number": "j",
+         "text": "advising on all matters relating to the development of the coir industry;",
+         "pdf_page": 7
+        },
+        {
+         "id": "coir-industry-1953/s10/2/k",
+         "kind": "clause",
+         "number": "k",
+         "text": "such other matters as may be prescribed.",
+         "pdf_page": 7
+        }
+       ]
+      },
+      {
+       "id": "coir-industry-1953/s10/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "The Board shall perform its functions under this section in accordance with and subject to such rules as may be made by the Central Government.",
+       "pdf_page": 7
+      }
+     ]
+    },
+    {
+     "id": "coir-industry-1953/s11",
+     "kind": "section",
+     "number": "11",
+     "heading": "Dissolution of the Board",
+     "pdf_page": 7,
+     "children": [
+      {
+       "id": "coir-industry-1953/s11/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The Central Government may, if the Board does any act exceeding the powers conferred upon it or acts in a manner contrary to the rules or prejudicial to the interests of the industry or acts contrary to the directions given by the Central Government, call upon the Board to show cause why the Board should not be dissolved and if no explanation is offered or if the Central Government is dissatisfied with the explanation given it may suspend or dissolve the Board from such date and for such period as may be specified in the notification.",
+       "pdf_page": 7,
+       "amendment_notes": [
+        "The words “or fails to act” omitted by Act 36 of 1957, s. 3 and Sch. II (w.e.f. 17-5-1957)."
+       ]
+      },
+      {
+       "id": "coir-industry-1953/s11/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "When the Board is dissolved under the provisions of sub-section (1)—",
+       "pdf_page": 7,
+       "children": [
+        {
+         "id": "coir-industry-1953/s11/2/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "all members shall, from the date of dissolution, vacate their offices as such members;",
+         "pdf_page": 8
+        },
+        {
+         "id": "coir-industry-1953/s11/2/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "all powers and duties of the Board shall, during the period of dissolution, be exercised and performed by such person or persons as the Central Government may appoint in this behalf;",
+         "pdf_page": 8
+        },
+        {
+         "id": "coir-industry-1953/s11/2/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "all funds and other property vested in the Board shall, during the period of dissolution, vest in the Central Government; and",
+         "pdf_page": 8
+        },
+        {
+         "id": "coir-industry-1953/s11/2/d",
+         "kind": "clause",
+         "number": "d",
+         "text": "as soon as the period of dissolution expires, the Board shall be reconstituted in accordance with the provisions of this Act.",
+         "pdf_page": 8
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "coir-industry-1953/ch3",
+   "kind": "chapter",
+   "number": "III",
+   "heading": "CONTROL OVER THE EXPORT OF COIR FIBRE, COIR YARN AND COIR PRODUCTS",
+   "pdf_page": 8,
+   "children": [
+    {
+     "id": "coir-industry-1953/s12",
+     "kind": "section",
+     "number": "12",
+     "heading": "Control of export of coir fibre, coir yarn and coir products",
+     "text": "No coir fibre, coir yarn or coir products shall be exported otherwise than under a licence issued by or on behalf of the Board in the prescribed manner, and the provisions of the Sea Customs Act, 1878 (8 of 1878) shall have effect as if the provisions made by this section had been made by notification issued under section 19 of that Act:",
+     "pdf_page": 8,
+     "children": [
+      {
+       "id": "coir-industry-1953/s12/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that nothing herein contained shall apply to any coir product dispatched out of the territories to which this Act extends by post or carried in a passenger’s luggage for his personal use:",
+       "pdf_page": 8
+      },
+      {
+       "id": "coir-industry-1953/s12/proviso-2",
+       "kind": "proviso",
+       "text": "Provided further that the Central Government may exempt from the operation of this section either absolutely or subject to specified conditions, the export of any coir fibre, coir yarn or coir product to any foreign settlement bounded by India.",
+       "pdf_page": 8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "coir-industry-1953/ch4",
+   "kind": "chapter",
+   "number": "IV",
+   "heading": "FINANCE, ACCOUNTS AND AUDIT",
+   "pdf_page": 8,
+   "children": [
+    {
+     "id": "coir-industry-1953/s13",
+     "kind": "section",
+     "number": "13",
+     "heading": "Imposition of a duty of customs on export of coir fibre, coir yarn and coir products",
+     "pdf_page": 8,
+     "children": [
+      {
+       "id": "coir-industry-1953/s13/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "With effect from such date as may be specified by the Central Government by notification in the Official Gazette, there shall be levied and collected as a cess for the purposes of this Act a duty of customs on all coir fibre, coir yarn and coir products which are exported, at such rate not exceeding two rupees per quintal as the Central Government may, by the same or a like notification from time to time, fix.",
+       "pdf_page": 8,
+       "amendment_notes": [
+        "Subs. by Act 40 of 1960, s. 9, for the words “at such rate not exceeding one rupee per hundred weight” (w.e.f. 1-10-1960)."
+       ]
+      },
+      {
+       "id": "coir-industry-1953/s13/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The cess levied under sub-section (1) shall be in addition to any other duty leviable under the Indian Tariff Act, 1934 (32 of 1934) or any other law for the time being in force and shall be collected by such agencies and in such manner as may be prescribed.",
+       "pdf_page": 8
+      }
+     ]
+    },
+    {
+     "id": "coir-industry-1953/s14",
+     "kind": "section",
+     "number": "14",
+     "heading": "Payment of proceeds of cess to the Board",
+     "text": "The proceeds of the cess levied under sub-section (1) of section 13 shall first be credited to the Consolidated Fund of India and the Central Government may thereafter from time to time pay to the Board from and out of such proceeds such sums of money as it may think fit after deducting the expenses of collection.",
+     "pdf_page": 8
+    },
+    {
+     "id": "coir-industry-1953/s14a",
+     "kind": "section",
+     "number": "14A",
+     "heading": "Grant by the Central Government to the Board",
+     "text": "The Central Government may, after due appropriation made by Parliament by law in this behalf, pay to the Board by way of grants, such sums of money as the Central Government may consider necessary.",
+     "pdf_page": 8,
+     "amendment_notes": [
+      "Ins. by Act 25 of 1964, s. 4 (w.e.f. 16-6-1964)."
+     ]
+    },
+    {
+     "id": "coir-industry-1953/s15",
+     "kind": "section",
+     "number": "15",
+     "heading": "Constitution of Fund",
+     "pdf_page": 8,
+     "children": [
+      {
+       "id": "coir-industry-1953/s15/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "There shall be formed by the Board a Fund to be called the Coir Fund and there shall be credited thereto—",
+       "pdf_page": 8,
+       "children": [
+        {
+         "id": "coir-industry-1953/s15/1/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "the proceeds of the cess made over to the Board by the Central Government;",
+         "pdf_page": 8
+        },
+        {
+         "id": "coir-industry-1953/s15/1/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "any other fee that may be levied and collected under this Act or the rules made thereunder;",
+         "pdf_page": 8
+        },
+        {
+         "id": "coir-industry-1953/s15/1/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "any sum of money that may be paid by way of grants under section 14A.",
+         "pdf_page": 8,
+         "amendment_notes": [
+          "Ins. by s. 5, ibid. (w.e.f. 16-6-1964)."
+         ]
+        }
+       ]
+      },
+      {
+       "id": "coir-industry-1953/s15/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The Fund shall be applied towards meeting the expenses of the Board and the cost of the measures referred to in section 10.",
+       "pdf_page": 8
+      }
+     ]
+    },
+    {
+     "id": "coir-industry-1953/s16",
+     "kind": "section",
+     "number": "16",
+     "heading": "Borrowing powers of Board",
+     "text": "Subject to such rules as may be made in this behalf, the Board shall have power to borrow on the security of the Fund or any other asset for any purposes for which the Fund may be applied.",
+     "pdf_page": 8
+    },
+    {
+     "id": "coir-industry-1953/s17",
+     "kind": "section",
+     "number": "17",
+     "heading": "Accounts and audit",
+     "pdf_page": 9,
+     "amendment_notes": [
+      "Subs. by Act 25 of 1964, s. 6, for section 17 (w.e.f. 16-6-1964)."
+     ],
+     "children": [
+      {
+       "id": "coir-industry-1953/s17/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The Board shall maintain proper accounts and other relevant records and prepare an annual statement of accounts, including the profit and loss account and the balance-sheet in such form as may be prescribed by the Central Government in consultation with the Comptroller and Auditor-General of India.",
+       "pdf_page": 9
+      },
+      {
+       "id": "coir-industry-1953/s17/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The accounts of the Board shall be audited by the Comptroller and Auditor-General of India at such intervals as may be prescribed by him and any expenditure incurred in connection with such audit shall be payable by the Board to the Comptroller and Auditor-General.",
+       "pdf_page": 9
+      },
+      {
+       "id": "coir-industry-1953/s17/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "The Comptroller and Auditor-General of India and any person appointed by him in connection with the audit of the accounts of the Board shall have the same rights and privileges and authority in connection with such audit as the Comptroller and Auditor-General has in connection with the audit of Government accounts, and in particular, shall have the right to demand the production of books, accounts, connected vouchers and other documents and papers and to inspect any of the offices of the Board.",
+       "pdf_page": 9
+      },
+      {
+       "id": "coir-industry-1953/s17/4",
+       "kind": "subsection",
+       "number": "4",
+       "text": "The accounts of the Board as certified by the Comptroller and Auditor-General of India or any other person appointed by him in this behalf together with the audit report thereon shall be forwarded annually to the Central Government and that Government shall cause the same to be laid before each House of Parliament.",
+       "pdf_page": 9
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "coir-industry-1953/ch5",
+   "kind": "chapter",
+   "number": "V",
+   "heading": "CONTROL BY THE CENTRAL GOVERNMENT",
+   "pdf_page": 9,
+   "children": [
+    {
+     "id": "coir-industry-1953/s18",
+     "kind": "section",
+     "number": "18",
+     "heading": "General control over acts and proceedings of the Board",
+     "pdf_page": 9,
+     "children": [
+      {
+       "id": "coir-industry-1953/s18/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "All acts and proceedings of the Board shall be subject to the control of the Central Government which may cancel, suspend or modify as it thinks fit any action taken by the Board.",
+       "pdf_page": 9
+      },
+      {
+       "id": "coir-industry-1953/s18/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The Board shall carry out such directions as may be issued to it by the Central Government for the efficient administration of this Act.",
+       "pdf_page": 9
+      },
+      {
+       "id": "coir-industry-1953/s18/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "The records of the Board shall be open to inspection at all reasonable times by any officer authorised in this behalf by the Central Government.",
+       "pdf_page": 9
+      }
+     ]
+    },
+    {
+     "id": "coir-industry-1953/s19",
+     "kind": "section",
+     "number": "19",
+     "heading": "Report and returns",
+     "pdf_page": 9,
+     "children": [
+      {
+       "id": "coir-industry-1953/s19/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The Board shall submit to the Central Government and such other authority, as may be prescribed, an annual report on its activities and the working of this Act for the preceding year; and a copy of every such report shall, as soon as may be after it is received by the Central Government, be laid before each House of Parliament.",
+       "pdf_page": 9,
+       "amendment_notes": [
+        "Subs. by Act 41 of 1994, s. 2, for sub-section (1) (w.e.f. 8-7-1994)."
+       ]
+      },
+      {
+       "id": "coir-industry-1953/s19/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The Board shall prepare and submit such other returns relating to the coir industry as may be required by that Government from time to time.",
+       "pdf_page": 9
+      }
+     ]
+    },
+    {
+     "id": "coir-industry-1953/heading-1",
+     "kind": "heading",
+     "heading": "CHPTER VI MISCELLANOUS",
+     "pdf_page": 9,
+     "children": [
+      {
+       "id": "coir-industry-1953/s20",
+       "kind": "section",
+       "number": "20",
+       "heading": "Penalties",
+       "text": "Omitted by the Jan Vishwas (Amendment of Provisions) Act, 2026 (8 of 2026), s. 2 and Sch. (w.e.f. 22-6-2026).",
+       "pdf_page": 9,
+       "status": "omitted"
+      },
+      {
+       "id": "coir-industry-1953/s21",
+       "kind": "section",
+       "number": "21",
+       "text": "[Offences by companies.] Omitted s. 2 and Sch., ibid. (w.e.f. 22-6-2026).",
+       "pdf_page": 9
+      },
+      {
+       "id": "coir-industry-1953/s22",
+       "kind": "section",
+       "number": "22",
+       "text": "[Previous sanction of Central Government for prosecution.] Omitted s. 2 and Sch., ibid. (w.e.f. 22-6-2026).",
+       "pdf_page": 9
+      },
+      {
+       "id": "coir-industry-1953/s23",
+       "kind": "section",
+       "number": "23",
+       "heading": "Protection of action taken in good faith",
+       "text": "No suit, prosecution or other legal proceeding shall lie against any person for anything in good faith done or intended to be done under this Act or the rules made thereunder.",
+       "pdf_page": 9
+      },
+      {
+       "id": "coir-industry-1953/s24",
+       "kind": "section",
+       "number": "24",
+       "heading": "Power to delegate",
+       "text": "The Central Government may, by order notified in the Official Gazette, direct that any power exercisable by it under this Act may also be exercised in such cases and subject to such conditions, if any, as may be specified in the order by such officer or authority as may be specified therein.",
+       "pdf_page": 9
+      },
+      {
+       "id": "coir-industry-1953/s25",
+       "kind": "section",
+       "number": "25",
+       "heading": "Suspension of operation of Act",
+       "pdf_page": 10,
+       "children": [
+        {
+         "id": "coir-industry-1953/s25/1",
+         "kind": "subsection",
+         "number": "1",
+         "text": "If the Central Government is satisfied that circumstances have arisen rendering it necessary that certain of the restrictions imposed by this Act should cease to be imposed or if it considers it necessary or expedient so to do in the public interest the Central Government may, by notification in the Official Gazette, suspend or relax to a specified extent either indefinitely or for such period as may be specified in the notification the operation of all or any of the provisions of this Act.",
+         "pdf_page": 10
+        },
+        {
+         "id": "coir-industry-1953/s25/2",
+         "kind": "subsection",
+         "number": "2",
+         "text": "Where the operation of any provisions of this Act has under sub-section (1) been suspended or relaxed indefinitely, such suspension or relaxation may at any time while this Act remains in force be removed by the Central Government by notification in the Official Gazette.",
+         "pdf_page": 10
+        }
+       ]
+      },
+      {
+       "id": "coir-industry-1953/s26",
+       "kind": "section",
+       "number": "26",
+       "heading": "Power of Central Government to make rules",
+       "pdf_page": 10,
+       "children": [
+        {
+         "id": "coir-industry-1953/s26/1",
+         "kind": "subsection",
+         "number": "1",
+         "text": "The Central Government may, subject to the condition of previous publication, make rules for carrying out the purposes of this Act.",
+         "pdf_page": 10,
+         "amendment_notes": [
+          "For the Coir Industry Rules, 1957, see Gazette of India, 1954, Extraordinary, Pt. II, sec. 3. P. 1109."
+         ]
+        },
+        {
+         "id": "coir-industry-1953/s26/2",
+         "kind": "subsection",
+         "number": "2",
+         "text": "In particular, and without prejudice to the generality of the foregoing power, such rules may provide for all or any of the following matters, namely:—",
+         "pdf_page": 10,
+         "children": [
+          {
+           "id": "coir-industry-1953/s26/2/a",
+           "kind": "clause",
+           "number": "a",
+           "text": "the constitution of the Board, the number of persons to be appointed as members from each of the categories specified in sub-section (3) of section 4, the term of office and the other conditions of service of, the procedure to be followed by, and the manner of filling vacancies among, the members of the Board;",
+           "pdf_page": 10
+          },
+          {
+           "id": "coir-industry-1953/s26/2/b",
+           "kind": "clause",
+           "number": "b",
+           "text": "the circumstances in which, and the authority by which, members may be removed;",
+           "pdf_page": 10
+          },
+          {
+           "id": "coir-industry-1953/s26/2/c",
+           "kind": "clause",
+           "number": "c",
+           "text": "the holding of a minimum number of meetings every year;",
+           "pdf_page": 10
+          },
+          {
+           "id": "coir-industry-1953/s26/2/d",
+           "kind": "clause",
+           "number": "d",
+           "text": "the pay and allowances and other conditions of service of the secretary;",
+           "pdf_page": 10
+          },
+          {
+           "id": "coir-industry-1953/s26/2/e",
+           "kind": "clause",
+           "number": "e",
+           "text": "the maintenance of records of all business transacted at meetings of the Board and the submission of copies of such records to the Central Government;",
+           "pdf_page": 10
+          },
+          {
+           "id": "coir-industry-1953/s26/2/f",
+           "kind": "clause",
+           "number": "f",
+           "text": "the preparation of budget estimate of the receipts and expenditure of the Board and the authority by which such estimates should be sanctioned;",
+           "pdf_page": 10
+          },
+          {
+           "id": "coir-industry-1953/s26/2/g",
+           "kind": "clause",
+           "number": "g",
+           "text": "the conditions subject to which, and the mode in which, contracts may be made by or on behalf of the Board;",
+           "pdf_page": 10
+          },
+          {
+           "id": "coir-industry-1953/s26/2/h",
+           "kind": "clause",
+           "number": "h",
+           "text": "the powers of the Board and the Executive Committee and the Chairman, in regard to the incurring of expenditure; and the re-appropriation of estimated savings in any budget heard to another such head;",
+           "pdf_page": 10
+          },
+          {
+           "id": "coir-industry-1953/s26/2/i",
+           "kind": "clause",
+           "number": "i",
+           "text": "the conditions subject to which the Board may borrow;",
+           "pdf_page": 10
+          },
+          {
+           "id": "coir-industry-1953/s26/2/j",
+           "kind": "clause",
+           "number": "j",
+           "text": "the form and the manner in which accounts should be kept by the Board;",
+           "pdf_page": 10
+          },
+          {
+           "id": "coir-industry-1953/s26/2/k",
+           "kind": "clause",
+           "number": "k",
+           "text": "the registration of coir spindles and looms for the manufacture of coir products as also the registration of manufacturers of coir products and the conditions for such registration; the grant or issue of licences under this Act; the fees to be levied in respect of such registration and licences; and the suspension and cancellation of such registration and licences;",
+           "pdf_page": 10
+          },
+          {
+           "id": "coir-industry-1953/s26/2/l",
+           "kind": "clause",
+           "number": "l",
+           "text": "the form of applications for registration and licences under this Act and the fee, if any, to be paid in respect of any such applications;",
+           "pdf_page": 10
+          },
+          {
+           "id": "coir-industry-1953/s26/2/m",
+           "kind": "clause",
+           "number": "m",
+           "text": "the collection of any information or statistics in respect of the coir industry;",
+           "pdf_page": 10
+          },
+          {
+           "id": "coir-industry-1953/s26/2/n",
+           "kind": "clause",
+           "number": "n",
+           "text": "any other matter which is to be or may be prescribed.",
+           "pdf_page": 10
+          }
+         ]
+        },
+        {
+         "id": "coir-industry-1953/s26/3",
+         "kind": "subsection",
+         "number": "3",
+         "text": "Every rule made by the Central Government under this section shall be laid as soon as may be after it is made, before each House of Parliament while it is in session for a total period of thirty days which may be comprised in one session or in two or more successive sessions, and if before the expiry of the session immediately following the session or the successive sessions aforesaid, both Houses agree in making any modification in the rule or both Houses agree that the rule should not be made, the rule shall thereafter have effect only in such modified form or be of no effect, as the case may be; so, however, that any such modification or annulment shall be without prejudice to the validity of anything previously done under that rule.",
+         "pdf_page": 10,
+         "amendment_notes": [
+          "Subs. by Act 25 of 1964, s. 7, for sub-section (3) (w.e.f. 16-6-1964).",
+          "Subs. by Act 4 of 1986, s. 2 and the Sch., for the words “before the expiry of the session in which it is so laid or the successive sessions aforesaid” (w.e.f. 15-5-1986)."
+         ]
+        }
+       ]
+      },
+      {
+       "id": "coir-industry-1953/s27",
+       "kind": "section",
+       "number": "27",
+       "heading": "Power of Board to make by-laws",
+       "pdf_page": 11,
+       "children": [
+        {
+         "id": "coir-industry-1953/s27/1",
+         "kind": "subsection",
+         "number": "1",
+         "text": "The Board may make by-laws consistent with this Act and the rules made thereunder, to provide for,—",
+         "pdf_page": 11,
+         "children": [
+          {
+           "id": "coir-industry-1953/s27/1/a",
+           "kind": "clause",
+           "number": "a",
+           "text": "the dates, times and places of its meetings and of the meetings of the Executive and other Committees and the quorum for such meetings, and the procedure thereat;",
+           "pdf_page": 11
+          },
+          {
+           "id": "coir-industry-1953/s27/1/b",
+           "kind": "clause",
+           "number": "b",
+           "text": "the delegation of powers and duties to the Executive or any other Committee, or to its Chairman, Vice-Chairman, Secretary or any other of its officers;",
+           "pdf_page": 11
+          },
+          {
+           "id": "coir-industry-1953/s27/1/c",
+           "kind": "clause",
+           "number": "c",
+           "text": "the travelling allowances of members and of members of Committees;",
+           "pdf_page": 11
+          },
+          {
+           "id": "coir-industry-1953/s27/1/d",
+           "kind": "clause",
+           "number": "d",
+           "text": "the appointment, promotion and dismissal of its officers and other employees other than the Secretary and the creation and abolition of their posts;",
+           "pdf_page": 11
+          },
+          {
+           "id": "coir-industry-1953/s27/1/e",
+           "kind": "clause",
+           "number": "e",
+           "text": "the conditions of service of its officers and other employees other than the Secretary including their pay, leave, leave allowances, pensions, gratuities, compassionate allowances and travelling allowances and the establishment and maintenance of a provident fund for them;",
+           "pdf_page": 11
+          },
+          {
+           "id": "coir-industry-1953/s27/1/f",
+           "kind": "clause",
+           "number": "f",
+           "text": "the maintenance of its accounts;",
+           "pdf_page": 11
+          },
+          {
+           "id": "coir-industry-1953/s27/1/g",
+           "kind": "clause",
+           "number": "g",
+           "text": "the persons by whom, and the manner in which payments, deposits and investments may be made on its behalf;",
+           "pdf_page": 11
+          },
+          {
+           "id": "coir-industry-1953/s27/1/h",
+           "kind": "clause",
+           "number": "h",
+           "text": "the custody of moneys required for its current expenditure and the investment of moneys not so required;",
+           "pdf_page": 11
+          },
+          {
+           "id": "coir-industry-1953/s27/1/i",
+           "kind": "clause",
+           "number": "i",
+           "text": "the preparation of statements showing the sums allotted to departments of the Central and State Governments and other institutions.",
+           "pdf_page": 11
+          }
+         ]
+        },
+        {
+         "id": "coir-industry-1953/s27/2",
+         "kind": "subsection",
+         "number": "2",
+         "text": "No by-law shall take effect until it has been confirmed by the Central Government and published in the Official Gazette; and the Central Government, in confirming a by-law may make any change therein which appears to it to be necessary.",
+         "pdf_page": 11
+        },
+        {
+         "id": "coir-industry-1953/s27/3",
+         "kind": "subsection",
+         "number": "3",
+         "text": "The Central Government may, by notification in the Official Gazette, cancel any by-law which it has confirmed and thereupon the by-law shall cease to have effect.",
+         "pdf_page": 11
+        },
+        {
+         "id": "coir-industry-1953/s27/4",
+         "kind": "subsection",
+         "number": "4",
+         "text": "Every by-law made under this Act shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty days which may be comprised in one session or in two or more successive sessions, and if, before the expiry of the session immediately following the session or the successive sessions aforesaid, both Houses agree in making any modification in the by-law or both Houses agree that the by-law should not be made, the by-law shall thereafter have effect only in such modified form or be of no effect, as the case may be; so, however, that any such modification or annulment shall be without prejudice to the validity of anything previously done under that by-law.",
+         "pdf_page": 11,
+         "amendment_notes": [
+          "Ins. by Act 4 of 1986, s. 2 and the Sch. (w.e.f. 15-5-1986)."
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

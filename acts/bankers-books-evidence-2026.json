@@ -1,0 +1,895 @@
+{
+ "id": "bankers-books-evidence-2026",
+ "title": "The Bankers’ Books Evidence Act, 2026",
+ "cite_as": "Bankers’ Books Evidence Act, 2026",
+ "aliases": [
+  "Bankers’ Books Evidence Act"
+ ],
+ "act_number": "15 of 2026",
+ "year": 2026,
+ "status": "in_force",
+ "source": {
+  "url": "https://indiacode.gov.in/server/api/core/bitstreams/241436d0-e962-4a01-9bb6-5f880c11c10a/content",
+  "publisher": "India Code, Legislative Department, Government of India",
+  "sha256": "55cb9e5fd82dd3b876f0a8bab176d1bc8f5773b8e69fe08a88c335991d8e471d",
+  "retrieved_on": "2026-12-24"
+ },
+ "printed_contents": [
+  {
+   "number": "1",
+   "heading": "Short title and commencement"
+  },
+  {
+   "number": "2",
+   "heading": "Definitions"
+  },
+  {
+   "number": "3",
+   "heading": "Conditions for a certified copy"
+  },
+  {
+   "number": "4",
+   "heading": "Power to extend provisions of Act"
+  },
+  {
+   "number": "5",
+   "heading": "Mode of proof of entries in bankers’ books"
+  },
+  {
+   "number": "6",
+   "heading": "Admissibility of electronic or digital records"
+  },
+  {
+   "number": "7",
+   "heading": "Conditions for admissibility of records maintained in electronic or digital form"
+  },
+  {
+   "number": "8",
+   "heading": "Case in which officer of bank not compellable to produce books"
+  },
+  {
+   "number": "9",
+   "heading": "Inspection of books by order of Court"
+  },
+  {
+   "number": "10",
+   "heading": "Costs"
+  },
+  {
+   "number": "11",
+   "heading": "Order of Court to be construed as order made by specified officer"
+  },
+  {
+   "number": "12",
+   "heading": "Power of Central Government to amend Schedules"
+  },
+  {
+   "number": "13",
+   "heading": "Protection of action taken in good faith"
+  },
+  {
+   "number": "14",
+   "heading": "Power to remove difficulties"
+  },
+  {
+   "number": "15",
+   "heading": "Laying before Parliament"
+  },
+  {
+   "number": "16",
+   "heading": "Repeal and savings"
+  }
+ ],
+ "provisions": [
+  {
+   "id": "bankers-books-evidence-2026/preamble",
+   "kind": "preamble",
+   "text": "An Act to provide for law relating to evidence with respect to bankers’ books and to align it with contemporary digital banking practices and for matters connected therewith or incidental thereto. BE it enacted by Parliament in the Seventy-seventh Year of the Republic of India as follows:—",
+   "pdf_page": 4
+  },
+  {
+   "id": "bankers-books-evidence-2026/s1",
+   "kind": "section",
+   "number": "1",
+   "heading": "Short title and commencement",
+   "pdf_page": 4,
+   "children": [
+    {
+     "id": "bankers-books-evidence-2026/s1/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "This Act may be called the Bankers’ Books Evidence Act, 2026.",
+     "pdf_page": 4
+    },
+    {
+     "id": "bankers-books-evidence-2026/s1/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "It shall come into force on such date as the Central Government may, by notification in the Official Gazette, appoint.",
+     "pdf_page": 4,
+     "amendment_notes": [
+      "1st day of October, 2026, vide Notifn. No. S.O. 5041 (E), dated 10th September, 2026, see Gazette of India, Extraordinary, Part II, s. 3 (ii)."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bankers-books-evidence-2026/s2",
+   "kind": "section",
+   "number": "2",
+   "heading": "Definitions",
+   "pdf_page": 4,
+   "children": [
+    {
+     "id": "bankers-books-evidence-2026/s2/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "In this Act, unless the context otherwise requires,––",
+     "pdf_page": 4,
+     "children": [
+      {
+       "id": "bankers-books-evidence-2026/s2/1/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "“bank” and “banker” mean—",
+       "pdf_page": 4,
+       "children": [
+        {
+         "id": "bankers-books-evidence-2026/s2/1/a/i",
+         "kind": "subclause",
+         "number": "i",
+         "text": "any company or corporation carrying on the business of banking;",
+         "pdf_page": 4
+        },
+        {
+         "id": "bankers-books-evidence-2026/s2/1/a/ii",
+         "kind": "subclause",
+         "number": "ii",
+         "text": "any entity or class of entities operating in financial sector, to whose books the provisions of this Act shall have been extended as hereinafter provided;",
+         "pdf_page": 4
+        },
+        {
+         "id": "bankers-books-evidence-2026/s2/1/a/iii",
+         "kind": "subclause",
+         "number": "iii",
+         "text": "any post office savings bank or money order office;",
+         "pdf_page": 4
+        }
+       ]
+      },
+      {
+       "id": "bankers-books-evidence-2026/s2/1/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "“bankers’ books” include ledgers, day-books, cash-books, account books and all other records used in the ordinary course of business of the bank, whether kept in written or physical form or stored in any form of data storage mechanisms such as electronic or digital form, or otherwise, either onsite or at any offsite or virtual or cloud location, including a back-up or disaster recovery site, or both;",
+       "pdf_page": 4
+      },
+      {
+       "id": "bankers-books-evidence-2026/s2/1/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "“certified copy”, in relation to any entry or information contained in the bankers’ book, shall mean the following, namely:—",
+       "pdf_page": 4,
+       "children": [
+        {
+         "id": "bankers-books-evidence-2026/s2/1/c/i",
+         "kind": "subclause",
+         "number": "i",
+         "text": "where the bankers’ book is maintained in written or physical form, a copy of any entry or information in such books together with a certificate referred to in sub-section (1) of section 3; and",
+         "pdf_page": 4
+        },
+        {
+         "id": "bankers-books-evidence-2026/s2/1/c/ii",
+         "kind": "subclause",
+         "number": "ii",
+         "text": "where the bankers’ book is maintained in any other mode of data storage mechanisms, such as, electronic or digital form or otherwise, a copy of any entry or information in such bankers’ book, which is printed on paper, stored, recorded or copied in optical or magnetic media or semi-conductor memory, or otherwise stored, recorded or copied in any electronic or digital form, together with the certificate in accordance with the provisions of sub-section (2) of section 3;",
+         "pdf_page": 4
+        }
+       ]
+      },
+      {
+       "id": "bankers-books-evidence-2026/s2/1/d",
+       "kind": "clause",
+       "number": "d",
+       "text": "“company” means any company as defined in clause (20) of section 2 of the Companies Act, 2013 (18 of 2013) and includes a foreign company within the meaning of clause (42) of the said section;",
+       "pdf_page": 4
+      },
+      {
+       "id": "bankers-books-evidence-2026/s2/1/e",
+       "kind": "clause",
+       "number": "e",
+       "text": "“corporation” means any body corporate established by or under any law for the time being in force in India and includes the Reserve Bank of India, the State Bank of India or any corresponding new bank constituted under the Banking Companies (Acquisition and Transfer of Undertakings) Act, 1970 (5 of 1970) and the Banking Companies (Acquisition and Transfer of Undertakings) Act, 1980 (40 of 1980);",
+       "pdf_page": 4
+      },
+      {
+       "id": "bankers-books-evidence-2026/s2/1/f",
+       "kind": "clause",
+       "number": "f",
+       "text": "“legal proceeding” means—",
+       "pdf_page": 5,
+       "children": [
+        {
+         "id": "bankers-books-evidence-2026/s2/1/f/i",
+         "kind": "subclause",
+         "number": "i",
+         "text": "any proceeding or inquiry in which evidence is or may be taken;",
+         "pdf_page": 5
+        },
+        {
+         "id": "bankers-books-evidence-2026/s2/1/f/ii",
+         "kind": "subclause",
+         "number": "ii",
+         "text": "an arbitration; and",
+         "pdf_page": 5
+        },
+        {
+         "id": "bankers-books-evidence-2026/s2/1/f/iii",
+         "kind": "subclause",
+         "number": "iii",
+         "text": "any investigation or inquiry under the Bharatiya Nagarik Suraksha Sanhita, 2023 (46 of 2023), or under any other law for the time being in force for the collection of evidence, conducted by a police officer, or by any other person (not being a Magistrate) authorised in this behalf by a Magistrate or by any law for the time being in force;",
+         "pdf_page": 5
+        }
+       ]
+      },
+      {
+       "id": "bankers-books-evidence-2026/s2/1/g",
+       "kind": "clause",
+       "number": "g",
+       "text": "“notification” means a notification published in the Gazette of India and the expression “notify” with its grammatical variation and cognate expressions shall be construed accordingly; and",
+       "pdf_page": 5
+      },
+      {
+       "id": "bankers-books-evidence-2026/s2/1/h",
+       "kind": "clause",
+       "number": "h",
+       "text": "“trial” means any hearing before the Court at which evidence is taken.",
+       "pdf_page": 5
+      }
+     ]
+    },
+    {
+     "id": "bankers-books-evidence-2026/s2/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "Words and expressions used herein and not defined but defined in the Arbitration and Conciliation Act, 1996 (26 of 1996), the Information Technology Act, 2000 (21 of 2000), the Bharatiya Nagarik Suraksha Sanhita, 2023 (46 of 2023) and the Bharatiya Sakshya Adhiniyam, 2023 (47 of 2023), shall have the same meanings as assigned to them in the said Acts.",
+     "pdf_page": 5
+    }
+   ]
+  },
+  {
+   "id": "bankers-books-evidence-2026/s3",
+   "kind": "section",
+   "number": "3",
+   "heading": "Conditions for a certified copy",
+   "pdf_page": 5,
+   "children": [
+    {
+     "id": "bankers-books-evidence-2026/s3/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "Every copy of any entry or information of the bankers’ books, maintained in written or physical form, as referred to in sub-clause (i) of clause (c) of sub-section (1) of section 2, shall be accompanied by a certificate stating the following, namely:—",
+     "pdf_page": 5,
+     "children": [
+      {
+       "id": "bankers-books-evidence-2026/s3/1/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "that the said copy is a true and correct copy of such entry or information;",
+       "pdf_page": 5
+      },
+      {
+       "id": "bankers-books-evidence-2026/s3/1/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "that such entry or information is contained in one of the ordinary books of the bank and was made in the usual and ordinary course of business of the bank;",
+       "pdf_page": 5
+      },
+      {
+       "id": "bankers-books-evidence-2026/s3/1/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "that such books are still in the custody of the bank, but where the book from which such copy was prepared was destroyed, it was destroyed in the usual course of business of the bank after the date on which the copy had been so prepared;",
+       "pdf_page": 5
+      },
+      {
+       "id": "bankers-books-evidence-2026/s3/1/d",
+       "kind": "clause",
+       "number": "d",
+       "text": "that such copy itself ensures its accuracy, if that copy was obtained by mechanical or other process; and",
+       "pdf_page": 5
+      },
+      {
+       "id": "bankers-books-evidence-2026/s3/1/e",
+       "kind": "clause",
+       "number": "e",
+       "text": "such other conditions as may be notified by the Central Government, in such form as specified in the First Schedule.",
+       "pdf_page": 5
+      }
+     ]
+    },
+    {
+     "id": "bankers-books-evidence-2026/s3/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "Every copy of any entry or information of the bankers’ books, maintained in any mode of data storage mechanisms, such as, electronic or digital form or otherwise, as referred to in sub-clause (ii) of clause (c) of sub-section (1) of section 2, shall be accompanied by a certificate stating the following, namely:––",
+     "pdf_page": 5,
+     "children": [
+      {
+       "id": "bankers-books-evidence-2026/s3/2/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "the particulars of the computer system or device involved in the production of the said copy from bankers’ books as may be appropriate for the purpose of showing that the said copy was produced by a computer system or device referred to in clauses (a) to (e) of sub-section (2) of section 7; and",
+       "pdf_page": 5
+      },
+      {
+       "id": "bankers-books-evidence-2026/s3/2/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "specifying any of the matters to which the conditions mentioned in section 7 relate, in such form as specified in the Second Schedule.",
+       "pdf_page": 5
+      }
+     ]
+    },
+    {
+     "id": "bankers-books-evidence-2026/s3/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "Every certificate referred to in sub-sections (1) and (2) shall bear the date of its issue, be signed or authenticated, either manually or by means of digital or electronic signature in accordance with the provisions of the Information Technology Act, 2000 (21 of 2000), by the branch head or the office head or any other officer of the bank duly authorised by the bank in this behalf, and shall state therein the full name and official designation of the officer so signing or authenticating:",
+     "pdf_page": 6,
+     "children": [
+      {
+       "id": "bankers-books-evidence-2026/s3/3/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that for the purposes of this section it shall be sufficient for a matter to be stated to the best of the knowledge and belief of the person stating it in the certificates specified in the respective Schedule.",
+       "pdf_page": 6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bankers-books-evidence-2026/s4",
+   "kind": "section",
+   "number": "4",
+   "heading": "Power to extend provisions of Act",
+   "text": "The Central Government may, if it considers necessary or expedient so to do, from time to time, by notification, extend the application of the provisions of this Act to the books of any entity or class of entities operating in the financial sector, subject to such conditions, exceptions or modifications as may be specified in the notification, and the Central Government may, in like manner, rescind, vary or modify any such notification.",
+   "pdf_page": 6
+  },
+  {
+   "id": "bankers-books-evidence-2026/s5",
+   "kind": "section",
+   "number": "5",
+   "heading": "Mode of proof of entries in bankers’ books",
+   "text": "Subject to the provisions of this Act, a certified copy of any entry in a banker’s book shall in all legal proceedings be received as primafacie evidence of the existence of such entry and shall be admitted as evidence of the matters, transactions and accounts therein recorded in every case where, and to the same extent as, the original entry itself is now admissible by law, but not further or otherwise.",
+   "pdf_page": 6
+  },
+  {
+   "id": "bankers-books-evidence-2026/s6",
+   "kind": "section",
+   "number": "6",
+   "heading": "Admissibility of electronic or digital records",
+   "text": "Notwithstanding anything contained in any other law for the time being in force, the admissibility of an electronic or digital record of a banker’s book in evidence, shall not be denied on the ground that it is an electronic or digital record and such record shall, subject to the conditions specified in section 7, be admissible, valid and legally enforceable, as other evidence.",
+   "pdf_page": 6
+  },
+  {
+   "id": "bankers-books-evidence-2026/s7",
+   "kind": "section",
+   "number": "7",
+   "heading": "Conditions for admissibility of records maintained in electronic or digital form",
+   "pdf_page": 6,
+   "children": [
+    {
+     "id": "bankers-books-evidence-2026/s7/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "The conditions to be satisfied, in relation to the information or record of banker’s book maintained in electronic or digital form, for its admissibility, validity and enforceability as evidence, shall be following, namely:—",
+     "pdf_page": 6,
+     "children": [
+      {
+       "id": "bankers-books-evidence-2026/s7/1/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "the copy of the record was produced by a computer system or communication device during the period over which such computer system or communication device was used regularly to create, store, or process information for the purposes of any activity regularly carried on over that period by the person having lawful control over the use of the computer system or communication device;",
+       "pdf_page": 6
+      },
+      {
+       "id": "bankers-books-evidence-2026/s7/1/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "during the said period, information of the kind contained in such copy of the record or, of the kind from which the information so contained is derived, was regularly fed into the computer system or communication device in the ordinary course of the said activities;",
+       "pdf_page": 6
+      },
+      {
+       "id": "bankers-books-evidence-2026/s7/1/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "throughout the material part of the said period, the computer system or communication device was operating properly, or, if not, then in respect of any period in which it was not operating properly or was out of operation during that part of the period, was not such as to affect the said record or the accuracy of its contents;",
+       "pdf_page": 6
+      },
+      {
+       "id": "bankers-books-evidence-2026/s7/1/d",
+       "kind": "clause",
+       "number": "d",
+       "text": "the information contained in such copy of the record reproduces, or was derived from, such information fed into the computer system or communication device in the ordinary course of the said activities;",
+       "pdf_page": 6
+      },
+      {
+       "id": "bankers-books-evidence-2026/s7/1/e",
+       "kind": "clause",
+       "number": "e",
+       "text": "the said copy is a true copy of such entry or information and was prepared from all the relevant records, and it correctly represents, or is appropriately derived from, such records;",
+       "pdf_page": 6
+      },
+      {
+       "id": "bankers-books-evidence-2026/s7/1/f",
+       "kind": "clause",
+       "number": "f",
+       "text": "the data entry or any other operation had been performed only by authorised persons after taking adequate safeguards and no unauthorised alteration or change of the data is observed or detected during the relevant time;",
+       "pdf_page": 7
+      },
+      {
+       "id": "bankers-books-evidence-2026/s7/1/g",
+       "kind": "clause",
+       "number": "g",
+       "text": "adequate safeguards were taken to transfer the data relating to such entry or the information accurately from the computer system or communication device to an identifiable removable media, including but not limited to optical or magnetic media, semiconductor memory, discs or otherwise, in any electronic or digital form, and all steps for safe storage and custody of such removable device were taken;",
+       "pdf_page": 7
+      },
+      {
+       "id": "bankers-books-evidence-2026/s7/1/h",
+       "kind": "clause",
+       "number": "h",
+       "text": "no tampering with the system or other event which may be essential for establishing the integrity and accuracy of the system is observed or detected;",
+       "pdf_page": 7
+      },
+      {
+       "id": "bankers-books-evidence-2026/s7/1/i",
+       "kind": "clause",
+       "number": "i",
+       "text": "the network, devices and the data contained therein were secure and equipped to meet the challenge of cyber risks or threats; and",
+       "pdf_page": 7
+      },
+      {
+       "id": "bankers-books-evidence-2026/s7/1/j",
+       "kind": "clause",
+       "number": "j",
+       "text": "such other conditions as may be notified by the Central Government.",
+       "pdf_page": 7
+      }
+     ]
+    },
+    {
+     "id": "bankers-books-evidence-2026/s7/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "Where over any period, the function of creating, storing or processing entry or information for the purposes of any activity regularly carried on over that period as mentioned in clause (a) of sub-section (1) was regularly performed by means of one or more computer systems or communication devices, whether––",
+     "pdf_page": 7,
+     "children": [
+      {
+       "id": "bankers-books-evidence-2026/s7/2/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "in standalone mode; or",
+       "pdf_page": 7
+      },
+      {
+       "id": "bankers-books-evidence-2026/s7/2/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "on a computer system; or",
+       "pdf_page": 7
+      },
+      {
+       "id": "bankers-books-evidence-2026/s7/2/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "on a computer network; or",
+       "pdf_page": 7
+      },
+      {
+       "id": "bankers-books-evidence-2026/s7/2/d",
+       "kind": "clause",
+       "number": "d",
+       "text": "on a computer resource enabling information creation or providing information processing and storage; or",
+       "pdf_page": 7
+      },
+      {
+       "id": "bankers-books-evidence-2026/s7/2/e",
+       "kind": "clause",
+       "number": "e",
+       "text": "through an intermediary, all such computer system or communication device used for that purpose during that period shall be treated for the purposes of this section as constituting a single computer system or communication device and the references in this Act to a computer system or communication device shall be construed accordingly.",
+       "pdf_page": 7
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bankers-books-evidence-2026/s8",
+   "kind": "section",
+   "number": "8",
+   "heading": "Case in which officer of bank not compellable to produce books",
+   "pdf_page": 7,
+   "children": [
+    {
+     "id": "bankers-books-evidence-2026/s8/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "No officer of a bank shall, in any legal proceeding to which the bank is not a party, be compelled to produce any banker’s book, the contents of which may be proved under this Act, or to appear as a witness to prove the matters, transactions and accounts recorded therein, unless by order of the Court made for special cause, to be recorded in writing.",
+     "pdf_page": 7
+    },
+    {
+     "id": "bankers-books-evidence-2026/s8/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "For the purposes of sub-section (1), the expression “special cause” means the following, namely:––",
+     "pdf_page": 7,
+     "children": [
+      {
+       "id": "bankers-books-evidence-2026/s8/2/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "where accuracy or genuineness of the entry or information in the bankers’ book is doubtful; or",
+       "pdf_page": 7
+      },
+      {
+       "id": "bankers-books-evidence-2026/s8/2/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "where any event has occurred, which suggest that the regularity or ordinary nature of record keeping in the bank is interrupted; or",
+       "pdf_page": 7
+      },
+      {
+       "id": "bankers-books-evidence-2026/s8/2/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "where the bank does not comply with any order made under section 9.",
+       "pdf_page": 7
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bankers-books-evidence-2026/s9",
+   "kind": "section",
+   "number": "9",
+   "heading": "Inspection of books by order of Court",
+   "pdf_page": 8,
+   "children": [
+    {
+     "id": "bankers-books-evidence-2026/s9/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "On an application by any party to a legal proceeding, the Court may order that such party be at liberty to inspect and take copies of any entries in a banker’s book for any of the purposes of such proceeding, or may order the bank to prepare and produce, within such period as may be specified in such order, the certified copies of all such entries, accompanied by a further certificate that no other entries are to be found in the books of the bank relevant to the matters in issue in such proceeding, and such further certificate shall be dated and signed or authenticated in the manner specified in sub-section (3) of section 3.",
+     "pdf_page": 8
+    },
+    {
+     "id": "bankers-books-evidence-2026/s9/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "An order under this section or section 8 may be made either with or without summoning the bank and shall be served on the bank three clear days (exclusive of bank holidays) before the same is to be complied with, unless the Court otherwise directs.",
+     "pdf_page": 8
+    },
+    {
+     "id": "bankers-books-evidence-2026/s9/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "The bank may, at any time before the expiry of the period provided for compliance of any order in sub-section (2), either offer to produce their books at the trial or give notice of their intention to show cause against such order and thereupon the same shall not be enforced without being heard before making any further order.",
+     "pdf_page": 8
+    }
+   ]
+  },
+  {
+   "id": "bankers-books-evidence-2026/s10",
+   "kind": "section",
+   "number": "10",
+   "heading": "Costs",
+   "pdf_page": 8,
+   "children": [
+    {
+     "id": "bankers-books-evidence-2026/s10/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "The costs of any application to the Court under or for the purposes of this Act and the costs of anything done or to be done under an order of the Court made under or for the purposes of this Act shall be in the discretion of the Court, which may further order that such costs or any part thereof be paid by the party to the bank, or by the bank to any party where such party had incurred expenditure in consequence of any fault or improper delay on the part of the bank.",
+     "pdf_page": 8
+    },
+    {
+     "id": "bankers-books-evidence-2026/s10/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "Any order made under this section for the payment of costs to or by a bank, may be enforced as if the bank were a party to the proceeding.",
+     "pdf_page": 8
+    },
+    {
+     "id": "bankers-books-evidence-2026/s10/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "Any order under this section awarding costs may, on an application to any Civil Court designated in the order, shall be executed by such Court as if the order were a decree for money passed by itself.",
+     "pdf_page": 8
+    },
+    {
+     "id": "bankers-books-evidence-2026/s10/4",
+     "kind": "subsection",
+     "number": "4",
+     "text": "Nothing contained in sub-section (3) shall be construed to derogate from any power, which the Court making the order may possess for the enforcement of its directions with respect to the payment of costs.",
+     "pdf_page": 8
+    }
+   ]
+  },
+  {
+   "id": "bankers-books-evidence-2026/s11",
+   "kind": "section",
+   "number": "11",
+   "heading": "Order of Court to be construed as order made by specified officer",
+   "pdf_page": 8,
+   "children": [
+    {
+     "id": "bankers-books-evidence-2026/s11/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "Where the provisions of section 8, 9 or 10 are applied for conduct of any investigation or inquiry referred to in sub-clause (iii) of clause (f) of sub-section (1) of section 2, the order of Court referred to in the said sections shall be construed as referring to an order made by an officer not below the rank of a Superintendent of Police or such other officer as may be specified in this behalf by the appropriate Government.",
+     "pdf_page": 8
+    },
+    {
+     "id": "bankers-books-evidence-2026/s11/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "In sub-section (1), the expression “appropriate Government” means the Government by which the police officer or any other person conducting the investigation or inquiry is employed.",
+     "pdf_page": 8
+    }
+   ]
+  },
+  {
+   "id": "bankers-books-evidence-2026/s12",
+   "kind": "section",
+   "number": "12",
+   "heading": "Power of Central Government to amend Schedules",
+   "text": "The Central Government may, by notification, modify the certificates specified in the Schedules from time to time, as may be necessary, to give effect to the provisions of this Act.",
+   "pdf_page": 8
+  },
+  {
+   "id": "bankers-books-evidence-2026/s13",
+   "kind": "section",
+   "number": "13",
+   "heading": "Protection of action taken in good faith",
+   "text": "No suit, prosecution or other legal proceeding shall lie against any person for anything which is in good faith done or intended to be done under this Act.",
+   "pdf_page": 8
+  },
+  {
+   "id": "bankers-books-evidence-2026/s14",
+   "kind": "section",
+   "number": "14",
+   "heading": "Power to remove difficulties",
+   "pdf_page": 8,
+   "children": [
+    {
+     "id": "bankers-books-evidence-2026/s14/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "If any difficulty arises in giving effect to the provisions of this Act, the Central Government may, by order, published in the Official Gazette, make such provisions not inconsistent with the provisions of this Act as may be necessary or expedient for removing the difficulty:",
+     "pdf_page": 8,
+     "children": [
+      {
+       "id": "bankers-books-evidence-2026/s14/1/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that no such order shall be made under this section after the expiry of two years from the date of commencement of this Act.",
+       "pdf_page": 9
+      }
+     ]
+    },
+    {
+     "id": "bankers-books-evidence-2026/s14/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "Every order made under this section shall be laid, as soon as may be after it is made, before each House of Parliament.",
+     "pdf_page": 9
+    }
+   ]
+  },
+  {
+   "id": "bankers-books-evidence-2026/s15",
+   "kind": "section",
+   "number": "15",
+   "heading": "Laying before Parliament",
+   "text": "Every notification issued under this Act shall be laid, as soon as may be after it is issued, before each House of Parliament.",
+   "pdf_page": 9
+  },
+  {
+   "id": "bankers-books-evidence-2026/s16",
+   "kind": "section",
+   "number": "16",
+   "heading": "Repeal and savings",
+   "pdf_page": 9,
+   "children": [
+    {
+     "id": "bankers-books-evidence-2026/s16/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "The Bankers’ Books Evidence Act, 1891 (18 of 1891) is hereby repealed.",
+     "pdf_page": 9
+    },
+    {
+     "id": "bankers-books-evidence-2026/s16/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "Notwithstanding the repeal of the enactment referred to in sub-section (1), such repeal shall not affect—",
+     "pdf_page": 9,
+     "children": [
+      {
+       "id": "bankers-books-evidence-2026/s16/2/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "the previous operation of the enactment so repealed and orders or anything duly done or suffered thereunder; or",
+       "pdf_page": 9
+      },
+      {
+       "id": "bankers-books-evidence-2026/s16/2/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "any right, privilege, obligation or liability, acquired, accrued or incurred under the enactment so repealed; or",
+       "pdf_page": 9
+      },
+      {
+       "id": "bankers-books-evidence-2026/s16/2/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "any investigation, inquiry, legal proceeding or remedy in respect of any such right, privilege, obligation, liability, penalty, forfeiture or punishment; or",
+       "pdf_page": 9
+      },
+      {
+       "id": "bankers-books-evidence-2026/s16/2/d",
+       "kind": "clause",
+       "number": "d",
+       "text": "the previous operation of any certificate in respect of any entry or information in a banker’s book, or notification or order so issued, amended, repealed, superseded or rescinded or anything duly done or suffered under the enactment so repealed; or",
+       "pdf_page": 9
+      },
+      {
+       "id": "bankers-books-evidence-2026/s16/2/e",
+       "kind": "clause",
+       "number": "e",
+       "text": "any proceeding including that relating to an appeal, review or reference, instituted before, on, or after the date of commencement of this Act under the repealed enactment and such proceeding shall be continued under the said enactment as if this Act had not come into force and the said enactment had not been repealed; or",
+       "pdf_page": 9
+      },
+      {
+       "id": "bankers-books-evidence-2026/s16/2/f",
+       "kind": "clause",
+       "number": "f",
+       "text": "any reference to the repealed enactment in any other legislation, rule, order, or any other legal instrument shall, in so far as it is not inconsistent with the provisions of this Act, be construed as a reference to this Act or its corresponding provisions; or",
+       "pdf_page": 9
+      },
+      {
+       "id": "bankers-books-evidence-2026/s16/2/g",
+       "kind": "clause",
+       "number": "g",
+       "text": "revive anything not in force or existing at the time of such repeal.",
+       "pdf_page": 9
+      }
+     ]
+    },
+    {
+     "id": "bankers-books-evidence-2026/s16/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "Without prejudice to the provisions of sub-section (2), the provisions of section 6 of the General Clauses Act, 1897 (10 of 1897) shall apply with regard to the effect of repeal.",
+     "pdf_page": 9
+    }
+   ]
+  },
+  {
+   "id": "bankers-books-evidence-2026/sch1",
+   "kind": "schedule",
+   "number": "1",
+   "text": "[See section 3(1)] CERTIFICATE (To be filled by the Branch Head or Office Head or such other officer of the bank duly authorised by the bank in this behalf) I,_________________(Name), Son/daughter/spouse of____________residing/employed at____________________________ (Branch/Office Address) do hereby solemnly affirm and sincerely state and submit to the best of the knowledge and belief as follows:—",
+   "pdf_page": 10,
+   "children": [
+    {
+     "id": "bankers-books-evidence-2026/sch1/a",
+     "kind": "clause",
+     "number": "a",
+     "text": "that the copy of the entry or information is a true and correct copy of such entry or information;",
+     "pdf_page": 10
+    },
+    {
+     "id": "bankers-books-evidence-2026/sch1/b",
+     "kind": "clause",
+     "number": "b",
+     "text": "that such entry or information is contained in one of the ordinary books of the bank and was made in the usual and ordinary course of business of the bank;",
+     "pdf_page": 10
+    },
+    {
+     "id": "bankers-books-evidence-2026/sch1/c",
+     "kind": "clause",
+     "number": "c",
+     "text": "that such books are still in the custody of the bank, but where the book from which such copy was prepared was destroyed, it was destroyed in the usual course of business of the bank after the date on which the copy had been so prepared; and",
+     "pdf_page": 10
+    },
+    {
+     "id": "bankers-books-evidence-2026/sch1/d",
+     "kind": "clause",
+     "number": "d",
+     "text": "that such copy itself ensures its accuracy, if that copy was obtained by mechanical or other process. Date (DD/MM/YYYY): _____ (Full name and signature) Place: ____________ Official Designation",
+     "pdf_page": 10
+    }
+   ]
+  },
+  {
+   "id": "bankers-books-evidence-2026/sch2",
+   "kind": "schedule",
+   "number": "2",
+   "text": "[See section 3(2)] CERTIFICATE (To be filled by the Branch Head or Office Head or such other officer of the bank duly authorised by the bank in this behalf) I,_______________(Name), Son/daughter/spouse of_______________residing/employed at __________________________(Branch/Office Address) do hereby solemnly affirm and sincerely state and submit to the best of the knowledge and belief as follows:—",
+   "pdf_page": 11,
+   "children": [
+    {
+     "id": "bankers-books-evidence-2026/sch2/a",
+     "kind": "clause",
+     "number": "a",
+     "text": "the copy of the entry or information is produced from the computer system or communication device (hereinafter referred to as “the system”) being described as ____________________________________[brief particulars of the system be provided (see section 3(2)(a)];",
+     "pdf_page": 11
+    },
+    {
+     "id": "bankers-books-evidence-2026/sch2/b",
+     "kind": "clause",
+     "number": "b",
+     "text": "the said copy of the record was produced by the system during the period over which the said system was regularly used to create, store, or process information for the purpose of any activities regularly carried on over that period by the person having lawful control over its use;",
+     "pdf_page": 11
+    },
+    {
+     "id": "bankers-books-evidence-2026/sch2/c",
+     "kind": "clause",
+     "number": "c",
+     "text": "during the said period, information of the kind contained in such copy of the record or of the kind from which the information so contained is derived was regularly fed into the system in the ordinary course of the said activities;",
+     "pdf_page": 11
+    },
+    {
+     "id": "bankers-books-evidence-2026/sch2/d",
+     "kind": "clause",
+     "number": "d",
+     "text": "throughout the material part of the said period, the system was operating properly or, if not, then in respect of any period in which it was not operating properly or was out of operation during that part of the period, was not such as to affect the record or the accuracy of its contents;",
+     "pdf_page": 11
+    },
+    {
+     "id": "bankers-books-evidence-2026/sch2/e",
+     "kind": "clause",
+     "number": "e",
+     "text": "the information contained in such copy of the record reproduces or is derived from such information fed into the system in the ordinary course of the said activities;",
+     "pdf_page": 11
+    },
+    {
+     "id": "bankers-books-evidence-2026/sch2/f",
+     "kind": "clause",
+     "number": "f",
+     "text": "the said copy is a true copy of such entry or information and is prepared from all the relevant records, and correctly represents or appropriately derived from such record;",
+     "pdf_page": 11
+    },
+    {
+     "id": "bankers-books-evidence-2026/sch2/g",
+     "kind": "clause",
+     "number": "g",
+     "text": "data entry or any other operations had been performed only by authorised persons and no unauthorised alteration or change of the data is observed or detected during the relevant time;",
+     "pdf_page": 11
+    },
+    {
+     "id": "bankers-books-evidence-2026/sch2/h",
+     "kind": "clause",
+     "number": "h",
+     "text": "adequate safeguards were taken to transfer the data relating to such entry or the information accurately from the computer system or communication device to an identifiable removable media, including but not limited to optical or magnetic media, semiconductor memory, discs or otherwise, in any electronic or digital form, and all steps for safe storage and custody of such removable device were taken;",
+     "pdf_page": 11
+    },
+    {
+     "id": "bankers-books-evidence-2026/sch2/i",
+     "kind": "clause",
+     "number": "i",
+     "text": "no tampering with the system or other event which may vouch for the integrity and accuracy of the system, were observed or detected; and",
+     "pdf_page": 11
+    },
+    {
+     "id": "bankers-books-evidence-2026/sch2/j",
+     "kind": "clause",
+     "number": "j",
+     "text": "the network, devices, and the data contained therein are secure and equipped to meet the challenge of cyber risks or threats. Date (DD/MM/YYYY): _____ (Full name and signature) Place: ____________ Official Designation",
+     "pdf_page": 11
+    }
+   ]
+  }
+ ]
+}

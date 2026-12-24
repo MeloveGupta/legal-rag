@@ -1,0 +1,480 @@
+{
+ "id": "land-improvement-loans-1883",
+ "title": "The Land Improvement Loans Act, 1883",
+ "cite_as": "Land Improvement Loans Act, 1883",
+ "aliases": [
+  "Land Improvement Loans Act"
+ ],
+ "act_number": "19 of 1883",
+ "year": 1883,
+ "status": "in_force",
+ "in_force_from": "1883-10-12",
+ "source": {
+  "url": "https://indiacode.gov.in/server/api/core/bitstreams/72f1d4f6-fdee-4efe-8f1d-52b2acc46463/content",
+  "publisher": "India Code, Legislative Department, Government of India",
+  "sha256": "3e315a23a8716c1a77f097886f04d982205abe9eb33c31128179208ea2ee0172",
+  "retrieved_on": "2026-12-24"
+ },
+ "printed_contents": [
+  {
+   "number": "1",
+   "heading": "Short title. Local extent. Commencement"
+  },
+  {
+   "number": "2",
+   "heading": "Acts 26 of 1871 and 21 of 1876 repealed"
+  },
+  {
+   "number": "3",
+   "heading": "“Collector” defined"
+  },
+  {
+   "number": "4",
+   "heading": "Purposes for which loans may be granted under this Act"
+  },
+  {
+   "number": "5",
+   "heading": "Mode of dealing with applications for loans"
+  },
+  {
+   "number": "6",
+   "heading": "Period for repayment of loans"
+  },
+  {
+   "number": "7",
+   "heading": "Recovery of loans"
+  },
+  {
+   "number": "8",
+   "heading": "Order granting loan conclusive on certain points"
+  },
+  {
+   "number": "9",
+   "heading": "Liability of joint borrowers as among themselves"
+  },
+  {
+   "number": "10",
+   "heading": "Power to make rules"
+  },
+  {
+   "number": "11",
+   "heading": "Exemption of improvements from assessment to land revenue"
+  },
+  {
+   "number": "12",
+   "heading": "Certain powers of State Government to be exercisable by Board of Revenue or Financial Commissioner"
+  }
+ ],
+ "provisions": [
+  {
+   "id": "land-improvement-loans-1883/preamble",
+   "kind": "preamble",
+   "text": "An Act to consolidate and amend the law relating to loans of money by the Government for agricultural improvements. WHEREAS it is expedient to consolidate and amend the law relating to loans of money by the Government for agricultural improvements; It is hereby enacted as follows:—",
+   "pdf_page": 2
+  },
+  {
+   "id": "land-improvement-loans-1883/s1",
+   "kind": "section",
+   "number": "1",
+   "heading": "Short title",
+   "pdf_page": 2,
+   "children": [
+    {
+     "id": "land-improvement-loans-1883/s1/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "This Act may be called the Land Improvement Loans Act, 1883.",
+     "pdf_page": 2
+    },
+    {
+     "id": "land-improvement-loans-1883/s1/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "Local extent. Commencement.—It extends to the whole of India except the territories which, immediately before the 1st November, 1956, were comprised in Part B States, but shall not come into force in any part of the territories to which this Act extends until such date as the State Government may, by notification in the Official Gazette, appoint in this behalf.",
+     "pdf_page": 2,
+     "amendment_notes": [
+      "Subs. by the Adaptation of Laws (No. 2) Order, 1956, for “Part B States”.",
+      "Subs., ibid., for “a Part A State or a Part C State”.",
+      "The words “with the previous sanction of the G.G. in C,” rep. by Act 8 of 1906, s. 2."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "land-improvement-loans-1883/s2",
+   "kind": "section",
+   "number": "2",
+   "heading": "Acts 26 of 1871 and 21 of 1876 repealed",
+   "pdf_page": 3,
+   "children": [
+    {
+     "id": "land-improvement-loans-1883/s2/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "The Land Improvement Act, 1871, and Act XXI of 1876 (An Act to amend the Land Improvement Act, 1871), shall, except as regards the recovery of advances made before this Act comes into force and costs incurred by the Government in respect of such advances, be repealed.",
+     "pdf_page": 3
+    },
+    {
+     "id": "land-improvement-loans-1883/s2/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "When in any Act, Regulation or Notification passed or issued before this Act comes into force, reference is made to either of those Acts, the reference shall, so far as may be practicable, be read as applying to this Act or the corresponding part of this Act.",
+     "pdf_page": 3
+    }
+   ]
+  },
+  {
+   "id": "land-improvement-loans-1883/s3",
+   "kind": "section",
+   "number": "3",
+   "heading": "“Collector” defined",
+   "text": "In this Act, “Collector” means the Collector of land-revenue of a district, or the Deputy Commissioner, or any officer empowered by the State Government by name or by virtue of his office to discharge the functions of a Collector under this Act.",
+   "pdf_page": 3,
+   "amendment_notes": [
+    "Cf. the definition in s. 3 (10) of the General Clauses Act, 1897 (10 of 1897)."
+   ]
+  },
+  {
+   "id": "land-improvement-loans-1883/s4",
+   "kind": "section",
+   "number": "4",
+   "heading": "Purposes for which loans may be granted under this Act",
+   "pdf_page": 3,
+   "children": [
+    {
+     "id": "land-improvement-loans-1883/s4/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "Subject to such rules as may be made under section 10, loans may be granted under this Act, by such officer as may, from time to time, be empowered in this behalf by the State Government, for the purpose of making any improvement, to any person having a right to make that improvement, or, with the consent of that person, to any other person.",
+     "pdf_page": 3
+    },
+    {
+     "id": "land-improvement-loans-1883/s4/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "“Improvement” means any work which adds to the letting value of land, and includes the following, namely:-",
+     "pdf_page": 3,
+     "children": [
+      {
+       "id": "land-improvement-loans-1883/s4/2/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "the construction of wells, tanks and other works for the storage, supply or distribution of water for the purposes of agriculture, or for the use of men and cattle employed in agriculture;",
+       "pdf_page": 3
+      },
+      {
+       "id": "land-improvement-loans-1883/s4/2/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "the preparation of land for irrigation;",
+       "pdf_page": 3
+      },
+      {
+       "id": "land-improvement-loans-1883/s4/2/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "the drainage, reclamation from rivers or other waters, or protection from floods or from erosion or other damage by water, of land used for agricultural purposes or wasteland which is culturable;",
+       "pdf_page": 3
+      },
+      {
+       "id": "land-improvement-loans-1883/s4/2/d",
+       "kind": "clause",
+       "number": "d",
+       "text": "the reclamation, clearance, enclosure or permanent improvement of land for agricultural purposes;",
+       "pdf_page": 3
+      },
+      {
+       "id": "land-improvement-loans-1883/s4/2/e",
+       "kind": "clause",
+       "number": "e",
+       "text": "the renewal or reconstruction of any of the foregoing works, or alterations therein or additions thereto; and",
+       "pdf_page": 3
+      },
+      {
+       "id": "land-improvement-loans-1883/s4/2/f",
+       "kind": "clause",
+       "number": "f",
+       "text": "such other works as the State Government may, from time to time, by notification in the Official Gazette, declare to be improvements for the purposes of this Act.",
+       "pdf_page": 3,
+       "amendment_notes": [
+        "The words “with the previous sanction of the G. G. in C.” omitted by Act 8 of 1906, s. 2."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "land-improvement-loans-1883/s5",
+   "kind": "section",
+   "number": "5",
+   "heading": "Mode of dealing with applications for loans",
+   "pdf_page": 3,
+   "children": [
+    {
+     "id": "land-improvement-loans-1883/s5/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "When an application for a loan is made under this Act, the officer to whom the application is made may, if it is, in his opinion, expedient that public notice be given of the application, publish a notice, in such manner as the State Government may, from time to time, direct, calling upon all persons objecting to the loan to appear before him at a time and place fixed therein and submit their objections.",
+     "pdf_page": 3
+    },
+    {
+     "id": "land-improvement-loans-1883/s5/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "The officer shall consider every objection submitted under sub-section (1), and make an order in writing either admitting or overruling it:",
+     "pdf_page": 4,
+     "children": [
+      {
+       "id": "land-improvement-loans-1883/s5/2/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that, when the question raised by an objection is, in the opinion of the officer, one of such a nature that it cannot be satisfactorily decided except by a Civil Court, he shall postpone his proceedings on the application until the question has been so decided.",
+       "pdf_page": 4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "land-improvement-loans-1883/s6",
+   "kind": "section",
+   "number": "6",
+   "heading": "Period for repayment of loans",
+   "pdf_page": 4,
+   "children": [
+    {
+     "id": "land-improvement-loans-1883/s6/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "Every loan granted under this Act shall be repayable by instalments (in the form of an annuity or otherwise), within such period from the date of the actual advance of the loan, or, when the loan is advanced in instalments, from the date of the advance of the last instalment actually paid as may, from time to time, be fixed by the rules made under this Act.",
+     "pdf_page": 4,
+     "amendment_notes": [
+      "Subs. by Act 18 of 1899, s. 2, for “from the date of the actual advance of the last instalment”."
+     ]
+    },
+    {
+     "id": "land-improvement-loans-1883/s6/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "The period fixed as aforesaid shall not ordinarily exceed thirty-five years.",
+     "pdf_page": 4
+    },
+    {
+     "id": "land-improvement-loans-1883/s6/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "The State Government , in making the rules fixing the period, shall, in considering whether the period should extend to thirty-five years, or whether it should extend beyond thirty-five years, have regard to the durability of the work for the purpose of which the loan is granted, and to the expediency of the cost of the work being paid by the generation of persons who will immediately benefit by the work.",
+     "pdf_page": 4,
+     "amendment_notes": [
+      "The words “and G. G. in C.” omitted by Act 8 of 1906, s. 3.",
+      "The words “and sanctioning” omitted by s. 3. ibid."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "land-improvement-loans-1883/s7",
+   "kind": "section",
+   "number": "7",
+   "heading": "Recovery of loans",
+   "pdf_page": 4,
+   "children": [
+    {
+     "id": "land-improvement-loans-1883/s7/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "Subject to such rules as may be made under section 10, all loans granted under this Act, all interest (if any) chargeable thereon, and costs (if any) incurred in making the same, shall, when they become due, be recoverable by the Collector in all or any of the following modes, namely:—",
+     "pdf_page": 4,
+     "children": [
+      {
+       "id": "land-improvement-loans-1883/s7/1/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "from the borrower—as if they were arrears of land-revenue due by him;",
+       "pdf_page": 4
+      },
+      {
+       "id": "land-improvement-loans-1883/s7/1/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "from his surety (if any)—as if they were arrears of land-revenue due by him;",
+       "pdf_page": 4
+      },
+      {
+       "id": "land-improvement-loans-1883/s7/1/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "out of the land for the benefit of which the loan has been granted—as if they were arrears of land-revenue due in respect of that land;",
+       "pdf_page": 4
+      },
+      {
+       "id": "land-improvement-loans-1883/s7/1/d",
+       "kind": "clause",
+       "number": "d",
+       "text": "out of the property comprised in the collateral security (if any)—according to the procedure for the realization of land-revenue by the sale of immovable property other than the land on which that revenue is due:",
+       "pdf_page": 4
+      },
+      {
+       "id": "land-improvement-loans-1883/s7/1/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that no proceeding in respect of any land under clause (c) shall affect any interest in that land which existed before the date of the order granting the loan, other than the interest of the borrower, and of mortgagees of, or persons having charges on, that interest, and, where the loan is granted under section 4 with the consent of another person, the interest of that person, and of mortgagees of, or persons having charges on, that interest.",
+       "pdf_page": 4
+      }
+     ]
+    },
+    {
+     "id": "land-improvement-loans-1883/s7/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "When any sum due on account of any such loan, interest or costs is paid to the Collector by a surety or an owner of property comprised in any collateral security, or is recovered under sub-section (1) by the Collector from a surety or out of any such property, the Collector shall, on the application of the surety or the owner of that property (as the case may be), recover that sum on his behalf from the borrower, or out of the land for the benefit of which the loan has been granted, in manner provided by sub-section (1).",
+     "pdf_page": 4
+    },
+    {
+     "id": "land-improvement-loans-1883/s7/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "It shall be in the discretion of a Collector acting under this section to determine the order in which he will resort to the various modes of recovery permitted by it.",
+     "pdf_page": 4
+    }
+   ]
+  },
+  {
+   "id": "land-improvement-loans-1883/s8",
+   "kind": "section",
+   "number": "8",
+   "heading": "Order granting loan conclusive on certain points",
+   "text": "A written order under the hand of an officer empowered to make loans under this Act granting a loan to, or with the consent of, a person mentioned therein, for the purpose of carrying out a work described therein, for the benefit of land specified therein, shall, for the purposes of this Act, be conclusive evidence—",
+   "pdf_page": 5,
+   "children": [
+    {
+     "id": "land-improvement-loans-1883/s8/a",
+     "kind": "clause",
+     "number": "a",
+     "text": "that the work described is an improvement within the meaning of this Act;",
+     "pdf_page": 5
+    },
+    {
+     "id": "land-improvement-loans-1883/s8/b",
+     "kind": "clause",
+     "number": "b",
+     "text": "that the person mentioned had at the date of the order a right to make such an improvement; and",
+     "pdf_page": 5
+    },
+    {
+     "id": "land-improvement-loans-1883/s8/c",
+     "kind": "clause",
+     "number": "c",
+     "text": "that the improvement is one benefiting the land specified.",
+     "pdf_page": 5
+    }
+   ]
+  },
+  {
+   "id": "land-improvement-loans-1883/s9",
+   "kind": "section",
+   "number": "9",
+   "heading": "Liability of joint borrowers as among themselves",
+   "text": "When a loan is made under this Act to the members of a village-community or to any other persons on such terms that all of them are jointly and severally bound to the Government for the payment of the whole amount payable in respect thereof, and a statement showing the portion of that amount which as among themselves each is bound to contribute is entered upon the order granting the loan and is signed by each of them and by the officer making the order, that statement shall be conclusive evidence of the portion of that amount which as among themselves each of those persons is bound to contribute.",
+   "pdf_page": 5
+  },
+  {
+   "id": "land-improvement-loans-1883/s10",
+   "kind": "section",
+   "number": "10",
+   "heading": "Power to make rules",
+   "text": "The State Government may, from time to time, by notification in the Official Gazette, make rules consistent with this Act to provide for the following matters, namely:—",
+   "pdf_page": 5,
+   "amendment_notes": [
+    "The words “subject to the control of the G.G. in C,” omitted by Act 4 of 1914, s. 2 and the Schedule, Part I."
+   ],
+   "children": [
+    {
+     "id": "land-improvement-loans-1883/s10/a",
+     "kind": "clause",
+     "number": "a",
+     "text": "the manner of making applications for loans;",
+     "pdf_page": 5
+    },
+    {
+     "id": "land-improvement-loans-1883/s10/b",
+     "kind": "clause",
+     "number": "b",
+     "text": "the officers by whom loans may be granted;",
+     "pdf_page": 5
+    },
+    {
+     "id": "land-improvement-loans-1883/s10/c",
+     "kind": "clause",
+     "number": "c",
+     "text": "the manner of conducting inquiries relative to applications for loans, and the powers to be exercised by officers conducting those inquiries;",
+     "pdf_page": 5
+    },
+    {
+     "id": "land-improvement-loans-1883/s10/d",
+     "kind": "clause",
+     "number": "d",
+     "text": "the nature of the security to be taken for the due application and repayment of the money, the rate of interest at which, and the conditions under which, loans may be granted, and the manner and time of granting loans;",
+     "pdf_page": 5
+    },
+    {
+     "id": "land-improvement-loans-1883/s10/e",
+     "kind": "clause",
+     "number": "e",
+     "text": "the inspection of works for which loans have been granted;",
+     "pdf_page": 5
+    },
+    {
+     "id": "land-improvement-loans-1883/s10/f",
+     "kind": "clause",
+     "number": "f",
+     "text": "the instalments by which, and the mode in which, loans, the interest to be charged on them and the costs incurred in the making thereof, shall be paid;",
+     "pdf_page": 5
+    },
+    {
+     "id": "land-improvement-loans-1883/s10/g",
+     "kind": "clause",
+     "number": "g",
+     "text": "the manner of keeping and auditing the accounts of the expenditure of loans and of the payments made in respect of the same; and",
+     "pdf_page": 5
+    },
+    {
+     "id": "land-improvement-loans-1883/s10/h",
+     "kind": "clause",
+     "number": "h",
+     "text": "all other matters pertaining to the working of the Act.",
+     "pdf_page": 5
+    }
+   ]
+  },
+  {
+   "id": "land-improvement-loans-1883/s11",
+   "kind": "section",
+   "number": "11",
+   "heading": "Exemption of improvements from assessment to land revenue",
+   "text": "When land is improved with the aid of a loan granted under this Act, the increase in value derived from the improvement shall not be taken into account in revising the assessment of land-revenue on the land:",
+   "pdf_page": 5,
+   "children": [
+    {
+     "id": "land-improvement-loans-1883/s11/proviso-1",
+     "kind": "proviso",
+     "text": "Provided as follows— (1) where the improvement consists of the reclamation of wasteland, or of the irrigation of land assessed at unirrigated rates, the increase may be so taken into account after the expiration of such period as may be fixed by rules to be framed by the State Government ; (2) nothing in this section shall entitle any person to call in question any assessment of land-revenue otherwise than as it might have been called in question if this Act had not been passed.",
+     "pdf_page": 5,
+     "amendment_notes": [
+      "The words “with the approval of the G.G. in C.” omitted by Act 8 of 1906. s. 5."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "land-improvement-loans-1883/s12",
+   "kind": "section",
+   "number": "12",
+   "heading": "Certain powers of State Government to be exercisable by Board of Revenue or Financial Commissioner",
+   "text": "The powers conferred on a State Government by sections 4 (1), 5 (1) and 10 may, in a State for which there is a Board of Revenue or a Financial Commissioner, be exercised in the like manner and subject to the like conditions by such Board or Financial Commissioner, as the case may be: Provided that rules made by a Board of Revenue or Financial Commissioner shall be subject to the Control of the State Government. ____________",
+   "pdf_page": 6,
+   "amendment_notes": [
+    "S. 12 ins. by Act 4 of 1914, s. 2 and Sch., Pt. I. The original s. 12 had been rep. by Act 16 of 1908. The application of this section has been barred in U.P. by the U.P. Board of Revenue Act, 1922 (U.P. 12 of 1922)."
+   ]
+  }
+ ]
+}

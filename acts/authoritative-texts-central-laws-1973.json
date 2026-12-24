@@ -1,0 +1,125 @@
+{
+ "id": "authoritative-texts-central-laws-1973",
+ "title": "The Authoritative Texts (Central Laws) Act, 1973",
+ "cite_as": "Authoritative Texts (Central Laws) Act, 1973",
+ "aliases": [
+  "Authoritative Texts (Central Laws) Act"
+ ],
+ "act_number": "50 of 1973",
+ "year": 1973,
+ "status": "in_force",
+ "in_force_from": "1981-07-01",
+ "source": {
+  "url": "https://indiacode.gov.in/server/api/core/bitstreams/5f69abcc-6e42-4b75-894b-3ee3c9d8a399/content",
+  "publisher": "India Code, Legislative Department, Government of India",
+  "sha256": "5fc5ead8a72a83b6b52e28585cb3885a71c956290b56d91a840835ed2afb9ded",
+  "retrieved_on": "2026-12-24"
+ },
+ "printed_contents": [
+  {
+   "number": "1",
+   "heading": "Short title and commencement"
+  },
+  {
+   "number": "2",
+   "heading": "Authoritative texts of Central laws in certain languages"
+  },
+  {
+   "number": "3",
+   "heading": "Power to make rules"
+  }
+ ],
+ "provisions": [
+  {
+   "id": "authoritative-texts-central-laws-1973/preamble",
+   "kind": "preamble",
+   "text": "An Act to provide for authoritative texts of Central laws in certain languages. BE it enacted by Parliament in the Twenty-fourth Year of the Republic of India as follows:—",
+   "pdf_page": 2,
+   "amendment_notes": [
+    "Subs. by Act 18 of 1988, s. 2, for “authorised translations” (w.e.f. 31-3-1988)."
+   ]
+  },
+  {
+   "id": "authoritative-texts-central-laws-1973/s1",
+   "kind": "section",
+   "number": "1",
+   "heading": "Short title and commencement",
+   "pdf_page": 2,
+   "children": [
+    {
+     "id": "authoritative-texts-central-laws-1973/s1/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "This Act may be called the Authoritative Texts (Central Laws) Act, 1973.",
+     "pdf_page": 2,
+     "amendment_notes": [
+      "Subs. by s. 3, ibid., for “Authorised Translations” (w.e.f. 31-3-1988)."
+     ]
+    },
+    {
+     "id": "authoritative-texts-central-laws-1973/s1/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "It shall come into force on such date as the Central Government may, by notification in the Official Gazette, appoint.",
+     "pdf_page": 2,
+     "amendment_notes": [
+      "1st July, 1981, vide notification No. S.O. 482(E), dated 15th June, 1981, see Gazette of India, Extraordinary, Part II, sec. 3(ii)."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "authoritative-texts-central-laws-1973/s2",
+   "kind": "section",
+   "number": "2",
+   "heading": "Authoritative texts] of Central laws in certain languages",
+   "text": "A translation in any language (other than Hindi) specified in the Eighth Schedule to the Constitution, published under the authority of the President in the Official Gazette,—",
+   "pdf_page": 2,
+   "amendment_notes": [
+    "Subs. by Act 18 of 1988, s. 4, for “authorised translation” (w.e.f. 31-3-1988)."
+   ],
+   "children": [
+    {
+     "id": "authoritative-texts-central-laws-1973/s2/a",
+     "kind": "clause",
+     "number": "a",
+     "text": "of any Central Act or of any Ordinance promulgated by the President, or",
+     "pdf_page": 2
+    },
+    {
+     "id": "authoritative-texts-central-laws-1973/s2/b",
+     "kind": "clause",
+     "number": "b",
+     "text": "of any order, rule, regulation or bye-law issued under the Constitution or under any Central Act, shall be deemed to be the authoritative text thereof in such language.",
+     "pdf_page": 2,
+     "amendment_notes": [
+      "Subs. by Act 18 of 1988, s. 4, for “authorised translation” (w.e.f. 31-3-1988)."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "authoritative-texts-central-laws-1973/s3",
+   "kind": "section",
+   "number": "3",
+   "heading": "Power to make rules",
+   "pdf_page": 2,
+   "children": [
+    {
+     "id": "authoritative-texts-central-laws-1973/s3/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "The Central Government may, by notification in the Official Gazette, make rules for carrying out the purposes of this Act.",
+     "pdf_page": 2
+    },
+    {
+     "id": "authoritative-texts-central-laws-1973/s3/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "Every rule made under this section shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty days which may be comprised in one session or in two or more successive sessions, and if, before the expiry of the session immediately following the session or the successive sessions aforesaid, both Houses agree in making any modification in the rule or both Houses agree that the rule should not be made, the rule shall thereafter have effect only in such modified form or be of no effect, as the case may be; so, however, that any such modification or annulment shall be without prejudice to the validity of anything previously done under that rule.",
+     "pdf_page": 2
+    }
+   ]
+  }
+ ]
+}

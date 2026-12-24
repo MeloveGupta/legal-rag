@@ -1,0 +1,629 @@
+{
+ "id": "maritime-anti-piracy-2022",
+ "title": "The Maritime Anti-Piracy Act, 2022",
+ "cite_as": "Maritime Anti-Piracy Act, 2022",
+ "aliases": [
+  "Maritime Anti-Piracy Act"
+ ],
+ "act_number": "3 of 2023",
+ "year": 2022,
+ "status": "in_force",
+ "in_force_from": "2023-02-22",
+ "source": {
+  "url": "https://indiacode.gov.in/server/api/core/bitstreams/01d207d2-57a3-44cc-bcfb-1f497b620e16/content",
+  "publisher": "India Code, Legislative Department, Government of India",
+  "sha256": "3579144aeb3ef5f0c3ed27aab85d3d612df0b2d300f3fecd175eeeafe328e156",
+  "retrieved_on": "2026-12-24"
+ },
+ "printed_contents": [
+  {
+   "number": "1",
+   "heading": "Short title, commencement and application"
+  },
+  {
+   "number": "2",
+   "heading": "Definitions"
+  },
+  {
+   "number": "3",
+   "heading": "Punishment for piracy"
+  },
+  {
+   "number": "4",
+   "heading": "Punishment for attempt to commit piracy, etc"
+  },
+  {
+   "number": "5",
+   "heading": "Punishment for organising or directing others to participate in an act of piracy"
+  },
+  {
+   "number": "6",
+   "heading": "Conferment of power of arrest, investigation, etc"
+  },
+  {
+   "number": "7",
+   "heading": "Arrest of persons and seizure of ship and property"
+  },
+  {
+   "number": "8",
+   "heading": "Designated Court"
+  },
+  {
+   "number": "9",
+   "heading": "Jurisdiction of Designated Court"
+  },
+  {
+   "number": "10",
+   "heading": "Trial of offences by Designated Court"
+  },
+  {
+   "number": "11",
+   "heading": "Presumption"
+  },
+  {
+   "number": "12",
+   "heading": "Provisions as to bail"
+  },
+  {
+   "number": "13",
+   "heading": "Application of Code in proceedings before Designated Court"
+  },
+  {
+   "number": "14",
+   "heading": "Provision as to extradition"
+  },
+  {
+   "number": "15",
+   "heading": "Protection of action taken in good faith"
+  }
+ ],
+ "provisions": [
+  {
+   "id": "maritime-anti-piracy-2022/preamble",
+   "kind": "preamble",
+   "text": "An Act to give effect to the United Nations Convention on the Law of the Sea relating to repression of piracy on high seas and for matters connected therewith or incidental thereto. WHEREAS India is a party to the United Nations Convention on the Law of the Sea adopted by the United Nations on the 10th December, 1982 and has ratified the same on the 29th June, 1995; AND WHEREAS the aforesaid Convention, among other things, states that all States shall co-operate to the fullest possible extent in the repression of piracy on high seas; AND WHEREAS India, having ratified the said Convention, considers it necessary to give effect to the aforesaid Convention relating to piracy. BE it enacted by Parliament in the Seventy-third Year of the Republic of India as follows:—",
+   "pdf_page": 4
+  },
+  {
+   "id": "maritime-anti-piracy-2022/s1",
+   "kind": "section",
+   "number": "1",
+   "heading": "Short title, commencement and application",
+   "pdf_page": 4,
+   "children": [
+    {
+     "id": "maritime-anti-piracy-2022/s1/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "This Act may be called the Maritime Anti-Piracy Act, 2022.",
+     "pdf_page": 4
+    },
+    {
+     "id": "maritime-anti-piracy-2022/s1/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "It shall come into force on such date as the Central Government may, by notification in the Official Gazette, appoint.",
+     "pdf_page": 4,
+     "amendment_notes": [
+      "22nd day of February, 2023, vide notification No. S.O. 802(E), dated 22nd February, 2023, see Gazette of India, Extraordinary, Part II, sec. 3(ii)."
+     ]
+    },
+    {
+     "id": "maritime-anti-piracy-2022/s1/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "The provisions of this Act shall apply to the high seas.",
+     "pdf_page": 4
+    }
+   ]
+  },
+  {
+   "id": "maritime-anti-piracy-2022/s2",
+   "kind": "section",
+   "number": "2",
+   "heading": "Definitions",
+   "pdf_page": 4,
+   "children": [
+    {
+     "id": "maritime-anti-piracy-2022/s2/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "In this Act, unless the context otherwise requires,—",
+     "pdf_page": 4,
+     "children": [
+      {
+       "id": "maritime-anti-piracy-2022/s2/1/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "“authorised personnel” means the officers and sailors assigned to warships or military aircraft of the Indian Navy or officers and enrolled persons of the Coast Guard assigned to ships or aircraft of the Indian Coast Guard or officers of the Central Government or the State Government authorised for any ship or aircraft clearly marked and identifiable as being on Government service;",
+       "pdf_page": 4
+      },
+      {
+       "id": "maritime-anti-piracy-2022/s2/1/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "“Code” means the Code of Criminal Procedure, 1973 (2 of 1974);",
+       "pdf_page": 4
+      },
+      {
+       "id": "maritime-anti-piracy-2022/s2/1/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "“Convention” means the United Nations Convention on the Law of the Sea, 1982;",
+       "pdf_page": 4
+      },
+      {
+       "id": "maritime-anti-piracy-2022/s2/1/d",
+       "kind": "clause",
+       "number": "d",
+       "text": "“Designated Court” means a Court of Session specified as such under section 8;",
+       "pdf_page": 4
+      },
+      {
+       "id": "maritime-anti-piracy-2022/s2/1/e",
+       "kind": "clause",
+       "number": "e",
+       "text": "“high seas” includes the Exclusive Economic Zone and all waters beyond the jurisdiction of any other State.",
+       "pdf_page": 4,
+       "children": [
+        {
+         "id": "maritime-anti-piracy-2022/s2/1/e/explanation-1",
+         "kind": "explanation",
+         "text": "For the purposes of this clause, “Exclusive Economic Zone” means the Exclusive Economic Zone of any other State including the Exclusive Economic Zone of India;",
+         "pdf_page": 4
+        }
+       ]
+      },
+      {
+       "id": "maritime-anti-piracy-2022/s2/1/f",
+       "kind": "clause",
+       "number": "f",
+       "text": "“notification” means a notification published in the Official Gazette;",
+       "pdf_page": 4
+      },
+      {
+       "id": "maritime-anti-piracy-2022/s2/1/g",
+       "kind": "clause",
+       "number": "g",
+       "text": "“other State” means any country other than India;",
+       "pdf_page": 4
+      },
+      {
+       "id": "maritime-anti-piracy-2022/s2/1/h",
+       "kind": "clause",
+       "number": "h",
+       "text": "“piracy” means—",
+       "pdf_page": 4,
+       "children": [
+        {
+         "id": "maritime-anti-piracy-2022/s2/1/h/i",
+         "kind": "subclause",
+         "number": "i",
+         "text": "any illegal act of violence or detention or any act of depredation committed for private ends by any person or by the crew or any passenger of a private ship and directed on the high seas against another ship or any person or property on board such ship;",
+         "pdf_page": 4
+        },
+        {
+         "id": "maritime-anti-piracy-2022/s2/1/h/ii",
+         "kind": "subclause",
+         "number": "ii",
+         "text": "any act of voluntary participation in the operation of a ship with knowledge of facts, making it a pirate ship;",
+         "pdf_page": 4
+        },
+        {
+         "id": "maritime-anti-piracy-2022/s2/1/h/iii",
+         "kind": "subclause",
+         "number": "iii",
+         "text": "any act of inciting or of intentionally facilitating an act described in sub-clause (i) or sub-clause (ii); or",
+         "pdf_page": 4
+        },
+        {
+         "id": "maritime-anti-piracy-2022/s2/1/h/iv",
+         "kind": "subclause",
+         "number": "iv",
+         "text": "any act which is deemed piratical under the international law including customary international law;",
+         "pdf_page": 5
+        }
+       ]
+      },
+      {
+       "id": "maritime-anti-piracy-2022/s2/1/i",
+       "kind": "clause",
+       "number": "i",
+       "text": "“pirate ship” means a ship which—",
+       "pdf_page": 5,
+       "children": [
+        {
+         "id": "maritime-anti-piracy-2022/s2/1/i/i",
+         "kind": "subclause",
+         "number": "i",
+         "text": "is intended by the person in dominant control to be used for the purposes of committing any of the acts referred to in sub-clauses (i) to (iv) of clause (h); or",
+         "pdf_page": 5
+        },
+        {
+         "id": "maritime-anti-piracy-2022/s2/1/i/ii",
+         "kind": "subclause",
+         "number": "ii",
+         "text": "has been used to commit any such act, referred to in sub-clause (i) of this clause, so long as it remains under the control of the person guilty of that act;",
+         "pdf_page": 5
+        },
+        {
+         "id": "maritime-anti-piracy-2022/s2/1/i/j",
+         "kind": "subclause",
+         "number": "j",
+         "text": "“ship” means—",
+         "pdf_page": 5,
+         "children": [
+          {
+           "id": "maritime-anti-piracy-2022/s2/1/i/j/i",
+           "kind": "paragraph",
+           "number": "i",
+           "text": "vessel or water craft of every description, including non-displacement craft;",
+           "pdf_page": 5
+          },
+          {
+           "id": "maritime-anti-piracy-2022/s2/1/i/j/ii",
+           "kind": "paragraph",
+           "number": "ii",
+           "text": "sea planes and other aircraft, used or capable of being used as means of transportation on water or engaged in any operations at sea.",
+           "pdf_page": 5,
+           "children": [
+            {
+             "id": "maritime-anti-piracy-2022/s2/1/i/j/ii/explanation-1",
+             "kind": "explanation",
+             "text": "For the purposes of this clause, “aircraft” shall have the same meaning as assigned to it in clause (1) of section 2 of the Aircraft Act, 1934 (22 of 1934);",
+             "pdf_page": 5
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "id": "maritime-anti-piracy-2022/s2/1/i/k",
+         "kind": "subclause",
+         "number": "k",
+         "text": "“stateless person” means a person who is not considered as a national by any country by virtue of its laws.",
+         "pdf_page": 5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "maritime-anti-piracy-2022/s2/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "The words and expressions used in this Act and not defined but defined in the Convention, the Indian Penal Code (45 of 1860), the Code or the Territorial Waters, Continental Shelf, Exclusive Economic Zone and Other Maritime Zones Act, 1976 (80 of 1976), shall have the meanings respectively assigned to them in such Convention, the Codes or the Act.",
+     "pdf_page": 5
+    }
+   ]
+  },
+  {
+   "id": "maritime-anti-piracy-2022/s3",
+   "kind": "section",
+   "number": "3",
+   "heading": "Punishment for piracy",
+   "text": "Whoever commits any act of piracy, shall be punished—",
+   "pdf_page": 5,
+   "children": [
+    {
+     "id": "maritime-anti-piracy-2022/s3/i",
+     "kind": "subclause",
+     "number": "i",
+     "text": "with imprisonment which may extend to imprisonment for life or with fine or with both; or",
+     "pdf_page": 5
+    },
+    {
+     "id": "maritime-anti-piracy-2022/s3/ii",
+     "kind": "subclause",
+     "number": "ii",
+     "text": "with death or with imprisonment for life, if such person in committing the act of piracy causes death or an attempt thereof, and in addition shall also be subject to restitution or forfeiture of property involved in the commission of such offence.",
+     "pdf_page": 5
+    }
+   ]
+  },
+  {
+   "id": "maritime-anti-piracy-2022/s4",
+   "kind": "section",
+   "number": "4",
+   "heading": "Punishment for attempt to commit piracy, etc",
+   "text": "Whoever attempts to commit the offence of piracy or aids or abets or conspires or procures for the commission of such offence shall be punished with imprisonment for a term which may extend to ten years or with fine or with both.",
+   "pdf_page": 5
+  },
+  {
+   "id": "maritime-anti-piracy-2022/s5",
+   "kind": "section",
+   "number": "5",
+   "heading": "Punishment for organising or directing others to participate in an act of piracy",
+   "text": "Whoever participates or organises or directs other person to participate in an act of piracy shall be punished with imprisonment for a term which may extend to fourteen years or with fine or with both.",
+   "pdf_page": 5
+  },
+  {
+   "id": "maritime-anti-piracy-2022/s6",
+   "kind": "section",
+   "number": "6",
+   "heading": "Conferment of power of arrest, investigation, etc",
+   "text": "Notwithstanding anything contained in the Code, the Central Government may, for the purposes of this Act, by notification, confer the powers of arrest, investigation and prosecution of any person exercisable by a police officer under the Code on any of its officer or such officer of a State Government.",
+   "pdf_page": 5
+  },
+  {
+   "id": "maritime-anti-piracy-2022/s7",
+   "kind": "section",
+   "number": "7",
+   "heading": "Arrest of persons and seizure of ship and property",
+   "pdf_page": 5,
+   "children": [
+    {
+     "id": "maritime-anti-piracy-2022/s7/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "The authorised personnel may, either generally or on suspicion that a ship is engaged in piracy on the high seas, board such ship and arrest the persons or seize the pirate ship and property on board.",
+     "pdf_page": 5
+    },
+    {
+     "id": "maritime-anti-piracy-2022/s7/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "The ship or property seized under sub-section (1) shall be disposed of only by the order of the court.",
+     "pdf_page": 5
+    }
+   ]
+  },
+  {
+   "id": "maritime-anti-piracy-2022/s8",
+   "kind": "section",
+   "number": "8",
+   "heading": "Designated Court",
+   "text": "For the purposes of providing speedy trial of offences under this Act, the Central Government shall, after consulting the Chief Justice of the concerned High Court, by notification, specify—",
+   "pdf_page": 5,
+   "children": [
+    {
+     "id": "maritime-anti-piracy-2022/s8/i",
+     "kind": "subclause",
+     "number": "i",
+     "text": "one or more Courts of Sessions in a State, to be the Designated Court for the purposes of this Act; and",
+     "pdf_page": 5
+    },
+    {
+     "id": "maritime-anti-piracy-2022/s8/ii",
+     "kind": "subclause",
+     "number": "ii",
+     "text": "the territorial jurisdiction of each such court:",
+     "pdf_page": 6
+    },
+    {
+     "id": "maritime-anti-piracy-2022/s8/proviso-1",
+     "kind": "proviso",
+     "text": "Provided that such territorial jurisdiction shall be determined on the basis of the port or place of disembarkation within India of the person suspected or accused of an offence under this Act.",
+     "pdf_page": 6
+    }
+   ]
+  },
+  {
+   "id": "maritime-anti-piracy-2022/s9",
+   "kind": "section",
+   "number": "9",
+   "heading": "Jurisdiction of Designated Court",
+   "text": "The Designated Court shall have jurisdiction to try an offence punishable under this Act where such offence is committed—",
+   "pdf_page": 6,
+   "children": [
+    {
+     "id": "maritime-anti-piracy-2022/s9/i",
+     "kind": "subclause",
+     "number": "i",
+     "text": "by a person who is apprehended by, or is in the custody of, the authorized personnel or the police, regardless of the nationality or citizenship of such person;",
+     "pdf_page": 6
+    },
+    {
+     "id": "maritime-anti-piracy-2022/s9/ii",
+     "kind": "subclause",
+     "number": "ii",
+     "text": "by a person who is a citizen of India or a resident foreign national in India or any stateless person:",
+     "pdf_page": 6
+    },
+    {
+     "id": "maritime-anti-piracy-2022/s9/proviso-1",
+     "kind": "proviso",
+     "text": "Provided that nothing in this section shall apply to a warship or its auxiliary ship or a Government owned ship employed for non-commercial service and is under the control of Government authorities at the time of commission of the offence of piracy.",
+     "pdf_page": 6
+    }
+   ]
+  },
+  {
+   "id": "maritime-anti-piracy-2022/s10",
+   "kind": "section",
+   "number": "10",
+   "heading": "Trial of offences by Designated Court",
+   "pdf_page": 6,
+   "children": [
+    {
+     "id": "maritime-anti-piracy-2022/s10/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "Notwithstanding anything contained in the Code,—",
+     "pdf_page": 6,
+     "children": [
+      {
+       "id": "maritime-anti-piracy-2022/s10/1/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "all offences under this Act shall be tried by the Designated Court notified as such under clause (i) of section 8;",
+       "pdf_page": 6
+      },
+      {
+       "id": "maritime-anti-piracy-2022/s10/1/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "where a person accused of, or suspected of, the commission of an offence under this Act is forwarded to a Magistrate under sub-section (2) or sub-section (2A) of section 167 of the Code, such Magistrate may authorise the detention of such person in such custody, as he thinks fit, for a period not exceeding fifteen days in the whole, where such Magistrate is a Judicial Magistrate, and seven days in the whole where such Magistrate is an Executive Magistrate:",
+       "pdf_page": 6
+      },
+      {
+       "id": "maritime-anti-piracy-2022/s10/1/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that where such Magistrate considers— (i) at the time when such person is forwarded to him under this sub-section; or (ii) at any time before the expiry of the period of detention authorised by him, that the detention of such person is not necessary, he shall order such person to be forwarded to the Designated Court having jurisdiction.",
+       "pdf_page": 6
+      }
+     ]
+    },
+    {
+     "id": "maritime-anti-piracy-2022/s10/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "The Designated Court may exercise, in relation to the person forwarded to him under clause (b) of sub-section (1), the same power which a Magistrate having jurisdiction to try a case may exercise under section 167 of the Code, in relation to an accused person in such case who has been forwarded to him under that section.",
+     "pdf_page": 6
+    },
+    {
+     "id": "maritime-anti-piracy-2022/s10/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "A Designated Court may, upon a perusal of a complaint made by an officer of the Central Government or the State Government, as the case may be, authorised in this behalf, take cognizance of that offence without the accused being committed to it for trial.",
+     "pdf_page": 6
+    },
+    {
+     "id": "maritime-anti-piracy-2022/s10/4",
+     "kind": "subsection",
+     "number": "4",
+     "text": "While trying an offence under this Act, a Designated Court may also try an offence under any other law, other than an offence under this Act, with which the accused may be charged at the same trial under the Code.",
+     "pdf_page": 6
+    },
+    {
+     "id": "maritime-anti-piracy-2022/s10/5",
+     "kind": "subsection",
+     "number": "5",
+     "text": "Notwithstanding anything contained in the Code, a Designated Court shall, as far as practicable, hold the trial on a day-to-day basis.",
+     "pdf_page": 6
+    }
+   ]
+  },
+  {
+   "id": "maritime-anti-piracy-2022/s11",
+   "kind": "section",
+   "number": "11",
+   "heading": "Presumption",
+   "text": "Where a person is accused of having committed an offence punishable under this Act and, if, —",
+   "pdf_page": 6,
+   "children": [
+    {
+     "id": "maritime-anti-piracy-2022/s11/a",
+     "kind": "clause",
+     "number": "a",
+     "text": "the arms, ammunitions, explosives and other equipments are recovered from the possession of the accused, and there are reasonable grounds to believe that such arms, ammunitions, explosives or other equipments of similar nature were used or intended to be used in the commission of the offence;",
+     "pdf_page": 6
+    },
+    {
+     "id": "maritime-anti-piracy-2022/s11/b",
+     "kind": "clause",
+     "number": "b",
+     "text": "there is evidence of use of force, threat of force or any other form of intimidation caused to the crew or passengers of the ship in connection with the commission of the offence; or",
+     "pdf_page": 6
+    },
+    {
+     "id": "maritime-anti-piracy-2022/s11/c",
+     "kind": "clause",
+     "number": "c",
+     "text": "there is evidence of an intended threat of using bombs, arms, firearms, explosives or committing any form of violence against the crew, passengers or cargo of a ship, then, the Designated Court shall presume, unless the contrary is proved, that the accused person had committed such offence.",
+     "pdf_page": 7
+    }
+   ]
+  },
+  {
+   "id": "maritime-anti-piracy-2022/s12",
+   "kind": "section",
+   "number": "12",
+   "heading": "Provisions as to bail",
+   "pdf_page": 7,
+   "children": [
+    {
+     "id": "maritime-anti-piracy-2022/s12/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "Notwithstanding anything contained in the Code, no person accused of an offence punishable under this Act shall, if in custody, be released on bail or on his own bond unless—",
+     "pdf_page": 7,
+     "children": [
+      {
+       "id": "maritime-anti-piracy-2022/s12/1/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "the Public Prosecutor has been given a reasonable opportunity to oppose the application for such release; and",
+       "pdf_page": 7
+      },
+      {
+       "id": "maritime-anti-piracy-2022/s12/1/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "where the Public Prosecutor opposes the application, the Court is satisfied that there are reasonable grounds for believing that he is not guilty of such offence and that he is not likely to commit any offence while on bail.",
+       "pdf_page": 7
+      }
+     ]
+    },
+    {
+     "id": "maritime-anti-piracy-2022/s12/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "Nothing contained in this section shall be deemed to affect the special powers of the High Court regarding grant of bail under section 439 of the Code.",
+     "pdf_page": 7
+    }
+   ]
+  },
+  {
+   "id": "maritime-anti-piracy-2022/s13",
+   "kind": "section",
+   "number": "13",
+   "heading": "Application of Code in proceedings before Designated Court",
+   "text": "Save as otherwise provided in this Act, the provisions of the Code shall apply to the proceedings before a Designated Court and the person conducting a prosecution before a Designated Court shall be deemed to be a Public Prosecutor appointed under the said Code.",
+   "pdf_page": 7
+  },
+  {
+   "id": "maritime-anti-piracy-2022/s14",
+   "kind": "section",
+   "number": "14",
+   "heading": "Provision as to extradition",
+   "pdf_page": 7,
+   "children": [
+    {
+     "id": "maritime-anti-piracy-2022/s14/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "The offences under this Act shall be deemed to have been included as extraditable offences and provided for in all extradition treaties made by India with any other State and which extend to and are binding on India on the date of commencement of this Act.",
+     "pdf_page": 7
+    },
+    {
+     "id": "maritime-anti-piracy-2022/s14/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "In the absence of a bilateral extradition treaty, the offences under this Act shall be extraditable offences between India and other State on the basis of reciprocity.",
+     "pdf_page": 7
+    },
+    {
+     "id": "maritime-anti-piracy-2022/s14/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "For the purposes of application of the provisions of the Extradition Act, 1962 (34 of 1962) to the offences under this Act, any ship registered in other State shall, at any time while that ship is operating, be deemed to be within the jurisdiction of that other State whether or not it is for the time being also within the jurisdiction of any other State.",
+     "pdf_page": 7
+    }
+   ]
+  },
+  {
+   "id": "maritime-anti-piracy-2022/s15",
+   "kind": "section",
+   "number": "15",
+   "heading": "Protection of action taken in good faith",
+   "pdf_page": 7,
+   "children": [
+    {
+     "id": "maritime-anti-piracy-2022/s15/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "No suit, prosecution or other legal proceedings shall lie against an authorized personnel for anything which is in good faith done or intended to be done in pursuance of the provisions of this Act.",
+     "pdf_page": 7
+    },
+    {
+     "id": "maritime-anti-piracy-2022/s15/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "No suit or other legal proceeding shall lie against the Central Government or any State Government for any damage caused or likely to be caused for anything which is in good faith done or intended to be done in pursuance of the provisions of this Act. ———— 1",
+     "pdf_page": 7
+    }
+   ]
+  }
+ ]
+}
