@@ -1,0 +1,920 @@
+{
+ "id": "central-road-infrastructure-fund-2000",
+ "title": "The Central Road and Infrastructure Fund Act, 2000",
+ "cite_as": "Central Road and Infrastructure Fund Act, 2000",
+ "aliases": [
+  "Central Road and Infrastructure Fund Act"
+ ],
+ "act_number": "54 of 2000",
+ "year": 2000,
+ "status": "in_force",
+ "in_force_from": "2000-11-01",
+ "source": {
+  "url": "https://indiacode.gov.in/server/api/core/bitstreams/7d755e94-2f22-4b08-b1b3-8932bd75a4b5/content",
+  "publisher": "India Code, Legislative Department, Government of India",
+  "sha256": "b6c91ec7752fc18aef25a51a646f8ec8bdcfbaefe46c7109b80be86905bfc04d",
+  "retrieved_on": "2026-12-24"
+ },
+ "printed_contents": [
+  {
+   "number": "1",
+   "heading": "Short title, extent and commencement"
+  },
+  {
+   "number": "2",
+   "heading": "Definitions"
+  },
+  {
+   "number": "3",
+   "heading": "Levy and collection of cess"
+  },
+  {
+   "number": "4",
+   "heading": "Crediting of cess to Consolidated Fund of India"
+  },
+  {
+   "number": "5",
+   "heading": "Grants and loans by the Central Government"
+  },
+  {
+   "number": "6",
+   "heading": "Establishment of Central Road and Infrastructure Fund"
+  },
+  {
+   "number": "7",
+   "heading": "Utilisation of the Fund"
+  },
+  {
+   "number": "7A",
+   "heading": "Apportionment of share of fund by Committee"
+  },
+  {
+   "number": "8",
+   "heading": "Accounts and audit"
+  },
+  {
+   "number": "9",
+   "heading": "Powers of Central Government to administer the Fund"
+  },
+  {
+   "number": "10",
+   "heading": "Functions of the Central Government"
+  },
+  {
+   "number": "11",
+   "heading": "Administration of States’ share of the Fund"
+  },
+  {
+   "number": "12",
+   "heading": "Power to make rules"
+  },
+  {
+   "number": "13",
+   "heading": "Rules made under this Act to be laid before Parliament"
+  },
+  {
+   "number": "14",
+   "heading": "Provisions relating to existing Central Road and Infrastructure Fund"
+  },
+  {
+   "number": "15",
+   "heading": "Repeal and saving"
+  }
+ ],
+ "provisions": [
+  {
+   "id": "central-road-infrastructure-fund-2000/preamble",
+   "kind": "preamble",
+   "text": "An Act to give statutory status to the Central Road and Infrastructure Fund for development and maintenance of National Highways, railway projects, improvement of safety in railways, State and rural roads and other infrastructure, and for these purposes to levy and collect by way of cess, a duty of excise and a duty of customs on motor spirit commonly known as petrol and high speed diesel oil and for other matters connected therewith. BE it enacted by Parliament in the Fifty-first Year of the Republic of India as follows:—",
+   "pdf_page": 4,
+   "amendment_notes": [
+    "Subs. by Act 13 of 2018, s. 206, for long title (w.e.f. 1-4-2018)."
+   ]
+  },
+  {
+   "id": "central-road-infrastructure-fund-2000/ch1",
+   "kind": "chapter",
+   "number": "I",
+   "heading": "PRELIMINARY",
+   "pdf_page": 4,
+   "children": [
+    {
+     "id": "central-road-infrastructure-fund-2000/s1",
+     "kind": "section",
+     "number": "1",
+     "heading": "Short title, extent and commencement",
+     "pdf_page": 4,
+     "children": [
+      {
+       "id": "central-road-infrastructure-fund-2000/s1/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "This Act may be called the Central Road and Infrastructure Fund Act, 2000.",
+       "pdf_page": 4,
+       "amendment_notes": [
+        "Subs. by s. 206, ibid., for “Central Road” (w.e.f. 1-4-2018)."
+       ]
+      },
+      {
+       "id": "central-road-infrastructure-fund-2000/s1/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "It extends to the whole of India.",
+       "pdf_page": 4
+      },
+      {
+       "id": "central-road-infrastructure-fund-2000/s1/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "Save as otherwise provided in this Act, it shall be deemed to have come into force on the 1st day of November, 2000.",
+       "pdf_page": 4
+      }
+     ]
+    },
+    {
+     "id": "central-road-infrastructure-fund-2000/s2",
+     "kind": "section",
+     "number": "2",
+     "heading": "Definitions",
+     "text": "In this Act, unless the context otherwise requires,—",
+     "pdf_page": 4,
+     "children": [
+      {
+       "id": "central-road-infrastructure-fund-2000/s2/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "“appointed day” means the date on which the Fund is established under sub-section (1) of section 6;",
+       "pdf_page": 4
+      },
+      {
+       "id": "central-road-infrastructure-fund-2000/s2/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "“cess” means a duty in the nature of duty of excise and customs, imposed and collected on motor spirit commonly known as petrol and high speed diesel oil for the purposes of this Act;",
+       "pdf_page": 4
+      },
+      {
+       "id": "central-road-infrastructure-fund-2000/s2/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "“Fund” means the Central Road and Infrastructure Fund established under sub-section (1) of section 6;",
+       "pdf_page": 4,
+       "amendment_notes": [
+        "Subs. by s. 206, ibid., for “Road Fund” (w.e.f. 1-4-2018)."
+       ]
+      },
+      {
+       "id": "central-road-infrastructure-fund-2000/s2/d",
+       "kind": "clause",
+       "number": "d",
+       "text": "“national highways” means the highways specified in the Schedule to the National Highways Act, 1956 (48 of 1956) or any other highway declared as national highway under sub-section (2) of section 2 of the said Act;",
+       "pdf_page": 4,
+       "amendment_notes": [
+        "Clause (e) omitted by s. 206, ibid, (w.e.f. 1-4-2018)."
+       ]
+      },
+      {
+       "id": "central-road-infrastructure-fund-2000/s2/f",
+       "kind": "clause",
+       "number": "f",
+       "text": "“prescribed” means prescribed by rules made under this Act.",
+       "pdf_page": 4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "central-road-infrastructure-fund-2000/ch2",
+   "kind": "chapter",
+   "number": "II",
+   "heading": "5[CENTRAL ROAD AND INFRASTRUCTURE FUND",
+   "pdf_page": 4,
+   "children": [
+    {
+     "id": "central-road-infrastructure-fund-2000/s3",
+     "kind": "section",
+     "number": "3",
+     "heading": "Levy and collection of cess",
+     "pdf_page": 4,
+     "children": [
+      {
+       "id": "central-road-infrastructure-fund-2000/s3/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "With effect from such date as the Central Government may, by notification in the Official Gazette, specify, there shall be levied and collected, as a cess, a duty of excise and customs for the purposes of this Act, on every item specified in column (2) of the Schedule I, which is produced in or imported into India and—",
+       "pdf_page": 4,
+       "amendment_notes": [
+        "Subs. by s. 206, ibid., for “Schedule” (w.e.f. 1-4-2018)."
+       ],
+       "children": [
+        {
+         "id": "central-road-infrastructure-fund-2000/s3/1/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "removed from a refinery or a factory or an outlet; or",
+         "pdf_page": 4
+        },
+        {
+         "id": "central-road-infrastructure-fund-2000/s3/1/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "transferred by the person, by whom such item is produced or imported, to another person, at such rates , as the Central Government may, by notification in the Official Gazette, specify:",
+         "pdf_page": 5,
+         "amendment_notes": [
+          "Certain words, omitted by Act 13 of 2018, s. 206 (w.e.f. 1-4-2018).",
+          "The first proviso omitted by s. 206, ibid (w.e.f. 1-4-2018)."
+         ]
+        },
+        {
+         "id": "central-road-infrastructure-fund-2000/s3/1/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that the additional duty of customs and the additional duty of excise on motor spirit commonly known as petrol and on high speed diesel oil levied under sub-section (1) of section 109 and sub-section (1) of section 110, as the case may be, of the Finance Act, 2018 (13 of 2018) shall be deemed to be the cess for the purposes of this Act from the date of its levy and the proceeds thereof shall be credited to the Fund.",
+         "pdf_page": 5,
+         "amendment_notes": [
+          "Subs. by s. 206, ibid, for the second proviso (w.e.f. 1-4-2018)."
+         ]
+        }
+       ]
+      },
+      {
+       "id": "central-road-infrastructure-fund-2000/s3/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Every cess leviable under sub-section (1) on any item shall be payable by the person by whom such item is produced, and in the case of imports, the cess shall be imposed and collected on items so imported and specified in the Schedule I.",
+       "pdf_page": 5,
+       "amendment_notes": [
+        "Subs. by s. 206, ibid., for “Schedule” (w.e.f. 1-4-2018)."
+       ]
+      },
+      {
+       "id": "central-road-infrastructure-fund-2000/s3/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "The cess leviable under sub-section (1) on the items specified in the Schedule I shall be in addition to any cess or duty leviable on those items under any other law for the time being in force.",
+       "pdf_page": 5,
+       "amendment_notes": [
+        "Subs. by s. 206, ibid., for “Schedule” (w.e.f. 1-4-2018)."
+       ]
+      },
+      {
+       "id": "central-road-infrastructure-fund-2000/s3/4",
+       "kind": "subsection",
+       "number": "4",
+       "text": "The provisions of the Central Excise Act, 1944 (1 of 1944) and the rules made thereunder and the provisions of the Customs Act, 1962 (52 of 1962) and the rules made thereunder, as the case may be, including those relating to refunds and exemptions from duties shall, as far as may be, apply in relation to the levy and collection of cess leviable under this section and for this purpose, the provisions of the Central Excise Act, 1944 and of the Customs Act, 1962, as the case may be, shall have effect as if the aforesaid Acts provided for the levy of cess on all items specified in the Schedule I.",
+       "pdf_page": 5,
+       "amendment_notes": [
+        "Subs. by s. 206, ibid., for “Schedule” (w.e.f. 1-4-2018)."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "central-road-infrastructure-fund-2000/s4",
+     "kind": "section",
+     "number": "4",
+     "heading": "Crediting of cess to Consolidated Fund of India",
+     "text": "The proceeds of the cess levied under section 3 shall first be credited to the Consolidated Fund of India, and the Central Government may, if Parliament by appropriation made by law in this behalf so provides, credit such proceeds to the Fund from time to time, after deducting the expenses of collection, for being utilised exclusively for the purposes of this Act.",
+     "pdf_page": 5
+    },
+    {
+     "id": "central-road-infrastructure-fund-2000/s5",
+     "kind": "section",
+     "number": "5",
+     "heading": "Grants and loans by the Central Government",
+     "text": "The Central Government may, after due appropriation made by Parliament by law in this behalf, credit by way of grants or loans such sums of money as the Central Government may consider necessary in the Fund.",
+     "pdf_page": 5
+    },
+    {
+     "id": "central-road-infrastructure-fund-2000/s6",
+     "kind": "section",
+     "number": "6",
+     "heading": "Establishment of Central Road and Infrastructure Fund",
+     "pdf_page": 5,
+     "amendment_notes": [
+      "Subs. by s. 206, ibid, for “Road Fund” (w.e.f. 1-4-2018)."
+     ],
+     "children": [
+      {
+       "id": "central-road-infrastructure-fund-2000/s6/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "With effect from such date as the Central Government may, by notification in the Official Gazette, appoint in this behalf, there shall be established for the purposes of this Act, a Fund to be called as the Central Road and Infrastructure Fund.",
+       "pdf_page": 5,
+       "amendment_notes": [
+        "Subs. by s. 206, ibid, for “Road Fund” (w.e.f. 1-4-2018)."
+       ]
+      },
+      {
+       "id": "central-road-infrastructure-fund-2000/s6/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The Fund shall be under the control of the Central Government and there shall be credited thereto—",
+       "pdf_page": 5,
+       "children": [
+        {
+         "id": "central-road-infrastructure-fund-2000/s6/2/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "any sums of money paid under section 4 or section 5;",
+         "pdf_page": 5
+        },
+        {
+         "id": "central-road-infrastructure-fund-2000/s6/2/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "unspent part of the cess, being already levied for the purposes of the development and maintenance of national highways;",
+         "pdf_page": 5
+        },
+        {
+         "id": "central-road-infrastructure-fund-2000/s6/2/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "the sums, if any, realised by the Central Government in carrying out its functions or in the administration of this Act;",
+         "pdf_page": 5
+        },
+        {
+         "id": "central-road-infrastructure-fund-2000/s6/2/d",
+         "kind": "clause",
+         "number": "d",
+         "text": "any fund provided by the Central Government for the development and maintenance of State roads.",
+         "pdf_page": 5
+        }
+       ]
+      },
+      {
+       "id": "central-road-infrastructure-fund-2000/s6/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "The balance to the credit of the Fund shall not lapse at the end of the financial year.",
+       "pdf_page": 5
+      }
+     ]
+    },
+    {
+     "id": "central-road-infrastructure-fund-2000/s7",
+     "kind": "section",
+     "number": "7",
+     "heading": "Utilisation of the Fund",
+     "pdf_page": 6,
+     "children": [
+      {
+       "id": "central-road-infrastructure-fund-2000/s7/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The Fund shall be utilised for the—",
+       "pdf_page": 6,
+       "amendment_notes": [
+        "Section 7 renumbered as sub-section (1) thereof by Act 13 of 2018, s. 206 (w.e.f. 1-4-2018)."
+       ],
+       "children": [
+        {
+         "id": "central-road-infrastructure-fund-2000/s7/1/i",
+         "kind": "subclause",
+         "number": "i",
+         "text": "development and maintenance of national highways;",
+         "pdf_page": 6
+        },
+        {
+         "id": "central-road-infrastructure-fund-2000/s7/1/ii",
+         "kind": "subclause",
+         "number": "ii",
+         "text": "development of the rural roads;",
+         "pdf_page": 6
+        },
+        {
+         "id": "central-road-infrastructure-fund-2000/s7/1/iii",
+         "kind": "subclause",
+         "number": "iii",
+         "text": "development and maintenance of other State roads including roads of inter-State and economic importance;",
+         "pdf_page": 6
+        },
+        {
+         "id": "central-road-infrastructure-fund-2000/s7/1/iv",
+         "kind": "subclause",
+         "number": "iv",
+         "text": "construction of roads either under or over the railways by means of bridges and erection of safety works at unmanned rail-road crossings, new lines, conversion of existing standard lines into gauge lines and electrification of rail lines; and",
+         "pdf_page": 6,
+         "amendment_notes": [
+          "Subs. by s. 206, ibid., for clauses (iv) and (v) (w.e.f. 1-4-2018)."
+         ]
+        },
+        {
+         "id": "central-road-infrastructure-fund-2000/s7/1/v",
+         "kind": "subclause",
+         "number": "v",
+         "text": "undertaking other infrastructure projects.",
+         "pdf_page": 6
+        },
+        {
+         "id": "central-road-infrastructure-fund-2000/s7/1/explanation-1",
+         "kind": "explanation",
+         "text": "For the purposes of this Act, the expression “infrastructure projects” means the category of projects and infrastructure Sub-Sectors specified in Schedule II.",
+         "pdf_page": 6
+        }
+       ]
+      },
+      {
+       "id": "central-road-infrastructure-fund-2000/s7/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The Central Government may, depending upon the requirement for development of infrastructure projects, and if it considers necessary or expedient to do so, by notification in the Official Gazette, amend Schedule II relating to any Category of projects or Infrastructure Sub-Sectors.",
+       "pdf_page": 6,
+       "amendment_notes": [
+        "Ins. by s. 206, ibid (w.e.f.1-4-2018)."
+       ]
+      },
+      {
+       "id": "central-road-infrastructure-fund-2000/s7/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "Every notification issued under this Act by the Central Government shall be laid, as soon as may be after it is issued, before each House of Parliament, while it is in session, for a total period of thirty days which may be comprised in one session or in two or more successive sessions, and if, before the expiry of the session immediately following the session or the successive sessions aforesaid, both Houses agree in making any modification in the notification or both Houses agree that the notification should not be made, the notification shall thereafter have effect only in such modified form or be of no effect, as the case may be; so, however, that any such modification or annulment shall be without prejudice to the validity of anything previously done under that notification.",
+       "pdf_page": 6
+      }
+     ]
+    },
+    {
+     "id": "central-road-infrastructure-fund-2000/s7a",
+     "kind": "section",
+     "number": "7A",
+     "heading": "Apportionment of share of fund by Committee",
+     "text": "The share of the Fund to be apportioned to each of infrastructure projects shall be finalised by a Committee, constituted by the Central Government by notification published in the Official Gazette, headed by the Finance Minister, depending on the priorities of the project.",
+     "pdf_page": 6,
+     "amendment_notes": [
+      "Ins. by s. 206, ibid (w.e.f.1-4-2018)."
+     ]
+    },
+    {
+     "id": "central-road-infrastructure-fund-2000/s8",
+     "kind": "section",
+     "number": "8",
+     "heading": "Accounts and audit",
+     "pdf_page": 6,
+     "children": [
+      {
+       "id": "central-road-infrastructure-fund-2000/s8/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The concerned departments of the Central Government shall maintain proper accounts and other relevant records and prepare an annual statement of accounts, including the profit and loss account and the balance-sheet in respect of allocations of their shares of fund in such form, as may be prescribed by the Central Government in consultation with the Comptroller and Auditor-General of India.",
+       "pdf_page": 6
+      },
+      {
+       "id": "central-road-infrastructure-fund-2000/s8/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The accounts of the Fund shall be audited by the Comptroller and Auditor-General of India at such intervals as may be specified by him.",
+       "pdf_page": 6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "central-road-infrastructure-fund-2000/ch3",
+   "kind": "chapter",
+   "number": "III",
+   "heading": "4[MANAGEMENT OF CENTRAL ROAD AND INFRASTRUCTURE FUND",
+   "pdf_page": 6,
+   "children": [
+    {
+     "id": "central-road-infrastructure-fund-2000/s9",
+     "kind": "section",
+     "number": "9",
+     "heading": "Powers of Central Government to administer the Fund",
+     "text": "The Central Government shall have the power to administer the Fund and shall—",
+     "pdf_page": 6,
+     "amendment_notes": [
+      "Subs. by s. 206, ibid, for section 9 (w.e.f. 1-4-2018)."
+     ],
+     "children": [
+      {
+       "id": "central-road-infrastructure-fund-2000/s9/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "take such decisions regarding investment on projects of roads and other infrastructure as it considers necessary;",
+       "pdf_page": 6
+      },
+      {
+       "id": "central-road-infrastructure-fund-2000/s9/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "take such measures as may be necessary to raise funds for the development and maintenance of roads and other infrastructure.",
+       "pdf_page": 7
+      }
+     ]
+    },
+    {
+     "id": "central-road-infrastructure-fund-2000/s10",
+     "kind": "section",
+     "number": "10",
+     "heading": "Functions of the Central Government",
+     "pdf_page": 7,
+     "children": [
+      {
+       "id": "central-road-infrastructure-fund-2000/s10/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The Central Government shall be responsible for the—",
+       "pdf_page": 7,
+       "amendment_notes": [
+        "Section 10 numbered as sub-section (1) thereof by 18 of 2005, s. 121 (w.e.f. 13-5-2005)."
+       ],
+       "children": [
+        {
+         "id": "central-road-infrastructure-fund-2000/s10/1/i",
+         "kind": "subclause",
+         "number": "i",
+         "text": "administration and management of the share of Fund allocated to the development and maintenance of the roads and other infrastructure;",
+         "pdf_page": 7,
+         "amendment_notes": [
+          "Subs. by Act 13 of 2018, s. 206, for “national highways” (w.e.f. 1-4-2018)."
+         ]
+        },
+        {
+         "id": "central-road-infrastructure-fund-2000/s10/1/ii",
+         "kind": "subclause",
+         "number": "ii",
+         "text": "co-ordination and complete and timely utilisation of all sums allocated out of the Fund;",
+         "pdf_page": 7,
+         "amendment_notes": [
+          "Clause (iii) omitted by s. 206, ibid. (w.e.f. 1-4-2018)."
+         ]
+        },
+        {
+         "id": "central-road-infrastructure-fund-2000/s10/1/iv",
+         "kind": "subclause",
+         "number": "iv",
+         "text": "formulation of criteria for allocation of funds for development and maintenance of State road projects including the projects of inter-State and economic importance;",
+         "pdf_page": 7,
+         "amendment_notes": [
+          "Subs. by Act 23 of 2019, s. 186, for clause (iv) (w.e.f. 1-8-2019).",
+          "Clause (v) omitted by s. 186, ibid. (w.e.f. 1-8-2019)."
+         ]
+        },
+        {
+         "id": "central-road-infrastructure-fund-2000/s10/1/vi",
+         "kind": "subclause",
+         "number": "vi",
+         "text": "formulation of the criteria for allocation of the funds for development and maintenance of national highways and other infrastructure projects;]",
+         "pdf_page": 7,
+         "amendment_notes": [
+          "Clause (vii) omitted by s. 186, ibid. (w.e.f. 1-8-2019).",
+          "Clause (viii) omitted by Act 13 of 2018, s. 206 (w.e.f. 1-4-2018)."
+         ]
+        }
+       ]
+      },
+      {
+       "id": "central-road-infrastructure-fund-2000/s10/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Notwithstanding anything contained in clause (viii) of sub-section (1), the Central Government shall, with effect from the 1st day of March, 2005, allocate fifty paise from the amount of rupee two as amended by sections 119 and 120 of the Finance Act, 2005 (18 of 2005) as the additional duty of customs and the additional duty of excise on petrol, levied under sub-section (1) of section 103 and sub-section (1) of section 111, as the case may be, of the Finance (No. 2) Act, 1998 (21 of 1998) and the additional duty of customs and the additional duty of excise on high speed diesel oil levied under sub-section (1) of section 116 and sub-section (1) of section 133, as the case may be, of the Finance Act, 1999 (27 of 1999), exclusively for the development and maintenance of national highways.",
+       "pdf_page": 7,
+       "amendment_notes": [
+        "Ins. by Act 18 of 2005, s. 121 (w. e. f. 13-5-2005)."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "central-road-infrastructure-fund-2000/s11",
+     "kind": "section",
+     "number": "11",
+     "heading": "Administration of States’ share of the Fund",
+     "pdf_page": 7,
+     "children": [
+      {
+       "id": "central-road-infrastructure-fund-2000/s11/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The share of the Fund to be spent on development and maintenance of State roads, based on the criteria formulated under clause (iv) of sub-section (1) of section 10, shall be allocated in such manner as may be finalised by the Committee referred to in section 7A.",
+       "pdf_page": 7,
+       "amendment_notes": [
+        "Subs. by Act 23 of 2019, s. 187, for sub-section (1) (w.e.f. 1-8-2019)."
+       ]
+      },
+      {
+       "id": "central-road-infrastructure-fund-2000/s11/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The portion of the Fund allocated for expenditure in the various States and Union territories shall be retained by the Central Government until it is actually required for expenditure.",
+       "pdf_page": 7
+      },
+      {
+       "id": "central-road-infrastructure-fund-2000/s11/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "If in the opinion of the Central Government, the Government of any State or the administration of any Union territory has at any time—",
+       "pdf_page": 7,
+       "children": [
+        {
+         "id": "central-road-infrastructure-fund-2000/s11/3/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "failed to take such steps as the Central Government may recommend for the regulation and control of motor vehicles within the State or the Union territory; or",
+         "pdf_page": 7
+        },
+        {
+         "id": "central-road-infrastructure-fund-2000/s11/3/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "delayed without reasonable cause the application of any portion of the Fund allocated or re-allocated, as the case may be, for expenditure within the State or Union territory, the Central Government may resume the whole or part of any sums which it may have at that time held for expenditure in that State or the Union territory.",
+         "pdf_page": 7
+        }
+       ]
+      },
+      {
+       "id": "central-road-infrastructure-fund-2000/s11/4",
+       "kind": "subsection",
+       "number": "4",
+       "text": "All sums resumed by the Central Government from the account of any State Government or Union territory administration as aforesaid shall be re-allocated between the credit accounts of the defaulting and other State Governments and Union territory administrations in the ratio of the main allocation for the financial year preceding the year in which the re-allocation is made.",
+       "pdf_page": 8
+      },
+      {
+       "id": "central-road-infrastructure-fund-2000/s11/5",
+       "kind": "subsection",
+       "number": "5",
+       "text": "The balance to the credit of the Fund in respect of any allocation shall not lapse at the end of the financial year.",
+       "pdf_page": 8
+      }
+     ]
+    },
+    {
+     "id": "central-road-infrastructure-fund-2000/s12",
+     "kind": "section",
+     "number": "12",
+     "heading": "Power to make rules",
+     "pdf_page": 8,
+     "children": [
+      {
+       "id": "central-road-infrastructure-fund-2000/s12/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The Central Government may, by notification in the Official Gazette, make rules for carrying out the purposes of this Act.",
+       "pdf_page": 8
+      },
+      {
+       "id": "central-road-infrastructure-fund-2000/s12/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "In particular and without prejudice to the generality of the foregoing powers, such rules may provide for all or any of the following matters, namely:—",
+       "pdf_page": 8,
+       "children": [
+        {
+         "id": "central-road-infrastructure-fund-2000/s12/2/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "specify the type of projects in respect of which the funds may be disbursed under section 7;",
+         "pdf_page": 8,
+         "amendment_notes": [
+          "Subs. by Act 13 of 2018, s. 206, for “the projects” (w.e.f. 1-4-2018)."
+         ]
+        },
+        {
+         "id": "central-road-infrastructure-fund-2000/s12/2/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "the manner in which the accounts shall be maintained and the annual statement of accounts may be prepared including the profit and loss account and the balance-sheet under sub-section (1) of section 8;",
+         "pdf_page": 8,
+         "amendment_notes": [
+          "Clause (c) omitted by Act 23 of 2019, s. 188 (w.e.f. 1-8-2019)."
+         ]
+        },
+        {
+         "id": "central-road-infrastructure-fund-2000/s12/2/d",
+         "kind": "clause",
+         "number": "d",
+         "text": "any other matter for which rule is to be made, or may be, prescribed.",
+         "pdf_page": 8
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "central-road-infrastructure-fund-2000/s13",
+     "kind": "section",
+     "number": "13",
+     "heading": "Rules made under this Act to be laid before Parliament",
+     "text": "Every rule made under this Act shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty days which may be comprised in one session or in two or more successive sessions, and if, before the expiry of the session immediately following the session or the successive sessions aforesaid, both Houses agree in making any modification in the rule or both Houses agree that the rule should not be made, the rule shall thereafter have effect only in such modified form or be of no effect, as the case may be; so, however, that any such modification or annulment shall be without prejudice to the validity of anything previously done under that rule.",
+     "pdf_page": 8
+    },
+    {
+     "id": "central-road-infrastructure-fund-2000/s14",
+     "kind": "section",
+     "number": "14",
+     "heading": "Provisions relating to existing Central Road and Infrastructure Fund",
+     "text": "With effect from the appointed day the Central Road Fund governed by the Parliamentary Resolution dated the 13th May, 1988 (hereafter referred to in this section as the existing Fund) shall be deemed to be the Fund established under this Act and,—",
+     "pdf_page": 8,
+     "amendment_notes": [
+      "Subs. by Act 13 of 2018, s. 206, for “Road Fund” (w.e.f. 1-4-2018)."
+     ],
+     "children": [
+      {
+       "id": "central-road-infrastructure-fund-2000/s14/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "all schemes relating to development and maintenance of national highways, State roads and other infrastructure sanctioned under the existing Fund in so far as such schemes are relatable to the schemes under this Act, shall be deemed to be the schemes sanctioned under this Act;",
+       "pdf_page": 8,
+       "amendment_notes": [
+        "Subs. by s. 206, ibid, for “highways and State roads” (w.e.f. 1-4-2018)."
+       ]
+      },
+      {
+       "id": "central-road-infrastructure-fund-2000/s14/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "all funds accrued under the existing Fund including assets and liabilities shall be transferred to the Fund established under this Act.",
+       "pdf_page": 8
+      }
+     ]
+    },
+    {
+     "id": "central-road-infrastructure-fund-2000/s15",
+     "kind": "section",
+     "number": "15",
+     "heading": "Repeal and saving",
+     "pdf_page": 8,
+     "children": [
+      {
+       "id": "central-road-infrastructure-fund-2000/s15/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The Central Road Fund Ordinance, 2000 (Ord. 5 of 2000) is hereby repealed.",
+       "pdf_page": 8
+      },
+      {
+       "id": "central-road-infrastructure-fund-2000/s15/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Notwithstanding such repeal, anything done or any action taken under the said Ordinance shall be deemed to have been done or taken under the corresponding provisions of this Act.",
+       "pdf_page": 8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "central-road-infrastructure-fund-2000/sch1",
+   "kind": "schedule",
+   "number": "I",
+   "text": "(See section 3) Sl. No Name of item",
+   "pdf_page": 9,
+   "amendment_notes": [
+    "Colum (3) omitted by s. 206, ibid. (w.e.f. 1-4-2018)."
+   ],
+   "children": [
+    {
+     "id": "central-road-infrastructure-fund-2000/sch1/1",
+     "kind": "subsection",
+     "number": "1",
+     "pdf_page": 9
+    },
+    {
+     "id": "central-road-infrastructure-fund-2000/sch1/2",
+     "kind": "subsection",
+     "number": "2",
+     "pdf_page": 9
+    },
+    {
+     "id": "central-road-infrastructure-fund-2000/sch1/1-2",
+     "kind": "entry",
+     "number": "1",
+     "text": "Motor spirit commonly known as petrol",
+     "pdf_page": 9
+    },
+    {
+     "id": "central-road-infrastructure-fund-2000/sch1/2-2",
+     "kind": "entry",
+     "number": "2",
+     "text": "High speed diesel oil",
+     "pdf_page": 9
+    }
+   ]
+  },
+  {
+   "id": "central-road-infrastructure-fund-2000/sch2",
+   "kind": "schedule",
+   "number": "II",
+   "text": "[See section 7 (1)] Category of projects and Infrastructure Sub-Sectors Sl. No. Category Infrastructure Sub-Sectors Sl. No. Category Infrastructure Sub-Sectors 4. Communication (a) Telecommunication (Fixed network including optic fibre/ wire/cable networks which provide broadband/internet);",
+   "pdf_page": 10,
+   "children": [
+    {
+     "id": "central-road-infrastructure-fund-2000/sch2/b",
+     "kind": "clause",
+     "number": "b",
+     "text": "Telecommunication towers;",
+     "pdf_page": 11
+    },
+    {
+     "id": "central-road-infrastructure-fund-2000/sch2/c",
+     "kind": "clause",
+     "number": "c",
+     "text": "Telecommunications and Telecom Services.",
+     "pdf_page": 11
+    },
+    {
+     "id": "central-road-infrastructure-fund-2000/sch2/a",
+     "kind": "clause",
+     "number": "a",
+     "text": "Education Institutions (capital 5. Social and Commercial Infra stock);",
+     "pdf_page": 11
+    },
+    {
+     "id": "central-road-infrastructure-fund-2000/sch2/b-2",
+     "kind": "clause",
+     "number": "b",
+     "text": "Sports and Infrastructure (including provision of Sports Stadia and Infrastructure for Academies for Training/Research in Sports and Sports-related activities);",
+     "pdf_page": 11
+    },
+    {
+     "id": "central-road-infrastructure-fund-2000/sch2/c-2",
+     "kind": "clause",
+     "number": "c",
+     "text": "Hospitals (capital stock including Medical Colleges, Para Medical Training Institutes and Diagnostic Centers);",
+     "pdf_page": 11
+    },
+    {
+     "id": "central-road-infrastructure-fund-2000/sch2/d",
+     "kind": "clause",
+     "number": "d",
+     "text": "Tourism Infrastructure—",
+     "pdf_page": 11,
+     "children": [
+      {
+       "id": "central-road-infrastructure-fund-2000/sch2/d/i",
+       "kind": "subclause",
+       "number": "i",
+       "text": "three-star or higher category classified hotels located outside cities with population of more than one million;",
+       "pdf_page": 11
+      },
+      {
+       "id": "central-road-infrastructure-fund-2000/sch2/d/ii",
+       "kind": "subclause",
+       "number": "ii",
+       "text": "ropeways and cable cars;",
+       "pdf_page": 11
+      }
+     ]
+    },
+    {
+     "id": "central-road-infrastructure-fund-2000/sch2/e",
+     "kind": "clause",
+     "number": "e",
+     "text": "Common infrastructure for industrial parks and other parks with industrial activity such as food parks, textile parks, special economic zones, tourism facilities and agriculture markets;",
+     "pdf_page": 11
+    },
+    {
+     "id": "central-road-infrastructure-fund-2000/sch2/f",
+     "kind": "clause",
+     "number": "f",
+     "text": "Post-harvest storage infrastructure for agriculture and horticulture produce including cold storage;",
+     "pdf_page": 11
+    },
+    {
+     "id": "central-road-infrastructure-fund-2000/sch2/g",
+     "kind": "clause",
+     "number": "g",
+     "text": "Terminal markets;",
+     "pdf_page": 11
+    },
+    {
+     "id": "central-road-infrastructure-fund-2000/sch2/h",
+     "kind": "clause",
+     "number": "h",
+     "text": "Soil-testing laboratories;",
+     "pdf_page": 11
+    },
+    {
+     "id": "central-road-infrastructure-fund-2000/sch2/i",
+     "kind": "clause",
+     "number": "i",
+     "text": "Cold chain (including cold room facility for farm level pre-cooling, for preservation or storage of agriculture and allied produce, marine products and meat);",
+     "pdf_page": 11
+    },
+    {
+     "id": "central-road-infrastructure-fund-2000/sch2/j",
+     "kind": "clause",
+     "number": "j",
+     "text": "Affordable Housing (including a housing project using at least 50% of the Floor Area Ratio",
+     "pdf_page": 11,
+     "children": [
+      {
+       "id": "central-road-infrastructure-fund-2000/sch2/j/far",
+       "kind": "paragraph",
+       "number": "FAR",
+       "text": "/Floor Space Index (FSI) for dwelling units with carpet area of not more than 60 square meters.",
+       "pdf_page": 11
+      }
+     ]
+    },
+    {
+     "id": "central-road-infrastructure-fund-2000/sch2/explanation-1",
+     "kind": "explanation",
+     "text": "For the purposes of the item (j), the term “carpet area” shall have the meaning assigned to it in clause (k) of section 2 of the Real Estate (Regulation and Development) Act, 2016 (16 of 2016).",
+     "pdf_page": 11
+    }
+   ]
+  }
+ ]
+}

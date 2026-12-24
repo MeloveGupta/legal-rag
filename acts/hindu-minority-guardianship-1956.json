@@ -1,0 +1,523 @@
+{
+ "id": "hindu-minority-guardianship-1956",
+ "title": "The Hindu Minority and Guardianship Act, 1956",
+ "cite_as": "Hindu Minority and Guardianship Act, 1956",
+ "aliases": [
+  "Hindu Minority and Guardianship Act"
+ ],
+ "act_number": "32 of 1956",
+ "year": 1956,
+ "status": "in_force",
+ "in_force_from": "1956-08-25",
+ "source": {
+  "url": "https://indiacode.gov.in/server/api/core/bitstreams/bf70504a-e46b-4aa4-9b51-c0a72e257992/content",
+  "publisher": "India Code, Legislative Department, Government of India",
+  "sha256": "268e5a717aa7a89f4f2de09cadbeaf8d48a97bc3c4dde08b6a8ebaec29cefcdd",
+  "retrieved_on": "2026-12-24"
+ },
+ "printed_contents": [
+  {
+   "number": "1",
+   "heading": "Short title and extent"
+  },
+  {
+   "number": "2",
+   "heading": "Act to be supplemental to Act 8 of 1890"
+  },
+  {
+   "number": "3",
+   "heading": "Application of Act"
+  },
+  {
+   "number": "4",
+   "heading": "Definitions"
+  },
+  {
+   "number": "5",
+   "heading": "Over-riding effect of Act"
+  },
+  {
+   "number": "6",
+   "heading": "Natural guardians of a Hindu minor"
+  },
+  {
+   "number": "7",
+   "heading": "Natural guardianship of adopted son"
+  },
+  {
+   "number": "8",
+   "heading": "Powers of natural guardian"
+  },
+  {
+   "number": "9",
+   "heading": "Testamentary guardians and their powers"
+  },
+  {
+   "number": "10",
+   "heading": "Incapacity of minor to act as guardian of property"
+  },
+  {
+   "number": "11",
+   "heading": "De facto guardian not to deal with minor’s property"
+  },
+  {
+   "number": "12",
+   "heading": "Guardian not to be appointed for minor’s undivided interest in joint family property"
+  },
+  {
+   "number": "13",
+   "heading": "Welfare of minor to be paramount consideration"
+  }
+ ],
+ "provisions": [
+  {
+   "id": "hindu-minority-guardianship-1956/preamble",
+   "kind": "preamble",
+   "text": "An Act to amend and codify certain parts of the law relating to minority and guardianship among Hindus. BE it enacted by Parliament in the Seventh Year of the Republic of India as follows:—",
+   "pdf_page": 4
+  },
+  {
+   "id": "hindu-minority-guardianship-1956/s1",
+   "kind": "section",
+   "number": "1",
+   "heading": "Short title and extent",
+   "pdf_page": 4,
+   "children": [
+    {
+     "id": "hindu-minority-guardianship-1956/s1/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "This Act may be called the Hindu Minority and Guardianship Act, 1956.",
+     "pdf_page": 4
+    },
+    {
+     "id": "hindu-minority-guardianship-1956/s1/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "It extends to the whole of India and applies also to Hindus domiciled in the territories to which this Act extends who are outside the said territories.",
+     "pdf_page": 4,
+     "amendment_notes": [
+      "The words “except the State of Jammu and Kashmir” omitted by Act 34 of 2019, s. 95 and Sch. V (w.e.f. 31-10- 2019)."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hindu-minority-guardianship-1956/s2",
+   "kind": "section",
+   "number": "2",
+   "heading": "Act to be supplemental to Act 8 of 1890",
+   "text": "The provisions of this Act shall be in addition to, and not, save as hereinafter expressly provided, in derogation of, the Guardians and Wards Act, 1890 (8 of 1890).",
+   "pdf_page": 4
+  },
+  {
+   "id": "hindu-minority-guardianship-1956/s3",
+   "kind": "section",
+   "number": "3",
+   "heading": "Application of Act",
+   "pdf_page": 4,
+   "children": [
+    {
+     "id": "hindu-minority-guardianship-1956/s3/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "This Act applies,—",
+     "pdf_page": 4,
+     "children": [
+      {
+       "id": "hindu-minority-guardianship-1956/s3/1/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "to any person who is a Hindu by religion in any of its forms or developments, including a Virashaiva, a Lingayat or a follower of the Brahmo, Prarthana or Arya Samaj;",
+       "pdf_page": 4
+      },
+      {
+       "id": "hindu-minority-guardianship-1956/s3/1/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "to any person who is a Buddhist, Jain or Sikh by religion; and",
+       "pdf_page": 4
+      },
+      {
+       "id": "hindu-minority-guardianship-1956/s3/1/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "to any other person domiciled in the territories to which this Act extends who is not a Muslim, Christian, Parsi or Jew by religion unless it is proved that any such person would not have been governed by the Hindu law or by any custom or usage as part of that law in respect of any of the matters dealt with herein if this Act had not been passed.",
+       "pdf_page": 4
+      },
+      {
+       "id": "hindu-minority-guardianship-1956/s3/1/explanation-1",
+       "kind": "explanation",
+       "text": "The following persons are Hindus, Buddhists, Jains, or Sikhs by religion, as the case may be:— (i)any child, legitimate or illegitimate, both of whose parents are Hindus, Buddhists, Jains or Sikhs by religion; (ii) any child, legitimate or illegitimate, one of whose parents is a Hindu, Buddhist, Jain or Sikh by religion and who is brought up as a member of the tribe, community, group or family to which such parent belongs or belonged; and (iii)any person who is convert or re-convert to the Hindu, Buddhist, Jain or Sikh religion.",
+       "pdf_page": 4
+      }
+     ]
+    },
+    {
+     "id": "hindu-minority-guardianship-1956/s3/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "Notwithstanding anything contained in sub-section (1) nothing contained in this Act shall apply to the members of any Scheduled Tribe within the meaning of clause (25) of article 366 of the Constitution unless the Central Government, by notification in the Official Gazette, otherwise directs.",
+     "pdf_page": 4
+    },
+    {
+     "id": "hindu-minority-guardianship-1956/s3/2a",
+     "kind": "subsection",
+     "number": "2A",
+     "text": "Notwithstanding anything contained in sub-section (1), nothing contained in this Act shall apply to the Renoncants of the Union Territory of Pondicherry.",
+     "pdf_page": 4,
+     "amendment_notes": [
+      "Ins. by Act 26 of 1968, s. 3 and Sch. (w.e.f. 24-5-1968)."
+     ]
+    },
+    {
+     "id": "hindu-minority-guardianship-1956/s3/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "The expression “Hindu”, in any provision of this Act shall be construed as if it included a person who, though not a Hindu by religion, is, nevertheless, a person to whom this Act applies by virtue of the provisions contained in this section.",
+     "pdf_page": 4
+    }
+   ]
+  },
+  {
+   "id": "hindu-minority-guardianship-1956/s4",
+   "kind": "section",
+   "number": "4",
+   "heading": "Definitions",
+   "text": "In this Act,—",
+   "pdf_page": 4,
+   "children": [
+    {
+     "id": "hindu-minority-guardianship-1956/s4/a",
+     "kind": "clause",
+     "number": "a",
+     "text": "“minor” means a person who has not completed the age of eighteen years;",
+     "pdf_page": 4
+    },
+    {
+     "id": "hindu-minority-guardianship-1956/s4/b",
+     "kind": "clause",
+     "number": "b",
+     "text": "“guardian” means a person having the care of the person of a minor or of his property or of both his person and property, and includes—",
+     "pdf_page": 4,
+     "children": [
+      {
+       "id": "hindu-minority-guardianship-1956/s4/b/i",
+       "kind": "subclause",
+       "number": "i",
+       "text": "a natural guardian;",
+       "pdf_page": 5
+      },
+      {
+       "id": "hindu-minority-guardianship-1956/s4/b/ii",
+       "kind": "subclause",
+       "number": "ii",
+       "text": "a guardian appointed by the will of the minor’s father or mother;",
+       "pdf_page": 5
+      },
+      {
+       "id": "hindu-minority-guardianship-1956/s4/b/iii",
+       "kind": "subclause",
+       "number": "iii",
+       "text": "a guardian appointed or declared by a court; and",
+       "pdf_page": 5
+      },
+      {
+       "id": "hindu-minority-guardianship-1956/s4/b/iv",
+       "kind": "subclause",
+       "number": "iv",
+       "text": "a person empowered to act as such by or under any enactment relating to any Court of wards;",
+       "pdf_page": 5
+      }
+     ]
+    },
+    {
+     "id": "hindu-minority-guardianship-1956/s4/c",
+     "kind": "clause",
+     "number": "c",
+     "text": "“natural guardian” means any of the guardians mentioned in section 6.",
+     "pdf_page": 5
+    }
+   ]
+  },
+  {
+   "id": "hindu-minority-guardianship-1956/s5",
+   "kind": "section",
+   "number": "5",
+   "heading": "Over-riding effect of Act",
+   "text": "Save as otherwise expressly provided in this Act,—",
+   "pdf_page": 5,
+   "children": [
+    {
+     "id": "hindu-minority-guardianship-1956/s5/a",
+     "kind": "clause",
+     "number": "a",
+     "text": "any text, rule or interpretation of Hindu Law or any custom or usage as part of that law in force immediately before the commencement of this Act shall cease to have effect with respect to any matter for which provision is made in this Act;",
+     "pdf_page": 5
+    },
+    {
+     "id": "hindu-minority-guardianship-1956/s5/b",
+     "kind": "clause",
+     "number": "b",
+     "text": "any other law in force immediately before the commencement of this Act shall cease to have effect in so far as it is inconsistent with any of the provisions contained in this Act.",
+     "pdf_page": 5
+    }
+   ]
+  },
+  {
+   "id": "hindu-minority-guardianship-1956/s6",
+   "kind": "section",
+   "number": "6",
+   "heading": "Natural guardians of a Hindu minor",
+   "text": "The natural guardians of a Hindu minor; in respect of the minor's person as well as in respect of the minor’s property (excluding his or her undivided interest in joint family property), are—",
+   "pdf_page": 5,
+   "children": [
+    {
+     "id": "hindu-minority-guardianship-1956/s6/a",
+     "kind": "clause",
+     "number": "a",
+     "text": "in the case of a boy or an unmarried girl—the father, and after him, the mother:",
+     "pdf_page": 5,
+     "children": [
+      {
+       "id": "hindu-minority-guardianship-1956/s6/a/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that the custody of a minor who has not completed the age of five years shall ordinarily be with the mother;",
+       "pdf_page": 5
+      }
+     ]
+    },
+    {
+     "id": "hindu-minority-guardianship-1956/s6/b",
+     "kind": "clause",
+     "number": "b",
+     "text": "in the case of an illegitimate boy or an illegitimate unmarried girl—the mother, and after her, the father;",
+     "pdf_page": 5
+    },
+    {
+     "id": "hindu-minority-guardianship-1956/s6/c",
+     "kind": "clause",
+     "number": "c",
+     "text": "in the case of a married girl—the husband:",
+     "pdf_page": 5
+    },
+    {
+     "id": "hindu-minority-guardianship-1956/s6/proviso-1",
+     "kind": "proviso",
+     "text": "Provided that no person shall be entitled to act as the natural guardian of a minor under the provisions of this section— (a) if he has ceased to be a Hindu; or (b) if he has completely and finally renounced the world by becoming a hermit (vanaprastha) or an ascetic (yati or sanyasi).",
+     "pdf_page": 5
+    },
+    {
+     "id": "hindu-minority-guardianship-1956/s6/explanation-1",
+     "kind": "explanation",
+     "text": "In this section, the expressions “father” and “mother” do not include a step-father and a step-mother.",
+     "pdf_page": 5
+    }
+   ]
+  },
+  {
+   "id": "hindu-minority-guardianship-1956/s7",
+   "kind": "section",
+   "number": "7",
+   "heading": "Natural guardianship of adopted son",
+   "text": "The natural guardianship of an adopted son who is a minor passes, on adoption, to the adoptive father and after him to the adoptive mother.",
+   "pdf_page": 5
+  },
+  {
+   "id": "hindu-minority-guardianship-1956/s8",
+   "kind": "section",
+   "number": "8",
+   "heading": "Powers of natural guardian",
+   "pdf_page": 5,
+   "children": [
+    {
+     "id": "hindu-minority-guardianship-1956/s8/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "The natural guardian of a Hindu minor has power, subject to the provisions of this section, to do all acts which are necessary or reasonable and proper for the benefit of the minor or for the realization, protection or benefit of the minor’s estate; but the guardian can in no case bind the minor by a personal covenant.",
+     "pdf_page": 5
+    },
+    {
+     "id": "hindu-minority-guardianship-1956/s8/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "The natural guardian shall not, without the previous permission of the court,—",
+     "pdf_page": 5,
+     "children": [
+      {
+       "id": "hindu-minority-guardianship-1956/s8/2/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "mortgage or charge, or transfer by sale, gift, exchange or otherwise, any part of the immovable property of the minor; or",
+       "pdf_page": 5
+      },
+      {
+       "id": "hindu-minority-guardianship-1956/s8/2/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "lease any part of such property for a term exceeding five years or for a term extending more than one year beyond the date on which the minor will attain majority.",
+       "pdf_page": 5
+      }
+     ]
+    },
+    {
+     "id": "hindu-minority-guardianship-1956/s8/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "Any disposal of immovable property by a natural guardian, in contravention of sub-section (1) or sub-section (2), is voidable at the instance of the minor or any person claiming under him.",
+     "pdf_page": 5
+    },
+    {
+     "id": "hindu-minority-guardianship-1956/s8/4",
+     "kind": "subsection",
+     "number": "4",
+     "text": "No court shall grant permission to the natural guardian to do any of the acts mentioned in sub-section (2) except in case of necessity or for an evident advantage to the minor.",
+     "pdf_page": 5
+    },
+    {
+     "id": "hindu-minority-guardianship-1956/s8/5",
+     "kind": "subsection",
+     "number": "5",
+     "text": "The Guardians and Wards Act, 1890 (8 of 1890), shall apply to and in respect of an application for obtaining the permission of the court under sub-section (2) in all respects as if it were an application for obtaining the permission of the court under section 29 of that Act, and in particular—",
+     "pdf_page": 6,
+     "children": [
+      {
+       "id": "hindu-minority-guardianship-1956/s8/5/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "proceedings in connection with the application shall be deemed to be proceedings under that Act within the meaning of section 4A thereof;",
+       "pdf_page": 6
+      },
+      {
+       "id": "hindu-minority-guardianship-1956/s8/5/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "the court shall observe the procedure and have the powers specified in sub-sections (2), (3) and (4) of section 31 of that Act; and",
+       "pdf_page": 6
+      },
+      {
+       "id": "hindu-minority-guardianship-1956/s8/5/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "an appeal shall lie from an order of the court refusing permission to the natural guardian to do any of the Acts mentioned in sub-section (2) of this section to the court to which appeals ordinarily lie from the decisions of that court.",
+       "pdf_page": 6
+      }
+     ]
+    },
+    {
+     "id": "hindu-minority-guardianship-1956/s8/6",
+     "kind": "subsection",
+     "number": "6",
+     "text": "In this section, “Court” means the city civil court or a district court or a court empowered under section 4A of the Guardians and Wards Act, 1890 (8 of 1890), within the local limits of whose jurisdiction the immovable property in respect of which the application is made is situate, and where the immovable property is situate within the jurisdiction of more than one such court, means the court within the local limits of whose jurisdiction any portion of the property is situate.",
+     "pdf_page": 6
+    }
+   ]
+  },
+  {
+   "id": "hindu-minority-guardianship-1956/s9",
+   "kind": "section",
+   "number": "9",
+   "heading": "Testamentary guardians and their powers",
+   "pdf_page": 6,
+   "children": [
+    {
+     "id": "hindu-minority-guardianship-1956/s9/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "A Hindu father entitled to act as the natural guardian of his minor legitimate children may, by will appoint a guardian for any of them in respect of the minor’s person or in respect of the minor’s property (other than the undivided interest referred to in section 12) or in respect of both.",
+     "pdf_page": 6
+    },
+    {
+     "id": "hindu-minority-guardianship-1956/s9/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "An appointment made under sub-section (1) shall have no effect if the father predeceases the mother, but shall revive if the mother dies without appointing, by will, any person as guardian.",
+     "pdf_page": 6
+    },
+    {
+     "id": "hindu-minority-guardianship-1956/s9/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "A Hindu widow entitled to act as the natural guardian of her minor legitimate children, and a Hindu mother entitled to act as the natural guardian of her minor legitimate children by reason of the fact that the father has become disentitled to act as such, may, by will, appoint a guardian for any of them in respect of the minor’s person or in respect of the minor’s property (other than the undivided interest referred to in section 12) or in respect of both.",
+     "pdf_page": 6
+    },
+    {
+     "id": "hindu-minority-guardianship-1956/s9/4",
+     "kind": "subsection",
+     "number": "4",
+     "text": "A Hindu mother entitled to act as the natural guardian of her minor illegitimate children may; by will, appoint a guardian for any of them in respect of the minor’s person or in respect of the minor's property or in respect of both.",
+     "pdf_page": 6
+    },
+    {
+     "id": "hindu-minority-guardianship-1956/s9/5",
+     "kind": "subsection",
+     "number": "5",
+     "text": "The guardian so appointed by will has the right to act as the minor’s guardian after the death of the minor’s father or mother, as the case may be, and to exercise all the rights of a natural guardian under this Act to such extent and subject to such restrictions, if any, as are specified in this Act and in the will.",
+     "pdf_page": 6
+    },
+    {
+     "id": "hindu-minority-guardianship-1956/s9/6",
+     "kind": "subsection",
+     "number": "6",
+     "text": "The right of the guardian so appointed by will shall, where the minor is a girl, cease on her marriage.",
+     "pdf_page": 6
+    }
+   ]
+  },
+  {
+   "id": "hindu-minority-guardianship-1956/s10",
+   "kind": "section",
+   "number": "10",
+   "heading": "Incapacity of minor to act as guardian of property",
+   "text": "A minor shall be incompetent to act as guardian of the property of any minor.",
+   "pdf_page": 6
+  },
+  {
+   "id": "hindu-minority-guardianship-1956/s11",
+   "kind": "section",
+   "number": "11",
+   "heading": "De facto guardian not to deal with minor’s property",
+   "text": "After the commencement of this Act, no person shall be entitled to dispose of, or deal with, the property of a Hindu minor merely on the ground of his or her being the de facto guardian of the minor.",
+   "pdf_page": 6
+  },
+  {
+   "id": "hindu-minority-guardianship-1956/s12",
+   "kind": "section",
+   "number": "12",
+   "heading": "Guardian not to be appointed for minors undivided interest in joint family property",
+   "text": "Where a minor has an undivided interest in joint family property and the property is under the management of an adult member of the family, no guardian shall be appointed for the minor in respect of such undivided interest:",
+   "pdf_page": 6,
+   "children": [
+    {
+     "id": "hindu-minority-guardianship-1956/s12/proviso-1",
+     "kind": "proviso",
+     "text": "Provided that nothing in this section shall be deemed to affect the jurisdiction of a High Court to appoint a guardian in respect of such interest.",
+     "pdf_page": 6
+    }
+   ]
+  },
+  {
+   "id": "hindu-minority-guardianship-1956/s13",
+   "kind": "section",
+   "number": "13",
+   "heading": "Welfare of minor to be paramount consideration",
+   "pdf_page": 6,
+   "children": [
+    {
+     "id": "hindu-minority-guardianship-1956/s13/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "In the appointment of declaration of any person as guardian of a Hindu minor by a court, the welfare of the minor shall be the paramount consideration.",
+     "pdf_page": 6
+    },
+    {
+     "id": "hindu-minority-guardianship-1956/s13/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "No person shall be entitled to the guardianship by virtue of the provisions of this Act or of any law relating to guardianship in marriage among Hindus, if the court is of opinion that his or her guardianship will not be for the welfare of the minor.",
+     "pdf_page": 7
+    }
+   ]
+  }
+ ]
+}

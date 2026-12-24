@@ -1,0 +1,1640 @@
+{
+ "id": "hotel-receipts-tax-1980",
+ "title": "The Hotel-Receipts Tax Act, 1980",
+ "cite_as": "Hotel-Receipts Tax Act, 1980",
+ "aliases": [
+  "Hotel-Receipts Tax Act"
+ ],
+ "act_number": "54 of 1980",
+ "year": 1980,
+ "status": "in_force",
+ "in_force_from": "1980-12-09",
+ "source": {
+  "url": "https://indiacode.gov.in/server/api/core/bitstreams/b0b24ac7-c8cd-4213-a50c-6df8ffe65ee6/content",
+  "publisher": "India Code, Legislative Department, Government of India",
+  "sha256": "5135c4b26d9ca8e2fc4a328adf28e027a131632330952ef51c659863a129287e",
+  "retrieved_on": "2026-12-24"
+ },
+ "printed_contents": [
+  {
+   "number": "1",
+   "heading": "Short title and extent"
+  },
+  {
+   "number": "2",
+   "heading": "Definitions"
+  },
+  {
+   "number": "3",
+   "heading": "Application of the Act"
+  },
+  {
+   "number": "4",
+   "heading": "Tax authorities"
+  },
+  {
+   "number": "5",
+   "heading": "Charge of tax"
+  },
+  {
+   "number": "6",
+   "heading": "Scope of chargeable receipts"
+  },
+  {
+   "number": "7",
+   "heading": "Computation of chargeable receipts"
+  },
+  {
+   "number": "8",
+   "heading": "Return of chargeable receipts"
+  },
+  {
+   "number": "9",
+   "heading": "Self-assessment"
+  },
+  {
+   "number": "10",
+   "heading": "Assessment"
+  },
+  {
+   "number": "11",
+   "heading": "Best judgment assessment"
+  },
+  {
+   "number": "12",
+   "heading": "Re-opening of assessment at the instance of the assessee"
+  },
+  {
+   "number": "13",
+   "heading": "Receipts escaping assessment"
+  },
+  {
+   "number": "14",
+   "heading": "Advance payment of hotel-receipts tax"
+  },
+  {
+   "number": "15",
+   "heading": "Penalty for failure to furnish returns, comply with notices, concealment of receipts, etc"
+  },
+  {
+   "number": "16",
+   "heading": "Penality for false estimate of, or failure to pay, hotel-receipts tax payable in advance"
+  },
+  {
+   "number": "17",
+   "heading": "Opportunity of being heard"
+  },
+  {
+   "number": "18",
+   "heading": "Appeals to the Commissioner (Appeals)"
+  },
+  {
+   "number": "19",
+   "heading": "Appeals to Appellate Tribunal"
+  },
+  {
+   "number": "20",
+   "heading": "Rectification of mistakes"
+  },
+  {
+   "number": "21",
+   "heading": "Hotel-receipts tax deductible in computing total income under Income-tax Act"
+  },
+  {
+   "number": "22",
+   "heading": "Revision of order prejudicial to revenue"
+  },
+  {
+   "number": "23",
+   "heading": "Revision of orders by Commissioner"
+  },
+  {
+   "number": "24",
+   "heading": "Application of provisions of Income-tax Act"
+  },
+  {
+   "number": "25",
+   "heading": "Income-tax papers to be available for the purposes of this Act"
+  },
+  {
+   "number": "26",
+   "heading": "Wilful attempt to evade tax, etc"
+  },
+  {
+   "number": "27",
+   "heading": "Failure to furnish returns of chargeable receipts"
+  },
+  {
+   "number": "28",
+   "heading": "Failure to produce accounts and documents"
+  },
+  {
+   "number": "29",
+   "heading": "False statement in verification, etc"
+  },
+  {
+   "number": "30",
+   "heading": "Abetment of false return, etc"
+  },
+  {
+   "number": "31",
+   "heading": "Punishment for second and subsequent offences"
+  },
+  {
+   "number": "32",
+   "heading": "Certain offences to be non-cognizable"
+  },
+  {
+   "number": "33",
+   "heading": "Institution of proceedings and composition of offences"
+  },
+  {
+   "number": "34",
+   "heading": "Power to make rules"
+  },
+  {
+   "number": "35",
+   "heading": "Power to exempt"
+  },
+  {
+   "number": "36",
+   "heading": "Power to remove difficulties"
+  },
+  {
+   "number": "37",
+   "heading": "[Repealed]"
+  }
+ ],
+ "provisions": [
+  {
+   "id": "hotel-receipts-tax-1980/preamble",
+   "kind": "preamble",
+   "text": "An Act to impose a special tax on gross receipts of certain hotels. BE it enacted by Parliament in the Thirty-first Year of the Republic of India as follows:—",
+   "pdf_page": 4
+  },
+  {
+   "id": "hotel-receipts-tax-1980/s1",
+   "kind": "section",
+   "number": "1",
+   "heading": "Short title and extent",
+   "pdf_page": 4,
+   "children": [
+    {
+     "id": "hotel-receipts-tax-1980/s1/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "This Act may be called the Hotel-Receipts Tax Act, 1980.",
+     "pdf_page": 4
+    },
+    {
+     "id": "hotel-receipts-tax-1980/s1/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "It extends to the whole of India.",
+     "pdf_page": 4
+    }
+   ]
+  },
+  {
+   "id": "hotel-receipts-tax-1980/s2",
+   "kind": "section",
+   "number": "2",
+   "heading": "Definitions",
+   "text": "In this Act, unless the context otherwise requires,—",
+   "pdf_page": 4,
+   "children": [
+    {
+     "id": "hotel-receipts-tax-1980/s2/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "“assessee” means a person by whom hotel-receipts tax or any other sum of money is payable under this Act and includes—",
+     "pdf_page": 4,
+     "children": [
+      {
+       "id": "hotel-receipts-tax-1980/s2/1/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "every person in respect of whom any proceeding under this Act has been taken for the assessment of his chargeable receipts or of the amount of refund due to him or of the chargeable receipts of any other person in respect of which he is assessable or of the amount of refund due to such other person;",
+       "pdf_page": 4
+      },
+      {
+       "id": "hotel-receipts-tax-1980/s2/1/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "every person who is deemed to be an assessee in default under any provision of this Act;",
+       "pdf_page": 4
+      }
+     ]
+    },
+    {
+     "id": "hotel-receipts-tax-1980/s2/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "“assessment” includes reassessment;",
+     "pdf_page": 4
+    },
+    {
+     "id": "hotel-receipts-tax-1980/s2/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "“assessment year” means the period of twelve months commencing on the 1st day of April every year;",
+     "pdf_page": 4
+    },
+    {
+     "id": "hotel-receipts-tax-1980/s2/4",
+     "kind": "subsection",
+     "number": "4",
+     "text": "“Board” means the Central Board of Direct Taxes constituted under the Central Boards of Revenue Act, 1963 (54 of 1963);",
+     "pdf_page": 4
+    },
+    {
+     "id": "hotel-receipts-tax-1980/s2/5",
+     "kind": "subsection",
+     "number": "5",
+     "text": "“chargeable receipts” means the total amount of all charges referred to in section 6, computed in the manner laid down in section 7;",
+     "pdf_page": 4
+    },
+    {
+     "id": "hotel-receipts-tax-1980/s2/6",
+     "kind": "subsection",
+     "number": "6",
+     "text": "“hotel” includes a building or part of a building where residential accommodation is, by way of business, provided for a monetary consideration;",
+     "pdf_page": 4
+    },
+    {
+     "id": "hotel-receipts-tax-1980/s2/7",
+     "kind": "subsection",
+     "number": "7",
+     "text": "“hotel-receipts tax” or “tax” means the tax chargeable under the provisions of this Act;",
+     "pdf_page": 4
+    },
+    {
+     "id": "hotel-receipts-tax-1980/s2/8",
+     "kind": "subsection",
+     "number": "8",
+     "text": "“Income-tax Act” means the Income-tax Act, 1961 (43 of 1961);",
+     "pdf_page": 4
+    },
+    {
+     "id": "hotel-receipts-tax-1980/s2/9",
+     "kind": "subsection",
+     "number": "9",
+     "text": "“prescribed” means prescribed by rules made under this Act;",
+     "pdf_page": 4
+    },
+    {
+     "id": "hotel-receipts-tax-1980/s2/10",
+     "kind": "subsection",
+     "number": "10",
+     "text": "“room charges” means the charges for a unit of residential accommodation in a hotel and includes the charges for—",
+     "pdf_page": 4,
+     "children": [
+      {
+       "id": "hotel-receipts-tax-1980/s2/10/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "furniture, air-conditioner, refrigerator, radio, music, telephone, television; and",
+       "pdf_page": 4
+      },
+      {
+       "id": "hotel-receipts-tax-1980/s2/10/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "such other services as are normally included by a hotel in room rent, but does not include charges for food, drink and any services other than those referred to in sub-clauses (a) and (b);",
+       "pdf_page": 4
+      }
+     ]
+    },
+    {
+     "id": "hotel-receipts-tax-1980/s2/11",
+     "kind": "subsection",
+     "number": "11",
+     "text": "all other words and expressions used herein but not defined and defined in the Income-tax Act shall have the meanings respectively assigned to them in that Act.",
+     "pdf_page": 4
+    }
+   ]
+  },
+  {
+   "id": "hotel-receipts-tax-1980/s3",
+   "kind": "section",
+   "number": "3",
+   "heading": "Application of the Act",
+   "pdf_page": 4,
+   "children": [
+    {
+     "id": "hotel-receipts-tax-1980/s3/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "Subject to the provisions of sub-section (2) and sub-section (3), this Act shall apply in relation to every hotel wherein the room charges for residential accommodation provided to any person at any time during the previous year are seventy-five rupees or more per day per individual.",
+     "pdf_page": 4,
+     "children": [
+      {
+       "id": "hotel-receipts-tax-1980/s3/1/explanation-1",
+       "kind": "explanation",
+       "text": "Where the room charges are payable otherwise than on daily basis or per individual, then the room charges shall be computed as for a day and per individual based on the period of occupation of the residential accommodation for which the charges are payable and the number of individuals ordinarily permitted to occupy such accommodation according to the rules and custom of the hotel.",
+       "pdf_page": 4
+      }
+     ]
+    },
+    {
+     "id": "hotel-receipts-tax-1980/s3/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "Where a composite charge is payable in respect of residential accommodation and food, the room charges included therein shall be determined in the prescribed manner.",
+     "pdf_page": 5
+    },
+    {
+     "id": "hotel-receipts-tax-1980/s3/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "Where—",
+     "pdf_page": 5,
+     "children": [
+      {
+       "id": "hotel-receipts-tax-1980/s3/3/i",
+       "kind": "subclause",
+       "number": "i",
+       "text": "a composite charge is payable in respect of residential accommodation, food, drink and other services, or any of them, and the case is not covered by the provisions of sub-section (2); or",
+       "pdf_page": 5
+      },
+      {
+       "id": "hotel-receipts-tax-1980/s3/3/ii",
+       "kind": "subclause",
+       "number": "ii",
+       "text": "it appears to the Income-tax Officer that the charges for residential accommodation, food, drink or other services are so arranged that the room charges are understated and the other charges are overstated, the Income-tax Officer shall, for the purposes of sub-section (1), determine the room charges on such reasonable basis as he may deem fit.",
+       "pdf_page": 5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hotel-receipts-tax-1980/s4",
+   "kind": "section",
+   "number": "4",
+   "heading": "Tax authorities",
+   "pdf_page": 5,
+   "children": [
+    {
+     "id": "hotel-receipts-tax-1980/s4/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "Every Director of Inspection, Commissioner of Income-tax, Commissioner of Income-tax (Appeals), Inspecting Assistant Commissioner of Income-tax, Income-tax Officer and Inspector of Income-tax shall have the like powers and perform the like functions under this Act as he has and performs under the Income-tax Act, and for the exercise of his powers and the performance of his functions, his jurisdiction under this Act shall be the same as he has under the Income-tax Act.",
+     "pdf_page": 5
+    },
+    {
+     "id": "hotel-receipts-tax-1980/s4/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "All officers and persons employed in the execution of this Act shall observe and follow the orders, instructions and directions of the Board:",
+     "pdf_page": 5,
+     "children": [
+      {
+       "id": "hotel-receipts-tax-1980/s4/2/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that no such orders, instructions or directions shall be issued— (a) so as to require any tax authority to make a particular assessment or to dispose of a particular case in a particular manner; or (b) so as to interfere with the discretion of the Commissioner (Appeals) in the exercise of his appellate functions.",
+       "pdf_page": 5
+      }
+     ]
+    },
+    {
+     "id": "hotel-receipts-tax-1980/s4/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "Every Income-tax Officer employed in the execution of this Act shall observe and follow the orders, instructions and directions issued for his guidance by the Director of Inspection or by the Commissioner or by the Inspecting Assistant Commissioner within whose jurisdiction he performs his functions.",
+     "pdf_page": 5
+    }
+   ]
+  },
+  {
+   "id": "hotel-receipts-tax-1980/s5",
+   "kind": "section",
+   "number": "5",
+   "heading": "Charge of tax",
+   "pdf_page": 5,
+   "children": [
+    {
+     "id": "hotel-receipts-tax-1980/s5/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "Subject to the provisions of this Act, there shall be charged on every person carrying on the business of a hotel in relation to which this Act applies, for every assessment year commencing on or after the 1st day of April, 1981, a tax in respect of his chargeable receipts of the previous year at the rate of fifteen per cent. of such receipts:",
+     "pdf_page": 5,
+     "children": [
+      {
+       "id": "hotel-receipts-tax-1980/s5/1/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that where such chargeable receipts include any charges received in foreign exchange, then, the tax payable by the assessee shall be reduced by an amount equal to five per cent. of the charges (exclusive of the amounts payable by way of sales tax, entertainment tax, tax on luxuries or tax under this Act) so received in foreign exchange.",
+       "pdf_page": 5
+      },
+      {
+       "id": "hotel-receipts-tax-1980/s5/1/explanation-1",
+       "kind": "explanation",
+       "text": "For the purposes of this sub-section,— (a) charges received in Indian currency obtained by conversion of foreign exchange into Indian currency shall, in such cases and in such circumstances as may be prescribed, be deemed to have been received in foreign exchange; and (b) “foreign exchange” and “Indian currency” shall have the meanings respectively assigned to them in clauses (h) and (k) of section 2 of the Foreign Exchange Regulation Act, 1973 (46 of 1973).",
+       "pdf_page": 5
+      }
+     ]
+    },
+    {
+     "id": "hotel-receipts-tax-1980/s5/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "Where, under an arrangement made between a person carrying on the business of a hotel to which this Act applies and any other person having close connection with him, any food, drink or other services is or are provided on the premises of such hotel by the second-mentioned person and the Income-tax Officer is of opinion that such arrangement has been made with a view to avoiding or reducing the liability under this Act by the first-mentioned person, then,—",
+     "pdf_page": 6,
+     "children": [
+      {
+       "id": "hotel-receipts-tax-1980/s5/2/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "the second-mentioned person shall also be deemed to be a person carrying on the business of a hotel to which this Act applies; and",
+       "pdf_page": 6
+      },
+      {
+       "id": "hotel-receipts-tax-1980/s5/2/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "hotel-receipts tax shall be charged on the second-mentioned person in respect of charges for food, drink or other services so provided by him as if such charges were the chargeable receipts of the business of a hotel deemed to be carried on by him under clause (a), and all the provisions of this Act shall apply accordingly.",
+       "pdf_page": 6
+      },
+      {
+       "id": "hotel-receipts-tax-1980/s5/2/explanation-1",
+       "kind": "explanation",
+       "text": "For the purposes of this sub-section,— (i) a close connection shall be deemed to exist between a person carrying on the business of a hotel and another person if, in relation to the person carrying on the business of a hotel, such other person is a person referred to in clause (b) of sub-section (2) of section 40A of the Income-tax Act; (ii) any food, drink or other service shall be deemed to have been provided on the premises of a hotel if the same is or are provided in the hotel or any place appurtenant thereto and where the hotel is situate in a part of building, in any other part of the building.",
+       "pdf_page": 6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hotel-receipts-tax-1980/s6",
+   "kind": "section",
+   "number": "6",
+   "heading": "Scope of chargeable receipts",
+   "pdf_page": 6,
+   "children": [
+    {
+     "id": "hotel-receipts-tax-1980/s6/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "Subject to the provisions of this Act, the chargeable receipts of any previous year of an assessee shall be the total amount of all charges, by whatever name called, received by, or accruing or arising to, the assessee in connection with the provision of residential accommodation, food, drink and other services or any of them (including such charges from persons not provided with such accommodation but excluding such charges from persons within the purview of the Vienna Convention on Diplomatic Relations, 1961 or the Vienna Convention on Consular Relations, 1963) in the course of carrying on the business of a hotel to which this Act applies and shall also include every amount collected by the assessee by way of tax under this Act, sales tax, entertainment tax and tax on luxuries.",
+     "pdf_page": 6,
+     "amendment_notes": [
+      "Ins. by Act 14 of 1982, s. 41 (w.e.f. 1-4-1982)."
+     ]
+    },
+    {
+     "id": "hotel-receipts-tax-1980/s6/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "For the removal of doubts, it is hereby declared that where any such charges have been included in the chargeable receipts of any previous year as charges accruing or arising to the assessee during that previous year, such charges shall not be included in the chargeable receipts of any subsequent previous year in which they are received by the assessee.",
+     "pdf_page": 6
+    }
+   ]
+  },
+  {
+   "id": "hotel-receipts-tax-1980/s7",
+   "kind": "section",
+   "number": "7",
+   "heading": "Computation of chargeable receipts",
+   "pdf_page": 6,
+   "children": [
+    {
+     "id": "hotel-receipts-tax-1980/s7/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "Subject to the provisions of sub-section (2), the following deductions shall be allowed in computing the chargeable receipts of any previous year—",
+     "pdf_page": 6,
+     "children": [
+      {
+       "id": "hotel-receipts-tax-1980/s7/1/i",
+       "kind": "subclause",
+       "number": "i",
+       "text": "the amount of charges accruing or arising in an earlier previous year which is established to have become a bad debt during the previous year:",
+       "pdf_page": 6,
+       "children": [
+        {
+         "id": "hotel-receipts-tax-1980/s7/1/i/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that such charges have been taken into account in computing the chargeable receipts of the assessee of any earlier previous year and the amount has been written off as irrecoverable in the accounts of the assessee for the previous year during which it is established to have become a bad debt;",
+         "pdf_page": 6
+        }
+       ]
+      },
+      {
+       "id": "hotel-receipts-tax-1980/s7/1/ii",
+       "kind": "subclause",
+       "number": "ii",
+       "text": "any amount payable by way of sales tax, entertainment tax or tax on luxuries in respect of any charges included in the chargeable receipts of the previous year;",
+       "pdf_page": 6
+      },
+      {
+       "id": "hotel-receipts-tax-1980/s7/1/iii",
+       "kind": "subclause",
+       "number": "iii",
+       "text": "the amount of tax chargeable under this Act.",
+       "pdf_page": 6
+      },
+      {
+       "id": "hotel-receipts-tax-1980/s7/1/explanation-1",
+       "kind": "explanation",
+       "text": "For the removal of doubts, it is hereby declared that in computing the chargeable receipts of a previous year, no deduction, other than the deductions specified in this sub-section, shall be allowed from the total amount of charges received by, or accruing or arising to, the assessee.",
+       "pdf_page": 6
+      }
+     ]
+    },
+    {
+     "id": "hotel-receipts-tax-1980/s7/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "In computing the chargeable receipts of a previous year, the amount of charges which is received by or which accrues or arises to the assessee before the expiry of one month from the end of the month in which this Act comes into force or after the 27th day of February, 1982 shall not be taken into account.",
+     "pdf_page": 7,
+     "amendment_notes": [
+      "Ins. by Act 14 of 1982, s. 42 (w.e.f. 1-4-1982)."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hotel-receipts-tax-1980/s8",
+   "kind": "section",
+   "number": "8",
+   "heading": "Return of chargeable receipts",
+   "pdf_page": 7,
+   "children": [
+    {
+     "id": "hotel-receipts-tax-1980/s8/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "Every person, who, during the previous year, carried on the business of a hotel in relation to which this Act applies or is assessable in respect of the chargeable receipts of any other person under this Act, shall furnish a return of his chargeable receipts or the chargeable receipts of such other person of the previous year in the prescribed form and verified in the prescribed manner and setting forth such other particulars as may be prescribed, before the expiry of four months from the end of the previous year in respect of the business of the hotel or where there is more than one previous year in respect of such business, from the end of the previous year which expired last before the commencement of the assessment year, or before the 30th day of June of the assessment year, whichever is later:",
+     "pdf_page": 7,
+     "children": [
+      {
+       "id": "hotel-receipts-tax-1980/s8/1/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that, on an application made in this behalf, the Income-tax Officer may, in his discretion, extend the date for furnishing the return.",
+       "pdf_page": 7
+      }
+     ]
+    },
+    {
+     "id": "hotel-receipts-tax-1980/s8/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "In the case of any person who, in the Income-tax Officer’s opinion is assessable under this Act, whether in respect of his own chargeable receipts or in respect of the chargeable receipts of any other person, the Income-tax Officer may, before the end of the relevant assessment year, issue a notice to him and serve the same upon him, requiring him to furnish within thirty days from the date of service of the notice a return of his chargeable receipts or the chargeable receipts of such other person of the previous year in the prescribed form and verified in the prescribed manner and setting forth such other particulars as may be prescribed:",
+     "pdf_page": 7,
+     "children": [
+      {
+       "id": "hotel-receipts-tax-1980/s8/2/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that on an application made in this behalf, the Income-tax Officer may, in his discretion, extend the date for furnishing the return.",
+       "pdf_page": 7
+      }
+     ]
+    },
+    {
+     "id": "hotel-receipts-tax-1980/s8/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "Any assessee who has not furnished a return within the time allowed under sub-section (1) or sub-section (2), or having furnished a return under sub-section (1) or sub-section (2), discovers any omission or wrong statement therein, may furnish a return or a revised return, as the case may be, at any time before the assessment is made.",
+     "pdf_page": 7
+    }
+   ]
+  },
+  {
+   "id": "hotel-receipts-tax-1980/s9",
+   "kind": "section",
+   "number": "9",
+   "heading": "Self-assessment",
+   "pdf_page": 7,
+   "children": [
+    {
+     "id": "hotel-receipts-tax-1980/s9/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "Where any hotel-receipts tax is payable on the basis of any return required to be furnished under section 8 or section 13 after taking into account the amount of hotel-receipts tax, if any, already paid under any provision of this Act, the assessee shall be liable to pay such tax before furnishing the return and the return shall be accompanied by proof of payment of such tax.",
+     "pdf_page": 7
+    },
+    {
+     "id": "hotel-receipts-tax-1980/s9/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "After an assessment under section 10 or section 11 has been made, any amount paid under sub-section (1) shall be deemed to have been paid towards such assessment.",
+     "pdf_page": 7
+    },
+    {
+     "id": "hotel-receipts-tax-1980/s9/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "If any assessee fails to pay the hotel-receipts tax or any part thereof in accordance with the provisions of sub-section (1), the Income-tax Officer may direct that a sum equal to two per cent. of such tax or part thereof, as the case may be, shall be recovered from him by way of penalty for every month during which the default continues:",
+     "pdf_page": 7,
+     "children": [
+      {
+       "id": "hotel-receipts-tax-1980/s9/3/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that before levying any such penalty, the assessee shall be given a reasonable opportunity of being heard.",
+       "pdf_page": 7
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hotel-receipts-tax-1980/s10",
+   "kind": "section",
+   "number": "10",
+   "heading": "Assessment",
+   "pdf_page": 7,
+   "children": [
+    {
+     "id": "hotel-receipts-tax-1980/s10/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "For the purpose of making an assessment under this Act, the Income-tax Officer may serve on any person who has furnished a return under section 8 or upon whom a notice has been served under sub-section (2) of section 8 (whether a return has been furnished or not) a notice requiring him on a date therein to be specified, to produce or cause to be produced such accounts or documents or other evidence as the Income-tax Officer may require for the purposes of this Act and may, from time to time, serve further notices requiring the production of such further accounts or documents or other evidence as he may require.",
+     "pdf_page": 7
+    },
+    {
+     "id": "hotel-receipts-tax-1980/s10/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "The Income-tax Officer, after considering such accounts, documents or other evidence, if any, as he has obtained under sub-section (1) and after taking into account any relevant material which he has gathered, shall, by an order in writing, assess the chargeable receipts and the amount of the hotel-receipts tax payable on the basis of such assessment.",
+     "pdf_page": 7
+    }
+   ]
+  },
+  {
+   "id": "hotel-receipts-tax-1980/s11",
+   "kind": "section",
+   "number": "11",
+   "heading": "Best judgment assessment",
+   "text": "If—",
+   "pdf_page": 8,
+   "children": [
+    {
+     "id": "hotel-receipts-tax-1980/s11/a",
+     "kind": "clause",
+     "number": "a",
+     "text": "any person fails to make the return required by any notice given under sub-section (2) of section 8 and has not made a return or a revised return under sub-section (3) of that section; or",
+     "pdf_page": 8
+    },
+    {
+     "id": "hotel-receipts-tax-1980/s11/b",
+     "kind": "clause",
+     "number": "b",
+     "text": "any person having made a return, fails to comply with all the terms of a notice issued under sub-section (1) of section 10; or",
+     "pdf_page": 8
+    },
+    {
+     "id": "hotel-receipts-tax-1980/s11/c",
+     "kind": "clause",
+     "number": "c",
+     "text": "the Income-tax Officer is not satisfied about the correctness or the completeness of the accounts of the assessee, the Income-tax Officer, after taking into account all relevant material which he has gathered shall make the assessment of the chargeable receipts to the best of his judgment and determine the sum payable by the assessee or refundable to the assessee on the basis of such assessment.",
+     "pdf_page": 8
+    }
+   ]
+  },
+  {
+   "id": "hotel-receipts-tax-1980/s12",
+   "kind": "section",
+   "number": "12",
+   "heading": "Re-opening of assessment at the instance of the assessee",
+   "pdf_page": 8,
+   "children": [
+    {
+     "id": "hotel-receipts-tax-1980/s12/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "Where an assessee assessed under section 11 makes an application to the Income-tax Officer, within one month from the date of service of a notice of demand issued in consequence of the assessment, for the cancellation of the assessment on the ground—",
+     "pdf_page": 8,
+     "children": [
+      {
+       "id": "hotel-receipts-tax-1980/s12/1/i",
+       "kind": "subclause",
+       "number": "i",
+       "text": "that he was prevented by sufficient cause from making the return required under sub-section (2) of section 8; or",
+       "pdf_page": 8
+      },
+      {
+       "id": "hotel-receipts-tax-1980/s12/1/ii",
+       "kind": "subclause",
+       "number": "ii",
+       "text": "that he did not receive the notice issued under sub-section (1) of section 10; or",
+       "pdf_page": 8
+      },
+      {
+       "id": "hotel-receipts-tax-1980/s12/1/iii",
+       "kind": "subclause",
+       "number": "iii",
+       "text": "that he had not a reasonable opportunity to comply, or was prevented by sufficient cause from complying, with the terms of the notice referred to in clause (ii), the Income-tax Officer shall, if satisfied about the existence of such ground, cancel the assessment and proceed to make a fresh assessment in accordance with the provisions of section 10 or section 11.",
+       "pdf_page": 8
+      }
+     ]
+    },
+    {
+     "id": "hotel-receipts-tax-1980/s12/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "Every application made under sub-section (1) shall be disposed of within ninety days from the date of receipt thereof by the Income-tax Officer:",
+     "pdf_page": 8,
+     "children": [
+      {
+       "id": "hotel-receipts-tax-1980/s12/2/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that in computing the period of ninety days aforesaid, any delay in disposing of the application which is attributable to the assessee shall be excluded.",
+       "pdf_page": 8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hotel-receipts-tax-1980/s13",
+   "kind": "section",
+   "number": "13",
+   "heading": "Receipts escaping assessment",
+   "text": "If—",
+   "pdf_page": 8,
+   "children": [
+    {
+     "id": "hotel-receipts-tax-1980/s13/a",
+     "kind": "clause",
+     "number": "a",
+     "text": "the Income-tax Officer has reason to believe that by reason of the omission or failure on the part of the assessee to make a return under section 8 for any assessment year or to disclose fully and truly all material facts necessary for his assessment for any assessment year, chargeable receipts for that year have escaped assessment or have been under-assessed or have been made the subject of excessive relief under this Act; or",
+     "pdf_page": 8
+    },
+    {
+     "id": "hotel-receipts-tax-1980/s13/b",
+     "kind": "clause",
+     "number": "b",
+     "text": "notwithstanding that there has been no omission or failure as mentioned in clause (a) on the part of the assessee, the Income-tax Officer has, in consequence of information in his possession, reason to believe that chargeable receipts assessable for any assessment year have escaped assessment or have been under-assessed or have been the subject of excessive relief under this Act, he may, in cases falling under clause (a), at any time, and in cases falling under clause (b), at any time within four years of the end of that assessment year, serve on the assessee a notice containing all or any of the requirements which may be included in a notice under section 8 and may proceed to assess or reassess the amount chargeable to hotel-receipts tax, and the provisions of this Act shall, so far as may be, apply, as if the notice were a notice issued under that section.",
+     "pdf_page": 8
+    }
+   ]
+  },
+  {
+   "id": "hotel-receipts-tax-1980/s14",
+   "kind": "section",
+   "number": "14",
+   "heading": "Advance payment of hotel-receipts tax",
+   "pdf_page": 8,
+   "children": [
+    {
+     "id": "hotel-receipts-tax-1980/s14/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "Hotel-receipts tax shall be payable in advance during the financial year in respect of the chargeable receipts of the period which would be the previous year for the immediately following assessment year in accordance with the provisions of this section.",
+     "pdf_page": 8
+    },
+    {
+     "id": "hotel-receipts-tax-1980/s14/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "Hotel-receipts tax shall be payable in advance in two instalments on the following dates during the financial year, namely: —",
+     "pdf_page": 9,
+     "children": [
+      {
+       "id": "hotel-receipts-tax-1980/s14/2/i",
+       "kind": "subclause",
+       "number": "i",
+       "text": "the 15th day of September in respect of the chargeable receipts attributable to the first half of the previous year; and",
+       "pdf_page": 9
+      },
+      {
+       "id": "hotel-receipts-tax-1980/s14/2/ii",
+       "kind": "subclause",
+       "number": "ii",
+       "text": "the 15th day of March in respect of the chargeable receipts attributable to the second half of the previous year:",
+       "pdf_page": 9
+      },
+      {
+       "id": "hotel-receipts-tax-1980/s14/2/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that the hotel-receipts tax payable in advance during the financial year commencing on the 1st day of April, 1980 shall be payable in one sum on the 15th day of March, 1981.",
+       "pdf_page": 9
+      }
+     ]
+    },
+    {
+     "id": "hotel-receipts-tax-1980/s14/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "Every assessee shall, in each financial year, on or before such of the dates on which an instalment of hotel-receipts tax is payable in advance, send to the Income-tax Officer, an estimate of the chargeable receipts attributable to the relevant part of the previous year and the hotel-receipts tax payable in advance on such chargeable receipts and shall pay such amount of hotel-receipts tax as accords with his estimate on or before the relevant date specified in sub-section (2):",
+     "pdf_page": 9,
+     "children": [
+      {
+       "id": "hotel-receipts-tax-1980/s14/3/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that in respect of the hotel-receipts tax payable in advance during the financial year commencing on the 1st day of April, 1980, the assessee shall send to the Income-tax Officer an estimate of the chargeable receipts attributable to the period which would be the previous year for the assessment year commencing on the 1st day of April, 1981 and the hotel-receipts tax payable in advance on such chargeable receipts and shall pay such amount of hotel-receipts tax as accords with his estimate on or before the 15th day of March, 1981.",
+       "pdf_page": 9
+      }
+     ]
+    },
+    {
+     "id": "hotel-receipts-tax-1980/s14/4",
+     "kind": "subsection",
+     "number": "4",
+     "text": "Every estimate under this section shall be sent in the prescribed form and verified in the prescribed manner.",
+     "pdf_page": 9
+    },
+    {
+     "id": "hotel-receipts-tax-1980/s14/5",
+     "kind": "subsection",
+     "number": "5",
+     "text": "If any assessee does not pay on or before the specified date any instalment of hotel-receipts tax payable in advance, he shall be deemed to be an assessee in default in respect of such instalment.",
+     "pdf_page": 9
+    }
+   ]
+  },
+  {
+   "id": "hotel-receipts-tax-1980/s15",
+   "kind": "section",
+   "number": "15",
+   "heading": "Penalty for failure to furnish returns, comply with notices, concealment of receipts, etc",
+   "pdf_page": 9,
+   "children": [
+    {
+     "id": "hotel-receipts-tax-1980/s15/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "If, in the course of any proceedings under this Act, the Income-tax Officer or the Commissioner (Appeals) is satisfied that any person—",
+     "pdf_page": 9,
+     "children": [
+      {
+       "id": "hotel-receipts-tax-1980/s15/1/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "has, without reasonable cause, failed to furnish the return of chargeable receipts which he was required to furnish under sub-section (1) of section 8 or by notice given under sub-section (2) of section 8 or section 13 or has, without reasonable cause, failed to furnish it within the time allowed and the manner required by sub-section (1) of section 8 or by such notice, as the case may be; or",
+       "pdf_page": 9
+      },
+      {
+       "id": "hotel-receipts-tax-1980/s15/1/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "has, without reasonable cause, failed to comply with the notice under sub-section (1) of section 10, or",
+       "pdf_page": 9
+      },
+      {
+       "id": "hotel-receipts-tax-1980/s15/1/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "has concealed the particulars of his chargeable receipts or furnished inaccurate particulars of such receipts, he may direct that such person shall pay by way of penalty,—",
+       "pdf_page": 9,
+       "children": [
+        {
+         "id": "hotel-receipts-tax-1980/s15/1/c/i",
+         "kind": "subclause",
+         "number": "i",
+         "text": "in the cases referred to in clause (a), in addition to the hotel-receipts tax payable by him, a sum equal to two per cent. of the assessed tax for every month during which the default continued, but not exceeding in the aggregate fifty per cent. of the assessed tax.",
+         "pdf_page": 9,
+         "children": [
+          {
+           "id": "hotel-receipts-tax-1980/s15/1/c/i/explanation-1",
+           "kind": "explanation",
+           "text": "In this clause, “assessed tax” means hotel-receipts tax chargeable under the provisions of this Act, as reduced by the sum, if any, paid in advance under section 14;",
+           "pdf_page": 9
+          }
+         ]
+        },
+        {
+         "id": "hotel-receipts-tax-1980/s15/1/c/ii",
+         "kind": "subclause",
+         "number": "ii",
+         "text": "in the cases referred to in clause (b), in addition to the hotel-receipts tax payable by him, a sum which shall not be less than ten per cent. but which shall not exceed fifty per cent. of the amount of the hotel-receipts tax which would have been avoided if the return made by him had been accepted as correct;",
+         "pdf_page": 9
+        },
+        {
+         "id": "hotel-receipts-tax-1980/s15/1/c/iii",
+         "kind": "subclause",
+         "number": "iii",
+         "text": "in the cases referred to in clause (c), in addition to the hotel-receipts tax payable by him, a sum which shall not be less than, but which shall not exceed twice, the amount of hotel-receipts tax which would have been avoided if the return made by him had been accepted as correct:",
+         "pdf_page": 9
+        }
+       ]
+      },
+      {
+       "id": "hotel-receipts-tax-1980/s15/1/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that in a case falling under clause (c), the Income-tax Officer shall not impose any penalty without the previous approval of the Inspecting Assistant Commissioner.",
+       "pdf_page": 10
+      }
+     ]
+    },
+    {
+     "id": "hotel-receipts-tax-1980/s15/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "On making an order imposing a penalty under this section, the Commissioner (Appeals) shall forthwith send a copy of the same to the Income-tax Officer.",
+     "pdf_page": 10
+    }
+   ]
+  },
+  {
+   "id": "hotel-receipts-tax-1980/s16",
+   "kind": "section",
+   "number": "16",
+   "heading": "Penality for false estimate of, or failure to pay, hotel-receipts tax payable in advance",
+   "text": "If, in the course of any proceedings in connection with the assessment under section 10 or section 11, the Income-tax Officer is satisfied that any assessee—",
+   "pdf_page": 10,
+   "children": [
+    {
+     "id": "hotel-receipts-tax-1980/s16/a",
+     "kind": "clause",
+     "number": "a",
+     "text": "has furnished under section 14, an estimate of the hotel-receipts tax payable in advance by him which he knew or had reason to believe to be untrue; or",
+     "pdf_page": 10
+    },
+    {
+     "id": "hotel-receipts-tax-1980/s16/b",
+     "kind": "clause",
+     "number": "b",
+     "text": "has, without reasonable cause, failed to furnish an estimate of the hotel-receipts tax payable in advance by him in accordance with the provisions of section 14, he may direct that the assessee shall, in addition to the hotel-receipts tax payable by him, pay by way of penalty a sum—",
+     "pdf_page": 10,
+     "children": [
+      {
+       "id": "hotel-receipts-tax-1980/s16/b/i",
+       "kind": "subclause",
+       "number": "i",
+       "text": "which, in the case referred to in clause (a), shall not be less than ten per cent. but shall not exceed one and a half times the amount by which the hotel-receipts tax paid in advance during the financial year immediately preceding the assessment year, falls short of eighty-five per cent. of the hotel-receipts tax chargeable under the provisions of this Act;",
+       "pdf_page": 10
+      },
+      {
+       "id": "hotel-receipts-tax-1980/s16/b/ii",
+       "kind": "subclause",
+       "number": "ii",
+       "text": "which, in the case referred to in clause (b), shall not be less than ten per cent. but shall not exceed one and a half times of eighty-five per cent. of the hotel-receipts tax chargeable under the provisions of this Act.",
+       "pdf_page": 10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hotel-receipts-tax-1980/s17",
+   "kind": "section",
+   "number": "17",
+   "heading": "Opportunity of being heard",
+   "text": "No order imposing penalty under section 15 or section 16 shall be made unless the assessee has been heard, or has been given a reasonable opportunity of being heard.",
+   "pdf_page": 10
+  },
+  {
+   "id": "hotel-receipts-tax-1980/s18",
+   "kind": "section",
+   "number": "18",
+   "heading": "Appeals to the Commissioner (Appeals)",
+   "pdf_page": 10,
+   "children": [
+    {
+     "id": "hotel-receipts-tax-1980/s18/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "Any person objecting to the amount of hotel-receipts tax for which he is assessed by the Income-tax Officer, or denying his liablility to be assessed under this Act, or objecting to an order under section 12 refusing to re-open an assessment made under section 11 or objecting to any penalty or fine imposed by the Income-tax Officer, or to the amount allowed by the Income-tax Officer by way of any relief under any provision of this Act, or to any refusal by the Income-tax Officer to grant relief, or to an order of rectification having the effect of enhancing the assessment or reducing the refund, or to an order refusing to allow the claim made by the assessee for a rectification under section 20, may appeal to the Commissioner (Appeals).",
+     "pdf_page": 10
+    },
+    {
+     "id": "hotel-receipts-tax-1980/s18/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "Every appeal shall be in the prescribed form and shall be verified in the prescribed manner.",
+     "pdf_page": 10
+    },
+    {
+     "id": "hotel-receipts-tax-1980/s18/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "An appeal shall be presented within thirty days of the following date, that is to say,—",
+     "pdf_page": 10,
+     "children": [
+      {
+       "id": "hotel-receipts-tax-1980/s18/3/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "where the appeal relates to assessment or penalty or fine, the date of service of the notice of demand relating to the assessment or penalty or fine; or",
+       "pdf_page": 10
+      },
+      {
+       "id": "hotel-receipts-tax-1980/s18/3/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "in any other case, the date on which the intimation of the order sought to be appealed against is served:",
+       "pdf_page": 10
+      },
+      {
+       "id": "hotel-receipts-tax-1980/s18/3/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that the Commissioner (Appeals) may admit an appeal after the expiration of the said period if he is satisfied that the appellant had sufficient cause for not presenting it within that period.",
+       "pdf_page": 10
+      }
+     ]
+    },
+    {
+     "id": "hotel-receipts-tax-1980/s18/4",
+     "kind": "subsection",
+     "number": "4",
+     "text": "The Commissioner (Appeals) shall hear and determine the appeal and, subject to the provisions of this Act, pass such orders as he thinks fit and such orders may include an order enhancing the assessment or penalty:",
+     "pdf_page": 10,
+     "children": [
+      {
+       "id": "hotel-receipts-tax-1980/s18/4/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that an order enhancing the assessment or penalty shall not be made unless the person affected thereby has been given a reasonable opportunity of showing cause against such enhancement.",
+       "pdf_page": 10
+      }
+     ]
+    },
+    {
+     "id": "hotel-receipts-tax-1980/s18/5",
+     "kind": "subsection",
+     "number": "5",
+     "text": "The procedure to be adopted in the hearing and determination of the appeals shall, with any necessary modification, be in accordance with the procedure applicable in relation to income-tax.",
+     "pdf_page": 10
+    }
+   ]
+  },
+  {
+   "id": "hotel-receipts-tax-1980/s19",
+   "kind": "section",
+   "number": "19",
+   "heading": "Appeals to Appellate Tribunal",
+   "pdf_page": 11,
+   "children": [
+    {
+     "id": "hotel-receipts-tax-1980/s19/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "Any assessee aggrieved by an order passed by a Commissioner under section 22, or an order passed by a Commissioner (Appeals) under any provision of this Act, may appeal to the Appellate Tribunal against such order.",
+     "pdf_page": 11
+    },
+    {
+     "id": "hotel-receipts-tax-1980/s19/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "The Commissioner may, if he objects to any order passed by the Commissioner (Appeals) under any provision of this Act, direct the Income-tax Officer to appeal to the Appellate Tribunal against the order.",
+     "pdf_page": 11
+    },
+    {
+     "id": "hotel-receipts-tax-1980/s19/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "Every appeal under sub-section (1) or sub-section (2) shall be filed within sixty days of the date on which the order sought to be appealed against is communicated to the assessee or to the Commissioner, as the case may be.",
+     "pdf_page": 11
+    },
+    {
+     "id": "hotel-receipts-tax-1980/s19/4",
+     "kind": "subsection",
+     "number": "4",
+     "text": "The Income-tax Officer or the assessee, as the case may be, on receipt or a notice that an appeal against the order of the Commissioner (Appeals) has been preferred under sub-section (1) or sub-section (2) by the other party may, notwithstanding that he may not have appealed against such order or any part thereof, within thirty days of the receipt of the notice, file a memorandum of cross-objections, verified in the prescribed manner, against any part of the order of the Commissioner (Appeals), and such memorandum shall be disposed of by the Appellate Tribunal as if it were an appeal presented within the time specified in sub-section (3).",
+     "pdf_page": 11
+    },
+    {
+     "id": "hotel-receipts-tax-1980/s19/5",
+     "kind": "subsection",
+     "number": "5",
+     "text": "The Appellate Tribunal may admit an appeal or permit the filing of a memorandum of cross-objections after the expiry of the relevant period referred to in sub-section (3) or sub-section (4), if it is satisfied that there was sufficient cause for not presenting it within that period.",
+     "pdf_page": 11
+    },
+    {
+     "id": "hotel-receipts-tax-1980/s19/6",
+     "kind": "subsection",
+     "number": "6",
+     "text": "An appeal to the Appellate Tribunal shall be in the prescribed form and shall be verified in the prescribed manner and shall, except in the case of an appeal referred to in sub-section (2) or a memorandum of cross-objections referred to in sub-section (4), be accompanied by a fee of two hundred rupees.",
+     "pdf_page": 11,
+     "amendment_notes": [
+      "Subs. by Act 16 of 1981, s. 45, for “one hundred and twenty-five rupees” (w.e.f. 1-6-1981)."
+     ]
+    },
+    {
+     "id": "hotel-receipts-tax-1980/s19/7",
+     "kind": "subsection",
+     "number": "7",
+     "text": "Subject to the provisions of this Act, in hearing and making an order on any appeal under this section, the Appellate Tribunal shall exercise the same powers and follow the same procedure as it exercises and follows in hearing and making an order on any appeal under the Income-tax Act.",
+     "pdf_page": 11
+    }
+   ]
+  },
+  {
+   "id": "hotel-receipts-tax-1980/s20",
+   "kind": "section",
+   "number": "20",
+   "heading": "Rectification of mistakes",
+   "pdf_page": 11,
+   "children": [
+    {
+     "id": "hotel-receipts-tax-1980/s20/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "With a view to rectifying any mistake apparent from the record, the Income-tax Officer, the Commissioner (Appeals), the Commissioner and the Appellate Tribunal may, of his or its own motion or on an application by the assessee in this behalf, or where the authority concerned is the Commissioner (Appeals), by the Income-tax Officer also, amend any order passed by him or it in any proceeding under this Act within four years of the date on which such order was passed.",
+     "pdf_page": 11
+    },
+    {
+     "id": "hotel-receipts-tax-1980/s20/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "An amendment which has the effect of enhancing the assessment or reducing a refund or otherwise increasing the liability of the assessee shall not be made under this section unless the authority concerned has given notice to the assessee of its intention so to do and has allowed the assessee a reasonable opportunity of being heard.",
+     "pdf_page": 11
+    },
+    {
+     "id": "hotel-receipts-tax-1980/s20/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "Where an amendment is made under this section, the order shall be passed in writing by the authority concerned.",
+     "pdf_page": 11
+    },
+    {
+     "id": "hotel-receipts-tax-1980/s20/4",
+     "kind": "subsection",
+     "number": "4",
+     "text": "Subject to the other provisions of this Act, where any such amendment has the effect of reducing the assessment, the Income-tax Officer shall make any refund which may be due to such assessee.",
+     "pdf_page": 11
+    },
+    {
+     "id": "hotel-receipts-tax-1980/s20/5",
+     "kind": "subsection",
+     "number": "5",
+     "text": "Where any such amendment has the effect of enhancing the assessment or reducing the refund already made, the Income-tax Officer shall serve on the assessee a notice of demand in the prescribed form specifying the sum payable.",
+     "pdf_page": 11
+    }
+   ]
+  },
+  {
+   "id": "hotel-receipts-tax-1980/s21",
+   "kind": "section",
+   "number": "21",
+   "heading": "Hotel-receipts tax deductible in computing total income under Income-tax Act",
+   "text": "Notwithstanding anything contained in the Income-tax Act, in computing the income chargeable to income-tax under the head “Profits and gains of business or profession” in the case of an assessee carrying on the business of a hotel to which this Act applies, the hotel-receipts tax payable by the assessee for any assessment year shall be deductible from the profits and gains of the business of the hotel assessable for that assessment year.",
+   "pdf_page": 11
+  },
+  {
+   "id": "hotel-receipts-tax-1980/s22",
+   "kind": "section",
+   "number": "22",
+   "heading": "Revision of order prejudicial to revenue",
+   "pdf_page": 12,
+   "children": [
+    {
+     "id": "hotel-receipts-tax-1980/s22/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "The Commissioner may call for and examine the record of any proceeding under this Act and if he considers that any order passed therein by the Income-tax Officer is erroneous in so far as it is prejudicial to the interests of the revenue, he may, after giving the assessee an opportunity of being heard and after making or causing to be made such enquiry as he deems necessary, pass such order thereon as the circumstances of the case justify, including an order enhancing or modifying the assessment, or cancelling the assessment and directing a fresh assessment.",
+     "pdf_page": 12
+    },
+    {
+     "id": "hotel-receipts-tax-1980/s22/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "No order shall be made under sub-section (1)—",
+     "pdf_page": 12,
+     "children": [
+      {
+       "id": "hotel-receipts-tax-1980/s22/2/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "to revise an order of reassessment made under section 13; or",
+       "pdf_page": 12
+      },
+      {
+       "id": "hotel-receipts-tax-1980/s22/2/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "after the expiry of two years from the date of the order sought to be revised.",
+       "pdf_page": 12
+      }
+     ]
+    },
+    {
+     "id": "hotel-receipts-tax-1980/s22/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "Notwithstanding anything contained in sub-section (2), an order in revision under this section may be passed at any time in the case of an order which has been passed in consequence of, or to give effect to, any finding or direction contained in an order of the Appellate Tribunal, the High Court or the Supreme Court.",
+     "pdf_page": 12,
+     "children": [
+      {
+       "id": "hotel-receipts-tax-1980/s22/3/explanation-1",
+       "kind": "explanation",
+       "text": "In computing the period of limitation for the purposes of sub-section (2), any period during which any proceeding under this section is stayed by an order or injunction of any court shall be excluded.",
+       "pdf_page": 12
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hotel-receipts-tax-1980/s23",
+   "kind": "section",
+   "number": "23",
+   "heading": "Revision of orders by Commissioner",
+   "pdf_page": 12,
+   "children": [
+    {
+     "id": "hotel-receipts-tax-1980/s23/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "The Commissioner may, either of his own motion or on an application by the assessee for revision, call for the record of any proceeding under this Act which has been taken by an Income-tax Officer subordinate to him and may make such enquiry or cause such enquiry to be made and, subject to the provisions of this Act, may pass such order thereon, not being an order prejudicial to the assessee, as he thinks fit.",
+     "pdf_page": 12
+    },
+    {
+     "id": "hotel-receipts-tax-1980/s23/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "The Commissioner shall not of his own motion revise any order under this section if the order has been made more than one year previously.",
+     "pdf_page": 12
+    },
+    {
+     "id": "hotel-receipts-tax-1980/s23/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "In the case of an application for revision under this section by the assessee, the application shall be made within one year from the date on which the order in question was communicated to him or the date on which he otherwise came to know of it, whichever is earlier:",
+     "pdf_page": 12,
+     "children": [
+      {
+       "id": "hotel-receipts-tax-1980/s23/3/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that the Commissioner may, if he is satisfied that the assessee was prevented by sufficient cause from making the application within that period, admit an application made after the expiry of that period.",
+       "pdf_page": 12
+      }
+     ]
+    },
+    {
+     "id": "hotel-receipts-tax-1980/s23/4",
+     "kind": "subsection",
+     "number": "4",
+     "text": "The Commissioner shall not revise any order under this section in the following cases:—",
+     "pdf_page": 12,
+     "children": [
+      {
+       "id": "hotel-receipts-tax-1980/s23/4/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "where an appeal against the order lies to the Commissioner (Appeals) but has not been made and the time within which such appeal may be made has not expired, or the assessee has not waived his right of appeal; or",
+       "pdf_page": 12
+      },
+      {
+       "id": "hotel-receipts-tax-1980/s23/4/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "where the order has been made the subject of an appeal to the Commissioner (Appeals).",
+       "pdf_page": 12
+      }
+     ]
+    },
+    {
+     "id": "hotel-receipts-tax-1980/s23/5",
+     "kind": "subsection",
+     "number": "5",
+     "text": "Every application by an assessee for revision under this section shall be accompanied by a fee of twenty-five rupees.",
+     "pdf_page": 12,
+     "children": [
+      {
+       "id": "hotel-receipts-tax-1980/s23/5/explanation-1",
+       "kind": "explanation",
+       "text": "An order by the Commissioner declining to interfere shall, for the purposes of this section, be deemed not to be an order prejudicial to the assessee.",
+       "pdf_page": 12
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hotel-receipts-tax-1980/s24",
+   "kind": "section",
+   "number": "24",
+   "heading": "Application of provisions of Income-tax Act",
+   "text": "The provisions of the following sections and Schedules of the Income-tax Act and the Income-tax (Certificate Proceedings) Rules, 1962, as in force from time to time, shall apply with necessary modifications as if the said provisions and the rules referred to hotel-receipts tax instead of to income-tax:— 2(43B) and (44), 41(4), 118, 125, 125A, 128 to 136 (both inclusive), 138, 140, 144A, 156, 159 to 163 (both inclusive), 166, 167, 170, 171, 173 to 179 (both inclusive), 187, 188, 189, 219 to 227 (both inclusive), 228A, 229, 231, 232, 237 to 242 (both inclusive), 244, 245, 254 to 262 (both inclusive), 265, 266, 268, 269, 278B, 278C, 278D, 281, 281B, 282, 283, 284, 287, 288, 288A, 288B, 289 to 293 (both inclusive), the Second Schedule and the Third Schedule:",
+   "pdf_page": 12,
+   "children": [
+    {
+     "id": "hotel-receipts-tax-1980/s24/proviso-1",
+     "kind": "proviso",
+     "text": "Provided that references in the said provisions and the rules to the “assessee” shall be construed as references to an assessee as defined in this Act.",
+     "pdf_page": 13
+    }
+   ]
+  },
+  {
+   "id": "hotel-receipts-tax-1980/s25",
+   "kind": "section",
+   "number": "25",
+   "heading": "Income-tax papers to be available for the purposes of this Act",
+   "pdf_page": 13,
+   "children": [
+    {
+     "id": "hotel-receipts-tax-1980/s25/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "Notwithstanding anything contained in the Income-tax Act, all information contained in any statement or return made or furnished under the provisions of that Act or obtained or collected for the purposes of that Act may be used for the purposes of this Act.",
+     "pdf_page": 13
+    },
+    {
+     "id": "hotel-receipts-tax-1980/s25/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "All information contained in any statement or return made on furnished under the provisions of this Act or obtained or collected for the purposes of this Act may be used for the purposes of the Income-tax Act.",
+     "pdf_page": 13
+    }
+   ]
+  },
+  {
+   "id": "hotel-receipts-tax-1980/s26",
+   "kind": "section",
+   "number": "26",
+   "heading": "Wilful attempt to evade tax, etc",
+   "pdf_page": 13,
+   "children": [
+    {
+     "id": "hotel-receipts-tax-1980/s26/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "If a person wilfully attempts in any manner whatsoever to evade any tax, penalty or interest chargeable or imposable under this Act, he shall, without prejudice to any penalty that may be imposable on him under any other provision of this Act, be punishable,—",
+     "pdf_page": 13,
+     "children": [
+      {
+       "id": "hotel-receipts-tax-1980/s26/1/i",
+       "kind": "subclause",
+       "number": "i",
+       "text": "in a case where the amount sought to be evaded exceeds one hundred thousand rupees, with rigorous imprisonment for a term which shall not be less than six months but which may extend to seven years and with fine;",
+       "pdf_page": 13
+      },
+      {
+       "id": "hotel-receipts-tax-1980/s26/1/ii",
+       "kind": "subclause",
+       "number": "ii",
+       "text": "in any other case, with rigorous imprisonment for a term which shall not be less than three months but which may extend to three years and with fine.",
+       "pdf_page": 13
+      }
+     ]
+    },
+    {
+     "id": "hotel-receipts-tax-1980/s26/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "If a person wilfully attempts in any manner whatsoever to evade the payment of any tax, penalty or interest under this Act, he shall, without prejudice to any penalty that may be imposable on him under any other provision of this Act, be punishable with rigorous imprisonment for a term which shall not be less than three months but which may extend to three years and shall, in the discretion of the court, also be liable to fine.",
+     "pdf_page": 13
+    },
+    {
+     "id": "hotel-receipts-tax-1980/s26/explanation-1",
+     "kind": "explanation",
+     "text": "For the purposes of this section, a wilful attempt to evade any tax, penalty or interest chargeable or imposable under this Act or the payment thereof shall include a case where any person— (i) has in his possession or control any books of account or other documents (being books of account or other documents relevant to any proceeding under this Act) containing a false entry or statement; or (ii) makes or causes to be made any false entry or statement in such books of account or other documents; or (iii) wilfully omits or causes to be omitted any relevant entry or statement in such books of account or other documents; or (iv) causes any other circumstance to exist which will have the effect of enabling such person to evade any tax, penalty or interest chargeable or imposable under this Act or the payment thereof.",
+     "pdf_page": 13
+    }
+   ]
+  },
+  {
+   "id": "hotel-receipts-tax-1980/s27",
+   "kind": "section",
+   "number": "27",
+   "heading": "Failure to furnish returns of chargeable receipts",
+   "text": "If a person wilfully fails to furnish in due time the return of chargeable receipts which he is required to furnish under sub-section (1) of section 8 or by notice given under sub-section (2) of section 8 or section 13, he shall be punishable,—",
+   "pdf_page": 13,
+   "children": [
+    {
+     "id": "hotel-receipts-tax-1980/s27/i",
+     "kind": "subclause",
+     "number": "i",
+     "text": "in a case where the amount of tax, which would have been evaded if the failure had not been discovered, exceeds one hundred thousand rupees, with rigorous imprisonment for a term which shall not be less than six months but which may extend to seven years and with fine;",
+     "pdf_page": 13
+    },
+    {
+     "id": "hotel-receipts-tax-1980/s27/ii",
+     "kind": "subclause",
+     "number": "ii",
+     "text": "in any other case, with imprisonment for a term which shall not be less than three months but which may extend to three years and with fine:",
+     "pdf_page": 13
+    },
+    {
+     "id": "hotel-receipts-tax-1980/s27/proviso-1",
+     "kind": "proviso",
+     "text": "Provided that a person shall not be proceeded against under this section for failure to furnish in due time the return of chargeable receipts under sub-section (1) of section 8, if— (a) the return is furnished by him before the expiry of the assessment year; or (b) the tax payable by him on the chargeable receipts determined on assessment as reduced by the tax paid in advance under section 14, if any, does not exceed three thousand rupees.",
+     "pdf_page": 13
+    }
+   ]
+  },
+  {
+   "id": "hotel-receipts-tax-1980/s28",
+   "kind": "section",
+   "number": "28",
+   "heading": "Failure to produce accounts and documents",
+   "text": "If a person wilfully fails to produce, or cause to be produced, on or before the date specified in any notice served on him under sub-section (1) of section 10, such accounts and documents as are referred to in the notice, he shall be punishable with rigorous imprisonment for a term which may extend to one year, or with fine equal to a sum calculated at a rate which shall not be less than four rupees or more than ten rupees for every day during which the default continues, or with both.",
+   "pdf_page": 14
+  },
+  {
+   "id": "hotel-receipts-tax-1980/s29",
+   "kind": "section",
+   "number": "29",
+   "heading": "False statement in verification, etc",
+   "text": "If a person makes a statement in any verification under this Act or under any rule made thereunder, or delivers an account or statement which is false, and which he either knows or believes to be false, or does not believe to be true, he shall be punishable,—",
+   "pdf_page": 14,
+   "children": [
+    {
+     "id": "hotel-receipts-tax-1980/s29/i",
+     "kind": "subclause",
+     "number": "i",
+     "text": "in a case where the amount of tax, which would have been evaded if the statement or account had been accepted as true, exceeds one hundred thousand rupees, with rigorous imprisonment for a term which shall not be less than six months but which may extend to seven years and with fine;",
+     "pdf_page": 14
+    },
+    {
+     "id": "hotel-receipts-tax-1980/s29/ii",
+     "kind": "subclause",
+     "number": "ii",
+     "text": "in any other case, with rigorous imprisonment for a term which shall not be less than three months but which may extend to three years and with fine.",
+     "pdf_page": 14
+    }
+   ]
+  },
+  {
+   "id": "hotel-receipts-tax-1980/s30",
+   "kind": "section",
+   "number": "30",
+   "heading": "Abetment of false return, etc",
+   "text": "If a person abets or induces in any manner another person to make and deliver an account or a statement or declaration relating to any chargeable receipts which is false and which he either knows to be false or does not believe to be true or to commit an offence under sub-section (1) of section 26, he shall be punishable,—",
+   "pdf_page": 14,
+   "children": [
+    {
+     "id": "hotel-receipts-tax-1980/s30/i",
+     "kind": "subclause",
+     "number": "i",
+     "text": "in a case where the amount of tax, penalty or interest which would have been evaded, if the declaration, account or statement had been accepted as true, or which is wilfully attempted to be evaded, exceeds one hundred thousand rupees, with rigorous imprisonment for a term which shall not be less than six months but which may extend to seven years and with fine;",
+     "pdf_page": 14
+    },
+    {
+     "id": "hotel-receipts-tax-1980/s30/ii",
+     "kind": "subclause",
+     "number": "ii",
+     "text": "in any other case, with rigorous imprisonment for a term which shall not be less than three months but which may extend to three years and with fine.",
+     "pdf_page": 14
+    }
+   ]
+  },
+  {
+   "id": "hotel-receipts-tax-1980/s31",
+   "kind": "section",
+   "number": "31",
+   "heading": "Punishment for second and subsequent offences",
+   "text": "If any person convicted of an offence under sub-section (1) of section 26 or section 27 or section 29 or section 30 is again convicted for an offence under any of the aforesaid provisions, he shall be punishable for the second and for every subsequent offence with rigorous imprisonment for a term which shall not be less than six months but which may extend to seven years and with fine.",
+   "pdf_page": 14
+  },
+  {
+   "id": "hotel-receipts-tax-1980/s32",
+   "kind": "section",
+   "number": "32",
+   "heading": "Certain offences to be non-cognizable",
+   "text": "Notwithstanding anything contained in the Code of Criminal Procedure, 1973 (2 of 1974), an offence punishable under section 26 or section 27 or section 29 or section 30 shall be deemed to be non-cognizable within the meaning of that Code.",
+   "pdf_page": 14
+  },
+  {
+   "id": "hotel-receipts-tax-1980/s33",
+   "kind": "section",
+   "number": "33",
+   "heading": "Institution of proceedings and composition of offences",
+   "pdf_page": 14,
+   "children": [
+    {
+     "id": "hotel-receipts-tax-1980/s33/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "A person shall not be proceeded against for any offence under section 26 or section 27 or section 28 or section 29 or section 30 for any offence under the Indian Penal Code (45 of 1860) relating to any matter connected with or arising out of this Act, except at the instance of the Commissioner.",
+     "pdf_page": 14
+    },
+    {
+     "id": "hotel-receipts-tax-1980/s33/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "The Commissioner may, either before or after the institution of proceedings, compound any offence punishable under section 26 or section 27 or section 28 or section 29 or section 30.",
+     "pdf_page": 14
+    }
+   ]
+  },
+  {
+   "id": "hotel-receipts-tax-1980/s34",
+   "kind": "section",
+   "number": "34",
+   "heading": "Power to make rules",
+   "pdf_page": 14,
+   "children": [
+    {
+     "id": "hotel-receipts-tax-1980/s34/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "The Board may, subject to the control of the Central Government, by notification in the Official Gazette, make rules for carrying out the purposes of this Act.",
+     "pdf_page": 14
+    },
+    {
+     "id": "hotel-receipts-tax-1980/s34/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "In particular, and without prejudice to the generality of the foregoing power, such rules may provide for all or any of the following matters, namely:—",
+     "pdf_page": 14,
+     "children": [
+      {
+       "id": "hotel-receipts-tax-1980/s34/2/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "the manner in which the room charges may be determined under sub-section (2) of section 3 in cases where composite charges are payable in respect of residential accommodation and food;",
+       "pdf_page": 14
+      },
+      {
+       "id": "hotel-receipts-tax-1980/s34/2/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "the cases and the circumstances in which payments made in Indian currency by conversion of foreign exchange into Indian currency shall be deemed to have been made in foreign exchange for the purposes of sub-section (1) of section 5;",
+       "pdf_page": 15
+      },
+      {
+       "id": "hotel-receipts-tax-1980/s34/2/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "the form in which returns under section 8 may be furnished, the manner in which they may be verified and the other particulars which a form may contain;",
+       "pdf_page": 15
+      },
+      {
+       "id": "hotel-receipts-tax-1980/s34/2/d",
+       "kind": "clause",
+       "number": "d",
+       "text": "the form in which an estimate under section 14 may be sent and the manner in which it may be verified;",
+       "pdf_page": 15
+      },
+      {
+       "id": "hotel-receipts-tax-1980/s34/2/e",
+       "kind": "clause",
+       "number": "e",
+       "text": "the form in which appeals under section 18 or section 19 may be filed and the manner in which they may be verified;",
+       "pdf_page": 15
+      },
+      {
+       "id": "hotel-receipts-tax-1980/s34/2/f",
+       "kind": "clause",
+       "number": "f",
+       "text": "the form in which a memorandum of cross-objections under sub-section (4) of section 19 may be verified;",
+       "pdf_page": 15
+      },
+      {
+       "id": "hotel-receipts-tax-1980/s34/2/g",
+       "kind": "clause",
+       "number": "g",
+       "text": "the procedure to be followed on applications for rectification of mistakes under section 20;",
+       "pdf_page": 15
+      },
+      {
+       "id": "hotel-receipts-tax-1980/s34/2/h",
+       "kind": "clause",
+       "number": "h",
+       "text": "the form in which a notice of demand may be served on the assessee under sub-section (5) of section 20;",
+       "pdf_page": 15
+      },
+      {
+       "id": "hotel-receipts-tax-1980/s34/2/i",
+       "kind": "clause",
+       "number": "i",
+       "text": "any other matter which by this Act is to be or may be prescribed.",
+       "pdf_page": 15
+      }
+     ]
+    },
+    {
+     "id": "hotel-receipts-tax-1980/s34/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "The power to make rules conferred by this section shall on the first occasion of the exercise thereof include the power to give retrospective effect to the rules or any of them from a date not earlier than the date of commencement of this Act.",
+     "pdf_page": 15
+    },
+    {
+     "id": "hotel-receipts-tax-1980/s34/4",
+     "kind": "subsection",
+     "number": "4",
+     "text": "The Central Government shall cause every rule made under this section to be laid, as soon as may be, after it is made before each House of Parliament while it is in session for a total period of thirty days which may be comprised in one session or in two or more successive sessions, and if, before the expiry of the session immediately following the session or the successive sessions aforesaid, both Houses agree in making any modification in the rule or both Houses agree that the rule should not be made, the rule shall thereafter have effect only in such modified form or be of no effect, as the case may be; so, however, that any such modification or annulment shall be without prejudice to the validity of anything previously done under that rule.",
+     "pdf_page": 15
+    }
+   ]
+  },
+  {
+   "id": "hotel-receipts-tax-1980/s35",
+   "kind": "section",
+   "number": "35",
+   "heading": "Power to exempt",
+   "text": "Where the Central Government is of the opinion that it is necessary or expedient so to do either in the public interest or having regard to the peculiar circumstances of the case, it may, by notification in the Official Gazette and subject to such conditions, if any, as may be specified in the notification, exempt any hotel or any class of hotels from the levy of hotel-receipts tax.",
+   "pdf_page": 15
+  },
+  {
+   "id": "hotel-receipts-tax-1980/s36",
+   "kind": "section",
+   "number": "36",
+   "heading": "Power to remove difficulties",
+   "text": "If any difficulty arises in giving effect to the provisions of this Act, the Central Government may, by order, not inconsistent with the provisions of this Act, remove the difficulty:",
+   "pdf_page": 15,
+   "children": [
+    {
+     "id": "hotel-receipts-tax-1980/s36/proviso-1",
+     "kind": "proviso",
+     "text": "Provided that no such order shall be made after the expiry of a period of two years from the commencement of this Act.",
+     "pdf_page": 15
+    }
+   ]
+  },
+  {
+   "id": "hotel-receipts-tax-1980/s37",
+   "kind": "section",
+   "number": "37",
+   "heading": "Consequential amendments",
+   "text": "Rep. by the Repealing and Amending Act, 1988 (19 of 1988), s. 2 and the First Schedule (w.e.f. 31-3-1988).",
+   "pdf_page": 15,
+   "status": "repealed"
+  }
+ ]
+}

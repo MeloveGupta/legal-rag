@@ -1,0 +1,2346 @@
+{
+ "id": "recycling-ships-2019",
+ "title": "The Recycling of Ships Act, 2019",
+ "cite_as": "Recycling of Ships Act, 2019",
+ "aliases": [
+  "Recycling of Ships Act"
+ ],
+ "act_number": "49 of 2019",
+ "year": 2019,
+ "status": "in_force",
+ "source": {
+  "url": "https://indiacode.gov.in/server/api/core/bitstreams/c3660ec0-51e1-4286-ae76-a4c4e7c0fea9/content",
+  "publisher": "India Code, Legislative Department, Government of India",
+  "sha256": "939729c240154b43f36a20154871ecfb98bf1928bd4f3cfa2fba1df66405ff34",
+  "retrieved_on": "2026-12-24"
+ },
+ "printed_contents": [
+  {
+   "number": "1",
+   "heading": "Short title, commencement and application"
+  },
+  {
+   "number": "2",
+   "heading": "Definitions"
+  },
+  {
+   "number": "3",
+   "heading": "Designation of National Authority"
+  },
+  {
+   "number": "4",
+   "heading": "Designation of Competent Authority"
+  },
+  {
+   "number": "5",
+   "heading": "Non-application of provisions of this Chapter"
+  },
+  {
+   "number": "6",
+   "heading": "Controls on hazardous materials"
+  },
+  {
+   "number": "7",
+   "heading": "Surveys"
+  },
+  {
+   "number": "8",
+   "heading": "Certificate on inventory of hazardous materials"
+  },
+  {
+   "number": "9",
+   "heading": "Validity of certificate"
+  },
+  {
+   "number": "10",
+   "heading": "Suspension or cancellation of certificate"
+  },
+  {
+   "number": "11",
+   "heading": "Authorisation of ship recycling facility"
+  },
+  {
+   "number": "12",
+   "heading": "Ship recycling facility management plan and procedure for authorisation of ship recycling facility"
+  },
+  {
+   "number": "13",
+   "heading": "Suspension or cancellation of authorisation"
+  },
+  {
+   "number": "14",
+   "heading": "Emergency preparedness and response"
+  },
+  {
+   "number": "15",
+   "heading": "Workers safety, training and insurance"
+  },
+  {
+   "number": "16",
+   "heading": "Ready for recycling certificate"
+  },
+  {
+   "number": "17",
+   "heading": "Ship recycling plan"
+  },
+  {
+   "number": "18",
+   "heading": "General requirements"
+  },
+  {
+   "number": "19",
+   "heading": "Obligations on part of ship owner"
+  },
+  {
+   "number": "20",
+   "heading": "Procedure for grant of permission for ship recycling"
+  },
+  {
+   "number": "21",
+   "heading": "Safe and environmentally sound management of hazardous materials"
+  },
+  {
+   "number": "22",
+   "heading": "Obligation on Ship Recycler to take measures for protection of environment"
+  },
+  {
+   "number": "23",
+   "heading": "Statement of completion"
+  },
+  {
+   "number": "24",
+   "heading": "Report to National Authority"
+  },
+  {
+   "number": "25",
+   "heading": "Appeal against decision of Competent Authority"
+  },
+  {
+   "number": "26",
+   "heading": "Appeal against decision of National Authority"
+  },
+  {
+   "number": "27",
+   "heading": "Power to search and seize records, etc"
+  },
+  {
+   "number": "28",
+   "heading": "Power to inspect, dismiss, exclude or detain a ship"
+  },
+  {
+   "number": "29",
+   "heading": "Power to exempt"
+  },
+  {
+   "number": "30",
+   "heading": "Act not to apply to certain ships"
+  },
+  {
+   "number": "31",
+   "heading": "Punishment for contravention of provisions of Act or rules or regulations"
+  },
+  {
+   "number": "32",
+   "heading": "Penalty for contravention of provisions of this Act or rules or regulations"
+  },
+  {
+   "number": "32A",
+   "heading": "Adjudication of Penalties"
+  },
+  {
+   "number": "33",
+   "heading": "Punishment for other offences"
+  },
+  {
+   "number": "34",
+   "heading": "Offences by companies"
+  },
+  {
+   "number": "35",
+   "heading": "Offences to be non-congnizable, bailable and compoundable"
+  },
+  {
+   "number": "36",
+   "heading": "Cognizance of Offences"
+  },
+  {
+   "number": "37",
+   "heading": "Amount payable by owner, master or agent"
+  },
+  {
+   "number": "38",
+   "heading": "Place of trial and jurisdiction of court"
+  },
+  {
+   "number": "39",
+   "heading": "Compensation"
+  },
+  {
+   "number": "40",
+   "heading": "Delegation of powers"
+  },
+  {
+   "number": "41",
+   "heading": "Act not in derogation of any other law"
+  },
+  {
+   "number": "42",
+   "heading": "Power to make rules"
+  },
+  {
+   "number": "43",
+   "heading": "Power to make regulations"
+  },
+  {
+   "number": "44",
+   "heading": "Laying of rules and regulations"
+  },
+  {
+   "number": "45",
+   "heading": "Protection of action taken in good faith"
+  },
+  {
+   "number": "46",
+   "heading": "Removal of difficulties"
+  }
+ ],
+ "provisions": [
+  {
+   "id": "recycling-ships-2019/preamble",
+   "kind": "preamble",
+   "text": "An Act to provide for the regulation of recycling of ships by setting certain standards and laying down the statutory mechanism for enforcement of such standards and for matters connected therewith or incidental thereto. WHEREAS, the International Maritime Organisation adopted the Hong Kong International Convention for the Safe and Environmentally Sound Recycling of Ships, 2009 which ensures that ships, when being recycled after the end of their operational lives, do not pose any unnecessary risk to the environment and to human health and safety; AND WHEREAS, the said Convention was developed with inputs from International Maritime Organisation Member States, Non-Governmental Organisations and in co-operation with the International Labour Organisation and the Parties to the Basel Convention on the Control of Transboundary Movements of Hazardous Wastes and their Disposal, 1989; AND WHEREAS, the Hong Kong Convention lays down the aspects relating to design, construction, operation and preparation of ships so as to facilitate safe and environmentally sound recycling, without compromising the safety and operational efficiency of ships and the establishment of an appropriate enforcement mechanism for recycling of ships; AND WHEREAS, the said Convention contains the provisions which are not covered in the Ship-breaking Code (Revised), 2013 notified by the Government of India to regulate the recycling of ships in India; AND WHEREAS, the said Convention lays down the multilateral framework to be followed internationally by countries which become a party to it; AND WHEREAS, India, being a Member-State of the International Maritime Organisation, had participated in the said Convention and expressed views for the protection of environment and human health and safety during the process of recycling of ships; AND WHEREAS, it is considered expedient to accede to the aforesaid Convention now and to have an appropriate legislation on issues relating to the recycling of ships. BE it enacted by Parliament in the Seventieth Year of the Republic of India as follows:—",
+   "pdf_page": 5
+  },
+  {
+   "id": "recycling-ships-2019/ch1",
+   "kind": "chapter",
+   "number": "I",
+   "heading": "PRELIMINARY",
+   "pdf_page": 5,
+   "children": [
+    {
+     "id": "recycling-ships-2019/s1",
+     "kind": "section",
+     "number": "1",
+     "heading": "Short title, commencement and application",
+     "pdf_page": 5,
+     "children": [
+      {
+       "id": "recycling-ships-2019/s1/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "This Act may be called the Recycling of Ships Act, 2019.",
+       "pdf_page": 5
+      },
+      {
+       "id": "recycling-ships-2019/s1/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "It shall come into force on such date as the Central Government may, by notification in the Official Gazette, appoint and different dates may be appointed for different provisions of this Act and any reference in any such provision to the commencement of this Act shall be construed as a reference to the coming into force of that provision.",
+       "pdf_page": 5,
+       "amendment_notes": [
+        "27th October, 2020- S. 3 vide notifn. No. S.O. 3838(E), dated 27th October, 2020, see Gazette of India, Extraordinary, Part II, sec. 3 (ii). 25th February, 2021- S. 6, 30 and 42 vide notifn. No. S.O. 889 (E), dated 25th February, 2021, see Gazette of India, Extraordinary, Part II, sec. 3(ii). 10th December, 2025- S. 43 vide notifn. No. S.O. 5648(E), dated 8th December, 2025, see Gazette of India, Extraordinary, Part II, sec. 3 (ii). 24th December, 2025- Sub-section (3) of s. 1, s. 2, ss. 4 and 5, ss. 7 to 29 [both inclusive], ss. 31 to 41 [both inclusive] and ss. 44 to 46 [both inclusive], vide notifn. No. S.O. 5942(E), dated 22nd December, 2025, see Gazette of India, Extraordinary, Part II, sec. 3 (ii)."
+       ]
+      },
+      {
+       "id": "recycling-ships-2019/s1/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "Unless otherwise expressly provided, the provisions of this Act shall apply to—",
+       "pdf_page": 6,
+       "children": [
+        {
+         "id": "recycling-ships-2019/s1/3/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "any existing ship which is registered in India wherever it may be;",
+         "pdf_page": 6
+        },
+        {
+         "id": "recycling-ships-2019/s1/3/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "any new ship which is required to be registered in India, wherever it may be;",
+         "pdf_page": 6
+        },
+        {
+         "id": "recycling-ships-2019/s1/3/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "ships, other than those referred to in clauses (a) and (b), that enter a port, shipyard or off-shore terminal or a place in India or within the Exclusive Economic Zone or territorial waters of India or any marine areas adjacent thereto over which India has, or may have, exclusive jurisdiction with respect to control of pollution under the provisions of the Territorial Waters, Continental Shelf, Exclusive Economic Zone and Other Maritime Zones Act, 1976 (80 of 1976), or any other law for the time being in force;",
+         "pdf_page": 6
+        },
+        {
+         "id": "recycling-ships-2019/s1/3/d",
+         "kind": "clause",
+         "number": "d",
+         "text": "any warship, naval auxiliary or other ship owned or operated by an Administration and used on Government non-commercial service, and which is destined for recycling in a ship recycling facility operating in or within the territorial jurisdiction of India; and",
+         "pdf_page": 6
+        },
+        {
+         "id": "recycling-ships-2019/s1/3/e",
+         "kind": "clause",
+         "number": "e",
+         "text": "ship recycling facilities operating in India or within any area falling under the exclusive territorial jurisdiction of India.",
+         "pdf_page": 6
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "recycling-ships-2019/s2",
+     "kind": "section",
+     "number": "2",
+     "heading": "Definitions",
+     "pdf_page": 6,
+     "children": [
+      {
+       "id": "recycling-ships-2019/s2/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "In this Act, unless the context otherwise requires,––",
+       "pdf_page": 6,
+       "children": [
+        {
+         "id": "recycling-ships-2019/s2/1/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "“Administration” means the Government of the country whose flag the ship is entitled to fly, or under whose authority it is operating;",
+         "pdf_page": 6
+        },
+        {
+         "id": "recycling-ships-2019/s2/1/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "“certificate of authorisation of ship recycling facility” means the certificate referred to in sub-section (6) of section 12;",
+         "pdf_page": 6
+        },
+        {
+         "id": "recycling-ships-2019/s2/1/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "“certificate on inventory of hazardous materials” means the certificate referred to in section 8;",
+         "pdf_page": 6
+        },
+        {
+         "id": "recycling-ships-2019/s2/1/d",
+         "kind": "clause",
+         "number": "d",
+         "text": "“Competent Authority” means such Authority designated by the Central Government under section 4;",
+         "pdf_page": 6
+        },
+        {
+         "id": "recycling-ships-2019/s2/1/e",
+         "kind": "clause",
+         "number": "e",
+         "text": "“hazardous material” means any material or substance, which is liable to cause harm to human beings, other living creatures, plants, micro-organisms, property or the environment;",
+         "pdf_page": 6
+        },
+        {
+         "id": "recycling-ships-2019/s2/1/f",
+         "kind": "clause",
+         "number": "f",
+         "text": "“National Authority” means such Authority designated by the Central Government under section 3;",
+         "pdf_page": 6
+        },
+        {
+         "id": "recycling-ships-2019/s2/1/g",
+         "kind": "clause",
+         "number": "g",
+         "text": "“notification” means a notification published in the Official Gazette and the expressions “notify” or “notified” shall be construed accordingly;",
+         "pdf_page": 6
+        },
+        {
+         "id": "recycling-ships-2019/s2/1/h",
+         "kind": "clause",
+         "number": "h",
+         "text": "“prescribed” means prescribed by rules made under this Act;",
+         "pdf_page": 6
+        },
+        {
+         "id": "recycling-ships-2019/s2/1/i",
+         "kind": "clause",
+         "number": "i",
+         "text": "“ready for recycling certificate” means the certificate referred to in section 16;",
+         "pdf_page": 6
+        },
+        {
+         "id": "recycling-ships-2019/s2/1/j",
+         "kind": "clause",
+         "number": "j",
+         "text": "“regulations” means the regulations made by the National Authority under this Act;",
+         "pdf_page": 6
+        },
+        {
+         "id": "recycling-ships-2019/s2/1/k",
+         "kind": "clause",
+         "number": "k",
+         "text": "“ship” means a vessel and floating structure of any type whatsoever operating or having operated in the marine environment and includes submersibles, floating craft, floating platforms, self-elevating platforms, the floating storage units, and the like;",
+         "pdf_page": 6
+        },
+        {
+         "id": "recycling-ships-2019/s2/1/l",
+         "kind": "clause",
+         "number": "l",
+         "text": "“ship owner” means––",
+         "pdf_page": 6,
+         "children": [
+          {
+           "id": "recycling-ships-2019/s2/1/l/i",
+           "kind": "subclause",
+           "number": "i",
+           "text": "a person or an association of persons or body of individuals or a company registered as the owner of the ship;",
+           "pdf_page": 6
+          },
+          {
+           "id": "recycling-ships-2019/s2/1/l/ii",
+           "kind": "subclause",
+           "number": "ii",
+           "text": "any organisation or a person such as the Manager or the Bareboat Charterer, who has assumed the responsibility for operation of the ship from the owner of the ship;",
+           "pdf_page": 6
+          },
+          {
+           "id": "recycling-ships-2019/s2/1/l/iii",
+           "kind": "subclause",
+           "number": "iii",
+           "text": "a company, which is registered as operator and is operating a ship owned by the Government; or",
+           "pdf_page": 6
+          },
+          {
+           "id": "recycling-ships-2019/s2/1/l/iv",
+           "kind": "subclause",
+           "number": "iv",
+           "text": "a person or an association of persons or company owning the ship for a limited period pending its sale or handing over to a ship recycling facility;",
+           "pdf_page": 6
+          }
+         ]
+        },
+        {
+         "id": "recycling-ships-2019/s2/1/m",
+         "kind": "clause",
+         "number": "m",
+         "text": "“Ship Recycler” means the owner of the ship recycling facility or any other organisation or person who has assumed the responsibility for operation of the ship recycling facility and who has agreed to take over all duties and responsibilities imposed by or under this Act;",
+         "pdf_page": 7
+        },
+        {
+         "id": "recycling-ships-2019/s2/1/n",
+         "kind": "clause",
+         "number": "n",
+         "text": "“ship recycling” means the activity of dismantling of a ship at a ship recycling facility in order to recover components and materials for reprocessing and reuse, while taking care of hazardous and other materials and includes associated operations such as storage, treatment of components and materials on site, but not their further processing or disposal in separate facilities;",
+         "pdf_page": 7
+        },
+        {
+         "id": "recycling-ships-2019/s2/1/o",
+         "kind": "clause",
+         "number": "o",
+         "text": "“ship recycling facility” means a defined area that is a site, yard or facility used for the recycling of ships and meets such requirements as may be specified by the regulations;",
+         "pdf_page": 7
+        },
+        {
+         "id": "recycling-ships-2019/s2/1/p",
+         "kind": "clause",
+         "number": "p",
+         "text": "“ship recycling plan” means a plan specific to a ship developed by the ship recycling facility to recycle such a ship in safe and environmentally sound manner;",
+         "pdf_page": 7
+        },
+        {
+         "id": "recycling-ships-2019/s2/1/q",
+         "kind": "clause",
+         "number": "q",
+         "text": "“statement of acceptance” means a statement of acceptance referred to in sub-section (4) of section 20;",
+         "pdf_page": 7
+        },
+        {
+         "id": "recycling-ships-2019/s2/1/r",
+         "kind": "clause",
+         "number": "r",
+         "text": "“statement of completion” means a statement of completion referred to in section 23;",
+         "pdf_page": 7
+        },
+        {
+         "id": "recycling-ships-2019/s2/1/s",
+         "kind": "clause",
+         "number": "s",
+         "text": "“Surveyor” means a Surveyor as defined under clause (48) of section 3 of the Merchant Shipping Act, 1958 (44 of 1958) or any other person or body of persons as may be notified by the Central Government;",
+         "pdf_page": 7
+        },
+        {
+         "id": "recycling-ships-2019/s2/1/t",
+         "kind": "clause",
+         "number": "t",
+         "text": "“worker” means a person employed, directly or by or through any agency (including a contractor) with or without the knowledge of the principal employer, whether for remuneration or not, in any ship recycling, or in cleaning any part of the machinery or premises used for ship recycling, or in any other kind of work incidental to, or connected with, the ship recycling, or the subject of the ship recycling but does not include any member of the armed forces of the Union.",
+         "pdf_page": 7
+        }
+       ]
+      },
+      {
+       "id": "recycling-ships-2019/s2/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The words and expressions used and not defined in this Act but defined in the––",
+       "pdf_page": 7,
+       "children": [
+        {
+         "id": "recycling-ships-2019/s2/2/i",
+         "kind": "subclause",
+         "number": "i",
+         "text": "Explosives Act, 1884 (4 of 1884);",
+         "pdf_page": 7
+        },
+        {
+         "id": "recycling-ships-2019/s2/2/ii",
+         "kind": "subclause",
+         "number": "ii",
+         "text": "Inland Vessels Act, 1917 (1 of 1917);",
+         "pdf_page": 7
+        },
+        {
+         "id": "recycling-ships-2019/s2/2/iii",
+         "kind": "subclause",
+         "number": "iii",
+         "text": "Petroleum Act, 1934 (30 of 1934);",
+         "pdf_page": 7
+        },
+        {
+         "id": "recycling-ships-2019/s2/2/iv",
+         "kind": "subclause",
+         "number": "iv",
+         "text": "Factories Act, 1948 (63 of 1948);",
+         "pdf_page": 7
+        },
+        {
+         "id": "recycling-ships-2019/s2/2/v",
+         "kind": "subclause",
+         "number": "v",
+         "text": "Merchant Shipping Act, 1958 (44 of 1958);",
+         "pdf_page": 7
+        },
+        {
+         "id": "recycling-ships-2019/s2/2/vi",
+         "kind": "subclause",
+         "number": "vi",
+         "text": "Atomic Energy Act, 1962 (33 of 1962);",
+         "pdf_page": 7
+        },
+        {
+         "id": "recycling-ships-2019/s2/2/vii",
+         "kind": "subclause",
+         "number": "vii",
+         "text": "Wildlife (Protection) Act, 1972 (53 of 1972);",
+         "pdf_page": 7
+        },
+        {
+         "id": "recycling-ships-2019/s2/2/viii",
+         "kind": "subclause",
+         "number": "viii",
+         "text": "Water (Prevention and Control of Pollution) Act, 1974 (6 of 1974);",
+         "pdf_page": 7
+        },
+        {
+         "id": "recycling-ships-2019/s2/2/ix",
+         "kind": "subclause",
+         "number": "ix",
+         "text": "Territorial Waters, Continental Shelf, Exclusive Economic Zone and Other Maritime Zones Act, 1976 (80 of 1976);",
+         "pdf_page": 7
+        },
+        {
+         "id": "recycling-ships-2019/s2/2/x",
+         "kind": "subclause",
+         "number": "x",
+         "text": "Forest (Conservation) Act, 1980 (69 of 1980);",
+         "pdf_page": 7
+        },
+        {
+         "id": "recycling-ships-2019/s2/2/xi",
+         "kind": "subclause",
+         "number": "xi",
+         "text": "Air (Prevention and Control of Pollution) Act, 1981 (14 of 1981);",
+         "pdf_page": 7
+        },
+        {
+         "id": "recycling-ships-2019/s2/2/xii",
+         "kind": "subclause",
+         "number": "xii",
+         "text": "Environment (Protection) Act, 1986 (29 of 1986), shall have the same meanings respectively assigned to them in those Acts.",
+         "pdf_page": 7
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "recycling-ships-2019/ch2",
+   "kind": "chapter",
+   "number": "II",
+   "heading": "AUTHORITIES UNDER THE ACT",
+   "pdf_page": 7,
+   "children": [
+    {
+     "id": "recycling-ships-2019/s3",
+     "kind": "section",
+     "number": "3",
+     "heading": "Designation of National Authority",
+     "text": "The Central Government shall, by notification, designate an officer not below the rank of Joint Secretary to the Government of India as the National Authority, which shall administer, supervise and monitor all activities relating to ship recycling under this Act.",
+     "pdf_page": 7
+    },
+    {
+     "id": "recycling-ships-2019/s4",
+     "kind": "section",
+     "number": "4",
+     "heading": "Designation of Competent Authority",
+     "text": "The Central Government shall, by notification, designate an Authority to be called the Competent Authority, for performance of such duties within the geographical area or areas of expertise as may be prescribed.",
+     "pdf_page": 8
+    }
+   ]
+  },
+  {
+   "id": "recycling-ships-2019/ch3",
+   "kind": "chapter",
+   "number": "III",
+   "heading": "REQUIREMENTS FOR SHIPS",
+   "pdf_page": 8,
+   "children": [
+    {
+     "id": "recycling-ships-2019/s5",
+     "kind": "section",
+     "number": "5",
+     "heading": "Non-application of provisions of this Chapter",
+     "text": "Nothing contained in this Chapter shall apply to––",
+     "pdf_page": 8,
+     "children": [
+      {
+       "id": "recycling-ships-2019/s5/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "any warship, naval auxiliary, or other ships owned or operated by the Government and used for Government non-commercial purpose;",
+       "pdf_page": 8
+      },
+      {
+       "id": "recycling-ships-2019/s5/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "ships of less than five hundred gross tonnage:",
+       "pdf_page": 8
+      },
+      {
+       "id": "recycling-ships-2019/s5/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that the Central Government may notify appropriate measures, not impairing operations or operational capabilities of such ships to ensure, as far as practicable, that such ships act in a manner consistent with the provisions of this Act.",
+       "pdf_page": 8
+      }
+     ]
+    },
+    {
+     "id": "recycling-ships-2019/s6",
+     "kind": "section",
+     "number": "6",
+     "heading": "Controls on hazardous materials",
+     "pdf_page": 8,
+     "children": [
+      {
+       "id": "recycling-ships-2019/s6/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "No ship shall instal or use such prohibited hazardous materials as may be notified by the Central Government:",
+       "pdf_page": 8,
+       "children": [
+        {
+         "id": "recycling-ships-2019/s6/1/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that the Central Government may, by notification and for the reasons specified therein, exempt certain class or category of ships from the provisions of sub-section (1).",
+         "pdf_page": 8
+        }
+       ]
+      },
+      {
+       "id": "recycling-ships-2019/s6/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Every ship shall comply with such restrictions and conditions, as may be prescribed.",
+       "pdf_page": 8
+      }
+     ]
+    },
+    {
+     "id": "recycling-ships-2019/s7",
+     "kind": "section",
+     "number": "7",
+     "heading": "Surveys",
+     "pdf_page": 8,
+     "children": [
+      {
+       "id": "recycling-ships-2019/s7/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The National Authority or such person or organisation, as the Central Government may by notification authorise, shall carry out following surveys of the ships––",
+       "pdf_page": 8,
+       "children": [
+        {
+         "id": "recycling-ships-2019/s7/1/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "an initial survey before the issue of certificate on inventory of hazardous materials, so as to verify such requirements as may be prescribed;",
+         "pdf_page": 8
+        },
+        {
+         "id": "recycling-ships-2019/s7/1/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "a renewal survey at intervals not exceeding five years as may be prescribed;",
+         "pdf_page": 8
+        },
+        {
+         "id": "recycling-ships-2019/s7/1/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "an additional survey either general or partial, at the request of the ship owner after a change, replacement or significant repair of the structure, equipment, systems, fittings, arrangements or material;",
+         "pdf_page": 8
+        },
+        {
+         "id": "recycling-ships-2019/s7/1/d",
+         "kind": "clause",
+         "number": "d",
+         "text": "a final survey prior to the ship being taken out of service and before the recycling of the ship so as to verify such requirements as may be prescribed; and",
+         "pdf_page": 8
+        },
+        {
+         "id": "recycling-ships-2019/s7/1/e",
+         "kind": "clause",
+         "number": "e",
+         "text": "such other surveys as may be prescribed.",
+         "pdf_page": 8
+        }
+       ]
+      },
+      {
+       "id": "recycling-ships-2019/s7/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The survey shall be conducted and a certificate to this effect shall be issued in accordance with the provisions of this Act and the rules or regulations made thereunder.",
+       "pdf_page": 8
+      }
+     ]
+    },
+    {
+     "id": "recycling-ships-2019/s8",
+     "kind": "section",
+     "number": "8",
+     "heading": "Certificate on inventory of hazardous materials",
+     "pdf_page": 8,
+     "children": [
+      {
+       "id": "recycling-ships-2019/s8/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The owner of every new ship shall make an application to the National Authority for a certificate on inventory of hazardous materials for the purposes of this Act and such certificate shall be specific to each ship:",
+       "pdf_page": 8,
+       "children": [
+        {
+         "id": "recycling-ships-2019/s8/1/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that the existing ships on the date of commencement of this Act and for which the certificate on inventory of hazardous materials had not been issued, the owner of such ship shall make an application to the National Authority within a period of five years from the date of commencement of this Act:",
+         "pdf_page": 8
+        },
+        {
+         "id": "recycling-ships-2019/s8/1/proviso-2",
+         "kind": "proviso",
+         "text": "Provided further that a certificate on inventory of hazardous materials issued by any Administration shall be valid for the purposes of this Act.",
+         "pdf_page": 8
+        }
+       ]
+      },
+      {
+       "id": "recycling-ships-2019/s8/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The terms and conditions, the format and the manner for granting the certificate on inventory of hazardous materials shall be such as may be prescribed.",
+       "pdf_page": 8
+      },
+      {
+       "id": "recycling-ships-2019/s8/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "The certificate on inventory of hazardous materials shall be properly maintained and updated throughout the operational life of the ship, reflecting the new installations containing hazardous materials and relevant changes in the ship structure and equipment.",
+       "pdf_page": 8,
+       "children": [
+        {
+         "id": "recycling-ships-2019/s8/3/explanation-1",
+         "kind": "explanation",
+         "text": "For the purposes of this sub-section, the expression “new installation” includes systems, equipment, insulation or other material installed on a ship after the date of coming into force of this Act.",
+         "pdf_page": 9
+        }
+       ]
+      },
+      {
+       "id": "recycling-ships-2019/s8/4",
+       "kind": "subsection",
+       "number": "4",
+       "text": "The certificate on inventory of hazardous materials shall be endorsed by the National Authority after successful completion of an additional survey conducted in accordance with clause (c) of sub-section (1) of section 7.",
+       "pdf_page": 9
+      },
+      {
+       "id": "recycling-ships-2019/s8/explanation-1",
+       "kind": "explanation",
+       "text": "For the purposes of this section, the expressions–– (i) “existing ship” means a ship which is not a new ship; (ii) “new ship” means a ship,–– (a) for which the building contract is placed on or after the date of coming into force of this Act; or (b) other than the ship referred to in sub-clause (a), the keel of which is laid or which is at a similar stage of construction after six months from the date of coming into force of this Act; or (c) which is to be delivered after thirty months from the date of coming into force of this Act, and which is intended to be registered in India.",
+       "pdf_page": 9
+      }
+     ]
+    },
+    {
+     "id": "recycling-ships-2019/s9",
+     "kind": "section",
+     "number": "9",
+     "heading": "Validity of certificate",
+     "text": "The certificate referred to in sub-section (1) of section 8 shall be issued or renewed for such period, not exceeding five years, as may be prescribed:",
+     "pdf_page": 9,
+     "children": [
+      {
+       "id": "recycling-ships-2019/s9/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that where validity of certificate on inventory of hazardous material expires at a time when a ship is not in the port in which it is to be surveyed, the Administration may extend the period of validity of such certificate and this extension shall be granted only–– (a) for the purpose of allowing the ship to complete its voyage to the port in which it is to be surveyed; or (b) in cases where it appears proper and reasonable to the Administration to do so:",
+       "pdf_page": 9
+      },
+      {
+       "id": "recycling-ships-2019/s9/proviso-2",
+       "kind": "proviso",
+       "text": "Provided further that no certificate shall be extended for a period longer than three months, and a ship to which an extension is granted shall not, on its arrival on the port in which it is to be surveyed, be entitled by virtue of such extension to leave that port without having the certificate renewed.",
+       "pdf_page": 9
+      }
+     ]
+    },
+    {
+     "id": "recycling-ships-2019/s10",
+     "kind": "section",
+     "number": "10",
+     "heading": "Suspension or cancellation of certificate",
+     "text": "The certificate on inventory of hazardous materials shall be liable to be suspended or cancelled by the National Authority in any of the following cases, namely:––",
+     "pdf_page": 9,
+     "children": [
+      {
+       "id": "recycling-ships-2019/s10/i",
+       "kind": "subclause",
+       "number": "i",
+       "text": "if the ship, prima facie, does not comply with the particulars of the certificate;",
+       "pdf_page": 9
+      },
+      {
+       "id": "recycling-ships-2019/s10/ii",
+       "kind": "subclause",
+       "number": "ii",
+       "text": "where the inventory of hazardous materials is not properly maintained and updated with such changes in the ship structure and equipment as may be prescribed;",
+       "pdf_page": 9
+      },
+      {
+       "id": "recycling-ships-2019/s10/iii",
+       "kind": "subclause",
+       "number": "iii",
+       "text": "in case of transfer of the ship to the flag of another State;",
+       "pdf_page": 9
+      },
+      {
+       "id": "recycling-ships-2019/s10/iv",
+       "kind": "subclause",
+       "number": "iv",
+       "text": "if the survey specified by the Administration is not completed within the period specified in section 7; or",
+       "pdf_page": 9
+      },
+      {
+       "id": "recycling-ships-2019/s10/v",
+       "kind": "subclause",
+       "number": "v",
+       "text": "if endorsement of certificate does not disclose,––",
+       "pdf_page": 9,
+       "children": [
+        {
+         "id": "recycling-ships-2019/s10/v/a",
+         "kind": "paragraph",
+         "number": "a",
+         "text": "conduct of an additional survey as required under section 7; or",
+         "pdf_page": 9
+        },
+        {
+         "id": "recycling-ships-2019/s10/v/b",
+         "kind": "paragraph",
+         "number": "b",
+         "text": "extension of the validity of the certificate required under section 9:",
+         "pdf_page": 9
+        }
+       ]
+      },
+      {
+       "id": "recycling-ships-2019/s10/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that no certificate under this section shall be suspended or cancelled unless the owner of the ship has been given an opportunity of being heard.",
+       "pdf_page": 9
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "recycling-ships-2019/ch4",
+   "kind": "chapter",
+   "number": "IV",
+   "heading": "SHIP RECYCLING FACILITY",
+   "pdf_page": 10,
+   "children": [
+    {
+     "id": "recycling-ships-2019/s11",
+     "kind": "section",
+     "number": "11",
+     "heading": "Authorisation of ship recycling facility",
+     "text": "No Ship Recycler shall recycle a ship, unless the ship recycling facility is authorised as per the procedure laid down in section 12.",
+     "pdf_page": 10
+    },
+    {
+     "id": "recycling-ships-2019/s12",
+     "kind": "section",
+     "number": "12",
+     "heading": "Ship recycling facility management plan and procedure for authorisation of ship recycling facility",
+     "pdf_page": 10,
+     "children": [
+      {
+       "id": "recycling-ships-2019/s12/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "A Ship Recycler seeking a certificate of authorisation for ship recycling facility from the Competent Authority or an organisation recognised by it, shall prepare a ship recycling facility management plan as specified by the regulations and submit an application to the Competent Authority.",
+       "pdf_page": 10
+      },
+      {
+       "id": "recycling-ships-2019/s12/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Every application for authorisation under sub-section (1), shall be made to the Competent Authority in such form and manner and accompanied by such fee as may be prescribed.",
+       "pdf_page": 10
+      },
+      {
+       "id": "recycling-ships-2019/s12/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "Every ship recycling facility engaged in recycling of ships, immediately before the commencement of this Act, shall apply for authorisation within sixty days from the date of such commencement.",
+       "pdf_page": 10
+      },
+      {
+       "id": "recycling-ships-2019/s12/4",
+       "kind": "subsection",
+       "number": "4",
+       "text": "Subject to the provisions of sub-section (3), every ship recycling facility engaged in recycling of ships, immediately before the commencement of this Act shall cease to conduct any such recycling on the expiry of six months from the date of commencement of this Act unless such ship recycling facility has applied for authorisation and is so authorised or till such application is disposed of, whichever is earlier.",
+       "pdf_page": 10
+      },
+      {
+       "id": "recycling-ships-2019/s12/5",
+       "kind": "subsection",
+       "number": "5",
+       "text": "No ship recycling facility shall be authorised under this Act unless the Competent Authority is satisfied that such facility maintains such equipment and standards as may be specified by the regulations.",
+       "pdf_page": 10
+      },
+      {
+       "id": "recycling-ships-2019/s12/6",
+       "kind": "subsection",
+       "number": "6",
+       "text": "The Competent Authority shall, after holding an enquiry and after satisfying itself that the applicant has complied with all the requirements of this Act and the rules and the regulations made thereunder, grant a certificate of authorisation in such format as may be specified by the regulations.",
+       "pdf_page": 10
+      },
+      {
+       "id": "recycling-ships-2019/s12/7",
+       "kind": "subsection",
+       "number": "7",
+       "text": "If, after an enquiry and after giving to the applicant an opportunity of being heard, the Competent Authority is satisfied that the applicant has not complied with the requirements of this Act, or the rules or regulations made thereunder, it shall, for reasons to be recorded in writing, reject the application for authorisation.",
+       "pdf_page": 10
+      },
+      {
+       "id": "recycling-ships-2019/s12/8",
+       "kind": "subsection",
+       "number": "8",
+       "text": "Every certificate of authorisation for ship recycling facility shall be valid for such period not exceeding five years as may be specified by the regulations.",
+       "pdf_page": 10
+      },
+      {
+       "id": "recycling-ships-2019/s12/9",
+       "kind": "subsection",
+       "number": "9",
+       "text": "Every certificate of authorisation shall be renewed in such manner and after such period and on payment of such fee as may be prescribed.",
+       "pdf_page": 10
+      },
+      {
+       "id": "recycling-ships-2019/s12/10",
+       "kind": "subsection",
+       "number": "10",
+       "text": "The Competent Authority shall undertake an annual audit of every ship recycling facility to satisfy compliance with the requirements of this Act, the rules and regulations made thereunder and forward such audit report to the National Authority.",
+       "pdf_page": 10
+      }
+     ]
+    },
+    {
+     "id": "recycling-ships-2019/s13",
+     "kind": "section",
+     "number": "13",
+     "heading": "Suspension or cancellation of authorisation",
+     "pdf_page": 10,
+     "children": [
+      {
+       "id": "recycling-ships-2019/s13/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The Competent Authority may, whenever it considers necessary, for the reasons to be recorded in writing, conduct an enquiry or inspection of a ship recycling facility and issue a notice to the Ship Recycler to show cause as to why the authorisation of his ship recycling facility should not be suspended or cancelled for the reasons mentioned in the notice.",
+       "pdf_page": 10
+      },
+      {
+       "id": "recycling-ships-2019/s13/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The manner of enquiry or inspection by the Competent Authority shall be such as may be specified by the regulations.",
+       "pdf_page": 10
+      },
+      {
+       "id": "recycling-ships-2019/s13/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "If the Competent Authority is satisfied that there has been a breach of the provisions of this Act or the rules or the regulations made thereunder, it may, without prejudice to any criminal action that it may take against such Ship Recycler, suspend or cancel the authorisation of his ship recycling facility:",
+       "pdf_page": 10,
+       "children": [
+        {
+         "id": "recycling-ships-2019/s13/3/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that no such authorisation shall be suspended or cancelled without giving an opportunity of being heard in the matter to the Ship Recycler.",
+         "pdf_page": 10
+        }
+       ]
+      },
+      {
+       "id": "recycling-ships-2019/s13/4",
+       "kind": "subsection",
+       "number": "4",
+       "text": "Notwithstanding anything contained in sub-sections (1) and (2), if the Competent Authority is of the opinion that it is necessary or expedient so to do in public interest, it may, for reasons to be recorded in writing, suspend or cancel the authorisation of any ship recycling facility without issuing any notice referred to in sub-section (1).",
+       "pdf_page": 10
+      }
+     ]
+    },
+    {
+     "id": "recycling-ships-2019/s14",
+     "kind": "section",
+     "number": "14",
+     "heading": "Emergency preparedness and response",
+     "text": "Every Ship Recycler shall maintain adequate measures for emergency preparedness and response in accordance with the provisions of the Factories Act, 1948 (63 of 1948) in his ship recycling facility.",
+     "pdf_page": 11
+    },
+    {
+     "id": "recycling-ships-2019/s15",
+     "kind": "section",
+     "number": "15",
+     "heading": "Workers safety, training and insurance",
+     "pdf_page": 11,
+     "children": [
+      {
+       "id": "recycling-ships-2019/s15/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "Every Ship Recycler shall provide adequate measures for safety, health, training and welfare of workers in his ship recycling facility and for this purpose, the provisions of the Factories Act, 1948 (63 of 1948) shall apply.",
+       "pdf_page": 11
+      },
+      {
+       "id": "recycling-ships-2019/s15/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Every Ship Recycler shall provide an individual or comprehensive insurance coverage for the regular and temporary workers in such manner as may be prescribed.",
+       "pdf_page": 11
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "recycling-ships-2019/ch5",
+   "kind": "chapter",
+   "number": "V",
+   "heading": "PROCESS OF RECYCLING OF SHIPS",
+   "pdf_page": 11,
+   "children": [
+    {
+     "id": "recycling-ships-2019/s16",
+     "kind": "section",
+     "number": "16",
+     "heading": "Ready for recycling certificate",
+     "pdf_page": 11,
+     "children": [
+      {
+       "id": "recycling-ships-2019/s16/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The owner of a ship who intends to recycle his ship shall make an application to the National Authority for a ready for recycling certificate in such form, manner, and accompanied by such fee as may be specified by the regulations or the Administration concerned as per the procedure determined by such Administration.",
+       "pdf_page": 11
+      },
+      {
+       "id": "recycling-ships-2019/s16/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "A ready for recycling certificate referred to in sub-section (1) may be issued after successful completion of a survey and shall be valid for a period of three months from the date of its issue:",
+       "pdf_page": 11,
+       "children": [
+        {
+         "id": "recycling-ships-2019/s16/2/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that the period of validity may be extended by the National Authority for such reasons as may be specified by the regulations or the Administration concerned as per the reasons determined by such Administration.",
+         "pdf_page": 11
+        }
+       ]
+      },
+      {
+       "id": "recycling-ships-2019/s16/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "A ready for recycling certificate shall cease to be valid, if the condition of the ship does not correspond with the particulars of the certificate.",
+       "pdf_page": 11
+      }
+     ]
+    },
+    {
+     "id": "recycling-ships-2019/s17",
+     "kind": "section",
+     "number": "17",
+     "heading": "Ship recycling plan",
+     "pdf_page": 11,
+     "children": [
+      {
+       "id": "recycling-ships-2019/s17/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "No Ship Recycler shall recycle any ship without a ship recycling plan prepared in accordance with the guidelines issued under sub-section (2) and approved by the Competent Authority.",
+       "pdf_page": 11
+      },
+      {
+       "id": "recycling-ships-2019/s17/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The National Authority may specify the guidelines for the preparation of a ship recycling plan for different categories of ships:",
+       "pdf_page": 11,
+       "children": [
+        {
+         "id": "recycling-ships-2019/s17/2/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that the Competent Authority may, after hearing the Ship Recycler, refuse to approve the ship recycling plan if it has reasons to believe that the plan does not comply with the guidelines specified by the National Authority.",
+         "pdf_page": 11
+        }
+       ]
+      },
+      {
+       "id": "recycling-ships-2019/s17/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "Where the Competent Authority fails to convey its decision regarding approval of the ship recycling plan within fifteen days of its submission, the plan shall be deemed to have been approved.",
+       "pdf_page": 11
+      }
+     ]
+    },
+    {
+     "id": "recycling-ships-2019/s18",
+     "kind": "section",
+     "number": "18",
+     "heading": "General requirements",
+     "pdf_page": 11,
+     "children": [
+      {
+       "id": "recycling-ships-2019/s18/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "No ship shall be recycled without the written permission or, as the case may be, the deemed permission of the Competent Authority obtained in such manner as may be specified by the regulations.",
+       "pdf_page": 11
+      },
+      {
+       "id": "recycling-ships-2019/s18/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Any ship registered in India and intended to be recycled outside the territory of India shall be recycled only at a ship recycling facility duly authorised by such authority as may be specified by the regulations.",
+       "pdf_page": 11
+      }
+     ]
+    },
+    {
+     "id": "recycling-ships-2019/s19",
+     "kind": "section",
+     "number": "19",
+     "heading": "Obligations on part of ship owner",
+     "pdf_page": 11,
+     "children": [
+      {
+       "id": "recycling-ships-2019/s19/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The owner of a ship which is intended to be recycled within the territory of India shall—",
+       "pdf_page": 11,
+       "children": [
+        {
+         "id": "recycling-ships-2019/s19/1/i",
+         "kind": "subclause",
+         "number": "i",
+         "text": "give an advance intimation to the Maritime Rescue Co-ordination Centre and the Competent Authority about the date of arrival, in such manner as may be prescribed;",
+         "pdf_page": 11
+        },
+        {
+         "id": "recycling-ships-2019/s19/1/ii",
+         "kind": "subclause",
+         "number": "ii",
+         "text": "clear all port dues, if any, upon arriving at the port and submit the documents as specified in the regulations; and",
+         "pdf_page": 11
+        },
+        {
+         "id": "recycling-ships-2019/s19/1/iii",
+         "kind": "subclause",
+         "number": "iii",
+         "text": "keep the ship clear of cargo residues and shall minimise any remaining fuel oil and wastes on board.",
+         "pdf_page": 12
+        }
+       ]
+      },
+      {
+       "id": "recycling-ships-2019/s19/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The owner of a tanker which is intended to be recycled within the territory of India shall fulfil such conditions for safe-for-entry or safe-for-hotwork or both, as specified by the regulations.",
+       "pdf_page": 12
+      }
+     ]
+    },
+    {
+     "id": "recycling-ships-2019/s20",
+     "kind": "section",
+     "number": "20",
+     "heading": "Procedure for grant of permission for ship recycling",
+     "pdf_page": 12,
+     "children": [
+      {
+       "id": "recycling-ships-2019/s20/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The Competent Authority shall grant permission for recycling only after physical inspection of the ship and for this purpose it may requisition the services of representatives of such agencies as may be prescribed.",
+       "pdf_page": 12
+      },
+      {
+       "id": "recycling-ships-2019/s20/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Where the Competent Authority fails to convey its decision regarding grant of permission within fifteen days of receipt of application, the permission shall be deemed to have been granted.",
+       "pdf_page": 12
+      },
+      {
+       "id": "recycling-ships-2019/s20/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "The Competent Authority may deny permission for recycling for reasons to be recorded in writing after affording an opportunity of being heard to the ship owner.",
+       "pdf_page": 12
+      },
+      {
+       "id": "recycling-ships-2019/s20/4",
+       "kind": "subsection",
+       "number": "4",
+       "text": "The Ship Recycler, on receipt of a copy of permission to recycle the ship, shall issue a statement of acceptance to the ship owner under intimation to the Competent Authority in such form and manner as may be specified by the regulations and thereafter the ship owner may get the ship de-registered.",
+       "pdf_page": 12
+      }
+     ]
+    },
+    {
+     "id": "recycling-ships-2019/s21",
+     "kind": "section",
+     "number": "21",
+     "heading": "Safe and environmentally sound management of hazardous materials",
+     "text": "Every Ship Recycler shall,—",
+     "pdf_page": 12,
+     "children": [
+      {
+       "id": "recycling-ships-2019/s21/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "ensure safe and environmentally sound removal and management of hazardous materials from a ship; and",
+       "pdf_page": 12
+      },
+      {
+       "id": "recycling-ships-2019/s21/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "comply with such requirements related to basic infrastructure facilities including those related to environmentally safe disposal or management of wastes and hazardous materials, in such manner as may be specified by the regulations.",
+       "pdf_page": 12
+      }
+     ]
+    },
+    {
+     "id": "recycling-ships-2019/s22",
+     "kind": "section",
+     "number": "22",
+     "heading": "Obligation on Ship Recycler to take measures for protection of environment",
+     "pdf_page": 12,
+     "children": [
+      {
+       "id": "recycling-ships-2019/s22/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "Every Ship Recycler shall,—",
+       "pdf_page": 12,
+       "children": [
+        {
+         "id": "recycling-ships-2019/s22/1/i",
+         "kind": "subclause",
+         "number": "i",
+         "text": "ensure that there is no damage caused to the environment in any form due to the recycling activities at the ship recycling facility; and",
+         "pdf_page": 12
+        },
+        {
+         "id": "recycling-ships-2019/s22/1/ii",
+         "kind": "subclause",
+         "number": "ii",
+         "text": "take necessary measures for protection of the environment.",
+         "pdf_page": 12
+        }
+       ]
+      },
+      {
+       "id": "recycling-ships-2019/s22/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "In case of oil spill in the facility, the Ship Recycler shall be served a notice by the Competent Authority to take remedial action in such manner as may be specified by the regulations.",
+       "pdf_page": 12
+      },
+      {
+       "id": "recycling-ships-2019/s22/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "For contravention of the provisions of this section, the Ship Recycler shall be liable to pay such environmental damages and cleanup operation compensation in such manner as may be prescribed.",
+       "pdf_page": 12
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "recycling-ships-2019/ch6",
+   "kind": "chapter",
+   "number": "VI",
+   "heading": "REPORTING REQUIREMENTS",
+   "pdf_page": 12,
+   "children": [
+    {
+     "id": "recycling-ships-2019/s23",
+     "kind": "section",
+     "number": "23",
+     "heading": "Statement of completion",
+     "text": "When a ship is recycled in accordance with the provisions of this Act, a statement of completion containing such particulars as may be specified by the regulations shall be submitted by the Ship Recycler to the Competent Authority.",
+     "pdf_page": 12
+    },
+    {
+     "id": "recycling-ships-2019/s24",
+     "kind": "section",
+     "number": "24",
+     "heading": "Report to National Authority",
+     "text": "The Competent Authority shall give report to the National Authority, from time to time, which shall include information comprising the list of approved facilities, list of ships which have not complied with the provisions of this Act and action taken on such ships and list of ships recycled, as may be required by the National Authority.",
+     "pdf_page": 12
+    }
+   ]
+  },
+  {
+   "id": "recycling-ships-2019/ch7",
+   "kind": "chapter",
+   "number": "VII",
+   "heading": "APPEALS",
+   "pdf_page": 12,
+   "children": [
+    {
+     "id": "recycling-ships-2019/s25",
+     "kind": "section",
+     "number": "25",
+     "heading": "Appeal against decision of Competent Authority",
+     "pdf_page": 12,
+     "children": [
+      {
+       "id": "recycling-ships-2019/s25/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "Any person who is aggrieved by any decision made by the Competent Authority or the authorised surveyor or any authorised organisation or authorised person may file an appeal to the National Authority within a period of thirty days from the date of receipt of such decision in such manner as may be prescribed:",
+       "pdf_page": 12,
+       "children": [
+        {
+         "id": "recycling-ships-2019/s25/1/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that in respect of matters under any other law for the time being in force for which an appellate provision exists, in such law, then the appellant shall file the appeal to the authority specified in such law.",
+         "pdf_page": 13
+        }
+       ]
+      },
+      {
+       "id": "recycling-ships-2019/s25/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The appeal filed under sub-section (1) shall be disposed of in such manner as may be prescribed.",
+       "pdf_page": 13
+      }
+     ]
+    },
+    {
+     "id": "recycling-ships-2019/s26",
+     "kind": "section",
+     "number": "26",
+     "heading": "Appeal against decision of National Authority",
+     "pdf_page": 13,
+     "children": [
+      {
+       "id": "recycling-ships-2019/s26/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "Any person who is aggrieved by any decision made by the National Authority may file an appeal to the Central Government within a period of thirty days from the date of receipt of such decision in such manner as may be prescribed.",
+       "pdf_page": 13
+      },
+      {
+       "id": "recycling-ships-2019/s26/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The appeal filed under sub-section (1) shall be disposed of in such manner as may be prescribed.",
+       "pdf_page": 13
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "recycling-ships-2019/ch8",
+   "kind": "chapter",
+   "number": "VIII",
+   "heading": "POWERS AND FUNCTIONS OF NATIONAL AUTHORITY, COMPETENT AUTHORITY AND CENTRAL GOVERNMENT",
+   "pdf_page": 13,
+   "children": [
+    {
+     "id": "recycling-ships-2019/s27",
+     "kind": "section",
+     "number": "27",
+     "heading": "Power to search and seize records, etc",
+     "pdf_page": 13,
+     "children": [
+      {
+       "id": "recycling-ships-2019/s27/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "If the National Authority or the Competent Authority has reason to believe that an offence under this Act has been or is being committed at any ship recycling facility, such Authority or any officer authorised therefor in this behalf may, subject to the rules and regulations made under this Act, enter and search at all reasonable times with such assistance, if any, as such Authority or officer considers necessary, such ship recycling facility and examine any record, register, document, equipment or any other material object found therein and seize the same if such Authority or officer has reason to believe that it may furnish evidence of the commission of an offence punishable under this Act.",
+       "pdf_page": 13
+      },
+      {
+       "id": "recycling-ships-2019/s27/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The provisions of the Code of Criminal Procedure, 1973 (2 of 1974) relating to searches and seizures shall, so far as may be, apply to every search or seizure made under this Act.",
+       "pdf_page": 13
+      }
+     ]
+    },
+    {
+     "id": "recycling-ships-2019/s28",
+     "kind": "section",
+     "number": "28",
+     "heading": "Power to inspect, dismiss, exclude or detain a ship",
+     "pdf_page": 13,
+     "children": [
+      {
+       "id": "recycling-ships-2019/s28/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The National Authority or Administration or any Surveyor authorised by it, may inspect any ship, at a reasonable time, while at any port or within Indian waters:",
+       "pdf_page": 13,
+       "children": [
+        {
+         "id": "recycling-ships-2019/s28/1/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that any such inspection shall be only for the purpose of verifying that there is on board either a certificate on inventory of hazardous materials or a ready for recycling certificate.",
+         "pdf_page": 13
+        }
+       ]
+      },
+      {
+       "id": "recycling-ships-2019/s28/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The National Authority may dismiss, exclude or detain the ship from its ports or within Indian waters in case of,—",
+       "pdf_page": 13,
+       "children": [
+        {
+         "id": "recycling-ships-2019/s28/2/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "failure to carry a valid certificate on inventory of hazardous materials or a valid ready for recycling certificate or both, as applicable; or",
+         "pdf_page": 13
+        },
+        {
+         "id": "recycling-ships-2019/s28/2/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "non-compliance with the control measures for hazardous materials notified by the Central Government.",
+         "pdf_page": 13
+        }
+       ]
+      },
+      {
+       "id": "recycling-ships-2019/s28/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "A ship detained under sub-section (2) shall remain under detention till such time until the non-compliance is rectified or till such time until permission is granted by the National Authority for such detained ship to proceed to an appropriate repair yard or port, without danger to the ship, environment or persons on board.",
+       "pdf_page": 13
+      },
+      {
+       "id": "recycling-ships-2019/s28/4",
+       "kind": "subsection",
+       "number": "4",
+       "text": "Any Commissioned Officer of the Indian Navy or Indian Coast Guard or any Port Officer, Pilot, Harbour Master, Conservator of Port or Customs Collector may detain the ship, the detention of which is authorised or ordered to be detained under this Act.",
+       "pdf_page": 13
+      }
+     ]
+    },
+    {
+     "id": "recycling-ships-2019/s29",
+     "kind": "section",
+     "number": "29",
+     "heading": "Power to exempt",
+     "pdf_page": 13,
+     "children": [
+      {
+       "id": "recycling-ships-2019/s29/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "Notwithstanding anything contained in this Act, the Central Government may, by order in writing and upon such conditions, if any, as it may think fit to impose, exempt any vessel or any class thereof, ship recycling facility or Ship Recycler from any specified requirement contained in or prescribed in pursuance of this Act or dispense with the observance of any such requirement, if it is satisfied that the requirement has been substantially complied with or that compliance with the requirement is or ought to be dispensed within the circumstances of the case.",
+       "pdf_page": 13
+      },
+      {
+       "id": "recycling-ships-2019/s29/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Where an exemption granted under sub-section (1) is subject to any conditions, a breach of any of those conditions shall, without prejudice to any other remedy, be deemed to be an offence under this Act.",
+       "pdf_page": 13
+      }
+     ]
+    },
+    {
+     "id": "recycling-ships-2019/s30",
+     "kind": "section",
+     "number": "30",
+     "heading": "Act not to apply to certain ships",
+     "text": "The provisions of this Act shall not apply to such category of Indian ships, as the Central Government may, from time to time, by notification specify:",
+     "pdf_page": 14,
+     "children": [
+      {
+       "id": "recycling-ships-2019/s30/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that such ships shall be required to act in such manner as may be prescribed.",
+       "pdf_page": 14
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "recycling-ships-2019/ch9",
+   "kind": "chapter",
+   "number": "IX",
+   "heading": "OFFENCES, PENALTIES AND COMPENSATION",
+   "pdf_page": 14,
+   "children": [
+    {
+     "id": "recycling-ships-2019/s31",
+     "kind": "section",
+     "number": "31",
+     "heading": "Punishment] for contravention of provisions of Act or rules or regulations",
+     "pdf_page": 14,
+     "amendment_notes": [
+      "Subs. by Act 8 of 2026, s. 2 and Sch., for “Penalty” (w.e.f. 01.07.2026)."
+     ],
+     "children": [
+      {
+       "id": "recycling-ships-2019/s31/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "Whoever installs or uses any prohibited hazardous material in a ship in contravention of the provisions of this Act or rules or regulations made thereunder shall be punishable with imprisonment for a term which may extend to three months or with fine which may extend to five lakh rupees or with both.",
+       "pdf_page": 14,
+       "amendment_notes": [
+        "Subs. by s. 2 and Sch., ibid., for “instals” (w.e.f. 01.07.2026).",
+        "Sub-section (2) omitted by s.2 and Sch., ibid. (w.e.f. 01.07.2026)."
+       ]
+      },
+      {
+       "id": "recycling-ships-2019/s31/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "Whoever contravenes the provisions of sub-section (1) of section 17 shall be punishable with imprisonment for a term which may extend to one year or with fine which may extend to ten lakh rupees or with both.",
+       "pdf_page": 14
+      },
+      {
+       "id": "recycling-ships-2019/s31/4",
+       "kind": "subsection",
+       "number": "4",
+       "text": "Whoever contravenes the provisions of sub-section (1) of section 18, shall be punishable with imprisonment for a term which may extend to one year or with fine which may extend to ten lakh rupees or with both.",
+       "pdf_page": 14
+      },
+      {
+       "id": "recycling-ships-2019/s31/5",
+       "kind": "subsection",
+       "number": "5",
+       "text": "Whoever fails to ensure safe and environmentally sound removal and management of any hazardous material from a ship in accordance with the regulations shall be punishable with an imprisonment for a term which may extend to six months or with fine which may extend to five lakh rupees or with both.",
+       "pdf_page": 14
+      },
+      {
+       "id": "recycling-ships-2019/s31/6",
+       "kind": "subsection",
+       "number": "6",
+       "text": "Whoever fails to respond within twenty-four hours of issuance of third notice for taking remedial action for oil spill under sub-section (2) of section 22, shall be punishable with imprisonment which may extend to three months or with fine which may extend to ten lakh rupees or with both.",
+       "pdf_page": 14,
+       "amendment_notes": [
+        "Subs. by s. 2 and Sch., ibid., for sub-section (6) (w.e.f. 01.07.2026)."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "recycling-ships-2019/s32",
+     "kind": "section",
+     "number": "32",
+     "heading": "Penalty for contravention of provisions of this Act or rules or regulations",
+     "pdf_page": 14,
+     "amendment_notes": [
+      "Subs. by s. 2 and Sch., ibid., for s.32 (w.e.f. 01.07.2026)."
+     ],
+     "children": [
+      {
+       "id": "recycling-ships-2019/s32/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "Whoever contravenes the provisions of section 12 shall be liable to penalty which may extend to ten lakh rupees.",
+       "pdf_page": 14
+      },
+      {
+       "id": "recycling-ships-2019/s32/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Whoever fails to respond to the notice issued for taking remedial action for oil spill under sub-section (2) of section 22 shall be liable to a penalty, which may extend to––",
+       "pdf_page": 14,
+       "children": [
+        {
+         "id": "recycling-ships-2019/s32/2/i",
+         "kind": "subclause",
+         "number": "i",
+         "text": "five lakh rupees, in case of no response within twelve hours of issuance of first notice; and",
+         "pdf_page": 14
+        },
+        {
+         "id": "recycling-ships-2019/s32/2/ii",
+         "kind": "subclause",
+         "number": "ii",
+         "text": "ten lakh rupees, in case of no response within twenty-four hours of issuance of second notice.",
+         "pdf_page": 14
+        }
+       ]
+      },
+      {
+       "id": "recycling-ships-2019/s32/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "Whoever contravenes any of the provisions of this Act or any rules or regulations made thereunder, for which no specific punishment or penalty has been provided in this Act, shall be liable to penalty which may extend to two lakh rupees.",
+       "pdf_page": 14
+      }
+     ]
+    },
+    {
+     "id": "recycling-ships-2019/s32a",
+     "kind": "section",
+     "number": "32A",
+     "heading": "Adjudication of penalties",
+     "pdf_page": 14,
+     "children": [
+      {
+       "id": "recycling-ships-2019/s32a/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "For the purpose of adjudicating penalties under section 32, the Central Government shall appoint an officer not below the rank of Deputy Secretary to the Government of India as an adjudicating officer for holding an inquiry and imposing penalties in such manner as may be prescribed:",
+       "pdf_page": 14,
+       "children": [
+        {
+         "id": "recycling-ships-2019/s32a/1/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that the Central Government may appoint as many adjudicating officers as may be required:",
+         "pdf_page": 14
+        },
+        {
+         "id": "recycling-ships-2019/s32a/1/proviso-2",
+         "kind": "proviso",
+         "text": "Provided further that no such penalty shall be imposed without giving the person concerned a reasonable opportunity of being heard.",
+         "pdf_page": 14
+        }
+       ]
+      },
+      {
+       "id": "recycling-ships-2019/s32a/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Whoever is aggrieved by the order of the adjudicating officer under sub-section (1), may within thirty days from the date of receipt of such order, prefer an appeal to an officer at least one rank higher than the adjudicating officer who shall be appointed by the Central Government as an appellate authority, in such form and manner as may be prescribed.",
+       "pdf_page": 15
+      },
+      {
+       "id": "recycling-ships-2019/s32a/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "The appellate authority may admit an appeal after the expiry of the said period of thirty days, if the appellant satisfies the appellate authority that he had sufficient cause for not preferring the appeal within that period.",
+       "pdf_page": 15
+      },
+      {
+       "id": "recycling-ships-2019/s32a/4",
+       "kind": "subsection",
+       "number": "4",
+       "text": "The appellate authority may, after giving the parties to the appeal an opportunity of being heard, pass such an order as he may deem fit.",
+       "pdf_page": 15
+      },
+      {
+       "id": "recycling-ships-2019/s32a/5",
+       "kind": "subsection",
+       "number": "5",
+       "text": "An appeal under sub-section (2) shall be disposed of within sixty days from the date of filing.",
+       "pdf_page": 15
+      },
+      {
+       "id": "recycling-ships-2019/s32a/6",
+       "kind": "subsection",
+       "number": "6",
+       "text": "If penalty imposed by the adjudicating officer under sub-section (1) or by an order of the appellate authority under sub-section (4), as the case may be, is not deposited, the amount shall be recovered as an arrear of land revenue.",
+       "pdf_page": 15
+      }
+     ]
+    },
+    {
+     "id": "recycling-ships-2019/s33",
+     "kind": "section",
+     "number": "33",
+     "heading": "Punishment for other offences",
+     "pdf_page": 15,
+     "children": [
+      {
+       "id": "recycling-ships-2019/s33/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "If any ship, after detention or after service of any notice or order for such detention, proceeds to sea before it is released by the National Authority, the owner or master of the ship shall be guilty of an offence under this Act.",
+       "pdf_page": 15
+      },
+      {
+       "id": "recycling-ships-2019/s33/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Whoever restrains or detains or forcibly takes to sea, any person authorised under this Act to detain or survey the ship, on the execution of his duty, the owner, master or agent of such ship shall each be liable to pay all expenses of, and incidental to, such person being so taken to sea and shall also be guilty of an offence under this Act.",
+       "pdf_page": 15
+      }
+     ]
+    },
+    {
+     "id": "recycling-ships-2019/s34",
+     "kind": "section",
+     "number": "34",
+     "heading": "Offences by companies",
+     "pdf_page": 15,
+     "children": [
+      {
+       "id": "recycling-ships-2019/s34/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "Where an offence under this Act has been committed by a company, every person who, at the time the offence was committed was in charge of, and was responsible to the company for the conduct of the business of the company, as well as the company, shall be deemed to be guilty of the offence and shall be liable to be proceeded against and punished accordingly:",
+       "pdf_page": 15,
+       "children": [
+        {
+         "id": "recycling-ships-2019/s34/1/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that nothing contained in this sub-section shall render any such person liable to any punishment, provided in this Act, if he proves that the offence was committed without his knowledge or that he had exercised all due diligence to prevent the commission of such offence.",
+         "pdf_page": 15
+        }
+       ]
+      },
+      {
+       "id": "recycling-ships-2019/s34/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Notwithstanding anything contained in sub-section (1), where an offence under this Act has been committed by a company and it is proved that the offence has been committed with the consent or connivance of, or is attributable to any neglect on the part of any director, manager, secretary or other officer of the company, such director, manager, secretary or other officer shall also be deemed to be guilty of that offence and shall be liable to be proceeded against and punished accordingly.",
+       "pdf_page": 15
+      },
+      {
+       "id": "recycling-ships-2019/s34/explanation-1",
+       "kind": "explanation",
+       "text": "For the purposes of this section,— (a) “company” means anybody corporate and includes a co-operative society, firm or other association of individuals; and (b) “director” means a whole time director in the company and in relation to a firm means a partner in the firm.",
+       "pdf_page": 15
+      }
+     ]
+    },
+    {
+     "id": "recycling-ships-2019/s35",
+     "kind": "section",
+     "number": "35",
+     "heading": "Offences to be non-cognizable, bailable and compoundable",
+     "pdf_page": 15,
+     "amendment_notes": [
+      "Subs. by Act 8 of 2026, s. 2 and Sch., for s. 35 (w.e.f. 01.07.2026)."
+     ],
+     "children": [
+      {
+       "id": "recycling-ships-2019/s35/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "Notwithstanding anything contained in the Bharatiya Nagarik Suraksha Sanhita, 2023 (46 of 2023), every offence under this Act shall be non-cognizable, bailable, and compoundable.",
+       "pdf_page": 15
+      },
+      {
+       "id": "recycling-ships-2019/s35/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Any offence punishable under sub-sections (1), (3), (4) and (5) of section 31, may, before or after the institution of prosecution, be compounded by an officer designated by the Central Government by notification in this behalf, on payment for credit to the Central Government of such sum and in such manner as may be prescribed:",
+       "pdf_page": 15,
+       "children": [
+        {
+         "id": "recycling-ships-2019/s35/2/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that such sum shall not, in any case, exceed the maximum amount of the fine which may be imposed under this Act for the offences so compounded:",
+         "pdf_page": 15
+        },
+        {
+         "id": "recycling-ships-2019/s35/2/proviso-2",
+         "kind": "proviso",
+         "text": "Provided further that in case of subsequent offence, the same shall not be compounded under sub-section (2).",
+         "pdf_page": 16
+        }
+       ]
+      },
+      {
+       "id": "recycling-ships-2019/s35/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "The officer referred to in sub-section (2) shall exercise the powers to compound an offence, subject to the direction, control and supervision of the Central Government.",
+       "pdf_page": 16
+      },
+      {
+       "id": "recycling-ships-2019/s35/4",
+       "kind": "subsection",
+       "number": "4",
+       "text": "Every application for the compounding of an offence shall be made in such form and manner as may be prescribed.",
+       "pdf_page": 16
+      },
+      {
+       "id": "recycling-ships-2019/s35/5",
+       "kind": "subsection",
+       "number": "5",
+       "text": "Where any offence is compounded before the institution of any prosecution, no prosecution shall be instituted against the offender in relation to whom the offence is so compounded.",
+       "pdf_page": 16
+      },
+      {
+       "id": "recycling-ships-2019/s35/6",
+       "kind": "subsection",
+       "number": "6",
+       "text": "Where the compounding of any offence is made after the institution of any prosecution, such composition shall be brought by the officer referred to in sub-section (2), in writing, to the notice of the court in which the prosecution is pending and on such notice for compounding the offence being given, the person against whom the offence is so compounded shall be discharged.",
+       "pdf_page": 16
+      },
+      {
+       "id": "recycling-ships-2019/s35/7",
+       "kind": "subsection",
+       "number": "7",
+       "text": "Any person who fails to comply with the order of compounding made by the officer referred to in sub-section (2), shall be liable to pay a sum equivalent to twenty per cent. of the maximum fine provided for the offence, in addition to the fine provided for the said offence.",
+       "pdf_page": 16
+      },
+      {
+       "id": "recycling-ships-2019/s35/8",
+       "kind": "subsection",
+       "number": "8",
+       "text": "No offence punishable under this Act shall be compounded except in accordance with the provisions of this section.",
+       "pdf_page": 16
+      }
+     ]
+    },
+    {
+     "id": "recycling-ships-2019/s36",
+     "kind": "section",
+     "number": "36",
+     "heading": "Cognizance of offences",
+     "text": "No court shall take cognizance of an offence under this Act except on a complaint made by—",
+     "pdf_page": 16,
+     "children": [
+      {
+       "id": "recycling-ships-2019/s36/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "the Central Government;",
+       "pdf_page": 16
+      },
+      {
+       "id": "recycling-ships-2019/s36/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "the National Authority or an officer authorised in this behalf; or",
+       "pdf_page": 16
+      },
+      {
+       "id": "recycling-ships-2019/s36/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "the Competent Authority or an officer authorised in this behalf.",
+       "pdf_page": 16
+      }
+     ]
+    },
+    {
+     "id": "recycling-ships-2019/s37",
+     "kind": "section",
+     "number": "37",
+     "heading": "Amount payable by owner, master or agent",
+     "text": "When any owner or master or agent is convicted of an offence under sub-section (2) of section 33, the amount payable on account of expenses by such owner or master or agent shall be determined and recovered in such manner as may be prescribed.",
+     "pdf_page": 16
+    },
+    {
+     "id": "recycling-ships-2019/s38",
+     "kind": "section",
+     "number": "38",
+     "heading": "Place of trial and jurisdiction of court",
+     "text": "Any person committing any offence under this Act or any rules made thereunder, may be tried for such offence in any place in which he may be found, or in any Court which the Central Government may, by notification, direct in this behalf, or in any Court in which he might be tried under any other law for the time being in force.",
+     "pdf_page": 16
+    },
+    {
+     "id": "recycling-ships-2019/s39",
+     "kind": "section",
+     "number": "39",
+     "heading": "Compensation",
+     "pdf_page": 16,
+     "children": [
+      {
+       "id": "recycling-ships-2019/s39/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "Where a ship is unduly detained or delayed as a result of an inspection or investigation without any reasonable cause, then, such ship shall be entitled to compensation for any loss or damage suffered thereby.",
+       "pdf_page": 16
+      },
+      {
+       "id": "recycling-ships-2019/s39/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The rate of compensation referred to in sub-section (1), the method of calculation and the manner of payment of such compensation shall be such as may be prescribed.",
+       "pdf_page": 16
+      },
+      {
+       "id": "recycling-ships-2019/s39/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "For the purpose of adjudging compensation under this section, the Central Government may, by notification, nominate an officer of the Central Government, not below the rank of Joint Secretary to the Government of India, to be an adjudicating officer for holding an inquiry in the prescribed manner, after giving any person concerned an opportunity of being heard.",
+       "pdf_page": 16
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "recycling-ships-2019/ch10",
+   "kind": "chapter",
+   "number": "X",
+   "heading": "MISCELLANEOUS",
+   "pdf_page": 16,
+   "children": [
+    {
+     "id": "recycling-ships-2019/s40",
+     "kind": "section",
+     "number": "40",
+     "heading": "Delegation of powers",
+     "pdf_page": 16,
+     "children": [
+      {
+       "id": "recycling-ships-2019/s40/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The Central Government may, by general or special order, subject to such conditions and restrictions as may be provided in such order, direct that any power, authority or jurisdiction exercisable by it under or in relation to a provision of this Act (except the power to make rules), be exercisable also by the National Authority or Competent Authority or such other officer not below the rank of Joint Secretary to the Government of India.",
+       "pdf_page": 16
+      },
+      {
+       "id": "recycling-ships-2019/s40/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The National Authority or the Competent Authority may, with the previous approval of the Central Government, by general or special order, subject to such conditions and restrictions as may be provided in such order, direct that any power, authority or jurisdiction exercisable by it under or in relation to a provision of this Act (except the power to make regulations), be exercisable also by such officer or other authority as may be specified in such order.",
+       "pdf_page": 17
+      }
+     ]
+    },
+    {
+     "id": "recycling-ships-2019/s41",
+     "kind": "section",
+     "number": "41",
+     "heading": "Act not in derogation of any other law",
+     "text": "The provisions of this Act shall be in addition to and not in derogation of any other law for the time being in force.",
+     "pdf_page": 17
+    },
+    {
+     "id": "recycling-ships-2019/s42",
+     "kind": "section",
+     "number": "42",
+     "heading": "Power to make rules",
+     "pdf_page": 17,
+     "children": [
+      {
+       "id": "recycling-ships-2019/s42/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The Central Government may, by notification, make rules to carry out the provisions of this Act.",
+       "pdf_page": 17
+      },
+      {
+       "id": "recycling-ships-2019/s42/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "In particular and without prejudice to the generality of the foregoing power, such rules may provide for all or any of the following matters, namely:—",
+       "pdf_page": 17,
+       "children": [
+        {
+         "id": "recycling-ships-2019/s42/2/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "the duties of Competent Authority within the geographical area or areas of expertise under section 4;",
+         "pdf_page": 17
+        },
+        {
+         "id": "recycling-ships-2019/s42/2/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "the restrictions and conditions imposed on installation or use of any hazardous material, to be complied by every ship under sub-section (2) of section 6;",
+         "pdf_page": 17
+        },
+        {
+         "id": "recycling-ships-2019/s42/2/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "the requirements to be verified for the survey of ships under clauses (a), (b) and (d) of sub-section (1) of section 7;",
+         "pdf_page": 17
+        },
+        {
+         "id": "recycling-ships-2019/s42/2/d",
+         "kind": "clause",
+         "number": "d",
+         "text": "the other conditions to be required for the survey of ships under clause (e) of sub-section (1) of section 7;",
+         "pdf_page": 17
+        },
+        {
+         "id": "recycling-ships-2019/s42/2/e",
+         "kind": "clause",
+         "number": "e",
+         "text": "the terms and conditions, validity, the format and manner for granting the certificate on inventory of hazardous materials under sub-section (2) of section 8 and section 9;",
+         "pdf_page": 17
+        },
+        {
+         "id": "recycling-ships-2019/s42/2/f",
+         "kind": "clause",
+         "number": "f",
+         "text": "the changes in ship structures and equipment under clause (ii) of section 10;",
+         "pdf_page": 17
+        },
+        {
+         "id": "recycling-ships-2019/s42/2/g",
+         "kind": "clause",
+         "number": "g",
+         "text": "the form, fees and the manner of making the application for authorisation of ship recycling facility under sub-section (2) of section 12;",
+         "pdf_page": 17
+        },
+        {
+         "id": "recycling-ships-2019/s42/2/h",
+         "kind": "clause",
+         "number": "h",
+         "text": "the manner, period and fees for renewal of certificate of authorisation under sub-section (9) of section 12;",
+         "pdf_page": 17
+        },
+        {
+         "id": "recycling-ships-2019/s42/2/i",
+         "kind": "clause",
+         "number": "i",
+         "text": "the manner of providing individual or comprehensive insurance coverage for the regular and temporary workers under sub-section (2) of section 15;",
+         "pdf_page": 17
+        },
+        {
+         "id": "recycling-ships-2019/s42/2/j",
+         "kind": "clause",
+         "number": "j",
+         "text": "the manner of advance intimation about the arrival of ship under sub-section (1) of section 19;",
+         "pdf_page": 17
+        },
+        {
+         "id": "recycling-ships-2019/s42/2/k",
+         "kind": "clause",
+         "number": "k",
+         "text": "the requisition of the services of representatives of agencies for grant of permission under sub-section (1) of section 20;",
+         "pdf_page": 17
+        },
+        {
+         "id": "recycling-ships-2019/s42/2/l",
+         "kind": "clause",
+         "number": "l",
+         "text": "the liability of the Ship Recycler for environmental damages under sub-section (3) of section 22;",
+         "pdf_page": 17
+        },
+        {
+         "id": "recycling-ships-2019/s42/2/m",
+         "kind": "clause",
+         "number": "m",
+         "text": "the manner of filing an appeal against the orders of the Competent Authority and the manner of disposal of such appeal under section 25;",
+         "pdf_page": 17
+        },
+        {
+         "id": "recycling-ships-2019/s42/2/n",
+         "kind": "clause",
+         "number": "n",
+         "text": "the manner of filing an appeal against the orders of National Authority and the manner of disposal of such appeal under section 26;",
+         "pdf_page": 17
+        },
+        {
+         "id": "recycling-ships-2019/s42/2/o",
+         "kind": "clause",
+         "number": "o",
+         "text": "the manner in which the ships are required to act for non-application of the provisions of the Act under the proviso to section 30; oa) the manner of holding an inquiry and imposing penalties under sub-section (1) of section 32A;",
+         "pdf_page": 17,
+         "amendment_notes": [
+          "Ins. by Act 8 of 2026, s. 2 and Sch. (w.e.f. 01.07.2026)."
+         ]
+        },
+        {
+         "id": "recycling-ships-2019/s42/2/ob",
+         "kind": "clause",
+         "number": "ob",
+         "text": "the form and manner of preferring an appeal to the appellate authority against the order of adjudicating officer under sub-section (2) of section 32A;",
+         "pdf_page": 17
+        },
+        {
+         "id": "recycling-ships-2019/s42/2/oc",
+         "kind": "clause",
+         "number": "oc",
+         "text": "the sum and manner of compounding under sub-section (2) of section 35;",
+         "pdf_page": 18
+        },
+        {
+         "id": "recycling-ships-2019/s42/2/od",
+         "kind": "clause",
+         "number": "od",
+         "text": "the form and manner of making an application for compounding of an offence under sub-section (4) of section 35;",
+         "pdf_page": 18
+        },
+        {
+         "id": "recycling-ships-2019/s42/2/p",
+         "kind": "clause",
+         "number": "p",
+         "text": "the manner of determination and recovery of amount payable under section 37;",
+         "pdf_page": 18
+        },
+        {
+         "id": "recycling-ships-2019/s42/2/q",
+         "kind": "clause",
+         "number": "q",
+         "text": "the rate of compensation, method of calculation and the manner of compensation entitled by a ship under sub-section (2) of section 39;",
+         "pdf_page": 18
+        },
+        {
+         "id": "recycling-ships-2019/s42/2/r",
+         "kind": "clause",
+         "number": "r",
+         "text": "the manner of holding an inquiry for the purpose of payment of compensation under sub-section (3) of section 39; and",
+         "pdf_page": 18
+        },
+        {
+         "id": "recycling-ships-2019/s42/2/s",
+         "kind": "clause",
+         "number": "s",
+         "text": "any other matter which is to be, or may be, prescribed or in respect of which provision is to be made by rules.",
+         "pdf_page": 18
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "recycling-ships-2019/s43",
+     "kind": "section",
+     "number": "43",
+     "heading": "Power to make regulations",
+     "pdf_page": 18,
+     "children": [
+      {
+       "id": "recycling-ships-2019/s43/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The National Authority with the previous approval of the Central Government, by notification in the Official Gazette, may make regulations not inconsistent with the provisions of this Act and the rules made thereunder.",
+       "pdf_page": 18
+      },
+      {
+       "id": "recycling-ships-2019/s43/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "In particular and without prejudice to the generality of the foregoing power, such regulations may provide for all or any of the following matters, namely:—",
+       "pdf_page": 18,
+       "children": [
+        {
+         "id": "recycling-ships-2019/s43/2/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "the requirements relating to ship recycling facility under clause (o) of sub-section (1) of section 2;",
+         "pdf_page": 18
+        },
+        {
+         "id": "recycling-ships-2019/s43/2/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "the manner of preparation of a ship recycling facility management plan under sub-section (1) of section 12;",
+         "pdf_page": 18
+        },
+        {
+         "id": "recycling-ships-2019/s43/2/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "the equipment and other standards to be maintained by the Ship Recycler under sub-section (5) of section 12;",
+         "pdf_page": 18
+        },
+        {
+         "id": "recycling-ships-2019/s43/2/d",
+         "kind": "clause",
+         "number": "d",
+         "text": "the form in which a certificate of authorisation shall be issued under sub-section (6) of section 12;",
+         "pdf_page": 18
+        },
+        {
+         "id": "recycling-ships-2019/s43/2/e",
+         "kind": "clause",
+         "number": "e",
+         "text": "the period of validity of certificate of authorisation for ship recycling facility under sub-section (8) of section 12;",
+         "pdf_page": 18
+        },
+        {
+         "id": "recycling-ships-2019/s43/2/f",
+         "kind": "clause",
+         "number": "f",
+         "text": "the manner of enquiry or inspection by the Competent Authority under sub-section (2) of section 13;",
+         "pdf_page": 18
+        },
+        {
+         "id": "recycling-ships-2019/s43/2/g",
+         "kind": "clause",
+         "number": "g",
+         "text": "the manner of making an application to the National Authority for a ready for recycling certificate under sub-section (1) of section 16;",
+         "pdf_page": 18
+        },
+        {
+         "id": "recycling-ships-2019/s43/2/h",
+         "kind": "clause",
+         "number": "h",
+         "text": "the manner and format for issuing of the ready for recycling certificate under sub-section (2) of section 16;",
+         "pdf_page": 18
+        },
+        {
+         "id": "recycling-ships-2019/s43/2/i",
+         "kind": "clause",
+         "number": "i",
+         "text": "the manner of obtaining the written permission of the Competent Authority under sub-section (1) of section 18;",
+         "pdf_page": 18
+        },
+        {
+         "id": "recycling-ships-2019/s43/2/j",
+         "kind": "clause",
+         "number": "j",
+         "text": "the authority to authorise the ship recycling facility under sub-section (2) of section 18;",
+         "pdf_page": 18
+        },
+        {
+         "id": "recycling-ships-2019/s43/2/k",
+         "kind": "clause",
+         "number": "k",
+         "text": "submission of documents by ship owner under clause (ii) of sub-section (1) of section 19;",
+         "pdf_page": 18
+        },
+        {
+         "id": "recycling-ships-2019/s43/2/l",
+         "kind": "clause",
+         "number": "l",
+         "text": "the conditions for safe-for-entry or safe-for-hot work or both under sub-section (2) of section 19;",
+         "pdf_page": 18
+        },
+        {
+         "id": "recycling-ships-2019/s43/2/m",
+         "kind": "clause",
+         "number": "m",
+         "text": "the form and manner of issue of statement of acceptance by the Ship Recycler under sub-section (4) of section 20;",
+         "pdf_page": 18
+        },
+        {
+         "id": "recycling-ships-2019/s43/2/n",
+         "kind": "clause",
+         "number": "n",
+         "text": "the requirements relating to removal and management of hazardous materials and basic infrastructure to be complied with by the Ship Recycler under clause (b) of section 21;",
+         "pdf_page": 18
+        },
+        {
+         "id": "recycling-ships-2019/s43/2/o",
+         "kind": "clause",
+         "number": "o",
+         "text": "the manner of serving of notice by the Competent Authority to a Ship Recycler in case of oil spill under sub-section (2) of section 22;",
+         "pdf_page": 18
+        },
+        {
+         "id": "recycling-ships-2019/s43/2/p",
+         "kind": "clause",
+         "number": "p",
+         "text": "the manner of submission of statement of completion by the Ship Recycler under section 23; and",
+         "pdf_page": 19
+        },
+        {
+         "id": "recycling-ships-2019/s43/2/q",
+         "kind": "clause",
+         "number": "q",
+         "text": "any other matter which is required to be, or may be, specified by regulations.",
+         "pdf_page": 19
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "recycling-ships-2019/s44",
+     "kind": "section",
+     "number": "44",
+     "heading": "Laying of rules and regulations",
+     "text": "Every rule made by the Central Government and every regulation made by the National Authority under this Act shall be laid, as soon as may be after it is made, before each House of Parliament while it is in session for a total period of thirty days which may be comprised in one session or in two or more successive sessions, and if, before the expiry of the session immediately following the session or the successive sessions aforesaid, both Houses agree in making any modification in the rule or regulation or both Houses agree that the rule or regulation should not be made, the rule or regulation shall thereafter have effect only in such modified form or be of no effect, as the case may be; so, however, any such modification or annulment shall be without prejudice to the validity of anything previously done under that rule or regulation.",
+     "pdf_page": 19
+    },
+    {
+     "id": "recycling-ships-2019/s45",
+     "kind": "section",
+     "number": "45",
+     "heading": "Protection of action taken in good faith",
+     "text": "No suit, prosecution or other legal proceeding shall lie against the Central Government or the State Government or the National Authority or the Competent Authority or any officer authorised by the Central Government or the State Government or the National Authority or the Competent Authority for anything done in good faith or intended to be done in pursuance of the provisions of this Act.",
+     "pdf_page": 19
+    },
+    {
+     "id": "recycling-ships-2019/s46",
+     "kind": "section",
+     "number": "46",
+     "heading": "Removal of difficulties",
+     "pdf_page": 19,
+     "children": [
+      {
+       "id": "recycling-ships-2019/s46/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "If any difficulty arises in giving effect to the provisions of this Act, the Central Government may, by order published in the Official Gazette, make such provisions, not inconsistent with the provisions of this Act, as may appear to it to be necessary for removing the difficulty:",
+       "pdf_page": 19,
+       "children": [
+        {
+         "id": "recycling-ships-2019/s46/1/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that no such order shall be made under this section after the expiry of a period of three years from the date of commencement of this Act.",
+         "pdf_page": 19
+        }
+       ]
+      },
+      {
+       "id": "recycling-ships-2019/s46/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Every order made under this section shall be laid, as soon as may be after it is made, before each House of Parliament.",
+       "pdf_page": 19
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1306 @@
+{
+ "id": "seeds-1966",
+ "title": "The Seeds Act, 1966",
+ "cite_as": "Seeds Act, 1966",
+ "aliases": [
+  "Seeds Act"
+ ],
+ "act_number": "54 of 1966",
+ "year": 1966,
+ "status": "in_force",
+ "in_force_from": "1968-09-02",
+ "source": {
+  "url": "https://indiacode.gov.in/server/api/core/bitstreams/9fe991ee-1bcc-4dc4-b85f-5bce3a15bb95/content",
+  "publisher": "India Code, Legislative Department, Government of India",
+  "sha256": "4acad20ba7f67eac2774b2f9f3af977c95d0a57fcc2abe03e68118d7de611a4b",
+  "retrieved_on": "2026-12-24"
+ },
+ "printed_contents": [
+  {
+   "number": "1",
+   "heading": "Short title, extent and commencement"
+  },
+  {
+   "number": "2",
+   "heading": "Definitions"
+  },
+  {
+   "number": "3",
+   "heading": "Central Seed Committee"
+  },
+  {
+   "number": "4",
+   "heading": "Central Seed Laboratory and State Seed Laboratory"
+  },
+  {
+   "number": "5",
+   "heading": "Power to notify kinds or varieties of seeds"
+  },
+  {
+   "number": "6",
+   "heading": "Power to specify minimum limits of germination and purity, etc"
+  },
+  {
+   "number": "7",
+   "heading": "Regulation or sale of seeds of notified kinds or varieties"
+  },
+  {
+   "number": "8",
+   "heading": "Certification agency"
+  },
+  {
+   "number": "8A",
+   "heading": "The Central Seed Certification Board"
+  },
+  {
+   "number": "8B",
+   "heading": "Other Committees"
+  },
+  {
+   "number": "8C",
+   "heading": "Proceedings of Board or Committee not to be invalid by reason of any vacancy therein"
+  },
+  {
+   "number": "8D",
+   "heading": "Procedure for Board"
+  },
+  {
+   "number": "8E",
+   "heading": "Secretary and other officers"
+  },
+  {
+   "number": "9",
+   "heading": "Grant of certificate by certification agency"
+  },
+  {
+   "number": "10",
+   "heading": "Revocation of certificate"
+  },
+  {
+   "number": "11",
+   "heading": "Appeal"
+  },
+  {
+   "number": "12",
+   "heading": "Seed Analysts"
+  },
+  {
+   "number": "13",
+   "heading": "Seed Inspectors"
+  },
+  {
+   "number": "14",
+   "heading": "Powers of Seed Inspector"
+  },
+  {
+   "number": "15",
+   "heading": "Procedure to be followed by Seed Inspectors"
+  },
+  {
+   "number": "16",
+   "heading": "Report of Seed Analyst"
+  },
+  {
+   "number": "17",
+   "heading": "Restriction on export and import of seeds of notified kinds or varieties"
+  },
+  {
+   "number": "18",
+   "heading": "Recognition of seed certification agencies of foreign countries"
+  },
+  {
+   "number": "19",
+   "heading": "Penalty"
+  },
+  {
+   "number": "20",
+   "heading": "Forfeiture of property"
+  },
+  {
+   "number": "21",
+   "heading": "Offences by companies"
+  },
+  {
+   "number": "22",
+   "heading": "Protection of action taken in good faith"
+  },
+  {
+   "number": "23",
+   "heading": "Power to give directions"
+  },
+  {
+   "number": "24",
+   "heading": "Exemption"
+  },
+  {
+   "number": "25",
+   "heading": "Power to make rules"
+  }
+ ],
+ "provisions": [
+  {
+   "id": "seeds-1966/preamble",
+   "kind": "preamble",
+   "text": "An Act to provide for regulating the quality of certain seeds for sale, and for matters connected therewith. BE it enacted by Parliament in the Seventeenth Year of the Republic of India as follows:—",
+   "pdf_page": 4
+  },
+  {
+   "id": "seeds-1966/s1",
+   "kind": "section",
+   "number": "1",
+   "heading": "Short title, extent and commencement",
+   "pdf_page": 4,
+   "children": [
+    {
+     "id": "seeds-1966/s1/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "This Act may be called the Seeds Act, 1966.",
+     "pdf_page": 4
+    },
+    {
+     "id": "seeds-1966/s1/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "It extends to the whole of India.",
+     "pdf_page": 4
+    },
+    {
+     "id": "seeds-1966/s1/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "It shall came into force on such date as the Central Government may, by notification in the Official Gazette, appoint, and different dates may be appointed for different provisions of this Act, and for different States or for different areas thereof.",
+     "pdf_page": 4,
+     "amendment_notes": [
+      "2nd September, 1968, vide notifn. No. S.O. 3122, dated 29th August, 1968, in respect of ss. 1 to 6, ss. 8 to 11, s. 18, ss. 22 to"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "seeds-1966/s2",
+   "kind": "section",
+   "number": "2",
+   "heading": "Definitions",
+   "text": "In this Act, unless the context otherwise requires,—",
+   "pdf_page": 4,
+   "children": [
+    {
+     "id": "seeds-1966/s2/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "“agriculture” includes horticulture;",
+     "pdf_page": 4
+    },
+    {
+     "id": "seeds-1966/s2/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "“Central Seed Laboratory” means the Central Seed Laboratory established or declared as such under sub-section (1) of section 4;",
+     "pdf_page": 4
+    },
+    {
+     "id": "seeds-1966/s2/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "“certification agency” means the certification agency established under section 8 or recognised under section 18;",
+     "pdf_page": 4
+    },
+    {
+     "id": "seeds-1966/s2/4",
+     "kind": "subsection",
+     "number": "4",
+     "text": "“Committee” means the Central Seed Committee constituted under sub-section (1) of section 3;",
+     "pdf_page": 4
+    },
+    {
+     "id": "seeds-1966/s2/5",
+     "kind": "subsection",
+     "number": "5",
+     "text": "“container” means a box, bottle, gasket, tin, barrel, case, receptacle, sack, bag, wrapper or other thing in which any article or thing is placed or packed;",
+     "pdf_page": 4
+    },
+    {
+     "id": "seeds-1966/s2/6",
+     "kind": "subsection",
+     "number": "6",
+     "text": "“export” means taking out of India to a place outside India;",
+     "pdf_page": 4
+    },
+    {
+     "id": "seeds-1966/s2/7",
+     "kind": "subsection",
+     "number": "7",
+     "text": "“import” means bringing into India from a place outside India;",
+     "pdf_page": 4
+    },
+    {
+     "id": "seeds-1966/s2/8",
+     "kind": "subsection",
+     "number": "8",
+     "text": "“kind” means one or more related species or sub-species of crop plants each individually or collectively known by one common name such as cabbage, maize, paddy and wheat;",
+     "pdf_page": 4
+    },
+    {
+     "id": "seeds-1966/s2/9",
+     "kind": "subsection",
+     "number": "9",
+     "text": "“notified kind or variety”, in relation to any seed, means any kind or variety thereof notified under section 5;",
+     "pdf_page": 4
+    },
+    {
+     "id": "seeds-1966/s2/10",
+     "kind": "subsection",
+     "number": "10",
+     "text": "“prescribed” means prescribed by rules made under this Act;",
+     "pdf_page": 4
+    },
+    {
+     "id": "seeds-1966/s2/11",
+     "kind": "subsection",
+     "number": "11",
+     "text": "“seed” means any of the following classes of seeds used for sowing or planting—",
+     "pdf_page": 4,
+     "children": [
+      {
+       "id": "seeds-1966/s2/11/i",
+       "kind": "subclause",
+       "number": "i",
+       "text": "seed of food crops including edible oil seeds and seeds of fruits and vegetables;",
+       "pdf_page": 4
+      },
+      {
+       "id": "seeds-1966/s2/11/ii",
+       "kind": "subclause",
+       "number": "ii",
+       "text": "cotton seeds;",
+       "pdf_page": 4
+      },
+      {
+       "id": "seeds-1966/s2/11/iii",
+       "kind": "subclause",
+       "number": "iii",
+       "text": "seeds of cattle fodder;",
+       "pdf_page": 4
+      },
+      {
+       "id": "seeds-1966/s2/11/iv",
+       "kind": "subclause",
+       "number": "iv",
+       "text": "jute seeds, and includes seedlings, and tubers, bulbs, rhizomes, roots, cuttings, all types of grafts and other vegetatively propagated material, of food crops or cattle fodder;",
+       "pdf_page": 4,
+       "amendment_notes": [
+        "Ins. by Act 55 of 1972, s. 2 (w.e.f. 16-1-1973)."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "seeds-1966/s2/12",
+     "kind": "subsection",
+     "number": "12",
+     "text": "“Seed Analyst” means a Seed Analyst appointed under section 12;",
+     "pdf_page": 4
+    },
+    {
+     "id": "seeds-1966/s2/13",
+     "kind": "subsection",
+     "number": "13",
+     "text": "“Seed Inspector” means a Seed Inspector appointed under section 13;",
+     "pdf_page": 5
+    },
+    {
+     "id": "seeds-1966/s2/14",
+     "kind": "subsection",
+     "number": "14",
+     "text": "“State Government” in relation to a Union Territory, means the administrator thereof;",
+     "pdf_page": 5
+    },
+    {
+     "id": "seeds-1966/s2/15",
+     "kind": "subsection",
+     "number": "15",
+     "text": "“State Seed Laboratory”, in relation to any State, means the State Seed Laboratory established or declared as such under sub-section (2) of section 4 for that State; and",
+     "pdf_page": 5
+    },
+    {
+     "id": "seeds-1966/s2/16",
+     "kind": "subsection",
+     "number": "16",
+     "text": "“variety” means a sub-division of a kind identifiable by growth, yield, plant, fruit, seed, or other characteristic.",
+     "pdf_page": 5
+    }
+   ]
+  },
+  {
+   "id": "seeds-1966/s3",
+   "kind": "section",
+   "number": "3",
+   "heading": "Central Seed Committee",
+   "pdf_page": 5,
+   "children": [
+    {
+     "id": "seeds-1966/s3/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "The Central Government shall, as soon as may be after the commencement of this Act, constitute a Committee called the Central Seed Committee to advice the Central Government and the State Governments on matters arising out of the administration of this Act and to carry out the other functions assigned to it by or under this Act.",
+     "pdf_page": 5
+    },
+    {
+     "id": "seeds-1966/s3/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "The Committee shall consist of the following members, namely:—",
+     "pdf_page": 5,
+     "children": [
+      {
+       "id": "seeds-1966/s3/2/i",
+       "kind": "subclause",
+       "number": "i",
+       "text": "a Chairman to be nominated by the Central Government;",
+       "pdf_page": 5
+      },
+      {
+       "id": "seeds-1966/s3/2/ii",
+       "kind": "subclause",
+       "number": "ii",
+       "text": "eight persons to be nominated by the Central Government to represent such interests as that Government thinks fit, of whom not less than two persons shall be representatives of growers of seed;",
+       "pdf_page": 5
+      },
+      {
+       "id": "seeds-1966/s3/2/iii",
+       "kind": "subclause",
+       "number": "iii",
+       "text": "one person to be nominated by the Government of each of the States.",
+       "pdf_page": 5
+      }
+     ]
+    },
+    {
+     "id": "seeds-1966/s3/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "The members of the Committee shall, unless their seals become vacant earlier by resignation, death or otherwise, be entitled to hold office for two years and shall be eligible for re-nomination.",
+     "pdf_page": 5
+    },
+    {
+     "id": "seeds-1966/s3/4",
+     "kind": "subsection",
+     "number": "4",
+     "text": "The Committee may, subject to the previous approval of the Central Government, make bye-laws fixing the quorum and regulating its own procedure and the conduct of all business to be transacted by it.",
+     "pdf_page": 5
+    },
+    {
+     "id": "seeds-1966/s3/5",
+     "kind": "subsection",
+     "number": "5",
+     "text": "The Committee may appoint one or more sub-committees, consisting wholly of members of the Committee or wholly of other persons or partly of members of the Committee and partly of other persons, as it thinks fit, for the purpose of discharging such of its functions as may be delegated to such sub-committee or sub-committees by the Committee.",
+     "pdf_page": 5
+    },
+    {
+     "id": "seeds-1966/s3/6",
+     "kind": "subsection",
+     "number": "6",
+     "text": "The functions of the Committee or any sub-committee thereof may be exercised notwithstanding any vacancy therein.",
+     "pdf_page": 5
+    },
+    {
+     "id": "seeds-1966/s3/7",
+     "kind": "subsection",
+     "number": "7",
+     "text": "The Central Government shall appoint a person to be the secretary of the Committee and shall provide the Committee with such clerical and other staff as the Central Government considers necessary.",
+     "pdf_page": 5
+    }
+   ]
+  },
+  {
+   "id": "seeds-1966/s4",
+   "kind": "section",
+   "number": "4",
+   "heading": "Central Seed Laboratory and State Seed Laboratory",
+   "pdf_page": 5,
+   "children": [
+    {
+     "id": "seeds-1966/s4/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "The Central Government may, by notification in the Official Gazette, establish a Central Seed Laboratory or declare any seed laboratory as the Central Seed Laboratory to carry out the functions entrusted to the Central Seed Laboratory by or under this Act.",
+     "pdf_page": 5
+    },
+    {
+     "id": "seeds-1966/s4/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "The State Government may, by notification in the Official Gazette, establish one or more State Seed Laboratories or declare any seed laboratory as the State Seed Laboratory where analysis of seeds of any notified kind or variety shall be carried out by Seed Analysts under this Act in the prescribed manner.",
+     "pdf_page": 5
+    }
+   ]
+  },
+  {
+   "id": "seeds-1966/s5",
+   "kind": "section",
+   "number": "5",
+   "heading": "Power to notify kinds or varieties of seeds",
+   "text": "If the Central Government, after consultation with the Committee, is of opinion that it is necessary or expedient to regulate the quality of seed of any kind or variety to be sold for purposes of agriculture, it may, by notification in the Official Gazette, declare such kind or variety to be a notified kind or variety for the purposes of this Act and different kinds or varieties may be notified for different States or for different areas thereof.",
+   "pdf_page": 5
+  },
+  {
+   "id": "seeds-1966/s6",
+   "kind": "section",
+   "number": "6",
+   "heading": "Power to specify minimum limits of germination and purity, etc",
+   "text": "The Central Government may, after consultation with the Committee and by notification in the Official Gazette, specify—",
+   "pdf_page": 5,
+   "children": [
+    {
+     "id": "seeds-1966/s6/a",
+     "kind": "clause",
+     "number": "a",
+     "text": "the minimum limits of germination and purity with respect to any seed of any notified kind or variety;",
+     "pdf_page": 5
+    },
+    {
+     "id": "seeds-1966/s6/b",
+     "kind": "clause",
+     "number": "b",
+     "text": "the mark or label to indicate that such seed conforms to the minimum limits of germination and purity specified under clause (a) and the particulars which such mark or label may contain.",
+     "pdf_page": 5
+    }
+   ]
+  },
+  {
+   "id": "seeds-1966/s7",
+   "kind": "section",
+   "number": "7",
+   "heading": "Regulation or sale of seeds of notified kinds or varieties",
+   "text": "No person shall, himself or by any other person on his behalf, carry on the business of selling, keeping for sale, offering to sell, bartering or otherwise supplying any seed of any notified kind or variety, unless—",
+   "pdf_page": 6,
+   "children": [
+    {
+     "id": "seeds-1966/s7/a",
+     "kind": "clause",
+     "number": "a",
+     "text": "such seed is identifiable as to its kind or variety;",
+     "pdf_page": 6
+    },
+    {
+     "id": "seeds-1966/s7/b",
+     "kind": "clause",
+     "number": "b",
+     "text": "such seed conforms to the minimum limits of germination and purity specified under clause (a) of section 6;",
+     "pdf_page": 6
+    },
+    {
+     "id": "seeds-1966/s7/c",
+     "kind": "clause",
+     "number": "c",
+     "text": "the container of such seed bears in the prescribed manner, the mark or label containing the correct particulars thereof, specified under clause (b) of section 6; and",
+     "pdf_page": 6
+    },
+    {
+     "id": "seeds-1966/s7/d",
+     "kind": "clause",
+     "number": "d",
+     "text": "he complies with such other requirements as may be prescribed.",
+     "pdf_page": 6
+    }
+   ]
+  },
+  {
+   "id": "seeds-1966/s8",
+   "kind": "section",
+   "number": "8",
+   "heading": "Certification agency",
+   "text": "The State Government or the Central Government in consultation with the State Government may, by notification in the Official Gazette, establish a certificate agency for the State to carry out the functions entrusted to the certification agency by or under this Act.",
+   "pdf_page": 6
+  },
+  {
+   "id": "seeds-1966/s8a",
+   "kind": "section",
+   "number": "8A",
+   "heading": "The Central Seed Certification Board",
+   "pdf_page": 6,
+   "amendment_notes": [
+    "Ins. by Act 55 of 1972, s. 3 (w.e.f. 16-1-1973)."
+   ],
+   "children": [
+    {
+     "id": "seeds-1966/s8a/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "The Central Government shall, by notification in the Official Gazette, establish a Central Seed Certification Board (hereinafter referred to as the Board) to advise the Central Government and the State Governments on all matters relating to certification, and to co-ordinate the functioning of the agencies established under section 8.",
+     "pdf_page": 6
+    },
+    {
+     "id": "seeds-1966/s8a/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "The Board shall consist of the following members, namely:—",
+     "pdf_page": 6,
+     "children": [
+      {
+       "id": "seeds-1966/s8a/2/i",
+       "kind": "subclause",
+       "number": "i",
+       "text": "a Chairman, to be nominated by the Central Government;",
+       "pdf_page": 6
+      },
+      {
+       "id": "seeds-1966/s8a/2/ii",
+       "kind": "subclause",
+       "number": "ii",
+       "text": "four members, to be nominated by the Central Government from out of the persons employed by the State Governments as Directors of Agriculture;",
+       "pdf_page": 6
+      },
+      {
+       "id": "seeds-1966/s8a/2/iii",
+       "kind": "subclause",
+       "number": "iii",
+       "text": "three members, to be nominated by the Central Government from out of the persons employed by the Agricultural Universities as Directors of Research;",
+       "pdf_page": 6
+      },
+      {
+       "id": "seeds-1966/s8a/2/iv",
+       "kind": "subclause",
+       "number": "iv",
+       "text": "thirteen persons, to be nominated by the Central Government to represent such interests as that Government thinks fit, of whom not less than four persons shall be representatives of seed producers or tradesmen.",
+       "pdf_page": 6
+      }
+     ]
+    },
+    {
+     "id": "seeds-1966/s8a/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "A member of the Board shall, unless his seat becomes vacant earlier by resignation or otherwise, be entitled to hold office for two years from the date of his nomination:",
+     "pdf_page": 6,
+     "children": [
+      {
+       "id": "seeds-1966/s8a/3/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that a person nominated under clause (ii) or clause (iii) of sub-section (2) shall hold office only for so long as he holds the appointment by virtue of which his nomination was made.",
+       "pdf_page": 6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "seeds-1966/s8b",
+   "kind": "section",
+   "number": "8B",
+   "heading": "Other Committees",
+   "text": "The Board may appoint as many Committees as it deems fit consisting wholly of the members of the Board or wholly of other persons or partly of members of the Board and partly of other persons as it thinks fit to exercise such powers and perform such duties as may be delegated to them, subject to such conditions as it may think fit, by the Board.",
+   "pdf_page": 6
+  },
+  {
+   "id": "seeds-1966/s8c",
+   "kind": "section",
+   "number": "8C",
+   "heading": "Proceedings of Board or Committee not to be invalid by reason of any vacancy therein",
+   "text": "No proceeding of the Board or any Committee thereof shall become invalid merely by reason of the existence of any vacancy therein or any defect in the constitution thereof.",
+   "pdf_page": 6
+  },
+  {
+   "id": "seeds-1966/s8d",
+   "kind": "section",
+   "number": "8D",
+   "heading": "Procedure for Board",
+   "text": "The Board may, subject to the previous approval of the Central Government, make bye-laws for the purpose of regulating its own procedure and the procedure of any Committee thereof and the conduct of all business to be transacted by it or such Committee.",
+   "pdf_page": 6
+  },
+  {
+   "id": "seeds-1966/s8e",
+   "kind": "section",
+   "number": "8E",
+   "heading": "Secretary and other officers",
+   "text": "The Central Government shall—",
+   "pdf_page": 6,
+   "children": [
+    {
+     "id": "seeds-1966/s8e/i",
+     "kind": "subclause",
+     "number": "i",
+     "text": "appoint a person to be the Secretary of the Board, and",
+     "pdf_page": 6
+    },
+    {
+     "id": "seeds-1966/s8e/ii",
+     "kind": "subclause",
+     "number": "ii",
+     "text": "provide the Board with such technical and other staff as the Central Government considers necessary.",
+     "pdf_page": 6
+    }
+   ]
+  },
+  {
+   "id": "seeds-1966/s9",
+   "kind": "section",
+   "number": "9",
+   "heading": "Grant of certificate by certification agency",
+   "pdf_page": 7,
+   "children": [
+    {
+     "id": "seeds-1966/s9/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "Any person selling, keeping for sale, offering to sell, bartering or otherwise supplying any seed of any notified kind or variety may, if he desires to have such seed certified by the certification agency, apply to the certification agency for the grant of a certificate for the purpose.",
+     "pdf_page": 7
+    },
+    {
+     "id": "seeds-1966/s9/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "Every application under sub-section (1) shall be made in such form, shall contain such particulars and shall be accompanied by such fees as may be prescribed.",
+     "pdf_page": 7
+    },
+    {
+     "id": "seeds-1966/s9/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "On receipt of any such application for the grant of a certificate, the certification agency may, after such enquiry as it thinks fit and after satisfying itself that the seed to which the application relates conforms to the prescribed standards, grant a certificate in such form and on such conditions as may be prescribed:",
+     "pdf_page": 7,
+     "amendment_notes": [
+      "Subs. by Act 55 of 1972, s. 4, for certain words (w.e.f. 16-1-1973)."
+     ],
+     "children": [
+      {
+       "id": "seeds-1966/s9/3/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that such standards shall not be lower than the minimum limits of germination and purity specified for that seed under clause (a) of section 6.",
+       "pdf_page": 7,
+       "amendment_notes": [
+        "The proviso added by s. 4, ibid. (w.e.f. 16-1-1973)."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "seeds-1966/s10",
+   "kind": "section",
+   "number": "10",
+   "heading": "Revocation of certificate",
+   "text": "If the certification agency is satisfied, either on a reference made to it in this behalf or otherwise, that—",
+   "pdf_page": 7,
+   "children": [
+    {
+     "id": "seeds-1966/s10/a",
+     "kind": "clause",
+     "number": "a",
+     "text": "the certificate granted by it under section 9 has been obtained by misrepresentation as to an essential fact; or",
+     "pdf_page": 7
+    },
+    {
+     "id": "seeds-1966/s10/b",
+     "kind": "clause",
+     "number": "b",
+     "text": "the holder of the certificate has, without reasonable cause, failed to comply with the conditions subject to which the certificate has been granted or has contravened any of the provisions of this Act or the rules made thereunder, then, without prejudice to any other penalty to which the holder of the certificate may be liable under this Act, the certification agency may, after giving the holder of the certificate an opportunity of showing cause, revoke the certificate.",
+     "pdf_page": 7
+    }
+   ]
+  },
+  {
+   "id": "seeds-1966/s11",
+   "kind": "section",
+   "number": "11",
+   "heading": "Appeal",
+   "pdf_page": 7,
+   "children": [
+    {
+     "id": "seeds-1966/s11/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "Any person aggrieved by a decision of a certification agency under section 9 or section 10, may within thirty days from the date on which the decision is communicated to him and on payment of such fees as may be prescribed, prefer an appeal to such authority as may be specified by the State Government in this behalf:",
+     "pdf_page": 7,
+     "children": [
+      {
+       "id": "seeds-1966/s11/1/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that the appellate authority may entertain an appeal after the expiry of the said period of thirty days if it is satisfied that the appellant was prevented by sufficient cause from filing the appeal in time.",
+       "pdf_page": 7
+      }
+     ]
+    },
+    {
+     "id": "seeds-1966/s11/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "On receipt of an appeal under sub-section (1), the appellate authority shall, after giving the appellate an opportunity of being heard, dispose of the appeal as expeditiously as possible.",
+     "pdf_page": 7
+    },
+    {
+     "id": "seeds-1966/s11/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "Every order of the appellate authority under this section shall be final.",
+     "pdf_page": 7
+    }
+   ]
+  },
+  {
+   "id": "seeds-1966/s12",
+   "kind": "section",
+   "number": "12",
+   "heading": "Seed Analysts",
+   "text": "The State Government may, by notification in the Official Gazette, appoint such persons as it thinks fit, having the prescribed qualifications, to be Seed Analysts and define the areas within which they shall exercise jurisdiction.",
+   "pdf_page": 7
+  },
+  {
+   "id": "seeds-1966/s13",
+   "kind": "section",
+   "number": "13",
+   "heading": "Seed Inspectors",
+   "pdf_page": 7,
+   "children": [
+    {
+     "id": "seeds-1966/s13/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "The State Government may, by notification in the Official Gazette, appoint such persons as it thinks fit, having the prescribed qualifications, to be Seed Inspectors and define the areas within which they shall exercise jurisdiction.",
+     "pdf_page": 7
+    },
+    {
+     "id": "seeds-1966/s13/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "Every Seed Inspector shall be deemed to be a public servant within the meaning of section 21 of the Indian Penal Code (45 of 1860) and shall be officially subordinate to such authority as the State Government may specify in this behalf.",
+     "pdf_page": 7
+    }
+   ]
+  },
+  {
+   "id": "seeds-1966/s14",
+   "kind": "section",
+   "number": "14",
+   "heading": "Powers of Seed Inspector",
+   "pdf_page": 7,
+   "children": [
+    {
+     "id": "seeds-1966/s14/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "The Seed Inspector may—",
+     "pdf_page": 7,
+     "children": [
+      {
+       "id": "seeds-1966/s14/1/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "take samples of any seed in any notified kind or variety from—",
+       "pdf_page": 7,
+       "children": [
+        {
+         "id": "seeds-1966/s14/1/a/i",
+         "kind": "subclause",
+         "number": "i",
+         "text": "any person selling such seed; or",
+         "pdf_page": 7
+        },
+        {
+         "id": "seeds-1966/s14/1/a/ii",
+         "kind": "subclause",
+         "number": "ii",
+         "text": "any person who is in the course of conveying, delivering or preparing to deliver such seed to a purchaser or a consignee; or",
+         "pdf_page": 8
+        },
+        {
+         "id": "seeds-1966/s14/1/a/iii",
+         "kind": "subclause",
+         "number": "iii",
+         "text": "a purchaser or a consignee after delivery of such seed to him;",
+         "pdf_page": 8
+        }
+       ]
+      },
+      {
+       "id": "seeds-1966/s14/1/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "send such sample for analysis to the Seed Analyst for the area within which such sample has been taken;",
+       "pdf_page": 8
+      },
+      {
+       "id": "seeds-1966/s14/1/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "enter and search at all reasonable times, with such assistance, if any, as he considers necessary, any place in which he has reason to believe that an offence under this Act has been or is being committed and order in writing the person in possession of any seed in respect of which the offence has been or is being committed, not to dispose of any stock of such seed for a specific period not exceeding thirty days or, unless the alleged offence is such that the defect may be removed by the possessor of the seed, seize the stock of such seed;",
+       "pdf_page": 8
+      },
+      {
+       "id": "seeds-1966/s14/1/d",
+       "kind": "clause",
+       "number": "d",
+       "text": "examine any record, register, document or any other material object found in any place mentioned in clause (c) and seize the same if he has reason to believe that if may furnish evidence of the commission of an offence punishable under this Act; and",
+       "pdf_page": 8
+      },
+      {
+       "id": "seeds-1966/s14/1/e",
+       "kind": "clause",
+       "number": "e",
+       "text": "exercise such other powers as may be necessary for carrying out the purposes of this Act or any rule made thereunder.",
+       "pdf_page": 8
+      }
+     ]
+    },
+    {
+     "id": "seeds-1966/s14/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "Where any sample of any seed of any notified kind or variety is taken under clause (a) of sub-section (1), its cost, calculated at the rate at which such seed is usually sold to the public, shall be paid on demand to the person from whom it is taken.",
+     "pdf_page": 8
+    },
+    {
+     "id": "seeds-1966/s14/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "The power conferred by this section includes power to break-open any container in which any seed of any notified kind or variety may be contained or to break-open the door of any premises where any such seed may be kept for sale:",
+     "pdf_page": 8,
+     "children": [
+      {
+       "id": "seeds-1966/s14/3/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that the power to break-open the door shall be exercised only after the owner or any other person in occupation of the premises, if he is present therein, refuses to open the door on being called upon to do so.",
+       "pdf_page": 8
+      }
+     ]
+    },
+    {
+     "id": "seeds-1966/s14/4",
+     "kind": "subsection",
+     "number": "4",
+     "text": "Where the Seed Inspector takes any action under clause (a) of sub-section (1), he shall, as far as possible, call not less than two persons to be present at the time when such action is taken and take their signatures on a memorandum to be prepared in the prescribed form and manner.",
+     "pdf_page": 8
+    },
+    {
+     "id": "seeds-1966/s14/5",
+     "kind": "subsection",
+     "number": "5",
+     "text": "The provisions of the Code of Criminal Procedure, 1898 (5 of 1898), shall, so far as may be, apply to any search or seizure under this section as they apply to any search or seizure made under the authority of a warrant issued under section 98 of the said Code.",
+     "pdf_page": 8
+    }
+   ]
+  },
+  {
+   "id": "seeds-1966/s15",
+   "kind": "section",
+   "number": "15",
+   "heading": "Procedure to be followed by Seed Inspectors",
+   "pdf_page": 8,
+   "children": [
+    {
+     "id": "seeds-1966/s15/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "Whenever a Seed Inspector intends to take sample of any seed of any notified kind or variety or analysis, he shall—",
+     "pdf_page": 8,
+     "children": [
+      {
+       "id": "seeds-1966/s15/1/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "give notice in writing, then and there, of such intention to the person from whom he intends to take sample;",
+       "pdf_page": 8
+      },
+      {
+       "id": "seeds-1966/s15/1/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "except in special cases provided by rules made under this Act, take three representative samples in the prescribed manner and mark and seal or fasten up each sample in such manner as its nature permits.",
+       "pdf_page": 8
+      }
+     ]
+    },
+    {
+     "id": "seeds-1966/s15/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "When samples of any seed of any notified kind or variety are taken under sub-section (1), the Seed Inspector shall—",
+     "pdf_page": 8,
+     "children": [
+      {
+       "id": "seeds-1966/s15/2/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "deliver one sample to the person from whom it has been taken;",
+       "pdf_page": 8
+      },
+      {
+       "id": "seeds-1966/s15/2/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "send in the prescribed manner another sample for analysis to the Seed Analyst for the area within which such sample has been taken; and",
+       "pdf_page": 8
+      },
+      {
+       "id": "seeds-1966/s15/2/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "retain the remaining sample in the prescribed manner for production in case any legal proceedings are taken or for analysis by the Central Seed Laboratory under sub-section (2) of section 16, as the case may be.",
+       "pdf_page": 8
+      }
+     ]
+    },
+    {
+     "id": "seeds-1966/s15/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "If the person from whom the samples have been taken refuses to accept one of the samples, the Seed Inspector shall send intimation to the Seed Analyst of such refusal and thereupon the Seed Analyst receiving the sample for analysis shall divide it into two parts and shall seal or fasten up one of those parts and shall cause it, either upon receipt of the sample or when he delivers his report, to be delivered to the Seed Inspector who shall retain it for production in case legal proceedings are taken.",
+     "pdf_page": 9
+    },
+    {
+     "id": "seeds-1966/s15/4",
+     "kind": "subsection",
+     "number": "4",
+     "text": "Where a Seed Inspector takes any action under clause (c) of sub-section (1) of section 14,—",
+     "pdf_page": 9,
+     "children": [
+      {
+       "id": "seeds-1966/s15/4/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "he shall use all despatch in ascertaining whether or not the seed contravenes any of the provisions of section 7 and if it is ascertained that the seed does not so contravene, forthwith revoke the order passed under the said clause or, as the case may be, take such action as may be necessary for the return of the stock of the seed seized;",
+       "pdf_page": 9
+      },
+      {
+       "id": "seeds-1966/s15/4/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "if he seizes the stock of the seed, he shall, as soon as may be, inform a magistrate and take his orders as to the custody thereof;",
+       "pdf_page": 9
+      },
+      {
+       "id": "seeds-1966/s15/4/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "without prejudice to the institution of any prosecution, if the alleged offence is such that the defect may be removed by the possessor of the seed, he shall, on being satisfied that the defect has been so removed, forthwith revoke the order passed under the said clause.",
+       "pdf_page": 9
+      }
+     ]
+    },
+    {
+     "id": "seeds-1966/s15/5",
+     "kind": "subsection",
+     "number": "5",
+     "text": "Where a Seed Inspector seizes any record, register, document or any other material object under clause (d) of sub-section (1) of section 14, he shall, as soon as may be, inform a magistrate and take his orders as to the custody thereof.",
+     "pdf_page": 9
+    }
+   ]
+  },
+  {
+   "id": "seeds-1966/s16",
+   "kind": "section",
+   "number": "16",
+   "heading": "Report of Seed Analyst",
+   "pdf_page": 9,
+   "children": [
+    {
+     "id": "seeds-1966/s16/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "The Seed Analyst shall, as soon as may be after the receipt of the sample under sub-section (2) of section 15, analyse the sample at the State Seed Laboratory and deliver, in such form as may be prescribed, one copy of the report of the result of the analysis to the Seed Inspector and another copy thereof to the person from whom the sample has been taken.",
+     "pdf_page": 9
+    },
+    {
+     "id": "seeds-1966/s16/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "After the institution of a prosecution under this Act, the accused vendor or the complainant may, on payment of the prescribed fee, make an application to the court for sending any of the samples mentioned in clause (a) or clause (c) of sub-section (2) of section 15 to the Central Seed Laboratory for its report and on receipt of the application, the court shall first ascertain that the mark and the seal or fastening as provided in clause (b) of sub-section (1) of section 15 are intact and may then despatch the sample under its own seal to the Central Seed Laboratory which shall thereupon send its report to the court in the prescribed form within one month from the date of receipt of the sample, specifying the result of the analysis.",
+     "pdf_page": 9
+    },
+    {
+     "id": "seeds-1966/s16/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "The report send by the Central Seed Laboratory under sub-section (2) shall supersede the report given by the Seed Analyst under sub-section (1).",
+     "pdf_page": 9
+    },
+    {
+     "id": "seeds-1966/s16/4",
+     "kind": "subsection",
+     "number": "4",
+     "text": "Where the report sent by the Central Seed Laboratory under sub-section (2) is produced in any proceedings under section 19, it shall not be necessary in such proceedings to produce any sample or part thereof taken for analysis.",
+     "pdf_page": 9
+    }
+   ]
+  },
+  {
+   "id": "seeds-1966/s17",
+   "kind": "section",
+   "number": "17",
+   "heading": "Restriction on export and import of seeds of notified kinds or varieties",
+   "text": "No person shall, for the purpose of showing or planting by any person (including himself), export or import or cause to be exported or imported any seed of any notified kind or variety, unless—",
+   "pdf_page": 9,
+   "children": [
+    {
+     "id": "seeds-1966/s17/a",
+     "kind": "clause",
+     "number": "a",
+     "text": "it conforms to the minimum limits of germination and purity specified for that seed under clause (a) of section 6; and",
+     "pdf_page": 9
+    },
+    {
+     "id": "seeds-1966/s17/b",
+     "kind": "clause",
+     "number": "b",
+     "text": "its container bears, in the prescribed manner, the mark or label with the correct particulars thereof specified for that seed under clause (b) of section 6.",
+     "pdf_page": 9
+    }
+   ]
+  },
+  {
+   "id": "seeds-1966/s18",
+   "kind": "section",
+   "number": "18",
+   "heading": "Recognition of seed certification agencies of foreign countries",
+   "text": "The Central Government may, on the recommendation of the Committee and by notification in the Official Gazette, recognise any seed certification agency established in any foreign country, for the purposes of this Act.",
+   "pdf_page": 9
+  },
+  {
+   "id": "seeds-1966/s19",
+   "kind": "section",
+   "number": "19",
+   "heading": "Penalty",
+   "text": "If any person—",
+   "pdf_page": 9,
+   "children": [
+    {
+     "id": "seeds-1966/s19/a",
+     "kind": "clause",
+     "number": "a",
+     "text": "contravenes any provision of this Act or any rule made thereunder; or",
+     "pdf_page": 9
+    },
+    {
+     "id": "seeds-1966/s19/b",
+     "kind": "clause",
+     "number": "b",
+     "text": "prevents a Seed Inspector from taking sample under this Act; or",
+     "pdf_page": 10
+    },
+    {
+     "id": "seeds-1966/s19/c",
+     "kind": "clause",
+     "number": "c",
+     "text": "prevents a Seed Inspector from exercising any other power conferred on him by or under this Act, he shall, on conviction, be punishable—",
+     "pdf_page": 10,
+     "children": [
+      {
+       "id": "seeds-1966/s19/c/i",
+       "kind": "subclause",
+       "number": "i",
+       "text": "for the first offence with fine which may extend to five hundred rupees, and",
+       "pdf_page": 10
+      },
+      {
+       "id": "seeds-1966/s19/c/ii",
+       "kind": "subclause",
+       "number": "ii",
+       "text": "in the event of such person having been previously convicted of an offence under this section, with imprisonment for a term which may extend to six months, or with fine which may extend to one thousand rupees, or with both.",
+       "pdf_page": 10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "seeds-1966/s20",
+   "kind": "section",
+   "number": "20",
+   "heading": "Forfeiture of property",
+   "text": "When any person has been convicted under this Act for the contravention of any of the provisions of this Act or the rules made thereunder, the seed in respect of which the contravention has been committed may be forfeited to the Government.",
+   "pdf_page": 10
+  },
+  {
+   "id": "seeds-1966/s21",
+   "kind": "section",
+   "number": "21",
+   "heading": "Offences by companies",
+   "pdf_page": 10,
+   "children": [
+    {
+     "id": "seeds-1966/s21/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "Where an offence under this Act has been committed by a company, every person who at the time the offence was committed was in charge of, and was responsible to, the company for the conduct of the business of the company, as well as the company, shall be deemed to be guilty of the offence and shall be liable to be proceeded against and punished accordingly:",
+     "pdf_page": 10,
+     "children": [
+      {
+       "id": "seeds-1966/s21/1/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that nothing contained in this sub-section shall render any such person liable to any punishment under this Act if he proves that the offence was committed without his knowledge and that he exercised all due diligence to prevent the commission of such offence.",
+       "pdf_page": 10
+      }
+     ]
+    },
+    {
+     "id": "seeds-1966/s21/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "Notwithstanding anything contained in sub-section (1), where an offence under this Act has been committed by a company and it is proved that the offence has been committed with the consent or connivance of, or is attributable to any neglect on the part of, any director, manager, secretary or other officer of the company, such director, manager, secretary or other officer shall also be deemed to be guilty of that offence and shall be liable to be proceeded against and punished accordingly.",
+     "pdf_page": 10
+    },
+    {
+     "id": "seeds-1966/s21/explanation-1",
+     "kind": "explanation",
+     "text": "For the purposes of this section,— (a) “company” means any body corporate and includes a firm or other association of individuals; and (b) “director”, in relation to a firm, means a partner in the firm.",
+     "pdf_page": 10
+    }
+   ]
+  },
+  {
+   "id": "seeds-1966/s22",
+   "kind": "section",
+   "number": "22",
+   "heading": "Protection of action taken in good faith",
+   "text": "Not suit, prosecution or other legal proceeding shall lie against the Government or any officer of the Government for anything which is in good faith done or intended to be done under this Act.",
+   "pdf_page": 10
+  },
+  {
+   "id": "seeds-1966/s23",
+   "kind": "section",
+   "number": "23",
+   "heading": "Power to give directions",
+   "text": "The Central Government may give such directions to any State Government as may appear to the Central Government to be necessary for carrying into execution in the State any of the provisions of this Act or of any rule made thereunder.",
+   "pdf_page": 10
+  },
+  {
+   "id": "seeds-1966/s24",
+   "kind": "section",
+   "number": "24",
+   "heading": "Exemption",
+   "text": "Nothing in this Act shall apply to any seed of any notified kind or variety grown by a person and sold or delivered by him on his own premises direct to another person for being used by that person for the purpose of sowing or planting.",
+   "pdf_page": 10
+  },
+  {
+   "id": "seeds-1966/s25",
+   "kind": "section",
+   "number": "25",
+   "heading": "Power to make rules",
+   "pdf_page": 10,
+   "children": [
+    {
+     "id": "seeds-1966/s25/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "The Central Government may, by notification in the Official Gazette, make rules to carry out the purposes of this Act.",
+     "pdf_page": 10
+    },
+    {
+     "id": "seeds-1966/s25/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "In particular and without prejudice to the generality of the foregoing power, such rules may provide for—",
+     "pdf_page": 10,
+     "children": [
+      {
+       "id": "seeds-1966/s25/2/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "the functions of the Committee and the travelling and daily allowances payable to members of the Committee and members of any sub-Committee appointed under sub-section (5) of section 3;",
+       "pdf_page": 10
+      },
+      {
+       "id": "seeds-1966/s25/2/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "the functions of the Central Seed Laboratory;",
+       "pdf_page": 10
+      },
+      {
+       "id": "seeds-1966/s25/2/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "the functions of a certification agency;",
+       "pdf_page": 10
+      },
+      {
+       "id": "seeds-1966/s25/2/d",
+       "kind": "clause",
+       "number": "d",
+       "text": "the manner of marking or labelling the container of seed of any notified kind or variety under clause (c) of section 7 and under clause (b) of section 17;",
+       "pdf_page": 11
+      },
+      {
+       "id": "seeds-1966/s25/2/e",
+       "kind": "clause",
+       "number": "e",
+       "text": "the requirements which may be complied with by a person carrying on the business referred to in section 7;",
+       "pdf_page": 11
+      },
+      {
+       "id": "seeds-1966/s25/2/f",
+       "kind": "clause",
+       "number": "f",
+       "text": "the form of application for the grant of a certificate under section 9, the particulars it may contain, the fees which should accompany it, the form of the certificate and the conditions subject to which the certificate may be granted;",
+       "pdf_page": 11
+      },
+      {
+       "id": "seeds-1966/s25/2/ff",
+       "kind": "clause",
+       "number": "ff",
+       "text": "the standards to which seeds should conform;",
+       "pdf_page": 11,
+       "amendment_notes": [
+        "Ins. by Act 55 of 1972, s. 5 (w.e.f. 16-1-1973)."
+       ]
+      },
+      {
+       "id": "seeds-1966/s25/2/g",
+       "kind": "clause",
+       "number": "g",
+       "text": "the form and manner in which and the fee on payment of which an appeal may be preferred under section 11 and the procedure to be followed by the appellate authority in disposing of the appeal;",
+       "pdf_page": 11
+      },
+      {
+       "id": "seeds-1966/s25/2/h",
+       "kind": "clause",
+       "number": "h",
+       "text": "the qualifications and duties of Seed Analysts and Seed Inspectors;",
+       "pdf_page": 11
+      },
+      {
+       "id": "seeds-1966/s25/2/i",
+       "kind": "clause",
+       "number": "i",
+       "text": "the manner in which samples may be taken by the Seed Inspector, the procedure for sending such samples to the Seed Analyst or the Central Seed Laboratory and the manner of analysing such samples;",
+       "pdf_page": 11
+      },
+      {
+       "id": "seeds-1966/s25/2/j",
+       "kind": "clause",
+       "number": "j",
+       "text": "the form of report of the result of the analysis under sub-section (1) or sub-section (2) of section 16 and the fees payable in respect of such report under the said sub-section (2);",
+       "pdf_page": 11
+      },
+      {
+       "id": "seeds-1966/s25/2/k",
+       "kind": "clause",
+       "number": "k",
+       "text": "the records to be maintained by a person carrying on the business referred to in section 7 and the particulars which such records shall contain; and",
+       "pdf_page": 11
+      },
+      {
+       "id": "seeds-1966/s25/2/l",
+       "kind": "clause",
+       "number": "l",
+       "text": "any other matter which is to be or may be prescribed.",
+       "pdf_page": 11
+      }
+     ]
+    },
+    {
+     "id": "seeds-1966/s25/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "Every rule made under this Act shall be laid as soon as may be after it is made, before each House of Parliament while it is in session for a total period of thirty days which may be comprised in one session or in two or more successive sessions, and if, before the expiry of the session immediately following the session or the successive sessions aforesaid both Houses agree in making any modification in the rule or both Houses agree that the rule should not be made, that rule shall, thereafter have effect only in such modified form or be of no effect, as the case may be; so, however, that any such modification or annulment shall be without prejudice to the validity of anything previously done under that rule.",
+     "pdf_page": 11,
+     "amendment_notes": [
+      "Subs. by s. 5, ibid., for certain words (w.e.f. 16-1-1973)."
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "id": "armed-forces-emergency-duties-1947",
+ "title": "The Armed Forces (Emergency Duties) Act, 1947",
+ "cite_as": "Armed Forces (Emergency Duties) Act, 1947",
+ "aliases": [
+  "Armed Forces (Emergency Duties) Act"
+ ],
+ "act_number": "15 of 1947",
+ "year": 1947,
+ "status": "in_force",
+ "in_force_from": "1947-03-20",
+ "source": {
+  "url": "https://indiacode.gov.in/server/api/core/bitstreams/70646669-3e0f-4f2e-abd6-8c18e07ba3ac/content",
+  "publisher": "India Code, Legislative Department, Government of India",
+  "sha256": "b28225d749eb4f0033f9ec1b3b396dd3bc85a8b7eb925f3e38526fad05a6109d",
+  "retrieved_on": "2026-12-24"
+ },
+ "printed_contents": [
+  {
+   "number": "1",
+   "heading": "Short title and extend"
+  },
+  {
+   "number": "2",
+   "heading": "Emergency duties of Armed Forces"
+  },
+  {
+   "number": "3",
+   "heading": "Validation of certain past commands"
+  }
+ ],
+ "provisions": [
+  {
+   "id": "armed-forces-emergency-duties-1947/preamble",
+   "kind": "preamble",
+   "text": "An Act to enable duties in connection with vital services to be imposed in an emergency on an Armed Forces . WHEREAS it is expedient to enable duties in connection with vital services to be imposed in the emergency on the Armed Forces . It is hereby enacted as follows:—",
+   "pdf_page": 2,
+   "amendment_notes": [
+    "The words “of the Crown” omitted by the A.O. 1950.",
+    "The words “of the Crown” omitted by the A.O. 1950."
+   ]
+  },
+  {
+   "id": "armed-forces-emergency-duties-1947/s1",
+   "kind": "section",
+   "number": "1",
+   "heading": "Short title and extend",
+   "text": "This Act may be called the Armed Forces (Emergency Duties) Act, 1947.",
+   "pdf_page": 2,
+   "amendment_notes": [
+    "The brackets and figure “(1)” omitted by Act 4 of 1948, s. 2.",
+    "Omitted by s. 2, ibid."
+   ]
+  },
+  {
+   "id": "armed-forces-emergency-duties-1947/s2",
+   "kind": "section",
+   "number": "2",
+   "heading": "Emergency duties of Armed Forces",
+   "pdf_page": 2,
+   "children": [
+    {
+     "id": "armed-forces-emergency-duties-1947/s2/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "The Central Government may, by notification in the Official Gazette, declare any specified service in a State to be a service of vital importance to the community:",
+     "pdf_page": 2,
+     "amendment_notes": [
+      "Subs. by Act 3 of 1951, s. 3 and the Schedule, for “in a Part A State or a Part C State or, if so requested by the Government of a Part B State any specified service in that State”."
+     ],
+     "children": [
+      {
+       "id": "armed-forces-emergency-duties-1947/s2/1/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that such notification shall remain in force for one month in the first instance, but may be extended, from time to time, by a like notification.",
+       "pdf_page": 2
+      }
+     ]
+    },
+    {
+     "id": "armed-forces-emergency-duties-1947/s2/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "Upon a declaration being made under sub-section (1) and until it is rescinded, it shall be the duty of every person subject to the Army Act, 1950 (46 of 1950) or the Air Force Act, 1950 (45 of 1950), or the Navy Act, 1957 (62 of 1957), to obey any command given by any superior officer in relation to employment upon or in connection with the service specified in the declaration; and every such command shall be deemed to be a lawful command within the meaning and for the purposes of the said Acts.",
+     "pdf_page": 2,
+     "amendment_notes": [
+      "Subs. by s. 3 and the Schedule, ibid., for “the Indian Army Act, 1911, or the Indian Air Force Act, 1932”.",
+      "The words “the Naval Discipline Act, in the form in which it is set forth in the First Schedule to” omitted by the A.O. 1950.",
+      "Subs. by Act 58 of 1960, s. 3 and the Second Schedule, for “the Indian Navy (Discipline) Act, 1934”."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "armed-forces-emergency-duties-1947/s3",
+   "kind": "section",
+   "number": "3",
+   "heading": "Validation of certain past commands",
+   "text": "Every command given, alter the 30th day of September, 1946, and before the commencement of this Act, to any person referred to in sub-section (2) of section 2 by any superior officer in relation to employment upon or in connection with any such service as the central Government may, by notification in the Official Gazette, specify in his behalf, shall be deemed to have been a lawful command within the meaning and for the purposes of the Acts referred to in that sub-section, so, however, that no such person shall be punished by reason only of his not having obeyed any such command.",
+   "pdf_page": 2
+  }
+ ]
+}

@@ -1,0 +1,1194 @@
+{
+ "id": "hindu-succession-1956",
+ "title": "The Hindu Succession Act, 1956",
+ "cite_as": "Hindu Succession Act",
+ "aliases": [
+  "HSA"
+ ],
+ "act_number": "30 of 1956",
+ "year": 1956,
+ "status": "in_force",
+ "in_force_from": "1956-06-17",
+ "source": {
+  "url": "https://indiacode.gov.in/server/api/core/bitstreams/08b1e3ba-8e9d-4022-8cb7-b0b2ac577f3e/content",
+  "publisher": "India Code, Legislative Department, Government of India",
+  "sha256": "d2c8389d14b02be68dbf4d1ff039cc3c0a64378a0748683292583be35b748b34",
+  "retrieved_on": "2026-12-24"
+ },
+ "printed_contents": [
+  {
+   "number": "1",
+   "heading": "Short title and extent"
+  },
+  {
+   "number": "2",
+   "heading": "Application of Act"
+  },
+  {
+   "number": "3",
+   "heading": "Definitions and interpretation"
+  },
+  {
+   "number": "4",
+   "heading": "Overriding effect of Act"
+  },
+  {
+   "number": "5",
+   "heading": "Act not to apply to certain properties"
+  },
+  {
+   "number": "6",
+   "heading": "Devolution of interest in coparcenary property"
+  },
+  {
+   "number": "7",
+   "heading": "Devolution of interest in the property of a tarwad, tavazhi, kutumba, kavaru or illom"
+  },
+  {
+   "number": "8",
+   "heading": "General rules of succession in the case of males"
+  },
+  {
+   "number": "9",
+   "heading": "Order of succession among heirs in the Schedule"
+  },
+  {
+   "number": "10",
+   "heading": "Distribution of property among heirs in class I of the Schedule"
+  },
+  {
+   "number": "11",
+   "heading": "Distribution of property among heirs in class II of the Schedule"
+  },
+  {
+   "number": "12",
+   "heading": "Order of succession among agnates and congnates"
+  },
+  {
+   "number": "13",
+   "heading": "Computation of degrees"
+  },
+  {
+   "number": "14",
+   "heading": "Property of a female Hindu to be her absolute property"
+  },
+  {
+   "number": "15",
+   "heading": "General rules of succession in the case of female Hindus"
+  },
+  {
+   "number": "16",
+   "heading": "Order of succession and manner of distribution among heirs of a female Hindu"
+  },
+  {
+   "number": "17",
+   "heading": "Special provisions respecting persons governed by marumakkattayam and aliyasantana laws"
+  },
+  {
+   "number": "18",
+   "heading": "Full blood preferred to half blood"
+  },
+  {
+   "number": "19",
+   "heading": "Mode of succession of two or more heirs"
+  },
+  {
+   "number": "20",
+   "heading": "Right of child in womb"
+  },
+  {
+   "number": "21",
+   "heading": "Presumption in cases of simultaneous deaths"
+  },
+  {
+   "number": "22",
+   "heading": "Preferential right to acquire property in certain cases"
+  },
+  {
+   "number": "23",
+   "heading": "[Omitted.]"
+  },
+  {
+   "number": "24",
+   "heading": "[Omitted.]"
+  },
+  {
+   "number": "25",
+   "heading": "Murderer disqualified"
+  },
+  {
+   "number": "26",
+   "heading": "Convert’s descendants disqualified"
+  },
+  {
+   "number": "27",
+   "heading": "Succession when heir disqualified"
+  },
+  {
+   "number": "28",
+   "heading": "Disease, defect, etc., not to disqualify"
+  },
+  {
+   "number": "29",
+   "heading": "Failure of heirs"
+  },
+  {
+   "number": "30",
+   "heading": "Testamentary succession"
+  },
+  {
+   "number": "31",
+   "heading": "[Repealed.]"
+  }
+ ],
+ "provisions": [
+  {
+   "id": "hindu-succession-1956/preamble",
+   "kind": "preamble",
+   "text": "An Act to amend and codify the law relating to intestate succession among Hindus. BE it enacted by Parliament in the Seventh Year of the Republic of India as follows:―",
+   "pdf_page": 5
+  },
+  {
+   "id": "hindu-succession-1956/ch1",
+   "kind": "chapter",
+   "number": "I",
+   "heading": "PRELIMINARY",
+   "pdf_page": 5,
+   "children": [
+    {
+     "id": "hindu-succession-1956/s1",
+     "kind": "section",
+     "number": "1",
+     "heading": "Short title and extent",
+     "pdf_page": 5,
+     "children": [
+      {
+       "id": "hindu-succession-1956/s1/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "This Act may be called the Hindu Succession Act, 1956.",
+       "pdf_page": 5
+      },
+      {
+       "id": "hindu-succession-1956/s1/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "It extends to the whole of India .",
+       "pdf_page": 5,
+       "amendment_notes": [
+        "The words “except the State of Jammu and Kashmir” omitted by Act 34 of 2019, s. 95 and Sch. V. (w.e.f. 31-10- 2019)."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "hindu-succession-1956/s2",
+     "kind": "section",
+     "number": "2",
+     "heading": "Application of Act",
+     "pdf_page": 5,
+     "children": [
+      {
+       "id": "hindu-succession-1956/s2/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "This Act applies―",
+       "pdf_page": 5,
+       "children": [
+        {
+         "id": "hindu-succession-1956/s2/1/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "to any person, who is a Hindu by religion in any of its forms or developments, including a Virashaiva, a Lingayat or a follower of the Brahmo, Prarthana or Arya Samaj,",
+         "pdf_page": 5
+        },
+        {
+         "id": "hindu-succession-1956/s2/1/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "to any person who is a Buddhist, Jaina or Sikh by religion, and",
+         "pdf_page": 5
+        },
+        {
+         "id": "hindu-succession-1956/s2/1/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "to any other person who is not a Muslim, Christian, Parsi or Jew by religion, unless it is proved that any such person would not have been governed by the Hindu law or by any custom or usage as part of that law in respect of any of the matters dealt with herein if this Act had not been passed.",
+         "pdf_page": 5
+        },
+        {
+         "id": "hindu-succession-1956/s2/1/explanation-1",
+         "kind": "explanation",
+         "text": "The following persons are Hindus, Buddhists, Jainas or Sikhs by religion, as the case may be:― (a) any child, legitimate or illegitimate, both of whose parents are Hindus, Buddhists, Jainas or Sikhs by religion; (b) any child, legitimate or illegitimate, one of whose parents is a Hindu, Buddhist, Jaina or Sikh by religion and who is brought up as a member of the tribe, community, group or family to which such parent belongs or belonged; (c) any person who is a convert or reconvert to the Hindu, Buddhist, Jaina or Sikh religion.",
+         "pdf_page": 5
+        }
+       ]
+      },
+      {
+       "id": "hindu-succession-1956/s2/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Notwithstanding anything contained in sub-section (1), nothing contained in this Act shall apply to the members of any Scheduled Tribe within the meaning of clause (25) of article 366 of the Constitution unless the Central Government, by notification in the Official Gazette, otherwise directs.",
+       "pdf_page": 5
+      },
+      {
+       "id": "hindu-succession-1956/s2/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "The expression “Hindu” in any portion of this Act shall be construed as if it included a person who, though not a Hindu by religion, is, nevertheless, a person to whom this Act applies by virtue of the provisions contained in this section.",
+       "pdf_page": 5
+      }
+     ]
+    },
+    {
+     "id": "hindu-succession-1956/s3",
+     "kind": "section",
+     "number": "3",
+     "heading": "Definitions and interpretation",
+     "pdf_page": 5,
+     "children": [
+      {
+       "id": "hindu-succession-1956/s3/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "In this Act, unless the context otherwise requires,―",
+       "pdf_page": 5,
+       "children": [
+        {
+         "id": "hindu-succession-1956/s3/1/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "“agnate”―one person is said to be an “agnate” of another if the two are related by blood or adoption wholly through males;",
+         "pdf_page": 5
+        },
+        {
+         "id": "hindu-succession-1956/s3/1/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "“aliyasantana law” means the system of law applicable to persons who, if this Act had not been passed, would have been governed by the Madras Aliyasantana Act, 1949 (Madras Act 9 of 1949), or by the customary aliyasantana law with respect to the matters for which provision is made in this Act;",
+         "pdf_page": 5
+        },
+        {
+         "id": "hindu-succession-1956/s3/1/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "“cognate”―one person is said to be a “cognate” of another if the two are related by blood or adoption but not wholly through males;",
+         "pdf_page": 6
+        },
+        {
+         "id": "hindu-succession-1956/s3/1/d",
+         "kind": "clause",
+         "number": "d",
+         "text": "the expressions “custom” and “usage” signify any rule which, having been continuously and uniformly observed for a long time, has obtained the force of law among Hindus in any local area, tribe, community, group or family:",
+         "pdf_page": 6,
+         "children": [
+          {
+           "id": "hindu-succession-1956/s3/1/d/proviso-1",
+           "kind": "proviso",
+           "text": "Provided that the rule is certain and not unreasonable or opposed to public policy: and",
+           "pdf_page": 6
+          },
+          {
+           "id": "hindu-succession-1956/s3/1/d/proviso-2",
+           "kind": "proviso",
+           "text": "Provided further that in the case of a rule applicable only to a family it has not been discontinued by the family;",
+           "pdf_page": 6
+          }
+         ]
+        },
+        {
+         "id": "hindu-succession-1956/s3/1/e",
+         "kind": "clause",
+         "number": "e",
+         "text": "“full blood” “half blood” and “uterine blood”―",
+         "pdf_page": 6,
+         "children": [
+          {
+           "id": "hindu-succession-1956/s3/1/e/i",
+           "kind": "subclause",
+           "number": "i",
+           "text": "two persons are said to be related to each other by full blood when they are descended from a common ancestor by the same wife, and by half blood when they are descended from a common ancestor but by different wives;",
+           "pdf_page": 6
+          },
+          {
+           "id": "hindu-succession-1956/s3/1/e/ii",
+           "kind": "subclause",
+           "number": "ii",
+           "text": "two persons are said to be related to each other by uterine blood when they are descended from a common ancestress but by different husbands;",
+           "pdf_page": 6,
+           "children": [
+            {
+             "id": "hindu-succession-1956/s3/1/e/ii/explanation-1",
+             "kind": "explanation",
+             "text": "In this clause “ancestor” includes the father and “ancestress” the mother;",
+             "pdf_page": 6
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "id": "hindu-succession-1956/s3/1/f",
+         "kind": "clause",
+         "number": "f",
+         "text": "“heir” means any person, male or female, who is entitled to succeed to the property of an intestate under this Act;",
+         "pdf_page": 6
+        },
+        {
+         "id": "hindu-succession-1956/s3/1/g",
+         "kind": "clause",
+         "number": "g",
+         "text": "“intestate”―a person is deemed to die intestate in respect of property of which he or she has not made a testamentary disposition capable of taking effect;",
+         "pdf_page": 6
+        },
+        {
+         "id": "hindu-succession-1956/s3/1/h",
+         "kind": "clause",
+         "number": "h",
+         "text": "“marumakkattayam law” means the system of law applicable to persons―",
+         "pdf_page": 6,
+         "children": [
+          {
+           "id": "hindu-succession-1956/s3/1/h/a",
+           "kind": "paragraph",
+           "number": "a",
+           "text": "who, if this Act had not been passed, would have been governed by the Madras Marumakkattayam Act, 1932 (Madras Act XXII of 1933); the Travancore Nayar Act (II of 1100K); the Travancore Ezhava Act (III of 1100K); the Travancore Nanjinad Vellala Act (VI of 1101K); the Travancore Kshatriya Act (VII of 1108K); the Travancore Krishnanvaka Marumak kathayee (Act VII of 1115K); the Cochin Marumak kathayam Act (XXXIII of 1113K); or the Cochin Nayar Act (XXIX of 1113K); with respect to the matters for which provision is made in this Act; or",
+           "pdf_page": 6
+          },
+          {
+           "id": "hindu-succession-1956/s3/1/h/b",
+           "kind": "paragraph",
+           "number": "b",
+           "text": "who belong to any community, the members of which are largely domiciled in the State of Travancore Cochin or Madras as it existed immediately before the 1st November, 1956, and who, if this Act had not been passed, would have been governed with respect to the matters for which provision is made in this Act by any system of inheritance in which descent is traced through the female line; but does not include the aliyasantana law;",
+           "pdf_page": 6,
+           "amendment_notes": [
+            "Ins. by the A.O. (No. 3) Order, 1956."
+           ]
+          }
+         ]
+        },
+        {
+         "id": "hindu-succession-1956/s3/1/i",
+         "kind": "clause",
+         "number": "i",
+         "text": "“nambudri law” means the system of law applicable to persons who, if this Act had not been passed, would have been governed by the Madras Nambudri Act, 1932 Madras Act (XXI of 1933); the Cochin Nambudri Act (XVII of 1113K); or the Travancore Malayala Brahmin Act (III of 1106K); with respect to the matters for which provision is made in this Act;",
+         "pdf_page": 6
+        },
+        {
+         "id": "hindu-succession-1956/s3/1/j",
+         "kind": "clause",
+         "number": "j",
+         "text": "“related” means related by legitimate kinship:",
+         "pdf_page": 6,
+         "children": [
+          {
+           "id": "hindu-succession-1956/s3/1/j/proviso-1",
+           "kind": "proviso",
+           "text": "Provided that illegitimate children shall be deemed to be related to their mother and to one another, and their legitimate descendants shall be deemed to be related to them and to one another; and any word expressing relationship or denoting a relative shall be construed accordingly.",
+           "pdf_page": 6
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "hindu-succession-1956/s3/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "In this Act, unless the context otherwise requires, words importing the masculine gender shall not be taken to include females.",
+       "pdf_page": 6
+      }
+     ]
+    },
+    {
+     "id": "hindu-succession-1956/s4",
+     "kind": "section",
+     "number": "4",
+     "heading": "Overriding effect of Act",
+     "pdf_page": 7,
+     "children": [
+      {
+       "id": "hindu-succession-1956/s4/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "Save as otherwise expressly provided in this Act,―",
+       "pdf_page": 7,
+       "children": [
+        {
+         "id": "hindu-succession-1956/s4/1/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "any text, rule or interpretation of Hindu law or any custom or usage as part of that law in force immediately before the commencement of this Act shall cease to have effect with respect to any matter for which provision is made in this Act;",
+         "pdf_page": 7
+        },
+        {
+         "id": "hindu-succession-1956/s4/1/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "any other law in force immediately before the commencement of this Act shall cease to apply to Hindus in so far as it is inconsistent with any of the provisions contained in this Act.",
+         "pdf_page": 7,
+         "amendment_notes": [
+          "Omitted by Act 39 of 2005, s. 2 (w.e.f. 9-9-2005)."
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hindu-succession-1956/ch2",
+   "kind": "chapter",
+   "number": "II",
+   "heading": "INTESTATE SUCCESSION General",
+   "pdf_page": 7,
+   "children": [
+    {
+     "id": "hindu-succession-1956/s5",
+     "kind": "section",
+     "number": "5",
+     "heading": "Act not to apply to certain properties",
+     "text": "This Act shall not apply to―",
+     "pdf_page": 7,
+     "children": [
+      {
+       "id": "hindu-succession-1956/s5/i",
+       "kind": "subclause",
+       "number": "i",
+       "text": "any property succession to which is regulated by the Indian Succession Act, 1925 (39 of 1925), by reason of the provisions contained in section 21 of the Special Marriage Act, 1954 (43 of 1954);",
+       "pdf_page": 7
+      },
+      {
+       "id": "hindu-succession-1956/s5/ii",
+       "kind": "subclause",
+       "number": "ii",
+       "text": "any estate which descends to a single heir by the terms of any covenant or agreement entered into by the Ruler of any Indian State with the Government of India or by the terms of any enactment passed before the commencement of this Act;",
+       "pdf_page": 7
+      },
+      {
+       "id": "hindu-succession-1956/s5/iii",
+       "kind": "subclause",
+       "number": "iii",
+       "text": "the Valiamma Thampuran Kovilagam Estate and the Palace Fund administered by the Palace Administration Board by reason of the powers conferred by Proclamation (IX of 1124) dated 29th June, 1949, promulgated by the Maharaja of Cochin.",
+       "pdf_page": 7
+      }
+     ]
+    },
+    {
+     "id": "hindu-succession-1956/s6",
+     "kind": "section",
+     "number": "6",
+     "heading": "Devolution of interest in coparcenary property",
+     "pdf_page": 7,
+     "amendment_notes": [
+      "Subs. by s. 3, ibid., for section 6 (w.e.f. 9-9-2005)."
+     ],
+     "children": [
+      {
+       "id": "hindu-succession-1956/s6/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "On and from the commencement of the Hindu Succession (Amendment) Act, 2005 (39 of 2005), in a Joint Hindu family governed by the Mitakshara law, the daughter of a coparcener shall,―",
+       "pdf_page": 7,
+       "children": [
+        {
+         "id": "hindu-succession-1956/s6/1/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "by birth become a coparcener in her own right the same manner as the son;",
+         "pdf_page": 7
+        },
+        {
+         "id": "hindu-succession-1956/s6/1/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "have the same rights in the coparcenery property as she would have had if she had been a son;",
+         "pdf_page": 7
+        },
+        {
+         "id": "hindu-succession-1956/s6/1/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "be subject to the same liabilities in respect of the said coparcenery property as that of a son, and any reference to a Hindu Mitakshara coparcener shall be deemed to include a reference to a daughter of a coparcener:",
+         "pdf_page": 7
+        },
+        {
+         "id": "hindu-succession-1956/s6/1/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that nothing contained in this sub-section shall affect or invalidate any disposition or alienation including any partition or testamentary disposition of property which had taken place before the 20th day of December, 2004.",
+         "pdf_page": 7
+        }
+       ]
+      },
+      {
+       "id": "hindu-succession-1956/s6/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Any property to which a female Hindu becomes entitled by virtue of sub-section (1) shall be held by her with the incidents of coparcenary ownership and shall be regarded, notwithstanding anything contained in this Act, or any other law for the time being in force, as property capable of being disposed of by her by testamentary disposition.",
+       "pdf_page": 7
+      },
+      {
+       "id": "hindu-succession-1956/s6/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "Where a Hindu dies after the commencement of the Hindu Succession (Amendment) Act, 2005 (39 of 2005), his interest in the property of a Joint Hindu family governed by the Mitakshara law, shall devolve by testamentary or intestate succession, as the case may be, under this Act and not by survivorship, and the coparcenery property shall be deemed to have been divided as if a partition had taken place and,―",
+       "pdf_page": 7,
+       "children": [
+        {
+         "id": "hindu-succession-1956/s6/3/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "the daughter is allotted the same share as is allotted to a son;",
+         "pdf_page": 7
+        },
+        {
+         "id": "hindu-succession-1956/s6/3/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "the share of the pre-deceased son or a pre-deceased daughter, as they would have got had they been alive at the time of partition, shall be allotted to the surviving child of such pre-deceased son or of such pre-deceased daughter; and",
+         "pdf_page": 8
+        },
+        {
+         "id": "hindu-succession-1956/s6/3/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "the share of the pre-deceased child of a pre-deceased son or of a pre-deceased daughter, as such child would have got had he or she been alive at the time of the partition, shall be allotted to the child of such pre-deceased child of the pre-deceased son or a pre-deceased daughter, as the case may be.",
+         "pdf_page": 8
+        },
+        {
+         "id": "hindu-succession-1956/s6/3/explanation-1",
+         "kind": "explanation",
+         "text": "For the purposes of this sub-section, the interest of a Hindu Mitakshara coparcener shall be deemed to be the share in the property that would have been allotted to him if a partition of the property had taken place immediately before his death, irrespective of whether he was entitled to claim partition or not.",
+         "pdf_page": 8
+        }
+       ]
+      },
+      {
+       "id": "hindu-succession-1956/s6/4",
+       "kind": "subsection",
+       "number": "4",
+       "text": "After the commencement of the Hindu Succession (Amendment) Act, 2005 (39 of 2005), no court shall recognise any right to proceed against a son, grandson or great-grandson for the recovery of any debt due from his father, grandfather or great-grandfather solely on the ground of the pious obligation under the Hindu law, of such son, grandson or great-grandson to discharge any such debt:",
+       "pdf_page": 8,
+       "children": [
+        {
+         "id": "hindu-succession-1956/s6/4/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that in the case of any debt contracted before the commencement of the Hindu Succession (Amendment) Act, 2005 (39 of 2005), nothing contained in this sub-section shall affect― (a) the right of any creditor to proceed against the son, grandson or great-grandson, as the case may be; or (b) any alienation made in respect of or in satisfaction of, any such debt, and any such right or alienation shall be enforceable under the rule of pious obligation in the same manner and to the same extent as it would have been enforceable as if the Hindu Succession (Amendment) Act, 2005 (39 of 2005) had not been enacted.",
+         "pdf_page": 8
+        },
+        {
+         "id": "hindu-succession-1956/s6/4/explanation-1",
+         "kind": "explanation",
+         "text": "For the purposes of clause (a), the expression “son”, “grandson” or “great-grandson” shall be deemed to refer to the son, grandson or great-grandson, as the case may be, who was born or adopted prior to the commencement of the Hindu Succession (Amendment) Act, 2005 (39 of 2005).",
+         "pdf_page": 8
+        }
+       ]
+      },
+      {
+       "id": "hindu-succession-1956/s6/5",
+       "kind": "subsection",
+       "number": "5",
+       "text": "Nothing contained in this section shall apply to a partition, which has been effected before the 20th day of December, 2004.",
+       "pdf_page": 8
+      },
+      {
+       "id": "hindu-succession-1956/s6/explanation-1",
+       "kind": "explanation",
+       "text": "For the purposes of this section “partition” means any partition made by execution of a deed of partition duly registered under the Registration Act, 1908 (16 of 1908) or partition effected by a decree of a court.",
+       "pdf_page": 8
+      }
+     ]
+    },
+    {
+     "id": "hindu-succession-1956/s7",
+     "kind": "section",
+     "number": "7",
+     "heading": "Devolution of interest in the property of a tarwad, tavazhi, kutumba, kavaru or illom",
+     "pdf_page": 9,
+     "children": [
+      {
+       "id": "hindu-succession-1956/s7/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "When a Hindu to whom the marumakkattayam or nambudri law would have applied if this Act had not been passed dies after the commencement of this Act, having at the time of his or her death an interest in the property of a tarwad, tavazhi or illom, as the case may be, his or her interest in the property shall devolve by testamentary or intestate succession, as the case may be, under this Act and not according to the marumakkattayam or nambudri law.",
+       "pdf_page": 9,
+       "children": [
+        {
+         "id": "hindu-succession-1956/s7/1/explanation-1",
+         "kind": "explanation",
+         "text": "For the purposes of this sub-section, the interest of a Hindu in the property of a tarwad, tavazhi or illom shall be deemed to be the share in the property of the tarwad, tavazhi or illom, as the case may be, that would have fallen to him or her if a partition of that property per capita had been made immediately before his or her death among all the members of the tarwad, tavazhi or illom, as the case may be, then living, whether he or she was entitled to claim such partition or not under the marumakkattayam or nambudri law applicable to him or her, and such share shall be deemed to have been allotted to him or her absolutely.",
+         "pdf_page": 9
+        }
+       ]
+      },
+      {
+       "id": "hindu-succession-1956/s7/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "When a Hindu to whom the aliyasantana law would have applied if this Act had not been passed dies after the commencement of this Act, having at the time of his or her death an undivided interest in the property of a kutumba or kavaru, as the case may be, his or her interest in the property shall devolve by testamentary or intestate succession, as the case may be, under this Act and not according to the aliyasantana law.",
+       "pdf_page": 10,
+       "children": [
+        {
+         "id": "hindu-succession-1956/s7/2/explanation-1",
+         "kind": "explanation",
+         "text": "For the purposes of this sub-section, the interest of a Hindu in the property of a kutumba or kavaru shall be deemed to be the share in the property of the kutumba or kavaru, as the case may be, that would have fallen to him or her if a partition of that property per capita had been made immediately before his or her death among all the members of the kutumba or kavaru, as the case may be, then living, whether he or she was entitled to claim such partition or not under the aliyasantana law, and such share shall be deemed to have been allotted to him or her absolutely.",
+         "pdf_page": 10
+        }
+       ]
+      },
+      {
+       "id": "hindu-succession-1956/s7/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "Notwithstanding anything contained in sub-section (1), when a sthanamdar dies after the commencement of this Act, the sthanam property held by him shall devolve upon the members of the family to which the sthanamdar belonged and the heirs of the sthanamdar as if the sthanam property had been divided per capita immediately before the death of the sthanamdar among himself and all the members of his family then living, and the shares falling to the members of his family and the heirs of the sthanamdar shall be held by them as their separate property.",
+       "pdf_page": 10,
+       "children": [
+        {
+         "id": "hindu-succession-1956/s7/3/explanation-1",
+         "kind": "explanation",
+         "text": "For the purposes of this sub-section, the family of a sthanamdar shall include every branch of that family, whether divided or undivided, the male members of which would have been entitled by any custom or usage to succeed to the position of sthanamdar if this Act had not been passed.",
+         "pdf_page": 10
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "hindu-succession-1956/s8",
+     "kind": "section",
+     "number": "8",
+     "heading": "General rules of succession in the case of males",
+     "text": "The property of a male Hindu dying intestate shall devolve according to the provisions of this Chapter:―",
+     "pdf_page": 10,
+     "children": [
+      {
+       "id": "hindu-succession-1956/s8/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "firstly, upon the heirs, being the relatives specified in class I of the Schedule;",
+       "pdf_page": 10
+      },
+      {
+       "id": "hindu-succession-1956/s8/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "secondly, if there is no heir of class I, then upon the heirs, being the relatives specified in class II of the Schedule;",
+       "pdf_page": 10
+      },
+      {
+       "id": "hindu-succession-1956/s8/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "thirdly, if there is no heir of any of the two classes, then upon the agnates of the deceased; and",
+       "pdf_page": 10
+      },
+      {
+       "id": "hindu-succession-1956/s8/d",
+       "kind": "clause",
+       "number": "d",
+       "text": "lastly, if there is no agnate, then upon the cognates of the deceased.",
+       "pdf_page": 10
+      }
+     ]
+    },
+    {
+     "id": "hindu-succession-1956/s9",
+     "kind": "section",
+     "number": "9",
+     "heading": "Order of succession among heirs in the Schedule",
+     "text": "Among the heirs specified in the Schedule, those in class I shall take simultaneously and to the exclusion of all other heirs; those in the first entry in class II shall be preferred to those in the second entry; those in the second entry shall be preferred to those in the third entry; and so on in succession.",
+     "pdf_page": 10
+    },
+    {
+     "id": "hindu-succession-1956/s10",
+     "kind": "section",
+     "number": "10",
+     "heading": "Distribution of property among heirs in class I of the Schedule",
+     "text": "The property of an intestate shall be divided among the heirs in class I of the Schedule in accordance with the following rules:― Rule 1.―The intestate’s widow, or if there are more widows than one, all the widows together, shall take one share. Rule 2.―The surviving sons and daughters and the mother of the intestate shall each take one share. Rule 3.―The heirs in the branch of each pre-deceased son or each pre-deceased daughter of the intestate shall take between them one share. Rule 4.―The distribution of the share referred to in Rule 3—",
+     "pdf_page": 10,
+     "children": [
+      {
+       "id": "hindu-succession-1956/s10/i",
+       "kind": "subclause",
+       "number": "i",
+       "text": "among the heirs in the branch of the pre-deceased son shall be so made that his widow (or widows together) and the surviving sons and daughters get equal portions; and the branch of his pre-deceased sons gets the same portion;",
+       "pdf_page": 11
+      },
+      {
+       "id": "hindu-succession-1956/s10/ii",
+       "kind": "subclause",
+       "number": "ii",
+       "text": "among the heirs in the branch of the pre-deceased daughter shall be so made that the surviving sons and daughters get equal portions.",
+       "pdf_page": 11
+      }
+     ]
+    },
+    {
+     "id": "hindu-succession-1956/s11",
+     "kind": "section",
+     "number": "11",
+     "heading": "Distribution of property among heirs in class II of the Schedule",
+     "text": "The property of an intestate shall be divided between the heirs specified in any one entry in class II of the Schedule so that they share equally.",
+     "pdf_page": 11
+    },
+    {
+     "id": "hindu-succession-1956/s12",
+     "kind": "section",
+     "number": "12",
+     "heading": "Order of succession among agnates and cognates",
+     "text": "The order of succession among agnates or cognates, as the case may be, shall be determined in accordance with the rules of preference laid down hereunder:― Rule 1.―Of two heirs, the one who has fewer or no degrees of ascent is preferred. Rule 2.―Where the number of degrees of ascent is the same or none, that heir is preferred who has fewer or no degrees of descent. Rule 3.―Where neither heir is entitled to be preferred to the other under Rule 1 or Rule 2 they take simultaneously.",
+     "pdf_page": 11
+    },
+    {
+     "id": "hindu-succession-1956/s13",
+     "kind": "section",
+     "number": "13",
+     "heading": "Computation of degrees",
+     "pdf_page": 11,
+     "children": [
+      {
+       "id": "hindu-succession-1956/s13/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "For the purposes of determining the order of succession among agnates or cognates, relationship shall be reckoned from the intestate to the heir in terms of degrees of ascent or degrees of descent or both, as the case may be.",
+       "pdf_page": 11
+      },
+      {
+       "id": "hindu-succession-1956/s13/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Degrees of ascent and degrees of descent shall be computed inclusive of the intestate.",
+       "pdf_page": 11
+      },
+      {
+       "id": "hindu-succession-1956/s13/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "Every generation constitutes a degree either ascending or descending.",
+       "pdf_page": 11
+      }
+     ]
+    },
+    {
+     "id": "hindu-succession-1956/s14",
+     "kind": "section",
+     "number": "14",
+     "heading": "Property of a female Hindu to be her absolute property",
+     "pdf_page": 11,
+     "children": [
+      {
+       "id": "hindu-succession-1956/s14/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "Any property possessed by a female Hindu, whether acquired before or after the commencement of this Act, shall be held by her as full owner thereof and not as a limited owner.",
+       "pdf_page": 11,
+       "children": [
+        {
+         "id": "hindu-succession-1956/s14/1/explanation-1",
+         "kind": "explanation",
+         "text": "In this sub-section, “property” includes both movable and immovable property acquired by a female Hindu by inheritance or devise, or at a partition, or in lieu of maintenance or arrears of maintenance, or by gift from any person, whether a relative or not, before, at or after her marriage, or by her own skill or exertion, or by purchase or by prescription, or in any other manner whatsoever, and also any such property held by her as stridhana immediately before the commencement of this Act.",
+         "pdf_page": 11
+        }
+       ]
+      },
+      {
+       "id": "hindu-succession-1956/s14/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Nothing contained in sub-section (1) shall apply to any property acquired by way of gift or under a will or any other instrument or under a decree or order of a civil court or under an award where the terms of the gift, will or other instrument or the decree, order or award prescribe a restricted estate in such property.",
+       "pdf_page": 11
+      }
+     ]
+    },
+    {
+     "id": "hindu-succession-1956/s15",
+     "kind": "section",
+     "number": "15",
+     "heading": "General rules of succession in the case of female Hindus",
+     "pdf_page": 11,
+     "children": [
+      {
+       "id": "hindu-succession-1956/s15/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The property of a female Hindu dying intestate shall devolve according to the rules set out in section 16,―",
+       "pdf_page": 11,
+       "children": [
+        {
+         "id": "hindu-succession-1956/s15/1/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "firstly, upon the sons and daughters (including the children of any pre-deceased son or daughter) and the husband;",
+         "pdf_page": 11
+        },
+        {
+         "id": "hindu-succession-1956/s15/1/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "secondly, upon the heirs of the husband;",
+         "pdf_page": 11
+        },
+        {
+         "id": "hindu-succession-1956/s15/1/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "thirdly, upon the mother and father;",
+         "pdf_page": 11
+        },
+        {
+         "id": "hindu-succession-1956/s15/1/d",
+         "kind": "clause",
+         "number": "d",
+         "text": "fourthly, upon the heirs of the father; and",
+         "pdf_page": 11
+        },
+        {
+         "id": "hindu-succession-1956/s15/1/e",
+         "kind": "clause",
+         "number": "e",
+         "text": "lastly, upon the heirs of the mother.",
+         "pdf_page": 11
+        }
+       ]
+      },
+      {
+       "id": "hindu-succession-1956/s15/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Notwithstanding anything contained in sub-section (1),―",
+       "pdf_page": 11,
+       "children": [
+        {
+         "id": "hindu-succession-1956/s15/2/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "any property inherited by a female Hindu from her father or mother shall devolve, in the absence of any son or daughter of the deceased (including the children of any pre-deceased son or daughter) not upon the other heirs referred in sub-section (1) in the order specified therein, but upon the heirs of the father; and",
+         "pdf_page": 11
+        },
+        {
+         "id": "hindu-succession-1956/s15/2/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "any property inherited by a female Hindu from her husband or from her father-in-law shall devolve, in the absence of any son or daughter of the deceased (including the children of any pre-deceased son or daughter) not upon the other heirs referred to in sub-section (1) in the order specified therein, but upon the heirs of the husband.",
+         "pdf_page": 11
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "hindu-succession-1956/s16",
+     "kind": "section",
+     "number": "16",
+     "heading": "Order of succession and manner of distribution among heirs of a female Hindu",
+     "text": "The order of succession among the heirs referred to in section 15 shall be, and the distribution of the intestate’s property among those heirs shall take place according to the following rules, namely:― Rule 1.―Among the heirs specified in sub-section (1) of section 15, those in one entry shall be preferred to those in any succeeding entry, and those included in the same entry shall take simultaneously. Rule 2.―If any son or daughter of the intestate had pre-deceased the intestate leaving his or her own children alive at the time of the intestate’s death, the children of such son or daughter shall take between them the share which such son or daughter would have taken if living at the intestate’s death. Rule 3.―The devolution of the property of the intestate on the heirs referred to in clauses (b), (d) and (e) of sub-section (1) and in sub-section (2) of section 15 shall be in the same order and according to the same rules as would have applied if the property had been the father’s or the mother’s or the husband’s as the case may be, and such person had died intestate in respect thereof immediately after the intestate’s death.",
+     "pdf_page": 12
+    },
+    {
+     "id": "hindu-succession-1956/s17",
+     "kind": "section",
+     "number": "17",
+     "heading": "Special provisions respecting persons governed by marumakkattayam and aliyasantana laws",
+     "text": "The provisions of sections 8, 10, 15 and 23 shall have effect in relation to persons who would have been governed by the marumakkattayam law or aliyasantana law if this Act had not been passed as if―",
+     "pdf_page": 12,
+     "children": [
+      {
+       "id": "hindu-succession-1956/s17/i",
+       "kind": "subclause",
+       "number": "i",
+       "text": "for sub-clauses (c) and (d) of section 8, the following had been substituted, namely:― “(c) thirdly, if there is no heir of any of the two classes, then upon his relatives, whether agnates or cognates.”;",
+       "pdf_page": 12
+      },
+      {
+       "id": "hindu-succession-1956/s17/ii",
+       "kind": "subclause",
+       "number": "ii",
+       "text": "for clauses (a) to (e) of sub-section (1) of section 15, the following had been substituted, namely:― “(a) firstly, upon the sons and daughters (including the children of any pre-deceased son or daughter) and the mother;",
+       "pdf_page": 12
+      },
+      {
+       "id": "hindu-succession-1956/s17/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "secondly, upon the father and the husband;",
+       "pdf_page": 12
+      },
+      {
+       "id": "hindu-succession-1956/s17/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "thirdly, upon the heirs of the mother;",
+       "pdf_page": 12
+      },
+      {
+       "id": "hindu-succession-1956/s17/d",
+       "kind": "clause",
+       "number": "d",
+       "text": "fourthly, upon the heirs of the father; and",
+       "pdf_page": 12
+      },
+      {
+       "id": "hindu-succession-1956/s17/e",
+       "kind": "clause",
+       "number": "e",
+       "text": "lastly, upon the heirs of the husband.”;",
+       "pdf_page": 12,
+       "children": [
+        {
+         "id": "hindu-succession-1956/s17/e/iii",
+         "kind": "subclause",
+         "number": "iii",
+         "text": "clause (a) of sub-section (2) of section 15 had been omitted;",
+         "pdf_page": 12
+        },
+        {
+         "id": "hindu-succession-1956/s17/e/iv",
+         "kind": "subclause",
+         "number": "iv",
+         "text": "section 23 had been omitted.",
+         "pdf_page": 12
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "hindu-succession-1956/heading-1",
+     "kind": "heading",
+     "heading": "General provisions relating to succession",
+     "pdf_page": 12,
+     "children": [
+      {
+       "id": "hindu-succession-1956/s18",
+       "kind": "section",
+       "number": "18",
+       "heading": "Full blood preferred to half blood",
+       "text": "Heirs related to an intestate by full blood shall be preferred to heirs related by half blood, if the nature of the relationship is the same in every other respect.",
+       "pdf_page": 12
+      },
+      {
+       "id": "hindu-succession-1956/s19",
+       "kind": "section",
+       "number": "19",
+       "heading": "Mode of succession of two or more heirs",
+       "text": "If two or more heirs succeed together to the property of an intestate, they shall take the property,―",
+       "pdf_page": 12,
+       "children": [
+        {
+         "id": "hindu-succession-1956/s19/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "save as otherwise expressly provided in this Act, per capita and not per stirpes; and",
+         "pdf_page": 12
+        },
+        {
+         "id": "hindu-succession-1956/s19/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "as tenants-in-common and not as joint tenants.",
+         "pdf_page": 12
+        }
+       ]
+      },
+      {
+       "id": "hindu-succession-1956/s20",
+       "kind": "section",
+       "number": "20",
+       "heading": "Right of child in womb",
+       "text": "A child who was in the womb at the time of the death of an intestate and who is subsequently born alive shall have the same right to inherit to the intestate as if he or she had been born before the death of the intestate, and the inheritance shall be deemed to vest in such a case with effect from the date of the death of the intestate.",
+       "pdf_page": 12
+      },
+      {
+       "id": "hindu-succession-1956/s21",
+       "kind": "section",
+       "number": "21",
+       "heading": "Presumption in cases of simultaneous deaths",
+       "text": "Where two persons have died in circumstances rendering it uncertain whether either of them, and if so which, survived the other, then, for all purposes affecting succession to property, it shall be presumed, until the contrary is proved, that the younger survived the elder.",
+       "pdf_page": 12
+      },
+      {
+       "id": "hindu-succession-1956/s22",
+       "kind": "section",
+       "number": "22",
+       "heading": "Preferential right to acquire property in certain cases",
+       "pdf_page": 13,
+       "children": [
+        {
+         "id": "hindu-succession-1956/s22/1",
+         "kind": "subsection",
+         "number": "1",
+         "text": "Where, after the commencement of this Act, an interest in any immovable property of an intestate, or in any business carried on by him or her, whether solely or in conjunction with others, devolves upon two or more heirs specified in class I of the Schedule, and any one of such heirs proposes to transfer his or her interest in the property or business, the other heirs shall have a preferential right to acquire the interest proposed to be transferred.",
+         "pdf_page": 13
+        },
+        {
+         "id": "hindu-succession-1956/s22/2",
+         "kind": "subsection",
+         "number": "2",
+         "text": "The consideration for which any interest in the property of the deceased may be transferred under this section shall, in the absence of any agreement between the parties, be determined by the court on application being made to it in this behalf, and if any person proposing to acquire the interest is not willing to acquire it for the consideration so determined, such person shall be liable to pay all costs of or incident to the application.",
+         "pdf_page": 13
+        },
+        {
+         "id": "hindu-succession-1956/s22/3",
+         "kind": "subsection",
+         "number": "3",
+         "text": "If there are two or more heirs specified in class I of the Schedule proposing to acquire any interest under this section, that heir who offers the highest consideration for the transfer shall be preferred.",
+         "pdf_page": 13
+        },
+        {
+         "id": "hindu-succession-1956/s22/explanation-1",
+         "kind": "explanation",
+         "text": "In this section, “court” means the court within the limits of whose jurisdiction the immovable property is situate or the business is carried on, and includes any other court which the State Government may, by notification in the Official Gazette, specify in this behalf.",
+         "pdf_page": 13
+        }
+       ]
+      },
+      {
+       "id": "hindu-succession-1956/s23",
+       "kind": "section",
+       "number": "23",
+       "heading": "Special provision respecting dwelling-houses",
+       "text": "Omitted by the Hindu Succession (Amendment) Act, 2005 (39 of 2005), s. 4 (w.e.f. 9-9-2005).",
+       "pdf_page": 13,
+       "status": "omitted"
+      },
+      {
+       "id": "hindu-succession-1956/s24",
+       "kind": "section",
+       "number": "24",
+       "heading": "Certain widows re-marrying may not inherit as widows",
+       "text": "Omitted by s. 5, ibid. (w.e.f. 9-9- 2005).",
+       "pdf_page": 13,
+       "status": "omitted"
+      },
+      {
+       "id": "hindu-succession-1956/s25",
+       "kind": "section",
+       "number": "25",
+       "heading": "Murderer disqualified",
+       "text": "A person who commits murder or abets the commission of murder shall be disqualified from inheriting the property of the person murdered, or any other property in furtherance of the succession to which he or she committed or abetted the commission of the murder.",
+       "pdf_page": 13
+      },
+      {
+       "id": "hindu-succession-1956/s26",
+       "kind": "section",
+       "number": "26",
+       "heading": "Convert’s descendants disqualified",
+       "text": "Where, before or after the commencement of this Act, a Hindu has ceased or ceases to be a Hindu by conversion to another religion, children born to him or her after such conversion and their descendants shall be disqualified from inheriting the property of any of their Hindu relatives, unless such children or descendants are Hindus at the time when the succession opens.",
+       "pdf_page": 13
+      },
+      {
+       "id": "hindu-succession-1956/s27",
+       "kind": "section",
+       "number": "27",
+       "heading": "Succession when heir disqualified",
+       "text": "If any person is disqualified from inheriting any property under this Act, it shall devolve as if such person had died before the intestate.",
+       "pdf_page": 13
+      },
+      {
+       "id": "hindu-succession-1956/s28",
+       "kind": "section",
+       "number": "28",
+       "heading": "Disease, defect, etc., not to disqualify",
+       "text": "No person shall be disqualified from succeeding to any property on the ground of any disease, defect or deformity, or save as provided in this Act, on any other ground whatsoever.",
+       "pdf_page": 13
+      }
+     ]
+    },
+    {
+     "id": "hindu-succession-1956/heading-2",
+     "kind": "heading",
+     "heading": "Escheat",
+     "pdf_page": 13,
+     "children": [
+      {
+       "id": "hindu-succession-1956/s29",
+       "kind": "section",
+       "number": "29",
+       "heading": "Failure of heirs",
+       "text": "If an intestate has left no heir qualified to succeed to his or her property in accordance with the provisions of this Act, such property shall devolve on the Government; and the Government shall take the property subject to all the obligations and liabilities to which an heir would have been subject.",
+       "pdf_page": 13
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hindu-succession-1956/ch3",
+   "kind": "chapter",
+   "number": "III",
+   "heading": "TESTAMENTARY SUCCESSION",
+   "pdf_page": 15,
+   "children": [
+    {
+     "id": "hindu-succession-1956/s30",
+     "kind": "section",
+     "number": "30",
+     "heading": "Testamentary succession",
+     "text": "Any Hindu may dispose of by will or other testamentary disposition any property, which is capable of being so disposed of by him or by her, in accordance with the provisions of the Indian Succession Act, 1925 (39 of 1925), or any other law for the time being in force and applicable to Hindus.",
+     "pdf_page": 15,
+     "amendment_notes": [
+      "The brackets and figure “(1)” omitted by Act 58 of 1960, s. 3 and Sch. II (w.e.f. 26-12-1960).",
+      "Subs. by Act 39 of 2005, s. 6, for “disposed of by him” (w.e.f. 9-9-2005)."
+     ],
+     "children": [
+      {
+       "id": "hindu-succession-1956/s30/explanation-1",
+       "kind": "explanation",
+       "text": "The interest of a male Hindu in a Mitakshara coparcenary property or the interest of a member of a tarwad, tavazhi, illom, kutumba or kavaru in the property of the tarwad, tavazhi, illom, kutumba or kavaru shall, notwithstanding anything contained in this Act or in any other law for the time being in force, be deemed to be property capable of being disposed of by him or by her within the meaning of this section.",
+       "pdf_page": 15,
+       "amendment_notes": [
+        "Subs. by Act 56 of 1974, s. 3 and Sch. II for “sub-section” (w.e.f. 20-12-1974).",
+        "Omitted by Act 78 of 1956, s. 29 (w.e.f. 21-12-1956)."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hindu-succession-1956/ch4",
+   "kind": "chapter",
+   "number": "IV",
+   "heading": "REPEALS",
+   "pdf_page": 15,
+   "children": [
+    {
+     "id": "hindu-succession-1956/s31",
+     "kind": "section",
+     "number": "31",
+     "heading": "Repeals",
+     "text": "Rep. by the Repealing and Amending Act, 1960 (58 of 1960), s. 2 and Sch. I (w.e.f. 26-12-1960).",
+     "pdf_page": 15,
+     "status": "repealed"
+    }
+   ]
+  },
+  {
+   "id": "hindu-succession-1956/sch1",
+   "kind": "schedule",
+   "text": "(See section 8) HEIRS IN CLASS I AND CLASS II Class I Son; daughter; widow; mother; son of a pre-deceased son; daughter of a pre-deceased son; son of a pre-deceased daughter; daughter of a pre-deceased daughter; widow of a pre-deceased son; son of a pre-deceased son of a pre-deceased son; daughter of a pre-deceased son of a pre-deceased son; widow of a pre-deceased son of a pre-deceased son son of a pre-deceased daughter of a pre-deceased daughter; daughter of a pre-deceased daughter of a pre-deceased daughter; daughter of a pre-deceased son of a pre-deceased daughter; daughter of a pre-deceased daughter of a pre-deceased son. Class II I. Father. II. (1) Son’s daughter’s son, (2) son’s daughter’s daughter, (3) brother, (4) sister. III. (1) Daughter’s son’s son, (2) daughter’s son’s daughter, (3) daughter’s daughter’s son,",
+   "pdf_page": 16,
+   "amendment_notes": [
+    "Added by Act 39 of 2005, s. 7 (w.e.f. 9-9-2005)."
+   ],
+   "children": [
+    {
+     "id": "hindu-succession-1956/sch1/4",
+     "kind": "subsection",
+     "number": "4",
+     "text": "daughter’s daughter’s daughter. IV. (1) Brother’s son, (2) sister’s son, (3) brother’s daughter, (4) sister’s daughter. V. Father’s father; father’s mother. VI. Father’s widow; brother’s widow. VII. Father’s brother; father’s sister. VIII. Mother’s father; mother’s mother. IX. Mother’s brother; mother’s sister.",
+     "pdf_page": 16,
+     "children": [
+      {
+       "id": "hindu-succession-1956/sch1/4/explanation-1",
+       "kind": "explanation",
+       "text": "In this Schedule, references to a brother or sister do not include references to a brother or sister by uterine blood.",
+       "pdf_page": 16
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

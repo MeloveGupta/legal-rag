@@ -1,0 +1,774 @@
+{
+ "id": "delimitation-2026",
+ "title": "The Delimitation Act, 2026",
+ "cite_as": "Delimitation Act, 2026",
+ "aliases": [
+  "Delimitation Act"
+ ],
+ "act_number": "23 of 2026",
+ "year": 2026,
+ "status": "in_force",
+ "source": {
+  "url": "https://indiacode.gov.in/server/api/core/bitstreams/870ce297-b62c-40bc-a033-31a6ae2dbdf4/content",
+  "publisher": "India Code, Legislative Department, Government of India",
+  "sha256": "54edc5494ae54ed7ac3969eeda16c39e07143a9aac743704e47485e3b492b8b0",
+  "retrieved_on": "2026-12-24"
+ },
+ "printed_contents": [
+  {
+   "number": "1",
+   "heading": "Short title and commencement"
+  },
+  {
+   "number": "2",
+   "heading": "Definitions"
+  },
+  {
+   "number": "3",
+   "heading": "Constitution of Delimitation Commission"
+  },
+  {
+   "number": "4",
+   "heading": "Duties of Commission"
+  },
+  {
+   "number": "5",
+   "heading": "Associate members"
+  },
+  {
+   "number": "6",
+   "heading": "Casual vacancies"
+  },
+  {
+   "number": "7",
+   "heading": "Procedure and powers of Commission"
+  },
+  {
+   "number": "8",
+   "heading": "Readjustment of number of seats"
+  },
+  {
+   "number": "9",
+   "heading": "Delimitation of constituencies"
+  },
+  {
+   "number": "10",
+   "heading": "Special provision for reservation for women"
+  },
+  {
+   "number": "11",
+   "heading": "Publication of orders and their date of operation"
+  },
+  {
+   "number": "12",
+   "heading": "Power to maintain delimitation orders up-to-date"
+  },
+  {
+   "number": "13",
+   "heading": "Act to have overriding effect"
+  },
+  {
+   "number": "14",
+   "heading": "Repeal"
+  }
+ ],
+ "provisions": [
+  {
+   "id": "delimitation-2026/preamble",
+   "kind": "preamble",
+   "text": "An Act to give effect to the reservation of seats for women in the House of the People and Legislative Assemblies of the States and Union territories and to provide for the readjustment of the allocation of seats in the House of the People to the States and Union territories, the total number of seats in the Legislative Assembly of each State and Union territory and the division of each State and each Union territory having a Legislative Assembly into territorial constituencies for elections to the House of the People and Legislative Assemblies of the States and Union territories and for matters connected therewith. BE it enacted by Parliament in the Seventy-seventh Year of the Republic of India as follows:—",
+   "pdf_page": 4
+  },
+  {
+   "id": "delimitation-2026/s1",
+   "kind": "section",
+   "number": "1",
+   "heading": "Short title and commencement",
+   "pdf_page": 4,
+   "children": [
+    {
+     "id": "delimitation-2026/s1/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "This Act may be called the Delimitation Act, 2026.",
+     "pdf_page": 4
+    },
+    {
+     "id": "delimitation-2026/s1/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "It shall come into force on such date as the Central Government may, by notification in the Official Gazette, appoint.",
+     "pdf_page": 4,
+     "amendment_notes": [
+      "12th day of December, 2026, vide Notifn. No. S.O. 6788 (E), dated 12th December, 2026, see Gazette of India, Extraordinary, Part II, s. 3 (ii)."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "delimitation-2026/s2",
+   "kind": "section",
+   "number": "2",
+   "heading": "Definitions",
+   "text": "In this Act, unless the context otherwise requires,—",
+   "pdf_page": 4,
+   "children": [
+    {
+     "id": "delimitation-2026/s2/a",
+     "kind": "clause",
+     "number": "a",
+     "text": "“article” means an article of the Constitution;",
+     "pdf_page": 4
+    },
+    {
+     "id": "delimitation-2026/s2/b",
+     "kind": "clause",
+     "number": "b",
+     "text": "“associate member” means a member nominated under section 5;",
+     "pdf_page": 4
+    },
+    {
+     "id": "delimitation-2026/s2/c",
+     "kind": "clause",
+     "number": "c",
+     "text": "“Commission” means the Delimitation Commission constituted under section 3;",
+     "pdf_page": 4
+    },
+    {
+     "id": "delimitation-2026/s2/d",
+     "kind": "clause",
+     "number": "d",
+     "text": "“Election Commission” means the Election Commission referred to in article 324;",
+     "pdf_page": 4
+    },
+    {
+     "id": "delimitation-2026/s2/e",
+     "kind": "clause",
+     "number": "e",
+     "text": "“latest census figures” means the latest census figures published as on the date of the commencement of this Act;",
+     "pdf_page": 4
+    },
+    {
+     "id": "delimitation-2026/s2/f",
+     "kind": "clause",
+     "number": "f",
+     "text": "“member” means a member of the Commission and includes the Chairperson;",
+     "pdf_page": 4
+    },
+    {
+     "id": "delimitation-2026/s2/g",
+     "kind": "clause",
+     "number": "g",
+     "text": "“notification” means notification published in the Official Gazette;",
+     "pdf_page": 4
+    },
+    {
+     "id": "delimitation-2026/s2/h",
+     "kind": "clause",
+     "number": "h",
+     "text": "“State” includes a Union territory having a Legislative Assembly.",
+     "pdf_page": 4
+    }
+   ]
+  },
+  {
+   "id": "delimitation-2026/s3",
+   "kind": "section",
+   "number": "3",
+   "heading": "Constitution of Delimitation Commission",
+   "pdf_page": 4,
+   "children": [
+    {
+     "id": "delimitation-2026/s3/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "As soon as may be after the commencement of this Act, the Central Government shall, by notification, constitute a Commission to be called the Delimitation Commission.",
+     "pdf_page": 4
+    },
+    {
+     "id": "delimitation-2026/s3/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "The Commission shall comprise of the following members, namely:—",
+     "pdf_page": 4,
+     "children": [
+      {
+       "id": "delimitation-2026/s3/2/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "one member, who shall be a person who is or has been a Judge of the Supreme Court, to be appointed by the Central Government, as the Chairperson of the Commission;",
+       "pdf_page": 4
+      },
+      {
+       "id": "delimitation-2026/s3/2/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "the Chief Election Commissioner or an Election Commissioner nominated by the Chief Election Commissioner, ex officio:",
+       "pdf_page": 4,
+       "children": [
+        {
+         "id": "delimitation-2026/s3/2/b/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that after the nomination of an Election Commissioner as a member under this clause, no further nomination under this clause shall be made except to fill the casual vacancy of such member under section 6; and",
+         "pdf_page": 5
+        }
+       ]
+      },
+      {
+       "id": "delimitation-2026/s3/2/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "the State Election Commissioner of the State concerned, ex officio.",
+       "pdf_page": 5
+      },
+      {
+       "id": "delimitation-2026/s3/2/explanation-1",
+       "kind": "explanation",
+       "text": "For the purposes of clause (c), the State Election Commissioner of the State concerned,— (i) in respect of the duties of the Commission relating to a State (other than the States of Meghalaya and Nagaland), means the State Election Commissioner appointed by the Governor of that State under clause (1) of article 243K; and (ii) in respect of the duties of the Commission relating to the States of Meghalaya and Nagaland, means a person nominated by the Governor of that State for such purposes.",
+       "pdf_page": 5
+      }
+     ]
+    },
+    {
+     "id": "delimitation-2026/s3/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "The Central Government may, by notification, specify the term of the Commission:",
+     "pdf_page": 5,
+     "children": [
+      {
+       "id": "delimitation-2026/s3/3/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that the Central Government may, on the request of the Commission, extend the term of the Commission by such further period as it may consider necessary.",
+       "pdf_page": 5
+      }
+     ]
+    },
+    {
+     "id": "delimitation-2026/s3/4",
+     "kind": "subsection",
+     "number": "4",
+     "text": "The Election Commission shall act as Delimitation Commission for the purpose of delimiting constituencies in the Legislative Assembly of the Union territory of Jammu and Kashmir falling under the occupation of Pakistan, when the area of the Union territory of Jammu and Kashmir under the occupation of Pakistan ceases to be so occupied.",
+     "pdf_page": 5
+    }
+   ]
+  },
+  {
+   "id": "delimitation-2026/s4",
+   "kind": "section",
+   "number": "4",
+   "heading": "Duties of Commission",
+   "text": "It shall be the duty of the Commission to readjust,—",
+   "pdf_page": 5,
+   "children": [
+    {
+     "id": "delimitation-2026/s4/a",
+     "kind": "clause",
+     "number": "a",
+     "text": "the allocation of seats in the House of the People to the States and Union territories and the total number of seats in the Legislative Assembly of each State, in accordance with the provisions of this Act; and",
+     "pdf_page": 5
+    },
+    {
+     "id": "delimitation-2026/s4/b",
+     "kind": "clause",
+     "number": "b",
+     "text": "the division of each State and Union territory into territorial constituencies, on the basis of the latest census figures, for the purpose of elections to the House of the People and to the Legislative Assemblies:",
+     "pdf_page": 5
+    },
+    {
+     "id": "delimitation-2026/s4/proviso-1",
+     "kind": "proviso",
+     "text": "Provided that where on such readjustment only one seat is allocated in the House of the People to a State or Union territory, the whole of that State or Union territory shall form one territorial constituency for the purpose of elections to the House of the People from that State or Union territory.",
+     "pdf_page": 5
+    }
+   ]
+  },
+  {
+   "id": "delimitation-2026/s5",
+   "kind": "section",
+   "number": "5",
+   "heading": "Associate members",
+   "pdf_page": 5,
+   "children": [
+    {
+     "id": "delimitation-2026/s5/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "The Commission shall associate with itself for the purpose of assisting it in its duties in respect of each State, ten persons, five of whom shall be members of the House of the People representing that State and five shall be members of the Legislative Assembly of that State:",
+     "pdf_page": 5,
+     "children": [
+      {
+       "id": "delimitation-2026/s5/1/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that where the number of members of the House of the People representing any State is five or less, then, all such members shall be the associate members for that State and in the latter case the total number of associate members shall be less than ten by such number as by which the total number of members of the House of the People representing that State is less than five.",
+       "pdf_page": 5
+      }
+     ]
+    },
+    {
+     "id": "delimitation-2026/s5/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "The persons to be so associated from each State shall be nominated, in the case of the members of the House of the People, by the Speaker of that House, and in the case of members of a Legislative Assembly, by the Speaker of that Assembly, having due regard to the composition of the House or, as the case may be, of the Assembly.",
+     "pdf_page": 5
+    },
+    {
+     "id": "delimitation-2026/s5/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "The first nominations to be made under sub-section (2) shall be—",
+     "pdf_page": 5,
+     "children": [
+      {
+       "id": "delimitation-2026/s5/3/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "made by the Speakers of the Legislative Assemblies within one month, and by the Speaker of the House of the People within two months, from the date of notification issued under sub-section (1) of section 3; and",
+       "pdf_page": 6
+      },
+      {
+       "id": "delimitation-2026/s5/3/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "communicated to the Chief Election Commissioner, and where the nominations are made by the Speaker of a Legislative Assembly, also to the Speaker of the House of the People.",
+       "pdf_page": 6
+      }
+     ]
+    },
+    {
+     "id": "delimitation-2026/s5/4",
+     "kind": "subsection",
+     "number": "4",
+     "text": "None of the associate members shall have a right to vote or to sign any decision of the Commission.",
+     "pdf_page": 6
+    },
+    {
+     "id": "delimitation-2026/s5/5",
+     "kind": "subsection",
+     "number": "5",
+     "text": "The Commission shall have power to call upon—",
+     "pdf_page": 6,
+     "children": [
+      {
+       "id": "delimitation-2026/s5/5/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "the Registrar-General and Census Commissioner, India or his nominee; or",
+       "pdf_page": 6
+      },
+      {
+       "id": "delimitation-2026/s5/5/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "the Surveyor General of India or his nominee; or",
+       "pdf_page": 6
+      },
+      {
+       "id": "delimitation-2026/s5/5/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "any other officer of the Central Government or State Government; or",
+       "pdf_page": 6
+      },
+      {
+       "id": "delimitation-2026/s5/5/d",
+       "kind": "clause",
+       "number": "d",
+       "text": "any expert in geographical information system; or",
+       "pdf_page": 6
+      },
+      {
+       "id": "delimitation-2026/s5/5/e",
+       "kind": "clause",
+       "number": "e",
+       "text": "any other person, whose expertise and knowledge are considered necessary by the Commission to provide assistance to it in addition to the assistance provided by the persons referred to in sub-section (1) and the officers and persons so called upon shall be duty bound to assist the Commission.",
+       "pdf_page": 6
+      }
+     ]
+    },
+    {
+     "id": "delimitation-2026/s5/6",
+     "kind": "subsection",
+     "number": "6",
+     "text": "One of the Secretaries to the Election Commission, to be nominated by the Election Commission, shall be the ex officio Secretary of the Commission and shall discharge his functions with the assistance of the employees of the Election Commission under the supervision of the Chairperson of the Commission.",
+     "pdf_page": 6
+    }
+   ]
+  },
+  {
+   "id": "delimitation-2026/s6",
+   "kind": "section",
+   "number": "6",
+   "heading": "Casual vacancies",
+   "text": "If the office of the Chairperson or of a member or of an associate member falls vacant owing to his death or resignation, it shall be filled as soon as may be practicable by the Central Government or the Speaker concerned under and in accordance with the provisions of section 3 or, as the case may be, of section 5.",
+   "pdf_page": 6
+  },
+  {
+   "id": "delimitation-2026/s7",
+   "kind": "section",
+   "number": "7",
+   "heading": "Procedure and powers of Commission",
+   "pdf_page": 6,
+   "children": [
+    {
+     "id": "delimitation-2026/s7/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "The Commission shall determine its own procedure and shall, in the performance of its functions, have all the powers of a civil court under the Code of Civil Procedure, 1908 (5 of 1908), while trying a suit, in respect of the following matters, namely:—",
+     "pdf_page": 6,
+     "children": [
+      {
+       "id": "delimitation-2026/s7/1/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "summoning and enforcing the attendance of witnesses;",
+       "pdf_page": 6
+      },
+      {
+       "id": "delimitation-2026/s7/1/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "requiring the production of any document; and",
+       "pdf_page": 6
+      },
+      {
+       "id": "delimitation-2026/s7/1/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "requisitioning any public record from any court or office.",
+       "pdf_page": 6
+      }
+     ]
+    },
+    {
+     "id": "delimitation-2026/s7/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "The Commission shall have power to require any person to furnish any information on such points or matters as in the opinion of the Commission may be useful for, or relevant to, any matter under the consideration of the Commission.",
+     "pdf_page": 6
+    },
+    {
+     "id": "delimitation-2026/s7/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "The Commission may authorise any of its members to exercise any of the powers conferred on it by clauses (a) to (c) of sub-section (1) and sub-section (2), and any order made or act done in exercise of any of those powers by the member authorised by the Commission in that behalf shall be deemed to be the order or act, as the case may be, of the Commission.",
+     "pdf_page": 6
+    },
+    {
+     "id": "delimitation-2026/s7/4",
+     "kind": "subsection",
+     "number": "4",
+     "text": "If there is a difference of opinion among the members, the opinion of the majority shall prevail, and acts and orders of the Commission shall be expressed in terms of the views of the majority.",
+     "pdf_page": 6
+    },
+    {
+     "id": "delimitation-2026/s7/5",
+     "kind": "subsection",
+     "number": "5",
+     "text": "The Commission as well as any group of associate members shall have power to act notwithstanding the temporary absence of a member or associate member or the existence of a vacancy in the Commission or in that or any other group of associate members; and no act or proceeding of the Commission or of any group of associate members shall be invalid or called in question on the ground, merely of such temporary absence or of the existence of such vacancy.",
+     "pdf_page": 7
+    },
+    {
+     "id": "delimitation-2026/s7/6",
+     "kind": "subsection",
+     "number": "6",
+     "text": "The Commission shall be deemed to be a civil court for the purposes of sections 384 and 385 of the Bharatiya Nagarik Suraksha Sanhita, 2023 (46 of 2023).",
+     "pdf_page": 7,
+     "children": [
+      {
+       "id": "delimitation-2026/s7/6/explanation-1",
+       "kind": "explanation",
+       "text": "For the purposes of enforcing the attendance of witnesses, the local limits of the jurisdiction of the Commission shall be the limits of the territory of India.",
+       "pdf_page": 7
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "delimitation-2026/s8",
+   "kind": "section",
+   "number": "8",
+   "heading": "Readjustment of number of seats",
+   "text": "The Commission shall, having regard to the provisions of articles 81, 82, 170, sub-clause (b) and sub-clause (bc) of clause (2) of article 239AA, articles 330, 330A, 332, 332A and 334A, and also in relation to the Union territory of Puducherry, the National Capital Territory of Delhi and the Union territory of Jammu and Kashmir, having regard to the relevant provisions of the Government of Union Territories Act, 1963 (20 of 1963), the Government of National Capital Territory of Delhi Act, 1991 (1 of 1992) and the Jammu and Kashmir Reorganisation Act, 2019 (34 of 2019), respectively, by order, determine,—",
+   "pdf_page": 7,
+   "children": [
+    {
+     "id": "delimitation-2026/s8/a",
+     "kind": "clause",
+     "number": "a",
+     "text": "the number of seats in the House of the People to be allocated to each State and Union territory and the number of seats, if any, to be reserved for the Scheduled Castes and the Scheduled Tribes;",
+     "pdf_page": 7
+    },
+    {
+     "id": "delimitation-2026/s8/b",
+     "kind": "clause",
+     "number": "b",
+     "text": "the total number of seats to be assigned to the Legislative Assembly of each State and the number of seats, if any, to be reserved for the Scheduled Castes and the Scheduled Tribes; and",
+     "pdf_page": 7
+    },
+    {
+     "id": "delimitation-2026/s8/c",
+     "kind": "clause",
+     "number": "c",
+     "text": "the reservation of as nearly as may be, one-third of the total number of seats in the House of the People and the Legislative Assemblies of the States for women, including women belonging to the Scheduled Castes and the Scheduled Tribes:",
+     "pdf_page": 7
+    },
+    {
+     "id": "delimitation-2026/s8/proviso-1",
+     "kind": "proviso",
+     "text": "Provided that the total number of seats assigned to the Legislative Assembly of any State under this section shall be an integral multiple of the number of seats in the House of the People allocated to that State:",
+     "pdf_page": 7
+    },
+    {
+     "id": "delimitation-2026/s8/proviso-2",
+     "kind": "proviso",
+     "text": "Provided further that the seats reserved for women in the House of the People and the Legislative Assemblies of the States, including women belonging to the Scheduled Castes and the Scheduled Tribes, shall be allotted by rotation in a State or a Union territory, as the Commission may deem fit:",
+     "pdf_page": 7
+    },
+    {
+     "id": "delimitation-2026/s8/proviso-3",
+     "kind": "proviso",
+     "text": "Provided also that seats reserved for women belonging to the Scheduled Castes and the Scheduled Tribes shall be rotated within the constituencies reserved for the Scheduled Castes or the Scheduled Tribes, as the case may be.",
+     "pdf_page": 7
+    }
+   ]
+  },
+  {
+   "id": "delimitation-2026/s9",
+   "kind": "section",
+   "number": "9",
+   "heading": "Delimitation of constituencies",
+   "pdf_page": 7,
+   "children": [
+    {
+     "id": "delimitation-2026/s9/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "The Commission shall, in the manner herein provided, distribute the seats in the House of the People allocated to each State and Union territory and the seats assigned to the Legislative Assembly of each State to single-member territorial constituencies and delimit them on the basis of the latest census figures, having regard to the provisions of the Constitution, the provisions of the Acts specified in section 8 and the following provisions, namely:—",
+     "pdf_page": 7,
+     "children": [
+      {
+       "id": "delimitation-2026/s9/1/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "all constituencies shall, as far as practicable, be geographically compact areas, and in delimiting them regard shall be had to physical features, existing boundaries of administrative units, facilities of communication and public convenience;",
+       "pdf_page": 7
+      },
+      {
+       "id": "delimitation-2026/s9/1/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "every Assembly constituency shall be so delimited as to fall wholly within one Parliamentary constituency;",
+       "pdf_page": 8
+      },
+      {
+       "id": "delimitation-2026/s9/1/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "constituencies in which seats are reserved for the Scheduled Castes shall be distributed in different parts of the State and located, as far as practicable, in those areas where the proportion of their population to the total is comparatively large;",
+       "pdf_page": 8
+      },
+      {
+       "id": "delimitation-2026/s9/1/d",
+       "kind": "clause",
+       "number": "d",
+       "text": "constituencies in which seats are reserved for the Scheduled Tribes shall, as far as practicable, be located in areas where the proportion of their population to the total is the largest; and",
+       "pdf_page": 8
+      },
+      {
+       "id": "delimitation-2026/s9/1/e",
+       "kind": "clause",
+       "number": "e",
+       "text": "constituencies in which seats are reserved for the women including women belonging to the Scheduled Castes and the Scheduled Tribes, and rotation of such seats.",
+       "pdf_page": 8
+      }
+     ]
+    },
+    {
+     "id": "delimitation-2026/s9/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "The Commission shall—",
+     "pdf_page": 8,
+     "children": [
+      {
+       "id": "delimitation-2026/s9/2/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "publish its proposals for the delimitation of constituencies, together with the dissenting proposals, if any, of any associate member who desires publication thereof, in the Gazette of India and in the Official Gazettes of all the States concerned and also in such other manner as it thinks fit;",
+       "pdf_page": 8
+      },
+      {
+       "id": "delimitation-2026/s9/2/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "specify a date on or after which the proposals shall be further considered by it;",
+       "pdf_page": 8
+      },
+      {
+       "id": "delimitation-2026/s9/2/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "consider all objections and suggestions which may have been received by it before the date so specified, and for the purpose of such consideration, hold one or more public sittings at such place or places in each State as it thinks fit; and",
+       "pdf_page": 8
+      },
+      {
+       "id": "delimitation-2026/s9/2/d",
+       "kind": "clause",
+       "number": "d",
+       "text": "thereafter by one or more orders determine—",
+       "pdf_page": 8,
+       "children": [
+        {
+         "id": "delimitation-2026/s9/2/d/i",
+         "kind": "subclause",
+         "number": "i",
+         "text": "the delimitation of Parliamentary constituencies; and",
+         "pdf_page": 8
+        },
+        {
+         "id": "delimitation-2026/s9/2/d/ii",
+         "kind": "subclause",
+         "number": "ii",
+         "text": "the delimitation of Assembly constituencies, of each State.",
+         "pdf_page": 8
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "delimitation-2026/s10",
+   "kind": "section",
+   "number": "10",
+   "heading": "Special provision for reservation for women",
+   "text": "Notwithstanding anything contained in this Act, for the purpose of giving immediate effect to the reservation of seats for women in the House of the People and the Legislative Assembly of a State under article 334A of the Constitution, there shall be an increase of fifty per cent. in—",
+   "pdf_page": 8,
+   "children": [
+    {
+     "id": "delimitation-2026/s10/a",
+     "kind": "clause",
+     "number": "a",
+     "text": "the number of seats allocated to each State and Union territory in the House of the People; and",
+     "pdf_page": 8
+    },
+    {
+     "id": "delimitation-2026/s10/b",
+     "kind": "clause",
+     "number": "b",
+     "text": "the total number of seats in the Legislative Assembly of each State, over and above the number of seats existing immediately before the commencement of this Act.",
+     "pdf_page": 8
+    }
+   ]
+  },
+  {
+   "id": "delimitation-2026/s11",
+   "kind": "section",
+   "number": "11",
+   "heading": "Publication of orders and their date of operation",
+   "pdf_page": 8,
+   "children": [
+    {
+     "id": "delimitation-2026/s11/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "The Commission shall cause each of its orders made under section 8 or section 9 to be published in the Gazette of India and in the Official Gazettes of the States concerned and simultaneously cause such orders to be published at least in two vernacular newspapers and publicise on radio, television and other possible media available to the public and after such publication in the Official Gazettes of the States concerned, every District Election Officer shall cause to be affixed, the Gazette version of such orders relating to the area under his jurisdiction, on a conspicuous part of his office for public notice.",
+     "pdf_page": 8
+    },
+    {
+     "id": "delimitation-2026/s11/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "Upon publication in the Gazette of India, every such order shall have the force of law and shall not be called in question in any court.",
+     "pdf_page": 8
+    },
+    {
+     "id": "delimitation-2026/s11/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "As soon as may be after such publication, every such order shall be laid before the House of the People and the Legislative Assemblies of the States concerned.",
+     "pdf_page": 8
+    },
+    {
+     "id": "delimitation-2026/s11/4",
+     "kind": "subsection",
+     "number": "4",
+     "text": "Subject to the provisions of sub-section (5), the readjustment of representation of the several territorial constituencies in the House of the People or in the Legislative Assembly of a State and the delimitation of those constituencies provided for in any such order shall apply in relation to every election to the House or to the Assembly, as the case may be, held after the publication in the Gazette of India of that order and shall so apply in supersession of the provisions relating to such representation and delimitation contained in any other law for the time being in force or any order or notification issued under such law in so far as such representation and delimitation are inconsistent with the provisions of this Act.",
+     "pdf_page": 9
+    },
+    {
+     "id": "delimitation-2026/s11/5",
+     "kind": "subsection",
+     "number": "5",
+     "text": "Nothing in this section shall affect the representation in the House of the People or in the Legislative Assembly of a State until the dissolution of the House or of the Assembly, as the case may be, existing on the date of publication in the Gazette of India of the final order or orders of the Commission relating to the delimitation of Parliamentary constituencies or, as the case may be, of the Assembly constituencies of that State and any bye-election to fill any vacancy in such House or in any such Assembly shall be held on the basis of the provisions of the laws and orders superseded by sub-section (4) as if the said provisions had not been superseded.",
+     "pdf_page": 9
+    },
+    {
+     "id": "delimitation-2026/s11/6",
+     "kind": "subsection",
+     "number": "6",
+     "text": "The Commission shall endeavour to complete and publish each of its orders referred to in sub-section (1) in the manner provided in that sub-section, within the term specified in the notification issued under sub-section (3) of section 3.",
+     "pdf_page": 9
+    }
+   ]
+  },
+  {
+   "id": "delimitation-2026/s12",
+   "kind": "section",
+   "number": "12",
+   "heading": "Power to maintain delimitation orders up-to-date",
+   "pdf_page": 9,
+   "children": [
+    {
+     "id": "delimitation-2026/s12/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "The Election Commission may, from time to time, by notification in the Gazette of India and in the Official Gazette of the State concerned,—",
+     "pdf_page": 9,
+     "children": [
+      {
+       "id": "delimitation-2026/s12/1/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "correct any printing mistake in any of the orders made by the Commission under section 9 or any error arising therein from an inadvertent slip or omission; and",
+       "pdf_page": 9
+      },
+      {
+       "id": "delimitation-2026/s12/1/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "where the boundaries or name of any district or any territorial division mentioned in any of the said orders are or is altered, make such amendments as appear to it to be necessary or expedient for bringing the orders up-to-date, so, however, that the boundaries or areas or extent of any constituency shall not be changed by any such notification.",
+       "pdf_page": 9
+      }
+     ]
+    },
+    {
+     "id": "delimitation-2026/s12/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "Every notification under this section shall be laid, as soon as may be after it is issued, before the House of the People and the Legislative Assembly of the State concerned.",
+     "pdf_page": 9
+    }
+   ]
+  },
+  {
+   "id": "delimitation-2026/s13",
+   "kind": "section",
+   "number": "13",
+   "heading": "Act to have overriding effect",
+   "text": "The provisions of this Act shall have overriding effect, notwithstanding anything contained in any other law for the time being in force, in respect of duties, powers and functions of the Commission under this Act.",
+   "pdf_page": 9
+  },
+  {
+   "id": "delimitation-2026/s14",
+   "kind": "section",
+   "number": "14",
+   "heading": "Repeal",
+   "text": "The Delimitation Act, 2002 (33 of 2002) is hereby repealed.",
+   "pdf_page": 9
+  }
+ ]
+}

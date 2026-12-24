@@ -1,0 +1,1363 @@
+{
+ "id": "indian-council-world-affairs-2001",
+ "title": "The Indian Council of World Affairs Act, 2001",
+ "cite_as": "Indian Council of World Affairs Act, 2001",
+ "aliases": [
+  "Indian Council of World Affairs Act",
+  "Council of World Affairs Act"
+ ],
+ "act_number": "29 of 2001",
+ "year": 2001,
+ "status": "in_force",
+ "in_force_from": "2000-09-01",
+ "source": {
+  "url": "https://indiacode.gov.in/server/api/core/bitstreams/8fdf9381-8ccc-4c2d-8481-5f32a6667ffb/content",
+  "publisher": "India Code, Legislative Department, Government of India",
+  "sha256": "c15d1f7adec6b95bb228c4a2490b0574ff13a31a4e74a9e5d545328fc92889e7",
+  "retrieved_on": "2026-12-24"
+ },
+ "printed_contents": [
+  {
+   "number": "1",
+   "heading": "Short title and commencement"
+  },
+  {
+   "number": "2",
+   "heading": "Declaration of the Indian Council of World Affairs as institution of national importance"
+  },
+  {
+   "number": "3",
+   "heading": "Definitions"
+  },
+  {
+   "number": "4",
+   "heading": "Incorporation of the Council"
+  },
+  {
+   "number": "5",
+   "heading": "Transfer of assets and liabilities of the existing Council to the Council"
+  },
+  {
+   "number": "6",
+   "heading": "Obligation to transfer property or assets"
+  },
+  {
+   "number": "7",
+   "heading": "Composition of the Council"
+  },
+  {
+   "number": "8",
+   "heading": "Term of office and vacancies among members"
+  },
+  {
+   "number": "9",
+   "heading": "Powers and functions of President"
+  },
+  {
+   "number": "10",
+   "heading": "Powers and functions of Vice-Presidents"
+  },
+  {
+   "number": "11",
+   "heading": "Allowances of members"
+  },
+  {
+   "number": "12",
+   "heading": "Meetings of Council"
+  },
+  {
+   "number": "13",
+   "heading": "Objects of Council"
+  },
+  {
+   "number": "14",
+   "heading": "Governing Body and other committees of Council"
+  },
+  {
+   "number": "15",
+   "heading": "Staff of Council"
+  },
+  {
+   "number": "16",
+   "heading": "Functions of Council"
+  },
+  {
+   "number": "17",
+   "heading": "Payment to Council"
+  },
+  {
+   "number": "18",
+   "heading": "Fund of Council"
+  },
+  {
+   "number": "19",
+   "heading": "Budget of Council"
+  },
+  {
+   "number": "20",
+   "heading": "Accounts and audit"
+  },
+  {
+   "number": "21",
+   "heading": "Annual report"
+  },
+  {
+   "number": "22",
+   "heading": "Authentication of orders and instruments of Council"
+  },
+  {
+   "number": "23",
+   "heading": "Vacancy, etc., not to invalidate proceedings of the Council"
+  },
+  {
+   "number": "23A",
+   "heading": "Transitory provision"
+  },
+  {
+   "number": "24",
+   "heading": "Reports, returns and information"
+  },
+  {
+   "number": "25",
+   "heading": "Power to make rules"
+  },
+  {
+   "number": "26",
+   "heading": "Power to make regulations"
+  },
+  {
+   "number": "27",
+   "heading": "Rules and regulations to be laid before Parliament"
+  },
+  {
+   "number": "28",
+   "heading": "Power to remove difficulties"
+  },
+  {
+   "number": "28A",
+   "heading": "Power to remove difficulties"
+  },
+  {
+   "number": "29",
+   "heading": "Repeal and saving"
+  }
+ ],
+ "provisions": [
+  {
+   "id": "indian-council-world-affairs-2001/preamble",
+   "kind": "preamble",
+   "text": "An Act to declare the Indian Council of World Affairs to be an institution of national importance and to provide for its incorporation and matters connected therewith. BE it enacted by Parliament in the Fifty-second Year of the Republic of India as follows: —",
+   "pdf_page": 5
+  },
+  {
+   "id": "indian-council-world-affairs-2001/s1",
+   "kind": "section",
+   "number": "1",
+   "heading": "Short title and commencement",
+   "pdf_page": 5,
+   "children": [
+    {
+     "id": "indian-council-world-affairs-2001/s1/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "This Act may be called the Indian Council of World Affairs Act, 2001.",
+     "pdf_page": 5
+    },
+    {
+     "id": "indian-council-world-affairs-2001/s1/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "Save as otherwise provided in this Act, it shall be deemed to have come into force on the 1st day of September, 2000.",
+     "pdf_page": 5
+    }
+   ]
+  },
+  {
+   "id": "indian-council-world-affairs-2001/s2",
+   "kind": "section",
+   "number": "2",
+   "heading": "Declaration of the Indian Council of World Affairs as institution of national importance",
+   "text": "Whereas the objects of the Indian Council of World Affairs, a society registered under the Societies Registration Act, 1860 (21 of 1860) are such as to make the institution one of national importance, it is hereby declared that the institution, known as the Indian Council of World Affairs, is an institution of national importance.",
+   "pdf_page": 5
+  },
+  {
+   "id": "indian-council-world-affairs-2001/s3",
+   "kind": "section",
+   "number": "3",
+   "heading": "Definitions",
+   "text": "In this Act, unless the context otherwise requires,—",
+   "pdf_page": 5,
+   "children": [
+    {
+     "id": "indian-council-world-affairs-2001/s3/a",
+     "kind": "clause",
+     "number": "a",
+     "text": "“appointed day” means the date of commencement of this Act;",
+     "pdf_page": 5
+    },
+    {
+     "id": "indian-council-world-affairs-2001/s3/b",
+     "kind": "clause",
+     "number": "b",
+     "text": "“Chairperson” means the Chairperson of the Governing Body;",
+     "pdf_page": 5
+    },
+    {
+     "id": "indian-council-world-affairs-2001/s3/c",
+     "kind": "clause",
+     "number": "c",
+     "text": "“Council” means the Indian Council of World Affairs incorporated under section 4;",
+     "pdf_page": 5
+    },
+    {
+     "id": "indian-council-world-affairs-2001/s3/d",
+     "kind": "clause",
+     "number": "d",
+     "text": "“Director-General” means the Director-General of the Council;",
+     "pdf_page": 5
+    },
+    {
+     "id": "indian-council-world-affairs-2001/s3/e",
+     "kind": "clause",
+     "number": "e",
+     "text": "“existing Council” means the Indian Council of World Affairs, a society registered under the Societies Registration Act, 1860 (21 of 1860) and functioning as such immediately before the appointed day;",
+     "pdf_page": 5
+    },
+    {
+     "id": "indian-council-world-affairs-2001/s3/f",
+     "kind": "clause",
+     "number": "f",
+     "text": "“Fund” means the Fund of the Council referred to in section 18;",
+     "pdf_page": 5
+    },
+    {
+     "id": "indian-council-world-affairs-2001/s3/g",
+     "kind": "clause",
+     "number": "g",
+     "text": "“Governing Body” means the Governing Body of the Council;",
+     "pdf_page": 5
+    },
+    {
+     "id": "indian-council-world-affairs-2001/s3/h",
+     "kind": "clause",
+     "number": "h",
+     "text": "“member” means a member of the Council and includes the President and Vice-President;",
+     "pdf_page": 5
+    },
+    {
+     "id": "indian-council-world-affairs-2001/s3/i",
+     "kind": "clause",
+     "number": "i",
+     "text": "“President” means the President of the Council;",
+     "pdf_page": 5
+    },
+    {
+     "id": "indian-council-world-affairs-2001/s3/j",
+     "kind": "clause",
+     "number": "j",
+     "text": "“regulations” means the regulations made under this Act;",
+     "pdf_page": 5
+    },
+    {
+     "id": "indian-council-world-affairs-2001/s3/k",
+     "kind": "clause",
+     "number": "k",
+     "text": "“rules” means the rules made under this Act;",
+     "pdf_page": 5
+    },
+    {
+     "id": "indian-council-world-affairs-2001/s3/l",
+     "kind": "clause",
+     "number": "l",
+     "text": "“Vice-Presidents” means the Vice-Presidents of the Council.",
+     "pdf_page": 5
+    }
+   ]
+  },
+  {
+   "id": "indian-council-world-affairs-2001/s4",
+   "kind": "section",
+   "number": "4",
+   "heading": "Incorporation of the Council",
+   "pdf_page": 5,
+   "children": [
+    {
+     "id": "indian-council-world-affairs-2001/s4/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "The Indian Council of World Affairs is hereby constituted as a body corporate by the name of the Indian Council of World Affairs and as such body corporate it shall have perpetual succession and a common seal with power, subject to the provisions of this Act, to acquire, hold and dispose of property, both movable and immovable, and to contract and shall by that name sue and be sued.",
+     "pdf_page": 5
+    },
+    {
+     "id": "indian-council-world-affairs-2001/s4/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "The head office of the Council shall be at Delhi and the Council may, with the previous approval of the Central Government, establish branches at other places in India.",
+     "pdf_page": 6
+    }
+   ]
+  },
+  {
+   "id": "indian-council-world-affairs-2001/s5",
+   "kind": "section",
+   "number": "5",
+   "heading": "Transfer of assets and liabilities of the existing Council to the Council",
+   "pdf_page": 6,
+   "children": [
+    {
+     "id": "indian-council-world-affairs-2001/s5/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "On and from the appointed day,—",
+     "pdf_page": 6,
+     "children": [
+      {
+       "id": "indian-council-world-affairs-2001/s5/1/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "all properties and other assets vested in the existing Council immediately before that day, shall vest in the Council;",
+       "pdf_page": 6
+      },
+      {
+       "id": "indian-council-world-affairs-2001/s5/1/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "all debts, obligations and liabilities incurred, all contracts entered into and all matters and things engaged to be done by, with or for the existing Council immediately before that day for or in connection with the purposes of the existing Council, shall be deemed to have been incurred, entered into and engaged to be done by, with or for the Council;",
+       "pdf_page": 6
+      },
+      {
+       "id": "indian-council-world-affairs-2001/s5/1/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "all sums of money due to the existing Council, immediately before that day, shall be deemed to be due to the Council;",
+       "pdf_page": 6
+      },
+      {
+       "id": "indian-council-world-affairs-2001/s5/1/d",
+       "kind": "clause",
+       "number": "d",
+       "text": "all suits and other legal proceedings instituted or which could have been instituted by or against the existing Council, immediately before that day, may be continued or instituted by or against the Council; and",
+       "pdf_page": 6
+      },
+      {
+       "id": "indian-council-world-affairs-2001/s5/1/e",
+       "kind": "clause",
+       "number": "e",
+       "text": "every employee holding any office under the existing Council immediately before that day, shall, on that day, hold his office or service under the Council with the same rights and privileges as to pension, gratuity and other matters as would have been admissible to him if there had been no such vesting; and shall continue to do so unless and until his employment under the Council is duly terminated or until his remuneration and other conditions of service are duly altered by the Council.",
+       "pdf_page": 6
+      }
+     ]
+    },
+    {
+     "id": "indian-council-world-affairs-2001/s5/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "Notwithstanding anything contained in the Industrial Disputes Act, 1947 (14 of 1947) or in any other law for the time being in force, the absorption of any employee by the Council in its regular service under this section shall not entitle such employee to any compensation under that Act or any other law and no such claim shall be entertained by any court, tribunal or other authority.",
+     "pdf_page": 6
+    }
+   ]
+  },
+  {
+   "id": "indian-council-world-affairs-2001/s6",
+   "kind": "section",
+   "number": "6",
+   "heading": "Obligation to transfer property or assets",
+   "pdf_page": 6,
+   "children": [
+    {
+     "id": "indian-council-world-affairs-2001/s6/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "Every person having possession, custody or control of property forming part of the properties and other assets referred to in clause (a) of sub-section (1) of section 5 shall deliver forthwith such property to the Director-General.",
+     "pdf_page": 6
+    },
+    {
+     "id": "indian-council-world-affairs-2001/s6/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "Any person incharge of the property and other assets of the existing Council immediately before the commencement of this Act shall, within ten days from that day, furnish to the Director-General a complete inventory of all properties and assets (including particulars of book debts and investments and belongings) immediately before the commencement of this Act and also of all agreements entered into by the existing Council or any person on its behalf.",
+     "pdf_page": 6
+    }
+   ]
+  },
+  {
+   "id": "indian-council-world-affairs-2001/s7",
+   "kind": "section",
+   "number": "7",
+   "heading": "Composition of the Council",
+   "pdf_page": 6,
+   "children": [
+    {
+     "id": "indian-council-world-affairs-2001/s7/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "On and from the 1st day of September, 2001 and until the appointment of date under sub-section (2), the Council shall consist of the following members, namely: —",
+     "pdf_page": 6,
+     "children": [
+      {
+       "id": "indian-council-world-affairs-2001/s7/1/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "the Vice-President of India, who shall be President, ex officio;",
+       "pdf_page": 6
+      },
+      {
+       "id": "indian-council-world-affairs-2001/s7/1/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "the Prime Minister of India;",
+       "pdf_page": 6
+      },
+      {
+       "id": "indian-council-world-affairs-2001/s7/1/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "the speaker of the Lok Sabha;",
+       "pdf_page": 6
+      },
+      {
+       "id": "indian-council-world-affairs-2001/s7/1/d",
+       "kind": "clause",
+       "number": "d",
+       "text": "the Leader of the House, Rajya Sabha;",
+       "pdf_page": 6
+      },
+      {
+       "id": "indian-council-world-affairs-2001/s7/1/e",
+       "kind": "clause",
+       "number": "e",
+       "text": "the Leader of the Opposition, Lok Sabha;",
+       "pdf_page": 7
+      },
+      {
+       "id": "indian-council-world-affairs-2001/s7/1/f",
+       "kind": "clause",
+       "number": "f",
+       "text": "the Leader of the Opposition, Rajya Sabha.",
+       "pdf_page": 7
+      }
+     ]
+    },
+    {
+     "id": "indian-council-world-affairs-2001/s7/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "On and from such date as may be appointed by the Central Government by notification in the Official Gazette , the Council shall consist of the following members, namely: —",
+     "pdf_page": 7,
+     "amendment_notes": [
+      "Certain words and figures omitted by Act 5 of 2004, s. 2 (w.e.f. 7-1-2004)."
+     ],
+     "children": [
+      {
+       "id": "indian-council-world-affairs-2001/s7/2/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "the Vice-President of India, who shall be the President, ex officio;",
+       "pdf_page": 7
+      },
+      {
+       "id": "indian-council-world-affairs-2001/s7/2/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "three Vice-Presidents to be nominated, in the first instance by the Council constituted under sub-section (1) and thereafter by the Council constituted under this sub-section;",
+       "pdf_page": 7,
+       "amendment_notes": [
+        "Subs. by s. 2, ibid., for “as may be nominated by the Council” (w.e.f. 7-1-2004)."
+       ]
+      },
+      {
+       "id": "indian-council-world-affairs-2001/s7/2/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "Director-General, ex officio Member-Secretary;",
+       "pdf_page": 7,
+       "amendment_notes": [
+        "Subs. by s. 2, ibid., for clause (c) (w.e.f. 7-1-2004)."
+       ]
+      },
+      {
+       "id": "indian-council-world-affairs-2001/s7/2/d",
+       "kind": "clause",
+       "number": "d",
+       "text": "five members of the Lok Sabha to be nominated by the Speaker of the Lok Sabha and three members of the Rajya Sabha to be nominated by the Chairman of the Rajya Sabha;",
+       "pdf_page": 7
+      },
+      {
+       "id": "indian-council-world-affairs-2001/s7/2/e",
+       "kind": "clause",
+       "number": "e",
+       "text": "seven members, who are distinguished in the field of diplomacy, international affairs, international law, Multilateral or United Nations affairs, security and disarmament to be nominated, in the first instance by the Council constituted under sub-section (1) and thereafter by the Council constituted under this sub-section;",
+       "pdf_page": 7,
+       "amendment_notes": [
+        "Subs. by s. 2, ibid., for “to be nominated by the Council” (w.e.f. 7-1-2004)."
+       ]
+      },
+      {
+       "id": "indian-council-world-affairs-2001/s7/2/f",
+       "kind": "clause",
+       "number": "f",
+       "text": "seven members, who are representatives (of which at least two shall be the Vice-Chancellors) of Universities or research institutions of higher learning from amongst experts in the fields of history, economics and other social sciences to be nominated, in the first instance by the Council constituted under sub-section (1) and thereafter by the Council constituted under this sub-section;",
+       "pdf_page": 7,
+       "amendment_notes": [
+        "Subs. by s. 2, ibid., for “to be nominated by the Council” (w.e.f. 7-1-2004)."
+       ]
+      },
+      {
+       "id": "indian-council-world-affairs-2001/s7/2/g",
+       "kind": "clause",
+       "number": "g",
+       "text": "seven members, who are either media personalities or persons from organisations such as India International Centre, Centre for Policy Research, Indian Council of Social Science Research, Institute of Defence Studies and Analyses, Indian Council of Cultural Relations, and interested in the work and objectives of the Council to be nominated by the Governing Body of the Council;",
+       "pdf_page": 7,
+       "amendment_notes": [
+        "Subs. by s. 2, ibid., for “either media personalities or representatives of organisations” (w.e.f. 7-1-2004).",
+        "Subs. by s. 2, ibid., for “selected” (w.e.f. 7-1-2004)."
+       ]
+      },
+      {
+       "id": "indian-council-world-affairs-2001/s7/2/h",
+       "kind": "clause",
+       "number": "h",
+       "text": "five members from Business or Chambers of Commerce, Federation of Indian Chambers of Commerce and Industry, Confederation of Indian Industry, Associated Chambers of Commerce and Industry of India, Federation of Indian Export Organisations to be nominated by the Governing Body of the Council;",
+       "pdf_page": 7,
+       "amendment_notes": [
+        "Subs. by s. 2, ibid., for “who are representatives of Business or” (w.e.f. 7-1-2004)."
+       ]
+      },
+      {
+       "id": "indian-council-world-affairs-2001/s7/2/i",
+       "kind": "clause",
+       "number": "i",
+       "text": "three members from the Ministry of External Affairs, ex officio [Foreign Secretary, Financial Advisor, and Dean (Foreign Service Institute)] ;",
+       "pdf_page": 7,
+       "amendment_notes": [
+        "The words “, to be nominated by the Chairperson of the Governing Body” omitted by Act 5 of 2004, s. 2 (w.e.f. 7-1- 2004)."
+       ]
+      },
+      {
+       "id": "indian-council-world-affairs-2001/s7/2/j",
+       "kind": "clause",
+       "number": "j",
+       "text": "five members to be nominated by the Central Government to represent respectively the Ministries of the Central Government dealing with Education, Culture, Urban Development, Science and Technology and Defence, ex officio.",
+       "pdf_page": 7
+      }
+     ]
+    },
+    {
+     "id": "indian-council-world-affairs-2001/s7/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "It is hereby declared that the office of the member of the Council shall not disqualify its holder for being chosen as, or for being, a Member of either House of Parliament.",
+     "pdf_page": 8
+    },
+    {
+     "id": "indian-council-world-affairs-2001/s7/4",
+     "kind": "subsection",
+     "number": "4",
+     "text": "A person shall be disqualified for being nominated or selected as a member if he—",
+     "pdf_page": 8,
+     "children": [
+      {
+       "id": "indian-council-world-affairs-2001/s7/4/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "has been convicted and sentenced to imprisonment for an offence which, in the opinion of the Central Government, involves moral turpitude; or",
+       "pdf_page": 8
+      },
+      {
+       "id": "indian-council-world-affairs-2001/s7/4/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "is an undischarged insolvent; or",
+       "pdf_page": 8
+      },
+      {
+       "id": "indian-council-world-affairs-2001/s7/4/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "is of unsound mind and stands so declared by a competent court.",
+       "pdf_page": 8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "indian-council-world-affairs-2001/s8",
+   "kind": "section",
+   "number": "8",
+   "heading": "Term of office and vacancies among members",
+   "pdf_page": 8,
+   "children": [
+    {
+     "id": "indian-council-world-affairs-2001/s8/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "Save as otherwise provided in this section, the term of office of a member shall be three years from the date of his nomination.",
+     "pdf_page": 8
+    },
+    {
+     "id": "indian-council-world-affairs-2001/s8/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "The term of office of the member nominated to fill a casual vacancy shall continue for remainder of the term of the member in whose place he is nominated.",
+     "pdf_page": 8
+    },
+    {
+     "id": "indian-council-world-affairs-2001/s8/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "A member shall, unless the Central Government otherwise directs, continue in office until another person is nominated as a member in his place.",
+     "pdf_page": 8
+    },
+    {
+     "id": "indian-council-world-affairs-2001/s8/4",
+     "kind": "subsection",
+     "number": "4",
+     "text": "The Central Government shall remove a member if he–",
+     "pdf_page": 8,
+     "children": [
+      {
+       "id": "indian-council-world-affairs-2001/s8/4/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "becomes subject to any of the disqualifications mentioned in sub-section (4) of section 7; or",
+       "pdf_page": 8
+      },
+      {
+       "id": "indian-council-world-affairs-2001/s8/4/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "refuses to act or becomes incapable of acting; or",
+       "pdf_page": 8
+      },
+      {
+       "id": "indian-council-world-affairs-2001/s8/4/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "is, without obtaining leave of absence from the Council, absent from three consecutive meetings of the Council; or",
+       "pdf_page": 8
+      },
+      {
+       "id": "indian-council-world-affairs-2001/s8/4/d",
+       "kind": "clause",
+       "number": "d",
+       "text": "in the opinion of the Central Government, has so abused his position as to render his continuance in office detrimental to the public interest;",
+       "pdf_page": 8
+      },
+      {
+       "id": "indian-council-world-affairs-2001/s8/4/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that no member shall be removed under this clause unless he has been given a reasonable opportunity of being heard in the matter.",
+       "pdf_page": 8
+      }
+     ]
+    },
+    {
+     "id": "indian-council-world-affairs-2001/s8/5",
+     "kind": "subsection",
+     "number": "5",
+     "text": "A member shall, unless disqualified under sub-section (4) of section 7, be eligible for re-nomination.",
+     "pdf_page": 8
+    },
+    {
+     "id": "indian-council-world-affairs-2001/s8/6",
+     "kind": "subsection",
+     "number": "6",
+     "text": "A member may resign from his office by writing under his hand addressed to the Central Government but shall continue in his office until his resignation is accepted by that Government.",
+     "pdf_page": 8
+    },
+    {
+     "id": "indian-council-world-affairs-2001/s8/7",
+     "kind": "subsection",
+     "number": "7",
+     "text": "The manner of filling vacancies among members shall be such as may be prescribed by rules.",
+     "pdf_page": 8
+    }
+   ]
+  },
+  {
+   "id": "indian-council-world-affairs-2001/s9",
+   "kind": "section",
+   "number": "9",
+   "heading": "Powers and functions of President",
+   "text": "The President shall exercise such powers and discharge such functions as are laid down in this Act or as may be prescribed by rules.",
+   "pdf_page": 8
+  },
+  {
+   "id": "indian-council-world-affairs-2001/s10",
+   "kind": "section",
+   "number": "10",
+   "heading": "Powers and functions of Vice-Presidents",
+   "text": "The Vice-Presidents shall exercise such of the powers and perform such of the functions of the President as may be prescribed by rules or as may be delegated to him by the President.",
+   "pdf_page": 8
+  },
+  {
+   "id": "indian-council-world-affairs-2001/s11",
+   "kind": "section",
+   "number": "11",
+   "heading": "Allowances of members",
+   "text": "Members shall receive such allowances, if any, from the Council as may be prescribed by rules.",
+   "pdf_page": 8
+  },
+  {
+   "id": "indian-council-world-affairs-2001/s12",
+   "kind": "section",
+   "number": "12",
+   "heading": "Meetings of Council",
+   "text": "The Council shall hold its first meeting at such time and place as may be appointed by the Central Government and shall observe such rules of procedure in regard to the transaction of business at the first meeting as may be laid down by that Government; and thereafter the Council shall meet at such times and places and observe such rules of procedure in regard to the transaction of business at its meetings as may be prescribed by regulations.",
+   "pdf_page": 8
+  },
+  {
+   "id": "indian-council-world-affairs-2001/s13",
+   "kind": "section",
+   "number": "13",
+   "heading": "Objects of Council",
+   "text": "The objects of the Council shall be—",
+   "pdf_page": 8,
+   "children": [
+    {
+     "id": "indian-council-world-affairs-2001/s13/a",
+     "kind": "clause",
+     "number": "a",
+     "text": "to promote the study of Indian and international affairs so as to develop a body of informed opinion on international matters;",
+     "pdf_page": 8
+    },
+    {
+     "id": "indian-council-world-affairs-2001/s13/b",
+     "kind": "clause",
+     "number": "b",
+     "text": "to promote India's relations with other countries through study, research, discussion, lectures, exchange of ideas and information with other organisations within and outside India engaged in similar activities;",
+     "pdf_page": 9
+    },
+    {
+     "id": "indian-council-world-affairs-2001/s13/c",
+     "kind": "clause",
+     "number": "c",
+     "text": "to serve as a clearing house of information and knowledge regarding world affairs;",
+     "pdf_page": 9
+    },
+    {
+     "id": "indian-council-world-affairs-2001/s13/d",
+     "kind": "clause",
+     "number": "d",
+     "text": "to publish books, periodicals, journals, reviews, papers, pamphlets and other literature on subjects covered under clauses (a) and (b);",
+     "pdf_page": 9
+    },
+    {
+     "id": "indian-council-world-affairs-2001/s13/e",
+     "kind": "clause",
+     "number": "e",
+     "text": "to establish contacts with organisations promoting objects mentioned in this section;",
+     "pdf_page": 9
+    },
+    {
+     "id": "indian-council-world-affairs-2001/s13/f",
+     "kind": "clause",
+     "number": "f",
+     "text": "to arrange conferences and seminars to discuss and study the Indian policy towards international affairs; and",
+     "pdf_page": 9
+    },
+    {
+     "id": "indian-council-world-affairs-2001/s13/g",
+     "kind": "clause",
+     "number": "g",
+     "text": "to undertake such other activities for the promotion of ideas and attainment of the above-mentioned objects.",
+     "pdf_page": 9
+    }
+   ]
+  },
+  {
+   "id": "indian-council-world-affairs-2001/s14",
+   "kind": "section",
+   "number": "14",
+   "heading": "Governing Body and other committees of Council",
+   "pdf_page": 9,
+   "children": [
+    {
+     "id": "indian-council-world-affairs-2001/s14/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "There shall be a Governing Body of the Council which shall be constituted by the Council.",
+     "pdf_page": 9
+    },
+    {
+     "id": "indian-council-world-affairs-2001/s14/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "The Governing Body shall be the executive committee of the Council and shall exercise such powers and discharge such functions as the Council may, by regulations made in this behalf, confer or impose upon it.",
+     "pdf_page": 9
+    },
+    {
+     "id": "indian-council-world-affairs-2001/s14/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "On and from such date as may be appointed by the Central Government by notification in the Official Gazette, the Vice-President of India, ex officio shall be the Chairperson of the Governing Body and shall exercise such powers and discharge such functions as may be prescribed by regulations.",
+     "pdf_page": 9
+    },
+    {
+     "id": "indian-council-world-affairs-2001/s14/4",
+     "kind": "subsection",
+     "number": "4",
+     "text": "The procedure to be followed by the Governing Body in the exercise of its powers and discharge of its functions and the term of office of, and the manner of filling vacancies among the members of the Governing Body, shall be such as may be prescribed by regulations.",
+     "pdf_page": 9
+    },
+    {
+     "id": "indian-council-world-affairs-2001/s14/5",
+     "kind": "subsection",
+     "number": "5",
+     "text": "Subject to such control and restrictions as may be prescribed by rules, the Council may constitute as many standing committees and as many ad hoc committees as it thinks fit for exercising any power or discharging any function of the Council or for inquiring into, or reporting or advising upon, any matter which the Council may refer to them.",
+     "pdf_page": 9
+    },
+    {
+     "id": "indian-council-world-affairs-2001/s14/6",
+     "kind": "subsection",
+     "number": "6",
+     "text": "The Chairperson and members of the Governing Body or a standing committee or an ad hoc committee shall receive such allowances as may be prescribed by regulations.",
+     "pdf_page": 9
+    }
+   ]
+  },
+  {
+   "id": "indian-council-world-affairs-2001/s15",
+   "kind": "section",
+   "number": "15",
+   "heading": "Staff of Council",
+   "pdf_page": 9,
+   "children": [
+    {
+     "id": "indian-council-world-affairs-2001/s15/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "There shall be a Director-General of the Council who shall, before a Council is constituted under sub-section (2) of section 7, be appointed by the Council constituted under sub-section (1) of that section and thereafter during the tenure of a Council constituted under sub-section (2) of section 7, by that Council.",
+     "pdf_page": 9,
+     "amendment_notes": [
+      "Subs. by Act 5 of 2004, s. 3, for sub-sections (1) and (2) (w.e.f. 7-1-2004)."
+     ]
+    },
+    {
+     "id": "indian-council-world-affairs-2001/s15/1a",
+     "kind": "subsection",
+     "number": "1A",
+     "text": "Every appointment of the Director-General under sub-section (1) shall be made from a panel of at least two names recommended by the Government of India in the Ministry of External Affairs.",
+     "pdf_page": 9
+    },
+    {
+     "id": "indian-council-world-affairs-2001/s15/1b",
+     "kind": "subsection",
+     "number": "1B",
+     "text": "The Director-General shall be the chief executive officer of the Council.",
+     "pdf_page": 9
+    },
+    {
+     "id": "indian-council-world-affairs-2001/s15/1c",
+     "kind": "subsection",
+     "number": "1C",
+     "text": "The Director-General shall be at least equivalent to the rank of Additional Secretary to the Government of India and shall have a tenure not exceeding three years.",
+     "pdf_page": 9
+    },
+    {
+     "id": "indian-council-world-affairs-2001/s15/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "The Director-General shall act as ex officio Member-Secretary to the Council, its Governing Body and other bodies and Committees thereof.",
+     "pdf_page": 10
+    },
+    {
+     "id": "indian-council-world-affairs-2001/s15/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "The Director-General shall exercise such powers and discharge such functions as may be prescribed by regulations or as may be delegated to him by the Council or the President or the Governing Body or the Chairperson.",
+     "pdf_page": 10
+    },
+    {
+     "id": "indian-council-world-affairs-2001/s15/4",
+     "kind": "subsection",
+     "number": "4",
+     "text": "The Financial Advisor of the Ministry of External Affairs shall be the Financial Advisor of the Council.",
+     "pdf_page": 10
+    },
+    {
+     "id": "indian-council-world-affairs-2001/s15/5",
+     "kind": "subsection",
+     "number": "5",
+     "text": "Subject to such rules as may be made in this behalf, the Council may appoint such number of other officers and employees as may be necessary for the exercise of its powers and efficient discharge of its functions and may determine the designations an grades of such other officers and employees.",
+     "pdf_page": 10
+    },
+    {
+     "id": "indian-council-world-affairs-2001/s15/6",
+     "kind": "subsection",
+     "number": "6",
+     "text": "Subject to such rules as may be made in this behalf, the Director-General and other officers and employees of the Council shall be entitled to such salary and allowances and shall be governed by such conditions of service in respect of leave, pension gratuity, provident fund and other matters, as may be prescribed by regulations made in this behalf.",
+     "pdf_page": 10
+    }
+   ]
+  },
+  {
+   "id": "indian-council-world-affairs-2001/s16",
+   "kind": "section",
+   "number": "16",
+   "heading": "Functions of Council",
+   "text": "The Council shall undertake various plans to promote, organise and implement various programmes for efficiently achieving the objects of the Council specified in section 13 and shall also perform such other functions as the Central Government may, by rules, prescribe.",
+   "pdf_page": 10
+  },
+  {
+   "id": "indian-council-world-affairs-2001/s17",
+   "kind": "section",
+   "number": "17",
+   "heading": "Payment to Council",
+   "text": "The Central Government may, after due appropriation made by Parliament by law in this behalf, pay to the Council in each financial year such sums as may be considered necessary for the exercise of powers and efficient discharge of functions of the Council under this Act.",
+   "pdf_page": 10
+  },
+  {
+   "id": "indian-council-world-affairs-2001/s18",
+   "kind": "section",
+   "number": "18",
+   "heading": "Fund of Council",
+   "pdf_page": 10,
+   "children": [
+    {
+     "id": "indian-council-world-affairs-2001/s18/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "The Council shall maintain a Fund to which shall be credited to—",
+     "pdf_page": 10,
+     "children": [
+      {
+       "id": "indian-council-world-affairs-2001/s18/1/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "all moneys received from the Central Government;",
+       "pdf_page": 10
+      },
+      {
+       "id": "indian-council-world-affairs-2001/s18/1/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "all moneys received by the Council by way of grants, gifts, donations, benefactions, bequests or transfers; and",
+       "pdf_page": 10
+      },
+      {
+       "id": "indian-council-world-affairs-2001/s18/1/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "all moneys received by the Council in any other manner or from any other source.",
+       "pdf_page": 10
+      }
+     ]
+    },
+    {
+     "id": "indian-council-world-affairs-2001/s18/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "All moneys credited to the Fund shall be deposited in such banks or invested in such manner as the Council may, subject to the approval of the Central Government, decide.",
+     "pdf_page": 10
+    },
+    {
+     "id": "indian-council-world-affairs-2001/s18/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "The Fund shall be applied towards meeting the administrative and other expenses of the Council, including expenses incurred in the exercise of its powers and discharge of its functions under section 16 or in relation to any of the activities referred to therein or for anything relatable thereto.",
+     "pdf_page": 10
+    }
+   ]
+  },
+  {
+   "id": "indian-council-world-affairs-2001/s19",
+   "kind": "section",
+   "number": "19",
+   "heading": "Budget of Council",
+   "text": "The Council shall prepare, in such form and at such time every year, as may be prescribed by rules, a budget in respect of the financial year next ensuing, showing the estimated receipts and expenditure of the Council and shall forward to the Central Government such number of copies thereof as may be prescribed by rules.",
+   "pdf_page": 10
+  },
+  {
+   "id": "indian-council-world-affairs-2001/s20",
+   "kind": "section",
+   "number": "20",
+   "heading": "Accounts and audit",
+   "pdf_page": 10,
+   "children": [
+    {
+     "id": "indian-council-world-affairs-2001/s20/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "The Council shall maintain proper accounts and other relevant records and prepare an annual statement of accounts including the balance-sheet in such form as the Central Government may, by rules, prescribe and in accordance with such general directions as may be issued by that Government, in consultation with the Comptroller and Auditor-General of India.",
+     "pdf_page": 10
+    },
+    {
+     "id": "indian-council-world-affairs-2001/s20/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "The accounts of the Council shall be audited by the Comptroller and Auditor-General of India and any expenditure incurred by him in connection with such audit shall be payable by the Council to the Comptroller and Auditor-General of India.",
+     "pdf_page": 11
+    },
+    {
+     "id": "indian-council-world-affairs-2001/s20/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "The Comptroller and Auditor-General of India and any person appointed by him in connection with the audit of the accounts of the Council shall have the same rights, privileges and authority in connection with such audit as the Comptroller and Auditor General of India has in connection with the audit of the Government accounts and, in particular, shall have the right to demand the production of books, accounts, connected vouchers and other documents and papers and to inspect the office or offices of the Council.",
+     "pdf_page": 11
+    },
+    {
+     "id": "indian-council-world-affairs-2001/s20/4",
+     "kind": "subsection",
+     "number": "4",
+     "text": "The accounts of the Council as certified by the Comptroller and Auditor-General of India or any other person appointed by him in this behalf, together with the audit report thereon, shall be forwarded annually to the Central Government and that Government shall cause the same to be laid before each House of Parliament.",
+     "pdf_page": 11
+    }
+   ]
+  },
+  {
+   "id": "indian-council-world-affairs-2001/s21",
+   "kind": "section",
+   "number": "21",
+   "heading": "Annual report",
+   "text": "The Council shall prepare every year, in such form and at such time as may be prescribed by rules, an annual report giving a true and full account of its activities during the previous year and copies thereof shall be forwarded to the Central Government and that Government shall cause the same to be laid before each House of Parliament.",
+   "pdf_page": 11
+  },
+  {
+   "id": "indian-council-world-affairs-2001/s22",
+   "kind": "section",
+   "number": "22",
+   "heading": "Authentication of orders and instruments of Council",
+   "text": "All orders and decisions of the Council shall be authenticated by the signature of the President or the Vice-President and all other instruments issued by the Council shall be authenticated by the signature of the Director-General or any other officer of the Council authorised by the Council in this behalf.",
+   "pdf_page": 11
+  },
+  {
+   "id": "indian-council-world-affairs-2001/s23",
+   "kind": "section",
+   "number": "23",
+   "heading": "Vacancy, etc., not to invalidate proceedings of the Council",
+   "text": "No act or proceeding of the Council, Governing Body or any standing or ad hoc committee under this Act shall be invalid merely by reason of—",
+   "pdf_page": 11,
+   "children": [
+    {
+     "id": "indian-council-world-affairs-2001/s23/a",
+     "kind": "clause",
+     "number": "a",
+     "text": "any vacancy in, or any defect in the constitution of, the Council; or",
+     "pdf_page": 11
+    },
+    {
+     "id": "indian-council-world-affairs-2001/s23/b",
+     "kind": "clause",
+     "number": "b",
+     "text": "any defect in the appointment of a person acting as a member of the Council; or",
+     "pdf_page": 11
+    },
+    {
+     "id": "indian-council-world-affairs-2001/s23/c",
+     "kind": "clause",
+     "number": "c",
+     "text": "any irregularity in the procedure of the Council not affecting the merits of the case.",
+     "pdf_page": 11
+    }
+   ]
+  },
+  {
+   "id": "indian-council-world-affairs-2001/s23a",
+   "kind": "section",
+   "number": "23A",
+   "heading": "Transitory provision",
+   "text": "For the removal of doubts, it is hereby declared that till the constitution of a Council in terms of sub-section (2) of section 7, the Council referred to in sub-section (1) thereof shall be deemed to have been a Council for the purposes of this Act notwithstanding anything contrary contained in any provision of this Act:",
+   "pdf_page": 11,
+   "amendment_notes": [
+    "Ins. by Act 5 of 2004, s. 4 (w.e.f. 7-1-2004)."
+   ],
+   "children": [
+    {
+     "id": "indian-council-world-affairs-2001/s23a/proviso-1",
+     "kind": "proviso",
+     "text": "Provided that anything done or any action taken or any proceeding initiated under any provision of this Act or rules or regulations made there under shall not be called in question before any court or other authority because of non-existence of a Council in terms of sub-section (2) of section 7.",
+     "pdf_page": 11
+    }
+   ]
+  },
+  {
+   "id": "indian-council-world-affairs-2001/s24",
+   "kind": "section",
+   "number": "24",
+   "heading": "Reports, returns and information",
+   "text": "The Council shall furnish to the Central Government such reports, returns and other information as that Government may require from time to time.",
+   "pdf_page": 11
+  },
+  {
+   "id": "indian-council-world-affairs-2001/s25",
+   "kind": "section",
+   "number": "25",
+   "heading": "Power to make rules",
+   "pdf_page": 11,
+   "children": [
+    {
+     "id": "indian-council-world-affairs-2001/s25/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "The Central Government may, by notification in the Official Gazette, make rules to carry out the provisions of this Act.",
+     "pdf_page": 11
+    },
+    {
+     "id": "indian-council-world-affairs-2001/s25/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "In particular and without prejudice to the generality of the foregoing power, such rules may provide for all or any of the following matters, namely:—",
+     "pdf_page": 12,
+     "children": [
+      {
+       "id": "indian-council-world-affairs-2001/s25/2/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "the manner of filling vacancies among members under sub-section (7) of section 8;",
+       "pdf_page": 12
+      },
+      {
+       "id": "indian-council-world-affairs-2001/s25/2/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "the powers and functions to be exercised and discharged by the President and the Vice-Presidents under sections 9 and 10, as the case may be;",
+       "pdf_page": 12
+      },
+      {
+       "id": "indian-council-world-affairs-2001/s25/2/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "the allowances to be paid to the members under section 11;",
+       "pdf_page": 12
+      },
+      {
+       "id": "indian-council-world-affairs-2001/s25/2/d",
+       "kind": "clause",
+       "number": "d",
+       "text": "the control and restrictions in relation to the constitution of standing and ad hoc committees under sub-section (5) of section 14;",
+       "pdf_page": 12
+      },
+      {
+       "id": "indian-council-world-affairs-2001/s25/2/e",
+       "kind": "clause",
+       "number": "e",
+       "text": "the number of other officers and employees that may be appointed by the Council and the manner of such appointment under sub-section (5) of section 15;",
+       "pdf_page": 12
+      },
+      {
+       "id": "indian-council-world-affairs-2001/s25/2/f",
+       "kind": "clause",
+       "number": "f",
+       "text": "the salaries and allowances payable to the Director-General and other officers and employees of the Council under sub-section (6) of section 15;",
+       "pdf_page": 12
+      },
+      {
+       "id": "indian-council-world-affairs-2001/s25/2/g",
+       "kind": "clause",
+       "number": "g",
+       "text": "such other functions to be performed by the Council under section 16;",
+       "pdf_page": 12
+      },
+      {
+       "id": "indian-council-world-affairs-2001/s25/2/h",
+       "kind": "clause",
+       "number": "h",
+       "text": "the form in which and the time at which the budget shall be prepared by the Council and the number of copies thereof to be forwarded to the Central Government under section 19;",
+       "pdf_page": 12
+      },
+      {
+       "id": "indian-council-world-affairs-2001/s25/2/i",
+       "kind": "clause",
+       "number": "i",
+       "text": "the form in which an annual statement of accounts including the balance-sheet shall be prepared by the Council under sub-section (1) of section 20;",
+       "pdf_page": 12
+      },
+      {
+       "id": "indian-council-world-affairs-2001/s25/2/j",
+       "kind": "clause",
+       "number": "j",
+       "text": "the form in which and the time at which the annual report of the activities of the Council shall be submitted to the Central Government under section 21;",
+       "pdf_page": 12
+      },
+      {
+       "id": "indian-council-world-affairs-2001/s25/2/k",
+       "kind": "clause",
+       "number": "k",
+       "text": "any other matter which has to be or may be prescribed by rules.",
+       "pdf_page": 12
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "indian-council-world-affairs-2001/s26",
+   "kind": "section",
+   "number": "26",
+   "heading": "Power to make regulations",
+   "pdf_page": 12,
+   "children": [
+    {
+     "id": "indian-council-world-affairs-2001/s26/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "The Council may make regulations consistent with the provisions of this Act and the rules to carry out the provisions of this Act.",
+     "pdf_page": 12
+    },
+    {
+     "id": "indian-council-world-affairs-2001/s26/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "In particular and without prejudice to the generality of the foregoing power, such regulations may provide for all or any of the following matters, namely: —",
+     "pdf_page": 12,
+     "children": [
+      {
+       "id": "indian-council-world-affairs-2001/s26/2/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "the summoning and holding of meetings, other than the first meeting of the Council, the time and place where such meetings are to be held and the transaction of business at such meetings under section 12;",
+       "pdf_page": 12
+      },
+      {
+       "id": "indian-council-world-affairs-2001/s26/2/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "the powers and functions to be exercised and discharged by the Governing Body and the Chairperson under sub-sections (2) and (3) of section 14;",
+       "pdf_page": 12
+      },
+      {
+       "id": "indian-council-world-affairs-2001/s26/2/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "the procedure to be followed by the Governing Body in exercise of its powers and discharge of its functions and the term of office of, and the manner of filling vacancies among, the members of the Governing Body under sub-section (4) of section 14;",
+       "pdf_page": 12
+      },
+      {
+       "id": "indian-council-world-affairs-2001/s26/2/d",
+       "kind": "clause",
+       "number": "d",
+       "text": "the allowances to be paid to the Chairperson and members of the Governing Body, standing and ad hoc committees under sub-section (6) of section 14;",
+       "pdf_page": 12
+      },
+      {
+       "id": "indian-council-world-affairs-2001/s26/2/e",
+       "kind": "clause",
+       "number": "e",
+       "text": "the powers and functions to be exercised and discharged by the Director-General under sub-section (3) of section 15;",
+       "pdf_page": 12
+      },
+      {
+       "id": "indian-council-world-affairs-2001/s26/2/f",
+       "kind": "clause",
+       "number": "f",
+       "text": "the conditions of service of the Director-General and other officers and employees of the Council under sub-section (6) of section 15;",
+       "pdf_page": 12
+      },
+      {
+       "id": "indian-council-world-affairs-2001/s26/2/g",
+       "kind": "clause",
+       "number": "g",
+       "text": "any other matter which has to be or may be prescribed by regulations.",
+       "pdf_page": 12
+      }
+     ]
+    },
+    {
+     "id": "indian-council-world-affairs-2001/s26/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "Notwithstanding anything contained in sub-section (1), the first regulations under this Act shall be made by the Governing Body and any regulations so made may be altered or rescinded by the Council in exercise of its powers under sub-section (1).",
+     "pdf_page": 13
+    }
+   ]
+  },
+  {
+   "id": "indian-council-world-affairs-2001/s27",
+   "kind": "section",
+   "number": "27",
+   "heading": "Rules and regulations to be laid before Parliament",
+   "text": "Every rule and every regulation made under this Act shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty days which may be comprised in one session or in two or more successive sessions, and if, before the expiry of the session immediately following the session or the successive sessions aforesaid, both Houses agree in making any modification in the rule or regulation or both Houses agree that the rule or regulation should not be made, the rule or regulation shall thereafter have effect only in such modified form or be of no effect, as the case may be; so, however, that any such modification or annulment shall be without prejudice to the validity of anything previously done under that rule or regulation.",
+   "pdf_page": 13
+  },
+  {
+   "id": "indian-council-world-affairs-2001/s28",
+   "kind": "section",
+   "number": "28",
+   "heading": "Power to remove difficulties",
+   "pdf_page": 13,
+   "children": [
+    {
+     "id": "indian-council-world-affairs-2001/s28/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "If any difficulty arises in giving effect to the provisions of this Act, the Central Government may, by order published in the Official Gazette, make such provisions not inconsistent with the provisions of this Act as may appear to be necessary for removing the difficulty:",
+     "pdf_page": 13,
+     "children": [
+      {
+       "id": "indian-council-world-affairs-2001/s28/1/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that no order shall be made under this section after the expiry of two years from the commencement of this Act.",
+       "pdf_page": 13
+      }
+     ]
+    },
+    {
+     "id": "indian-council-world-affairs-2001/s28/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "Every order made under this section shall be laid, as soon as may be after it is made, before each House of Parliament.",
+     "pdf_page": 13
+    }
+   ]
+  },
+  {
+   "id": "indian-council-world-affairs-2001/s28a",
+   "kind": "section",
+   "number": "28A",
+   "heading": "Power to remove difficulties",
+   "pdf_page": 13,
+   "amendment_notes": [
+    "Ins. by Act 5 of 2004, s. 5 (w.e.f. 7-1-2004)."
+   ],
+   "children": [
+    {
+     "id": "indian-council-world-affairs-2001/s28a/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "If any difficulty arises in giving effect to the provisions of the Indian Council of World Affairs (Amendment) Act, 2003 (5 of 2004), the Central Government may, by order, do anything not inconsistent with such provisions for the purpose of removing the difficulty:",
+     "pdf_page": 13,
+     "children": [
+      {
+       "id": "indian-council-world-affairs-2001/s28a/1/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that no such order shall be made after the expiry of a period of two years from the commencement of the Indian Council of World Affairs (Amendment) Act, 2003 (5 of 2004).",
+       "pdf_page": 13
+      }
+     ]
+    },
+    {
+     "id": "indian-council-world-affairs-2001/s28a/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "Every order made under this section shall be laid, as soon as may be after it is made, before each House of Parliament.",
+     "pdf_page": 13
+    }
+   ]
+  },
+  {
+   "id": "indian-council-world-affairs-2001/s29",
+   "kind": "section",
+   "number": "29",
+   "heading": "Repeal and saving",
+   "pdf_page": 13,
+   "children": [
+    {
+     "id": "indian-council-world-affairs-2001/s29/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "The Indian Council of World Affairs (Second) Ordinance, 2001 (Ord. 3 of 2001) is hereby repealed.",
+     "pdf_page": 13
+    },
+    {
+     "id": "indian-council-world-affairs-2001/s29/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "Notwithstanding the repeal of the said Ordinance, anything done or any action taken under the said Ordinance shall be deemed to have been done or taken under the corresponding provisions of this Act.",
+     "pdf_page": 13
+    }
+   ]
+  }
+ ]
+}

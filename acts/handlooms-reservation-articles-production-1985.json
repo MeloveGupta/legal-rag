@@ -1,0 +1,631 @@
+{
+ "id": "handlooms-reservation-articles-production-1985",
+ "title": "The Handlooms (Reservation of Articles for Production) Act, 1985",
+ "cite_as": "Handlooms (Reservation of Articles for Production) Act, 1985",
+ "aliases": [
+  "Handlooms (Reservation of Articles for Production) Act"
+ ],
+ "act_number": "22 of 1985",
+ "year": 1985,
+ "status": "in_force",
+ "in_force_from": "1986-03-31",
+ "source": {
+  "url": "https://indiacode.gov.in/server/api/core/bitstreams/030471a7-8dff-4595-b784-0a64a24e51d1/content",
+  "publisher": "India Code, Legislative Department, Government of India",
+  "sha256": "0410485c0f054032131315ddb196d91b3d26b801a2fb6e87d8f8769da1eae47a",
+  "retrieved_on": "2026-12-24"
+ },
+ "printed_contents": [
+  {
+   "number": "1",
+   "heading": "Short title, extent and commencement"
+  },
+  {
+   "number": "2",
+   "heading": "Definitions"
+  },
+  {
+   "number": "3",
+   "heading": "Power to specify articles for exclusive production by handlooms"
+  },
+  {
+   "number": "4",
+   "heading": "Constitution of Advisory Committee"
+  },
+  {
+   "number": "5",
+   "heading": "Prohibition of production of articles exclusively reserved for handlooms"
+  },
+  {
+   "number": "6",
+   "heading": "Power to call for information or to furnish samples"
+  },
+  {
+   "number": "7",
+   "heading": "Power to enter and impact"
+  },
+  {
+   "number": "8",
+   "heading": "Power to search and seize"
+  },
+  {
+   "number": "9",
+   "heading": "Search and seizure to be made in accordance with the Code of Criminal Procedure,1973"
+  },
+  {
+   "number": "10",
+   "heading": "Penalty for contravention of orders made under section 3"
+  },
+  {
+   "number": "11",
+   "heading": "False statement"
+  },
+  {
+   "number": "12",
+   "heading": "Attempts and abetment"
+  },
+  {
+   "number": "13",
+   "heading": "Offences by companies"
+  },
+  {
+   "number": "14",
+   "heading": "Offences to be cognizable"
+  },
+  {
+   "number": "15",
+   "heading": "Power to delegate"
+  },
+  {
+   "number": "16",
+   "heading": "Power of Central Government to give directions"
+  },
+  {
+   "number": "17",
+   "heading": "Protection of action taken in good faith"
+  },
+  {
+   "number": "18",
+   "heading": "Power to exempt"
+  },
+  {
+   "number": "19",
+   "heading": "Power to make rules"
+  }
+ ],
+ "provisions": [
+  {
+   "id": "handlooms-reservation-articles-production-1985/preamble",
+   "kind": "preamble",
+   "text": "An Act to provide for reservation of certain articles for exclusive production by handlooms and for matters connected therewith. BE it enacted by Parliament in the Thirty-sixth Year of the Republic of India as follows:—",
+   "pdf_page": 4
+  },
+  {
+   "id": "handlooms-reservation-articles-production-1985/s1",
+   "kind": "section",
+   "number": "1",
+   "heading": "Short title, extent and commencement",
+   "pdf_page": 4,
+   "children": [
+    {
+     "id": "handlooms-reservation-articles-production-1985/s1/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "This Act may be called the Handlooms (Reservation of Articles for Production) Act, 1985.",
+     "pdf_page": 4
+    },
+    {
+     "id": "handlooms-reservation-articles-production-1985/s1/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "It extends to the whole of India.",
+     "pdf_page": 4
+    },
+    {
+     "id": "handlooms-reservation-articles-production-1985/s1/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "It shall come into force on such date as the Central Government may, by notification in the Official Gazette, appoint.",
+     "pdf_page": 4,
+     "amendment_notes": [
+      "31st March, 1986, vide notification No. G.S.R 505(E), dated 10th March, 1986, see Gazette of India, Extraordinary, Part II, sec. 3(i)."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "handlooms-reservation-articles-production-1985/s2",
+   "kind": "section",
+   "number": "2",
+   "heading": "Definitions",
+   "text": "In this Act, unless the context otherwise requires,—",
+   "pdf_page": 4,
+   "children": [
+    {
+     "id": "handlooms-reservation-articles-production-1985/s2/a",
+     "kind": "clause",
+     "number": "a",
+     "text": "“Advisory Committee” means the Advisory Committee constituted under section 4;",
+     "pdf_page": 4
+    },
+    {
+     "id": "handlooms-reservation-articles-production-1985/s2/b",
+     "kind": "clause",
+     "number": "b",
+     "text": "“handloom” means any loom, other than power loom;",
+     "pdf_page": 4
+    },
+    {
+     "id": "handlooms-reservation-articles-production-1985/s2/c",
+     "kind": "clause",
+     "number": "c",
+     "text": "“manufacturer” includes the producer and processor, and the expression “manufacture” shall be construed accordingly;",
+     "pdf_page": 4
+    },
+    {
+     "id": "handlooms-reservation-articles-production-1985/s2/d",
+     "kind": "clause",
+     "number": "d",
+     "text": "“power loom” means a loom which is worked by power as defined in clause (g) of section 2 of the Factories Act, 1948 (63 of 1948);",
+     "pdf_page": 4
+    },
+    {
+     "id": "handlooms-reservation-articles-production-1985/s2/e",
+     "kind": "clause",
+     "number": "e",
+     "text": "“processor” means a person engaged in any ancillary process subsequent to the production of cloth, such as dyeing, bleaching, mercerising, calendering, embroidering, printing, raising, cloth embossing or any other finishing process, but does not include a producer, and the expression “process” shall be construed accordingly;",
+     "pdf_page": 4
+    },
+    {
+     "id": "handlooms-reservation-articles-production-1985/s2/f",
+     "kind": "clause",
+     "number": "f",
+     "text": "“producer” means a person engaged in the production of cloth on any loom, other than handloom, and shall include a person who owns, works or operates on, a loom for the production of cloth, and the expression “produce” shall be construed accordingly.",
+     "pdf_page": 4
+    }
+   ]
+  },
+  {
+   "id": "handlooms-reservation-articles-production-1985/s3",
+   "kind": "section",
+   "number": "3",
+   "heading": "Power to specify articles for exclusive production by handlooms",
+   "pdf_page": 4,
+   "children": [
+    {
+     "id": "handlooms-reservation-articles-production-1985/s3/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "Notwithstanding anything contained in the Industries (Development and Regulation) Act, 1951 (65 of 1951), the Central Government may, if it is satisfied, after considering the recommendations made to it by the Advisory Committee, that it is necessary so to do for the protection and development of the handloom industry, by order published in the Official Gazette, direct, from time to time, that any article or class of articles shall, on and from such date as may be specified in the order (hereinafter referred to as the date of reservation), be reserved for exclusive production by handlooms.",
+     "pdf_page": 4
+    },
+    {
+     "id": "handlooms-reservation-articles-production-1985/s3/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "Every order published under sub-section (1) shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty days which may be comprised in one session or in two or more successive sessions, and if, before the expiry of the session immediately following the session or the successive sessions aforesaid, both Houses agree in making any modification in the order or both Houses agree that the order should not be made, the order shall thereafter have effect only in such modified form or be of no effect, as the case may be; so, however, that any such modification or annulment shall be without prejudice to the validity of anything previously done under that order.",
+     "pdf_page": 4
+    }
+   ]
+  },
+  {
+   "id": "handlooms-reservation-articles-production-1985/s4",
+   "kind": "section",
+   "number": "4",
+   "heading": "Constitution of Advisory Committee",
+   "pdf_page": 5,
+   "children": [
+    {
+     "id": "handlooms-reservation-articles-production-1985/s4/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "The Central Government shall, with a view to determining the nature of any article or class of articles that may be reserved for exclusive production by handlooms, constitute an Advisory Committee consisting of such persons as have, in the opinion of that Government, the necessary expertise to give advice on the matter.",
+     "pdf_page": 5
+    },
+    {
+     "id": "handlooms-reservation-articles-production-1985/s4/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "The Advisory Committee shall, after considering the following matters, communicate its recommendations to the Central Government, namely:—",
+     "pdf_page": 5,
+     "children": [
+      {
+       "id": "handlooms-reservation-articles-production-1985/s4/2/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "the article or class of articles which is being produced by handlooms for mass consumption;",
+       "pdf_page": 5
+      },
+      {
+       "id": "handlooms-reservation-articles-production-1985/s4/2/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "the article or class of articles which is being produced traditionally by handlooms;",
+       "pdf_page": 5
+      },
+      {
+       "id": "handlooms-reservation-articles-production-1985/s4/2/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "the level of employment likely to be generated by the production of the article or class of articles referred to in clause (a) or clause (b) exclusively by handlooms;",
+       "pdf_page": 5
+      },
+      {
+       "id": "handlooms-reservation-articles-production-1985/s4/2/d",
+       "kind": "clause",
+       "number": "d",
+       "text": "the protection of interests of persons engaged in the handloom industry and the need for the continued maintenance of the industry; and",
+       "pdf_page": 5
+      },
+      {
+       "id": "handlooms-reservation-articles-production-1985/s4/2/e",
+       "kind": "clause",
+       "number": "e",
+       "text": "such other matters as the Advisory Committee may think fit.",
+       "pdf_page": 5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "handlooms-reservation-articles-production-1985/s5",
+   "kind": "section",
+   "number": "5",
+   "heading": "Prohibition of production of articles exclusively reserved for handlooms",
+   "text": "Where an order has been made under section 3 reserving any article or class of articles for exclusive production by handlooms, such article or class of articles shall not, on and from the date of reservation, be produced by any loom, other than handloom:",
+   "pdf_page": 5,
+   "children": [
+    {
+     "id": "handlooms-reservation-articles-production-1985/s5/proviso-1",
+     "kind": "proviso",
+     "text": "Provided that any person who, immediately before the date of reservation of any article or class of articles, was engaged in the production of such article or class of articles in any loom, other than handloom may continue to be so engaged till the expiry of three months from the date of such reservation.",
+     "pdf_page": 5
+    }
+   ]
+  },
+  {
+   "id": "handlooms-reservation-articles-production-1985/s6",
+   "kind": "section",
+   "number": "6",
+   "heading": "Power to call for information or to furnish samples",
+   "pdf_page": 5,
+   "children": [
+    {
+     "id": "handlooms-reservation-articles-production-1985/s6/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "The Central Government may, by order, require any manufacturer to furnish, for the purposes of this Act,—",
+     "pdf_page": 5,
+     "children": [
+      {
+       "id": "handlooms-reservation-articles-production-1985/s6/1/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "such information in his possession with respect to any manufacturing activity or business carried on by him or by any other person to any officer or authority specified by it in such form and within such period as may be specified by that Government in the order;",
+       "pdf_page": 5
+      },
+      {
+       "id": "handlooms-reservation-articles-production-1985/s6/1/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "such samples of any articles manufactured by him or by any other person for inspection by such officer or authority, at such places and within such period as may be specified by it in the order.",
+       "pdf_page": 5
+      }
+     ]
+    },
+    {
+     "id": "handlooms-reservation-articles-production-1985/s6/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "Where any order has been issued to any manufacturer under sub-section (1), he shall comply with such order.",
+     "pdf_page": 5
+    }
+   ]
+  },
+  {
+   "id": "handlooms-reservation-articles-production-1985/s7",
+   "kind": "section",
+   "number": "7",
+   "heading": "Power to enter and impact",
+   "text": "Any officer authorised by the Central Government (hereinafter referred to as the authorised officer) may enter, at all reasonable times, any place or premises of any manufacturer in which any textile articles are stored, kept or exposed for sale and may require the production for inspection of any books of account, registers, records or other documents kept therein and ask for such information relating to the manufacture, storage or keeping for sale of any such articles or to any powerlooms that may be found in such place as he may think fit for the purposes of carrying into effect the provisions of this Act.",
+   "pdf_page": 5
+  },
+  {
+   "id": "handlooms-reservation-articles-production-1985/s8",
+   "kind": "section",
+   "number": "8",
+   "heading": "Power to search and seize",
+   "pdf_page": 5,
+   "children": [
+    {
+     "id": "handlooms-reservation-articles-production-1985/s8/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "If the authorised officer has any reason to believe that,—",
+     "pdf_page": 5,
+     "children": [
+      {
+       "id": "handlooms-reservation-articles-production-1985/s8/1/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "any article or class of articles specified in any order made under section 3 is being produced in any place in contravention of such order; or",
+       "pdf_page": 5
+      },
+      {
+       "id": "handlooms-reservation-articles-production-1985/s8/1/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "any article or class of articles produced in contravention of such order are secreted in any place; or",
+       "pdf_page": 5
+      },
+      {
+       "id": "handlooms-reservation-articles-production-1985/s8/1/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "any article or class of articles is liable to forfeiture under this Act, he may enter into and search such place or premises for such article, or class of articles or any powerloom which in the opinion of the authorised officer may have been used for the production of such article or class of articles.",
+       "pdf_page": 5
+      }
+     ]
+    },
+    {
+     "id": "handlooms-reservation-articles-production-1985/s8/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "Where, as a result of any search made under sub-section (1), any article or class of articles or any powerloom has been found and the authorised officer has reason to believe that such article or class of articles has been produced, or such powerloom has been used for the production of any article or class of articles, in contravention of any order made under section 3, he may seize such article, class of articles or powerloom, together with the package, covering or receptacle, if any, in which such article or class of articles is found:",
+     "pdf_page": 6,
+     "children": [
+      {
+       "id": "handlooms-reservation-articles-production-1985/s8/2/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that where it is not practicable to seize any article or powerloom, the authorised officer may serve on the owner of the article or the powerloom, as the case may be, an order that he shall not remove, part with, or otherwise deal with, the article or powerloom except with the previous permission of such authorised officer.",
+       "pdf_page": 6
+      }
+     ]
+    },
+    {
+     "id": "handlooms-reservation-articles-production-1985/s8/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "Where any article or powerloom is seized under sub-section (2) and no prosecution has been launched within six months of such seizure, it shall be returned to the person from whose possession it was seized.",
+     "pdf_page": 6
+    },
+    {
+     "id": "handlooms-reservation-articles-production-1985/s8/4",
+     "kind": "subsection",
+     "number": "4",
+     "text": "The authorised officer may also seize any documents or things which, in his opinion, will be useful for, or relevant to, any proceeding under this Act.",
+     "pdf_page": 6
+    },
+    {
+     "id": "handlooms-reservation-articles-production-1985/s8/5",
+     "kind": "subsection",
+     "number": "5",
+     "text": "The person from whose custody any documents are seized under sub-section (4) shall be entitled to make copies thereof or takes extracts therefrom in the presence of the authorised officer.",
+     "pdf_page": 6
+    },
+    {
+     "id": "handlooms-reservation-articles-production-1985/s8/6",
+     "kind": "subsection",
+     "number": "6",
+     "text": "If any person legally entitled to the documents or things seized under sub-section (4) objects, for any reason, to the retention by the authorised officer of the documents or things, he may make an application to the Central Government stating therein the reasons for such objection and requesting for the return of the documents or things.",
+     "pdf_page": 6
+    },
+    {
+     "id": "handlooms-reservation-articles-production-1985/s8/7",
+     "kind": "subsection",
+     "number": "7",
+     "text": "On receipt of an application under sub-section (6), the Central Government may, after giving the applicant an opportunity of being heard, pass such order as it may think fit.",
+     "pdf_page": 6
+    }
+   ]
+  },
+  {
+   "id": "handlooms-reservation-articles-production-1985/s9",
+   "kind": "section",
+   "number": "9",
+   "heading": "Search and seizure to be made in accordance with the Code of Criminal Procedure, 1973",
+   "text": "The provisions of the Code of Criminal Procedure, 1973 (2 of 1974), relating to searches and seizures shall, so far as may be, apply to every search or seizure made under this Act.",
+   "pdf_page": 6
+  },
+  {
+   "id": "handlooms-reservation-articles-production-1985/s10",
+   "kind": "section",
+   "number": "10",
+   "heading": "Penalty for contravention of orders made under section 3",
+   "text": "Whoever produces any article or class of articles in contravention of an order made under section 3,—",
+   "pdf_page": 6,
+   "children": [
+    {
+     "id": "handlooms-reservation-articles-production-1985/s10/a",
+     "kind": "clause",
+     "number": "a",
+     "text": "shall be punishable with imprisonment for a term which may extend to three months or with a fine of not less than ten thousand rupees but may extend up to twenty-five thousand rupees per loom by which the said article or class of articles is produced, or with both and in the case of a continuing or repeated contravention, with an additional fine of one thousand rupees per loom per day which may extend up to five thousand rupees per loom per day during which period such contravention continues or repeated after conviction for the first such contravention;",
+     "pdf_page": 6,
+     "amendment_notes": [
+      "Subs. by Act 8 of 2026, s.2 and Sch., for cl. (a) (w.e.f. 16.06.2026)."
+     ]
+    },
+    {
+     "id": "handlooms-reservation-articles-production-1985/s10/b",
+     "kind": "clause",
+     "number": "b",
+     "text": "the article or class of articles in respect of which the order has been contravened or any powerloom by the use of which such order is contravened, including any package, covering or receptacle in which the article or class of articles is found, shall be forfeited to the Central Government:",
+     "pdf_page": 6
+    },
+    {
+     "id": "handlooms-reservation-articles-production-1985/s10/proviso-1",
+     "kind": "proviso",
+     "text": "Provided that if the court is of opinion that it is not necessary to direct forfeiture in respect of any of the articles, powerloom or any package, covering or receptacle, it may, for reasons to be recorded, refrain from doing so.",
+     "pdf_page": 6
+    }
+   ]
+  },
+  {
+   "id": "handlooms-reservation-articles-production-1985/s11",
+   "kind": "section",
+   "number": "11",
+   "heading": "False statement",
+   "text": "If any person,—",
+   "pdf_page": 6,
+   "children": [
+    {
+     "id": "handlooms-reservation-articles-production-1985/s11/a",
+     "kind": "clause",
+     "number": "a",
+     "text": "when required by any order made under section 6 to furnish any information or sample, makes any statement or furnishes any information which is false in any material particular and which he knows, or has reasonable cause to believe, to be false or does not believe it to be true, or fails to furnish such sample or damages or destroys any article from which such sample was required; or",
+     "pdf_page": 6
+    },
+    {
+     "id": "handlooms-reservation-articles-production-1985/s11/b",
+     "kind": "clause",
+     "number": "b",
+     "text": "when required by the authorised officer under section 7 to produce any books of account, registers, records or other documents, fails to produce, or damages or destroys any such books, registers or other documents, he shall be punishable with fine of not less than ten thousand rupees but may extend to twenty-five thousand rupees.",
+     "pdf_page": 7,
+     "amendment_notes": [
+      "Subs. by Act 8 of 2026, s.2 and Sch., for certain words (w.e.f. 16.06.2026)."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "handlooms-reservation-articles-production-1985/s12",
+   "kind": "section",
+   "number": "12",
+   "heading": "Attempts and abetment",
+   "text": "Any person who attempts to contravene or abets the contravention of any order made under section 3 shall be deemed to have contravened that order.",
+   "pdf_page": 7
+  },
+  {
+   "id": "handlooms-reservation-articles-production-1985/s13",
+   "kind": "section",
+   "number": "13",
+   "heading": "Offences by companies",
+   "pdf_page": 7,
+   "children": [
+    {
+     "id": "handlooms-reservation-articles-production-1985/s13/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "Where an offence under this Act has been committed by a company, every person who at the time the offence was committed was in charge of, and was responsible to, the company for the conduct of the business of the company, as well as the company, shall be deemed to be guilty of the offence and shall be liable to be proceeded against and punished accordingly:",
+     "pdf_page": 7,
+     "children": [
+      {
+       "id": "handlooms-reservation-articles-production-1985/s13/1/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that nothing contained in this sub-section shall render any such person liable to any punishment provided in this Act, if he proves that the offence was committed without his knowledge or that he had exercised all due diligence to prevent the commission of such offence.",
+       "pdf_page": 7
+      }
+     ]
+    },
+    {
+     "id": "handlooms-reservation-articles-production-1985/s13/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "Notwithstanding anything contained in sub-section (1), where an offence under this Act has been committed by a company and it is proved that the offence has been committed with the consent or connivance of, or is attributable to any neglect on the part of, any director, manager, secretary or other officer of the company, such director, manager, secretary or other officer shall also be deemed to be guilty of that offence and shall be liable to be proceeded against and punished accordingly.",
+     "pdf_page": 7
+    },
+    {
+     "id": "handlooms-reservation-articles-production-1985/s13/explanation-1",
+     "kind": "explanation",
+     "text": "For the purposes of this section,— (a) “company” means any body corporate and includes a cooperative society registered or deemed to be registered under any law for the time being in force, a firm or other association of individuals; and (b) “director”, in relation to a firm, means a partner in the firm.",
+     "pdf_page": 7
+    }
+   ]
+  },
+  {
+   "id": "handlooms-reservation-articles-production-1985/s14",
+   "kind": "section",
+   "number": "14",
+   "heading": "Offences to be cognizable",
+   "text": "Notwithstanding anything contained in the Code of Criminal Procedure, 1973 (2 of 1974), every offence punishable under this Act shall be cognizable.",
+   "pdf_page": 7
+  },
+  {
+   "id": "handlooms-reservation-articles-production-1985/s15",
+   "kind": "section",
+   "number": "15",
+   "heading": "Power to delegate",
+   "text": "The Central Government may, by order, direct that the powers exercisable by it under any provision of this Act, other than the power to make orders under section 3 or under section 18 or to make rules under section 19, shall in relation to such matters and subject to such conditions, if any, as may be specified in the direction, be exercisable also by—",
+   "pdf_page": 7,
+   "children": [
+    {
+     "id": "handlooms-reservation-articles-production-1985/s15/a",
+     "kind": "clause",
+     "number": "a",
+     "text": "such officer or authority subordinate to the Central Government; or",
+     "pdf_page": 7
+    },
+    {
+     "id": "handlooms-reservation-articles-production-1985/s15/b",
+     "kind": "clause",
+     "number": "b",
+     "text": "such State Government or such officer or authority subordinate to a State Government, as may be specified in the direction.",
+     "pdf_page": 7
+    }
+   ]
+  },
+  {
+   "id": "handlooms-reservation-articles-production-1985/s16",
+   "kind": "section",
+   "number": "16",
+   "heading": "Power of Central Government to give directions",
+   "text": "The Central Government may give such directions as it may consider necessary to a State Government as to the carrying into execution of the provisions of this Act.",
+   "pdf_page": 7
+  },
+  {
+   "id": "handlooms-reservation-articles-production-1985/s17",
+   "kind": "section",
+   "number": "17",
+   "heading": "Protection of action taken in good faith",
+   "text": "No suit, prosecution or other legal proceeding shall lie against the Central Government, State Government or any officer or employee of the Central Government or of any State Government or any authorised officer for anything which is in good faith done or intended to be done under this Act or an order made under section 3.",
+   "pdf_page": 7
+  },
+  {
+   "id": "handlooms-reservation-articles-production-1985/s18",
+   "kind": "section",
+   "number": "18",
+   "heading": "Power to exempt",
+   "pdf_page": 7,
+   "children": [
+    {
+     "id": "handlooms-reservation-articles-production-1985/s18/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "If the Central Government is satisfied that the demand for any article or class of articles reserved by an order under section 3 outside India is such that it is not possible for the handloom industry to meet such demand or any such article or class of articles is required to be produced for purposes of research or for the development of markets for such article or class of articles or of the handloom industry generally, it is necessary or expedient so to do, it may, by order published in the Official Gazette, exempt such article or class of articles from the operation of such order, and permit such article or class of articles to be produced by any powerloom solely for the purposes of export or for research by such institutions as may be specified in the order.",
+     "pdf_page": 7
+    },
+    {
+     "id": "handlooms-reservation-articles-production-1985/s18/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "Every order made under this section shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty days which may be comprised in one session or in two or more successive sessions, and if, before the expiry of the session immediately following the session or the successive sessions aforesaid, both Houses agree in making any modification in the order or both Houses agree that the order should not be made, the order shall thereafter have effect only in such modified form or be of no effect, as the case may be; so, however, that any such modification or annulment shall be without prejudice to the validity of anything previously done under that order.",
+     "pdf_page": 8
+    }
+   ]
+  },
+  {
+   "id": "handlooms-reservation-articles-production-1985/s19",
+   "kind": "section",
+   "number": "19",
+   "heading": "Power to make rules",
+   "pdf_page": 8,
+   "children": [
+    {
+     "id": "handlooms-reservation-articles-production-1985/s19/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "The Central Government may, by notification in the Official Gazette, make rules for carrying out the purposes of this Act.",
+     "pdf_page": 8
+    },
+    {
+     "id": "handlooms-reservation-articles-production-1985/s19/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "Every rule made under this Act shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty days which may be comprised in one session or in two or more successive sessions, and if, before the expiry of the session immediately following the session or the successive sessions aforesaid, both Houses agree in making any modification in the rule or both Houses agree that the rule should not be made, the rule shall thereafter have effect only in such modified form or be of no effect, as the case may be; so, however, that any such modification or annulment shall be without prejudice to the validity of anything previously done under that rule.",
+     "pdf_page": 8
+    }
+   ]
+  }
+ ]
+}

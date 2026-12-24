@@ -1,0 +1,1880 @@
+{
+ "id": "interest-tax-1974",
+ "title": "The Interest-tax Act, 1974",
+ "cite_as": "Interest-tax Act, 1974",
+ "aliases": [
+  "Interest-tax Act"
+ ],
+ "act_number": "45 of 1974",
+ "year": 1974,
+ "status": "in_force",
+ "in_force_from": "1974-09-23",
+ "source": {
+  "url": "https://indiacode.gov.in/server/api/core/bitstreams/0e5faaaa-ae9f-4c20-b777-44e5d71c213d/content",
+  "publisher": "India Code, Legislative Department, Government of India",
+  "sha256": "408ff84685fc2c80fb6f03ba9798b9770f1aa9df0c9a3b83ddee043214fde5d1",
+  "retrieved_on": "2026-12-24"
+ },
+ "printed_contents": [
+  {
+   "number": "1",
+   "heading": "Short title and extent"
+  },
+  {
+   "number": "2",
+   "heading": "Definitions"
+  },
+  {
+   "number": "3",
+   "heading": "Tax authorities"
+  },
+  {
+   "number": "4",
+   "heading": "Charge of tax"
+  },
+  {
+   "number": "5",
+   "heading": "Scope of chargeable interest"
+  },
+  {
+   "number": "6",
+   "heading": "Computation of chargeable interest"
+  },
+  {
+   "number": "7",
+   "heading": "Return of chargeable interest"
+  },
+  {
+   "number": "8",
+   "heading": "Assessment"
+  },
+  {
+   "number": "9",
+   "heading": "Self-assessment"
+  },
+  {
+   "number": "10",
+   "heading": "Interest escaping assessment"
+  },
+  {
+   "number": "10A",
+   "heading": "Time limit for completion of assessments and re-assessments"
+  },
+  {
+   "number": "11",
+   "heading": "Advance payment of interest-tax"
+  },
+  {
+   "number": "12",
+   "heading": "Interest for default in furnishing return of chargeable interest"
+  },
+  {
+   "number": "12A",
+   "heading": "Interest for default in payment of interest-tax in advance"
+  },
+  {
+   "number": "12B",
+   "heading": "Interest for deferment of interest-tax payable in advance"
+  },
+  {
+   "number": "13",
+   "heading": "Penalty for concealment of chargeable interest"
+  },
+  {
+   "number": "14",
+   "heading": "Opportunity of being heard"
+  },
+  {
+   "number": "15",
+   "heading": "Appeals to the Commissioner (Appeals)"
+  },
+  {
+   "number": "15A",
+   "heading": "[Omitted.]"
+  },
+  {
+   "number": "16",
+   "heading": "Appeals to Appellate Tribunal"
+  },
+  {
+   "number": "17",
+   "heading": "Rectification of mistakes"
+  },
+  {
+   "number": "18",
+   "heading": "Interest-tax deductible in computing total income under the Income-tax Act"
+  },
+  {
+   "number": "19",
+   "heading": "Revision of order prejudicial to revenue"
+  },
+  {
+   "number": "20",
+   "heading": "Revision of orders by Commissioner"
+  },
+  {
+   "number": "21",
+   "heading": "Application of provisions of Income-tax Act"
+  },
+  {
+   "number": "22",
+   "heading": "Income-tax papers to be available for the purposes of this Act"
+  },
+  {
+   "number": "23",
+   "heading": "Failure to comply with notices"
+  },
+  {
+   "number": "24",
+   "heading": "False statements"
+  },
+  {
+   "number": "25",
+   "heading": "Wilful attempt to evade tax, etc"
+  },
+  {
+   "number": "26",
+   "heading": "Abetment of false returns, etc"
+  },
+  {
+   "number": "26A",
+   "heading": "Offences by credit institutions"
+  },
+  {
+   "number": "26B",
+   "heading": "Institution of proceedings and composition of offences"
+  },
+  {
+   "number": "26C",
+   "heading": "Power of credit institutions to vary certain agreements"
+  },
+  {
+   "number": "27",
+   "heading": "Power to make rules"
+  },
+  {
+   "number": "28",
+   "heading": "Power to exempt"
+  },
+  {
+   "number": "29",
+   "heading": "Power to remove difficulty"
+  },
+  {
+   "number": "30",
+   "heading": "[Repealed.]"
+  }
+ ],
+ "provisions": [
+  {
+   "id": "interest-tax-1974/preamble",
+   "kind": "preamble",
+   "text": "An Act to impose a special tax on interest in certain cases. BE it enacted by Parliament in the Twenty-fifth Year of the Republic of India as follows:—",
+   "pdf_page": 2
+  },
+  {
+   "id": "interest-tax-1974/s1",
+   "kind": "section",
+   "number": "1",
+   "heading": "Short title and extent",
+   "pdf_page": 2,
+   "children": [
+    {
+     "id": "interest-tax-1974/s1/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "This Act may be called the Interest-tax Act, 1974.",
+     "pdf_page": 2
+    },
+    {
+     "id": "interest-tax-1974/s1/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "It extends to the whole of India.",
+     "pdf_page": 2
+    }
+   ]
+  },
+  {
+   "id": "interest-tax-1974/s2",
+   "kind": "section",
+   "number": "2",
+   "heading": "Definitions",
+   "text": "In this Act, unless the context otherwise requires,—",
+   "pdf_page": 2,
+   "children": [
+    {
+     "id": "interest-tax-1974/s2/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "“assessee” means a person by whom interest-tax or any other sum of money is payable under this Act and includes—",
+     "pdf_page": 2,
+     "children": [
+      {
+       "id": "interest-tax-1974/s2/1/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "every person in respect of whom any proceeding under this Act has been taken for the assessment of his chargeable interest or of the amount of refund due to him or of the chargeable interest of any other person in respect of which he is assessable or of the amount of refund due to such other person;",
+       "pdf_page": 2
+      },
+      {
+       "id": "interest-tax-1974/s2/1/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "every person who is deemed to be an assessee in default under any provision of this Act;",
+       "pdf_page": 2
+      }
+     ]
+    },
+    {
+     "id": "interest-tax-1974/s2/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "“assessment” includes re-assessment;",
+     "pdf_page": 2
+    },
+    {
+     "id": "interest-tax-1974/s2/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "“assessment year” means the period of twelve months commencing on the 1st day of April, every year;",
+     "pdf_page": 2
+    },
+    {
+     "id": "interest-tax-1974/s2/4",
+     "kind": "subsection",
+     "number": "4",
+     "text": "“Board” means the Central Board of Direct Taxes constituted under the Central Boards of Revenue Act, 1963 (54 of 1963);",
+     "pdf_page": 2
+    },
+    {
+     "id": "interest-tax-1974/s2/5",
+     "kind": "subsection",
+     "number": "5",
+     "text": "“chargeable interest” means the total amount of interest referred to in section 5, computed in the manner laid down in section 6;",
+     "pdf_page": 2
+    },
+    {
+     "id": "interest-tax-1974/s2/5a",
+     "kind": "subsection",
+     "number": "5A",
+     "text": "“credit institution” means,—",
+     "pdf_page": 2,
+     "amendment_notes": [
+      "Ins. by Act 49 of 1991, s. 91 (w.e.f. 1-10-1991)."
+     ],
+     "children": [
+      {
+       "id": "interest-tax-1974/s2/5a/i",
+       "kind": "subclause",
+       "number": "i",
+       "text": "a banking company to which the Banking Regulation Act, 1949 (10 of 1949), applies (including any bank or banking institution referred to in section 51 of that Act) ;",
+       "pdf_page": 2,
+       "amendment_notes": [
+        "The words “or a co-operative society engaged in carrying on the business of banking not being a co-operative society providing credit facilities to farmers or village artisans” omitted by Act 18 of 1992, s. 103 (w.e.f. 1-4-1993)."
+       ]
+      },
+      {
+       "id": "interest-tax-1974/s2/5a/ii",
+       "kind": "subclause",
+       "number": "ii",
+       "text": "a public financial institution as defined in section 4A of the Companies Act, 1956 (1 of 1956);",
+       "pdf_page": 2
+      },
+      {
+       "id": "interest-tax-1974/s2/5a/iii",
+       "kind": "subclause",
+       "number": "iii",
+       "text": "a State financial corporation established under section 3 or section 3A or an institution notified under section 46 of the State Financial Corporations Act, 1951 (63 of 1951); and",
+       "pdf_page": 2
+      },
+      {
+       "id": "interest-tax-1974/s2/5a/iv",
+       "kind": "subclause",
+       "number": "iv",
+       "text": "any other financial company;",
+       "pdf_page": 2
+      }
+     ]
+    },
+    {
+     "id": "interest-tax-1974/s2/5b",
+     "kind": "subsection",
+     "number": "5B",
+     "text": "“financial company” means a company, other than a company referred to in sub-clause (i), (ii) or (iii) of clause (5A), being—",
+     "pdf_page": 2,
+     "children": [
+      {
+       "id": "interest-tax-1974/s2/5b/i",
+       "kind": "subclause",
+       "number": "i",
+       "text": "a hire-purchase finance company, that is to say, a company which carries on, as its principal business, hire-purchase transactions or the financing of such transactions;",
+       "pdf_page": 2
+      },
+      {
+       "id": "interest-tax-1974/s2/5b/ii",
+       "kind": "subclause",
+       "number": "ii",
+       "text": "an investment company, that is to say, a company which carries on, as its principal business, the acquisition of shares, stock, bonds, debentures, debenture stock or securities issued by the Government or a local authority, or other marketable securities of a like nature;",
+       "pdf_page": 2
+      },
+      {
+       "id": "interest-tax-1974/s2/5b/iii",
+       "kind": "subclause",
+       "number": "iii",
+       "text": "a housing finance company, that is to say, a company which carries on, as its principal business, the business of financing of acquisition or construction of houses, including acquisition or development of land in connection therewith;",
+       "pdf_page": 2
+      },
+      {
+       "id": "interest-tax-1974/s2/5b/iv",
+       "kind": "subclause",
+       "number": "iv",
+       "text": "a loan company, that is to say, a company [not being a company referred to in sub-clauses (i) to (iii)] which carries on, as its principal business, the business of providing finance, whether by making loans or advances or otherwise;",
+       "pdf_page": 3
+      },
+      {
+       "id": "interest-tax-1974/s2/5b/v",
+       "kind": "subclause",
+       "number": "v",
+       "text": "a mutual benefit finance company, that is to say, a company which carries on, as its principal business, the business of acceptance of deposits from its members and which is declared by the Central Government under section 620A of the Companies Act, 1956 (1 of 1956), to be a Nidhi or Mutual Benefit Society;",
+       "pdf_page": 3,
+       "amendment_notes": [
+        "The word “or” omitted by Act 18 of 1992, s. 103 (w.e.f 1-4-1993)."
+       ]
+      },
+      {
+       "id": "interest-tax-1974/s2/5b/va",
+       "kind": "subclause",
+       "number": "va",
+       "text": "a residuary non-banking company [other than a financial company referred to in sub-clause (i), (ii), (iii), (iv) or (v)] that is to say, a company which receives any deposit under any scheme or arrangement, by whatever name called, in one lumpsum or in instalments by way of contributions or subscriptions or by sale of units or certificates or other instruments or in any other manner; or",
+       "pdf_page": 3,
+       "amendment_notes": [
+        "Ins. by s. 103, ibid. (w.e.f. 1-4-1993)."
+       ]
+      },
+      {
+       "id": "interest-tax-1974/s2/5b/vi",
+       "kind": "subclause",
+       "number": "vi",
+       "text": "a miscellaneous finance company, that is to say, a company which carries on exclusively, or almost exclusively, two or more classes of business referred to in the preceding sub-clauses;",
+       "pdf_page": 3
+      }
+     ]
+    },
+    {
+     "id": "interest-tax-1974/s2/6",
+     "kind": "subsection",
+     "number": "6",
+     "text": "“Income-tax Act” means the Income-tax Act, 1961(43 of 1961);",
+     "pdf_page": 3
+    },
+    {
+     "id": "interest-tax-1974/s2/7",
+     "kind": "subsection",
+     "number": "7",
+     "text": "'“interest” means interest on loans and advances made in India and includes—",
+     "pdf_page": 3,
+     "amendment_notes": [
+      "Subs. by Act 49 of 1991, s. 91, for clause (7) (w.e.f. 1-10-1991)."
+     ],
+     "children": [
+      {
+       "id": "interest-tax-1974/s2/7/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "commitment charges on unutilised portion of any credit sanctioned for being availed of in India; and",
+       "pdf_page": 3
+      },
+      {
+       "id": "interest-tax-1974/s2/7/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "discount on promissory notes and bills of exchange drawn or made in India, but does not include—",
+       "pdf_page": 3,
+       "children": [
+        {
+         "id": "interest-tax-1974/s2/7/b/i",
+         "kind": "subclause",
+         "number": "i",
+         "text": "interest referred to in sub-section (1B) of section 42 of the Reserve Bank of India Act, 1934 (2 of 1934);",
+         "pdf_page": 3
+        },
+        {
+         "id": "interest-tax-1974/s2/7/b/ii",
+         "kind": "subclause",
+         "number": "ii",
+         "text": "discount on treasury bills;",
+         "pdf_page": 3
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "interest-tax-1974/s2/8",
+     "kind": "subsection",
+     "number": "8",
+     "text": "“prescribed” means prescribed by rules made under this Act; ;",
+     "pdf_page": 3,
+     "amendment_notes": [
+      "Clause (9) omitted by s. 91, ibid. (w.e.f. 1-10-1991)."
+     ]
+    },
+    {
+     "id": "interest-tax-1974/s2/10",
+     "kind": "subsection",
+     "number": "10",
+     "text": "all other words and expressions used herein but not defined and defined in the Income-tax Act shall have the meanings respectively assigned to them in that Act.",
+     "pdf_page": 3
+    }
+   ]
+  },
+  {
+   "id": "interest-tax-1974/s3",
+   "kind": "section",
+   "number": "3",
+   "heading": "Tax authorities",
+   "pdf_page": 3,
+   "children": [
+    {
+     "id": "interest-tax-1974/s3/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "The income-tax authorities specified in section 116 of the Income-tax Act shall be the interest-tax authorities for the purposes of this Act.",
+     "pdf_page": 3,
+     "amendment_notes": [
+      "Subs. by s. 92, ibid., for sub-section (1) (w.e.f. 1-10-1991)."
+     ]
+    },
+    {
+     "id": "interest-tax-1974/s3/1a",
+     "kind": "subsection",
+     "number": "1A",
+     "text": "Every such authority shall exercise the powers and perform the functions of an interest-tax authority under this Act in respect of any person within his jurisdiction.",
+     "pdf_page": 3
+    },
+    {
+     "id": "interest-tax-1974/s3/1b",
+     "kind": "subsection",
+     "number": "1B",
+     "text": "The jurisdiction of an interest-tax authority under this Act shall be the same as he has under the Income-tax Act by virtue of orders or directions issued under section 120 of that Act (including orders or directions assigning the concurrent jurisdiction) or under any other provision of that Act.",
+     "pdf_page": 3
+    },
+    {
+     "id": "interest-tax-1974/s3/1c",
+     "kind": "subsection",
+     "number": "1C",
+     "text": "The interest-tax authority having jurisdiction in relation to a credit institution which has no income assessable to income-tax under the Income-tax Act shall be the interest-tax authority having jurisdiction in respect of the area in which that institution carries on its business or has its principal place of business.",
+     "pdf_page": 3
+    },
+    {
+     "id": "interest-tax-1974/s3/1d",
+     "kind": "subsection",
+     "number": "1D",
+     "text": "Section 118 of the Income-tax Act and any notification issued thereunder shall apply in relation to the control of interest-tax authorities as they apply in relation to the control of the corresponding income-tax authorities, except to the extent to which the Board may, by notification in the Official Gazette, otherwise direct in respect of any interest-tax authority.",
+     "pdf_page": 3
+    },
+    {
+     "id": "interest-tax-1974/s3/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "All officers and persons employed in the execution of this Act shall observe and follow the orders, instructions and directions of the Board:",
+     "pdf_page": 4,
+     "children": [
+      {
+       "id": "interest-tax-1974/s3/2/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that no such orders, instructions or directions shall be issued— (a) so as to require any tax authority to make a particular assessment or to dispose of a particular case in a particular manner; or (b) so as to interfere with the discretion of the Appellate Assistant Commissioner in the exercise of his appellate functions.",
+       "pdf_page": 4
+      }
+     ]
+    },
+    {
+     "id": "interest-tax-1974/s3/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "Every Income-tax Officer or Assistant Commissioner or Deputy Commissioner employed in the execution of this Act shall observe and follow the orders, instructions and directions issued for his guidance by the Director or by the Commissioner or by the Additional Commissioner of Income-tax or the Joint Commissioner within whose jurisdiction he performs his functions.",
+     "pdf_page": 4,
+     "amendment_notes": [
+      "Ins. by Act 32 of 1994, s. 56 (w.e.f. 1-6-1994).",
+      "Ins. by Act 21 of 1998, s. 77 (w.e.f. 1-4-1998).",
+      "Subs. by Act 32 of 1994, s. 56, for “Director of Inspection” (w.e.f. 1-6-1994).",
+      "Subs. by s. 56, ibid., for “Inspecting Assistant Commissioner” (w.e.f. 1-6-1994).",
+      "Subs. by Act 21 of 1998, s. 77, for “Deputy Commissioner” (w.e.f. 1-4-1998)."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "interest-tax-1974/s4",
+   "kind": "section",
+   "number": "4",
+   "heading": "Charge of tax",
+   "pdf_page": 4,
+   "children": [
+    {
+     "id": "interest-tax-1974/s4/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "Subject to the provisions of this Act, there shall be charged on every scheduled bank for every assessment year commencing on or after the 1st day of April, 1975, a tax (in this Act referred to as interest-tax) in respect of its chargeable interest of the previous year at the rate of seven per cent. of such chargeable interest:",
+     "pdf_page": 4,
+     "amendment_notes": [
+      "Section 4 renumbered as sub-section (1) thereof by Act 49 of 1991, s. 93 (w.e.f. 1-10-1991)."
+     ],
+     "children": [
+      {
+       "id": "interest-tax-1974/s4/1/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that the rate at which interest-tax shall be charged in respect of any chargeable interest accruing or arising after the 31st day of March, 1983 shall be three and a half per cent. of such chargeable interest.",
+       "pdf_page": 4,
+       "amendment_notes": [
+        "Ins. by Act 11 of 1983, s. 43 (w.e.f. 1-4-1983)."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "interest-tax-1974/s4/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "Notwithstanding anything contained in sub-section (1) but subject to the other provisions of this Act, there shall be charged on every credit institution for every assessment year commencing on and from the 1st day of April, 1992, interest-tax in respect of its chargeable interest of the previous year at the rate of three per cent. of such chargeable interest.",
+     "pdf_page": 4,
+     "amendment_notes": [
+      "Ins. by Act 49 of 1991, s. 93 (w.e.f. 1-10-1991)."
+     ],
+     "children": [
+      {
+       "id": "interest-tax-1974/s4/2/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that the rate at which interest-tax shall be charged in respect of any chargeable interest accruing or arising after the 31st day of March, 1997 shall be two per cent. of such chargeable interest.",
+       "pdf_page": 4,
+       "amendment_notes": [
+        "Ins. by Act 26 of 1997, s. 59 (w.e.f. 1-4-1998)."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "interest-tax-1974/s4/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "Notwithstanding anything contained in sub-sections (1) and (2), no interest-tax shall be charged in respect of any chargeable interest accruing or arising after the 31st day of March, 2000.",
+     "pdf_page": 4,
+     "amendment_notes": [
+      "Ins. by Act 10 of 2000, s. 77 (w.e.f. 1-4-2001)."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "interest-tax-1974/s5",
+   "kind": "section",
+   "number": "5",
+   "heading": "Scope of chargeable interest",
+   "text": "Subject to the provisions of this Act, the chargeable interest of any previous year of a credit institution shall be the total amount of interest (other than interest on loans and advances made to other credit institutions or to any co-operative society engaged in carrying on the business of banking) accruing or arising to the credit institution in that previous year:",
+   "pdf_page": 4,
+   "amendment_notes": [
+    "Subs. by Act 49 of 1991, s. 94, for section 5 (w.e.f. 1-10-1991).",
+    "Ins. by Act 18 of 1992, s. 104 (w.r.e.f. 1-10-91)."
+   ],
+   "children": [
+    {
+     "id": "interest-tax-1974/s5/proviso-1",
+     "kind": "proviso",
+     "text": "Provided that any interest in relation to categories of bad or doubtful debts referred to in section 43D of the Income-tax Act shall be deemed to accrue or arise to the credit institution in the previous year in which it is credited by the credit institution to its profit and loss account for that year or, as the case may be, in which it is actually received by the credit institution, whichever is earlier.",
+     "pdf_page": 4
+    }
+   ]
+  },
+  {
+   "id": "interest-tax-1974/s6",
+   "kind": "section",
+   "number": "6",
+   "heading": "Computation of chargeable interest",
+   "pdf_page": 4,
+   "children": [
+    {
+     "id": "interest-tax-1974/s6/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "Subject to the provisions of sub-section (2), in computing the chargeable interest of a previous year, there shall be allowed from the total amount of interest (other than interest on loans and advances made to credit institutions accruing or arising to the assessee in the previous year, a deduction in respect of the amount of interest which is established to have become a bad debt during the previous year:",
+     "pdf_page": 4,
+     "amendment_notes": [
+      "Subs. by Act 49 of 1991, s. 95, for “scheduled banks” (w.e.f. 1-10-1991)."
+     ],
+     "children": [
+      {
+       "id": "interest-tax-1974/s6/1/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that such interest has been taken into account in computing the chargeable interest of the assessee of an earlier previous year and the amount has been written off as irrecoverable in the accounts of the assessee for the previous year during which it is established to have become a bad debt.",
+       "pdf_page": 5
+      },
+      {
+       "id": "interest-tax-1974/s6/1/explanation-1",
+       "kind": "explanation",
+       "text": "For the removal of doubts, it is hereby declared that in computing the chargeable interest of a previous year, no deduction, other than the deduction specified in this sub-section, shall be allowed from the total amount of interest accruing or arising to the assessee.",
+       "pdf_page": 5
+      }
+     ]
+    },
+    {
+     "id": "interest-tax-1974/s6/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "In computing the chargeable interest of a previous year, the amount of interest which accrues or arises to the assesse before the 1st day of August, 1974 or during the period commencing on the 1st day of April, 1985 and ending with the 30th day of September, 1991 shall not be taken into account.",
+     "pdf_page": 5,
+     "amendment_notes": [
+      "Subs. by Act 19 of 1978, s. 33, for “before the 1st day of August, 1974” (1-4-1978).",
+      "Subs. by Act 49 of 1991, s. 95, for “after the 31st day of March, 1985” (w.e.f. 1-10-1991)."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "interest-tax-1974/s7",
+   "kind": "section",
+   "number": "7",
+   "heading": "Return of chargeable interest",
+   "pdf_page": 5,
+   "children": [
+    {
+     "id": "interest-tax-1974/s7/i",
+     "kind": "paragraph",
+     "number": "I",
+     "text": "In the case of every credit institution, its principal officer, or where in the case of a non-resident, credit institution any person has been treated as its agent under section 163 of the Income-tax Act, such person, shall furnish a return of the chargeable interest of the credit institution of the previous year in the prescribed form and verified in the prescribed manner and setting forth such other particulars as may be prescribed, before the 31st day of December of the assessment year.",
+     "pdf_page": 5,
+     "amendment_notes": [
+      "Subs. by s. 96, ibid., for sub-sections (1) and (2) (w.e.f. 1-10-1991)."
+     ]
+    },
+    {
+     "id": "interest-tax-1974/s7/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "Without prejudice to the provisions of sub-section (1), the Assessing Officer may, before the end of the relevant assessment year, serve a notice upon the principal officer of any credit institution, or where in the case of a non-resident credit institution any person has been treated as its agent under section 163 of the Income-tax Act, upon such person, requiring him to furnish within thirty days from the date of service of the notice a return of the chargeable interest of the credit institution of the previous year in the prescribed form and verified in the prescribed manner and setting forth such other particulars as may be prescribed.",
+     "pdf_page": 5
+    },
+    {
+     "id": "interest-tax-1974/s7/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "Any assessee who has not furnished a return within the time allowed under sub-section (1) or sub-section (2), or having furnished a return under sub-section (1) or sub-section (2) discovers any omission or wrong statement therein, may furnish a return or a revised return, as the case may be, at any time before the expiry of one year from the end of the relevant assessment year or before the completion of the assessment, whichever is earlier.",
+     "pdf_page": 5,
+     "amendment_notes": [
+      "Subs. by s. 96, ibid., for “before the assessment is made” (w.e.f. 1-10-1991)."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "interest-tax-1974/s8",
+   "kind": "section",
+   "number": "8",
+   "heading": "Assessment",
+   "pdf_page": 5,
+   "children": [
+    {
+     "id": "interest-tax-1974/s8/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "For the purposes of making an assessment under this Act, the Assessing Officer may serve on any person who has furnished a return under section 7 or upon whom a notice has been served under sub-section (2) of section 7 (whether a return has been furnished or not) a notice requiring him on a date therein to be specified, to produce or cause to be produced such accounts or documents or evidence as the Assessing Officer may require for the purposes of this Act and may, from time to time, serve further notices requiring the production of such further accounts or documents or other evidence as he may require.",
+     "pdf_page": 5,
+     "amendment_notes": [
+      "Subs. by s. 97, ibid., for “Income-tax Officer” (w.e.f. 1-10-1991).",
+      "Subs. by Act 19 of 1978, s. 33, for “before the 1st day of August, 1974” (1-4-1978)."
+     ]
+    },
+    {
+     "id": "interest-tax-1974/s8/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "The Assessing Officer, after considering such accounts, documents or evidence, if any, as he has obtained under sub-section (1) and after taking into account any relevant material which he has gathered, shall, by an order in writing assess the chargeable interest and the amount of the interest-tax payable on the basis of such assessment.",
+     "pdf_page": 5,
+     "amendment_notes": [
+      "Subs. by s. 97, ibid., for “Income-tax Officer” (w.e.f. 1-10-1991)."
+     ]
+    },
+    {
+     "id": "interest-tax-1974/s8/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "If any person—",
+     "pdf_page": 5,
+     "amendment_notes": [
+      "Ins. by s. 97, ibid. (w.e.f. 1-10-1991)."
+     ],
+     "children": [
+      {
+       "id": "interest-tax-1974/s8/3/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "fails to make a return as required under sub-section (1) of section 7 and has not made a return or a revised return under sub-section (3) of that section, or",
+       "pdf_page": 5
+      },
+      {
+       "id": "interest-tax-1974/s8/3/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "fails to comply with all the terms of notice under sub-section (2) of that section, the Assessing Officer shall, after taking into account all the relevant material which he has gathered and after giving the assessee an opportunity of being heard, make the assessment of the total chargeable interest to the best of his judgment and determine the sum payable by the assessee on the basis of such assessment:",
+       "pdf_page": 5
+      },
+      {
+       "id": "interest-tax-1974/s8/3/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that such opportunity shall be given by the Assessing Officer by serving a notice calling upon the assessee to show cause, on a date and time to be specified in the notice, why the assessment should not be completed to the best of his judgment:",
+       "pdf_page": 6
+      },
+      {
+       "id": "interest-tax-1974/s8/3/proviso-2",
+       "kind": "proviso",
+       "text": "Provided further that it shall not be necessary to give such opportunity in a case where a notice under sub-section (1) has been issued prior to the making of an assessment under this section.",
+       "pdf_page": 6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "interest-tax-1974/s9",
+   "kind": "section",
+   "number": "9",
+   "heading": "Self-assessment",
+   "pdf_page": 6,
+   "amendment_notes": [
+    "Subs. by Act 49 of 1991, s. 98, for section 9 (w.e.f. 1-10-1991)."
+   ],
+   "children": [
+    {
+     "id": "interest-tax-1974/s9/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "Where interest-tax is payable on the basis of any return required to be furnished under section 7 or section 10, after taking into account the amount of interest-tax, if any, already paid under any provision of this Act, the assessee shall be liable to pay such interest-tax, together with interest payable under any provision of this Act for any delay in furnishing the return or any default or delay in payment of advance interest-tax, before furnishing the return and the return shall be accompanied by proof of payment of such interest-tax and interest.",
+     "pdf_page": 6,
+     "children": [
+      {
+       "id": "interest-tax-1974/s9/1/explanation-1",
+       "kind": "explanation",
+       "text": "Where the amount paid by the assessee under this sub-section falls short of the aggregate of the interest-tax and interest as aforesaid, the amount so paid shall first be adjusted towards the interest payable as aforesaid and the balance, if any, shall be adjusted towards the interest-tax payable.",
+       "pdf_page": 6
+      }
+     ]
+    },
+    {
+     "id": "interest-tax-1974/s9/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "After the assessment under section 8 has been made, any amount paid under sub-section (1) shall be deemed to have been paid towards such assessment.",
+     "pdf_page": 6
+    },
+    {
+     "id": "interest-tax-1974/s9/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "If any assessee fails to pay the whole or any part of interest-tax or interest or both in accordance with the provisions of sub-section (1), he shall, without prejudice to any other consequences which he may incur, be deemed to be an assessee in default in respect of the interest-tax or interest; or both remaining unpaid, and all the provisions of this Act shall apply accordingly.",
+     "pdf_page": 6
+    }
+   ]
+  },
+  {
+   "id": "interest-tax-1974/s10",
+   "kind": "section",
+   "number": "10",
+   "heading": "Interest escaping assessment",
+   "text": "If—",
+   "pdf_page": 6,
+   "children": [
+    {
+     "id": "interest-tax-1974/s10/a",
+     "kind": "clause",
+     "number": "a",
+     "text": "the Assessing Officer has reason to believe that by reason of the omission or failure on the part of the assessee to make a return under section 7 for any assessment year or to disclose fully and truly all material facts necessary for his assessment for any assessment year, chargeable interest for that year has escaped assessment or has been under-assessed or has been made the subject of excessive, relief under this Act, or",
+     "pdf_page": 6,
+     "amendment_notes": [
+      "Subs. by s. 99, ibid., for “Income-Tax Officer” (w.e.f. 1-10-1991)."
+     ]
+    },
+    {
+     "id": "interest-tax-1974/s10/b",
+     "kind": "clause",
+     "number": "b",
+     "text": "notwithstanding that there has been no omission or failure as mentioned in clause (a) on the part of the assessee, the Assessing Officer has, in consequence of information in his possession, reason to believe that chargeable interest assessable for any assessment year has escaped assessment or has been under-assessed or has been made the subject of excessive relief under this Act he may, in cases falling under clause (a), at any time, and in cases falling under clause (b), at any time within four years of the end of that assessment year, serve on the assesee a notice containing all or any of the requirements which may be included in a notice under section 7, and may proceed to assess or re-assess the amount chargeable to interest-tax, and the provisions of this Act shall, so far as may be, apply, as if the notice were a notice issued under that section.",
+     "pdf_page": 6,
+     "amendment_notes": [
+      "Subs. by s. 99, ibid., for “Income-Tax Officer” (w.e.f. 1-10-1991)."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "interest-tax-1974/s10a",
+   "kind": "section",
+   "number": "10A",
+   "heading": "Time limit for completion of assessments and re-assessments",
+   "pdf_page": 6,
+   "amendment_notes": [
+    "Ins. by s.100, ibid. (w.e.f 1-10-1991)."
+   ],
+   "children": [
+    {
+     "id": "interest-tax-1974/s10a/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "No order of assessment shall be made under section 8 at any time after the expiry of two years from the end of the assessment year in which the interest was first assessable.",
+     "pdf_page": 6
+    },
+    {
+     "id": "interest-tax-1974/s10a/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "No order of assessment or re-assessment shall be made under section 10 after the expiry of two years from the end of the financial year in which the notice under that section was served.",
+     "pdf_page": 6
+    },
+    {
+     "id": "interest-tax-1974/s10a/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "Notwithstanding anything contained in sub-sections (1) and (2), and order of fresh assessment in pursuance of an order passed under section 15, section 16, section 19 or section 20, setting aside or cancelling an assessment may be made at any time before the expiry of two years from the end of the financial year in which the order under section 15 of section 16 is received by the Commissioner or, as the case may be, the order under section 19 or section 20 is passed by the Commissioner.",
+     "pdf_page": 7
+    },
+    {
+     "id": "interest-tax-1974/s10a/4",
+     "kind": "subsection",
+     "number": "4",
+     "text": "The provisions of sub-sections (1) and (2) shall not apply to the assessment or re-assessment made in consequence of, or to give effect to, any finding or direction contained in an order under section 15 or section 16 or section 19 or section 20 of this Act or section 256 or section 260 of the Income-tax Act as applicable to this Act by virtue of section 21 of this Act or in an order of any court in a proceeding otherwise than by way of appeal or reference under this Act and such assessment or re-assessment may, subject to the provisions of sub-section (3), be completed at any time.",
+     "pdf_page": 7
+    },
+    {
+     "id": "interest-tax-1974/s10a/explanation-1",
+     "kind": "explanation",
+     "number": "1",
+     "text": "In computing the period of limitation for the purposes of this section— (i) the time taken in reopening the whole or any part of the proceeding; or (ii) the period during which the assessment proceeding is stayed by an order or injunction of any Court, shall be excluded.",
+     "pdf_page": 7
+    },
+    {
+     "id": "interest-tax-1974/s10a/explanation-2",
+     "kind": "explanation",
+     "number": "2",
+     "text": "Where, by an order referred to in sub-section (4), any interest is excluded from the chargeable interest for an assessment year in respect of an assessee, then, an assessment of such interest for another assessment year shall, for the purposes of section 10 and this section, be deemed to be one made in consequence of, or to give effect to, any finding or direction contained in the said order.",
+     "pdf_page": 7
+    }
+   ]
+  },
+  {
+   "id": "interest-tax-1974/s11",
+   "kind": "section",
+   "number": "11",
+   "heading": "Advance payment of interest-tax",
+   "pdf_page": 7,
+   "amendment_notes": [
+    "Subs. by Act 49 of 1991, s. 101, for sections 11 to 13 (w.e.f. 1-10-1991)."
+   ],
+   "children": [
+    {
+     "id": "interest-tax-1974/s11/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "Interest-tax shall be payable in advance during the financial year in respect of the chargeable interest for the assessment year immediately following that financial year in accordance with the provision of this section.",
+     "pdf_page": 7
+    },
+    {
+     "id": "interest-tax-1974/s11/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "Interest-tax shall be payable in advance in three instalments during each financial year, the due date of, and the amount payable in, each such instalment being as specified in the following Table: TABLE Due date of instalment Amount payable On or before the 15th September Not less than twenty per cent. of such interest-tax Payable in advance. On or before the 15th December Not less than fifty per cent. of such interest-tax payable in advance, as reduced by the amount, if any, paid in the earlier instalment. On or before the 15th March The whole amount of such interest-tax payable in advance as reduced by the amount or amounts, if any, paid in the earlier instalment or instalments:",
+     "pdf_page": 7,
+     "children": [
+      {
+       "id": "interest-tax-1974/s11/2/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that any amount paid by way of interest-tax payable in advance on or before the 31st day of March shall also be treated as interest-tax paid in advance during the financial year ending on that day for all the purposes of this Act.",
+       "pdf_page": 7
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "interest-tax-1974/s12",
+   "kind": "section",
+   "number": "12",
+   "heading": "Interest for default in furnishing return of chargeable interest",
+   "pdf_page": 7,
+   "children": [
+    {
+     "id": "interest-tax-1974/s12/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "Where the return of chargeable interest for any assessment year under sub-section (1) of section 7, or in response to a notice under sub-section (2), of that section is furnished after the due date, or is not furnished, the assessee shall be liable to pay simple interest at the rate of two per cent. for every month or part of a month comprised in the period commencing on the date immediately following the due date, and,—",
+     "pdf_page": 7,
+     "children": [
+      {
+       "id": "interest-tax-1974/s12/1/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "where the return is furnished after the due date, ending on the date of the furnishing of the return; or",
+       "pdf_page": 8
+      },
+      {
+       "id": "interest-tax-1974/s12/1/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "where no return has been furnished, ending on the date of completion of assessment under sub-section (3) of section 8, on the amount of the interest-tax on the chargeable interest as determined under sub-section (2) or sub-section (3) of section 8 as reduced by the interest-tax paid in advance.",
+       "pdf_page": 8
+      }
+     ]
+    },
+    {
+     "id": "interest-tax-1974/s12/explanation-1",
+     "kind": "explanation",
+     "number": "1",
+     "text": "In this section, “due date” means the 31st day of December of the relevant assessment year or, as the case may be, the date on which return in response to a notice under sub-section (2) of section 7 is due to be filed.",
+     "pdf_page": 8
+    },
+    {
+     "id": "interest-tax-1974/s12/explanation-2",
+     "kind": "explanation",
+     "number": "2",
+     "text": "Where in relation an assessment year, an assessment is made for the first time under section 10, the assessment so made shall be regarded as assessment made under sub-section (2), or, as the case may be, sub-section (3) of section 8.",
+     "pdf_page": 8
+    },
+    {
+     "id": "interest-tax-1974/s12/explanation-3",
+     "kind": "explanation",
+     "number": "3",
+     "text": "For the purposes of computing the interest payable under section 9, interest-tax on the chargeable interest declared in the return shall be deemed to be the interest-tax on total chargeable interest determined under sub-section (2) or sub-section (3) of section 8.",
+     "pdf_page": 8
+    },
+    {
+     "id": "interest-tax-1974/s12/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "The interest payable under sub-section (1) shall be reduced by the interest, if any, paid under section 9 towards the interest chargeable under this section.",
+     "pdf_page": 8
+    },
+    {
+     "id": "interest-tax-1974/s12/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "Where the return of chargeable interest for any assessment year, required by a notice under section 10 issued after the completion of assessment under sub-section (2) or sub-section (3) of section 8 or section 10 is furnished after the expiry of the time allowed under such notice or is not furnished, the assessee shall be liable to pay simple interest at the rate of two per cent. for every month or part of a month comprised in the period commencing on the date immediately following the expiry of time allowed as aforesaid, and,—",
+     "pdf_page": 8,
+     "children": [
+      {
+       "id": "interest-tax-1974/s12/3/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "where the return is furnished after the expiry of the time aforesaid, ending on the date of furnishing the return; or",
+       "pdf_page": 8
+      },
+      {
+       "id": "interest-tax-1974/s12/3/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "where no return has been furnished, ending on the day of completion of the re-assessment under section 10, on the amount by which the interest-tax on the chargeable interest as determined on the basis of such reassessment exceeds the interest-tax on chargeable interest on the basis of earlier assessment aforesaid.",
+       "pdf_page": 8
+      }
+     ]
+    },
+    {
+     "id": "interest-tax-1974/s12/4",
+     "kind": "subsection",
+     "number": "4",
+     "text": "Where, as a result of an order under section 15 or section 17 of this Act or section 254 or section 260 or section 262 of the Income-tax Act, as applicable to this Act by virtue of section 21 of this Act, the amount on which interest was payable under sub-section (1) or sub-section (3) has been increased or reduced, as the case may be, the interest shall be increased or reduced accordingly, and—",
+     "pdf_page": 8,
+     "children": [
+      {
+       "id": "interest-tax-1974/s12/4/i",
+       "kind": "subclause",
+       "number": "i",
+       "text": "in a case where the interest is increased, the Assessing Officer shall serve on the assessee a notice of demand in the prescribed form specifying the sum payable and such notice of demand shall be deemed to be a notice under section 156 of the Income-tax Act as applicable to this Act by virtue of Section 21, and the provisions of this Act shall apply accordingly;",
+       "pdf_page": 8
+      },
+      {
+       "id": "interest-tax-1974/s12/4/ii",
+       "kind": "subclause",
+       "number": "ii",
+       "text": "in a case where the interest is reduced, the excess interest paid, if any, shall be refunded.",
+       "pdf_page": 8
+      }
+     ]
+    },
+    {
+     "id": "interest-tax-1974/s12/5",
+     "kind": "subsection",
+     "number": "5",
+     "text": "The provisions of this section shall apply in respect of assessments for the assessment year commencing on the 1st day of April, 1992 and subsequent years.",
+     "pdf_page": 8
+    }
+   ]
+  },
+  {
+   "id": "interest-tax-1974/s12a",
+   "kind": "section",
+   "number": "12A",
+   "heading": "Interest for default in payment of interest-tax in advance",
+   "pdf_page": 8,
+   "children": [
+    {
+     "id": "interest-tax-1974/s12a/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "Subject to the other provisions of this section, where in any financial year, an assessee, who is liable to pay interest-tax in advance under section 11 has failed to pay such tax, or where the interest-tax paid in advance by such assessee is less than ninety per cent. of the assessed interest-tax, the assessee shall be liable to pay simple interest at the rate of two per cent. for every month or part of a month comprised in the period from the 1st day of April next following such financial year to the date of determination of chargeable interest under sub-section (2) or, as the case may be, sub-section (3) of section 8 on an amount equal to the assessed interest-tax, or, as the case may be, on the amount by which the interest-tax payable in advance falls short of the assessed interest-tax.",
+     "pdf_page": 8
+    },
+    {
+     "id": "interest-tax-1974/s12a/explanation-1",
+     "kind": "explanation",
+     "number": "1",
+     "text": "In this section “assessed interest-tax” means, — (a) for the purpose of computing the interest payable under section 9, the interest-tax on the chargeable interest as declared in the return referred to in that section; (b) in any other case, interest-tax on chargeable interest as determined under sub-section (2) or, as the case may be, sub-section (3) of section 8.",
+     "pdf_page": 9
+    },
+    {
+     "id": "interest-tax-1974/s12a/explanation-2",
+     "kind": "explanation",
+     "number": "2",
+     "text": "Where, in relation to an assessment year, an assessment is made for the first time under section 10, the assessment so made shall be regarded as assessment made under sub-section (2) or, as the case may be, sub-section (3) of section 8.",
+     "pdf_page": 9
+    },
+    {
+     "id": "interest-tax-1974/s12a/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "Where, before the date of completion of assessment under sub-section (2) or sub-section (3) of section 8, interest-tax is paid by the assessee under section 9 or otherwise,—",
+     "pdf_page": 9,
+     "children": [
+      {
+       "id": "interest-tax-1974/s12a/2/i",
+       "kind": "subclause",
+       "number": "i",
+       "text": "interest shall be calculated in accordance with the foregoing provisions of this section up to the date on which the tax is so paid, and reduced by the interest, if any, paid under section 9 towards the interest chargeable under this section;",
+       "pdf_page": 9
+      },
+      {
+       "id": "interest-tax-1974/s12a/2/ii",
+       "kind": "subclause",
+       "number": "ii",
+       "text": "thereafter, interest shall be calculated at the rate aforesaid on the amount by which the tax so paid together with interest-tax paid in advance falls short of the assessed interest-tax.",
+       "pdf_page": 9
+      }
+     ]
+    },
+    {
+     "id": "interest-tax-1974/s12a/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "Where, as a result of an order of reassessment under section 10, the amount on which the interest was payable under sub-section (1) is increased, the assessee shall be liable to pay simple interest at the rate of two per cent. for every month or part of a month comprised in the period commencing on the day following the completion of the assessment under sub-section (2) or, as the case may be, sub-section (3) of section 8 referred to in sub-section (1) and ending on the date of reassessment under section 10, on the amount by which the interest-tax on the basis of the reassessment exceeds the interest-tax on the chargeable interest determined on the basis of assessment under sub-section (2) or, as the case may be, sub-section (3) of section 8.",
+     "pdf_page": 9
+    },
+    {
+     "id": "interest-tax-1974/s12a/4",
+     "kind": "subsection",
+     "number": "4",
+     "text": "Where, as a result of an order under section 15 or section 17 of this Act or section 254 or section 260 or section 262 of the Income-tax Act as applicable to this Act by virtue of section 21 of this Act, the amount on which interest was payable under sub-section (1) or sub-section (3) has been increased or reduced, as the case may be, the interest shall be increased or reduced accordingly, and—",
+     "pdf_page": 9,
+     "children": [
+      {
+       "id": "interest-tax-1974/s12a/4/i",
+       "kind": "subclause",
+       "number": "i",
+       "text": "in a case where the interest is increased, the Assessing Officer shall serve on the assessee a notice of demand in the prescribed form specifying the sum payable and such notice of demand shall be deemed to be a notice under section 156 of the Income-tax Act as applicable to this Act by virtue of section 21 of this Act, and provisions of this Act shall apply accordingly;",
+       "pdf_page": 9
+      },
+      {
+       "id": "interest-tax-1974/s12a/4/ii",
+       "kind": "subclause",
+       "number": "ii",
+       "text": "in a case where the interest is reduced, the excess interest paid, if any, shall be refunded.",
+       "pdf_page": 9
+      }
+     ]
+    },
+    {
+     "id": "interest-tax-1974/s12a/5",
+     "kind": "subsection",
+     "number": "5",
+     "text": "The provisions of this section shall apply in respect of assessments for the assessment year commencing on the 1st day of April, 1992 and subsequent assessment years.",
+     "pdf_page": 9
+    }
+   ]
+  },
+  {
+   "id": "interest-tax-1974/s12b",
+   "kind": "section",
+   "number": "12B",
+   "heading": "Interest for deferment of interest-tax payable in advance",
+   "pdf_page": 9,
+   "children": [
+    {
+     "id": "interest-tax-1974/s12b/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "Where in any financial year, the assessee who is liable to pay interest-tax in advance under section 11 has failed to pay the interest-tax and where such tax paid by the assessee on his chargeable interest on or before the 15th day of September is less than twenty per cent. of the interest-tax due on the returned chargeable interest or the amount of such interest-tax paid on or before the 15th day of December is less than fifty per cent. of the tax due on the returned chargeable interest then, the assessee shall be liable to pay simple interest at the rate of one and one-half per cent. per month of the shortfall for a period of three months on the amount of shortfall from twenty per cent. or; as the case may be, fifty per cent. of the interest-tax due on the returned chargeable interest.",
+     "pdf_page": 9
+    },
+    {
+     "id": "interest-tax-1974/s12b/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "The provisions of this section shall apply in respect of assessments for the assessment year commencing on the 1st day of April, 1992 and subsequent assessment years.",
+     "pdf_page": 9
+    }
+   ]
+  },
+  {
+   "id": "interest-tax-1974/s13",
+   "kind": "section",
+   "number": "13",
+   "heading": "Penalty for concealment of chargeable interest",
+   "text": "If the Assessing Officer or the Commissioner (Appeals) in the course of any proceeding under this Act, is satisfied that any person has concealed the particulars of chargeable interest or has furnished inaccurate particulars of such interest, he may direct that such person shall pay by way of penalty, in addition to any interest-tax payable by him, a sum which shall not be less than, but shall not exceed three times, the amount of interest-tax sought to be evaded by reason of the concealment of particulars of his chargeable interest or the furnishing of inaccurate particulars of such chargeable interest.",
+   "pdf_page": 10
+  },
+  {
+   "id": "interest-tax-1974/s14",
+   "kind": "section",
+   "number": "14",
+   "heading": "Opportunity of being heard",
+   "text": "No order imposing a penalty under section 12 or section 13 shall be made unless the assessee has been heard, or has been given a reasonable opportunity of being heard.",
+   "pdf_page": 10
+  },
+  {
+   "id": "interest-tax-1974/s15",
+   "kind": "section",
+   "number": "15",
+   "heading": "Appeals to the Commissioner (Appeals)",
+   "pdf_page": 10,
+   "amendment_notes": [
+    "Subs. by Act 29 of 1977, s. 39 and the Fifth Schedule, for “ Appellate Assistant Commissioner” (w.e.f. 1-4-1977)."
+   ],
+   "children": [
+    {
+     "id": "interest-tax-1974/s15/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "Any person objecting to the amount of interest-tax for which he is assessed by the Assessing Officer or denying his liability to be assessed under this Act, or objecting to any penalty or fine imposed by the Assessing Officer, or to the amount allowed by the Assessing Officer by way of any relief under any provision of this Act, or to any refusal by the Assessing Officer to grant relief or to an order of rectification having the effect of enhancing the assessment or reducing the refund, or to an order refusing to allow the claim made by the assessee for a rectification under section 17, may appeal to the Commissioner (Appeals).",
+     "pdf_page": 10,
+     "amendment_notes": [
+      "Subs. by Act 49 of 1991, s. 102, for “Income-tax Officer” (w.e.f. 1-10-1991).",
+      "Subs. by Act 49 of 1991, s. 102, for “Income-tax Officer” (w.e.f. 1-10-1991).",
+      "Subs. by Act 49 of 1991, s. 102, for “Income-tax Officer” (w.e.f. 1-10-1991).",
+      "Subs. by Act 49 of 1991, s. 102, for “Income-tax Officer” (w.e.f. 1-10-1991).",
+      "Subs. by Act 29 of 1977, s. 39 and the Fifth Schedule, for “ Appellate Assistant Commissioner” (w.e.f. 1-4-1977)."
+     ]
+    },
+    {
+     "id": "interest-tax-1974/s15/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "Every appeal filed on or after the 1st day of October, 1998 shall be in the prescribed form and shall be verified in the prescribed manner and shall be accompanied by a fee of two hundred and fifty rupees.",
+     "pdf_page": 10,
+     "amendment_notes": [
+      "Subs. by Act 21 of 1998, s. 78, for sub-section ( 2) (w.e.f. 1-10-1998)."
+     ]
+    },
+    {
+     "id": "interest-tax-1974/s15/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "An appeal shall be presented within thirty days of the following date, that is to say,—",
+     "pdf_page": 10,
+     "children": [
+      {
+       "id": "interest-tax-1974/s15/3/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "where the appeal relates to assessment or penalty or fine, the date of service of the notice of the demand relating to the assessment or penalty or fine, or",
+       "pdf_page": 10
+      },
+      {
+       "id": "interest-tax-1974/s15/3/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "in any other case, the date on which the intimation of the order sought to be appealed against is served:",
+       "pdf_page": 10
+      },
+      {
+       "id": "interest-tax-1974/s15/3/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that the Commissioner (Appeals) may admit an appeal after the expiration of the said period if he is satisfied that the appellant had sufficient cause for not presenting it within that period.",
+       "pdf_page": 10,
+       "amendment_notes": [
+        "Subs. by Act 29 of 1977, s. 39 and the Fifth Schedule, for “ Appellate Assistant Commissioner” (w.e.f. 1-4-1977)."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "interest-tax-1974/s15/4",
+     "kind": "subsection",
+     "number": "4",
+     "text": "The Commissioner (Appeals) shall hear and determine the appeal and, subject to the provisions of this Act, pass such orders as he thinks fit and such orders may include an order enhancing the assessment or penalty:",
+     "pdf_page": 10,
+     "amendment_notes": [
+      "Subs. by Act 29 of 1977, s. 39 and the Fifth Schedule, for “ Appellate Assistant Commissioner” (w.e.f. 1-4-1977)."
+     ],
+     "children": [
+      {
+       "id": "interest-tax-1974/s15/4/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that an order enhancing the assessment or penalty shall not be made unless the person affected thereby has been given a reasonable opportunity of showing cause against such enhancement.",
+       "pdf_page": 10
+      }
+     ]
+    },
+    {
+     "id": "interest-tax-1974/s15/5",
+     "kind": "subsection",
+     "number": "5",
+     "text": "The procedure to be adopted in the hearing and determination of the appeals shall, with any necessary modification, be in accordance with the procedure applicable in relation to income-tax.",
+     "pdf_page": 10
+    }
+   ]
+  },
+  {
+   "id": "interest-tax-1974/s15a",
+   "kind": "section",
+   "number": "15A",
+   "heading": "Appeal to the Commissioner (Appeals)",
+   "text": "Omitted by Finance (No. 2) Act, 1991 (49 of 1991), s. 103 (w.e.f. 1-10-1991).",
+   "pdf_page": 10,
+   "status": "omitted"
+  },
+  {
+   "id": "interest-tax-1974/s16",
+   "kind": "section",
+   "number": "16",
+   "heading": "Appeals to Appellate Tribunal",
+   "pdf_page": 10,
+   "children": [
+    {
+     "id": "interest-tax-1974/s16/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "Any assessee aggrieved by an order passed by a Commissioner under section 19, or an order passed by a Commissioner (Appeals) under any provision of this Act, may appeal to the Appellate Tribunal against such order.",
+     "pdf_page": 10,
+     "amendment_notes": [
+      "Subs. by Act 29 of 1977, s. 39 and the Fifth Schedule, for “an Appellate Assistant Commissioner” (w.e.f. 1-4-1977)."
+     ]
+    },
+    {
+     "id": "interest-tax-1974/s16/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "The Commissioner may, if he objects to any order passed by the Commissioner (Appeals) under any provision of this Act, direct the Assessing Officer to appeal to the Appellate Tribunal against the order.",
+     "pdf_page": 10,
+     "amendment_notes": [
+      "Subs. by Act 29 of 1977, s. 39 and the Fifth Schedule, for “ Appellate Assistant Commissioner” (w.e.f. 1-4-1977).",
+      "Subs. by Act 49 of 1991, s. 104, for “Income-tax Officer” (w.e.f. 1-10-1991)."
+     ]
+    },
+    {
+     "id": "interest-tax-1974/s16/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "Every appeal under sub-section (1) or sub-section (2) shall be filed within sixty days of the date on which the order sought to be appealed against is communicated to the assessee or to the Commissioner, as the case may be.",
+     "pdf_page": 11
+    },
+    {
+     "id": "interest-tax-1974/s16/4",
+     "kind": "subsection",
+     "number": "4",
+     "text": "The Assessing Officer or the assessee, as the case may be, on receipt of notice that an appeal against the order of the Commissioner (Appeals) has been preferred under sub-section (1) or sub-section (2) by the other party may, notwithstanding that he may not have appealed against such order or any part thereof, within thirty days of the receipt of the notice, file a memorandum of cross-objections, verified in the prescribed manner, against any part of the order of the Commissioner (Appeals), and such memorandum shall be disposed of by the Appellate Tribunal as if it were an appeal presented within the time specified in sub-section (3).",
+     "pdf_page": 11,
+     "amendment_notes": [
+      "Subs. by Act 49 of 1991, s. 104, for “Income-tax Officer” (w.e.f. 1-10-1991",
+      "Subs. by Act 29 of 1977, s. 39 and the Fifth Schedule, for “Appellate Assistant Commissioner” (w.e.f. 1-4-1977).",
+      "Subs. by Act 29 of 1977, s. 39 and the Fifth Schedule, for “Appellate Assistant Commissioner” (w.e.f. 1-4-1977)."
+     ]
+    },
+    {
+     "id": "interest-tax-1974/s16/5",
+     "kind": "subsection",
+     "number": "5",
+     "text": "The Appellate Tribunal may admit an appeal or permit the filing of a memorandum of cross-objections after the expiry of the relevant period referred to in sub-section (3) or sub-section (4), if it is satisfied that there was sufficient cause for not presenting it within that period.",
+     "pdf_page": 11
+    },
+    {
+     "id": "interest-tax-1974/s16/6",
+     "kind": "subsection",
+     "number": "6",
+     "text": "An appeal to the Appellate Tribunal shall be in the prescribed form and shall be verified in the prescribed manner and, shall, except in the case of an appeal referred to in sub-section (2) or a memorandum of cross-objections referred to in sub-section (4), be accompanied by a fee of one thousand rupees in the case of an appeal filed on or after the 1st day of October, 1998.",
+     "pdf_page": 11,
+     "amendment_notes": [
+      "Subs. by Act 21 of 1998, s. 79, for “two hundred rupees” (w.e.f. 1-10-1998)."
+     ]
+    },
+    {
+     "id": "interest-tax-1974/s16/7",
+     "kind": "subsection",
+     "number": "7",
+     "text": "Subject to the provisions of this Act, in hearing and making an order on any appeal under this section, the Appellate Tribunal shall exercise the same powers and follow the same procedure as it exercises and follows in hearing and making an order on any appeal under the Income-tax Act.",
+     "pdf_page": 11
+    }
+   ]
+  },
+  {
+   "id": "interest-tax-1974/s17",
+   "kind": "section",
+   "number": "17",
+   "heading": "Rectification of mistakes",
+   "pdf_page": 11,
+   "children": [
+    {
+     "id": "interest-tax-1974/s17/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "With a view to rectifying any mistake apparent from the record, the Commissioner, the Assessing Officer, the Commissioner (Appeals) and the Appellate Tribunal may, of his, or its, own motion or on an application by the assessee in this behalf, amend any order passed by him or it in any proceeding under this Act within four years from the end of the financial year in which such order was passed.",
+     "pdf_page": 11,
+     "amendment_notes": [
+      "Subs. by Act 49 of 1991, s. 105, for “Income-tax Officer” (w.e.f. 1-10-1991).",
+      "Subs. by Act 29 of 1977, s. 39 and the Fifth Schedule, for “Appellate Assistant Commissioner” (w.e.f. 1-4-1977).",
+      "Subs. by Act 67 of 1984, s. 82, for “within four years of the date on which such order was passed” (w.e.f. 1-10-1984)."
+     ]
+    },
+    {
+     "id": "interest-tax-1974/s17/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "An amendment which has the effect of enhancing the assessment or reducing a refund or otherwise increasing the liability of the assessee shall not be made under this section unless the authority concerned has given notice to the assessee of its intention so to do and has allowed the assessee a reasonable opportunity of being heard.",
+     "pdf_page": 11
+    },
+    {
+     "id": "interest-tax-1974/s17/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "Where an amendment is made under this section, the order shall be passed in writing by the authority concerned.",
+     "pdf_page": 11
+    },
+    {
+     "id": "interest-tax-1974/s17/4",
+     "kind": "subsection",
+     "number": "4",
+     "text": "Subject to the other provisions of this Act, where any such amendment has the effect of reducing the assessment, the Assessing Officer shall make any refund which may be due to such assessee.",
+     "pdf_page": 11,
+     "amendment_notes": [
+      "Subs. by Act 49 of 1991, s. 105, for “Income-tax Officer” (w.e.f. 1-10-1991)."
+     ]
+    },
+    {
+     "id": "interest-tax-1974/s17/5",
+     "kind": "subsection",
+     "number": "5",
+     "text": "Where any such amendment has the effect of enhancing the assessment or reducing the refund already made, the Assessing Officer shall serve on the assessee a notice of demand in the prescribed form specifying the sum payable.",
+     "pdf_page": 11,
+     "amendment_notes": [
+      "Subs. by Act 49 of 1991, s. 105, for “Income-tax Officer” (w.e.f. 1-10-1991)."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "interest-tax-1974/s18",
+   "kind": "section",
+   "number": "18",
+   "heading": "Interest-tax deductible in computing total income under the Income-tax Act",
+   "text": "Notwithstanding anything contained in the Income-tax Act, in computing the income of a credit institution chargeable to income-tax under the head “Profits and gains of business or profession” or under the head “Income from other sources”, the interest-tax payable by the credit institution for any assessment year shall be deductible from the income, under the respective heads, of the credit institution assessable for that assessment year.",
+   "pdf_page": 11,
+   "amendment_notes": [
+    "Subs. by Act 49 of 1991, s. 106, for section 18 (w.e.f. 1-10-1991)."
+   ]
+  },
+  {
+   "id": "interest-tax-1974/s19",
+   "kind": "section",
+   "number": "19",
+   "heading": "Revision of order prejudicial to revenue",
+   "pdf_page": 11,
+   "children": [
+    {
+     "id": "interest-tax-1974/s19/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "The Commissioner may call for and examine the record of any proceeding under this Act, and if he considers that any order passed therein by the Assessing Officer is erroneous in so far as it is prejudicial to the interests of the revenue, he may, after giving the assessee an opportunity of being heard and after making or causing to be made such enquiry as he deems necessary, pass such order thereon as the circumstances of the case justify, including an order enhancing or modifying the assessment, or cancelling the assessment and directing a fresh assessment.",
+     "pdf_page": 11,
+     "amendment_notes": [
+      "Subs. by s. 107, ibid., for “Income-tax Officer” (w.e.f. 1-10-1991)."
+     ],
+     "children": [
+      {
+       "id": "interest-tax-1974/s19/1/explanation-1",
+       "kind": "explanation",
+       "text": "For the removal of doubts, it is hereby declared that, for the purposes of this sub-section,— (a) “record” shall include and shall be deemed always to have included all records relating to any proceeding under this Act available at the time of examination by the Commissioner; (b) where any order referred to in this sub-section is the subject matter of any appeal, the power of the Commissioner under this sub-section shall extend to all such matters as had not been considered and decided in such appeal.",
+       "pdf_page": 12,
+       "amendment_notes": [
+        "Subs. by Act 49 of 1991, s. 107, for the Explanation (w.e.f. 1-10-1991)."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "interest-tax-1974/s19/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "No order shall be made under in sub-section (1) after the expiry of two years from the end of the financial year in which the order sought to be revised was passed.",
+     "pdf_page": 12,
+     "amendment_notes": [
+      "Subs. by Act 67 of 1984, s. 83, for sub-section (2) (w.e.f. 1-10-1984)."
+     ]
+    },
+    {
+     "id": "interest-tax-1974/s19/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "Notwithstanding anything contained sub-section (2), an order-in revision under this section may be passed at anytime in the case of an order which has been passed in consequence of, or to give effect to, any finding or direction contained in an order of the Appellate Tribunal the National Tax Tribunal, the High Court or the Supreme Court.",
+     "pdf_page": 12,
+     "amendment_notes": [
+      "Ins. by Act 49 of 2005, s. 30 and the Schedule (w.e.f. 28-12-2005)."
+     ],
+     "children": [
+      {
+       "id": "interest-tax-1974/s19/3/explanation-1",
+       "kind": "explanation",
+       "text": "In computing the period of limitation for the purposes of sub-section (2), the time taken in giving an opportunity to the assessee to be reheard under the proviso to section 129 of the Income-tax Act, as applicable to this Act by virtue of section 21 of this Act, and any period during which any proceeding under this section is stayed by an order or injunction of any court shall be excluded.",
+       "pdf_page": 12,
+       "amendment_notes": [
+        "Ins. by Act 49 of 1991, s. 107 (w.e.f. 1-10-1991)."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "interest-tax-1974/s20",
+   "kind": "section",
+   "number": "20",
+   "heading": "Revision of orders by Commissioner",
+   "pdf_page": 12,
+   "children": [
+    {
+     "id": "interest-tax-1974/s20/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "The Commissioner may, either of his own motion or on an application by the assessee for revision, call for the record of any proceeding under this Act which has been taken by an Assessing Officer subordinate to him and may make such enquiry or cause such enquiry to be made and, subject to the provisions of this Act, may pass such order thereon, not being an order prejudicial to the assessee, as he thinks fit.",
+     "pdf_page": 12,
+     "amendment_notes": [
+      "Subs. by s. 108, ibid., for “Income-tax Officer” (w.e.f. 1-10-1991).",
+      "The words “or Appellate Assistant Commissioner” omitted by Act 29 of 1977, s. 39 and the Fifth Schedule (w.e.f. 8-8-1977)."
+     ]
+    },
+    {
+     "id": "interest-tax-1974/s20/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "The Commissioner shall not of his own motion revise any order under this section if the order has been made more than one year previously.",
+     "pdf_page": 12
+    },
+    {
+     "id": "interest-tax-1974/s20/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "In the case of an application for revision under this section by the assessee, the application shall be made within one year from the date on which the order in question was communicated to him or the date on which he otherwise came to know of it, whichever is earlier:",
+     "pdf_page": 12,
+     "children": [
+      {
+       "id": "interest-tax-1974/s20/3/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that the Commissioner may, if he is satisfied that the assessee was prevented by sufficient cause from making the application within that period, admit an application made after the expiry of that period.",
+       "pdf_page": 12
+      }
+     ]
+    },
+    {
+     "id": "interest-tax-1974/s20/4",
+     "kind": "subsection",
+     "number": "4",
+     "text": "The Commissioner shall not revise any order under this section in the following cases—",
+     "pdf_page": 12,
+     "children": [
+      {
+       "id": "interest-tax-1974/s20/4/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "where an appeal against the order lies to the Commissioner (Appeals) but has not been made and the time within which such appeal may be made has not expired, or the assessee has not waived his right of appeals; or",
+       "pdf_page": 12,
+       "amendment_notes": [
+        "Subs. by s. 39 and the Fifth Schedule, ibid., for clauses (a), (b) and (c) (w.e.f. 8-8-1977)."
+       ]
+      },
+      {
+       "id": "interest-tax-1974/s20/4/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "where the order has been made the subject of an appeal to the Commissioner (Appeals).",
+       "pdf_page": 12
+      }
+     ]
+    },
+    {
+     "id": "interest-tax-1974/s20/5",
+     "kind": "subsection",
+     "number": "5",
+     "text": "Every application by an assessee for revision under this section shall be accompanied by a fee of twenty-five rupees.",
+     "pdf_page": 12
+    },
+    {
+     "id": "interest-tax-1974/s20/6",
+     "kind": "subsection",
+     "number": "6",
+     "text": "On every application by an assessee for revision under this sub-section, made on or after the 1st day of October, 1998, an order shall be passed within one year from the end of the financial year in which such application is made by the assesse for revision.",
+     "pdf_page": 13,
+     "amendment_notes": [
+      "Ins. by Act 21 of 1998, s. 80 (w.e.f. 1-10-1998)."
+     ],
+     "children": [
+      {
+       "id": "interest-tax-1974/s20/6/explanation-1",
+       "kind": "explanation",
+       "text": "In computing the period of limitation for the purposes of this sub-section, the time taken in giving an opportunity to the assessee to be re-heard under the proviso to section 21 and any period during which any proceeding under this section is stayed by an order or injunction of any court shall be excluded.",
+       "pdf_page": 13
+      }
+     ]
+    },
+    {
+     "id": "interest-tax-1974/s20/7",
+     "kind": "subsection",
+     "number": "7",
+     "text": "Notwithstanding anything contained in sub-section (6), an order in revision under sub-section (6) may be passed at any time in consequence of or to give effect to any finding or direction contained in an order of the Appellate Tribunal, the National Tax Tribunal, the High Court or the Supreme Court.",
+     "pdf_page": 13,
+     "amendment_notes": [
+      "Subs. by Act 49 of 2005, s. 30 and the Schedule (w.e.f. 28-12-2005)."
+     ],
+     "children": [
+      {
+       "id": "interest-tax-1974/s20/7/explanation-1",
+       "kind": "explanation",
+       "text": "An order by the Commissioner declining to interfere shall, for the purposes of this section be deemed not to be an order prejudicial to the assessee.",
+       "pdf_page": 13,
+       "amendment_notes": [
+        "The Explanation 2 omitted by 29 of 1977, s. 39 and the Fifth Schedule (w.e.f. 8-8-1977)."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "interest-tax-1974/s21",
+   "kind": "section",
+   "number": "21",
+   "heading": "Application of provisions of Income-tax Act",
+   "text": "The provisions of the following sections and Schedules of the Income-tax Act and the Income-tax (Certificate Proceedings) Rules, 1962, as in force from time to time, shall apply with necessary modifications as if the said provisions and the rules referred to interest-tax instead of to income-tax:— 2(44) ,119,129,131,132,132A, 132B, 133 to 136 (both inclusive), 138,140,145, 156, 160, 161, 162, 163, 166, 167, 170, 173, 175, 176, 178, 179, 220 to 227 (both inclusive), 228A, 229, 232, 237 to 245 (both inclusive), 254 to 262 (both inclusive), 265, 266, 268, 269, 281, 281B, 282, 284, 287, 288, 288A, 288B, 289 to 293 (both inclusive), the Second Schedule and the Third Schedule:",
+   "pdf_page": 13,
+   "amendment_notes": [
+    "Subs. by Act 49 of 1991, s. 109, for certain figures, brackets, letters and words (w.e.f. 1-10-1991).",
+    "Ins. by Act 26 of 1997, s. 60 (w.e.f. 1-10-1991)."
+   ],
+   "children": [
+    {
+     "id": "interest-tax-1974/s21/proviso-1",
+     "kind": "proviso",
+     "text": "Provided that references in the said provisions and the rules to the “assessee” shall be construed as references to an assessee as defined in this Act.",
+     "pdf_page": 13
+    }
+   ]
+  },
+  {
+   "id": "interest-tax-1974/s22",
+   "kind": "section",
+   "number": "22",
+   "heading": "Income-tax papers to be available for the purposes of this Act",
+   "pdf_page": 13,
+   "children": [
+    {
+     "id": "interest-tax-1974/s22/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "Notwithstanding anything contained in the Income-tax Act, all information contained in any statement or return made or furnished under the provisions of that Act or obtained or collected for the purposes of that Act may be used for the purposes of this Act.",
+     "pdf_page": 13
+    },
+    {
+     "id": "interest-tax-1974/s22/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "All information contained in any statement or return made or furnished under the provisions of this Act or obtained or collected for the purposes of this Act may be used for the purposes of the Income-tax Act.",
+     "pdf_page": 13
+    }
+   ]
+  },
+  {
+   "id": "interest-tax-1974/s23",
+   "kind": "section",
+   "number": "23",
+   "heading": "Failure to comply with notices",
+   "text": "If any person fails, without reasonable cause, to produce or cause to be produced, any accounts or documents required to be produced under section 8, he shall pay by way of penalty, a sum which shall not be less than one thousand rupees, but which may extend to twenty-five thousand rupees, for each such failure.",
+   "pdf_page": 13,
+   "amendment_notes": [
+    "Subs. by Act 49 of 1991, s. 110, for sections 23 to 26 (w.e.f 1-10-1991)."
+   ]
+  },
+  {
+   "id": "interest-tax-1974/s24",
+   "kind": "section",
+   "number": "24",
+   "heading": "False statements",
+   "text": "If a person makes a statement in any verification under this Act or any rule made thereunder, or delivers an account or statement which is false, and which he either knows or believes to be false or does not believe to be true, he shall be punishable with rigorous imprisonment for a term which shall not be less than three months but which may extend to seven years and with fine.",
+   "pdf_page": 13
+  },
+  {
+   "id": "interest-tax-1974/s25",
+   "kind": "section",
+   "number": "25",
+   "heading": "Wilful attempt to evade tax, etc",
+   "text": "If a person wilfully attempts in any manner whatsoever to evade any interest-tax, penalty or interest chargeable or imposable under this Act, he shall, without prejudice to any penalty that may be imposable on him under any other provision of this Act, be punishable with rigorous imprisonment for a term which shall not be less than three months but which may extend to seven years and with fine.",
+   "pdf_page": 13,
+   "children": [
+    {
+     "id": "interest-tax-1974/s25/explanation-1",
+     "kind": "explanation",
+     "text": "For the purposes of this section, a wilful attempt to evade any interest-tax, penalty or interest chargeable or imposable under this Act or the payment thereof shall include a case where any person— (i) has in his possession or control any books of account or other documents (being books of account or other documents relevant to any proceeding under this Act) containing a false entry or statement; or (ii) makes or causes to be made any false entry or statement in such books of account or other documents; or (iii) wilfully omits or causes to be omitted any relevant entry or statement in such books of account or other documents; or (iv) causes any other circumstances to exist which will have the effect of enabling such person to evade any interest-tax, penalty or interest chargeable or imposable under this Act or the payment thereof.",
+     "pdf_page": 14
+    }
+   ]
+  },
+  {
+   "id": "interest-tax-1974/s26",
+   "kind": "section",
+   "number": "26",
+   "heading": "Abetment of false returns, etc",
+   "text": "If a person abets or induces in any manner another person to make and deliver any account or a statement or declaration relating to any chargeable interest which is false and which he either knows or believes to be false or does not believe to be true or to commit an offence under section 25, he shall be punishable with rigorous imprisonment for a term which shall not be less than three months but which may extend to seven years and with fine.",
+   "pdf_page": 14
+  },
+  {
+   "id": "interest-tax-1974/s26a",
+   "kind": "section",
+   "number": "26A",
+   "heading": "Offences by credit institutions",
+   "pdf_page": 14,
+   "children": [
+    {
+     "id": "interest-tax-1974/s26a/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "Where an offence under this Act has been committed by a credit institution every person who, at the time the offence was committed, was in charge of, and was responsible to, the credit institution or the conduct of the business of the credit institution as well as the credit institution shall be deemed to be guilty of the offence and shall be liable to be proceeded against and punished accordingly:",
+     "pdf_page": 14,
+     "children": [
+      {
+       "id": "interest-tax-1974/s26a/1/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that nothing contained in this sub-section shall render any such person liable to any punishment if he proves that the offence was committed without his knowledge or that he had exercised all due diligence to prevent the commission of such offence.",
+       "pdf_page": 14
+      }
+     ]
+    },
+    {
+     "id": "interest-tax-1974/s26a/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "Notwithstanding anything contained in sub-section (1), where an offence under this Act has been committed by a credit institution and it is proved that the offence has been committed with the consent or connivance of, or is attributable to any neglect on the part of, any director, manager, secretary or other officer of the credit institution, such director, manager, secretary or other officer shall also be deemed to be guilty of that offence and shall be liable to be proceeded against and punished accordingly.",
+     "pdf_page": 14
+    },
+    {
+     "id": "interest-tax-1974/s26a/explanation-1",
+     "kind": "explanation",
+     "text": "For the purposes of this section, “director”, in relation to a co-operative society, means any member controlling the affairs thereof.",
+     "pdf_page": 14
+    }
+   ]
+  },
+  {
+   "id": "interest-tax-1974/s26b",
+   "kind": "section",
+   "number": "26B",
+   "heading": "Institution of proceedings and composition of offences",
+   "pdf_page": 14,
+   "children": [
+    {
+     "id": "interest-tax-1974/s26b/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "A person shall not be proceeded against for any offence under section 24 or section 25 or section 26 or for any offence under the Indian Penal Code (45 of 1860), except with the previous sanction of the Commissioner or Commissioner (Appeals):",
+     "pdf_page": 14,
+     "children": [
+      {
+       "id": "interest-tax-1974/s26b/1/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that the Chief Commissioner or, as the case may be, Director General may issue such instructions or directions to the aforesaid interest-tax authorities as he may deem fit for institution of proceedings under this sub-section.",
+       "pdf_page": 14
+      }
+     ]
+    },
+    {
+     "id": "interest-tax-1974/s26b/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "Any offence under the sections referred to in sub-section (1) may, either before or after the institution of proceedings, be compounded by the Chief Commissioner or Director General.",
+     "pdf_page": 14,
+     "children": [
+      {
+       "id": "interest-tax-1974/s26b/2/explanation-1",
+       "kind": "explanation",
+       "text": "For the removal of doubts, it is hereby declared that the power of the Board to issue orders, instructions or directions under this Act shall include the power to issue instructions or directions (including instructions or directions to obtain the previous approval of the Board) to other interest-tax authorities for the proper composition of offences under this section.",
+       "pdf_page": 14
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "interest-tax-1974/s26c",
+   "kind": "section",
+   "number": "26C",
+   "heading": "Power of credit institutions to vary certain agreements",
+   "text": "Notwithstanding anything contained in any agreement under which any term loan has been sanctioned by the credit institution before the 1st day of October, 1991, it shall be lawful for the credit institution to vary the agreement, so as to increase the rate of interest stipulated therein to the extent to which such institution is liable to pay the interest-tax under this Act in relation to the amount of interest on the term loan which is due to the credit institution.",
+   "pdf_page": 15,
+   "children": [
+    {
+     "id": "interest-tax-1974/s26c/explanation-1",
+     "kind": "explanation",
+     "text": "For the purposes of this section, “term loan” means a loan which is not repayable on demand.",
+     "pdf_page": 15
+    }
+   ]
+  },
+  {
+   "id": "interest-tax-1974/s27",
+   "kind": "section",
+   "number": "27",
+   "heading": "Power to make rules",
+   "pdf_page": 15,
+   "children": [
+    {
+     "id": "interest-tax-1974/s27/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "The Board may, subject to the control of the Central Government, by notification in the Official Gazette, make rules for carrying out the purposes of this Act.",
+     "pdf_page": 15
+    },
+    {
+     "id": "interest-tax-1974/s27/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "In particular, and without prejudice to the generality of the foregoing power, such rules may provide for all or any of the following matters, namely:—",
+     "pdf_page": 15,
+     "children": [
+      {
+       "id": "interest-tax-1974/s27/2/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "the form in which returns under section 7 may be furnished and the manner in which they may be verified;",
+       "pdf_page": 15
+      },
+      {
+       "id": "interest-tax-1974/s27/2/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "the form in which appeals under section 15 or section 16 may be filed and the manner in which they may be verified;",
+       "pdf_page": 15
+      },
+      {
+       "id": "interest-tax-1974/s27/2/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "the procedure to be followed on applications for rectification of mistakes and applications for refunds;",
+       "pdf_page": 15
+      },
+      {
+       "id": "interest-tax-1974/s27/2/d",
+       "kind": "clause",
+       "number": "d",
+       "text": "any other matter which by this Act is to be, or may be, prescribed.",
+       "pdf_page": 15
+      }
+     ]
+    },
+    {
+     "id": "interest-tax-1974/s27/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "The power to make rules conferred by this section shall on the first occasion of the exercise thereof include the power to give retrospective effect to the rules or any of them from a date not earlier than the date of commencement of this Act.",
+     "pdf_page": 15
+    },
+    {
+     "id": "interest-tax-1974/s27/4",
+     "kind": "subsection",
+     "number": "4",
+     "text": "The Central Government shall cause every rule made under this section to be laid, as soon as may be after it is made, before each House of Parliament while it is in session for a total period of thirty days which may be comprised in one session or in two or more successive sessions, and if, before the expiry of the session immediately following the session or the successive sessions aforesaid, both Houses agree in making any modification in the rule or both Houses agree that the rule should not be made the rule shall thereafter have effect only in such modified form or be of no effect, as the case may be; so, however, that any such modification or annulment shall be without prejudice to the validity of anything previously done under that rule.",
+     "pdf_page": 15
+    }
+   ]
+  },
+  {
+   "id": "interest-tax-1974/s28",
+   "kind": "section",
+   "number": "28",
+   "heading": "Power to exempt",
+   "text": "Where the Central Government is of the opinion that it is necessary or expedient so to do either in the public interest or having regard to the peculiar circumstances of the case, it may, by notification, and subject to conditions, if any, as may be specified in the notification, exempt any credit institution or any class of credit institutions or any interest on any category of loans or advances from the levy of interest-tax:",
+   "pdf_page": 15,
+   "amendment_notes": [
+    "Subs. by Act 49 of 1991, s.111, for “any scheduled bank or any class of scheduled banks” (w.e.f. 1-10-1991)."
+   ],
+   "children": [
+    {
+     "id": "interest-tax-1974/s28/proviso-1",
+     "kind": "proviso",
+     "text": "Provided that no such exemption shall be made except on the recommendation of the Reserve Bank of India.",
+     "pdf_page": 15
+    }
+   ]
+  },
+  {
+   "id": "interest-tax-1974/s29",
+   "kind": "section",
+   "number": "29",
+   "heading": "Power to remove difficulty",
+   "pdf_page": 15,
+   "children": [
+    {
+     "id": "interest-tax-1974/s29/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "If any difficulty arises in giving effect to the provisions of this Act, the Central Government may, by order, not inconsistent with the provisions of this Act, remove the difficulty:",
+     "pdf_page": 15,
+     "amendment_notes": [
+      "Section 29 renumbered as sub-section (1) thereof by s. 112, ibid. (w.e.f. 1-10-1991)."
+     ],
+     "children": [
+      {
+       "id": "interest-tax-1974/s29/1/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that no such order shall be made after the expiry of a period of two years from the commencement of this Act.",
+       "pdf_page": 15
+      }
+     ]
+    },
+    {
+     "id": "interest-tax-1974/s29/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "If any difficulty arises in giving effect to the provisions of this Act, as amended by the Finance (No.2) Act, 1991(49 of 1991), the Central Government may, by order, do anything not inconsistent with such provisions for the purpose of removing the difficulty:",
+     "pdf_page": 15,
+     "amendment_notes": [
+      "Ins. by s. 112, ibid. (w.e.f. 1-10-1991)."
+     ],
+     "children": [
+      {
+       "id": "interest-tax-1974/s29/2/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that no such order shall be made after the expiry of two years from the 1st day of October, 1991.",
+       "pdf_page": 16
+      }
+     ]
+    },
+    {
+     "id": "interest-tax-1974/s29/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "Every order made under sub-section (2) shall be laid before each House of Parliament.",
+     "pdf_page": 16
+    }
+   ]
+  },
+  {
+   "id": "interest-tax-1974/s30",
+   "kind": "section",
+   "number": "30",
+   "heading": "Repeal",
+   "text": "Rep. by Repealing and Amending Act, 1978 (38 of 1978), s. 2 and the First Schedule (w.e.f. 26-11-1978).",
+   "pdf_page": 16,
+   "status": "repealed"
+  }
+ ]
+}
