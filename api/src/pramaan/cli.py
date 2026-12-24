@@ -10,9 +10,10 @@ from pydantic import TypeAdapter, ValidationError
 from pramaan.app import create_app
 from pramaan.checks import find_problems
 from pramaan.law import Act, Mapping
+from pramaan.ledger import forget_answers
 from pramaan.migrate import migrate
 from pramaan.settings import Settings
-from pramaan.store import MemoryStore, Pool, save_act, save_mappings
+from pramaan.store import MemoryStore, Pool, count_words, save_act, save_mappings
 
 
 def _open_pool() -> Pool:
@@ -64,6 +65,8 @@ def main() -> None:
             with _open_pool() as pool:
                 for act in acts:
                     save_act(pool, act)
+                count_words(pool)
+                forget_answers(pool)
             print(f"Loaded {len(acts)} of {len(args.files)}.")
         case "load-mappings":
             rows = TypeAdapter(list[Mapping]).validate_json(args.file.read_text("utf-8"))

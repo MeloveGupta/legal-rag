@@ -18,6 +18,8 @@ from pramaan.law import (
     Source,
 )
 
+MAX_QUESTION_LENGTH = 1000
+
 
 class DataSource(StrEnum):
     SAMPLE = "sample"
@@ -111,7 +113,7 @@ class SearchResults(Model):
 
 
 class Question(Model):
-    question: str = Field(min_length=3, max_length=1000)
+    question: str = Field(min_length=3, max_length=MAX_QUESTION_LENGTH)
 
 
 class Citation(Model):
@@ -143,11 +145,14 @@ class AnswerStatus(StrEnum):
     LIMIT_REACHED = "limit_reached"
 
 
+FoundBy = Literal["direct", "mapping", "keyword", "vector", "cross_reference"]
+
+
 class Candidate(Model):
     """A provision that search considered."""
 
     provision: ProvisionRef
-    found_by: tuple[Literal["direct", "keyword", "vector", "cross_reference"], ...]
+    found_by: tuple[FoundBy, ...]
     score: float
     used: bool
 

@@ -89,6 +89,23 @@ export interface paths {
         patch?: never;
         trace?: never;
     };
+    "/api/v1/search": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** Get Search */
+        get: operations["get_search"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
     "/api/v1/mappings": {
         parameters: {
             query?: never;
@@ -203,7 +220,7 @@ export interface components {
         Candidate: {
             provision: components["schemas"]["ProvisionRef"];
             /** Found By */
-            found_by: ("direct" | "keyword" | "vector" | "cross_reference")[];
+            found_by: ("direct" | "mapping" | "keyword" | "vector" | "cross_reference")[];
             /** Score */
             score: number;
             /** Used */
@@ -383,6 +400,21 @@ export interface components {
         Question: {
             /** Question */
             question: string;
+        };
+        /** SearchHit */
+        SearchHit: {
+            provision: components["schemas"]["ProvisionRef"];
+            /** Act Title */
+            act_title: string;
+            /** Snippet */
+            snippet: string;
+        };
+        /** SearchResults */
+        SearchResults: {
+            /** Query */
+            query: string;
+            /** Hits */
+            hits: components["schemas"]["SearchHit"][];
         };
         /** Source */
         Source: {
@@ -616,6 +648,38 @@ export interface operations {
             };
         };
     };
+    get_search: {
+        parameters: {
+            query: {
+                q: string;
+                limit?: number;
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Successful Response */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["SearchResults"];
+                };
+            };
+            /** @description Validation Error */
+            422: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["HTTPValidationError"];
+                };
+            };
+        };
+    };
     get_mappings: {
         parameters: {
             query: {
@@ -676,6 +740,15 @@ export interface operations {
                 };
                 content: {
                     "application/json": components["schemas"]["HTTPValidationError"];
+                };
+            };
+            /** @description Too Many Requests */
+            429: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["Problem"];
                 };
             };
             /** @description Service Unavailable */
