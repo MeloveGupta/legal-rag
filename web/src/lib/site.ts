@@ -1,5 +1,7 @@
 import type { PrintKind } from "./print";
 
+export const MAKER = { name: "Melove Gupta", url: "https://github.com/MeloveGupta" };
+
 export const REPOSITORY = "https://github.com/MeloveGupta/legal-rag";
 
 /** Questions that the API's invented sample data has prepared answers for. */

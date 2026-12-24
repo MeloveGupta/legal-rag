@@ -1,7 +1,7 @@
 import Link from "next/link";
 
 import { getStats } from "@/api/law";
-import { REPOSITORY } from "@/lib/site";
+import { MAKER, REPOSITORY } from "@/lib/site";
 
 import { Logo } from "./logo";
 
@@ -68,7 +68,13 @@ export function Footer() {
           Pramaan gives information, not legal advice. For a decision that matters, read the Act and
           ask a lawyer.
         </p>
-        <p className="flex flex-wrap gap-x-7">
+        <p className="flex flex-wrap gap-x-7 gap-y-2">
+          <span className="font-semibold text-text">
+            Made by{" "}
+            <a className="link" href={MAKER.url}>
+              {MAKER.name}
+            </a>
+          </span>
           <Link className="link" href="/about">
             How it works
           </Link>
