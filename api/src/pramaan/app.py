@@ -4,10 +4,11 @@ from collections.abc import AsyncIterator
 from contextlib import asynccontextmanager
 from typing import Annotated, Any, cast
 
-from fastapi import Depends, FastAPI, HTTPException, Request, Response
+from fastapi import Depends, FastAPI, HTTPException, Query, Request, Response
 
 from pramaan import reading
 from pramaan.contract import (
+    MAX_QUESTION_LENGTH,
     ActOutline,
     ActSummary,
     Answer,
@@ -17,10 +18,12 @@ from pramaan.contract import (
     Problem,
     ProvisionPage,
     Question,
+    SearchResults,
     Stats,
 )
 from pramaan.law import ProvisionId
 from pramaan.sample_answers import answer_from_samples
+from pramaan.search import search_results
 from pramaan.settings import Settings
 from pramaan.store import MemoryStore, Pool, PostgresStore, Store
 
@@ -98,6 +101,14 @@ def create_app(store: Store | None = None) -> FastAPI:
         if found is None:
             raise HTTPException(404, f"There is no provision with the id {provision_id}.")
         return found
+
+    @app.get("/api/v1/search", dependencies=[Depends(_cache)])
+    def get_search(
+        q: Annotated[str, Query(min_length=2, max_length=MAX_QUESTION_LENGTH)],
+        store: StoreDep,
+        limit: Annotated[int, Query(ge=1, le=50)] = 20,
+    ) -> SearchResults:
+        return search_results(store, q, limit)
 
     @app.get("/api/v1/mappings", dependencies=[Depends(_cache)])
     def get_mappings(provision_id: ProvisionId, store: StoreDep) -> list[MappingResult]:

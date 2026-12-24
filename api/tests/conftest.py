@@ -4,7 +4,15 @@ from collections.abc import Iterator
 import pytest
 
 from pramaan.migrate import migrate
-from pramaan.store import MemoryStore, Pool, PostgresStore, Store, save_act, save_mappings
+from pramaan.store import (
+    MemoryStore,
+    Pool,
+    PostgresStore,
+    Store,
+    count_words,
+    save_act,
+    save_mappings,
+)
 
 
 @pytest.fixture(scope="session")
@@ -32,6 +40,7 @@ def pool() -> Iterator[Pool]:
 def database(pool: Pool, sample: MemoryStore) -> PostgresStore:
     for act in sample._acts.values():
         save_act(pool, act)
+    count_words(pool)
     save_mappings(pool, sample._mappings)
     return PostgresStore(pool)
 
