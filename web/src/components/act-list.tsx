@@ -11,8 +11,11 @@ import { Print } from "./print";
 const VIEWS = { wall: "Prints", list: "List" };
 type View = keyof typeof VIEWS;
 
-const sections = ({ units }: ActSummary) =>
-  `${units.toLocaleString("en-IN")} ${units === 1 ? "section" : "sections"}`;
+/** The Constitution has articles. Every Act has sections. */
+function sections({ id, units }: ActSummary) {
+  const unit = id.startsWith("constitution-") ? "article" : "section";
+  return `${units.toLocaleString("en-IN")} ${unit}${units === 1 ? "" : "s"}`;
+}
 
 /** Every Act, as a wall of prints or as a list. */
 export function ActList({ acts }: { acts: ActSummary[] }) {
