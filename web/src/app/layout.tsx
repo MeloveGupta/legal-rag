@@ -1,19 +1,17 @@
 import type { Metadata, Viewport } from "next";
-import { Anek_Devanagari, Anek_Latin, STIX_Two_Text } from "next/font/google";
+import { Host_Grotesk, Newsreader } from "next/font/google";
 import { Suspense } from "react";
 
 import { Footer, Header, SampleNotice } from "@/components/site-chrome";
 
 import "./globals.css";
 
-const anek = Anek_Latin({ variable: "--font-anek", subsets: ["latin"], axes: ["wdth"] });
-const anekDevanagari = Anek_Devanagari({
-  variable: "--font-anek-devanagari",
-  subsets: ["devanagari"],
-  weight: "600",
-  preload: false,
+const host = Host_Grotesk({ variable: "--font-host", subsets: ["latin"] });
+const newsreader = Newsreader({
+  variable: "--font-newsreader",
+  subsets: ["latin"],
+  axes: ["opsz"],
 });
-const stix = STIX_Two_Text({ variable: "--font-stix", subsets: ["latin"] });
 
 export const metadata: Metadata = {
   title: { default: "Pramaan: ask about Indian law", template: "%s | Pramaan" },
@@ -23,23 +21,20 @@ export const metadata: Metadata = {
 
 export const viewport: Viewport = {
   themeColor: [
-    { media: "(prefers-color-scheme: light)", color: "#d3e5d3" },
-    { media: "(prefers-color-scheme: dark)", color: "#0e1d17" },
+    { media: "(prefers-color-scheme: light)", color: "#ffffff" },
+    { media: "(prefers-color-scheme: dark)", color: "#0e0b1f" },
   ],
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html
-      lang="en-IN"
-      className={`${anek.variable} ${anekDevanagari.variable} ${stix.variable} antialiased`}
-    >
+    <html lang="en-IN" className={`${host.variable} ${newsreader.variable} antialiased`}>
       <body className="flex min-h-dvh flex-col">
         <Suspense>
           <SampleNotice />
         </Suspense>
         <Header />
-        <main id="main" className="pb-20">
+        <main id="main" className="pb-24">
           {children}
         </main>
         <Footer />

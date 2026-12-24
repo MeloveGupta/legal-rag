@@ -6,7 +6,8 @@ import { getStats } from "@/api/law";
 import { AskBox } from "@/components/ask-box";
 import { AskResult } from "@/components/ask-result";
 import { PageIntro } from "@/components/page-intro";
-import { askHref } from "@/lib/law";
+import { Situations } from "@/components/situations";
+import { askHref, fullQuestion } from "@/lib/law";
 import { SAMPLE_QUESTIONS } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -15,50 +16,52 @@ export const metadata: Metadata = {
   robots: { index: false },
 };
 
+const first = (value: string | string[] | undefined) =>
+  (Array.isArray(value) ? value[0] : value)?.trim() ?? "";
+
 export default function AskPage({ searchParams }: PageProps<"/ask">) {
   return (
     <Suspense>
-      {searchParams.then(({ q }) => {
-        const question = (Array.isArray(q) ? q[0] : q)?.trim() ?? "";
-        return question ? <Asked question={question} /> : <NotAsked />;
+      {searchParams.then(({ q, law, when }) => {
+        const question = first(q);
+        if (!question) return <NotAsked />;
+        const asked = fullQuestion(question, { law: first(law), old: first(when) === "old" });
+        return <AskResult key={asked} question={asked} />;
       })}
     </Suspense>
   );
 }
 
-function Asked({ question }: { question: string }) {
+function NotAsked() {
   return (
-    <div className="wrap pt-4 sm:pt-6">
-      <h1 className="sr-only">Answer to: {question}</h1>
-      <div className="max-w-4xl">
-        <AskBox key={question} question={question} />
+    <>
+      <PageIntro title="What happened?" />
+      <div className="wrap">
+        <div className="max-w-[72rem]">
+          <AskBox />
+        </div>
+        <Suspense>
+          <Samples />
+        </Suspense>
+        <h2 className="subtitle mt-20 mb-6">Or start with one of these</h2>
+        <Situations />
       </div>
-      <AskResult key={`answer to ${question}`} question={question} />
-    </div>
+    </>
   );
 }
 
-async function NotAsked() {
+async function Samples() {
   const stats = await getStats();
+  if (stats.data !== "sample") return null;
   return (
-    <>
-      <PageIntro title="What do you want to know?" />
-      <div className="wrap">
-        <div className="max-w-4xl">
-          <AskBox />
-        </div>
-        {stats.data === "sample" && (
-          <ul className="mt-6 space-y-2">
-            {Object.values(SAMPLE_QUESTIONS).map((question) => (
-              <li key={question}>
-                <Link className="link" href={askHref(question)}>
-                  {question}
-                </Link>
-              </li>
-            ))}
-          </ul>
-        )}
-      </div>
-    </>
+    <ul className="mt-6 space-y-2 pl-6">
+      {Object.values(SAMPLE_QUESTIONS).map((question) => (
+        <li key={question}>
+          <Link className="link" href={askHref(question)}>
+            {question}
+          </Link>
+        </li>
+      ))}
+    </ul>
   );
 }

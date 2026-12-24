@@ -7,8 +7,10 @@ import { browserApi } from "@/api/browser";
 import { keepSlashes } from "@/api/paths";
 import { citedPages, lawHref, searchHref, type Answer, type ProvisionPage } from "@/lib/law";
 
+import { AnswerBand } from "./answer-band";
 import { AnswerTrace } from "./answer-trace";
 import { AnswerWithSources, SectionSheets } from "./answer-with-sources";
+import { AskBox } from "./ask-box";
 
 type Result = { answer: Answer; pages: ProvisionPage[] };
 
@@ -88,14 +90,11 @@ export function AskResult({ question }: { question: string }) {
   }
 
   return (
-    <div className="mt-10">
-      <p role="status" className={result || error ? "sr-only" : "text-xl"}>
-        {result ? "The answer is ready." : !error && "Reading the Acts and checking each quote…"}
-      </p>
-      {error && (
-        <div role="alert">
-          <p className="text-xl">{error.message}</p>
-          <p className="mt-5 flex flex-wrap items-center gap-6">
+    <>
+      <AnswerBand question={question} {...result} problem={error?.message} />
+      <div className="wrap space-y-20 pt-14">
+        {error && (
+          <p className="flex flex-wrap items-center gap-6">
             {error.canRetry && (
               <button type="button" className="button" onClick={retry}>
                 Try again
@@ -105,16 +104,22 @@ export function AskResult({ question }: { question: string }) {
               Search the Acts instead
             </Link>
           </p>
-        </div>
-      )}
-      {result && <AnswerView {...result} />}
-    </div>
+        )}
+        {result && <AnswerView {...result} />}
+        {(result || error) && (
+          <section className="max-w-[72rem]">
+            <h2 className="subtitle mb-5">Ask something else</h2>
+            <AskBox />
+          </section>
+        )}
+      </div>
+    </>
   );
 }
 
 function AnswerView({ answer, pages }: Result) {
   return (
-    <div className="space-y-14">
+    <>
       {answer.status === "answered" ? (
         <>
           <AnswerWithSources answer={answer} pages={pages} />
@@ -124,27 +129,20 @@ function AnswerView({ answer, pages }: Result) {
         <Unanswered answer={answer} pages={pages} />
       )}
       <AnswerTrace trace={answer.trace} />
-    </div>
+    </>
   );
 }
 
-const TIME = new Intl.DateTimeFormat("en-IN", { weekday: "long", hour: "numeric", minute: "2-digit" });
-
 function Unanswered({ answer, pages }: Result) {
-  const limited = answer.status === "limit_reached";
-  const returns = answer.answers_return_at;
   return (
-    <div className="grid gap-x-24 gap-y-8 lg:grid-cols-[minmax(0,5fr)_minmax(0,6fr)]">
-      <div>
-        <h2 className="subtitle">
-          {limited ? "Today’s free AI answers have run out" : "The Acts here do not answer this"}
-        </h2>
-        <p className="mt-4 text-lg">
-          {limited
-            ? `${returns ? `They return on ${TIME.format(new Date(returns))}. ` : ""}Search still works, and it found the text shown here for your question.`
+    <div className="grid gap-x-20 gap-y-8 lg:grid-cols-[minmax(0,5fr)_minmax(0,6fr)]">
+      <div className="flex flex-col gap-4 text-xl">
+        <p>
+          {answer.status === "limit_reached"
+            ? "Search still works, and it found the text shown here for your question."
             : "Pramaan answers only when it can quote the law. These are the closest sections it found. They may be about something else."}
         </p>
-        <p className="mt-4">
+        <p>
           <Link className="link" href={searchHref(answer.question)}>
             Search the Acts for more
           </Link>
@@ -164,7 +162,7 @@ function Related({ answer }: { answer: Answer }) {
   return (
     <section>
       <h2 className="subtitle">Related sections</h2>
-      <ul className="mt-4 flex flex-wrap gap-x-10 gap-y-2 text-lg">
+      <ul className="mt-5 flex flex-wrap gap-x-10 gap-y-2">
         {answer.related.map((provision) => (
           <li key={provision.id}>
             <Link className="link" href={lawHref(provision.id)}>
