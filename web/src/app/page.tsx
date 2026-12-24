@@ -24,7 +24,7 @@ export default function Home() {
           </a>
         }
       />
-      <section className="wrap flex flex-col gap-10 py-24 sm:py-32">
+      <section className="wrap flex flex-col gap-10 pt-16 pb-24 sm:pt-20 sm:pb-32">
         <div className="flex flex-col gap-4">
           <h2 className="title">Start with what happened</h2>
           <Suspense>

@@ -7,6 +7,8 @@
   --text: light-dark(#14121f, #f1effc);
   --muted: light-dark(#5b5870, #aca8c4);
   --rule: light-dark(#dedce8, #322d50);
+  /* How tall the header is on a wide screen, so that the homepage can fill the rest. */
+  --header: 4.25rem;
   --ink: light-dark(#23149e, #b9b1ff);
   --on-ink: light-dark(#ffffff, #14121f);
   --tint: light-dark(#e9e6fb, #2a2352);
@@ -99,7 +101,7 @@
 }
 
 @utility display {
-  font-size: clamp(3rem, 7vw, 6.75rem);
+  font-size: clamp(3rem, min(7vw, 12svh), 6.75rem);
   line-height: 0.94;
   letter-spacing: -0.045em;
 }
