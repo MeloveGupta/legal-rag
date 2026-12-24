@@ -59,15 +59,15 @@ async function Section({ id }: { id: string }) {
         ))}
       </nav>
       <h1 className="title mt-5">{provision.heading ?? provision.label}</h1>
-      <p className="mt-2 text-xl">
+      <p className="mt-4 text-xl">
         {provision.heading && provision.label}
         {act.status === "repealed" && (
-          <strong className="text-thread"> This Act has been repealed.</strong>
+          <strong className="text-alert"> This Act has been repealed.</strong>
         )}
       </p>
-      <div className="mt-8 grid items-start gap-x-14 gap-y-10 lg:grid-cols-[minmax(0,1fr)_20rem]">
-        <article className="bg-sheet p-5 sm:p-10">
-          <div className="mb-8 max-w-[38rem] font-statute text-xl leading-[1.65]">
+      <div className="mt-10 grid items-start gap-x-14 gap-y-10 lg:grid-cols-[minmax(0,1fr)_20rem]">
+        <article className="border-t-[3px] border-text pt-7">
+          <div className="mb-8 max-w-[42rem] font-statute text-[1.35rem] leading-[1.6]">
             <ProvisionBody node={provision} target={id === provision.id ? undefined : id} />
           </div>
           <SourceLinks page={page} />
@@ -101,7 +101,10 @@ async function Counterparts({ node }: { node: ProvisionNode }) {
 function Neighbours({ previous, next }: Pick<ProvisionPage, "previous" | "next">) {
   if (!previous && !next) return null;
   return (
-    <nav aria-label="Sections before and after" className="mt-10 grid gap-6 sm:grid-cols-2">
+    <nav
+      aria-label="Sections before and after"
+      className="mt-14 grid gap-6 border-t border-rule pt-6 sm:grid-cols-2"
+    >
       <div>{previous && <Neighbour name="Previous" section={previous} />}</div>
       <div className="sm:text-right">{next && <Neighbour name="Next" section={next} />}</div>
     </nav>

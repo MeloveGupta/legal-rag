@@ -11,9 +11,18 @@ export const metadata: Metadata = {
 const MEASURES = [
   ["Did search find the right section?", "The right section is among the first five found."],
   ["Is the answer correct?", "It agrees with an answer checked against the Act."],
-  ["Does each claim follow from its quote?", "A real quote can still be used to support the wrong claim."],
-  ["Does it refuse when it should?", "And does it answer when it should, instead of refusing too often?"],
-  ["Can free hosting carry it?", "The delay and the share of the daily allowance that each answer uses."],
+  [
+    "Does each claim follow from its quote?",
+    "A real quote can still be used to support the wrong claim.",
+  ],
+  [
+    "Does it refuse when it should?",
+    "And does it answer when it should, instead of refusing too often?",
+  ],
+  [
+    "Can free hosting carry it?",
+    "The delay and the share of the daily allowance that each answer uses.",
+  ],
 ];
 
 export default function ResultsPage() {
@@ -21,17 +30,17 @@ export default function ResultsPage() {
     <>
       <PageIntro title="The tests have not been run yet">
         <p>
-          Version 2 is still being built, so there are no scores to show. They will appear here
-          once the real Acts and search are in place, with the failures as well as the successes.
+          Version 2 is still being built, so there are no scores to show. They will appear here once
+          the real Acts and search are in place, with the failures as well as the successes.
         </p>
       </PageIntro>
       <div className="wrap grid gap-x-24 gap-y-14 lg:grid-cols-[minmax(0,6fr)_minmax(0,5fr)]">
-        <section className="bg-sheet p-5 sm:p-10">
+        <section>
           <h2 className="subtitle">What will be measured</h2>
-          <dl className="mt-4">
+          <dl className="mt-6">
             {MEASURES.map(([question, detail]) => (
-              <div key={question} className="border-t border-rule py-4 first:border-0">
-                <dt className="text-lg font-semibold">{question}</dt>
+              <div key={question} className="border-t border-rule py-5">
+                <dt className="label">{question}</dt>
                 <dd>{detail}</dd>
               </div>
             ))}
@@ -39,7 +48,7 @@ export default function ResultsPage() {
         </section>
         <section>
           <h2 className="subtitle">How the test stays fair</h2>
-          <div className="mt-4 space-y-4 text-lg">
+          <div className="mt-4 space-y-4">
             <p>
               About 400 questions are being written from the text of the Acts, each tagged with the
               sections that answer it. At least 80 have no answer in the Acts and should be refused.

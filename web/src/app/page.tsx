@@ -1,122 +1,142 @@
 import Link from "next/link";
 import { Suspense } from "react";
 
-import { getActs, getProvision, getStats } from "@/api/law";
-import { serverApi } from "@/api/server";
-import { AnswerWithSources } from "@/components/answer-with-sources";
-import { AskBox } from "@/components/ask-box";
-import { SectionLookup } from "@/components/section-lookup";
-import { askHref, citedPages, exampleSection } from "@/lib/law";
+import { getActs, getStats } from "@/api/law";
+import { Arrow } from "@/components/arrow";
+import { HomeHero } from "@/components/home-hero";
+import { SplitPrint } from "@/components/print";
+import { Situations } from "@/components/situations";
+import { RTI_SECTION_7 } from "@/content/rti-section-7";
+import { askHref, exampleSection } from "@/lib/law";
 import { SAMPLE_QUESTIONS } from "@/lib/site";
+
+const WHORL = { seed: 21, kind: "whorl" } as const;
+const ARCH = { seed: 5, kind: "arch" } as const;
+const DOUBLE = { seed: 31, kind: "double" } as const;
 
 export default function Home() {
   return (
     <>
-      <div className="wrap pt-6 pb-12 sm:pt-10">
-        <h1 className="title max-w-3xl">
-          Ask about Indian law and see the exact words behind the answer
-        </h1>
-        <div className="mt-7 max-w-4xl">
-          <AskBox />
+      <HomeHero
+        more={
+          <a href={RTI_SECTION_7.pdf} className="button">
+            Read it in the official PDF <Arrow />
+          </a>
+        }
+      />
+      <section className="wrap flex flex-col gap-10 py-24 sm:py-32">
+        <div className="flex flex-col gap-4">
+          <h2 className="title">Start with what happened</h2>
+          <Suspense>
+            <SampleQuestions />
+          </Suspense>
         </div>
-        <Suspense fallback={<div className="min-h-[36rem]" />}>
-          <Example />
-        </Suspense>
-      </div>
-      <section className="bg-ledger-deep py-14">
-        <div className="wrap grid gap-x-24 gap-y-12 lg:grid-cols-2">
-          <div>
-            <h2 className="subtitle">Have an old section number?</h2>
-            <p className="mt-3 mb-5 max-w-xl">
-              The Indian Penal Code, the Code of Criminal Procedure and the Evidence Act were
-              replaced on 1 July 2024. Type an old or a new section to see its counterpart and what
-              changed.
-            </p>
-            <Suspense fallback={<SectionLookup />}>
-              <Lookup />
-            </Suspense>
-          </div>
-          <div>
-            <h2 className="subtitle">Prefer to read the Act yourself?</h2>
-            <Suspense fallback={<p className="mt-3">Counting the Acts…</p>}>
-              <Library />
-            </Suspense>
+        <Situations />
+      </section>
+      <section className="field-blue">
+        <div className="wrap flex flex-col gap-16 py-24 sm:py-32">
+          <h2 className="title max-w-5xl">If the words don’t match the Act, you never see them.</h2>
+          <div className="grid gap-x-16 gap-y-14 lg:grid-cols-2">
+            <div className="flex flex-wrap items-end gap-7">
+              <SplitPrint left={WHORL} className="w-64" />
+              <div className="flex-[1_1_13rem]">
+                <h3 className="subtitle">Match</h3>
+                <p className="mt-2 text-print">
+                  The quote is in the Act, word for word. You see it with its section.
+                </p>
+              </div>
+            </div>
+            <div className="flex flex-wrap items-end gap-7">
+              <SplitPrint left={WHORL} right={ARCH} className="w-64 opacity-45" />
+              <div className="flex-[1_1_13rem]">
+                <h3 className="subtitle">No match</h3>
+                <p className="mt-2 text-print">
+                  The words are not there, so the statement is removed. If nothing is left, Pramaan
+                  says that the Acts do not answer you.
+                </p>
+              </div>
+            </div>
           </div>
         </div>
       </section>
-      <section className="wrap pt-14">
-        <h2 className="subtitle">When it will not answer</h2>
-        <div className="mt-5 grid gap-x-24 gap-y-6 text-lg lg:grid-cols-2">
-          <p>
-            If the Acts here do not cover your question, Pramaan says so and lists the closest
-            sections. It does not guess.
+      <section className="wrap flex flex-wrap items-center justify-between gap-12 py-24 sm:py-32">
+        <div className="flex flex-[1_1_28rem] flex-col items-start gap-7">
+          <h2 className="title">
+            Old number in.
+            <br />
+            New number out.
+          </h2>
+          <p className="max-w-md text-xl">
+            India replaced its criminal codes on 1 July 2024. See which section took over from an
+            old one, and what changed.
           </p>
-          <p>
-            It runs on free services, so AI answers can run out for the day. Searching and
-            reading the Acts, and matching old sections to new ones, still work.
+          <Suspense
+            fallback={
+              <Link href="/old-to-new" className="button bg-text text-paper">
+                Look up a section <Arrow />
+              </Link>
+            }
+          >
+            <Lookup />
+          </Suspense>
+        </div>
+        <div className="flex-[0_1_33rem]">
+          <SplitPrint left={DOUBLE} leftClass="text-[#a9a6b8]" rightClass="text-[#e8401f]" />
+          <p className="mt-4 flex justify-between text-[clamp(1.75rem,3.2vw,2.75rem)] font-semibold tracking-[-0.045em]">
+            <span className="text-muted">IPC 420</span>
+            <span className="text-alert">BNS 318(4)</span>
           </p>
         </div>
+      </section>
+      <section className="wrap border-t border-rule pt-14">
+        <Suspense fallback={<p className="text-xl">Counting the Acts…</p>}>
+          <Library />
+        </Suspense>
       </section>
     </>
   );
 }
 
-async function Example() {
-  // Only the sample has a prepared answer. With real data, asking here would use up a free one.
+/** While the Acts are invented, only these questions have answers. */
+async function SampleQuestions() {
   const stats = await getStats();
   if (stats.data !== "sample") return null;
-
-  const api = await serverApi();
-  const { data: answer } = await api.POST("/api/v1/ask", {
-    body: { question: SAMPLE_QUESTIONS.answered },
-  });
-  if (!answer) return null;
-  const pages = await citedPages(answer, getProvision);
-  const others = [SAMPLE_QUESTIONS.notCovered, SAMPLE_QUESTIONS.limitReached];
-
   return (
-    <>
-      <p className="mt-4">
-        Or try{" "}
-        {others.map((question, index) => (
-          <span key={question}>
-            {index > 0 && " or "}
-            <Link className="link" href={askHref(question)}>
-              {question}
-            </Link>
-          </span>
-        ))}
-      </p>
-      <section className="mt-12" aria-labelledby="example">
-        <h2 id="example" className="subtitle mb-6">
-          <Link className="link" href={askHref(answer.question)}>
-            {answer.question}
-          </Link>
-        </h2>
-        <AnswerWithSources answer={answer} pages={pages} />
-      </section>
-    </>
+    <p>
+      The real Acts are not loaded yet, so these will not find an answer today. To see one, ask the
+      sample:{" "}
+      <Link className="link" href={askHref(SAMPLE_QUESTIONS.answered)}>
+        {SAMPLE_QUESTIONS.answered}
+      </Link>
+    </p>
   );
 }
 
 async function Lookup() {
   const acts = await getActs();
-  const old = acts.find((act) => act.status === "repealed");
-  return <SectionLookup placeholder={exampleSection(old)} />;
+  const example = exampleSection(acts.find((act) => act.status === "repealed"));
+  return (
+    <Link
+      href={`/old-to-new?q=${encodeURIComponent(example)}`}
+      className="button bg-text text-paper"
+    >
+      Look up {example} <Arrow />
+    </Link>
+  );
 }
 
 async function Library() {
   const stats = await getStats();
   const count = new Intl.NumberFormat("en-IN");
   return (
-    <>
-      <p className="mt-3 mb-5 max-w-xl">
-        There are {count.format(stats.acts)} Acts here with {count.format(stats.units)} sections,
-        articles and rules. Each has its own page and links to the official PDF.
+    <div className="flex flex-wrap items-center justify-between gap-6">
+      <p className="subtitle max-w-3xl">
+        {count.format(stats.acts)} Acts and {count.format(stats.units)} sections, articles and
+        rules, each linked to its official PDF.
       </p>
       <Link href="/acts" className="button">
-        Browse the Acts
+        Browse the Acts <Arrow />
       </Link>
-    </>
+    </div>
   );
 }

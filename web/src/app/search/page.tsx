@@ -18,8 +18,8 @@ export default function SearchPage({ searchParams }: PageProps<"/search">) {
     <>
       <PageIntro title="Search the Acts">
         <p>
-          Type words from the law, or a section such as IPC 420. Search uses no AI, so it still works
-          when the day’s free answers have run out.
+          Type words from the law, or a section such as IPC 420. Search uses no AI, so it still
+          works when the day’s free answers have run out.
         </p>
       </PageIntro>
       <Suspense fallback={<Loading />}>
@@ -34,13 +34,13 @@ export default function SearchPage({ searchParams }: PageProps<"/search">) {
 function Search({ query }: { query: string }) {
   return (
     <div className="wrap">
-      <Form action="/search" key={query} className="flex max-w-3xl">
+      <Form action="/search" key={query} className="bar max-w-3xl">
         <input
           id="search"
           type="search"
           name="q"
           aria-label="Words or a section number"
-          className="field flex-1"
+          className="min-h-13 min-w-0 flex-1 px-5 text-xl"
           minLength={2}
           maxLength={1000}
           required
@@ -77,14 +77,14 @@ async function Results({ query }: { query: string }) {
   }
   return (
     <>
-      <p className="mt-8">
+      <p className="mt-10">
         The {hits.length === 1 ? "best match" : `${hits.length} best matches`}, closest first. Want
         an answer instead?{" "}
         <Link className="link" href={askHref(query)}>
           Ask this as a question
         </Link>
       </p>
-      <ol className="mt-4 max-w-4xl bg-sheet px-5 sm:px-10">
+      <ol className="mt-6 max-w-4xl">
         {hits.map((hit) => (
           <Hit key={hit.provision.id} hit={hit} query={query} />
         ))}
@@ -95,15 +95,15 @@ async function Results({ query }: { query: string }) {
 
 function Hit({ hit: { provision, act_title, snippet }, query }: { hit: SearchHit; query: string }) {
   return (
-    <li className="border-t border-rule py-6 first:border-0">
-      <h2 className="text-xl font-semibold">
+    <li className="border-t border-rule py-7">
+      <h2 className="label">
         <Link className="link" href={lawHref(provision.id)}>
           {provision.label}
         </Link>{" "}
         {provision.heading}
       </h2>
       <p className="text-muted">{act_title}</p>
-      <p className="mt-2 font-statute text-lg">
+      <p className="mt-3 font-statute text-xl leading-relaxed">
         <Snippet text={snippet} query={query} />
       </p>
     </li>
