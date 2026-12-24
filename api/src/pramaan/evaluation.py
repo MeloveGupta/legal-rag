@@ -28,7 +28,8 @@ class SearchScore(Model):
     """For each depth, the share of questions with everything they need in the first sections."""
 
 
-def _inside(needed: ProvisionId, unit_id: ProvisionId) -> bool:
+def is_inside(needed: ProvisionId, unit_id: ProvisionId) -> bool:
+    """Whether ``needed`` is ``unit_id`` or a part of it."""
     return f"{needed}/".startswith(f"{unit_id}/")
 
 
@@ -53,7 +54,7 @@ def measure_search(
                         (
                             rank
                             for rank, unit_id in enumerate(found, 1)
-                            if any(_inside(needed, unit_id) for needed in group)
+                            if any(is_inside(needed, unit_id) for needed in group)
                         ),
                         None,
                     )

@@ -1,0 +1,67 @@
+# Compares language models on the tuning questions. Run it by hand from the Actions tab. It uses
+# a throwaway database and most of a day's free Cloudflare allowance. Answers are kept
+# between runs, so a run that hits a daily limit carries on when it is started again the next day.
+# The result is on the run's summary page, and the answers can be downloaded there.
+name: Compare AI models
+
+on:
+  workflow_dispatch:
+    inputs:
+      models:
+        description: Models, as provider:model
+        default: >-
+          cloudflare:@cf/google/gemma-4-26b-a4b-it
+          cloudflare-no-thinking:@cf/google/gemma-4-26b-a4b-it
+          cloudflare-no-thinking:@cf/zai-org/glm-4.7-flash
+          cloudflare-no-thinking:@cf/qwen/qwen3-30b-a3b-fp8
+          groq:openai/gpt-oss-120b
+      size:
+        description: Questions to ask each model
+        default: "42"
+
+permissions:
+  contents: read
+
+concurrency: compare-models
+
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    defaults:
+      run:
+        working-directory: api
+    services:
+      postgres:
+        image: pgvector/pgvector:pg17
+        env:
+          POSTGRES_PASSWORD: postgres
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd pg_isready --health-interval 2s --health-timeout 5s --health-retries 15
+    env:
+      DATABASE_URL: postgresql://postgres:postgres@localhost:5432/postgres
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+      MODELS: ${{ inputs.models }}
+      SIZE: ${{ inputs.size }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@v7
+      - run: uv sync --locked
+      - uses: actions/cache@v6
+        with:
+          path: api/.answers
+          key: answers-${{ github.run_id }}
+          restore-keys: answers-
+      - run: |
+          read -ra models <<< "$MODELS"
+          uv run pramaan compare-models evaluation/questions.jsonl ../acts/*.json \
+            --mappings ../mappings/old-to-new.json --models "${models[@]}" --size "$SIZE" \
+            --report "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v7
+        with:
+          name: answers
+          path: api/.answers/answers.jsonl
+          include-hidden-files: true

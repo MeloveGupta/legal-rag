@@ -38,28 +38,39 @@ def _store(request: Request) -> Store:
     return cast(Store, request.app.state.store)
 
 
+def cloudflare_chat(settings: Settings, model: str, *, thinks: bool = True) -> ChatModel | None:
+    if not (settings.cloudflare_account_id and settings.cloudflare_api_token):
+        return None
+    return OpenAICompatible(
+        f"https://api.cloudflare.com/client/v4/accounts/{settings.cloudflare_account_id}/ai/v1",
+        settings.cloudflare_api_token.get_secret_value(),
+        model,
+        enforces_schema=False,
+        thinks=thinks,
+    )
+
+
+def groq_chat(settings: Settings, model: str) -> ChatModel | None:
+    if not settings.groq_api_key:
+        return None
+    return OpenAICompatible(
+        "https://api.groq.com/openai/v1",
+        settings.groq_api_key.get_secret_value(),
+        model,
+        enforces_schema=True,
+    )
+
+
 def chat_model(settings: Settings) -> ChatModel | None:
     """The models that have keys, in the order they are tried. None when there are no keys."""
-    models: list[ChatModel] = []
-    if settings.cloudflare_account_id and settings.cloudflare_api_token:
-        models.append(
-            OpenAICompatible(
-                "https://api.cloudflare.com/client/v4/accounts/"
-                f"{settings.cloudflare_account_id}/ai/v1",
-                settings.cloudflare_api_token.get_secret_value(),
-                settings.cloudflare_model,
-                enforces_schema=False,
-            )
+    models = [
+        model
+        for model in (
+            groq_chat(settings, settings.groq_model),
+            cloudflare_chat(settings, settings.cloudflare_model),
         )
-    if settings.groq_api_key:
-        models.append(
-            OpenAICompatible(
-                "https://api.groq.com/openai/v1",
-                settings.groq_api_key.get_secret_value(),
-                settings.groq_model,
-                enforces_schema=True,
-            )
-        )
+        if model
+    ]
     return FirstAvailable(models) if models else None
 
 
