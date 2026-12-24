@@ -14,6 +14,9 @@ dependencies = [
 pramaan = "pramaan.cli:main"
 
 [dependency-groups]
+corpus = [
+    "pdfplumber>=0.11.11",
+]
 dev = [
     "httpx>=0.29.0",
     "mypy>=2.5.0",
