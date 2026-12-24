@@ -80,11 +80,29 @@ def test_unknown_ids_are_not_found(client: TestClient, path: str) -> None:
 
 
 def test_a_mapping_is_found_from_either_side(client: TestClient) -> None:
-    for provision_id in ("sample-libraries-1951/s8", f"{ACT}/s4/1"):
+    for provision_id in ("sample-libraries-1951/s8", f"{ACT}/s4/1", f"{ACT}/s4"):
         found = client.get("/api/v1/mappings", params={"provision_id": provision_id}).json()
         assert [(m["old"]["label"], m["new"]["label"]) for m in found] == [
             ("SLA 1951 s. 8", "SLLA s. 4(1)")
         ]
+
+
+def test_a_mapping_is_not_found_from_a_similar_number(client: TestClient) -> None:
+    params = {"provision_id": "sample-libraries-1951/s"}
+    assert client.get("/api/v1/mappings", params=params).json() == []
+
+
+def test_acts_list_their_other_names(client: TestClient) -> None:
+    assert "Sample Libraries Act" in client.get("/api/v1/acts").json()[0]["aliases"]
+
+
+def test_units_without_a_heading_show_their_first_words(client: TestClient) -> None:
+    contents = client.get(f"/api/v1/acts/{ACT}").json()["contents"]
+    assert [e["opening"] for e in contents[3]["children"]] == [
+        "The Central Lending Library.",
+        "Every district library.",
+    ]
+    assert contents[2]["children"][0]["opening"] is None
 
 
 def test_sample_questions_get_their_prepared_answers(sample: MemoryStore) -> None:

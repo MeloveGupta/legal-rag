@@ -19,6 +19,7 @@ from pramaan.contract import (
     Question,
     Stats,
 )
+from pramaan.law import ProvisionId
 from pramaan.sample_answers import answer_from_samples
 from pramaan.settings import Settings
 from pramaan.store import MemoryStore, Pool, PostgresStore, Store
@@ -99,7 +100,7 @@ def create_app(store: Store | None = None) -> FastAPI:
         return found
 
     @app.get("/api/v1/mappings", dependencies=[Depends(_cache)])
-    def get_mappings(provision_id: str, store: StoreDep) -> list[MappingResult]:
+    def get_mappings(provision_id: ProvisionId, store: StoreDep) -> list[MappingResult]:
         return reading.mapping_results(store, provision_id)
 
     @app.post("/api/v1/ask", responses={503: {"model": Problem}})

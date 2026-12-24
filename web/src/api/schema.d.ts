@@ -130,8 +130,6 @@ export interface components {
         /** ActOutline */
         ActOutline: {
             act: components["schemas"]["ActSummary"];
-            /** Aliases */
-            aliases: string[];
             /** Act Number */
             act_number: string | null;
             source: components["schemas"]["Source"];
@@ -151,6 +149,11 @@ export interface components {
             title: string;
             /** Cite As */
             cite_as: string;
+            /**
+             * Aliases
+             * @description Other names people use, such as "Evidence Act".
+             */
+            aliases: string[];
             /** Year */
             year: number;
             status: components["schemas"]["ActStatus"];
@@ -303,6 +306,11 @@ export interface components {
             number: string | null;
             /** Heading */
             heading: string | null;
+            /**
+             * Opening
+             * @description The first words, for a unit that has no heading.
+             */
+            opening: string | null;
             status: components["schemas"]["ProvisionStatus"];
             /**
              * Children

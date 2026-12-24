@@ -15,6 +15,7 @@ from pramaan.law import UNITS, Act, Mapping, Provision
 
 Pool = ConnectionPool[Any]
 Row = dict[str, Any]
+SKELETON_TEXT_LENGTH = 200
 
 
 class Store(Protocol):
@@ -23,7 +24,10 @@ class Store(Protocol):
     def acts(self) -> list[ActSummary]: ...
 
     def skeleton(self, act_id: str) -> Act | None:
-        """The Act down to its units, without any text. Small enough to load on every page."""
+        """The Act down to its units. Small enough to load on every page.
+
+        The only text kept is the start of units that have no heading.
+        """
         ...
 
     def provision(self, provision_id: str) -> Provision | None:
@@ -31,7 +35,7 @@ class Store(Protocol):
         ...
 
     def mappings(self, provision_id: str) -> list[Mapping]:
-        """Mappings that have this provision on either side."""
+        """Mappings that have this provision, or anything under it, on either side."""
         ...
 
 
@@ -40,6 +44,7 @@ def summarise(act: Act) -> ActSummary:
         id=act.id,
         title=act.title,
         cite_as=act.cite_as,
+        aliases=act.aliases,
         year=act.year,
         status=act.status,
         units=sum(p.kind in UNITS for p in act.walk()),
@@ -47,13 +52,14 @@ def summarise(act: Act) -> ActSummary:
     )
 
 
-def _without_text(provision: Provision) -> Provision:
+def _outlined(provision: Provision) -> Provision:
+    keeps_text = provision.kind in UNITS and not provision.heading
     children = () if provision.kind in UNITS else provision.children
     return provision.model_copy(
         update={
-            "text": "",
+            "text": provision.text[:SKELETON_TEXT_LENGTH] if keeps_text else "",
             "amendment_notes": (),
-            "children": tuple(_without_text(child) for child in children),
+            "children": tuple(_outlined(child) for child in children),
         }
     )
 
@@ -84,9 +90,7 @@ class MemoryStore:
         act = self._acts.get(act_id)
         if act is None:
             return None
-        return act.model_copy(
-            update={"provisions": tuple(_without_text(p) for p in act.provisions)}
-        )
+        return act.model_copy(update={"provisions": tuple(_outlined(p) for p in act.provisions)})
 
     def provision(self, provision_id: str) -> Provision | None:
         act = self._acts.get(provision_id.split("/")[0])
@@ -95,7 +99,10 @@ class MemoryStore:
         return next((p for p in act.walk() if p.id == provision_id), None)
 
     def mappings(self, provision_id: str) -> list[Mapping]:
-        return [m for m in self._mappings if provision_id in (m.old_id, m.new_id)]
+        def within(id_: str | None) -> bool:
+            return id_ is not None and f"{id_}/".startswith(f"{provision_id}/")
+
+        return [m for m in self._mappings if within(m.old_id) or within(m.new_id)]
 
 
 _ACT_COLUMNS = (
@@ -135,7 +142,7 @@ class PostgresStore:
     def acts(self) -> list[ActSummary]:
         rows = self._rows(
             """
-            select a.id, a.title, a.cite_as, a.year, a.status, a.is_sample,
+            select a.id, a.title, a.cite_as, a.aliases, a.year, a.status, a.is_sample,
                    count(p.id) filter (where p.kind = any(%(units)s)) as units
             from acts a left join provisions p on p.act_id = a.id
             group by a.id order by a.title
@@ -157,11 +164,13 @@ class PostgresStore:
                 join outline o on p.parent_id = o.id
                 where o.kind <> all(%(units)s)
             )
-            select id, parent_id, kind, number, heading, '' as text, pdf_page, status,
+            select id, parent_id, kind, number, heading, pdf_page, status,
+                   case when kind = any(%(units)s) and coalesce(heading, '') = ''
+                        then left(text, %(length)s) else '' end as text,
                    '{}'::text[] as amendment_notes
             from outline order by position
             """,
-            {"id": act_id, "units": sorted(UNITS)},
+            {"id": act_id, "units": sorted(UNITS), "length": SKELETON_TEXT_LENGTH},
         )
         return Act(**acts[0], provisions=_build_tree(rows, None))
 
@@ -183,7 +192,9 @@ class PostgresStore:
         rows = self._rows(
             """
             select old_id, new_id, relation, note, source_url from mappings
-            where old_id = %(id)s or new_id = %(id)s order by id
+            where old_id = %(id)s or starts_with(old_id, %(id)s || '/')
+               or new_id = %(id)s or starts_with(new_id, %(id)s || '/')
+            order by id
             """,
             {"id": provision_id},
         )

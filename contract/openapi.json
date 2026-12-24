@@ -172,6 +172,7 @@
             "required": true,
             "schema": {
               "type": "string",
+              "pattern": "^[a-z0-9]+(-[a-z0-9]+)*-\\d{4}(/[a-z0-9]+(-[a-z0-9]+)*)+$",
               "title": "Provision Id"
             }
           }
@@ -260,13 +261,6 @@
           "act": {
             "$ref": "#/components/schemas/ActSummary"
           },
-          "aliases": {
-            "items": {
-              "type": "string"
-            },
-            "type": "array",
-            "title": "Aliases"
-          },
           "act_number": {
             "anyOf": [
               {
@@ -293,7 +287,6 @@
         "type": "object",
         "required": [
           "act",
-          "aliases",
           "act_number",
           "source",
           "contents"
@@ -325,6 +318,14 @@
             "type": "string",
             "title": "Cite As"
           },
+          "aliases": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Aliases",
+            "description": "Other names people use, such as \"Evidence Act\"."
+          },
           "year": {
             "type": "integer",
             "title": "Year"
@@ -347,6 +348,7 @@
           "id",
           "title",
           "cite_as",
+          "aliases",
           "year",
           "status",
           "units",
@@ -708,6 +710,18 @@
             ],
             "title": "Heading"
           },
+          "opening": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Opening",
+            "description": "The first words, for a unit that has no heading."
+          },
           "status": {
             "$ref": "#/components/schemas/ProvisionStatus"
           },
@@ -727,6 +741,7 @@
           "kind",
           "number",
           "heading",
+          "opening",
           "status"
         ],
         "title": "OutlineItem",
