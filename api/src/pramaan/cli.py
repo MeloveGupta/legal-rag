@@ -12,6 +12,7 @@ from pramaan.checks import find_problems
 from pramaan.law import Act, Mapping
 from pramaan.ledger import forget_answers
 from pramaan.migrate import migrate
+from pramaan.question_checks import find_question_problems, read_questions
 from pramaan.settings import Settings
 from pramaan.store import MemoryStore, Pool, count_words, save_act, save_mappings
 
@@ -47,6 +48,9 @@ def main() -> None:
     commands = parser.add_subparsers(dest="command", required=True)
     check = commands.add_parser("check", help="check parsed Act files")
     check.add_argument("files", nargs="+", type=Path)
+    questions = commands.add_parser("check-questions", help="check the evaluation questions")
+    questions.add_argument("questions", type=Path)
+    questions.add_argument("acts", nargs="+", type=Path, help="the Act files they cite")
     load = commands.add_parser("load", help="check Act files and load those that pass")
     load.add_argument("files", nargs="+", type=Path)
     mappings = commands.add_parser("load-mappings", help="replace the old-to-new mappings")
@@ -60,6 +64,11 @@ def main() -> None:
     match args.command:
         case "check":
             _, all_passed = _read_checked(args.files)
+        case "check-questions":
+            acts, all_passed = _read_checked(args.acts)
+            found = find_question_problems(read_questions(args.questions), acts)
+            print("\n".join(found) or "The questions are fine.")
+            all_passed = all_passed and not found
         case "load":
             acts, all_passed = _read_checked(args.files)
             with _open_pool() as pool:
