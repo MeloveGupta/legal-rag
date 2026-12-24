@@ -1,8 +1,9 @@
 """Finds the sections that a question is about."""
 
 import re
+from collections.abc import Sequence
 from textwrap import shorten
-from typing import NamedTuple
+from typing import NamedTuple, Protocol
 
 from pramaan.contract import FoundBy, ProvisionRef, SearchHit, SearchResults
 from pramaan.references import References, find_references
@@ -10,6 +11,10 @@ from pramaan.store import Found, Store
 
 SNIPPET_LENGTH = 220
 MOST_MATCHES = 5
+FUSED = 30
+"""How many sections of each list are merged and reranked."""
+RANK_OFFSET = 60
+"""The usual constant for merging ranked lists. It keeps first places from deciding everything."""
 
 
 class Hit(NamedTuple):
@@ -38,22 +43,67 @@ def _named(store: Store, references: References) -> dict[str, tuple[Found, Found
     return found
 
 
-def search(store: Store, query: str, limit: int) -> list[Hit]:
+class MeaningSearch(Protocol):
+    def __call__(self, query: str, act_ids: Sequence[str], limit: int) -> list[Found]:
+        """The sections whose meaning is closest. Chooses Acts as ``keyword_search`` does."""
+        ...
+
+
+class Reranker(Protocol):
+    def __call__(self, query: str, texts: Sequence[str]) -> list[float]: ...
+
+
+def _fuse(lists: dict[FoundBy, list[Found]]) -> list[Hit]:
+    """Merges ranked lists by position, because their scores cannot be compared."""
+    hits: dict[str, Hit] = {}
+    for way, found in lists.items():
+        for position, item in enumerate(found, 1):
+            unit_id = item.passage.unit_id
+            score = 1 / (RANK_OFFSET + position)
+            if unit_id in hits:
+                earlier = hits[unit_id]
+                hits[unit_id] = Hit(earlier.found, (*earlier.found_by, way), earlier.score + score)
+            else:
+                hits[unit_id] = Hit(item, (way,), score)
+    return sorted(hits.values(), key=lambda hit: -hit.score)
+
+
+def _reranked(hits: list[Hit], query: str, rerank: Reranker) -> list[Hit]:
+    texts = [
+        f"{h.found.act_title}, {h.found.passage.heading}\n{h.found.passage.body}" for h in hits
+    ]
+    scores = rerank(query, texts) if texts else []
+    return sorted(
+        (hit._replace(score=score) for hit, score in zip(hits, scores, strict=True)),
+        key=lambda hit: -hit.score,
+    )
+
+
+def search(
+    store: Store,
+    query: str,
+    limit: int,
+    by_meaning: MeaningSearch | None = None,
+    rerank: Reranker | None = None,
+) -> list[Hit]:
     references = find_references(query, store.acts())
-    named = _named(store, references)
     act_ids = [act.id for act in references.acts]
-    by_keyword = {hit.passage.unit_id: hit for hit in store.keyword_search(query, act_ids, limit)}
-    best = max((hit.score for hit in by_keyword.values()), default=1.0)
-    hits = [
-        Hit(found, (way, "keyword") if unit_id in by_keyword else (way,), 1.0)
-        for unit_id, (found, way) in named.items()
-    ]
-    hits += [
-        Hit(hit, ("keyword",), hit.score / best)
-        for unit_id, hit in by_keyword.items()
-        if unit_id not in named
-    ]
-    return hits[:limit]
+    depth = max(limit, FUSED) if by_meaning or rerank else limit
+    lists: dict[FoundBy, list[Found]] = {"keyword": store.keyword_search(query, act_ids, depth)}
+    if by_meaning:
+        lists["vector"] = by_meaning(query, act_ids, depth)
+    found = _fuse(lists)[:depth]
+    ways = {hit.found.passage.unit_id: hit.found_by for hit in found}
+
+    named = _named(store, references)
+    others = [hit for hit in found if hit.found.passage.unit_id not in named]
+    if rerank:
+        others = _reranked(others, query, rerank)
+    best = others[0].score if others and others[0].score > 0 else 1.0
+    return [
+        *(Hit(item, (way, *ways.get(id_, ())), 1.0) for id_, (item, way) in named.items()),
+        *(hit._replace(score=max(hit.score / best, 0.0)) for hit in others),
+    ][:limit]
 
 
 def reference_to(hit: Hit) -> ProvisionRef:

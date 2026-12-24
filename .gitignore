@@ -21,3 +21,6 @@ next-env.d.ts
 .vercel/
 
 .DS_Store
+
+# Vectors saved by compare-search
+api/.vectors/

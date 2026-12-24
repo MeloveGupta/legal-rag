@@ -9,12 +9,13 @@ from pydantic import TypeAdapter, ValidationError
 
 from pramaan.app import create_app
 from pramaan.checks import find_problems
+from pramaan.embeddings import Cloudflare
 from pramaan.law import Act, Mapping
 from pramaan.ledger import forget_answers
 from pramaan.migrate import migrate
 from pramaan.question_checks import find_question_problems, read_questions
 from pramaan.settings import Settings
-from pramaan.store import MemoryStore, Pool, count_words, save_act, save_mappings
+from pramaan.store import MemoryStore, Pool, PostgresStore, count_words, save_act, save_mappings
 
 
 def _open_pool() -> Pool:
@@ -43,6 +44,39 @@ def _read_checked(files: list[Path]) -> tuple[list[Act], bool]:
     return passed, len(passed) == len(files)
 
 
+def _cloudflare() -> Cloudflare:
+    settings = Settings()
+    if settings.cloudflare_account_id is None or settings.cloudflare_api_token is None:
+        sys.exit("Set CLOUDFLARE_ACCOUNT_ID and CLOUDFLARE_API_TOKEN first.")
+    return Cloudflare(
+        settings.cloudflare_account_id, settings.cloudflare_api_token.get_secret_value()
+    )
+
+
+def _compare_search(args: argparse.Namespace) -> None:
+    # Only the tests need numpy, so the deployed API does without it.
+    from pramaan.comparison import compare, pick_acts
+
+    cloudflare = _cloudflare()
+    questions = read_questions(args.questions)
+    every_act = [Act.model_validate_json(file.read_text("utf-8")) for file in args.acts]
+    acts = pick_acts(every_act, questions, args.passages)
+    with _open_pool() as pool:
+        if not migrate(pool):
+            sys.exit("This database is already in use. Use an empty one.")
+        for act in acts:
+            save_act(pool, act)
+        count_words(pool)
+        save_mappings(pool, _read_mappings(args.mappings))
+        report = compare(PostgresStore(pool), acts, questions, cloudflare, args.saved)
+    print(report)
+    args.report.write_text(report, "utf-8")
+
+
+def _read_mappings(file: Path) -> list[Mapping]:
+    return TypeAdapter(list[Mapping]).validate_json(file.read_text("utf-8"))
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(prog="pramaan", description=__doc__)
     commands = parser.add_subparsers(dest="command", required=True)
@@ -55,6 +89,16 @@ def main() -> None:
     load.add_argument("files", nargs="+", type=Path)
     mappings = commands.add_parser("load-mappings", help="replace the old-to-new mappings")
     mappings.add_argument("file", type=Path)
+    comparison = commands.add_parser(
+        "compare-search",
+        help="compare ways of searching, in an empty database that is only for this",
+    )
+    comparison.add_argument("questions", type=Path)
+    comparison.add_argument("acts", nargs="+", type=Path)
+    comparison.add_argument("--mappings", type=Path, required=True)
+    comparison.add_argument("--passages", type=int, default=15_000)
+    comparison.add_argument("--saved", type=Path, default=Path(".vectors"))
+    comparison.add_argument("--report", type=Path, required=True)
     commands.add_parser("migrate", help="bring the database schema up to date")
     contract = commands.add_parser("export-contract", help="write the OpenAPI file")
     contract.add_argument("file", type=Path)
@@ -78,10 +122,12 @@ def main() -> None:
                 forget_answers(pool)
             print(f"Loaded {len(acts)} of {len(args.files)}.")
         case "load-mappings":
-            rows = TypeAdapter(list[Mapping]).validate_json(args.file.read_text("utf-8"))
+            rows = _read_mappings(args.file)
             with _open_pool() as pool:
                 save_mappings(pool, rows)
             print(f"Loaded {len(rows)} mappings.")
+        case "compare-search":
+            _compare_search(args)
         case "migrate":
             with _open_pool() as pool:
                 print("\n".join(migrate(pool)) or "Already up to date.")
