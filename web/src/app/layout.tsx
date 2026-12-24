@@ -1,29 +1,49 @@
-import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import type { Metadata, Viewport } from "next";
+import { Anek_Devanagari, Anek_Latin, STIX_Two_Text } from "next/font/google";
+import { Suspense } from "react";
+
+import { Footer, Header, SampleNotice } from "@/components/site-chrome";
+
 import "./globals.css";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
+const anek = Anek_Latin({ variable: "--font-anek", subsets: ["latin"], axes: ["wdth"] });
+const anekDevanagari = Anek_Devanagari({
+  variable: "--font-anek-devanagari",
+  subsets: ["devanagari"],
+  weight: "600",
+  preload: false,
 });
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
-});
+const stix = STIX_Two_Text({ variable: "--font-stix", subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "Pramaan",
-  description: "Answers about Indian law, with every quote checked against the statute.",
+  title: { default: "Pramaan: ask about Indian law", template: "%s | Pramaan" },
+  description:
+    "Ask about Indian law in plain words. Every answer quotes the Act, and code checks each quote before you see it.",
+};
+
+export const viewport: Viewport = {
+  themeColor: [
+    { media: "(prefers-color-scheme: light)", color: "#d3e5d3" },
+    { media: "(prefers-color-scheme: dark)", color: "#0e1d17" },
+  ],
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
-      lang="en"
-      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
+      lang="en-IN"
+      className={`${anek.variable} ${anekDevanagari.variable} ${stix.variable} antialiased`}
     >
-      <body className="min-h-full flex flex-col">{children}</body>
+      <body className="flex min-h-dvh flex-col">
+        <Suspense>
+          <SampleNotice />
+        </Suspense>
+        <Header />
+        <main id="main" className="pb-20">
+          {children}
+        </main>
+        <Footer />
+      </body>
     </html>
   );
 }

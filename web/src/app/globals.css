@@ -1,26 +1,180 @@
 @import "tailwindcss";
 
+/* The colours of Indian court paper: green ledger sheets, red tape and a yellow highlighter. */
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  color-scheme: light dark;
+  --ledger: light-dark(#d3e5d3, #0e1d17);
+  --ledger-deep: light-dark(#bcd6be, #1b3027);
+  --sheet: light-dark(#ffffff, #162920);
+  --ink: light-dark(#10211a, #e6f0e6);
+  --muted: light-dark(#3c5448, #a6bcad);
+  --rule: light-dark(#9dbda2, #345144);
+  --band: light-dark(#10211a, #1b3027);
+  --thread: light-dark(#b9102b, #ff7378);
+  --mark: light-dark(#ffe552, #f3d63c);
+  --mark-faint: light-dark(#fff6bf, #4c4a1f);
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-*: initial;
+  --color-ledger: var(--ledger);
+  --color-ledger-deep: var(--ledger-deep);
+  --color-sheet: var(--sheet);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-rule: var(--rule);
+  --color-band: var(--band);
+  --color-thread: var(--thread);
+  --color-mark: var(--mark);
+  --font-sans: var(--font-anek), var(--font-anek-devanagari), system-ui, sans-serif;
+  --font-statute: var(--font-stix), "Times New Roman", serif;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+@layer base {
+  html {
+    scroll-padding-top: 1.5rem;
+  }
+
+  body {
+    background: var(--ledger);
+    color: var(--ink);
+    font-size: 1.0625rem;
+    line-height: 1.5;
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+    line-height: 1.1;
+  }
+
+  p,
+  li {
+    text-wrap: pretty;
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--thread);
+    outline-offset: 2px;
+  }
+
+  ::selection {
+    background: var(--mark);
+    color: #10211a;
+  }
+
+  summary,
+  button:not(:disabled) {
+    cursor: pointer;
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: var(--font-sans), sans-serif;
+@utility wrap {
+  width: 100%;
+  max-width: 78rem;
+  margin-inline: auto;
+  padding-inline: clamp(1rem, 4vw, 2.5rem);
+}
+
+@utility title {
+  font-size: clamp(2.1rem, 1.4rem + 2.6vw, 3.4rem);
+  font-weight: 700;
+  font-stretch: 88%;
+  letter-spacing: -0.015em;
+  line-height: 1.02;
+}
+
+@utility subtitle {
+  font-size: clamp(1.45rem, 1.2rem + 0.9vw, 1.9rem);
+  font-weight: 650;
+  font-stretch: 90%;
+}
+
+@utility link {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+
+  &:hover {
+    text-decoration-thickness: 2px;
+  }
+}
+
+@utility button {
+  display: inline-flex;
+  min-height: 2.75rem;
+  align-items: center;
+  justify-content: center;
+  background: var(--ink);
+  color: var(--sheet);
+  padding: 0.3rem 1.4rem 0.15rem;
+  font-weight: 650;
+
+  &:hover:not(:disabled) {
+    background: var(--thread);
+  }
+}
+
+@utility field {
+  min-height: 2.75rem;
+  width: 100%;
+  background: var(--sheet);
+  border: 1.5px solid var(--ink);
+  padding: 0.6rem 0.9rem 0.45rem;
+
+  &::placeholder {
+    color: var(--muted);
+    opacity: 1;
+  }
+}
+
+@layer components {
+  .quote {
+    background: var(--mark-faint);
+    box-decoration-break: clone;
+    -webkit-box-decoration-break: clone;
+    color: inherit;
+    padding-block: 0.1em;
+  }
+
+  .quote[data-active="true"] {
+    background: var(--mark);
+    color: #10211a;
+    box-shadow: 0 2px 0 var(--thread);
+  }
+
+  /* Narrow screens have no chosen claim, so every quote is marked in full. */
+  @media (width < 64rem) {
+    .quote {
+      background: var(--mark);
+      color: #10211a;
+    }
+  }
+
+  .thread {
+    fill: none;
+    stroke: var(--thread);
+    stroke-width: 2;
+    stroke-dasharray: 1;
+    animation: draw 450ms ease-out;
+  }
+
+  @keyframes draw {
+    from {
+      stroke-dashoffset: 1;
+    }
+    to {
+      stroke-dashoffset: 0;
+    }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  ::before,
+  ::after {
+    animation: none !important;
+    scroll-behavior: auto !important;
+  }
 }
