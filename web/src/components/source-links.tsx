@@ -6,7 +6,7 @@ const DATE = new Intl.DateTimeFormat("en-IN", { dateStyle: "long", timeZone: "UT
 export function SourceLinks({ page }: { page: ProvisionPage }) {
   const { source, provision } = page;
   return (
-    <p className="text-[0.9375rem] text-muted">
+    <p className="text-base text-muted">
       <a className="link" href={pdfHref(source.url, provision.pdf_page)}>
         PDF page {provision.pdf_page}
       </a>

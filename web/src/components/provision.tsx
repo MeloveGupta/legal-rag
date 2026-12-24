@@ -33,10 +33,7 @@ function Provision({ node, ...shared }: Shared & { node: ProvisionNode }) {
   const isTarget = node.id === shared.target;
   const Heading = isContainer(node.kind) ? "h2" : "h3";
   return (
-    <div
-      id={node.id}
-      className={`mt-3 ${isTarget ? "-mx-2 bg-mark px-2 py-1 text-[#10211a]" : ""}`}
-    >
+    <div id={node.id} className={`mt-3 ${isTarget ? "-mx-2 bg-tint px-2 py-1" : ""}`}>
       {node.heading && (
         <Heading
           className={`font-sans font-semibold ${isContainer(node.kind) ? "mt-8 text-xl" : "mt-6"}`}
@@ -59,7 +56,7 @@ function ProvisionText({ node, quotes = [], activeClaim }: Shared & { node: Prov
   return (
     <>
       {node.status !== "in_force" && (
-        <p className="font-sans font-semibold text-thread">{PROVISION_STATUS[node.status]}</p>
+        <p className="font-sans font-semibold text-alert">{PROVISION_STATUS[node.status]}</p>
       )}
       {node.text && (
         <p className="whitespace-pre-line">

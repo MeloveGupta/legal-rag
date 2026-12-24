@@ -24,8 +24,8 @@ const seconds = (ms: number) => (ms < 1000 ? `${ms} ms` : `${(ms / 1000).toFixed
 export function AnswerTrace({ trace }: Pick<Answer, "trace">) {
   const total = trace.stages.reduce((sum, stage) => sum + stage.milliseconds, 0);
   return (
-    <details className="group border-y-2 border-ink">
-      <summary className="flex flex-wrap items-baseline justify-between gap-x-6 py-4">
+    <details className="group border-y border-rule">
+      <summary className="flex flex-wrap items-baseline justify-between gap-x-6 py-5">
         <h2 className="subtitle">How this was answered</h2>
         <span className="link">
           <span className="group-open:hidden">Show the steps</span>
@@ -34,15 +34,13 @@ export function AnswerTrace({ trace }: Pick<Answer, "trace">) {
       </summary>
       <div className="grid gap-x-16 gap-y-10 pt-4 pb-10 lg:grid-cols-2">
         <section>
-          <h3 className="text-lg font-semibold">What was searched for</h3>
+          <h3 className="label">What was searched for</h3>
           <ul className="mt-2 list-disc pl-5">
             {trace.understood_as.map((part) => (
               <li key={part}>{part}</li>
             ))}
           </ul>
-          <h3 className="mt-8 text-lg font-semibold">
-            Where the time went, {seconds(total)} in all
-          </h3>
+          <h3 className="mt-8 label">Where the time went, {seconds(total)} in all</h3>
           <ol className="mt-2 space-y-2">
             {trace.stages.map((stage) => (
               <li key={stage.name}>
@@ -59,7 +57,7 @@ export function AnswerTrace({ trace }: Pick<Answer, "trace">) {
           </ol>
         </section>
         <section>
-          <h3 className="text-lg font-semibold">Sections it considered</h3>
+          <h3 className="label">Sections it considered</h3>
           <ul className="mt-2 divide-y divide-rule">
             {trace.candidates.map(({ provision, found_by, score, used }) => (
               <li key={provision.id} className="flex justify-between gap-4 py-3">
