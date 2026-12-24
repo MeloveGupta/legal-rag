@@ -1,33 +1,32 @@
 @import "tailwindcss";
 
-/* The colours of Indian court paper: green ledger sheets, red tape and a yellow highlighter. */
+/* Stamp-pad ink on white paper, and one flat colour for each period of law. */
 :root {
   color-scheme: light dark;
-  --ledger: light-dark(#d3e5d3, #0e1d17);
-  --ledger-deep: light-dark(#bcd6be, #1b3027);
-  --sheet: light-dark(#ffffff, #162920);
-  --ink: light-dark(#10211a, #e6f0e6);
-  --muted: light-dark(#3c5448, #a6bcad);
-  --rule: light-dark(#9dbda2, #345144);
-  --band: light-dark(#10211a, #1b3027);
-  --thread: light-dark(#b9102b, #ff7378);
-  --mark: light-dark(#ffe552, #f3d63c);
-  --mark-faint: light-dark(#fff6bf, #4c4a1f);
+  --paper: light-dark(#ffffff, #0e0b1f);
+  --text: light-dark(#14121f, #f1effc);
+  --muted: light-dark(#5b5870, #aca8c4);
+  --rule: light-dark(#dedce8, #322d50);
+  --ink: light-dark(#23149e, #b9b1ff);
+  --on-ink: light-dark(#ffffff, #14121f);
+  --tint: light-dark(#e9e6fb, #2a2352);
+  --alert: light-dark(#b82a0d, #ff9a80);
 }
 
 @theme inline {
   --color-*: initial;
-  --color-ledger: var(--ledger);
-  --color-ledger-deep: var(--ledger-deep);
-  --color-sheet: var(--sheet);
-  --color-ink: var(--ink);
+  --color-paper: var(--paper);
+  --color-text: var(--text);
   --color-muted: var(--muted);
   --color-rule: var(--rule);
-  --color-band: var(--band);
-  --color-thread: var(--thread);
-  --color-mark: var(--mark);
-  --font-sans: var(--font-anek), var(--font-anek-devanagari), system-ui, sans-serif;
-  --font-statute: var(--font-stix), "Times New Roman", serif;
+  --color-ink: var(--ink);
+  --color-on-ink: var(--on-ink);
+  --color-tint: var(--tint);
+  --color-alert: var(--alert);
+  --color-print: var(--print);
+  --color-white: #ffffff;
+  --font-sans: var(--font-host), Helvetica, Arial, sans-serif;
+  --font-statute: var(--font-newsreader), Georgia, serif;
 }
 
 @layer base {
@@ -36,17 +35,28 @@
   }
 
   body {
-    background: var(--ledger);
-    color: var(--ink);
-    font-size: 1.0625rem;
-    line-height: 1.5;
+    background: var(--paper);
+    color: var(--text);
+    font-size: 1.125rem;
+    line-height: 1.45;
+  }
+
+  /* The header joins a coloured band that opens the page. */
+  body:has(main > [data-band="blue"]:not([style*="display"])) > header {
+    background: #23149e;
+    color: #ffffff;
+  }
+
+  body:has(main > [data-band="vermilion"]:not([style*="display"])) > header {
+    background: #e8401f;
+    color: #2b0700;
   }
 
   h1,
   h2,
   h3 {
+    font-weight: 600;
     text-wrap: balance;
-    line-height: 1.1;
   }
 
   p,
@@ -55,13 +65,13 @@
   }
 
   :focus-visible {
-    outline: 3px solid var(--thread);
-    outline-offset: 2px;
+    outline: 3px solid #e8401f;
+    outline-offset: 3px;
   }
 
   ::selection {
-    background: var(--mark);
-    color: #10211a;
+    background: #23149e;
+    color: #ffffff;
   }
 
   summary,
@@ -72,29 +82,40 @@
 
 @utility wrap {
   width: 100%;
-  max-width: 78rem;
+  max-width: 86.5rem;
   margin-inline: auto;
-  padding-inline: clamp(1rem, 4vw, 2.5rem);
+  padding-inline: clamp(1.25rem, 3vw, 2rem);
+}
+
+@utility display {
+  font-size: clamp(3.4rem, 9.2vw, 8.4rem);
+  line-height: 0.88;
+  letter-spacing: -0.06em;
 }
 
 @utility title {
-  font-size: clamp(2.1rem, 1.4rem + 2.6vw, 3.4rem);
-  font-weight: 700;
-  font-stretch: 88%;
-  letter-spacing: -0.015em;
-  line-height: 1.02;
+  font-size: clamp(2.5rem, 5.6vw, 5rem);
+  line-height: 0.98;
+  letter-spacing: -0.05em;
 }
 
 @utility subtitle {
-  font-size: clamp(1.45rem, 1.2rem + 0.9vw, 1.9rem);
-  font-weight: 650;
-  font-stretch: 90%;
+  font-size: clamp(1.6rem, 2.2vw, 2rem);
+  line-height: 1.1;
+  letter-spacing: -0.035em;
+}
+
+@utility label {
+  font-size: 1.35rem;
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -0.025em;
 }
 
 @utility link {
   text-decoration: underline;
   text-decoration-thickness: 1px;
-  text-underline-offset: 0.2em;
+  text-underline-offset: 0.22em;
 
   &:hover {
     text-decoration-thickness: 2px;
@@ -103,69 +124,160 @@
 
 @utility button {
   display: inline-flex;
-  min-height: 2.75rem;
+  min-height: 3.25rem;
   align-items: center;
   justify-content: center;
+  gap: 0.6rem;
+  border-radius: 99rem;
   background: var(--ink);
-  color: var(--sheet);
-  padding: 0.3rem 1.4rem 0.15rem;
-  font-weight: 650;
+  color: var(--on-ink);
+  padding: 0.4rem 1.6rem;
+  font-weight: 600;
+  transition: transform 150ms;
 
   &:hover:not(:disabled) {
-    background: var(--thread);
+    transform: translateY(-2px);
+  }
+
+  &:active:not(:disabled) {
+    transform: none;
   }
 }
 
-@utility field {
+@utility chip {
+  display: inline-flex;
   min-height: 2.75rem;
-  width: 100%;
-  background: var(--sheet);
-  border: 1.5px solid var(--ink);
-  padding: 0.6rem 0.9rem 0.45rem;
+  align-items: center;
+  border-radius: 99rem;
+  background: var(--tint);
+  padding-inline: 1.15rem;
+  font-size: 1.0625rem;
+  font-weight: 600;
 
-  &::placeholder {
-    color: var(--muted);
+  &[aria-pressed="true"] {
+    background: var(--text);
+    color: var(--paper);
+  }
+}
+
+/* A search box and its button, in one rounded bar. */
+@utility bar {
+  display: flex;
+  align-items: center;
+  border-radius: 2.5rem;
+  background: #ffffff;
+  color: #14121f;
+  color-scheme: light;
+  padding: 0.5rem;
+  box-shadow:
+    0 0 0 1px rgb(35 20 158 / 0.16),
+    0 1.6rem 3.5rem -1.5rem rgb(35 20 158 / 0.45);
+
+  & input,
+  & textarea,
+  & select {
+    background: transparent;
+    outline-offset: 0;
+  }
+
+  & ::placeholder {
+    color: #5b5870;
     opacity: 1;
+  }
+
+  & button {
+    background: #23149e;
+    color: #ffffff;
+  }
+
+  &:focus-within {
+    box-shadow:
+      0 0 0 2px #23149e,
+      0 1.6rem 3.5rem -1.5rem rgb(35 20 158 / 0.45);
+  }
+
+  & :is(input, textarea):focus-visible {
+    outline: none;
   }
 }
 
 @layer components {
+  /* Flat colours with the ink a print is drawn in. They stay the same in the dark. */
+  .field-vermilion {
+    --print: #4a0e00;
+    background: #e8401f;
+    color: #2b0700;
+  }
+
+  .field-pink {
+    --print: #74103d;
+    background: #f6a6c6;
+    color: #3d0520;
+  }
+
+  .field-yellow {
+    --print: #5a3600;
+    background: #f6ba0a;
+    color: #2e1b00;
+  }
+
+  .field-sky {
+    --print: #0d3f69;
+    background: #bce0f6;
+    color: #06253f;
+  }
+
+  .field-blue {
+    --print: #bdb5ff;
+    background: #23149e;
+    color: #ffffff;
+  }
+
+  .field-green {
+    --print: #9be5c6;
+    background: #0c5a42;
+    color: #ffffff;
+  }
+
+  .tile {
+    position: relative;
+    display: block;
+    overflow: hidden;
+    border-radius: 0.25rem;
+
+    & canvas {
+      transition: transform 600ms cubic-bezier(0.2, 0.8, 0.2, 1);
+    }
+
+    &:hover canvas {
+      transform: translateY(-6%) scale(1.04);
+    }
+  }
+
   .quote {
-    background: var(--mark-faint);
+    background: var(--tint);
     box-decoration-break: clone;
     -webkit-box-decoration-break: clone;
     color: inherit;
-    padding-block: 0.1em;
+    padding-block: 0.12em;
+    transition:
+      background 250ms,
+      color 250ms;
   }
 
   .quote[data-active="true"] {
-    background: var(--mark);
-    color: #10211a;
-    box-shadow: 0 2px 0 var(--thread);
+    background: #23149e;
+    color: #ffffff;
   }
 
-  /* Narrow screens have no chosen claim, so every quote is marked in full. */
-  @media (width < 64rem) {
-    .quote {
-      background: var(--mark);
-      color: #10211a;
-    }
+  .arrive {
+    animation: arrive 500ms ease-out both;
   }
 
-  .thread {
-    fill: none;
-    stroke: var(--thread);
-    stroke-width: 2;
-    stroke-dasharray: 1;
-    animation: draw 450ms ease-out;
-  }
-
-  @keyframes draw {
+  @keyframes arrive {
     from {
-      stroke-dashoffset: 1;
-    }
-    to {
-      stroke-dashoffset: 0;
+      opacity: 0;
+      transform: translateY(0.9rem);
     }
   }
 }
@@ -175,6 +287,7 @@
   ::before,
   ::after {
     animation: none !important;
+    transition: none !important;
     scroll-behavior: auto !important;
   }
 }

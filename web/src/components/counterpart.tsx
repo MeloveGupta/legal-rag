@@ -28,7 +28,7 @@ export function Counterpart({ result, viewing }: { result: MappingResult; viewin
       </p>
       {mapping.note && <p className="mt-1">{mapping.note}</p>}
       <p className="mt-1">
-        <a className="link text-[0.9375rem] text-muted" href={mapping.source_url}>
+        <a className="link text-base text-muted" href={mapping.source_url}>
           Source of this match
         </a>
       </p>

@@ -3,6 +3,8 @@ import Link from "next/link";
 import { getStats } from "@/api/law";
 import { REPOSITORY } from "@/lib/site";
 
+import { Logo } from "./logo";
+
 const PAGES = [
   ["/search", "Search"],
   ["/acts", "Acts"],
@@ -13,26 +15,30 @@ const PAGES = [
 
 export function Header() {
   return (
-    <header className="wrap flex flex-wrap items-center justify-between gap-x-8 gap-y-1 py-4">
-      <a
-        href="#main"
-        className="button sr-only focus:not-sr-only"
-      >
-        Skip to the page
-      </a>
-      <Link href="/" className="text-2xl font-bold">
-        Pramaan{" "}
-        <span lang="hi" className="font-semibold">
-          प्रमाण
-        </span>
-      </Link>
-      <nav aria-label="Main" className="-mx-2 flex flex-wrap">
-        {PAGES.map(([href, name]) => (
-          <Link key={href} href={href} className="px-2 py-2.5 hover:underline sm:px-3">
-            {name}
-          </Link>
-        ))}
-      </nav>
+    <header>
+      <div className="wrap flex flex-wrap items-center justify-between gap-x-8 py-3">
+        <a href="#main" className="button sr-only focus:not-sr-only">
+          Skip to the page
+        </a>
+        <Link
+          href="/"
+          className="flex min-h-11 items-center gap-2.5 text-[1.4rem] font-bold tracking-[-0.03em]"
+        >
+          <Logo className="h-6" />
+          Pramaan
+        </Link>
+        <nav aria-label="Main" className="-mx-2 flex flex-wrap">
+          {PAGES.map(([href, name]) => (
+            <Link
+              key={href}
+              href={href}
+              className="flex min-h-11 items-center px-2 text-base font-medium hover:underline sm:px-3.5"
+            >
+              {name}
+            </Link>
+          ))}
+        </nav>
+      </div>
     </header>
   );
 }
@@ -42,10 +48,10 @@ export async function SampleNotice() {
   const stats = await getStats();
   if (stats.data !== "sample") return null;
   return (
-    <p role="note" className="bg-band text-[#e6f0e6]">
+    <p role="note" className="field-yellow text-base">
       <span className="wrap block py-2">
-        <strong>Sample data.</strong> The Acts and answers here are invented, to show how the
-        product will work. They are not law.
+        <strong>Sample data.</strong> Until the real Acts are loaded, the Acts and answers here are
+        invented. They are not law. Only the example on the homepage is real.
       </span>
     </p>
   );
@@ -53,13 +59,13 @@ export async function SampleNotice() {
 
 export function Footer() {
   return (
-    <footer className="mt-auto bg-band text-[#e6f0e6]">
-      <div className="wrap flex flex-wrap justify-between gap-x-16 gap-y-4 py-10">
+    <footer className="mt-auto border-t border-rule">
+      <div className="wrap flex flex-wrap justify-between gap-x-16 gap-y-3 py-8 text-base text-muted">
         <p className="max-w-xl">
-          Pramaan gives information, not legal advice. For a decision that matters, read the Act
-          and ask a lawyer.
+          Pramaan gives information, not legal advice. For a decision that matters, read the Act and
+          ask a lawyer.
         </p>
-        <p className="flex flex-wrap gap-x-6">
+        <p className="flex flex-wrap gap-x-7">
           <Link className="link" href="/about">
             How it works
           </Link>

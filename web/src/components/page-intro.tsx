@@ -2,16 +2,16 @@ import type { ReactNode } from "react";
 
 export function PageIntro({ title, children }: { title: string; children?: ReactNode }) {
   return (
-    <header className="wrap pt-8 pb-8 sm:pt-12">
-      <h1 className="title max-w-4xl">{title}</h1>
-      {children && <div className="mt-4 max-w-2xl text-lg">{children}</div>}
+    <header className="wrap flex flex-col gap-6 pt-10 pb-12 sm:pt-16">
+      <h1 className="title max-w-5xl">{title}</h1>
+      {children && <div className="max-w-2xl text-xl">{children}</div>}
     </header>
   );
 }
 
 export function Loading({ children = "Loading…" }: { children?: ReactNode }) {
   return (
-    <p role="status" className="wrap py-8 text-lg text-muted">
+    <p role="status" className="wrap py-10 text-xl text-muted">
       {children}
     </p>
   );

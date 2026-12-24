@@ -24,6 +24,17 @@ export const lawHref = (id: string) => `/acts/${id}`;
 
 export const askHref = (question: string) => `/ask?q=${encodeURIComponent(question)}`;
 
+/**
+ * The question to ask, with the law the visitor chose. Search keeps to the Acts a question names,
+ * and leaves out repealed ones unless it names them.
+ */
+export function fullQuestion(question: string, { law, old }: { law: string; old: boolean }) {
+  const acts =
+    law ||
+    (old ? "the Indian Penal Code, the Code of Criminal Procedure or the Indian Evidence Act" : "");
+  return acts ? `${question} (under ${acts})` : question;
+}
+
 export const searchHref = (query: string) => `/search?q=${encodeURIComponent(query)}`;
 
 export const pdfHref = (sourceUrl: string, page: number) => `${sourceUrl}#page=${page}`;
@@ -44,6 +55,23 @@ export const ACT_STATUS: Record<ActSummary["status"], string> = {
   not_yet_in_force: "Not yet in force",
   repealed: "Repealed",
 };
+
+/** Periods of law, each with its colour. */
+export const PERIODS = [
+  { name: "Before 1900", from: 0, field: "field-vermilion" },
+  { name: "1900 to 1946", from: 1900, field: "field-pink" },
+  { name: "1947 to 1969", from: 1947, field: "field-yellow" },
+  { name: "1970 to 1989", from: 1970, field: "field-sky" },
+  { name: "1990 to 2009", from: 1990, field: "field-blue" },
+  { name: "2010 on", from: 2010, field: "field-green" },
+];
+
+export const periodOf = (year: number) => PERIODS.findLast((period) => year >= period.from)!;
+
+/** Every word of a provision, in order and on one line. */
+export function wordsOf(node: ProvisionNode): string {
+  return [node.text, ...node.children.map(wordsOf)].join(" ").replace(/\s+/g, " ").trim();
+}
 
 export const PROVISION_STATUS: Record<ProvisionNode["status"], string> = {
   in_force: "In force",
@@ -68,9 +96,12 @@ export function readSectionQuery(query: string, acts: ActSummary[]) {
   const words = ` ${plain(query)} `;
   const names = acts
     .flatMap((act) =>
-      [act.cite_as, ...act.aliases, act.title, act.title.replace(/^the /i, "").replace(/,? \d{4}$/, "")].map(
-        (name) => ({ act, name: ` ${plain(name)} ` }),
-      ),
+      [
+        act.cite_as,
+        ...act.aliases,
+        act.title,
+        act.title.replace(/^the /i, "").replace(/,? \d{4}$/, ""),
+      ].map((name) => ({ act, name: ` ${plain(name)} ` })),
     )
     // The longest name wins, so that an Act whose name contains another's is still found.
     .sort((a, b) => b.name.length - a.name.length);

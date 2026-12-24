@@ -41,37 +41,43 @@ export default function AboutPage() {
           but never lets it vouch for its own quotes.
         </p>
       </PageIntro>
-      <section className="wrap">
-        <div className="bg-sheet p-5 sm:p-10">
-          <h2 className="subtitle">From question to answer</h2>
-          <ol className="mt-4">
+      <section className="field-blue">
+        <div className="wrap py-20">
+          <h2 className="title">From question to answer</h2>
+          <ol className="mt-12">
             {STEPS.map(([step, detail]) => (
               <li
                 key={step}
-                className="grid gap-x-16 gap-y-1 border-t border-rule py-5 first:border-0 lg:grid-cols-[minmax(0,2fr)_minmax(0,3fr)]"
+                className="grid gap-x-16 gap-y-1 border-t border-white/30 py-6 lg:grid-cols-[minmax(0,2fr)_minmax(0,3fr)]"
               >
-                <h3 className="text-xl font-semibold">{step}</h3>
-                <p className="text-lg">{detail}</p>
+                <h3 className="subtitle">{step}</h3>
+                <p className="text-xl">{detail}</p>
               </li>
             ))}
           </ol>
         </div>
       </section>
-      <div className="wrap grid gap-x-24 gap-y-12 pt-14 text-lg lg:grid-cols-2">
+      <div className="wrap grid gap-x-24 gap-y-12 pt-20 lg:grid-cols-2">
         <section>
           <h2 className="subtitle">What it cannot do</h2>
           <ul className="mt-4 list-disc space-y-3 pl-5">
             <li>It gives information, not legal advice, and it does not know your case.</li>
             <li>
               The check proves that a quote is real. It cannot prove that the claim follows from it,
-              so read the section too. The <Link className="link" href="/results">results page</Link>{" "}
+              so read the section too. The{" "}
+              <Link className="link" href="/results">
+                results page
+              </Link>{" "}
               will show how often that goes wrong.
             </li>
             <li>
               It covers central Acts. State Acts, rules and court judgments are not here, and a
               judgment can change how a section is applied.
             </li>
-            <li>An Act may have been amended since its text was downloaded. Every section shows that date.</li>
+            <li>
+              An Act may have been amended since its text was downloaded. Every section shows that
+              date.
+            </li>
           </ul>
         </section>
         <section>
@@ -93,8 +99,12 @@ export default function AboutPage() {
           <ul className="mt-4 list-disc space-y-3 pl-5">
             <li>Python and FastAPI, with no AI framework, so every step can be read and tested.</li>
             <li>Postgres holds the Acts.</li>
-            <li>This site is built with Next.js, and takes its types from the API’s own description.</li>
-            <li>Code compares each Act with its printed contents list, so a lost section is caught.</li>
+            <li>
+              This site is built with Next.js, and takes its types from the API’s own description.
+            </li>
+            <li>
+              Code compares each Act with its printed contents list, so a lost section is caught.
+            </li>
           </ul>
           <p className="mt-6">
             <a className="link" href={REPOSITORY}>
