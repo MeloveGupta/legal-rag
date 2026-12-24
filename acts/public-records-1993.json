@@ -1,0 +1,895 @@
+{
+ "id": "public-records-1993",
+ "title": "The Public Records Act, 1993",
+ "cite_as": "Public Records Act, 1993",
+ "aliases": [
+  "Public Records Act"
+ ],
+ "act_number": "69 of 1993",
+ "year": 1993,
+ "status": "in_force",
+ "in_force_from": "1995-03-01",
+ "source": {
+  "url": "https://indiacode.gov.in/server/api/core/bitstreams/c589f17f-9b90-4d41-9858-ebd00e2e773f/content",
+  "publisher": "India Code, Legislative Department, Government of India",
+  "sha256": "665a14340623332dd4b4db6cd742b4c16b245a8e549a6135c8b73d291c3176ed",
+  "retrieved_on": "2026-12-24"
+ },
+ "printed_contents": [
+  {
+   "number": "1",
+   "heading": "Short title and commencement"
+  },
+  {
+   "number": "2",
+   "heading": "Definitions"
+  },
+  {
+   "number": "3",
+   "heading": "Power of the Central Government to coordinate, regulate and supervise operations connected with administration, management, etc., of public records"
+  },
+  {
+   "number": "4",
+   "heading": "Prohibition against taking of public records out of India"
+  },
+  {
+   "number": "5",
+   "heading": "Records officer"
+  },
+  {
+   "number": "6",
+   "heading": "Responsibilities of records officer"
+  },
+  {
+   "number": "7",
+   "heading": "Records officer to take appropriate action in the event of unauthorised removal, destruction, etc., of public records in his custody"
+  },
+  {
+   "number": "8",
+   "heading": "Destruction or disposal of public records"
+  },
+  {
+   "number": "9",
+   "heading": "Penalty for contraventions"
+  },
+  {
+   "number": "10",
+   "heading": "Public records bearing security classification"
+  },
+  {
+   "number": "11",
+   "heading": "Receipt of records from private sources"
+  },
+  {
+   "number": "12",
+   "heading": "Access to public records"
+  },
+  {
+   "number": "13",
+   "heading": "Archival Advisory Board"
+  },
+  {
+   "number": "14",
+   "heading": "Functions of the Board"
+  },
+  {
+   "number": "15",
+   "heading": "Power of the Director General to lay down norms and standards for courses in archival science"
+  },
+  {
+   "number": "16",
+   "heading": "Protection of action taken in good faith"
+  },
+  {
+   "number": "17",
+   "heading": "Power to make rules"
+  },
+  {
+   "number": "18",
+   "heading": "Laying of rules before Parliament"
+  }
+ ],
+ "provisions": [
+  {
+   "id": "public-records-1993/preamble",
+   "kind": "preamble",
+   "text": "An Act to regulate the management, administration and preservation of public records of the Central Government, Union territory Administrations, public sector undertakings, statutory bodies and corporations, commissions and committees constituted by the Central Government or a Union territory Administration and matters connected therewith or incidental thereto. BE it enacted by Parliament in the Forty-fourth Year of the Republic of India as follows:—",
+   "pdf_page": 4
+  },
+  {
+   "id": "public-records-1993/s1",
+   "kind": "section",
+   "number": "1",
+   "heading": "Short title and commencement",
+   "pdf_page": 4,
+   "children": [
+    {
+     "id": "public-records-1993/s1/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "This Act may be called the Public Records Act, 1993.",
+     "pdf_page": 4
+    },
+    {
+     "id": "public-records-1993/s1/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "It shall come into force on such date as the Central Government may, by notification in the Official Gazette, appoint.",
+     "pdf_page": 4
+    }
+   ]
+  },
+  {
+   "id": "public-records-1993/s2",
+   "kind": "section",
+   "number": "2",
+   "heading": "Definitions",
+   "text": "In this Act, unless the context otherwise requires,—",
+   "pdf_page": 4,
+   "children": [
+    {
+     "id": "public-records-1993/s2/a",
+     "kind": "clause",
+     "number": "a",
+     "text": "“Board” means the Archival Advisory Board constituted under sub-section (1) of section 13;",
+     "pdf_page": 4
+    },
+    {
+     "id": "public-records-1993/s2/b",
+     "kind": "clause",
+     "number": "b",
+     "text": "“Director General” means the Director General of Archives appointed by the Central Government and includes any officer authorised by that Government to perform the duties of the Director General;",
+     "pdf_page": 4
+    },
+    {
+     "id": "public-records-1993/s2/c",
+     "kind": "clause",
+     "number": "c",
+     "text": "“head of the Archives” means a person holding the charge of the Archives of the Union territory Administration;",
+     "pdf_page": 4
+    },
+    {
+     "id": "public-records-1993/s2/d",
+     "kind": "clause",
+     "number": "d",
+     "text": "“prescribed” means prescribed by rules made under this Act;",
+     "pdf_page": 4
+    },
+    {
+     "id": "public-records-1993/s2/e",
+     "kind": "clause",
+     "number": "e",
+     "text": "“public records” includes—",
+     "pdf_page": 4,
+     "children": [
+      {
+       "id": "public-records-1993/s2/e/i",
+       "kind": "subclause",
+       "number": "i",
+       "text": "any document, manuscript and file;",
+       "pdf_page": 4
+      },
+      {
+       "id": "public-records-1993/s2/e/ii",
+       "kind": "subclause",
+       "number": "ii",
+       "text": "any microfilm, microfiche and facsimile copy of a document;",
+       "pdf_page": 4
+      },
+      {
+       "id": "public-records-1993/s2/e/iii",
+       "kind": "subclause",
+       "number": "iii",
+       "text": "any reproduction of image or images embodied in such microfilm (whether enlarged or not); and",
+       "pdf_page": 4
+      },
+      {
+       "id": "public-records-1993/s2/e/iv",
+       "kind": "subclause",
+       "number": "iv",
+       "text": "any other material produced by a computer or by any other device, of any records creating agency;",
+       "pdf_page": 4
+      }
+     ]
+    },
+    {
+     "id": "public-records-1993/s2/f",
+     "kind": "clause",
+     "number": "f",
+     "text": "records creating agency includes,—",
+     "pdf_page": 4,
+     "children": [
+      {
+       "id": "public-records-1993/s2/f/i",
+       "kind": "subclause",
+       "number": "i",
+       "text": "in relation to the Central Government, any ministry, department or office of that Government;",
+       "pdf_page": 4
+      },
+      {
+       "id": "public-records-1993/s2/f/ii",
+       "kind": "subclause",
+       "number": "ii",
+       "text": "in relation to any statutory body or corporation wholly or substantially controlled or financed by the Central Government or commission or any committee constituted by that Government, the offices of the said body, corporation, commission or committee;",
+       "pdf_page": 4
+      },
+      {
+       "id": "public-records-1993/s2/f/iii",
+       "kind": "subclause",
+       "number": "iii",
+       "text": "in relation to a Union territory Administration, any department or office of that Administration;",
+       "pdf_page": 4
+      },
+      {
+       "id": "public-records-1993/s2/f/iv",
+       "kind": "subclause",
+       "number": "iv",
+       "text": "in relation to any statutory body or corporation wholly or substantially controlled or financed by Union territory Administration or commission or any committee constituted by that Administration, the offices of the said body, corporation, commission or committee;",
+       "pdf_page": 4
+      }
+     ]
+    },
+    {
+     "id": "public-records-1993/s2/g",
+     "kind": "clause",
+     "number": "g",
+     "text": "“records officer” means the officer nominated by the records creating agency under sub-section (1) of section 5. 1.1st March, 1995, vide Notifn. No. S.O. 128(E), dated 1st March, 1995, see Gazette of India, Extraordinary, Part II, sec.3(ii). This Act has been extended to the Union territory Jammu and Kashmir and the Union territory of Ladakh by Act 34 of 2019, s. 95 and Sch. V (w.e.f. 31-10-2019).",
+     "pdf_page": 4
+    }
+   ]
+  },
+  {
+   "id": "public-records-1993/s3",
+   "kind": "section",
+   "number": "3",
+   "heading": "Power of the Central Government to coordinate, regulate and supervise operations connected with administration, management, etc., of public records",
+   "pdf_page": 5,
+   "children": [
+    {
+     "id": "public-records-1993/s3/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "The Central Government shall have the power to coordinate, regulate and supervise the operations connected with the administration, management, preservation, selection, disposal and retirement ofpublic records under this Act.",
+     "pdf_page": 5
+    },
+    {
+     "id": "public-records-1993/s3/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "The Central Government in relation to the public records of the records creating agencies specified in sub-clauses (i) and (ii) of clause (f) of section 2 and the Union territory Administration in relation to the public records of the records creating agencies specified in sub-clauses (iii) and (iv) of the said clause, may, by order, authorise the Director General or the head of the Archives, as the case may be, subject to such conditions as may be specified in the order, to carry out all or any of the following functions, namely:—",
+     "pdf_page": 5,
+     "children": [
+      {
+       "id": "public-records-1993/s3/2/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "supervision, management and control of the Archives.",
+       "pdf_page": 5
+      },
+      {
+       "id": "public-records-1993/s3/2/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "acceptance for deposit of public records of permanent nature after such period as may be prescribed;",
+       "pdf_page": 5
+      },
+      {
+       "id": "public-records-1993/s3/2/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "custody, use and withdrawal of public records;",
+       "pdf_page": 5
+      },
+      {
+       "id": "public-records-1993/s3/2/d",
+       "kind": "clause",
+       "number": "d",
+       "text": "arrangement, preservation and exhibition of public records;",
+       "pdf_page": 5
+      },
+      {
+       "id": "public-records-1993/s3/2/e",
+       "kind": "clause",
+       "number": "e",
+       "text": "preparation of inventories, indices, catalogues and other reference media of public records;",
+       "pdf_page": 5
+      },
+      {
+       "id": "public-records-1993/s3/2/f",
+       "kind": "clause",
+       "number": "f",
+       "text": "analysing, developing, promoting and coordinating the standards, procedures and the techniques for improvement of the records management system;",
+       "pdf_page": 5
+      },
+      {
+       "id": "public-records-1993/s3/2/g",
+       "kind": "clause",
+       "number": "g",
+       "text": "ensuring the maintenance, arrangement and security of public records in the Archives and in the offices of the records creating agency;",
+       "pdf_page": 5
+      },
+      {
+       "id": "public-records-1993/s3/2/h",
+       "kind": "clause",
+       "number": "h",
+       "text": "promoting utilisation of available space and maintenance of equipments for preserving public records;",
+       "pdf_page": 5
+      },
+      {
+       "id": "public-records-1993/s3/2/i",
+       "kind": "clause",
+       "number": "i",
+       "text": "tendering advice to records creating agencies on the compilation, classification and disposal of records and application of standards, procedures and techniques of records management;",
+       "pdf_page": 5
+      },
+      {
+       "id": "public-records-1993/s3/2/j",
+       "kind": "clause",
+       "number": "j",
+       "text": "survey and inspection of public records;",
+       "pdf_page": 5
+      },
+      {
+       "id": "public-records-1993/s3/2/k",
+       "kind": "clause",
+       "number": "k",
+       "text": "organising training programmes in various disciplines of Archives administration and records management;",
+       "pdf_page": 5
+      },
+      {
+       "id": "public-records-1993/s3/2/l",
+       "kind": "clause",
+       "number": "l",
+       "text": "accepting records from any private source;",
+       "pdf_page": 5
+      },
+      {
+       "id": "public-records-1993/s3/2/m",
+       "kind": "clause",
+       "number": "m",
+       "text": "regulating access to public records;",
+       "pdf_page": 5
+      },
+      {
+       "id": "public-records-1993/s3/2/n",
+       "kind": "clause",
+       "number": "n",
+       "text": "receiving records from defunct bodies and making arrangement for securing public records in the event of national emergency;",
+       "pdf_page": 5
+      },
+      {
+       "id": "public-records-1993/s3/2/o",
+       "kind": "clause",
+       "number": "o",
+       "text": "receiving reports on records management and disposal practices from the records officer;",
+       "pdf_page": 5
+      },
+      {
+       "id": "public-records-1993/s3/2/p",
+       "kind": "clause",
+       "number": "p",
+       "text": "providing authenticated copies of, or extracts from, public records;",
+       "pdf_page": 5
+      },
+      {
+       "id": "public-records-1993/s3/2/q",
+       "kind": "clause",
+       "number": "q",
+       "text": "destroying or disposal of public records;",
+       "pdf_page": 5
+      },
+      {
+       "id": "public-records-1993/s3/2/r",
+       "kind": "clause",
+       "number": "r",
+       "text": "obtaining on lease or purchasing or accepting as gift any document of historical or national importance.",
+       "pdf_page": 5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "public-records-1993/s4",
+   "kind": "section",
+   "number": "4",
+   "heading": "Prohibition against taking of public records out of India",
+   "text": "No person shall take or cause to be taken out of India any public records without the prior approval of the Central Government:",
+   "pdf_page": 5,
+   "children": [
+    {
+     "id": "public-records-1993/s4/proviso-1",
+     "kind": "proviso",
+     "text": "Provided that no such prior approval shall be required if any public records are taken or sent out of India for any official purpose.",
+     "pdf_page": 5
+    }
+   ]
+  },
+  {
+   "id": "public-records-1993/s5",
+   "kind": "section",
+   "number": "5",
+   "heading": "Records officer",
+   "pdf_page": 5,
+   "children": [
+    {
+     "id": "public-records-1993/s5/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "Every records creating agency shall nominate one of its officers as records officer to discharge the functions under this Act.",
+     "pdf_page": 5
+    },
+    {
+     "id": "public-records-1993/s5/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "Every records creating agency may set up such number of record rooms in such places as it deems fit and shall place each record room under the charge of a records officer.",
+     "pdf_page": 5
+    }
+   ]
+  },
+  {
+   "id": "public-records-1993/s6",
+   "kind": "section",
+   "number": "6",
+   "heading": "Responsibilities of records officer",
+   "pdf_page": 6,
+   "children": [
+    {
+     "id": "public-records-1993/s6/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "The records officer shall be responsible for—",
+     "pdf_page": 6,
+     "children": [
+      {
+       "id": "public-records-1993/s6/1/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "proper arrangement, maintenance and preservation of public records under his charge;",
+       "pdf_page": 6
+      },
+      {
+       "id": "public-records-1993/s6/1/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "periodical review of all public records and weeding out public records of euphemeral value;",
+       "pdf_page": 6
+      },
+      {
+       "id": "public-records-1993/s6/1/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "appraisal of public records which are more than twenty-five years old in consultation with the National Archives of India or, as the case may be, the Archives of the Union territory with a view to retaining public records ofpermanent value;",
+       "pdf_page": 6
+      },
+      {
+       "id": "public-records-1993/s6/1/d",
+       "kind": "clause",
+       "number": "d",
+       "text": "destruction of public records in such manner and subject to such conditions as may be prescribed under sub-section (1) of section 8;",
+       "pdf_page": 6
+      },
+      {
+       "id": "public-records-1993/s6/1/e",
+       "kind": "clause",
+       "number": "e",
+       "text": "compilation of a schedule of retention for public records in consultation with the National Archives of India or, as the case may be, the Archives of the Union territory;",
+       "pdf_page": 6
+      },
+      {
+       "id": "public-records-1993/s6/1/f",
+       "kind": "clause",
+       "number": "f",
+       "text": "periodical review for downgrading of classified public records in such manner as may be prescribed;",
+       "pdf_page": 6
+      },
+      {
+       "id": "public-records-1993/s6/1/g",
+       "kind": "clause",
+       "number": "g",
+       "text": "adoption of such standards, procedures and techniques as may be recommended from time to time by the National Archives of India for improvement of record management system and maintenance of security of public records;",
+       "pdf_page": 6
+      },
+      {
+       "id": "public-records-1993/s6/1/h",
+       "kind": "clause",
+       "number": "h",
+       "text": "compilation of annual indices of public records;",
+       "pdf_page": 6
+      },
+      {
+       "id": "public-records-1993/s6/1/i",
+       "kind": "clause",
+       "number": "i",
+       "text": "compilation of organisational history and annual supplement thereto;",
+       "pdf_page": 6
+      },
+      {
+       "id": "public-records-1993/s6/1/j",
+       "kind": "clause",
+       "number": "j",
+       "text": "assisting the National Archives of India or, as the case may be, the Archives of the Union territory for public records management;",
+       "pdf_page": 6
+      },
+      {
+       "id": "public-records-1993/s6/1/k",
+       "kind": "clause",
+       "number": "k",
+       "text": "submission of annual report to the Director General or, as the case may be, head of the Archives in such manner as may be prescribed;",
+       "pdf_page": 6
+      },
+      {
+       "id": "public-records-1993/s6/1/l",
+       "kind": "clause",
+       "number": "l",
+       "text": "transferring of records of any defunct body to the National Archives of India or the Archives of the Union territory, as the case may be, for preservation.",
+       "pdf_page": 6
+      }
+     ]
+    },
+    {
+     "id": "public-records-1993/s6/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "The records officer shall act under the direction of the Director General or, as the case may be, head of the Archives while discharging the responsibilities specified in sub-section (1).",
+     "pdf_page": 6
+    }
+   ]
+  },
+  {
+   "id": "public-records-1993/s7",
+   "kind": "section",
+   "number": "7",
+   "heading": "Records officer to take appropriate action in the event of unauthorised removal, destruction, etc., of public records in his custody",
+   "pdf_page": 6,
+   "children": [
+    {
+     "id": "public-records-1993/s7/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "The records officer shall, in the event of any unauthorised removal destruction, defacement or alteration of any public records under his charge, forthwith take appropriate action for the recovery or restoration of such public records.",
+     "pdf_page": 6
+    },
+    {
+     "id": "public-records-1993/s7/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "The records officer shall submit a report in writing to the Director General or, as the case may be, the head of the Archives without any delay on any information about any unauthorised removal, destruction, defacement or alteration of any public records under his charge and about the action initiated by him and shall take action as he may deem necessary subject to the directions, if any, given by the Director General or, as the case may be, head of the Archives.",
+     "pdf_page": 6
+    },
+    {
+     "id": "public-records-1993/s7/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "The records officer may seek assistance from any government officer or any other person for the purpose of recovery or restoration of public records and such officer or person shall render all assistance to the records officer.",
+     "pdf_page": 6
+    }
+   ]
+  },
+  {
+   "id": "public-records-1993/s8",
+   "kind": "section",
+   "number": "8",
+   "heading": "Destruction or disposal of public records",
+   "pdf_page": 6,
+   "children": [
+    {
+     "id": "public-records-1993/s8/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "Save as otherwise provided in any law for the time being in force, no public record shall be destroyed or otherwise disposed of except in such manner and subject to such conditions as may be prescribed.",
+     "pdf_page": 6
+    },
+    {
+     "id": "public-records-1993/s8/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "No record created before the year 1892 shall be destroyed except where in the opinion of the Director General or, as the case may be, the head of the Archives, it is so defaced or is in such condition that it cannot be put to any archival use.",
+     "pdf_page": 6
+    }
+   ]
+  },
+  {
+   "id": "public-records-1993/s9",
+   "kind": "section",
+   "number": "9",
+   "heading": "Penalty for contraventions",
+   "text": "Whoever contravenes any of the provisions of section 4 or section 8 shall be punishable with imprisonment for a term which may extend to five years or with fine which may extend to ten thousand rupees or with both.",
+   "pdf_page": 6
+  },
+  {
+   "id": "public-records-1993/s10",
+   "kind": "section",
+   "number": "10",
+   "heading": "Public records bearing security classification",
+   "text": "No public records bearing security classification shall be transferred to the National Archives of India or the Archives of the Union territory.",
+   "pdf_page": 7
+  },
+  {
+   "id": "public-records-1993/s11",
+   "kind": "section",
+   "number": "11",
+   "heading": "Receipt of records from private sources",
+   "pdf_page": 7,
+   "children": [
+    {
+     "id": "public-records-1993/s11/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "The National Archives of India or the Archives of the Union territory may accept any record of historical or national importance from any private source by way of gift, purchase or otherwise.",
+     "pdf_page": 7
+    },
+    {
+     "id": "public-records-1993/s11/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "The National Archives of India or, as the case may be, the Archives of any Union territory may, in such manner and subject to such conditions as may be prescribed, make any record referred to in sub-section (1) available to any bona fide research scholar.",
+     "pdf_page": 7
+    }
+   ]
+  },
+  {
+   "id": "public-records-1993/s12",
+   "kind": "section",
+   "number": "12",
+   "heading": "Access to public records",
+   "pdf_page": 7,
+   "children": [
+    {
+     "id": "public-records-1993/s12/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "All unclassified public records as are more than thirty years old and are transferred to the National Archives of India or the Archives of the Union territory may be, subject to such exceptions and restrictions as may be prescribed made available to any bona fide research scholar.",
+     "pdf_page": 7,
+     "children": [
+      {
+       "id": "public-records-1993/s12/1/explanation-1",
+       "kind": "explanation",
+       "text": "For the purposes of this sub-section, the period of thirty years shall be reckoned from the year of the opening of the public record.",
+       "pdf_page": 7
+      }
+     ]
+    },
+    {
+     "id": "public-records-1993/s12/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "Any records creating agency may grant to any person access to any public record in its custody in such manner and subject to such conditions as may be prescribed.",
+     "pdf_page": 7
+    }
+   ]
+  },
+  {
+   "id": "public-records-1993/s13",
+   "kind": "section",
+   "number": "13",
+   "heading": "Archival Advisory Board",
+   "pdf_page": 7,
+   "children": [
+    {
+     "id": "public-records-1993/s13/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "The Central Government may, by notification in the Official Gazette, constitute an Archival Advisory Board for the purposes of this Act.",
+     "pdf_page": 7
+    },
+    {
+     "id": "public-records-1993/s13/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "The Board shall consist of the following members, namely:—",
+     "pdf_page": 7,
+     "children": [
+      {
+       "id": "public-records-1993/s13/2/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "Secretary to the Government of India in the Ministry of Chairman, ex officio; Central Government dealing with Culture",
+       "pdf_page": 7
+      },
+      {
+       "id": "public-records-1993/s13/2/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "one officer not below the rank of Joint Secretary to the Members, ex officio; Government of India, each from the Cabinet Secretariat, Ministry of Home Affairs, Ministry of Defence, Ministry of External Affairs, Ministry of Finance and Ministry of Personnel, Public Grievances and Pension",
+       "pdf_page": 7
+      },
+      {
+       "id": "public-records-1993/s13/2/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "two representatives not below the rank of Joint Members; Secretary in the Union territory Administrations to be nominated by the Central Government",
+       "pdf_page": 7
+      },
+      {
+       "id": "public-records-1993/s13/2/d",
+       "kind": "clause",
+       "number": "d",
+       "text": "three persons to be nominated by the Central Members; Government for a period not exceeding three years, one being an Archivist and two being Professors in the Post-graduate Department of History in any recognised University",
+       "pdf_page": 7
+      },
+      {
+       "id": "public-records-1993/s13/2/e",
+       "kind": "clause",
+       "number": "e",
+       "text": "Director General Member-Secretary, ex officio.",
+       "pdf_page": 7
+      }
+     ]
+    },
+    {
+     "id": "public-records-1993/s13/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "The members nominated under clause (d) of sub-section (2) shall be paid such allowances as may be prescribed.",
+     "pdf_page": 7
+    }
+   ]
+  },
+  {
+   "id": "public-records-1993/s14",
+   "kind": "section",
+   "number": "14",
+   "heading": "Functions of the Board",
+   "text": "The Board shall perform the following functions, namely:—",
+   "pdf_page": 7,
+   "children": [
+    {
+     "id": "public-records-1993/s14/a",
+     "kind": "clause",
+     "number": "a",
+     "text": "advise the Central Government and Union territory Administrations on matters concerning the administration, management, conservation and use of public records;",
+     "pdf_page": 7
+    },
+    {
+     "id": "public-records-1993/s14/b",
+     "kind": "clause",
+     "number": "b",
+     "text": "lay down guidelines for training of Archivists;",
+     "pdf_page": 7
+    },
+    {
+     "id": "public-records-1993/s14/c",
+     "kind": "clause",
+     "number": "c",
+     "text": "give directions for acquisition of records from private custody;",
+     "pdf_page": 7
+    },
+    {
+     "id": "public-records-1993/s14/d",
+     "kind": "clause",
+     "number": "d",
+     "text": "deal with such other matters as may be prescribed.",
+     "pdf_page": 7
+    }
+   ]
+  },
+  {
+   "id": "public-records-1993/s15",
+   "kind": "section",
+   "number": "15",
+   "heading": "Power of the Director General to lay down norms and standards for courses in archival science",
+   "text": "The Director General shall have the power to lay down norms and standards for courses curricula, assessment and examinations relating to the training in archival science and other ancillary subjects.",
+   "pdf_page": 8
+  },
+  {
+   "id": "public-records-1993/s16",
+   "kind": "section",
+   "number": "16",
+   "heading": "Protection of action taken in good faith",
+   "text": "No suit, prosecution or other legal proceedings shall lie against any person in respect of anything which is in good faith done or intended to be done in pursuance of this Act or the rules made thereunder.",
+   "pdf_page": 8
+  },
+  {
+   "id": "public-records-1993/s17",
+   "kind": "section",
+   "number": "17",
+   "heading": "Power to make rules",
+   "pdf_page": 8,
+   "children": [
+    {
+     "id": "public-records-1993/s17/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "The Central Government may, by notification in the Official Gazette, make rules to carry out the provisions of this Act.",
+     "pdf_page": 8
+    },
+    {
+     "id": "public-records-1993/s17/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "In particular and without prejudice to the generality of the foregoing power, such rules may provide for all or any of the following matters, namely:—",
+     "pdf_page": 8,
+     "children": [
+      {
+       "id": "public-records-1993/s17/2/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "the period after which public records of permanent nature may be accepted under clause (b) of sub-section (2) of section 3;",
+       "pdf_page": 8
+      },
+      {
+       "id": "public-records-1993/s17/2/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "the manner in which and the conditions subject to which public records can be destroyed under clause (d) of sub-section (1) of section 6;",
+       "pdf_page": 8
+      },
+      {
+       "id": "public-records-1993/s17/2/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "the manner in which periodical review of classified public records for downgrading shall be undertaken under clause (f) of sub-section (1) of section 6;",
+       "pdf_page": 8
+      },
+      {
+       "id": "public-records-1993/s17/2/d",
+       "kind": "clause",
+       "number": "d",
+       "text": "the manner in which the records officer will report to the Director General or the head of the Archives under clause (k) of sub-section (1) of section 6;",
+       "pdf_page": 8
+      },
+      {
+       "id": "public-records-1993/s17/2/e",
+       "kind": "clause",
+       "number": "e",
+       "text": "the manner in which and the conditions subject to which public records may be destroyed or disposed of under sub-section (1) of section 8;",
+       "pdf_page": 8
+      },
+      {
+       "id": "public-records-1993/s17/2/f",
+       "kind": "clause",
+       "number": "f",
+       "text": "the manner in which and the conditions subject to which records of historical or national importance may be made available to research scholar under sub-section (2) of section 11;",
+       "pdf_page": 8
+      },
+      {
+       "id": "public-records-1993/s17/2/g",
+       "kind": "clause",
+       "number": "g",
+       "text": "exceptions and restrictions subject to which public records may be made available to a research scholar under sub-section (1) of section 12;",
+       "pdf_page": 8
+      },
+      {
+       "id": "public-records-1993/s17/2/h",
+       "kind": "clause",
+       "number": "h",
+       "text": "the manner in which and the conditions subject to which any records creating agency may grant to any person access to public records in its custody under sub-section (2) of section 12;",
+       "pdf_page": 8
+      },
+      {
+       "id": "public-records-1993/s17/2/i",
+       "kind": "clause",
+       "number": "i",
+       "text": "the allowances payable to members of the Board under sub-section (3) of section 13;",
+       "pdf_page": 8
+      },
+      {
+       "id": "public-records-1993/s17/2/j",
+       "kind": "clause",
+       "number": "j",
+       "text": "the matters with respect to which the Board may perform its functions under clause (d) of section 14;",
+       "pdf_page": 8
+      },
+      {
+       "id": "public-records-1993/s17/2/k",
+       "kind": "clause",
+       "number": "k",
+       "text": "any other matter which is required to be, or may be, prescribed.",
+       "pdf_page": 8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "public-records-1993/s18",
+   "kind": "section",
+   "number": "18",
+   "heading": "Laying of rules before Parliament",
+   "text": "Every rule made under this Act shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty days which may be comprised in one session or in two or more successive sessions, and if, before the expiry of the session immediately following the session or the successive sessions aforesaid, both Houses agree in making any modification in the rule or both Houses agree that the rule should not be made, the rule shall thereafter have effect only in such modified form or be of no effect, as the case may be; so, however, that any such modification or annulment shall be without prejudice to the validity of anything previously done under that rule.",
+   "pdf_page": 8
+  }
+ ]
+}

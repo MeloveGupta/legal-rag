@@ -1,0 +1,1086 @@
+{
+ "id": "river-boards-1956",
+ "title": "The River Boards Act, 1956",
+ "cite_as": "River Boards Act, 1956",
+ "aliases": [
+  "River Boards Act"
+ ],
+ "act_number": "49 of 1956",
+ "year": 1956,
+ "status": "in_force",
+ "in_force_from": "1957-05-15",
+ "source": {
+  "url": "https://indiacode.gov.in/server/api/core/bitstreams/68e473fc-8e38-4bd1-a033-5ac7643ffd89/content",
+  "publisher": "India Code, Legislative Department, Government of India",
+  "sha256": "f8f99d064724d0f5eb841cfb5fe6ad54c3b6b76b88d2aab36f00b2f6c754f04b",
+  "retrieved_on": "2026-12-24"
+ },
+ "printed_contents": [
+  {
+   "number": "1",
+   "heading": "Short title and commencement"
+  },
+  {
+   "number": "2",
+   "heading": "Declaration as to expediency of control by Central Government"
+  },
+  {
+   "number": "3",
+   "heading": "Definitions"
+  },
+  {
+   "number": "4",
+   "heading": "Establishment of Boards"
+  },
+  {
+   "number": "5",
+   "heading": "Composition of Board"
+  },
+  {
+   "number": "6",
+   "heading": "Terms and conditions of service of members"
+  },
+  {
+   "number": "7",
+   "heading": "Temporary absence of any member"
+  },
+  {
+   "number": "8",
+   "heading": "Meetings of Board"
+  },
+  {
+   "number": "9",
+   "heading": "Vacancy in Board, etc., not to invalidate acts or proceedings"
+  },
+  {
+   "number": "10",
+   "heading": "Appointment of advisory committee"
+  },
+  {
+   "number": "11",
+   "heading": "Temporary association of persons with Board for particular purposes"
+  },
+  {
+   "number": "12",
+   "heading": "Staff of Board"
+  },
+  {
+   "number": "13",
+   "heading": "Matters in respect of which a Board may be authorised to tender advice"
+  },
+  {
+   "number": "14",
+   "heading": "Functions of Board"
+  },
+  {
+   "number": "15",
+   "heading": "Preparation of schemes by Board and their execution"
+  },
+  {
+   "number": "16",
+   "heading": "General Powers of Board"
+  },
+  {
+   "number": "17",
+   "heading": "Payment to Board"
+  },
+  {
+   "number": "18",
+   "heading": "Fund of Board"
+  },
+  {
+   "number": "19",
+   "heading": "Budget"
+  },
+  {
+   "number": "20",
+   "heading": "Annual report"
+  },
+  {
+   "number": "21",
+   "heading": "Accounts and audit"
+  },
+  {
+   "number": "22",
+   "heading": "Arbitration"
+  },
+  {
+   "number": "23",
+   "heading": "Returns and reports"
+  },
+  {
+   "number": "24",
+   "heading": "Delegation of powers"
+  },
+  {
+   "number": "25",
+   "heading": "Members and officers of Board to be public servants"
+  },
+  {
+   "number": "26",
+   "heading": "Protection of action taken in good faith"
+  },
+  {
+   "number": "27",
+   "heading": "Dissolution of Board and transfer of assets and liabilities"
+  },
+  {
+   "number": "28",
+   "heading": "Power to make rules"
+  },
+  {
+   "number": "29",
+   "heading": "Power to make regulations"
+  }
+ ],
+ "provisions": [
+  {
+   "id": "river-boards-1956/preamble",
+   "kind": "preamble",
+   "text": "An Act to provide for the establishment of River Boards for the regulation and development of inter-State rivers and river valleys. BE it enacted by Parliament in the Seventh Year of the Republic of India as follows:—",
+   "pdf_page": 5
+  },
+  {
+   "id": "river-boards-1956/ch1",
+   "kind": "chapter",
+   "number": "I",
+   "heading": "PRELIMINARY",
+   "pdf_page": 5,
+   "children": [
+    {
+     "id": "river-boards-1956/s1",
+     "kind": "section",
+     "number": "1",
+     "heading": "Short title and commencement",
+     "pdf_page": 5,
+     "children": [
+      {
+       "id": "river-boards-1956/s1/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "This Act may be called the River Boards Act, 1956.",
+       "pdf_page": 5
+      },
+      {
+       "id": "river-boards-1956/s1/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "It shall come into force on such date as the Central Government may, by notification in the Official Gazette, appoint.",
+       "pdf_page": 5,
+       "amendment_notes": [
+        "15th May, 1957, vide notifn. No. EL-I-452 (17)/57, dated 11th May, 1957, see Gazette ofIndia, Extraordinary, Part II, sec. 1. 1stOctober, 1973, vide Reg. 7of 1963, s. 3 and Sch. I in respect of Pondicherry. 1st July 1965, vide Reg. 6 of 1963, s. 2 and Sch. I extended to and brought into force in respect of the Dadra and Nagar Haveli."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "river-boards-1956/s2",
+     "kind": "section",
+     "number": "2",
+     "heading": "Declaration as to expediency of control by Central Government",
+     "text": "It is hereby declared that it is expedient in the public interest that the Central Government should take under its control the regulation and development of inter-State rivers and river valleys, to the extent hereinafter provided.",
+     "pdf_page": 5
+    },
+    {
+     "id": "river-boards-1956/s3",
+     "kind": "section",
+     "number": "3",
+     "heading": "Definitions",
+     "text": "In this Act, unless the context otherwise requires,—",
+     "pdf_page": 5,
+     "children": [
+      {
+       "id": "river-boards-1956/s3/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "“Board” means a River Board establishment under section 4;",
+       "pdf_page": 5
+      },
+      {
+       "id": "river-boards-1956/s3/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "“Governments interested”, in relation to a Board, means the Governments of those States which, in the opinion of the Central Government, are likely to be interested in, or affected by, the functions of the Board under this Act;",
+       "pdf_page": 5
+      },
+      {
+       "id": "river-boards-1956/s3/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "“member” means a member of a Board and includes its Chairman;",
+       "pdf_page": 5
+      },
+      {
+       "id": "river-boards-1956/s3/d",
+       "kind": "clause",
+       "number": "d",
+       "text": "“prescribed” means prescribed by rules made under this Act.",
+       "pdf_page": 5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "river-boards-1956/ch2",
+   "kind": "chapter",
+   "number": "II",
+   "heading": "ESTABLISHMENT OF RIVER BOARDS",
+   "pdf_page": 5,
+   "children": [
+    {
+     "id": "river-boards-1956/s4",
+     "kind": "section",
+     "number": "4",
+     "heading": "Establishment of Boards",
+     "pdf_page": 5,
+     "children": [
+      {
+       "id": "river-boards-1956/s4/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The Central Government may, on a request received in this behalf from a State Government or otherwise, by notification in the Official Gazette, establish a River Board for advising the Governments interested in relation to such matters concerning the regulation or development of an inter-State river or river valley or any specified part thereof and for performing such other functions as may be specified in the notification, and different Boards may be established for different inter-State rivers or river valleys:",
+       "pdf_page": 5,
+       "children": [
+        {
+         "id": "river-boards-1956/s4/1/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that no such notification shall be issued except after consultation with the Governments interested with respect to the proposal to establish the Board, the persons to be appointed as members thereof and the functions which the Board may be empowered to perform.",
+         "pdf_page": 5
+        }
+       ]
+      },
+      {
+       "id": "river-boards-1956/s4/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "A Board may be established under such name as may be specified in the notification under sub-section (1).",
+       "pdf_page": 5
+      },
+      {
+       "id": "river-boards-1956/s4/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "Every Board so established shall be a body corporate having perpetual succession and a common seal, and shall by the said name sue and be sued.",
+       "pdf_page": 5
+      },
+      {
+       "id": "river-boards-1956/s4/4",
+       "kind": "subsection",
+       "number": "4",
+       "text": "Every Board shall exercise its jurisdiction within such limits of the river (including its tributaries, if any) or river valley as may be specified in the notification under sub-section (1) and the area so specified shall be called the area of operation of the Board.",
+       "pdf_page": 5
+      }
+     ]
+    },
+    {
+     "id": "river-boards-1956/s5",
+     "kind": "section",
+     "number": "5",
+     "heading": "Composition of Board",
+     "pdf_page": 6,
+     "children": [
+      {
+       "id": "river-boards-1956/s5/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The Board shall consist of a Chairman and such other members as the Central Government thinks fit to appoint.",
+       "pdf_page": 6
+      },
+      {
+       "id": "river-boards-1956/s5/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "A person shall not be qualified for appointment as a member unless, in the opinion of the Central Government, he has special knowledge and experience in irrigation, electrical engineering, flood control, navigation, water conservation, soil conservation administration or finance.",
+       "pdf_page": 6
+      }
+     ]
+    },
+    {
+     "id": "river-boards-1956/s6",
+     "kind": "section",
+     "number": "6",
+     "heading": "Terms and conditions of service of members",
+     "pdf_page": 6,
+     "children": [
+      {
+       "id": "river-boards-1956/s6/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "A member shall, unless his appointment is terminated earlier by the Central Government, hold office for such period as may be notified in this behalf by the Central Government in the Official Gazette and shall, on the expiry of the term of his office, be eligible for re-appointment.",
+       "pdf_page": 6
+      },
+      {
+       "id": "river-boards-1956/s6/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "A member may resign his office by writing under his hand addressed to the Central Government, but he shall continue in office until the appointment of his successor is notified in the Official Gazette.",
+       "pdf_page": 6
+      },
+      {
+       "id": "river-boards-1956/s6/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "A casual vacancy created by the resignation of a member under sub-section (2) or for any other reason shall be filled by fresh appointment.",
+       "pdf_page": 6
+      },
+      {
+       "id": "river-boards-1956/s6/4",
+       "kind": "subsection",
+       "number": "4",
+       "text": "A member may be appointed either as a whole-time or part-time member as the Central Government thinks fit.",
+       "pdf_page": 6
+      },
+      {
+       "id": "river-boards-1956/s6/5",
+       "kind": "subsection",
+       "number": "5",
+       "text": "The terms and conditions of service of the Chairman and other members shall be such as may be prescribed.",
+       "pdf_page": 6
+      }
+     ]
+    },
+    {
+     "id": "river-boards-1956/s7",
+     "kind": "section",
+     "number": "7",
+     "heading": "Temporary absence of any member",
+     "text": "If any member is by infirmity or otherwise rendered temporarily incapable of carrying out his duties or is absent on leave or otherwise in circumstances not involving the vacation of his appointment, the Central Government may appoint another person to act in his place.",
+     "pdf_page": 6
+    },
+    {
+     "id": "river-boards-1956/s8",
+     "kind": "section",
+     "number": "8",
+     "heading": "Meetings of Board",
+     "text": "The Board shall meet at such times and places and shall observe such rules of procedure in regard to the transaction of business at its meetings as may be provided by regulations made under this Act.",
+     "pdf_page": 6
+    },
+    {
+     "id": "river-boards-1956/s9",
+     "kind": "section",
+     "number": "9",
+     "heading": "Vacancy in Board, etc., not to invalidate acts or proceedings",
+     "text": "No act or proceeding of the Board shall be deemed to be invalid by reason only of the existence of any vacancy in the Board or any defect in the appointment of a member thereof.",
+     "pdf_page": 6
+    },
+    {
+     "id": "river-boards-1956/s10",
+     "kind": "section",
+     "number": "10",
+     "heading": "Appointment of advisory committee",
+     "text": "The Board may, from time to time, appoint one or more advisory committee or committees for the purpose of enabling it to carry out of its functions under this Act.",
+     "pdf_page": 6
+    },
+    {
+     "id": "river-boards-1956/s11",
+     "kind": "section",
+     "number": "11",
+     "heading": "Temporary association of persons with Board for particular purposes",
+     "pdf_page": 6,
+     "children": [
+      {
+       "id": "river-boards-1956/s11/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The Board may associate with itself in such manner and for such purposes as may be determined by regulations made under this Act any person whose assistance or advice it may desire in performing any of its functions under this Act.",
+       "pdf_page": 6
+      },
+      {
+       "id": "river-boards-1956/s11/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "A person associated with the Board under sub-section (1) for any purpose shall have a right to take part in the discussions of the Board relevant to that purpose, but shall not have a right to vote at a meeting of the Board, and shall not be a member for any other purpose.",
+       "pdf_page": 6
+      }
+     ]
+    },
+    {
+     "id": "river-boards-1956/s12",
+     "kind": "section",
+     "number": "12",
+     "heading": "Staff of Board",
+     "text": "Subject to such rules as may be made by the Central Government in this behalf, the Board may, for the purpose of enabling it to efficiently perform its functions or exercise its powers under this Act, appoint such officers as it may think fit and determine their functions and terms and conditions of service.",
+     "pdf_page": 6
+    }
+   ]
+  },
+  {
+   "id": "river-boards-1956/ch3",
+   "kind": "chapter",
+   "number": "III",
+   "heading": "POWERS AND FUNCTIONS OF THE BOARD",
+   "pdf_page": 6,
+   "children": [
+    {
+     "id": "river-boards-1956/s13",
+     "kind": "section",
+     "number": "13",
+     "heading": "Matters in respect of which a Board may be authorised to tender advice",
+     "text": "A Board may be empowered under sub-section (1) of section 14 to perform all or any of the following functions, namely:—",
+     "pdf_page": 6,
+     "children": [
+      {
+       "id": "river-boards-1956/s13/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "advising the Governments interested on any matter concerning the regulation or development of any specified inter-State river or river valley within its area of operation and in particular, advising them in relation to the co-ordination of their activities with a view to resolve conflicts among them and to achieve maximum results in respect of the measures undertaken by them in the inter-State river or river valley for the purpose of—",
+       "pdf_page": 6,
+       "children": [
+        {
+         "id": "river-boards-1956/s13/a/i",
+         "kind": "subclause",
+         "number": "i",
+         "text": "conservation, control and optimum utilisation of water resources of the inter-State river;",
+         "pdf_page": 7
+        },
+        {
+         "id": "river-boards-1956/s13/a/ii",
+         "kind": "subclause",
+         "number": "ii",
+         "text": "promotion and operation of schemes for irrigation, water supply or drainage;",
+         "pdf_page": 7
+        },
+        {
+         "id": "river-boards-1956/s13/a/iii",
+         "kind": "subclause",
+         "number": "iii",
+         "text": "promotion and operation of schemes for the development of hydro-electric power;",
+         "pdf_page": 7
+        },
+        {
+         "id": "river-boards-1956/s13/a/iv",
+         "kind": "subclause",
+         "number": "iv",
+         "text": "promotion and operation of schemes for flood control;",
+         "pdf_page": 7
+        },
+        {
+         "id": "river-boards-1956/s13/a/v",
+         "kind": "subclause",
+         "number": "v",
+         "text": "promotion and control of navigation;",
+         "pdf_page": 7
+        },
+        {
+         "id": "river-boards-1956/s13/a/vi",
+         "kind": "subclause",
+         "number": "vi",
+         "text": "promotion of afforestation and control of soil erosion;",
+         "pdf_page": 7
+        },
+        {
+         "id": "river-boards-1956/s13/a/vii",
+         "kind": "subclause",
+         "number": "vii",
+         "text": "prevention of pollution of the waters of the inter-State river;",
+         "pdf_page": 7
+        },
+        {
+         "id": "river-boards-1956/s13/a/viii",
+         "kind": "subclause",
+         "number": "viii",
+         "text": "such other matters as may be prescribed;",
+         "pdf_page": 7
+        }
+       ]
+      },
+      {
+       "id": "river-boards-1956/s13/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "preparing schemes, including multi-purpose schemes, for the purpose of regulating or developing the inter-State river or river valley and advising the Governments interested to undertake measures for executing the scheme prepared by the Board;",
+       "pdf_page": 7
+      },
+      {
+       "id": "river-boards-1956/s13/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "allocating among the Governments interested the costs of executing any scheme prepared by the Board and ofmaintain any works undertaken in the execution of the scheme;",
+       "pdf_page": 7
+      },
+      {
+       "id": "river-boards-1956/s13/d",
+       "kind": "clause",
+       "number": "d",
+       "text": "watching the progress of the measures undertaken by the Governments interested;",
+       "pdf_page": 7
+      },
+      {
+       "id": "river-boards-1956/s13/e",
+       "kind": "clause",
+       "number": "e",
+       "text": "any other matter which is supplemental, incidental or consequential to any of the above functions.",
+       "pdf_page": 7
+      }
+     ]
+    },
+    {
+     "id": "river-boards-1956/s14",
+     "kind": "section",
+     "number": "14",
+     "heading": "Functions of Board",
+     "pdf_page": 7,
+     "children": [
+      {
+       "id": "river-boards-1956/s14/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The Central Government, after consultation with the Governments interested, may, by notification in the Official Gazette, empower the Board to perform all or such of the functions under section 13 as may be specified in the notification.",
+       "pdf_page": 7
+      },
+      {
+       "id": "river-boards-1956/s14/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The Board shall exercise its powers and perform all the functions which it is empowered to do by or under this Act within its area of operation.",
+       "pdf_page": 7
+      },
+      {
+       "id": "river-boards-1956/s14/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "In performing its functions under this Act, the Board shall consult the Governments interested at all stages and endeavour to secure, as far as may be practicable, agreement among such Governments.",
+       "pdf_page": 7
+      }
+     ]
+    },
+    {
+     "id": "river-boards-1956/s15",
+     "kind": "section",
+     "number": "15",
+     "heading": "Preparation of schemes by Board and their execution",
+     "pdf_page": 7,
+     "children": [
+      {
+       "id": "river-boards-1956/s15/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "Where any Board has been empowered to perform functions under clause (b) of section 13, the Board may, from time to time, prepare schemes, not inconsistent with its functions under this Act, for the purpose of regulating or developing any inter-State river or river valley within its area of operation.",
+       "pdf_page": 7
+      },
+      {
+       "id": "river-boards-1956/s15/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "After preparing any such scheme, the Board shall consult the Governments interested and the Central Government in respect of the scheme and after considering their suggestions, if any, the Board may confirm, modify or reject the scheme.",
+       "pdf_page": 7
+      },
+      {
+       "id": "river-boards-1956/s15/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "The scheme as confirmed or modified under sub-section (2) shall thereupon become final and shall be called the approved scheme.",
+       "pdf_page": 7
+      },
+      {
+       "id": "river-boards-1956/s15/4",
+       "kind": "subsection",
+       "number": "4",
+       "text": "Before any scheme is approved, the Board shall take into account the costs likely to be incurred in undertaking measures for executing the scheme and in maintaining any works to be undertaken in the execution of the scheme and the costs shall be allocated among the Governments interested in such proportion as may be agreed or, in default of agreement, as may be determined by the Board having regard to the benefits which will be received from the scheme by them.",
+       "pdf_page": 7
+      },
+      {
+       "id": "river-boards-1956/s15/5",
+       "kind": "subsection",
+       "number": "5",
+       "text": "Every approved scheme shall be forwarded to the Governments interested and the Board may advise them to undertake measures for executing the scheme and a copy of the approved scheme shall also be forwarded to the Central Government.",
+       "pdf_page": 7
+      },
+      {
+       "id": "river-boards-1956/s15/6",
+       "kind": "subsection",
+       "number": "6",
+       "text": "The Central Government may, on a request received in this behalf from any Government interested or otherwise, assist the Governments interested in taking such steps as may be necessary for the execution of the scheme.",
+       "pdf_page": 8
+      }
+     ]
+    },
+    {
+     "id": "river-boards-1956/s16",
+     "kind": "section",
+     "number": "16",
+     "heading": "General Powers of Board",
+     "text": "For the purpose of efficiently performing its functions under this Act, every Board may, within its area of operation,—",
+     "pdf_page": 8,
+     "children": [
+      {
+       "id": "river-boards-1956/s16/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "acquire, hold and dispose of such property, both movable and immovable, as it deems necessary;",
+       "pdf_page": 8
+      },
+      {
+       "id": "river-boards-1956/s16/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "undertake such preliminary investigation or surveys or other measures as it deems necessary;",
+       "pdf_page": 8
+      },
+      {
+       "id": "river-boards-1956/s16/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "inspect or cause to be inspected any works undertaken by any Government interested concerning the regulation or development of the inter-State river or river valley;",
+       "pdf_page": 8
+      },
+      {
+       "id": "river-boards-1956/s16/d",
+       "kind": "clause",
+       "number": "d",
+       "text": "conduct and co-ordinate research on various aspects of the conservation, regulation or utilisation of water resources, such as water power generation, irrigation, navigation, flood control, soil conservation, land use and connected structural and design features;",
+       "pdf_page": 8
+      },
+      {
+       "id": "river-boards-1956/s16/e",
+       "kind": "clause",
+       "number": "e",
+       "text": "collect such topographical, meteorological, hydrological and sub-soil water data as it deems necessary;",
+       "pdf_page": 8
+      },
+      {
+       "id": "river-boards-1956/s16/f",
+       "kind": "clause",
+       "number": "f",
+       "text": "publish statistics or other information relating to the various aspects of the regulation or development of the inter-State river or river valley;",
+       "pdf_page": 8
+      },
+      {
+       "id": "river-boards-1956/s16/g",
+       "kind": "clause",
+       "number": "g",
+       "text": "require any Government interested to furnish such information as the Board may require in relation to—",
+       "pdf_page": 8,
+       "children": [
+        {
+         "id": "river-boards-1956/s16/g/i",
+         "kind": "subclause",
+         "number": "i",
+         "text": "the measures undertaken by that Government for the regulation or development of the inter-State river or river valley;",
+         "pdf_page": 8
+        },
+        {
+         "id": "river-boards-1956/s16/g/ii",
+         "kind": "subclause",
+         "number": "ii",
+         "text": "the topographical, meteorological, hydrological and sub-soil water data;",
+         "pdf_page": 8
+        },
+        {
+         "id": "river-boards-1956/s16/g/iii",
+         "kind": "subclause",
+         "number": "iii",
+         "text": "such other matters as may be prescribed.",
+         "pdf_page": 8
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "river-boards-1956/s17",
+     "kind": "section",
+     "number": "17",
+     "heading": "Payment to Board",
+     "text": "The Central Government may, after due appropriation made by Parliament by law in this behalf, pay to the Board in each financial year such sums as the Central Government may consider necessary for the performance of the functions of the Board under this Act.",
+     "pdf_page": 8
+    },
+    {
+     "id": "river-boards-1956/s18",
+     "kind": "section",
+     "number": "18",
+     "heading": "Fund of Board",
+     "pdf_page": 8,
+     "children": [
+      {
+       "id": "river-boards-1956/s18/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The Board shall have its own fund, and all sums which may, from time to time, be paid to it by the Central Government or a State Government and all other receipts of the Board shall be carried to the fund of the Board and all payments by the Board shall be made therefrom.",
+       "pdf_page": 8
+      },
+      {
+       "id": "river-boards-1956/s18/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The Board may expend such sums as it thinks fit for performing its functions under this Act, and such sums shall be treated as expenditure payable out of the fund of the Board.",
+       "pdf_page": 8
+      }
+     ]
+    },
+    {
+     "id": "river-boards-1956/s19",
+     "kind": "section",
+     "number": "19",
+     "heading": "Budget",
+     "text": "The Board shall prepare, in such form and at such time each year as may be prescribed, a budget in respect of the financial year next ensuing showing the estimated receipts and expenditure, and copies thereof shall be forwarded to the Central Government and the Governments interested.",
+     "pdf_page": 8
+    },
+    {
+     "id": "river-boards-1956/s20",
+     "kind": "section",
+     "number": "20",
+     "heading": "Annual report",
+     "text": "The Board shall prepare, in such form and at such time each year as may be prescribed, an annual report giving a true and full account of its activities during the previous year and copies thereof shall be forwarded to the Central Government and the Governments interested; and the Central Government shall cause every such report to be laid before both Houses of Parliament.",
+     "pdf_page": 8
+    },
+    {
+     "id": "river-boards-1956/s21",
+     "kind": "section",
+     "number": "21",
+     "heading": "Accounts and audit",
+     "pdf_page": 8,
+     "children": [
+      {
+       "id": "river-boards-1956/s21/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The Board shall cause to be maintained such books of account and other books in relation to its accounts in such form and in such manner as may be prescribed.",
+       "pdf_page": 8
+      },
+      {
+       "id": "river-boards-1956/s21/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The accounts of the Board shall be audited at such time and in such manner as may be prescribed.",
+       "pdf_page": 8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "river-boards-1956/ch4",
+   "kind": "chapter",
+   "number": "IV",
+   "heading": "MISCELLANEOUS",
+   "pdf_page": 8,
+   "children": [
+    {
+     "id": "river-boards-1956/s22",
+     "kind": "section",
+     "number": "22",
+     "heading": "Arbitration",
+     "pdf_page": 8,
+     "children": [
+      {
+       "id": "river-boards-1956/s22/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "Where any dispute or difference arises between two or more Governments interested with respect to—",
+       "pdf_page": 8,
+       "children": [
+        {
+         "id": "river-boards-1956/s22/1/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "any advice tendered by the Board under this Act;",
+         "pdf_page": 8
+        },
+        {
+         "id": "river-boards-1956/s22/1/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "any measurers undertaken by any Government interested in pursuance of any advice tendered by the Board;",
+         "pdf_page": 9
+        },
+        {
+         "id": "river-boards-1956/s22/1/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "the refusal or neglect of any Government interested to undertake any measurers in pursuance of any advice tendered by the Board;",
+         "pdf_page": 9
+        },
+        {
+         "id": "river-boards-1956/s22/1/d",
+         "kind": "clause",
+         "number": "d",
+         "text": "the sharing of benefits or financial liabilities arising out of any advice tendered by the Board;",
+         "pdf_page": 9
+        },
+        {
+         "id": "river-boards-1956/s22/1/e",
+         "kind": "clause",
+         "number": "e",
+         "text": "any other matter covered by this Act or touching or arising out of it, any of the Governments interested may, in such form and in such manner as may be prescribed, refer the matter in dispute to arbitration.",
+         "pdf_page": 9
+        }
+       ]
+      },
+      {
+       "id": "river-boards-1956/s22/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The arbitrator shall be a person to be appointed in this behalf by the Chief Justice of India from among persons who are, or have been, Judges of the Supreme Court or are Judges of a High Court.",
+       "pdf_page": 9
+      },
+      {
+       "id": "river-boards-1956/s22/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "The arbitrator may appoint two or more persons as assessors to assist him in the proceeding before him.",
+       "pdf_page": 9
+      },
+      {
+       "id": "river-boards-1956/s22/4",
+       "kind": "subsection",
+       "number": "4",
+       "text": "The decision of the arbitrator shall be final and binding on the parties to the dispute and shall be given effect to by them.",
+       "pdf_page": 9
+      },
+      {
+       "id": "river-boards-1956/s22/5",
+       "kind": "subsection",
+       "number": "5",
+       "text": "Nothing in the Arbitration Act, 1940 (10 of 1940), shall apply to arbitrations under this section.",
+       "pdf_page": 9
+      }
+     ]
+    },
+    {
+     "id": "river-boards-1956/s23",
+     "kind": "section",
+     "number": "23",
+     "heading": "Returns and reports",
+     "text": "The Board shall furnish to the Central Government such returns, statistics, accounts and other information with respect to its fund or activities as the Central Government may from time to time require.",
+     "pdf_page": 9
+    },
+    {
+     "id": "river-boards-1956/s24",
+     "kind": "section",
+     "number": "24",
+     "heading": "Delegation of powers",
+     "text": "The Board may, by general or special order in writing, delegate to the chairman or any other member or any officer of the Board, subject to such conditions and limitations, if any, as may be specified in the order, such of its powers and functions under this Act as it may deem necessary for the efficient running of the day-to-day administration of the Board.",
+     "pdf_page": 9
+    },
+    {
+     "id": "river-boards-1956/s25",
+     "kind": "section",
+     "number": "25",
+     "heading": "Members and officers of Board to be public servants",
+     "text": "All members and officers of a Board shall, when acting or purporting to act in pursuance of any of the provisions of this Act, be deemed to be public servants within the meaning of section 21 of the Indian Penal Code (45 of 1860).",
+     "pdf_page": 9
+    },
+    {
+     "id": "river-boards-1956/s26",
+     "kind": "section",
+     "number": "26",
+     "heading": "Protection of action taken in good faith",
+     "text": "No suit or other legal proceeding shall lie against any member or officer of a Board in respect of anything which is in good faith done or intended to be done in pursuance of this Act.",
+     "pdf_page": 9
+    },
+    {
+     "id": "river-boards-1956/s27",
+     "kind": "section",
+     "number": "27",
+     "heading": "Dissolution of Board and transfer of assets and liabilities",
+     "pdf_page": 9,
+     "children": [
+      {
+       "id": "river-boards-1956/s27/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "When the Central Government is of opinion that a Board has performed its functions under this Act, the Central Government, after consultation with the Governments interested, may, by notification in the Official Gazette, declare that the Board shall be dissolved from such date as may be specified in this behalf in such notification; and the Board shall be deemed to have been dissolved accordingly.",
+       "pdf_page": 9
+      },
+      {
+       "id": "river-boards-1956/s27/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "On the dissolution of the Board by a notification under sub-section (1),—",
+       "pdf_page": 9,
+       "children": [
+        {
+         "id": "river-boards-1956/s27/2/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "all properties, funds and dues which are vested in, or realisable by, the Board shall vest in, and be reliable by, such Government or authority as may be specified in the said notification; and",
+         "pdf_page": 9
+        },
+        {
+         "id": "river-boards-1956/s27/2/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "all liabilities which are enforceable against the Board shall be enforceable only against the Government or authority specified in the said notification.",
+         "pdf_page": 9
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "river-boards-1956/s28",
+     "kind": "section",
+     "number": "28",
+     "heading": "Power to make rules",
+     "pdf_page": 9,
+     "children": [
+      {
+       "id": "river-boards-1956/s28/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The Central Government may, by notification in the Official Gazette, make rules to carry out the purposes of this Act.",
+       "pdf_page": 9
+      },
+      {
+       "id": "river-boards-1956/s28/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "In particular, and without prejudice to the generality of the foregoing power, such rules may provide for all or any of the following matters, namely:—",
+       "pdf_page": 9,
+       "children": [
+        {
+         "id": "river-boards-1956/s28/2/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "the salaries, allowances and conditions of service of members of the Board;",
+         "pdf_page": 9
+        },
+        {
+         "id": "river-boards-1956/s28/2/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "the matters in respect of which a Board may tender advice to the Governments interested under sub-clause (viii) of clause (a) of section 13;",
+         "pdf_page": 9
+        },
+        {
+         "id": "river-boards-1956/s28/2/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "the matters in respect of which the Board may require a Government interested to furnish information;",
+         "pdf_page": 10
+        },
+        {
+         "id": "river-boards-1956/s28/2/d",
+         "kind": "clause",
+         "number": "d",
+         "text": "the manner in which the Central Government may assist the Governments interested to execute any scheme prepared by the Board;",
+         "pdf_page": 10
+        },
+        {
+         "id": "river-boards-1956/s28/2/e",
+         "kind": "clause",
+         "number": "e",
+         "text": "the form in which, and the time within which, the budget and annual report of the Board may be prepared and forwarded to the Central Government and the Governments interested;",
+         "pdf_page": 10
+        },
+        {
+         "id": "river-boards-1956/s28/2/f",
+         "kind": "clause",
+         "number": "f",
+         "text": "the form and manner in which the accounts of the Board may be maintained, and the time at which, and the manner in which, such accounts may be audited;",
+         "pdf_page": 10
+        },
+        {
+         "id": "river-boards-1956/s28/2/g",
+         "kind": "clause",
+         "number": "g",
+         "text": "the returns and information which the Board may be required to furnish to the Central Government;",
+         "pdf_page": 10
+        },
+        {
+         "id": "river-boards-1956/s28/2/h",
+         "kind": "clause",
+         "number": "h",
+         "text": "the form and manner in which a dispute may be referred to arbitration under this Act;",
+         "pdf_page": 10
+        },
+        {
+         "id": "river-boards-1956/s28/2/i",
+         "kind": "clause",
+         "number": "i",
+         "text": "the procedure to be followed in arbitration proceedings under this Act;",
+         "pdf_page": 10
+        },
+        {
+         "id": "river-boards-1956/s28/2/j",
+         "kind": "clause",
+         "number": "j",
+         "text": "the manner of recruitment of the officers of a Board and the terms and conditions of service of such officers;",
+         "pdf_page": 10
+        },
+        {
+         "id": "river-boards-1956/s28/2/k",
+         "kind": "clause",
+         "number": "k",
+         "text": "any other matter which has to be, or may be prescribed;",
+         "pdf_page": 10
+        }
+       ]
+      },
+      {
+       "id": "river-boards-1956/s28/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "Every rule made under this section shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty days which may be comprised in one session or in two or more successive sessions, and if, before the expiry of the session immediately following the session or the successive sessions aforesaid, both Houses agree in making any modification in the rule or both Houses agree that the rule should not be made, the rule shall thereafter have effect only in such modified form or be of no effect, as the case may be; so, however, that any such modification or annulment shall be without prejudice to the validity of anything previously done under that rule.",
+       "pdf_page": 10,
+       "amendment_notes": [
+        "Subs. by Act 4 of 1986, s. 2 and Sch., for sub-section (3) (w.e.f. 15-5-1986)."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "river-boards-1956/s29",
+     "kind": "section",
+     "number": "29",
+     "heading": "Power to make regulations",
+     "pdf_page": 10,
+     "children": [
+      {
+       "id": "river-boards-1956/s29/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The Board may, with the previous approval of the Central Government, by notification in the Gazette of India, make regulations, not inconsistent with this Act or the rules made thereunder—",
+       "pdf_page": 10,
+       "amendment_notes": [
+        "S. 29 renumbered as sub-section (1) of that section by s. 2 and Sch., ibid. (w.e.f. 1-10-1984)."
+       ],
+       "children": [
+        {
+         "id": "river-boards-1956/s29/1/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "regulating the meetings of the Board and the procedure for conducting business thereat;",
+         "pdf_page": 10
+        },
+        {
+         "id": "river-boards-1956/s29/1/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "regulating the manner in which, and the purposes for which, advisory committees may be appointed;",
+         "pdf_page": 10
+        },
+        {
+         "id": "river-boards-1956/s29/1/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "regulating the manner in which and the purposes for which persons may be associated with the Board under section 11;",
+         "pdf_page": 10
+        },
+        {
+         "id": "river-boards-1956/s29/1/d",
+         "kind": "clause",
+         "number": "d",
+         "text": "determining the terms and conditions of service of the members of advisory committees, of persons associated with the Board under section 11 and of all officers appointed by the Board.",
+         "pdf_page": 10
+        }
+       ]
+      },
+      {
+       "id": "river-boards-1956/s29/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Every regulation made under this section shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty days which may be comprised in one session or in two or more successive sessions, and if, before the expiry of the session immediately following the session or the successive sessions aforesaid, both Houses agree in making any modification in the regulation or both Houses agree that the regulation should not be made, the regulation shall thereafter have effect only in such modified form or be of no effect, as the case may be; so, however, that any such modification or annulment shall be without prejudice to the validity of anything previously done under that regulation.",
+       "pdf_page": 10,
+       "amendment_notes": [
+        "Ins. by s. 2 and Sch., ibid. (w.e.f. 15-5-1986)."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

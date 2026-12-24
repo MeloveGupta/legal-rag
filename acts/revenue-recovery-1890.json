@@ -1,0 +1,391 @@
+{
+ "id": "revenue-recovery-1890",
+ "title": "The Revenue Recovery Act, 1890",
+ "cite_as": "Revenue Recovery Act, 1890",
+ "aliases": [
+  "Revenue Recovery Act"
+ ],
+ "act_number": "1 of 1890",
+ "year": 1890,
+ "status": "in_force",
+ "in_force_from": "1890-02-14",
+ "source": {
+  "url": "https://indiacode.gov.in/server/api/core/bitstreams/38a383ff-f98c-4158-aca1-5e4fe7a32e5d/content",
+  "publisher": "India Code, Legislative Department, Government of India",
+  "sha256": "f464267ca14a1148629805868053d2a6f479a070af20a0b739386063aa155559",
+  "retrieved_on": "2026-12-24"
+ },
+ "printed_contents": [
+  {
+   "number": "1",
+   "heading": "Title and extent"
+  },
+  {
+   "number": "2",
+   "heading": "Definitions"
+  },
+  {
+   "number": "3",
+   "heading": "Recovery of public demands by enforcement of processes in other districts than those in which they become payable"
+  },
+  {
+   "number": "4",
+   "heading": "Remedy available to person denying liability to pay amount recovered under last foregoing section"
+  },
+  {
+   "number": "5",
+   "heading": "Recovery by Collectors of sums recoverable as arrears of revenue by other public officers or by local authorities"
+  },
+  {
+   "number": "6",
+   "heading": "Property liable to sale under this Act"
+  },
+  {
+   "number": "7",
+   "heading": "Saving of local laws relating to revenue"
+  },
+  {
+   "number": "8",
+   "heading": "Recovery in India of certain public demands arising beyond India"
+  },
+  {
+   "number": "9",
+   "heading": "Recovery in India of land revenues’ etc., accruing in Burma"
+  },
+  {
+   "number": "10",
+   "heading": "Duty of Collectors to remit moneys collected in certain cases"
+  }
+ ],
+ "provisions": [
+  {
+   "id": "revenue-recovery-1890/preamble",
+   "kind": "preamble",
+   "text": "An Act to make better provision for recovering certain public demands. WHEREAS it is expedient to make better provision for recovering certain public demands; It is hereby enacted as follows:—",
+   "pdf_page": 2
+  },
+  {
+   "id": "revenue-recovery-1890/s1",
+   "kind": "section",
+   "number": "1",
+   "heading": "Title and extent",
+   "pdf_page": 2,
+   "children": [
+    {
+     "id": "revenue-recovery-1890/s1/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "This Act may be called the Revenue Recovery Act, 1890.",
+     "pdf_page": 2
+    },
+    {
+     "id": "revenue-recovery-1890/s1/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "It extends to the whole of India except *the State of Jammu and Kashmir;",
+     "pdf_page": 2,
+     "amendment_notes": [
+      "Subs. by the India (Adaptation of Income-tax, Profits Tax and Revenue Recovery Acts) Order, 1947 (G.G.O. 31, dated the 10th December, 1947) (Gazette of India, 1947, Extraordinary, p. 1333), for sub-section (2).",
+      "Subs. by Act 33 of 1950, s. 2 and the Schedule, for “Part B States”.",
+      "The word “and” rep. by Act 10 of 1914, s. 3 and the Second Schedule.",
+      "Sub-section (3) rep. by s. 3 and the Second Schedule, ibid."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "revenue-recovery-1890/s2",
+   "kind": "section",
+   "number": "2",
+   "heading": "Definitions",
+   "text": "In this Act, unless there is something repugnant in the subject or context,—",
+   "pdf_page": 2,
+   "children": [
+    {
+     "id": "revenue-recovery-1890/s2/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "“district” includes a presidency-town;",
+     "pdf_page": 2
+    },
+    {
+     "id": "revenue-recovery-1890/s2/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "“Collector” means the chief officer in charge of the land-revenue administration of a district; and",
+     "pdf_page": 2
+    },
+    {
+     "id": "revenue-recovery-1890/s2/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "“defaulter” means a person from whom an arrear of land-revenue, or a sum recoverable as an arrear of land-revenue, is due, and includes a person who is responsible as surety for the payment of any such arrear or sum.",
+     "pdf_page": 2
+    }
+   ]
+  },
+  {
+   "id": "revenue-recovery-1890/s3",
+   "kind": "section",
+   "number": "3",
+   "heading": "Recovery of public demands by enforcement of processes in other districts than those in which they become payable",
+   "pdf_page": 2,
+   "children": [
+    {
+     "id": "revenue-recovery-1890/s3/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "Where an arrear of land-revenue, or a sum recoverable as an arrear of land-revenue, is payable to a Collector by a defaulter being or having property in a district other than that in which the arrear accrued or the sum is payable, the Collector may send to the Collector of that other district a certificate in the form as nearly as may be of the Schedule, stating—",
+     "pdf_page": 2,
+     "children": [
+      {
+       "id": "revenue-recovery-1890/s3/1/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "the name of the defaulter and such other particulars as may be necessary for his identification, and",
+       "pdf_page": 2
+      },
+      {
+       "id": "revenue-recovery-1890/s3/1/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "the amount payable by him and the account on which it is due.",
+       "pdf_page": 2
+      }
+     ]
+    },
+    {
+     "id": "revenue-recovery-1890/s3/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "The certificate shall be signed by the Collector making it or by any officer to whom such Collector may, by order in writing, delegate this duty, and, save as otherwise provided by this Act, shall be conclusive proof of the matters therein stated.",
+     "pdf_page": 3,
+     "amendment_notes": [
+      "Ins. by Act 4 of 1914, s. 2 and the Schedule, Part I."
+     ]
+    },
+    {
+     "id": "revenue-recovery-1890/s3/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "The Collector of the other district shall, on receiving the certificate, proceed to recover the amount stated therein as if it were an arrear of land-revenue which had accrued in his own district.",
+     "pdf_page": 3
+    }
+   ]
+  },
+  {
+   "id": "revenue-recovery-1890/s4",
+   "kind": "section",
+   "number": "4",
+   "heading": "Remedy available to person denying liability to pay amount recovered under last foregoing section",
+   "pdf_page": 3,
+   "children": [
+    {
+     "id": "revenue-recovery-1890/s4/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "When proceedings are taken against a person under the last foregoing section for the recovery of an amount stated in a certificate, that person may, if he denies his liability to pay the amount or any part thereof and pays the same under protest made in writing at the time of payment and signed by him or his agent, institute a suit for the repayment of the amount or the part thereof so paid.",
+     "pdf_page": 3
+    },
+    {
+     "id": "revenue-recovery-1890/s4/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "A suit under sub-section (1) must be instituted in a Civil Court having jurisdiction in the local area in which the office of the Collector who made the certificate is situate, and the suit shall be determined in accordance with the law in force at the place where the arrear accrued or the liability for the payment of the sum arose.",
+     "pdf_page": 3
+    },
+    {
+     "id": "revenue-recovery-1890/s4/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "In the suit the plaintiff may, notwithstanding anything in the last foregoing section, but subject to the law in force at the place aforesaid, give evidence with respect to any matter stated in the certificate.",
+     "pdf_page": 4
+    },
+    {
+     "id": "revenue-recovery-1890/s4/4",
+     "kind": "subsection",
+     "number": "4",
+     "text": "This section shall apply if under this Act as in force as part of the law of Pakistan or Burma, or under any other similar Act forming part of the law of Pakistan or Burma, proceedings are taken against a person in Pakistan or Burma, as the case may be, for the recovery of an amount stated in a certificate made by a Collector in any State to which this Act extends.",
+     "pdf_page": 4,
+     "amendment_notes": [
+      "Ins. by the A.O.1937.",
+      "Ins. by the India (Adaptation of Income-tax, Profits Tax and Revenue Recovery Acts) Order, 1941 (G.G.O. 31, dated the 10th December, 1947), (Gazette of India, 1947, Extraordinary, p. 1333).",
+      "Ins. by the India (Adaptation of Income-tax, Profits Tax and Revenue Recovery Acts) Order, 1941 (G.G.O. 31, dated the 10th December, 1947), (Gazette of India, 1947, Extraordinary, p. 1333).",
+      "Subs., ibid., for “Burma”.",
+      "Subs. by Act 33 of 1950, s. 2 and the Schedule for “a Part A State or a Part C State”."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "revenue-recovery-1890/s5",
+   "kind": "section",
+   "number": "5",
+   "heading": "Recovery by Collectors of sums recoverable as arrears of revenue by other public officers or by local authorities",
+   "text": "Where any sum is recoverable as an arrear ,of land-Revenue of any public officer other than a Collector or by local authority, the Collector of the district in which the office of that officer or authority is situate shall, on the request of the officer or authority, proceed to recover the sum as if it were an arrear of land-revenue which had accrued in his own district, and may send a certificate of the amount to be recovered to the Collector of another district under the foregoing provisions of this Act, as if the sum were payable to himself.",
+   "pdf_page": 4
+  },
+  {
+   "id": "revenue-recovery-1890/s6",
+   "kind": "section",
+   "number": "6",
+   "heading": "Property liable to sale under this Act",
+   "pdf_page": 6,
+   "children": [
+    {
+     "id": "revenue-recovery-1890/s6/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "When the Collector of a district receives a certificate under this Act, he may issue a proclamation prohibiting the transfer or charging of any immovable property belonging to the defaulter in the district.",
+     "pdf_page": 6
+    },
+    {
+     "id": "revenue-recovery-1890/s6/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "The Collector may at any time, by order in writing, withdraw the proclamation, and it shall be deemed to be withdrawn when either the amount stated in the certificate has been recovered or the property has been sold for the recovery of that amount.",
+     "pdf_page": 6
+    },
+    {
+     "id": "revenue-recovery-1890/s6/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "Any private alienation of the property or of any interest of the defaulter therein, whether by sale, gift, mortgage or otherwise, made after the issue of the proclamation and before the withdrawal thereof, shall be void as against the Government and any person who may purchase the property at a sale held for the recovery of the amount stated in the certificate.",
+     "pdf_page": 6,
+     "amendment_notes": [
+      "Subs. by the A O.1937, for “against the Government”.",
+      "Subs. by the A.O. 1948, for “Crown”."
+     ]
+    },
+    {
+     "id": "revenue-recovery-1890/s6/4",
+     "kind": "subsection",
+     "number": "4",
+     "text": "Subject to the foregoing provisions of this section, when proceedings are taken against any immovable property under this Act for the recovery of an amount stated in a certificate, the interest of the defaulter alone therein shall be so proceeded against, and no incumbrances created, grants made or contracts entered into by him in good faith shall be rendered invalid by reason only of proceedings being taken against those interests.",
+     "pdf_page": 6,
+     "amendment_notes": [
+      "See definition in the General Clauses Act, 1897 (10 of 1897), s. 22."
+     ]
+    },
+    {
+     "id": "revenue-recovery-1890/s6/5",
+     "kind": "subsection",
+     "number": "5",
+     "text": "A proclamation under this section shall be made by beat of drum or other customary method and by the posting of a copy thereof on a conspicuous place in or near the property to which it relates.",
+     "pdf_page": 6
+    }
+   ]
+  },
+  {
+   "id": "revenue-recovery-1890/s7",
+   "kind": "section",
+   "number": "7",
+   "heading": "Saving of local laws relating to revenue",
+   "text": "Nothing in the foregoing sections shall be construed—",
+   "pdf_page": 6,
+   "children": [
+    {
+     "id": "revenue-recovery-1890/s7/a",
+     "kind": "clause",
+     "number": "a",
+     "text": "to impair any security provided by, or affect the provisions of, any other enactment for the time being in force for the recovery of land-revenue or of sums recoverable as arrears of land-revenue, or",
+     "pdf_page": 6
+    },
+    {
+     "id": "revenue-recovery-1890/s7/b",
+     "kind": "clause",
+     "number": "b",
+     "text": "to authorise the arrest of any person for the recovery of any tax payable to the corporation, commissioner, committee, board, council or person having authority over a municipality under any enactment for the time being in force.",
+     "pdf_page": 6
+    }
+   ]
+  },
+  {
+   "id": "revenue-recovery-1890/s8",
+   "kind": "section",
+   "number": "8",
+   "heading": "Recovery in India of certain public demands arising beyond India",
+   "text": "When this Act has been applied to any local area which is under the administration of the Central Government but which is not part of India, an arrear of land-revenue accruing in that local area, or a sum recoverable as an arrear of land-revenue and payable to a Collector or other public officer or to a local authority in that local area, may be recovered under this Act in India.",
+   "pdf_page": 7,
+   "amendment_notes": [
+    "Subs. by the A.O. 1937, for “the G. G. in C.”.",
+    "The words “or the Crown Representative” omitted by the India (Adaptation of Income-tax, Profits Tax and Revenue Recovery Acts) Order, 1947 (G. G. O. 31, dated the 10th December, 1947) (Gazette of India, 1947, Extraordinary, p. 1333).",
+    "Subs., ibid., for “British India”.",
+    "The words “the Provinces of” omitted by the A.O.1950.",
+    "Subs., ibid., for “British India”.",
+    "The words “the Provinces of” omitted by the A.O.1950."
+   ]
+  },
+  {
+   "id": "revenue-recovery-1890/s9",
+   "kind": "section",
+   "number": "9",
+   "heading": "Recovery in India of land revenues, etc., accruing in Burma",
+   "pdf_page": 7,
+   "amendment_notes": [
+    "Ins. by the A. O. 1937."
+   ],
+   "children": [
+    {
+     "id": "revenue-recovery-1890/s9/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "The Central Government may direct that an arrear of land-revenue accruing in Burma or a sum recoverable in Burma as an arrear of land-revenue and payable to a Collector or other public officer or to a local authority in Burma may be recovered under this Act in India and thereupon such arrear or sum shall be so recoverable:",
+     "pdf_page": 7,
+     "amendment_notes": [
+      "For a direction under this section, see Gazette of India, 1937, Pt. I, p. 1941.",
+      "The word “British” omitted by the India (Adaptation of Income-tax, Profits Tax and Revenue Recovery Acts) Order, 1947 (G.G.O.31, dated the 10th December, 1947) (Gazette of India, 1947, Extraordinary, p. 1333)."
+     ],
+     "children": [
+      {
+       "id": "revenue-recovery-1890/s9/1/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that the Central Government shall not give any such direction unless it is satisfied that the remedy available under section 4 of this Act in India to a person paying under protest in India an arrear accruing in India is available under Burma law in Burma to a person paying under protest in India an arrear accruing in Burma.",
+       "pdf_page": 7,
+       "amendment_notes": [
+        "Ins. by the A. O. 1937.",
+        "Ins. by the A. O. 1937.",
+        "Ins. by the A. O. 1937.",
+        "Ins. by the A. O. 1937."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "revenue-recovery-1890/s9/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "For recovering by virtue of this section any arrears of tax, penalty due under the enactments relating to income-tax or super-tax in force in Burma, the Collector shall have such additional powers as he has in the case of Indian income-tax and super-tax under the proviso to section 46(2) of the Income-tax Act, 1922 (11 of 1922).",
+     "pdf_page": 7
+    },
+    {
+     "id": "revenue-recovery-1890/s9/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "Sub-sections (1) and (2) shall apply in relation to Pakistan as they apply in relation to Burma.",
+     "pdf_page": 7,
+     "amendment_notes": [
+      "Ins., ibid."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "revenue-recovery-1890/s10",
+   "kind": "section",
+   "number": "10",
+   "heading": "Duty of Collectors to remit moneys collected in certain cases",
+   "text": "Where a Collector receives a certificate under this Act from, a Collector of another State or a Collector in Pakistan or Burma, he shall remit any sum recovered by him by virtue of that certificate to that Collector, after deducting his expenses in connection with the matter.",
+   "pdf_page": 7,
+   "amendment_notes": [
+    "Ins., ibid."
+   ]
+  },
+  {
+   "id": "revenue-recovery-1890/sch1",
+   "kind": "schedule",
+   "text": "CERTIFICATE [See section 3, sub-section (1)] From The Collector of To The Collector of Dated the of 18 The sum of Rs. is payable on account of by, son of, resident of, who is believed (to be at) (to have property consisting of at) in your district. Subject to the provisions of the Revenue Recovery Act, 1890, the said sum is recoverable by you as if it were an arrear of land-revenue which had accrued in your own district, and you are hereby desired so to recover it and to remit it to my office at A.B., Collector of ___________",
+   "pdf_page": 9
+  }
+ ]
+}

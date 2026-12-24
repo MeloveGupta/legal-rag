@@ -3429,16 +3429,14 @@
          "pdf_page": 30,
          "amendment_notes": [
           "Ins. by Act 26 of 2021, s. 4 (w.e.f. 04-04-2021)."
-         ],
-         "children": [
-          {
-           "id": "ibc-2016/s11/ba/c",
-           "kind": "subclause",
-           "number": "c",
-           "text": "a corporate debtor or a financial creditor who has violated any of the terms of resolution plan which was approved twelve months before the date of making of an application under this Chapter; or",
-           "pdf_page": 30
-          }
          ]
+        },
+        {
+         "id": "ibc-2016/s11/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "a corporate debtor or a financial creditor who has violated any of the terms of resolution plan which was approved twelve months before the date of making of an application under this Chapter; or",
+         "pdf_page": 30
         },
         {
          "id": "ibc-2016/s11/d",
@@ -5637,15 +5635,15 @@
              "number": "iii",
              "text": "the committee of creditors has approved intimation to the Adjudicating Authority to initiate the liquidation under sub-section (2) of section 33, as the case may be, on and before the date of commencement of the Insolvency and Bankruptcy Code (Amendment) Act, 2026;",
              "pdf_page": 47
-            },
-            {
-             "id": "ibc-2016/s30/2/ba/c",
-             "kind": "subclause",
-             "number": "c",
-             "text": "provides for the management of the affairs of the Corporate debtor after approval of the resolution plan;",
-             "pdf_page": 47
             }
            ]
+          },
+          {
+           "id": "ibc-2016/s30/2/c",
+           "kind": "clause",
+           "number": "c",
+           "text": "provides for the management of the affairs of the Corporate debtor after approval of the resolution plan;",
+           "pdf_page": 47
           },
           {
            "id": "ibc-2016/s30/2/d",
@@ -19665,16 +19663,14 @@
          "pdf_page": 146,
          "amendment_notes": [
           "Ins. by Act 6 of 2026, s. 70 (w.e.f. 26-05-2026)."
-         ],
-         "children": [
-          {
-           "id": "ibc-2016/s240/2/ha/i",
-           "kind": "subclause",
-           "number": "i",
-           "text": "the supply of essential goods or services to the corporate debtor under sub-section (2) of section 14;",
-           "pdf_page": 146
-          }
          ]
+        },
+        {
+         "id": "ibc-2016/s240/2/i",
+         "kind": "clause",
+         "number": "i",
+         "text": "the supply of essential goods or services to the corporate debtor under sub-section (2) of section 14;",
+         "pdf_page": 146
         },
         {
          "id": "ibc-2016/s240/2/ia",
@@ -19886,18 +19882,16 @@
          "kind": "clause",
          "number": "wd",
          "text": "the conditions under the proviso to sub-section (2) of section 33;",
+         "pdf_page": 147
+        },
+        {
+         "id": "ibc-2016/s240/2/x",
+         "kind": "clause",
+         "number": "x",
+         "text": "the form of written consent from insolvency professional under sub-section (6) of section 34;",
          "pdf_page": 147,
-         "children": [
-          {
-           "id": "ibc-2016/s240/2/wd/x",
-           "kind": "subclause",
-           "number": "x",
-           "text": "the form of written consent from insolvency professional under sub-section (6) of section 34;",
-           "pdf_page": 147,
-           "amendment_notes": [
-            "Subs. by s. 70, ibid., for cl (x) (w.e.f. 26-05-2026)."
-           ]
-          }
+         "amendment_notes": [
+          "Subs. by s. 70, ibid., for cl (x) (w.e.f. 26-05-2026)."
          ]
         },
         {

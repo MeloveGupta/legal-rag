@@ -1805,16 +1805,14 @@
          "pdf_page": 15,
          "amendment_notes": [
           "Ins. by Act 16 of 2014, s. 4 (w.e.f. 1-5-2014)."
-         ],
-         "children": [
-          {
-           "id": "ndps-1985/s9/2/ha/i",
-           "kind": "subclause",
-           "number": "i",
-           "text": "prescribe the forms and conditions of licences or permits for the manufacture, possession, transport, import inter-State, export inter-State, sale, purchase, consumption or use of psychotropic substances, the authorities by which such licences or permits may be granted and the fees that may be charged therefor;",
-           "pdf_page": 15
-          }
          ]
+        },
+        {
+         "id": "ndps-1985/s9/2/i",
+         "kind": "clause",
+         "number": "i",
+         "text": "prescribe the forms and conditions of licences or permits for the manufacture, possession, transport, import inter-State, export inter-State, sale, purchase, consumption or use of psychotropic substances, the authorities by which such licences or permits may be granted and the fees that may be charged therefor;",
+         "pdf_page": 15
         },
         {
          "id": "ndps-1985/s9/2/j",

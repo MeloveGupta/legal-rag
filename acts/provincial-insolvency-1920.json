@@ -1,0 +1,3398 @@
+{
+ "id": "provincial-insolvency-1920",
+ "title": "The Provincial Insolvency Act, 1920",
+ "cite_as": "Provincial Insolvency Act, 1920",
+ "aliases": [
+  "Provincial Insolvency Act"
+ ],
+ "act_number": "5 of 1920",
+ "year": 1920,
+ "status": "in_force",
+ "in_force_from": "1920-02-25",
+ "source": {
+  "url": "https://indiacode.gov.in/server/api/core/bitstreams/f454393e-661a-4b84-8f3e-406f00f55bfd/content",
+  "publisher": "India Code, Legislative Department, Government of India",
+  "sha256": "3e7f830373be0398ed7b211c1b0066ab583d45464273866ef6c40b3dfe40f6f5",
+  "retrieved_on": "2026-12-24"
+ },
+ "printed_contents": [
+  {
+   "number": "1",
+   "heading": "Short title and extent"
+  },
+  {
+   "number": "2",
+   "heading": "Definitions"
+  },
+  {
+   "number": "3",
+   "heading": "Insolvency jurisdiction"
+  },
+  {
+   "number": "4",
+   "heading": "Power of Court to decide all questions arising in insolvency"
+  },
+  {
+   "number": "5",
+   "heading": "General powers of Courts"
+  },
+  {
+   "number": "6",
+   "heading": "Act of insolvency. Petition"
+  },
+  {
+   "number": "7",
+   "heading": "Petition and adjudication"
+  },
+  {
+   "number": "8",
+   "heading": "Exemption of corporation, etc., from insolvency proceedings"
+  },
+  {
+   "number": "9",
+   "heading": "Conditions on which creditor may petition"
+  },
+  {
+   "number": "10",
+   "heading": "Conditions on which debtor may petition"
+  },
+  {
+   "number": "11",
+   "heading": "Court to which petition shall be presented"
+  },
+  {
+   "number": "12",
+   "heading": "Verification of petition"
+  },
+  {
+   "number": "13",
+   "heading": "Contents of petition"
+  },
+  {
+   "number": "14",
+   "heading": "Withdrawal of petitions"
+  },
+  {
+   "number": "15",
+   "heading": "Consolidation of petitions"
+  },
+  {
+   "number": "16",
+   "heading": "Power to change carriage of proceedings"
+  },
+  {
+   "number": "17",
+   "heading": "Continuance of proceedings on death of debtor"
+  },
+  {
+   "number": "18",
+   "heading": "Procedure for administration of petition"
+  },
+  {
+   "number": "19",
+   "heading": "Procedure on admission of petition"
+  },
+  {
+   "number": "20",
+   "heading": "Appointment of interim receiver"
+  },
+  {
+   "number": "21",
+   "heading": "Interim proceedings against debtor"
+  },
+  {
+   "number": "22",
+   "heading": "Duties of debtors"
+  },
+  {
+   "number": "23",
+   "heading": "Release of debtor"
+  },
+  {
+   "number": "24",
+   "heading": "Procedure at hearing"
+  },
+  {
+   "number": "25",
+   "heading": "Dismissal of petition"
+  },
+  {
+   "number": "26",
+   "heading": "Award of compensation"
+  },
+  {
+   "number": "27",
+   "heading": "Order of adjudication"
+  },
+  {
+   "number": "28",
+   "heading": "Effect of an order of adjudication"
+  },
+  {
+   "number": "28A",
+   "heading": "Insolvent's property to comprise certain capacity"
+  },
+  {
+   "number": "29",
+   "heading": "Stay of pending proceeding"
+  },
+  {
+   "number": "30",
+   "heading": "Publication of order of adjudication"
+  },
+  {
+   "number": "31",
+   "heading": "Protection of order"
+  },
+  {
+   "number": "32",
+   "heading": "Power to arrest after adjudication"
+  },
+  {
+   "number": "33",
+   "heading": "Schedule of creditors"
+  },
+  {
+   "number": "34",
+   "heading": "Debts provable under the Act"
+  },
+  {
+   "number": "35",
+   "heading": "Power to annul adjudication of insolvency"
+  },
+  {
+   "number": "36",
+   "heading": "Power to cancel one of concurrent orders of adjudication"
+  },
+  {
+   "number": "37",
+   "heading": "Proceedings on annulment"
+  },
+  {
+   "number": "38",
+   "heading": "Compositions and schemes of arrangement"
+  },
+  {
+   "number": "39",
+   "heading": "Order on approval"
+  },
+  {
+   "number": "40",
+   "heading": "Power to re-adjudge debtor insolvent"
+  },
+  {
+   "number": "41",
+   "heading": "Discharge"
+  },
+  {
+   "number": "42",
+   "heading": "Cases in which Court must refuse an absolute discharge"
+  },
+  {
+   "number": "43",
+   "heading": "Adjudication to be annulled on failure to apply for discharge"
+  },
+  {
+   "number": "44",
+   "heading": "Effect of order of discharge"
+  },
+  {
+   "number": "45",
+   "heading": "Debt payable at a future time"
+  },
+  {
+   "number": "46",
+   "heading": "Mutual dealings and setoff"
+  },
+  {
+   "number": "47",
+   "heading": "Secured creditors"
+  },
+  {
+   "number": "48",
+   "heading": "Interest"
+  },
+  {
+   "number": "49",
+   "heading": "Mode of proof"
+  },
+  {
+   "number": "50",
+   "heading": "Disallowance and reduction of entries in schedule"
+  },
+  {
+   "number": "51",
+   "heading": "Restriction of rights of creditor under execution"
+  },
+  {
+   "number": "52",
+   "heading": "Duties of Court executing decree as to property taken in execution"
+  },
+  {
+   "number": "53",
+   "heading": "Avoidance of voluntary transfer"
+  },
+  {
+   "number": "54",
+   "heading": "Avoidance of preference in certain cases"
+  },
+  {
+   "number": "54A",
+   "heading": "By whom petitions for annulment may be made"
+  },
+  {
+   "number": "55",
+   "heading": "Protection of bona fide transactions"
+  },
+  {
+   "number": "56",
+   "heading": "Appointment of Receiver"
+  },
+  {
+   "number": "57",
+   "heading": "Power to appoint Official Receivers"
+  },
+  {
+   "number": "58",
+   "heading": "Powers of Court if no receiver appointed"
+  },
+  {
+   "number": "59",
+   "heading": "Duties and powers of receiver"
+  },
+  {
+   "number": "59A",
+   "heading": "Power to require information regarding insolvent's property"
+  },
+  {
+   "number": "60",
+   "heading": "Special provisions in regard to immovable property"
+  },
+  {
+   "number": "61",
+   "heading": "Priority of debts"
+  },
+  {
+   "number": "62",
+   "heading": "Calculation of dividends"
+  },
+  {
+   "number": "63",
+   "heading": "Right of creditor who has not proved debt before declaration of a dividend"
+  },
+  {
+   "number": "64",
+   "heading": "Final dividend"
+  },
+  {
+   "number": "65",
+   "heading": "No suit for dividend"
+  },
+  {
+   "number": "66",
+   "heading": "Management by and allowance to insolvent"
+  },
+  {
+   "number": "67",
+   "heading": "Right of insolvent to surplus"
+  },
+  {
+   "number": "67A",
+   "heading": "Committee of inspection"
+  },
+  {
+   "number": "68",
+   "heading": "Appeal to Court against receiver"
+  },
+  {
+   "number": "69",
+   "heading": "Offences by debtors"
+  },
+  {
+   "number": "70",
+   "heading": "Procedure on charge under section 69"
+  },
+  {
+   "number": "71",
+   "heading": "Criminal liability after discharge or composition"
+  },
+  {
+   "number": "72",
+   "heading": "Undischarged insolvent obtaining credit"
+  },
+  {
+   "number": "73",
+   "heading": "Disqualifications of insolvent"
+  },
+  {
+   "number": "74",
+   "heading": "Summary administration"
+  },
+  {
+   "number": "75",
+   "heading": "Appeals"
+  },
+  {
+   "number": "76",
+   "heading": "Costs"
+  },
+  {
+   "number": "77",
+   "heading": "Courts to be auxiliary to each other"
+  },
+  {
+   "number": "78",
+   "heading": "Limitation"
+  },
+  {
+   "number": "79",
+   "heading": "Power to make rules Power to make rules"
+  },
+  {
+   "number": "80",
+   "heading": "Delegation of powers to Official Receivers"
+  },
+  {
+   "number": "81",
+   "heading": "Power of State Government to bar application of certain provisions to certain Courts"
+  },
+  {
+   "number": "82",
+   "heading": "Savings"
+  },
+  {
+   "number": "83",
+   "heading": "Repeals"
+  }
+ ],
+ "provisions": [
+  {
+   "id": "provincial-insolvency-1920/preamble",
+   "kind": "preamble",
+   "text": "An Act to consolidate and amend the Law relating to Insolvency as administered by Courts having jurisdiction outside the Presidency-towns . WHEREAS it is expedient to consolidate and amend the law relating to insolvency as administered by Courts having jurisdiction outside the Presidency-towns ; It is hereby enacted as follows:—",
+   "pdf_page": 4,
+   "amendment_notes": [
+    "The words “in the Provinces of India” rep. by the A.O. 1950.",
+    "The words “and the town of Karachi” rep. by the A.O.1948. In the long title the word “Karachi” had been subs. by the A.O. 1937 for “Rangoon”. In the preamble the words “town of Karachi” had been subs. by the A.O.1937 for “towns of Rangoon and Karachi” which had been substituted by Act 9 of 1926, s.11, for “town of Rangoon”.",
+    "The words “in the Provinces of India” rep. by the A.O. 1950.",
+    "The words “and the town of Karachi” rep. by the A.O.1948. In the long title the word “Karachi” had been subs. by the A.O. 1937 for “Rangoon”. In the preamble the words “town of Karachi” had been subs. by the A.O.1937 for “towns of Rangoon and Karachi” which had been substituted by Act 9 of 1926, s.11, for “town of Rangoon”."
+   ]
+  },
+  {
+   "id": "provincial-insolvency-1920/s1",
+   "kind": "section",
+   "number": "1",
+   "heading": "Short title and extent",
+   "pdf_page": 4,
+   "children": [
+    {
+     "id": "provincial-insolvency-1920/s1/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "This Act may be called the Provincial Insolvency Act, 1920.",
+     "pdf_page": 4
+    },
+    {
+     "id": "provincial-insolvency-1920/s1/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "It extends to the whole of India except the territories which, immediately before the 1st November, 1956, were comprised in Part B States and the Scheduled Districts.",
+     "pdf_page": 4,
+     "amendment_notes": [
+      "Subs. by A.O. 1950 for “all the Provinces of India expect”",
+      "Subs. by the Adaptation of Laws (No. 3) Order , 1956, for “Part B States”."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "provincial-insolvency-1920/s2",
+   "kind": "section",
+   "number": "2",
+   "heading": "Definitions",
+   "pdf_page": 4,
+   "children": [
+    {
+     "id": "provincial-insolvency-1920/s2/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "In this Act, unless there is anything repugnant in the subject or context,—",
+     "pdf_page": 4,
+     "children": [
+      {
+       "id": "provincial-insolvency-1920/s2/1/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "\"creditor\" includes a decree-holder, \"debt\" includes a judgment-debt, and \"debtor\" includes a judgment-debtor;",
+       "pdf_page": 4
+      },
+      {
+       "id": "provincial-insolvency-1920/s2/1/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "\"District Court\" means the principal Civil Court of original jurisdiction in any area outside the local limits for the time being of the Presidency-towns ;",
+       "pdf_page": 4,
+       "amendment_notes": [
+        "The following had been subs. by Act 9 of 1926, s. 11, for “and of the town of Rangoon” :- “the town of Rangoon and the limits of the ordinary original civil jurisdiction of the Court of the Judicial commissioner of Sind as defined in section 2 of the Presidency-towns Insolvency Act, 1909”. The first four words rep. by the A.O. 1937 and the remainder as amended by Act 34 of 1926, s. 2 and Schedule rep. by the A.O. 1948."
+       ]
+      },
+      {
+       "id": "provincial-insolvency-1920/s2/1/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "\"prescribed\" means prescribed by rules made under this Act;",
+       "pdf_page": 4
+      },
+      {
+       "id": "provincial-insolvency-1920/s2/1/d",
+       "kind": "clause",
+       "number": "d",
+       "text": "\"property\" includes any property over which or the profits of which any person has a disposing power which he may exercise for his own benefit;",
+       "pdf_page": 4
+      },
+      {
+       "id": "provincial-insolvency-1920/s2/1/e",
+       "kind": "clause",
+       "number": "e",
+       "text": "\"secured creditor\" means a person holding a mortgage, charge or lien on the property of the debtor or any part thereof as a security for a debt due to him from the debtor; and",
+       "pdf_page": 4
+      },
+      {
+       "id": "provincial-insolvency-1920/s2/1/f",
+       "kind": "clause",
+       "number": "f",
+       "text": "\"transfer of property\" includes a transfer of any interest in property and the creation of any charge upon property.",
+       "pdf_page": 4
+      }
+     ]
+    },
+    {
+     "id": "provincial-insolvency-1920/s2/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "Words and expressions used in this Act and defined in the Code of Civil Procedure, 1908, (5 of 1908) and not hereinbefore defined shall have the same meanings as those respectively attributed to them by the said Code.",
+     "pdf_page": 4
+    }
+   ]
+  },
+  {
+   "id": "provincial-insolvency-1920/part1",
+   "kind": "part",
+   "number": "I",
+   "heading": "CONSTITUTION AND POWER OF COURT",
+   "pdf_page": 4,
+   "children": [
+    {
+     "id": "provincial-insolvency-1920/s3",
+     "kind": "section",
+     "number": "3",
+     "heading": "Insolvency jurisdiction",
+     "pdf_page": 4,
+     "children": [
+      {
+       "id": "provincial-insolvency-1920/s3/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The District Courts shall be the Courts having jurisdiction under this Act:",
+       "pdf_page": 4,
+       "children": [
+        {
+         "id": "provincial-insolvency-1920/s3/1/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that the State Government may, by notification in the Official Gazette, invest any Court subordinate to a District Court with jurisdiction in any class of cases, and any Court so invested shall within the local limits of its jurisdiction have concurrent jurisdiction with the District Court under this Act.",
+         "pdf_page": 4
+        }
+       ]
+      },
+      {
+       "id": "provincial-insolvency-1920/s3/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "For the purposes of this Act, a Court of Small Causes shall be deemed to be subordinate to the District Court.",
+       "pdf_page": 5
+      }
+     ]
+    },
+    {
+     "id": "provincial-insolvency-1920/s4",
+     "kind": "section",
+     "number": "4",
+     "heading": "Power of Court to decide all questions arising in insolvency",
+     "pdf_page": 5,
+     "children": [
+      {
+       "id": "provincial-insolvency-1920/s4/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "Subject to the provisions of this Act, the Court shall have full power to decide all questions whether of title or priority, or of any nature whatsoever, and whether involving matters of law or of fact, which may arise in any case of insolvency coming within the cognizance of the Court, or which the Court may deem it expedient or necessary to decide for the purpose of doing complete justice or making a complete distribution of property in any such case.",
+       "pdf_page": 5
+      },
+      {
+       "id": "provincial-insolvency-1920/s4/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Subject to the provisions of this Act and notwithstanding anything contained in any other law for the time being in force, every such decision shall be final and binding for all purposes as between, on the one hand, the debtor and the debtor's estate and, on the other hand, all claimants against him or it and all persons claiming through or under them or any of them.",
+       "pdf_page": 5
+      },
+      {
+       "id": "provincial-insolvency-1920/s4/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "Where the Court does not deem it expedient or necessary to decide any question of the nature referred to in sub-section (1), but has reason to believe that the debtor has a saleable interest in any property, the Court may without further inquiry sell such interest in such manner and subject to such conditions as it may think fit.",
+       "pdf_page": 5
+      }
+     ]
+    },
+    {
+     "id": "provincial-insolvency-1920/s5",
+     "kind": "section",
+     "number": "5",
+     "heading": "General powers of Courts",
+     "pdf_page": 5,
+     "children": [
+      {
+       "id": "provincial-insolvency-1920/s5/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "Subject to the provisions of this Act, the Court, in regard to proceedings under this Act, shall have the same powers and shall follow the same procedure as it has and follows in the exercise of original civil jurisdiction.",
+       "pdf_page": 5
+      },
+      {
+       "id": "provincial-insolvency-1920/s5/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Subject as aforesaid, High Courts and District Courts, in regard to proceedings under this Act in Courts subordinate to them, shall have the same powers and shall follow the same procedure as they respectively have and follow in regard to civil suits.",
+       "pdf_page": 5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "provincial-insolvency-1920/part2",
+   "kind": "part",
+   "number": "II",
+   "heading": "PROCEEDINGS FROM ACT OF INSOLVENCY TO DISCHARGE Acts of insolvency",
+   "pdf_page": 5,
+   "children": [
+    {
+     "id": "provincial-insolvency-1920/s6",
+     "kind": "section",
+     "number": "6",
+     "heading": "Acts of insolvency",
+     "pdf_page": 5,
+     "children": [
+      {
+       "id": "provincial-insolvency-1920/s6/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "A debtor commits an act of insolvency in each of the following cases, namely: —",
+       "pdf_page": 5,
+       "amendment_notes": [
+        "S. 6 re-numbered as sub-section (1) thereof by Act 28 of 1978, s. 3 (w.e.f. 1-9-1979)."
+       ],
+       "children": [
+        {
+         "id": "provincial-insolvency-1920/s6/1/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "if, in India or elsewhere, he makes a transfer of all or substantially all his property to a third person for the benefit of his creditors generally;",
+         "pdf_page": 5,
+         "amendment_notes": [
+          "Subs by the A.O. 1950, for “the Provinces”"
+         ]
+        },
+        {
+         "id": "provincial-insolvency-1920/s6/1/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "if, in India or elsewhere, he makes a transfer of his property or of any part thereof with intent to defeat or delay his creditors;",
+         "pdf_page": 5,
+         "amendment_notes": [
+          "Subs by the A.O. 1950, for “the Provinces”"
+         ]
+        },
+        {
+         "id": "provincial-insolvency-1920/s6/1/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "if, in India or elsewhere, he makes any transfer of his property, or of any part thereof, which would, under this or any other enactment for the time being in force, be void as fraudulent preference if he were adjudged as insolvent;",
+         "pdf_page": 5,
+         "amendment_notes": [
+          "Subs by the A.O. 1950, for “the Provinces”"
+         ]
+        },
+        {
+         "id": "provincial-insolvency-1920/s6/1/d",
+         "kind": "clause",
+         "number": "d",
+         "text": "if, with intent to defeat or delay his creditors,-",
+         "pdf_page": 5,
+         "children": [
+          {
+           "id": "provincial-insolvency-1920/s6/1/d/i",
+           "kind": "subclause",
+           "number": "i",
+           "text": "he departs or remains out of the territories to which this Act extends,",
+           "pdf_page": 5,
+           "amendment_notes": [
+            "Subs. by the Adaptation of Laws (No. 3) Order, 1956, for “Part A States and Part C States.”"
+           ]
+          },
+          {
+           "id": "provincial-insolvency-1920/s6/1/d/ii",
+           "kind": "subclause",
+           "number": "ii",
+           "text": "he departs from his dwelling-house or usual place of business or otherwise absents himself,",
+           "pdf_page": 5
+          },
+          {
+           "id": "provincial-insolvency-1920/s6/1/d/iii",
+           "kind": "subclause",
+           "number": "iii",
+           "text": "he secludes himself so as to deprive his creditors of the means of communicating with him;",
+           "pdf_page": 5
+          }
+         ]
+        },
+        {
+         "id": "provincial-insolvency-1920/s6/1/e",
+         "kind": "clause",
+         "number": "e",
+         "text": "if any of his property has been sold in execution of the decree of any Court for the payment of money;",
+         "pdf_page": 5
+        },
+        {
+         "id": "provincial-insolvency-1920/s6/1/f",
+         "kind": "clause",
+         "number": "f",
+         "text": "if he petitions to be adjudged an insolvent under the provisions of this Act;",
+         "pdf_page": 5
+        },
+        {
+         "id": "provincial-insolvency-1920/s6/1/g",
+         "kind": "clause",
+         "number": "g",
+         "text": "if he gives notice to any of his creditors that he has suspended, or that he is about to suspend, payment of his debts; or",
+         "pdf_page": 6
+        },
+        {
+         "id": "provincial-insolvency-1920/s6/1/h",
+         "kind": "clause",
+         "number": "h",
+         "text": "if he is imprisoned in execution of the decree of any Court for the payment of money.",
+         "pdf_page": 6,
+         "amendment_notes": [
+          "In the application of the Act to Bombay, a new cl. (i) has been ins. here by the Presidency-towns Insolvency and the Provincial Insolvency (Bombay Amendment) Act, 1939 (Bom. 15 of 1939), s. 3."
+         ]
+        }
+       ]
+      },
+      {
+       "id": "provincial-insolvency-1920/s6/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Without prejudice to the provisions of sub-section (1), a debtor commits an act of insolvency if a creditor, who has obtained a decree or order against him for the payment of money (being a decree or order which has become final and the execution whereof has not been stayed), has served on him a notice (hereafter in this section referred to as the insolvency notice) as provided in sub-section (3) and the debtor does not comply with that notice within the period specified therein :",
+       "pdf_page": 6,
+       "amendment_notes": [
+        "Ins. by Act 28 of 1978, s. 3 (w.e.f. 1-9-1979)."
+       ],
+       "children": [
+        {
+         "id": "provincial-insolvency-1920/s6/2/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that where a debtor makes an application under sub-section (5) for setting aside an insolvency notice — (a) in a case where such application is allowed by the District Court, he shall not be deemed to have committed an act of insolvency under this sub-section; and (b) in a case where such application is rejected by the District Court, he shall be deemed to have committed an act of insolvency under this sub-section on the date of rejection of the application or the expiry of the period specified in the insolvency notice for its compliance, whichever is later :",
+         "pdf_page": 6
+        },
+        {
+         "id": "provincial-insolvency-1920/s6/2/proviso-2",
+         "kind": "proviso",
+         "text": "Provided further that no insolvency notice shall be served on a debtor residing, whether permanently or temporarily, outside India, unless the creditor obtains the leave of the District Court therefore.",
+         "pdf_page": 6
+        }
+       ]
+      },
+      {
+       "id": "provincial-insolvency-1920/s6/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "An insolvency notice under sub-section (2) shall -",
+       "pdf_page": 6,
+       "children": [
+        {
+         "id": "provincial-insolvency-1920/s6/3/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "be in the prescribed form;",
+         "pdf_page": 6
+        },
+        {
+         "id": "provincial-insolvency-1920/s6/3/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "be served in the prescribed manner;",
+         "pdf_page": 6
+        },
+        {
+         "id": "provincial-insolvency-1920/s6/3/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "specify the amount due under the decree or order and require the debtor to pay the same or to furnish security for the payment of such amount to the satisfaction of the creditor or his agent;",
+         "pdf_page": 6
+        },
+        {
+         "id": "provincial-insolvency-1920/s6/3/d",
+         "kind": "clause",
+         "number": "d",
+         "text": "specify for its compliance a period of not less than one month after its service on the debtor or, if it is to be served on a debtor residing whether permanently or temporarily, outside India, such period (being not less than one month) as may be specified by the order of the District Court granting leave for the service of such notice;",
+         "pdf_page": 6
+        },
+        {
+         "id": "provincial-insolvency-1920/s6/3/e",
+         "kind": "clause",
+         "number": "e",
+         "text": "state the consequences of non-compliance with the notice.",
+         "pdf_page": 6
+        }
+       ]
+      },
+      {
+       "id": "provincial-insolvency-1920/s6/4",
+       "kind": "subsection",
+       "number": "4",
+       "text": "No insolvency notice shall be deemed to be invalid by reason only that the sum specified therein as the amount due under the decree or order exceeds the amount actually due, unless the debtor, within the period specified in the insolvency notice for its compliance, gives notice to the creditor that the sum specified in the insolvency notices does not correctly represent the amount due under the decree or order :",
+       "pdf_page": 6,
+       "children": [
+        {
+         "id": "provincial-insolvency-1920/s6/4/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that if the debtor does not give any such notice as aforesaid, he shall be deemed to have complied with the insolvency notice if, within the period specified therein for its compliance, he takes such steps as would have constituted a compliance with the insolvency notice had the actual amount due been correctly specified therein.",
+         "pdf_page": 6
+        }
+       ]
+      },
+      {
+       "id": "provincial-insolvency-1920/s6/5",
+       "kind": "subsection",
+       "number": "5",
+       "text": "Any person served with an insolvency notice may within the period specified therein for its compliance, apply to the District Court to set aside the insolvency notice on any of the following grounds, namely :-",
+       "pdf_page": 6,
+       "children": [
+        {
+         "id": "provincial-insolvency-1920/s6/5/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "that he has a counter-claim or set-off against the creditor which is equal to or is in excess of the amount due under the decree or order and which he could not under any law for the time being in force, prefer in the suit or proceeding in which the decree or order was passed;",
+         "pdf_page": 6
+        },
+        {
+         "id": "provincial-insolvency-1920/s6/5/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "that he is entitled to have the decree or order set aside under any law providing for the relief of indebtedness and that-",
+         "pdf_page": 6,
+         "children": [
+          {
+           "id": "provincial-insolvency-1920/s6/5/b/i",
+           "kind": "subclause",
+           "number": "i",
+           "text": "he has made an application before the competent authority under such law for the setting aside of the decree or order; or",
+           "pdf_page": 7
+          },
+          {
+           "id": "provincial-insolvency-1920/s6/5/b/ii",
+           "kind": "subclause",
+           "number": "ii",
+           "text": "the time allowed for the making of such application has not expired;",
+           "pdf_page": 7
+          }
+         ]
+        },
+        {
+         "id": "provincial-insolvency-1920/s6/5/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "that the decree or order is not executable under the provisions of any law referred to in clause (b) on the date of the application.",
+         "pdf_page": 7
+        }
+       ]
+      },
+      {
+       "id": "provincial-insolvency-1920/s6/explanation-1",
+       "kind": "explanation",
+       "text": "For the purposes of this section the act of an agent may be the act of the principal. Petition",
+       "pdf_page": 7,
+       "amendment_notes": [
+        "In the application of the Act to Bombay, a new cl. (i) has been ins. here by the Presidency-towns Insolvency and the Provincial Insolvency (Bombay Amendment) Act, 1939 (Bom. 15 of 1939), s. 3."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "provincial-insolvency-1920/s7",
+     "kind": "section",
+     "number": "7",
+     "heading": "Petition and adjudication",
+     "text": "Subject to the conditions specified in this Act, if a debtor commits an act of insolvency, an insolvency petition may be presented either by a creditor or by the debtor, and the Court may on such petition make an order (hereinafter called an order of adjudication) adjudging him an insolvent.",
+     "pdf_page": 7,
+     "children": [
+      {
+       "id": "provincial-insolvency-1920/s7/explanation-1",
+       "kind": "explanation",
+       "text": "The presentation of a petition by the debtor shall be deemed an act of insolvency within the meaning of this section, and on such petition the Court may make an order of adjudication.",
+       "pdf_page": 7
+      }
+     ]
+    },
+    {
+     "id": "provincial-insolvency-1920/s8",
+     "kind": "section",
+     "number": "8",
+     "heading": "Exemption of corporation, etc., from insolvency proceedings",
+     "text": "No insolvency petition shall be presented against any corporation or against any association or company registered under any enactment for the time being in force.",
+     "pdf_page": 7
+    },
+    {
+     "id": "provincial-insolvency-1920/s9",
+     "kind": "section",
+     "number": "9",
+     "heading": "Conditions on which creditor may petition",
+     "pdf_page": 7,
+     "children": [
+      {
+       "id": "provincial-insolvency-1920/s9/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "A creditor shall not be entitled to present an insolvency petition against a debtor unless—",
+       "pdf_page": 7,
+       "children": [
+        {
+         "id": "provincial-insolvency-1920/s9/1/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "the debt owing by the debtor to the creditor, or, if two or more creditors join in the petition, the aggregate amount of debts owing to such creditors, amounts to five hundred rupees, and",
+         "pdf_page": 7
+        },
+        {
+         "id": "provincial-insolvency-1920/s9/1/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "the debt is a liquidated sum payable either immediately or at some certain future time, and",
+         "pdf_page": 7
+        },
+        {
+         "id": "provincial-insolvency-1920/s9/1/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "the act of insolvency on which the petition is grounded has occurred within three months before the presentation of the petition:",
+         "pdf_page": 7
+        },
+        {
+         "id": "provincial-insolvency-1920/s9/1/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that where the said period of three months referred to in clause (c) expires on a day when the Court is closed, the insolvency petition may be presented on the day on which the Court re-opens.",
+         "pdf_page": 7,
+         "amendment_notes": [
+          "Ins. by Act 3 of 1950, s. 6"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "provincial-insolvency-1920/s9/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "If the petitioning creditor is a secured creditor, he shall in his petition either state that he is willing to relinquish his security for the benefit of the creditors in the event of the debtor being adjudged insolvent, or give an estimate of the value of the security. In the latter case, he may be admitted as a petitioning creditor to the extent of the balance of the debt due to him after deducting the value so estimated in the same way as if he were an unsecured creditor.",
+       "pdf_page": 7
+      }
+     ]
+    },
+    {
+     "id": "provincial-insolvency-1920/s10",
+     "kind": "section",
+     "number": "10",
+     "heading": "Conditions on which debtor may petition",
+     "pdf_page": 7,
+     "children": [
+      {
+       "id": "provincial-insolvency-1920/s10/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "A debtor shall not be entitled to present an insolvency petition, unless he is unable to pay his debts and—",
+       "pdf_page": 7,
+       "children": [
+        {
+         "id": "provincial-insolvency-1920/s10/1/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "his debts amount to five hundred rupees; or",
+         "pdf_page": 7,
+         "amendment_notes": [
+          "In the C.P., read “two hundred rupees”, see the Provincial Insolvency (C.P. Amendment) Act, 1936 (C.P. 2 of 1936), s. 2.",
+          "In the application of the Act to the Punjab, a new clause (aa) has been ins. here by the Punjab Relief of Indebtedness Act, 1934 (Pun. 7 of 1934), s. 3."
+         ]
+        },
+        {
+         "id": "provincial-insolvency-1920/s10/1/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "he is under arrest or imprisonment in execution of the decree of any Court for the payment of money; or",
+         "pdf_page": 7
+        },
+        {
+         "id": "provincial-insolvency-1920/s10/1/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "an order of attachment in execution of such a decree has been made, and is subsisting, against his property.",
+         "pdf_page": 7
+        }
+       ]
+      },
+      {
+       "id": "provincial-insolvency-1920/s10/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "A debtor in respect of whom an order of adjudication whether made under the Presidency-towns Insolvency Act, 1909 (3 of 1909), or under this Act has been annulled, owing to his failure to apply, or to prosecute an application for his discharge, shall not be entitled to present an insolvency petition without the leave of the Court by which the order of adjudication was annulled. Such Court shall not grant leave unless it is satisfied either that the debtor was prevented by any reasonable cause from presenting or prosecuting his application, as the case may be, or that the petition is founded on facts substantially different from those contained in the petition on which the order of adjudication was made.",
+       "pdf_page": 7,
+       "amendment_notes": [
+        "Subs. by Act 11 of 1937, s. 4, for “made under this Act”."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "provincial-insolvency-1920/s11",
+     "kind": "section",
+     "number": "11",
+     "heading": "Court to which petition shall be presented",
+     "text": "Every insolvency petition shall be presented to a Court having jurisdiction under this Act in any local area in which the debtor ordinarily resides or carries on business, or personally works for gain, or if he has been arrested or imprisoned, where he is in custody:",
+     "pdf_page": 8,
+     "children": [
+      {
+       "id": "provincial-insolvency-1920/s11/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that no objection as to the place of presentment shall be allowed by any Court in the exercise of appellate or provisional jurisdiction unless such objection was taken in the Court by which the petition was heard at the earliest possible opportunity, and unless there has been a consequent failure of justice.",
+       "pdf_page": 8
+      }
+     ]
+    },
+    {
+     "id": "provincial-insolvency-1920/s12",
+     "kind": "section",
+     "number": "12",
+     "heading": "Verification of petition",
+     "text": "Every insolvency petition shall be in writing and shall be signed and verified in the manner prescribed by the Code of Civil Procedure, 1908 (5 of 1908), for signing and verifying plaints.",
+     "pdf_page": 8
+    },
+    {
+     "id": "provincial-insolvency-1920/s13",
+     "kind": "section",
+     "number": "13",
+     "heading": "Contents of petition",
+     "pdf_page": 8,
+     "children": [
+      {
+       "id": "provincial-insolvency-1920/s13/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "Every insolvency petition presented by a debtor shall contain the following particulars, namely:—",
+       "pdf_page": 8,
+       "children": [
+        {
+         "id": "provincial-insolvency-1920/s13/1/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "a statement that the debtor is unable to pay his debts;",
+         "pdf_page": 8
+        },
+        {
+         "id": "provincial-insolvency-1920/s13/1/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "the place where he ordinarily resides or carries on business or personally works for gain, or, if he has been arrested or imprisoned, the place where he is in custody;",
+         "pdf_page": 8
+        },
+        {
+         "id": "provincial-insolvency-1920/s13/1/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "the Court (if any) by whose order he has been arrested or imprisoned, or by which an order has been made for the attachment of his property, together with particulars of the decree in respect of which any such order has been made;",
+         "pdf_page": 8
+        },
+        {
+         "id": "provincial-insolvency-1920/s13/1/d",
+         "kind": "clause",
+         "number": "d",
+         "text": "the amount and particulars of all pecuniary claims against him, together with the names and residences of his creditors so far as they are known to, or can by the exercise of reasonable care and diligence be ascertained by, him;",
+         "pdf_page": 8
+        },
+        {
+         "id": "provincial-insolvency-1920/s13/1/e",
+         "kind": "clause",
+         "number": "e",
+         "text": "the amount and particulars of all his property, together with—",
+         "pdf_page": 8,
+         "children": [
+          {
+           "id": "provincial-insolvency-1920/s13/1/e/i",
+           "kind": "subclause",
+           "number": "i",
+           "text": "a specification of the value of all such property not consisting of money;",
+           "pdf_page": 8
+          },
+          {
+           "id": "provincial-insolvency-1920/s13/1/e/ii",
+           "kind": "subclause",
+           "number": "ii",
+           "text": "the place or places at which any such property is to be found; and",
+           "pdf_page": 8
+          },
+          {
+           "id": "provincial-insolvency-1920/s13/1/e/iii",
+           "kind": "subclause",
+           "number": "iii",
+           "text": "a declaration of his willingness to place at the disposal of the Court all such property save in so far as it includes such particulars (not being his books of account) as are exempted by the Code of Civil Procedure, 1908 (5 of 1908), or by any other enactment for the time being in force from liability to attachment and sale in execution of a decree;",
+           "pdf_page": 8
+          }
+         ]
+        },
+        {
+         "id": "provincial-insolvency-1920/s13/1/f",
+         "kind": "clause",
+         "number": "f",
+         "text": "a statement whether the debtor has on any previous occasion filed a petition to be adjudged an insolvent, and (where such a petition has been filed)—",
+         "pdf_page": 8,
+         "children": [
+          {
+           "id": "provincial-insolvency-1920/s13/1/f/i",
+           "kind": "subclause",
+           "number": "i",
+           "text": "if such petition has been dismissed, the reasons for such dismissal, or",
+           "pdf_page": 8
+          },
+          {
+           "id": "provincial-insolvency-1920/s13/1/f/ii",
+           "kind": "subclause",
+           "number": "ii",
+           "text": "if the debtor has been adjudged an insolvent, concise particulars of the insolvency, including a statement whether any previous adjudication has been annulled and, if so, the grounds therefore.",
+           "pdf_page": 8
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "provincial-insolvency-1920/s13/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Every insolvency petition presented by a creditor or creditors shall set forth the particulars regarding the debtor specified in clause (b) of sub-section (1), and shall also specify—",
+       "pdf_page": 8,
+       "children": [
+        {
+         "id": "provincial-insolvency-1920/s13/2/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "the act of insolvency committed by such debtor, together with the date of its commission; and",
+         "pdf_page": 8
+        },
+        {
+         "id": "provincial-insolvency-1920/s13/2/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "the amount and particulars of his or their pecuniary claim or claims against such debtor.",
+         "pdf_page": 8
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "provincial-insolvency-1920/s14",
+     "kind": "section",
+     "number": "14",
+     "heading": "Withdrawal of petitions",
+     "text": "No petition, whether presented by a debtor or by a creditor, shall be withdrawn without the leave of the Court.",
+     "pdf_page": 9
+    },
+    {
+     "id": "provincial-insolvency-1920/s15",
+     "kind": "section",
+     "number": "15",
+     "heading": "Consolidation of petitions",
+     "text": "Where two or more insolvency petitions are presented against the same debtor, or where separate petitions are presented against Joint debtors, the Court may consolidate the proceedings or any of them, on such terms as the Court thinks fit.",
+     "pdf_page": 9
+    },
+    {
+     "id": "provincial-insolvency-1920/s16",
+     "kind": "section",
+     "number": "16",
+     "heading": "Power to change carriage of proceedings",
+     "text": "Where the petitioner does not proceed with due diligence on this petition, the Court may substitute as petitioner any other creditor to whom the debtor may be indebted in the amount required by p this Act in the case of a petitioning creditor.",
+     "pdf_page": 9
+    },
+    {
+     "id": "provincial-insolvency-1920/s17",
+     "kind": "section",
+     "number": "17",
+     "heading": "Continuance of proceedings on death of debtor",
+     "text": "If a debtor by or against whom an insolvency petition has been presented dies, the proceedings in the matter shall, unless the Court otherwise orders, be continued so far as may be necessary for the realisation and distribution of the property of the debtor.",
+     "pdf_page": 9
+    },
+    {
+     "id": "provincial-insolvency-1920/s18",
+     "kind": "section",
+     "number": "18",
+     "heading": "Procedure for administration of petition",
+     "text": "The procedure laid down in the Code of Civil Procedure, 1908 (5 of 1908), with respect to the admission of plaints, shall, so far as it is applicable, be followed in the case of insolvency petitions.",
+     "pdf_page": 9
+    },
+    {
+     "id": "provincial-insolvency-1920/s19",
+     "kind": "section",
+     "number": "19",
+     "heading": "Procedure on admission of petition",
+     "pdf_page": 9,
+     "children": [
+      {
+       "id": "provincial-insolvency-1920/s19/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "Where an insolvency petition is admitted, the Court shall make an order fixing a date for hearing the petition.",
+       "pdf_page": 9
+      },
+      {
+       "id": "provincial-insolvency-1920/s19/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Notice of the order under sub-section (1) shall be given to creditors in such manner as may be prescribed.",
+       "pdf_page": 9
+      },
+      {
+       "id": "provincial-insolvency-1920/s19/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "Where the debtor is not the petitioner, notice of the order under sub-section (1) shall be served on him in the manner provided for the service of summons.",
+       "pdf_page": 9
+      }
+     ]
+    },
+    {
+     "id": "provincial-insolvency-1920/s20",
+     "kind": "section",
+     "number": "20",
+     "heading": "Appointment of interim receiver",
+     "text": "The Court when making an order admitting the petition may, and where the debtor is the petitioner ordinarily shall, appoint an interim receiver of the property of the debtor or of any part thereof, and may direct him to take immediate possession thereof or of any part thereof, and the interim receiver shall thereupon have such of the powers conferrable on a receiver appointed under the Code of Civil Procedure, 1908 (5 of 1908), as the Court may direct. If an interim receiver is not so appointed, the Court may make such appointment at any subsequent time before adjudication, and the provisions of this section shall apply accordingly.",
+     "pdf_page": 9,
+     "amendment_notes": [
+      "Subs. by Act 34 of 1939, s. 2 and Schedule I, for “this sub-section”."
+     ]
+    },
+    {
+     "id": "provincial-insolvency-1920/s21",
+     "kind": "section",
+     "number": "21",
+     "heading": "Interim proceedings against debtor",
+     "text": "At the time of making an order admitting the petition or at any subsequent time before adjudication the Court may either of its own motion or on the application of any creditor make one or more of the following orders, namely:—",
+     "pdf_page": 9,
+     "children": [
+      {
+       "id": "provincial-insolvency-1920/s21/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "order the debtor to give reasonable security for his appearance until final orders are made upon the petition, and direct that, in default of giving such security, he shall be detained in the civil prison;",
+       "pdf_page": 9
+      },
+      {
+       "id": "provincial-insolvency-1920/s21/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "order the attachment by actual seizure of the whole or any part of the property in the possession or under the control of the debtor, other than such particulars (not being his books of account) as are exempted by the Code of Civil Procedure, 1908 (5 of 1908), or by any other enactment for the time being in force from liability to attachment and sale in execution of a decree;",
+       "pdf_page": 9
+      },
+      {
+       "id": "provincial-insolvency-1920/s21/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "order a warrant to issue with or without bail for the arrest of the debtor, and direct either that he be detained in the civil prison until the disposal of the petition, or that he be released on such terms as to security as may be reasonable and necessary:",
+       "pdf_page": 9,
+       "children": [
+        {
+         "id": "provincial-insolvency-1920/s21/3/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that an order under clause (2) or clause (3) shall not be made unless the Court is satisfied that the debtor, with intent to defeat or delay his creditors or to avoid any process of the Court,— (i) has absconded or has departed from the local limits of the jurisdiction of the Court, or is about to abscond or to depart from such limits, or is remaining outside them, or (ii) has failed to disclose or has concealed, destroyed, transferred or removed from such limits, or is about to conceal, destroy, transfer or remove from such limits, any documents likely to be of use to his creditors in the course of the hearing, or any part of his property other than such particulars as aforesaid.",
+         "pdf_page": 9
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "provincial-insolvency-1920/s22",
+     "kind": "section",
+     "number": "22",
+     "heading": "Duties of debtors",
+     "text": "The debtor shall on the making of an order admitting the petition produce all books of account, and shall at any time thereafter give such inventories of his property, and such lists of his creditors and debtors and of the debts due to and from them, respectively, submit to such examination in respect of his property or his creditors, attend at such times before the Court or receiver, execute such instruments, and generally do all such acts and things in relation to his property as may be required by the Court or receiver, or as may be prescribed.",
+     "pdf_page": 10
+    },
+    {
+     "id": "provincial-insolvency-1920/s23",
+     "kind": "section",
+     "number": "23",
+     "heading": "Release of debtor",
+     "pdf_page": 10,
+     "children": [
+      {
+       "id": "provincial-insolvency-1920/s23/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "At the time of making an order admitting the petition or at any subsequent time before adjudication, the Court may, if the de debtor is under arrest or imprisonment in execution of the decree of any Court for the payment of money, order his release on such terms as to security as may be reasonable and necessary.",
+       "pdf_page": 10
+      },
+      {
+       "id": "provincial-insolvency-1920/s23/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The Court may at any time order any person who has been released under this section to be re-arrested and re-committed to the custody from which he was released.",
+       "pdf_page": 10
+      },
+      {
+       "id": "provincial-insolvency-1920/s23/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "At the time of making any order under this section, the Court shall record in writing its reasons therefore.",
+       "pdf_page": 10
+      }
+     ]
+    },
+    {
+     "id": "provincial-insolvency-1920/s24",
+     "kind": "section",
+     "number": "24",
+     "heading": "Procedure at hearing",
+     "pdf_page": 10,
+     "children": [
+      {
+       "id": "provincial-insolvency-1920/s24/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "On the day fixed for the hearing of the petition, or on any subsequent day to which the hearing may be adjourned, the Court hear shall require proof of the following matters, namely:—",
+       "pdf_page": 10,
+       "children": [
+        {
+         "id": "provincial-insolvency-1920/s24/1/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "that the creditor or the debtor, as the case may be, is entitled to present the petition:",
+         "pdf_page": 10,
+         "children": [
+          {
+           "id": "provincial-insolvency-1920/s24/1/a/proviso-1",
+           "kind": "proviso",
+           "text": "Provided that, where the debtor is the petitioner, he shall, for the purpose of proving his inability to pay his debts, be required to furnish only such proof as to satisfy the Court that there are prima facie grounds for believing the same and the Court, if and when so satisfied, shall not be bound to hear any further evidence thereon;",
+           "pdf_page": 10
+          }
+         ]
+        },
+        {
+         "id": "provincial-insolvency-1920/s24/1/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "that the debtor, if he does not appear on a petition presented by a creditor, has been served with notice of the order admitting the petition; and",
+         "pdf_page": 10
+        },
+        {
+         "id": "provincial-insolvency-1920/s24/1/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "that the debtor has committed the act of insolvency alleged against him.",
+         "pdf_page": 10
+        }
+       ]
+      },
+      {
+       "id": "provincial-insolvency-1920/s24/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The Court shall also examine the debtor, if he is present, as to his conduct, dealings and property in the presence of such creditors as appear at the hearing, and the creditors shall have the right to question the debtor thereon.",
+       "pdf_page": 10
+      },
+      {
+       "id": "provincial-insolvency-1920/s24/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "The Court shall, if sufficient cause is shown, grant time to the debtor or to any creditor to produce any evidence which appears to it to be necessary for the proper disposal of the petition.",
+       "pdf_page": 10
+      },
+      {
+       "id": "provincial-insolvency-1920/s24/4",
+       "kind": "subsection",
+       "number": "4",
+       "text": "A memorandum of the substance of the examination of the debtor and of any other oral evidence given shall be made by the Judge, and shall form part of the record of the case.",
+       "pdf_page": 10
+      }
+     ]
+    },
+    {
+     "id": "provincial-insolvency-1920/s25",
+     "kind": "section",
+     "number": "25",
+     "heading": "Dismissal of petition",
+     "pdf_page": 10,
+     "children": [
+      {
+       "id": "provincial-insolvency-1920/s25/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "In the case of a petition presented by a creditor, where the Court is not satisfied with the proof of his right to present the petition or of the service on the debtor of notice of the order admitting the petition, or of the alleged act of insolvency, or is satisfied by the debtor that he is able to pay his debts, or that for any other sufficient cause no order ought to be made, the Court shall dismiss the petition.",
+       "pdf_page": 10
+      },
+      {
+       "id": "provincial-insolvency-1920/s25/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "In the case of a petition presented by a debtor, the Court shall dismiss the petition if it is not satisfied of his right to present the petition.",
+       "pdf_page": 10
+      }
+     ]
+    },
+    {
+     "id": "provincial-insolvency-1920/s26",
+     "kind": "section",
+     "number": "26",
+     "heading": "Award of compensation",
+     "pdf_page": 10,
+     "children": [
+      {
+       "id": "provincial-insolvency-1920/s26/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "Where a petition presented by a creditor is dismiss under sub-section (1) of section 25, and the Court is satisfied that the petition was frivolous or vexatious, the Court may, on the application of the debtor, award against such creditor such amount, not exceeding one thousand rupees, as it deems a reasonable compensation to the debtor for the expense or injury occasioned to him by the petition and the proceedings thereon, and such amount may be realised as if it were a fine.",
+       "pdf_page": 10
+      },
+      {
+       "id": "provincial-insolvency-1920/s26/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "An award under this section shall bar any suit for compensation in respect of such petition and the proceedings thereon.",
+       "pdf_page": 11
+      }
+     ]
+    },
+    {
+     "id": "provincial-insolvency-1920/heading-1",
+     "kind": "heading",
+     "heading": "Order of adjudication",
+     "pdf_page": 11,
+     "children": [
+      {
+       "id": "provincial-insolvency-1920/s27",
+       "kind": "section",
+       "number": "27",
+       "heading": "Order of adjudication",
+       "pdf_page": 11,
+       "children": [
+        {
+         "id": "provincial-insolvency-1920/s27/1",
+         "kind": "subsection",
+         "number": "1",
+         "text": "If the Court does not dismiss the petition, it shall make an order of adjudication, and shall specify in such order the period within which the debtor shall apply for his discharge.",
+         "pdf_page": 11
+        },
+        {
+         "id": "provincial-insolvency-1920/s27/2",
+         "kind": "subsection",
+         "number": "2",
+         "text": "The Court may, if sufficient cause is shown, extend the period within which the debtor shall apply for his discharge, and in that case shall publish notice of the order in such manner as it thinks fit.",
+         "pdf_page": 11
+        }
+       ]
+      },
+      {
+       "id": "provincial-insolvency-1920/s28",
+       "kind": "section",
+       "number": "28",
+       "heading": "Effect of an order of adjudication",
+       "pdf_page": 11,
+       "children": [
+        {
+         "id": "provincial-insolvency-1920/s28/1",
+         "kind": "subsection",
+         "number": "1",
+         "text": "On the making of an order of adjudication, the insolvent shall aid to the utmost of his power in the realisation of his property and the distribution of the proceeds among his creditors.",
+         "pdf_page": 11
+        },
+        {
+         "id": "provincial-insolvency-1920/s28/2",
+         "kind": "subsection",
+         "number": "2",
+         "text": "On the making of an order of adjudication, the whole of the property of the insolvent shall vest in the Court or in a receiver as hereinafter provided, and shall become divisible among the creditors, and thereafter, except as provided by this Act, no creditor to whom the insolvent is indebted in respect of any debt provable under this Act shall during the pendency of the insolvency proceedings have any remedy against the property of the insolvent in respect of the debt, or commence any suit or other legal proceeding, except with the leave of the Court and on such terms as the Court may impose.",
+         "pdf_page": 11
+        },
+        {
+         "id": "provincial-insolvency-1920/s28/3",
+         "kind": "subsection",
+         "number": "3",
+         "text": "For the purposes of sub-section (2), all goods being at the date of the presentation of the petition on which the order is made, in the possession, order or disposition of the insolvent in his trade or business, by the consent and permission of the true owner, under such circumstances that he is the reputed owner thereof, shall be deemed to be the property of the insolvent.",
+         "pdf_page": 11
+        },
+        {
+         "id": "provincial-insolvency-1920/s28/4",
+         "kind": "subsection",
+         "number": "4",
+         "text": "All property which is acquired by or devolves on the insolvent after the date of an order of adjudication and before his discharge shall forthwith vest in the Court or receiver, and the provisions of sub-section (2) shall apply in respect thereof.",
+         "pdf_page": 11
+        },
+        {
+         "id": "provincial-insolvency-1920/s28/5",
+         "kind": "subsection",
+         "number": "5",
+         "text": "The property of the insolvent for the purposes of this section shall not include any property (not being books of account) which is exempted by the Code of Civil Procedure, 1908 (5 of 1908), or by any other enactment for the time being in force from liability to attachment and sale in execution of a decree.",
+         "pdf_page": 11
+        },
+        {
+         "id": "provincial-insolvency-1920/s28/6",
+         "kind": "subsection",
+         "number": "6",
+         "text": "Nothing in this section shall affect the power of any secured creditor to realise or otherwise deal with his security, in the same manner as he would have been entitled to realise or deal with it if this section had not been passed.",
+         "pdf_page": 11
+        },
+        {
+         "id": "provincial-insolvency-1920/s28/7",
+         "kind": "subsection",
+         "number": "7",
+         "text": "An order of adjudication shall relate back to, and take effect from, the date of the presentation of the petition on which it is made.",
+         "pdf_page": 11
+        }
+       ]
+      },
+      {
+       "id": "provincial-insolvency-1920/s28a",
+       "kind": "section",
+       "number": "28A",
+       "heading": "Insolvent's property to comprise certain capacity",
+       "text": "The property of the insolvent shall comprise and shall In always be deemed to have comprised also the capacity to exercise and to take proceedings for exercising all such powers in or over or in respect of property as might have been exercised by the insolvent for his own benefit at the commencement of his insolvency or before his discharge:",
+       "pdf_page": 11,
+       "amendment_notes": [
+        "Ins. by Act 25 of 1948, s. 2."
+       ],
+       "children": [
+        {
+         "id": "provincial-insolvency-1920/s28a/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that nothing in this section shall affect any sale, mortgage or other transfer of the property of the insolvent by a Court or receiver or the Collector acting under section 60 made before the commencement of the Provincial Insolvency (Amendment) Act, 1948 (25 of 1948) which has been the subject of a final decision by a competent Court:",
+         "pdf_page": 11
+        },
+        {
+         "id": "provincial-insolvency-1920/s28a/proviso-2",
+         "kind": "proviso",
+         "text": "Provided further that the property of the insolvent shall not be deemed by reason of anything contained in this section to comprise his capacity referred to in this section in respect of any such sale, mortgage or other transfer of property made in the State of Madras after the 28th day of July, 1942, and before the commencement of the Provincial Insolvency (Amendment) Act, 1948 (25 of 1948).",
+         "pdf_page": 11
+        }
+       ]
+      },
+      {
+       "id": "provincial-insolvency-1920/s29",
+       "kind": "section",
+       "number": "29",
+       "heading": "Stay of pending proceeding",
+       "text": "Any Court in which a suit or other proceeding is pending against a debtor shall, on proof that an order of adjudication has been made against him under this Act, either stay the proceeding, or allow it to continue on such terms as such Court may impose.",
+       "pdf_page": 12
+      },
+      {
+       "id": "provincial-insolvency-1920/s30",
+       "kind": "section",
+       "number": "30",
+       "heading": "Publication of order of adjudication",
+       "text": "Notice of an order of adjudication stating the name, address and description of the insolvent, the date of the adjudication, the period within which the debtor shall apply for his discharge, and the Court by which the adjudication is made, shall be published in the Official Gazette and in such other manner as may be prescribed.",
+       "pdf_page": 12
+      }
+     ]
+    },
+    {
+     "id": "provincial-insolvency-1920/heading-2",
+     "kind": "heading",
+     "heading": "Proceedings consequent on order of adjudication",
+     "pdf_page": 12,
+     "children": [
+      {
+       "id": "provincial-insolvency-1920/s31",
+       "kind": "section",
+       "number": "31",
+       "heading": "Protection order",
+       "pdf_page": 12,
+       "children": [
+        {
+         "id": "provincial-insolvency-1920/s31/1",
+         "kind": "subsection",
+         "number": "1",
+         "text": "Any insolvent in respect of whom an order of adjudication has been made may apply to the Court for protection, and the Court may on such application make an order for the protection of the insolvent from arrest or detention.",
+         "pdf_page": 12
+        },
+        {
+         "id": "provincial-insolvency-1920/s31/2",
+         "kind": "subsection",
+         "number": "2",
+         "text": "A protection order may apply either to all the debts of the debtor, or to any of them as the Court may think proper, and may commence and take effect at and for such time as the Court may direct, and may be revoked or renewed as the Court may think fit.",
+         "pdf_page": 12
+        },
+        {
+         "id": "provincial-insolvency-1920/s31/3",
+         "kind": "subsection",
+         "number": "3",
+         "text": "A protection order shall protect the insolvent from being arrested or detained in prison for any debt to which such order applies, and any insolvent arrested or detained contrary to the terms of such an order shall be entitled to his release:",
+         "pdf_page": 12,
+         "children": [
+          {
+           "id": "provincial-insolvency-1920/s31/3/proviso-1",
+           "kind": "proviso",
+           "text": "Provided that no such order shall operate to prejudice the rights of any creditor in the event of such order being revoked or the adjudication annulled.",
+           "pdf_page": 12
+          }
+         ]
+        },
+        {
+         "id": "provincial-insolvency-1920/s31/4",
+         "kind": "subsection",
+         "number": "4",
+         "text": "Any creditor shall be entitled to appear and oppose the grant of a protection order.",
+         "pdf_page": 12
+        }
+       ]
+      },
+      {
+       "id": "provincial-insolvency-1920/s32",
+       "kind": "section",
+       "number": "32",
+       "heading": "Power to arrest after adjudication",
+       "text": "At any time after an order of adjudication has been made, the Court may, if it has reason to believe on the application of any creditor or the receiver that the debtor has absconded or departed from the local limits of its jurisdiction with intent to avoid any obligation which has been, or might be, imposed on him by or under this Act, order a warrant to issue for his arrest, and on his appearing or being brought before it, may, if satisfied that he was absconding or had departed with such intent, order his release on such terms as to security as may be reasonable or necessary, or if such security is not furnished, direct that he shall be detained in the civil prison for a period which may extend to three months.",
+       "pdf_page": 12
+      },
+      {
+       "id": "provincial-insolvency-1920/s33",
+       "kind": "section",
+       "number": "33",
+       "heading": "Schedule of creditors",
+       "pdf_page": 12,
+       "children": [
+        {
+         "id": "provincial-insolvency-1920/s33/1",
+         "kind": "subsection",
+         "number": "1",
+         "text": "When an order of adjudication has been made under this Act, all persons alleging themselves to be creditors of the insolvent in respect of debts provable under this Act shall tender proof of their respective debts by producing evidence of the amount and particulars thereof, and the Court shall, by order, determine the persons who have proved themselves to be creditors of the insolvent in respect of such debts, and the amount of such debts, respectively, and shall frame a schedule of such persons and debts:",
+         "pdf_page": 12,
+         "children": [
+          {
+           "id": "provincial-insolvency-1920/s33/1/proviso-1",
+           "kind": "proviso",
+           "text": "Provided that, if, in the opinion of the Court, the value of any debt is incapable of being fairly estimated, the Court may make an order to that effect, and thereupon the debt shall not be included in the schedule.",
+           "pdf_page": 12
+          }
+         ]
+        },
+        {
+         "id": "provincial-insolvency-1920/s33/2",
+         "kind": "subsection",
+         "number": "2",
+         "text": "A copy of every such schedule shall be posted in the Court-house.",
+         "pdf_page": 12
+        },
+        {
+         "id": "provincial-insolvency-1920/s33/3",
+         "kind": "subsection",
+         "number": "3",
+         "text": "Any creditor of the insolvent may, at any time before the discharge of the insolvent, tender proof of his debt and apply to the Court for an order directing his name to be entered in the schedule as a creditor in respect of any debt provable under this Act, and not entered in the schedule, and the Court, after causing notice to be served on the receiver and the other creditors who have proved their debts, and hearing their objections (if any), shall comply with or reject the application.",
+         "pdf_page": 12,
+         "amendment_notes": [
+          "Subs. by Act 39 of 1926, s. 2, for “Insolvent”."
+         ]
+        }
+       ]
+      },
+      {
+       "id": "provincial-insolvency-1920/s34",
+       "kind": "section",
+       "number": "34",
+       "heading": "Debts provable under the Act",
+       "pdf_page": 13,
+       "children": [
+        {
+         "id": "provincial-insolvency-1920/s34/1",
+         "kind": "subsection",
+         "number": "1",
+         "text": "Debts which have been excluded from the schedule on the ground that their value is incapable of being fairly estimated and demands in the nature of unliquidated damages arising otherwise than by reason of a contract or a breach of trust shall not be provable under this Act.",
+         "pdf_page": 13
+        },
+        {
+         "id": "provincial-insolvency-1920/s34/2",
+         "kind": "subsection",
+         "number": "2",
+         "text": "Save as provided by sub-section (1), all debts and liabilities, present or future, certain or contingent, to which the debtor is subject when he is adjudged an insolvent, or to which he may become subject before his discharge by reason of any obligation incurred before the date of such adjudication, shall be deemed to be debts provable under this Act.",
+         "pdf_page": 13
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "provincial-insolvency-1920/heading-3",
+     "kind": "heading",
+     "heading": "Annulment of adjudication",
+     "pdf_page": 13,
+     "children": [
+      {
+       "id": "provincial-insolvency-1920/s35",
+       "kind": "section",
+       "number": "35",
+       "heading": "Power to annul adjudication of insolvency",
+       "text": "Where, in the opinion of the Court, a debtor ought not to have been adjudged insolvent, or where it is proved to the satisfactory of the Court that the debts of the insolvent have been paid in full, the Court shall, on the application of the debtor, or of any other person interested, by order in writing, annul the adjudication and the Court may, of its own motion or on application made by the receiver or any creditor, annul any adjudication made on the petition of a debtor who was, by reason of the provisions of sub-section (2) of section 10, not entitled to present such petition.",
+       "pdf_page": 13,
+       "amendment_notes": [
+        "Ins. by Act 11 of 1927, s. 5."
+       ]
+      },
+      {
+       "id": "provincial-insolvency-1920/s36",
+       "kind": "section",
+       "number": "36",
+       "heading": "Power to cancel one of concurrent orders of adjudication",
+       "text": "If, in any case in which an order of adjudication has been made, it shall be proved to the Court by which such order was made that insolvency proceedings are pending in another Court against the same debtor, and that the property of the debtor can be more conveniently distributed by such other Court, the Court may annul the adjudication or stay all proceedings thereon.",
+       "pdf_page": 13
+      },
+      {
+       "id": "provincial-insolvency-1920/s37",
+       "kind": "section",
+       "number": "37",
+       "heading": "Proceedings on annulment",
+       "pdf_page": 13,
+       "children": [
+        {
+         "id": "provincial-insolvency-1920/s37/1",
+         "kind": "subsection",
+         "number": "1",
+         "text": "Where an adjudication is annulled, all sales and dispositions of property and payments duly made, and all acts theretofore done, by the Court or receiver, shall be valid; but, subject as aforesaid, the property of the debtor who was adjudged insolvent shall vest in such person as the Court may appoint or, in default of any such appointment, shall revert to the debtor to the extent of his right or interest therein on such conditions (if any) as the Court may, by order in writing, declare.",
+         "pdf_page": 13
+        },
+        {
+         "id": "provincial-insolvency-1920/s37/2",
+         "kind": "subsection",
+         "number": "2",
+         "text": "Notice of every order annulling an adjudication shall be published in the Official Gazette and in such other manner as may be prescribed.",
+         "pdf_page": 13
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "provincial-insolvency-1920/heading-4",
+     "kind": "heading",
+     "heading": "Compositions and schemes of arrangement",
+     "pdf_page": 13,
+     "children": [
+      {
+       "id": "provincial-insolvency-1920/s38",
+       "kind": "section",
+       "number": "38",
+       "heading": "Compositions and schemes of arrangement",
+       "pdf_page": 13,
+       "children": [
+        {
+         "id": "provincial-insolvency-1920/s38/1",
+         "kind": "subsection",
+         "number": "1",
+         "text": "Where a debtor, after the making of an order of adjudication, submits a proposal for a composition in satisfaction of his debts, or a proposal for a scheme of arrangement of his affairs, the Court shall fix a date for the consideration of the proposal, and shall issue a notice to all creditors in such manner as may be prescribed.",
+         "pdf_page": 13
+        },
+        {
+         "id": "provincial-insolvency-1920/s38/2",
+         "kind": "subsection",
+         "number": "2",
+         "text": "If, on the consideration of the proposal, a majority in number and three-fourths in value of all the creditors whose debts are proved and who are present in person or by pleader, resolve to accept the proposal, the same shall be deemed to be duly accepted by the creditors.",
+         "pdf_page": 13
+        },
+        {
+         "id": "provincial-insolvency-1920/s38/3",
+         "kind": "subsection",
+         "number": "3",
+         "text": "The debtor may at the meeting amend the terms of his proposal if the amendment is, in the opinion of the Court, calculated to benefit the general body of creditors.",
+         "pdf_page": 13
+        },
+        {
+         "id": "provincial-insolvency-1920/s38/4",
+         "kind": "subsection",
+         "number": "4",
+         "text": "Where the Court is of opinion, after hearing the report of the receiver, if a receiver has been appointed, and after considering any objections which may be made by or on behalf of any creditor, that the terms of the proposal are not reasonable or are not calculated to benefit the general body of creditors, the Court shall refuse to approve the proposal.",
+         "pdf_page": 13
+        },
+        {
+         "id": "provincial-insolvency-1920/s38/5",
+         "kind": "subsection",
+         "number": "5",
+         "text": "If any facts are proved on proof of which the Court would be required either to refuse, suspend or attach conditions to the debtor's discharge, the Court shall refuse to approve the proposal unless it provides reasonable security for payment of not less than six annas in the rupee on all the unsecured debts provable against the debtor's estate.",
+         "pdf_page": 13
+        },
+        {
+         "id": "provincial-insolvency-1920/s38/6",
+         "kind": "subsection",
+         "number": "6",
+         "text": "No composition or scheme shall be approved by the Court which does not provide for the payment in priority to other debts of all debts directed to be so paid in the distribution of the property of an insolvent.",
+         "pdf_page": 14
+        },
+        {
+         "id": "provincial-insolvency-1920/s38/7",
+         "kind": "subsection",
+         "number": "7",
+         "text": "In any other case the Court may either approve or refuse to approve the proposal.",
+         "pdf_page": 14
+        }
+       ]
+      },
+      {
+       "id": "provincial-insolvency-1920/s39",
+       "kind": "section",
+       "number": "39",
+       "heading": "Order on approval",
+       "text": "If the Court approves the proposal, the terms shall be embodied in an order of the Court, and the order of adjudication shall be annulled, and the provisions of section 37 shall apply, and the composition or scheme shall be binding on all the creditors so far as relates to any debt due to them from the debtor and provable under this Act.",
+       "pdf_page": 14,
+       "amendment_notes": [
+        "The words “the Court shall frame a schedule in accordance with the provisions of section 33” rep. by Act 10 of 1935, s. 2.",
+        "Subs. by s. 2, ibid., for “entered in the said schedule so far as relates to any debts entered therein”."
+       ]
+      },
+      {
+       "id": "provincial-insolvency-1920/s40",
+       "kind": "section",
+       "number": "40",
+       "heading": "Power to re-adjudge debtor insolvent",
+       "text": "If default is made in the payment of any installment due in pursuance of the composition or scheme, or if it appears to the Court that the composition or scheme cannot proceed without injustice or undue delay, or that the approval of the Court was obtained by fraud, the Court may, if it thinks fit, re-adjudge the debtor insolvent and annul the composition or scheme but without prejudice to the validity of any transfer or payment duly made or of anything duly done under or in pursuance of the composition or scheme. When a debtor is re-adjudged insolvent under this section, all debts provable in other respects which have been contracted before the date of such re-adjudication shall be provable in the insolvency.",
+       "pdf_page": 14
+      }
+     ]
+    },
+    {
+     "id": "provincial-insolvency-1920/heading-5",
+     "kind": "heading",
+     "heading": "Discharge",
+     "pdf_page": 14,
+     "children": [
+      {
+       "id": "provincial-insolvency-1920/s41",
+       "kind": "section",
+       "number": "41",
+       "heading": "Discharge",
+       "pdf_page": 14,
+       "children": [
+        {
+         "id": "provincial-insolvency-1920/s41/1",
+         "kind": "subsection",
+         "number": "1",
+         "text": "A debtor may, at any time after the order of adjudication and shall, within the period specified by the Court, apply to the Court for an order of discharge, and the Court shall fix a day, notice whereof shall be given in such manner as may be prescribed, for hearing such application, and any objections which may be made thereto.",
+         "pdf_page": 14
+        },
+        {
+         "id": "provincial-insolvency-1920/s41/2",
+         "kind": "subsection",
+         "number": "2",
+         "text": "Subject to the provisions of this section, the Court may, after considering the objections of any creditor and, where a receiver has been appointed, the report of the receiver—",
+         "pdf_page": 14,
+         "children": [
+          {
+           "id": "provincial-insolvency-1920/s41/2/a",
+           "kind": "clause",
+           "number": "a",
+           "text": "grant or refuse an absolute order of discharge; or",
+           "pdf_page": 14
+          },
+          {
+           "id": "provincial-insolvency-1920/s41/2/b",
+           "kind": "clause",
+           "number": "b",
+           "text": "suspend the operation of the order for a specified time; or",
+           "pdf_page": 14
+          },
+          {
+           "id": "provincial-insolvency-1920/s41/2/c",
+           "kind": "clause",
+           "number": "c",
+           "text": "grant an order of discharge subject to any conditions with respect to any earnings or income which may afterwards become due to the insolvent, or with respect to his after acquired property.",
+           "pdf_page": 14
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "provincial-insolvency-1920/s42",
+       "kind": "section",
+       "number": "42",
+       "heading": "Cases in which Court must refuse an absolute discharge",
+       "pdf_page": 14,
+       "children": [
+        {
+         "id": "provincial-insolvency-1920/s42/1",
+         "kind": "subsection",
+         "number": "1",
+         "text": "The Court shall refuse to grant an absolute order of discharge under section 41 on proof of any of the following facts, namely:—",
+         "pdf_page": 14,
+         "children": [
+          {
+           "id": "provincial-insolvency-1920/s42/1/a",
+           "kind": "clause",
+           "number": "a",
+           "text": "that the insolvent's assets are not of a value equal to eight annas in the rupee on the amount of his unsecured liabilities, unless he satisfies the Court that the fact that the assets are not of a value equal to eight annas in the rupee on the amount of his unsecured liabilities has arisen from circumstances for which he cannot justly be held responsible;",
+           "pdf_page": 14
+          },
+          {
+           "id": "provincial-insolvency-1920/s42/1/b",
+           "kind": "clause",
+           "number": "b",
+           "text": "that the insolvent has omitted to keep such books of account as are usual and proper in the business carried on by him and as sufficiently disclose his business transactions and financial position within the three years immediately preceding his insolvency;",
+           "pdf_page": 14
+          },
+          {
+           "id": "provincial-insolvency-1920/s42/1/c",
+           "kind": "clause",
+           "number": "c",
+           "text": "that the insolvent has continued to trade after knowing himself to be insolvent;",
+           "pdf_page": 14
+          },
+          {
+           "id": "provincial-insolvency-1920/s42/1/d",
+           "kind": "clause",
+           "number": "d",
+           "text": "that the insolvent has contracted any debt provable under this Act without having at the time of contracting it any reasonable or probable ground of expectation (the- burden of proving which shall lie on him) that he would be able to pay it;",
+           "pdf_page": 14
+          },
+          {
+           "id": "provincial-insolvency-1920/s42/1/e",
+           "kind": "clause",
+           "number": "e",
+           "text": "that the insolvent has failed to account satisfactorily for any loss of assets or for any deficiency of assets to meet his liabilities;",
+           "pdf_page": 14
+          },
+          {
+           "id": "provincial-insolvency-1920/s42/1/f",
+           "kind": "clause",
+           "number": "f",
+           "text": "that the insolvent has brought on, or contributed to, his insolvency by rash and hazardous speculations, or by unjustifiable extravagance in living, or by gambling, or by culpable neglect of his business affairs;",
+           "pdf_page": 15
+          },
+          {
+           "id": "provincial-insolvency-1920/s42/1/g",
+           "kind": "clause",
+           "number": "g",
+           "text": "that the insolvent has, within three months preceding the date of the presentation of the petition, when unable to pay his debts as they became due, given an undue preference to any of his creditors;",
+           "pdf_page": 15
+          },
+          {
+           "id": "provincial-insolvency-1920/s42/1/h",
+           "kind": "clause",
+           "number": "h",
+           "text": "that the insolvent has on any previous occasion been adjudged an insolvent or made a composition or arrangement with his creditors;",
+           "pdf_page": 15
+          },
+          {
+           "id": "provincial-insolvency-1920/s42/1/i",
+           "kind": "clause",
+           "number": "i",
+           "text": "that the insolvent has concealed or removed his property or any part thereof, or has been guilty of any other fraud or fraudulent breach of trust.",
+           "pdf_page": 15
+          }
+         ]
+        },
+        {
+         "id": "provincial-insolvency-1920/s42/2",
+         "kind": "subsection",
+         "number": "2",
+         "text": "For the purposes of this section, the report of the receiver shall be deemed to be evidence; and the Court may presume the correctness of any statement contained therein.",
+         "pdf_page": 15
+        },
+        {
+         "id": "provincial-insolvency-1920/s42/3",
+         "kind": "subsection",
+         "number": "3",
+         "text": "The powers of suspending, and of attaching conditions to, an insolvent's discharge may be exercised concurrently.",
+         "pdf_page": 15
+        }
+       ]
+      },
+      {
+       "id": "provincial-insolvency-1920/s43",
+       "kind": "section",
+       "number": "43",
+       "heading": "Adjudication to be annulled on failure to apply for discharge",
+       "pdf_page": 15,
+       "children": [
+        {
+         "id": "provincial-insolvency-1920/s43/1",
+         "kind": "subsection",
+         "number": "1",
+         "text": "If the debtor does not appear on the day fixed for hearing his application for discharge or on such subsequent day as the Court may direct, or if the debtor does not apply for an order of discharge within the period specified by the Court, the Court may annul the order of adjudication or make such other order as it may think fit. and if the adjudication is so annulled, the provisions of section 37 shall apply.",
+         "pdf_page": 15,
+         "amendment_notes": [
+          "Subs. by Act 3 of 1950, s. 7, for \"the order of adjudication shall be annulled, and the provisions of section 37 shall apply accordingly\"."
+         ]
+        },
+        {
+         "id": "provincial-insolvency-1920/s43/2",
+         "kind": "subsection",
+         "number": "2",
+         "text": "Where a debtor has been released from custody under the provisions of this Act and the order of adjudication is annulled under sub-section (1), the Court may, if it thinks fit, re-commit the debtor to his former custody, and the officer in charge of the prison to whose custody such debtor is so re-committed shall receive such debtor into his custody according to such re-commitment, and thereupon all processes which were in force against the person of such debtor at the time of such release as aforesaid shall be deemed to be still in force against him as if no order of adjudication had been made.",
+         "pdf_page": 15
+        }
+       ]
+      },
+      {
+       "id": "provincial-insolvency-1920/s44",
+       "kind": "section",
+       "number": "44",
+       "heading": "Effect of order of discharge",
+       "pdf_page": 15,
+       "children": [
+        {
+         "id": "provincial-insolvency-1920/s44/1",
+         "kind": "subsection",
+         "number": "1",
+         "text": "An order of discharge shall not release the insolvent from—",
+         "pdf_page": 15,
+         "children": [
+          {
+           "id": "provincial-insolvency-1920/s44/1/a",
+           "kind": "clause",
+           "number": "a",
+           "text": "any debt due to the Government;",
+           "pdf_page": 15
+          },
+          {
+           "id": "provincial-insolvency-1920/s44/1/b",
+           "kind": "clause",
+           "number": "b",
+           "text": "any debt or liability incurred by means of any fraud or fraudulent breach of trust to which he was a party;",
+           "pdf_page": 15
+          },
+          {
+           "id": "provincial-insolvency-1920/s44/1/c",
+           "kind": "clause",
+           "number": "c",
+           "text": "any debt or liability in respect of which he has obtained forbearance by any fraud to which he was a party; or",
+           "pdf_page": 15
+          },
+          {
+           "id": "provincial-insolvency-1920/s44/1/d",
+           "kind": "clause",
+           "number": "d",
+           "text": "any liability under an order for maintenance made under section 488 of the Code of Criminal Procedure, 1898 (5 of 1898).",
+           "pdf_page": 15
+          }
+         ]
+        },
+        {
+         "id": "provincial-insolvency-1920/s44/2",
+         "kind": "subsection",
+         "number": "2",
+         "text": "Save as otherwise provided by sub-section (1), an order of discharge shall release the insolvent from all debts provable under this Act.",
+         "pdf_page": 15
+        },
+        {
+         "id": "provincial-insolvency-1920/s44/3",
+         "kind": "subsection",
+         "number": "3",
+         "text": "An order of discharge shall not release any person who, at the date of the presentation of the petition, was a partner or co-trustee with the insolvent, or was jointly bound or had made any joint contract with him or any person who was surety for him.",
+         "pdf_page": 15
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "provincial-insolvency-1920/part3",
+   "kind": "part",
+   "number": "III",
+   "heading": "ADMINISTRATION OF PROPERTY Method of proof of debts",
+   "pdf_page": 15,
+   "children": [
+    {
+     "id": "provincial-insolvency-1920/s45",
+     "kind": "section",
+     "number": "45",
+     "heading": "Debt payable at a future time",
+     "text": "A creditor may prove for a debt not payable when the debtor is adjudged an insolvent as if it were payable presently, and may receive dividends equally with the other creditors, deducting therefrom only a rebate of interest at the rate of six per centum per annum computed from the declaration of a dividend to the time when the debt would have become payable, according to the terms on which it was contracted.",
+     "pdf_page": 15
+    },
+    {
+     "id": "provincial-insolvency-1920/s46",
+     "kind": "section",
+     "number": "46",
+     "heading": "Mutual dealings and setoff",
+     "text": "Where there have been mutual dealings between an insolvent and a creditor proving or claiming to prove a debt under this Act, an account shall be taken of what is due from the one party to the other in respect of such mutual dealings, and the sum due from the one party shall be set off against any sum due from the other party, and the balance of the account, and no more, shall be claimed or paid on either side respectively.",
+     "pdf_page": 16
+    },
+    {
+     "id": "provincial-insolvency-1920/s47",
+     "kind": "section",
+     "number": "47",
+     "heading": "Secured creditors",
+     "pdf_page": 16,
+     "children": [
+      {
+       "id": "provincial-insolvency-1920/s47/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "Where a secured creditor realises his security, he may prove for the balance due to him, after deducting the net amount realised.",
+       "pdf_page": 16
+      },
+      {
+       "id": "provincial-insolvency-1920/s47/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Where a secured creditor relinquishes his security for the general benefit of the creditors, he may prove for his whole debt.",
+       "pdf_page": 16
+      },
+      {
+       "id": "provincial-insolvency-1920/s47/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "Where a secured creditor does not either realise or relinquish his security, he shall, before being entitled to have his debt entered in the schedule, state in his proof the particulars of his security, and the value at which he assesses it, and shall be entitled to receive a dividend only in respect of the balance due to him after deducting the value so assessed.",
+       "pdf_page": 16
+      },
+      {
+       "id": "provincial-insolvency-1920/s47/4",
+       "kind": "subsection",
+       "number": "4",
+       "text": "Where a security is so valued, the Court may at any time before realisation redeem it on payment to the creditor of the assessed value.",
+       "pdf_page": 16
+      },
+      {
+       "id": "provincial-insolvency-1920/s47/5",
+       "kind": "subsection",
+       "number": "5",
+       "text": "Where a creditor, after having valued his security, subsequently realises it, the net amount realised shall be substituted for the amount of any valuation previously made by the creditor, and shall be treated in all respects as an amended valuation made by the creditor.",
+       "pdf_page": 16
+      },
+      {
+       "id": "provincial-insolvency-1920/s47/6",
+       "kind": "subsection",
+       "number": "6",
+       "text": "Where a secured creditor does not comply with the provisions of this section, he shall be excluded from all share in any dividend.",
+       "pdf_page": 16
+      }
+     ]
+    },
+    {
+     "id": "provincial-insolvency-1920/s48",
+     "kind": "section",
+     "number": "48",
+     "heading": "Interest",
+     "pdf_page": 16,
+     "children": [
+      {
+       "id": "provincial-insolvency-1920/s48/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "On any debt or sum certain whereon interest is not reserved or agreed for, and which is overdue when the debtor is adjudged an insolvent, and which is provable under this Act, the creditor may prove for interest at a rate not exceeding six per centum per annum—",
+       "pdf_page": 16,
+       "children": [
+        {
+         "id": "provincial-insolvency-1920/s48/1/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "if the debt or sum is payable by virtue of a written instrument at a certain time, from the time when such debt or sum was payable to the date of such adjudication; or,",
+         "pdf_page": 16
+        },
+        {
+         "id": "provincial-insolvency-1920/s48/1/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "if the debt or sum is payable otherwise, from the time when a demand in writing has been made giving the debtor notice that interest will be claimed from the date of the demand until the time of payment to the date of such adjudication.",
+         "pdf_page": 16
+        }
+       ]
+      },
+      {
+       "id": "provincial-insolvency-1920/s48/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Where a debt which has been proved under this Act includes interest or any pecuniary consideration in lieu of interest, the interest or consideration shall, for the purposes of dividend, be calculated at a rate not exceeding six per centum per annum, without prejudice to the right of a creditor to receive out of the debtor's estate any higher rate of interest to which he may be entitled after all the debts proved have been paid in full.",
+       "pdf_page": 16
+      }
+     ]
+    },
+    {
+     "id": "provincial-insolvency-1920/s49",
+     "kind": "section",
+     "number": "49",
+     "heading": "Mode of proof",
+     "pdf_page": 16,
+     "children": [
+      {
+       "id": "provincial-insolvency-1920/s49/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "A debt may be proved under this Act by delivering, or sending by post in a registered letter, to the Court an affidavit verifying the debt.",
+       "pdf_page": 16
+      },
+      {
+       "id": "provincial-insolvency-1920/s49/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The affidavit shall contain or refer to a statement of account showing the particulars of the debt, and shall specify the vouchers (if any) by which the same can be substantiated. The Court may at any time call for the production of the vouchers.",
+       "pdf_page": 16
+      }
+     ]
+    },
+    {
+     "id": "provincial-insolvency-1920/s50",
+     "kind": "section",
+     "number": "50",
+     "heading": "Disallowance and reduction of entries in schedule",
+     "pdf_page": 16,
+     "children": [
+      {
+       "id": "provincial-insolvency-1920/s50/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "Where the receiver thinks that a debt has been improperly entered in the schedule, the Court may, on the application of the receiver and after notice to the creditor, and such inquiry (if any) as the Court thinks necessary, expunge such entry or reduce the amount of the debt.",
+       "pdf_page": 16
+      },
+      {
+       "id": "provincial-insolvency-1920/s50/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The Court may also, after like inquiry, expunge an entry or reduce the amount of a debt upon the application of a creditor where no receiver has been appointed, or where the receiver declines to interfere in the matter or, in the case of a composition or scheme, upon the application of the debtor. Effect of insolvency on antecedent transaction",
+       "pdf_page": 16
+      }
+     ]
+    },
+    {
+     "id": "provincial-insolvency-1920/s51",
+     "kind": "section",
+     "number": "51",
+     "heading": "Restriction of rights of creditor under execution",
+     "pdf_page": 17,
+     "children": [
+      {
+       "id": "provincial-insolvency-1920/s51/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "Where execution of a decree has issued against the property of a debtor, no person shall be entitled to the benefit of the execution against the receiver except in respect of assets realised in the course of the execution by sale or otherwise before the date of the admission of the petition.",
+       "pdf_page": 17
+      },
+      {
+       "id": "provincial-insolvency-1920/s51/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Nothing in this section shall affect the rights of a secured creditor in respect of the property against which the decree is executed.",
+       "pdf_page": 17
+      },
+      {
+       "id": "provincial-insolvency-1920/s51/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "A person who in good faith purchases the property of a debtor under a sale in execution shall in all cases acquire a good title to it against the receiver.",
+       "pdf_page": 17
+      }
+     ]
+    },
+    {
+     "id": "provincial-insolvency-1920/s52",
+     "kind": "section",
+     "number": "52",
+     "heading": "Duties of Court executing decree as to property taken in execution",
+     "text": "Where execution of a decree has issued against any property of a debtor which is saleable in execution and before the sale thereof notice is given to the Court executing the decree that an insolvency petition by or against the debtor has been admitted, the Court shall, on application, direct the property, if in the possession of the Court, to be delivered to the receiver, but the costs of the suit in which the decree was made and of the execution shall be a first charge on the property so delivered, and the receiver may sell the property or an adequate part thereof for the purpose of satisfying the charge.",
+     "pdf_page": 17
+    },
+    {
+     "id": "provincial-insolvency-1920/s53",
+     "kind": "section",
+     "number": "53",
+     "heading": "Avoidance of voluntary transfer",
+     "text": "Any transfer of property not being a transfer made before and in consideration of marriage or made in favour of a purchaser or incumbrancer in good faith and for valuable consideration shall, if the transferor is adjudged insolvent on a petition presented within two years after the date of the transfer, be void able as against the receiver and may be annulled by the Court.",
+     "pdf_page": 17,
+     "amendment_notes": [
+      "Ins. by Act 10 of 1930, s. 6."
+     ]
+    },
+    {
+     "id": "provincial-insolvency-1920/s54",
+     "kind": "section",
+     "number": "54",
+     "heading": "Avoidance of preference in certain cases",
+     "pdf_page": 17,
+     "children": [
+      {
+       "id": "provincial-insolvency-1920/s54/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "Every transfer of property, every payment made, every obligation incurred, and every judicial proceeding taken or suffered by any person unable to pay his debts as they become due from his own money in favour of any creditor, with a view of giving that creditor a preference over the other creditors, shall, if such person is adjudged insolvent on a petition presented within three months after the date thereof, be deemed fraudulent and void as against the receiver, and shall be annulled by the Court.",
+       "pdf_page": 17
+      },
+      {
+       "id": "provincial-insolvency-1920/s54/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "This section shall not affect the rights of any person who in good faith and for valuable consideration has acquired a title through or under a creditor of the insolvent.",
+       "pdf_page": 17
+      }
+     ]
+    },
+    {
+     "id": "provincial-insolvency-1920/s54a",
+     "kind": "section",
+     "number": "54A",
+     "heading": "By whom petitions for annulment may be made",
+     "text": "A petition for the annulment of any transfer under section 53, or of any transfer, payment, obligation or judicial proceeding under section 54, may be made by the receiver or, with the leave of the Court, by any creditor who has proved his debt and who satisfies the Court that the receiver has been requested and has refused to make such petition.",
+     "pdf_page": 17,
+     "amendment_notes": [
+      "Ins. by Act 39 of 1926, s. 3."
+     ]
+    },
+    {
+     "id": "provincial-insolvency-1920/s55",
+     "kind": "section",
+     "number": "55",
+     "heading": "Protection of bona fide transactions",
+     "text": "Subject to the foregoing provisions of this Act with respect to the effect of insolvency on an execution, and with respect to the avoidance of certain transfers and preferences, nothing in this Act shall invalidate in the case of an insolvency—",
+     "pdf_page": 17,
+     "children": [
+      {
+       "id": "provincial-insolvency-1920/s55/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "any payment by the insolvent to any of his creditors;",
+       "pdf_page": 17
+      },
+      {
+       "id": "provincial-insolvency-1920/s55/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "any payment or delivery to the insolvent;",
+       "pdf_page": 17
+      },
+      {
+       "id": "provincial-insolvency-1920/s55/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "any transfer by the insolvent for valuable consideration; or",
+       "pdf_page": 17
+      },
+      {
+       "id": "provincial-insolvency-1920/s55/d",
+       "kind": "clause",
+       "number": "d",
+       "text": "any contract or dealing by or with the insolvent for valuable consideration:",
+       "pdf_page": 17
+      },
+      {
+       "id": "provincial-insolvency-1920/s55/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that any such transaction takes place before the date of the order of adjudication, and that the person with whom such transaction takes place has not at the time notice of the presentation of any insolvency petition by or against the debtor.",
+       "pdf_page": 17
+      }
+     ]
+    },
+    {
+     "id": "provincial-insolvency-1920/s56",
+     "kind": "section",
+     "number": "56",
+     "heading": "Appointment of Receiver",
+     "pdf_page": 17,
+     "children": [
+      {
+       "id": "provincial-insolvency-1920/s56/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The Court may, at the time of the order of adjudication, or at any time afterwards, appoint a receiver for the property of the insolvent, and such property shall thereupon vest in such receiver.",
+       "pdf_page": 17
+      },
+      {
+       "id": "provincial-insolvency-1920/s56/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Subject to such conditions as may be prescribed, the Court may—",
+       "pdf_page": 18,
+       "children": [
+        {
+         "id": "provincial-insolvency-1920/s56/2/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "require the receiver to give such security as it thinks fit duly to account for what he shall receive in respect of the property; and",
+         "pdf_page": 18
+        },
+        {
+         "id": "provincial-insolvency-1920/s56/2/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "by general or special order, fix the amount to be paid as remuneration for the services of the receiver out of the assets of the insolvent.",
+         "pdf_page": 18
+        }
+       ]
+      },
+      {
+       "id": "provincial-insolvency-1920/s56/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "Where the Court appoints a receiver, it may remove the person in whose possession or custody any such property as aforesaid is from the possession or custody thereof:",
+       "pdf_page": 18,
+       "children": [
+        {
+         "id": "provincial-insolvency-1920/s56/3/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that nothing in this section shall be deemed to authorize the Court to remove from the possession or custody of property any person whom the insolvent has not a present right so to remove.",
+         "pdf_page": 18
+        }
+       ]
+      },
+      {
+       "id": "provincial-insolvency-1920/s56/4",
+       "kind": "subsection",
+       "number": "4",
+       "text": "Where a receiver appointed under this section—",
+       "pdf_page": 18,
+       "children": [
+        {
+         "id": "provincial-insolvency-1920/s56/4/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "fails to submit his accounts at such periods and in such form as the Court directs, or",
+         "pdf_page": 18
+        },
+        {
+         "id": "provincial-insolvency-1920/s56/4/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "fails to pay the balance due from him thereon as the Court directs, or",
+         "pdf_page": 18
+        },
+        {
+         "id": "provincial-insolvency-1920/s56/4/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "occasions loss to the property by his willful default or gross negligence, the Court may direct his property to be attached and sold, and may apply the proceeds to make good any balance found to be due from him or any loss so occasioned by him.",
+         "pdf_page": 18
+        }
+       ]
+      },
+      {
+       "id": "provincial-insolvency-1920/s56/5",
+       "kind": "subsection",
+       "number": "5",
+       "text": "The provisions of this section shall apply, so far as may be, to interim receivers appointed under section 20.",
+       "pdf_page": 18
+      }
+     ]
+    },
+    {
+     "id": "provincial-insolvency-1920/s57",
+     "kind": "section",
+     "number": "57",
+     "heading": "Power to appoint Official Receivers",
+     "pdf_page": 18,
+     "children": [
+      {
+       "id": "provincial-insolvency-1920/s57/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The State Government may appoint such persons as it thinks fit (to be called \"Official Receivers\") to be receivers under this Act within such local limits as it may prescribe.",
+       "pdf_page": 18
+      },
+      {
+       "id": "provincial-insolvency-1920/s57/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Where any Official Receiver has been so appointed for the local limits of the jurisdiction of any Court having jurisdiction under this Act, he shall be the receiver for the purpose of every order appointing a receiver or an interim receiver issued by any such Court, unless the Court for special reasons otherwise directs.",
+       "pdf_page": 18
+      },
+      {
+       "id": "provincial-insolvency-1920/s57/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "Any sum payable under clause (b) of sub-section (2) of section 56 in respect of the services of an Official Receiver shall be credited to such fund as the State Government may direct.",
+       "pdf_page": 18
+      },
+      {
+       "id": "provincial-insolvency-1920/s57/4",
+       "kind": "subsection",
+       "number": "4",
+       "text": "Every Official Receiver shall receive such remuneration out of the said fund or otherwise as the State Government may fix in this behalf, and no remuneration whatever beyond that so fixed shall be received by the Official Receiver as such.",
+       "pdf_page": 18
+      }
+     ]
+    },
+    {
+     "id": "provincial-insolvency-1920/s58",
+     "kind": "section",
+     "number": "58",
+     "heading": "Powers of Court if no receiver appointed",
+     "text": "Where no receiver is appointed, the Court shall have all the rights of, and may exercise all the powers conferred on, a receiver under this Act.",
+     "pdf_page": 18
+    },
+    {
+     "id": "provincial-insolvency-1920/s59",
+     "kind": "section",
+     "number": "59",
+     "heading": "Duties and powers of receiver",
+     "text": "Subject to the provisions of this Act, the receiver shall, with all convenient speed, realise the property of the debtor and distribute dividends among the creditors entitled thereto, and for that purpose may—",
+     "pdf_page": 18,
+     "children": [
+      {
+       "id": "provincial-insolvency-1920/s59/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "sell all or any part of the property of the insolvent;",
+       "pdf_page": 18
+      },
+      {
+       "id": "provincial-insolvency-1920/s59/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "give receipts for any money received by him; and may, by leave of the Court, do all or any of the following things, namely:—",
+       "pdf_page": 18
+      },
+      {
+       "id": "provincial-insolvency-1920/s59/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "carry on the business of the insolvent so far as may be necessary for the beneficial winding up of the same;",
+       "pdf_page": 18
+      },
+      {
+       "id": "provincial-insolvency-1920/s59/d",
+       "kind": "clause",
+       "number": "d",
+       "text": "institute, defend or continue any suit or other legal proceeding relating to the property of the insolvent;",
+       "pdf_page": 18
+      },
+      {
+       "id": "provincial-insolvency-1920/s59/e",
+       "kind": "clause",
+       "number": "e",
+       "text": "employ a pleader or other agent to take any proceedings or do any business which may be sanctioned by the Court;",
+       "pdf_page": 18
+      },
+      {
+       "id": "provincial-insolvency-1920/s59/f",
+       "kind": "clause",
+       "number": "f",
+       "text": "accept as the consideration for the sale of any property of the insolvent a sum of money payable at a future time subject to such stipulations as to security and otherwise as the Court thinks fit;",
+       "pdf_page": 19
+      },
+      {
+       "id": "provincial-insolvency-1920/s59/g",
+       "kind": "clause",
+       "number": "g",
+       "text": "mortgage or pledge any part of the property of the insolvent for the purpose of raising money for the payment of his debts;",
+       "pdf_page": 19
+      },
+      {
+       "id": "provincial-insolvency-1920/s59/h",
+       "kind": "clause",
+       "number": "h",
+       "text": "refer any dispute to arbitration, and compromise all debts, claims and liabilities, on such terms as may be agreed upon; and",
+       "pdf_page": 19
+      },
+      {
+       "id": "provincial-insolvency-1920/s59/i",
+       "kind": "clause",
+       "number": "i",
+       "text": "divide in its existing form amongst the creditors, according to its estimated value, any property which, from its peculiar nature or other special circumstances, cannot readily or advantageously be sold.",
+       "pdf_page": 19
+      }
+     ]
+    },
+    {
+     "id": "provincial-insolvency-1920/s59a",
+     "kind": "section",
+     "number": "59A",
+     "heading": "Power to require information regarding insolvent's property",
+     "pdf_page": 19,
+     "children": [
+      {
+       "id": "provincial-insolvency-1920/s59a/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The Court, if specially empowered in this behalf by an order of the State Government, or any officer of the Court so empowered by a like order, may, on the application of the receiver or any creditor who has proved his debt, at any time after an order of adjudication has been made, summon before it in the prescribed manner any person known or suspected to have in his possession any property belonging to the insolvent, or supposed to be indebted to the insolvent, or any person whom the Court or such officer, as the case may be, may deem capable of giving information respecting the insolvent or his dealings or property, and the Court or such officer may require any such person to produce any documents in his custody or power relating to the insolvent or to his dealings or property.",
+       "pdf_page": 19,
+       "amendment_notes": [
+        "Ins. by Act 39 of 1926, s. 4."
+       ]
+      },
+      {
+       "id": "provincial-insolvency-1920/s59a/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "If any person so summoned, after having been tendered a reasonable sum, refuses to come before the Court or such officer at the time appointed, or refuses to produce any such document, having no lawful impediment made known to and allowed by the Court or such officer, the Court or such officer may, by warrant, cause him to be apprehended and brought up for examination.",
+       "pdf_page": 19
+      },
+      {
+       "id": "provincial-insolvency-1920/s59a/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "The Court or such officer may examine any person so brought before it or him concerning the insolvent, his dealings or property and such person may be represented by a legal practitioner.",
+       "pdf_page": 19
+      }
+     ]
+    },
+    {
+     "id": "provincial-insolvency-1920/s60",
+     "kind": "section",
+     "number": "60",
+     "heading": "Special provisions in regard to immovable property",
+     "pdf_page": 19,
+     "children": [
+      {
+       "id": "provincial-insolvency-1920/s60/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "In any local area in which a declaration has been made under section 68 of the Code of Civil Procedure, 1908 (5 of 1908), and is in force, no sale of immovable property paying revenue to the Government or held or let for agricultural purposes shall be made by the receiver; but, after the other property of the insolvent has been realised, the Court shall ascertain—",
+       "pdf_page": 19,
+       "children": [
+        {
+         "id": "provincial-insolvency-1920/s60/1/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "the amount required to satisfy the debts proved under this Act after deducting the monies already received;",
+         "pdf_page": 19
+        },
+        {
+         "id": "provincial-insolvency-1920/s60/1/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "the immovable property of the insolvent remaining unsold; and",
+         "pdf_page": 19
+        },
+        {
+         "id": "provincial-insolvency-1920/s60/1/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "the incumbrances (if any) existing thereon; and shall forward a statement to the Collector containing the particulars aforesaid; and thereupon the Collector shall proceed to raise the amount so required by the exercise of such of the powers conferred on him by paragraphs 2 to 10 of the Third Schedule to the said Code as he thinks fit, and subject to the provisions of those paragraphs so far as they are applicable, and shall hold at the disposal of the Court all sums that may come to his hands by the exercise of such powers.",
+         "pdf_page": 19
+        }
+       ]
+      },
+      {
+       "id": "provincial-insolvency-1920/s60/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Nothing in this Act shall be deemed to affect any provisions of any enactment for the time being in force prohibiting or restricting the execution of decrees or orders against immovable property; and any such provisions shall be deemed to apply to the enforcement of an order of adjudication made under this Act as if it were such a decree or order.",
+       "pdf_page": 19,
+       "amendment_notes": [
+        "In the application of the Act to the Punjab, a new sub-section (3) has been added here by the Provincial Insolvency (Punjab Amendment) Act, 1939 (Pun. 3cf of 1939), s. 2."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "provincial-insolvency-1920/s61",
+     "kind": "section",
+     "number": "61",
+     "heading": "Priority of debts",
+     "pdf_page": 20,
+     "children": [
+      {
+       "id": "provincial-insolvency-1920/s61/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "In the distribution of the property of the insolvent, there shall be paid in priority to all other debts—",
+       "pdf_page": 20,
+       "children": [
+        {
+         "id": "provincial-insolvency-1920/s61/1/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "all debts due to the Government or to any local authority; and",
+         "pdf_page": 20
+        },
+        {
+         "id": "provincial-insolvency-1920/s61/1/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "all salary or wages, not exceeding twenty rupees in all, of any clerk, servant or labourer in respect of services rendered to the insolvent during four months before the date of the presentation of the petition.",
+         "pdf_page": 20
+        }
+       ]
+      },
+      {
+       "id": "provincial-insolvency-1920/s61/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The debts specified in sub-section (1) shall rank equally between themselves, and shall be paid in full, unless the property of the insolvent is insufficient to meet them, in which case they shall abate in equal proportions between themselves.",
+       "pdf_page": 20
+      },
+      {
+       "id": "provincial-insolvency-1920/s61/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "Subject to the retention of such sums as may be necessary for the expenses of administration or otherwise, the debts specified in sub-section (1) shall be discharged forthwith in so far as the property of the insolvent is sufficient to meet them.",
+       "pdf_page": 20
+      },
+      {
+       "id": "provincial-insolvency-1920/s61/4",
+       "kind": "subsection",
+       "number": "4",
+       "text": "In the case of partners, the partnership property shall be applicable in the first instance in payment of the partnership debts, and the separate property of each partner shall be applicable in the first instance in payment of his separate debts. Where there is a surplus of the separate property of the partners, it shall be dealt with as part of the partnership property; and where there is a surplus of the partnership property, it shall be dealt with as part of the respective separate property in proportion to the rights and interests of each partner in the partnership property.",
+       "pdf_page": 20
+      },
+      {
+       "id": "provincial-insolvency-1920/s61/5",
+       "kind": "subsection",
+       "number": "5",
+       "text": "Subject to the provisions of this Act, all debts entered in the schedule shall be paid rateably according to the amounts of such debts respectively and without any preference.",
+       "pdf_page": 20
+      },
+      {
+       "id": "provincial-insolvency-1920/s61/6",
+       "kind": "subsection",
+       "number": "6",
+       "text": "Where there is any surplus after payment of the foregoing debts, it shall be applied in payment of interest from the date on which the debtor is adjudged an insolvent at the rate of six per centum per annum on all debts entered in the schedule.",
+       "pdf_page": 20
+      }
+     ]
+    },
+    {
+     "id": "provincial-insolvency-1920/s62",
+     "kind": "section",
+     "number": "62",
+     "heading": "Calculation of dividends",
+     "pdf_page": 20,
+     "children": [
+      {
+       "id": "provincial-insolvency-1920/s62/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "In the calculation of dividends, the receiver shall retain in his hands sufficient assets to meet—",
+       "pdf_page": 20,
+       "children": [
+        {
+         "id": "provincial-insolvency-1920/s62/1/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "debts provable under this Act and appearing, from the insolvent's statements or otherwise, to be due to persons resident in places so distant that in the ordinary course of communication they have not had sufficient time to tender their proofs;",
+         "pdf_page": 20
+        },
+        {
+         "id": "provincial-insolvency-1920/s62/1/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "debts provable under this Act, the subject of claims not yet determined;",
+         "pdf_page": 20
+        },
+        {
+         "id": "provincial-insolvency-1920/s62/1/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "disputed proofs or claims; and",
+         "pdf_page": 20
+        },
+        {
+         "id": "provincial-insolvency-1920/s62/1/d",
+         "kind": "clause",
+         "number": "d",
+         "text": "the expenses necessary for the administration of the estate or otherwise.",
+         "pdf_page": 20
+        }
+       ]
+      },
+      {
+       "id": "provincial-insolvency-1920/s62/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Subject to the provisions of sub-section (1), all money in hand shall be distributed as dividends.",
+       "pdf_page": 20
+      }
+     ]
+    },
+    {
+     "id": "provincial-insolvency-1920/s63",
+     "kind": "section",
+     "number": "63",
+     "heading": "Right of creditor who has not proved debt before declaration of a dividend",
+     "text": "Any creditor who has not proved his debt before the declaration of any dividend or dividends shall be entitled to be paid, out of debt any money for the time being in the hands of the receiver, any of dividend or dividends which he may have failed to receive before at money is applied to the payment of any future dividend or dividends; but he shall not be entitled to disturb the distribution of any dividend declared before his debt was proved by reason that he as not participated therein.",
+     "pdf_page": 20
+    },
+    {
+     "id": "provincial-insolvency-1920/s64",
+     "kind": "section",
+     "number": "64",
+     "heading": "Final dividend",
+     "text": "When the receiver has realised all the property of the insolvent or so much thereof as can, in the opinion of the Court, be realised without needlessly protracting the receivership, he shall declare a final dividend; but before so doing, he shall give notice in manner prescribed to the persons whose claims to be creditors have been notified but not proved, that if they do not prove their claims within the time limited by the notice, he will proceed to make a final dividend without regard to their claims. After the expiration of the time so limited, or if the Court, on application by any such claimant, grants him further time for establishing his claim, then any the expiration of such further time, the property of the insolvent shall be divided among the creditors entered in the schedule without regard to the claims of any other persons.",
+     "pdf_page": 20
+    },
+    {
+     "id": "provincial-insolvency-1920/s65",
+     "kind": "section",
+     "number": "65",
+     "heading": "No suit for dividend",
+     "text": "No suit for a dividend shall lie against the receiver; but where the receiver refuses to pay any dividend, the Court may, on the application of any creditor who is entered in the schedule, order him to pay it, and also to pay out of his own money interest thereon for the time that it is withheld, and the costs of the application.",
+     "pdf_page": 21
+    },
+    {
+     "id": "provincial-insolvency-1920/s66",
+     "kind": "section",
+     "number": "66",
+     "heading": "Management by and allowance to insolvent",
+     "pdf_page": 21,
+     "children": [
+      {
+       "id": "provincial-insolvency-1920/s66/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The Court may appoint the insolvent himself to superintend the management of the property of the insolvent or of any part thereof, or to carry on the trade (if any) of the insolvent force in the benefit of the creditors, and in any other respect to aid in administering the property in such manner and on such terms as the Court may direct.",
+       "pdf_page": 21
+      },
+      {
+       "id": "provincial-insolvency-1920/s66/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The Court may, from time to time, make such allowance as it may think just to the insolvent out of his property for the support of himself and his family, or in consideration of his services if he is engaged in winding up his estate; but any such allowance may, at any time, be varied or determined by the Court.",
+       "pdf_page": 21
+      }
+     ]
+    },
+    {
+     "id": "provincial-insolvency-1920/s67",
+     "kind": "section",
+     "number": "67",
+     "heading": "Right of insolvent to surplus",
+     "text": "The insolvent shall be entitled to any surplus remaining after payment in full of his creditors with interest as provided by this Act, and of the expenses of the proceedings taken thereunder.",
+     "pdf_page": 21
+    },
+    {
+     "id": "provincial-insolvency-1920/s67a",
+     "kind": "section",
+     "number": "67A",
+     "heading": "Committee of inspection",
+     "pdf_page": 21,
+     "children": [
+      {
+       "id": "provincial-insolvency-1920/s67a/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The Court may, if it thinks fit authorize the creditors who have proved their debts to appoint a committee of inspection for the purpose of superintending the administration of the insolvent's property by the receiver.",
+       "pdf_page": 21,
+       "amendment_notes": [
+        "Ins. by Act 39 of 1926, s. 5."
+       ]
+      },
+      {
+       "id": "provincial-insolvency-1920/s67a/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The persons appointed to a committee of inspection shall be creditors who have proved their debts or persons holding general powers-of-attorney from such creditors.",
+       "pdf_page": 21
+      },
+      {
+       "id": "provincial-insolvency-1920/s67a/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "The committee of inspection shall have such powers of control over the proceedings of the receiver as may be prescribed. Appeal to Court against receiver",
+       "pdf_page": 21
+      }
+     ]
+    },
+    {
+     "id": "provincial-insolvency-1920/s68",
+     "kind": "section",
+     "number": "68",
+     "heading": "Appeal to Court against receiver",
+     "text": "If the insolvent or any of the creditors or any other person is aggrieved by any act or decision of the receiver, he may apply to the Court, and the Court may confirm, reverse or modify the act or decision complained of, and make such order as it thinks just:",
+     "pdf_page": 21,
+     "children": [
+      {
+       "id": "provincial-insolvency-1920/s68/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that no application under this section shall be entertained after the expiration of twenty-one days from the date of the act or decision complained of.",
+       "pdf_page": 21
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "provincial-insolvency-1920/part4",
+   "kind": "part",
+   "number": "IV",
+   "heading": "PENALTIES",
+   "pdf_page": 21,
+   "children": [
+    {
+     "id": "provincial-insolvency-1920/s69",
+     "kind": "section",
+     "number": "69",
+     "heading": "Offences by debtors",
+     "text": "If a debtor, whether before or after the making of an order of adjudication,—",
+     "pdf_page": 21,
+     "children": [
+      {
+       "id": "provincial-insolvency-1920/s69/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "willfully fails to perform the duties imposed on him by section 22 or to deliver up possession of any part of his property which is divisible among his creditors under this Act, and which is for the time being in his possession or under his control to the Court or to any person authorized by the Court to take possession of it, or",
+       "pdf_page": 21
+      },
+      {
+       "id": "provincial-insolvency-1920/s69/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "fraudulently with intent to conceal the state of his affairs or to defeat the objects of this Act,—",
+       "pdf_page": 21,
+       "children": [
+        {
+         "id": "provincial-insolvency-1920/s69/b/i",
+         "kind": "subclause",
+         "number": "i",
+         "text": "has destroyed or otherwise willfully prevented or purposely withheld the production of any document relating to such of his affairs as are subject to investigation under this Act, or",
+         "pdf_page": 21
+        },
+        {
+         "id": "provincial-insolvency-1920/s69/b/ii",
+         "kind": "subclause",
+         "number": "ii",
+         "text": "has kept or caused to be kept false books, or",
+         "pdf_page": 21
+        },
+        {
+         "id": "provincial-insolvency-1920/s69/b/iii",
+         "kind": "subclause",
+         "number": "iii",
+         "text": "has made false entries in or withheld entries from or willfully altered or falsified any document relating to such of his affairs as are subject to investigation under this Act, or",
+         "pdf_page": 21
+        }
+       ]
+      },
+      {
+       "id": "provincial-insolvency-1920/s69/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "fraudulently with intent to diminish the sum to be divided among his creditors or to give an undue preference to any of his creditors,—",
+       "pdf_page": 21,
+       "children": [
+        {
+         "id": "provincial-insolvency-1920/s69/c/i",
+         "kind": "subclause",
+         "number": "i",
+         "text": "has discharged or concealed any debt due to or from him, or",
+         "pdf_page": 22
+        },
+        {
+         "id": "provincial-insolvency-1920/s69/c/ii",
+         "kind": "subclause",
+         "number": "ii",
+         "text": "has made away with, charged, mortgaged or concealed any part of his property of any kind whatsoever, he shall be punishable on conviction with imprisonment which may extend to one year.",
+         "pdf_page": 22,
+         "amendment_notes": [
+          "The words “by the Court” rep by Act 12 of 1927, s. 2 and Schedule."
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "provincial-insolvency-1920/s70",
+     "kind": "section",
+     "number": "70",
+     "heading": "Procedure on charge under section 69",
+     "text": "Where the Court is satisfied, after such preliminary inquiry, if any, as it thinks necessary, that there is ground for inquiring into any offence referred to in section 69 and appearing to have been committed by the insolvent, the Court may record a finding to that effect and make a complaint of the offence in writing to a Magistrate of the first class having jurisdiction, and such Magistrate shall deal with such complaint in the manner laid down in the Code of Criminal Procedure, 1898 (5 of 1898).",
+     "pdf_page": 22,
+     "amendment_notes": [
+      "Subs. by Act 9 of 1926, s. 11, as amended by Act 10 of 1927, s. 3 and Schedule II, for the original section."
+     ]
+    },
+    {
+     "id": "provincial-insolvency-1920/s71",
+     "kind": "section",
+     "number": "71",
+     "heading": "Criminal liability after discharge or composition",
+     "text": "Where an insolvent has been guilty of any of the offence so specified in section 69, he shall not be exempt from being proceeded against therefore by reason that he has obtained his discharge or that a composition or scheme of arrangement has been accepted or approved.",
+     "pdf_page": 22
+    },
+    {
+     "id": "provincial-insolvency-1920/s72",
+     "kind": "section",
+     "number": "72",
+     "heading": "Undischarged insolvent obtaining credit",
+     "pdf_page": 22,
+     "children": [
+      {
+       "id": "provincial-insolvency-1920/s72/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "An undischarged insolvent obtaining credit to the extent of fifty rupees or upwards from any person without informing such person that he is an undischarged insolvent shall, on conviction by a Magistrate, be punishable with imprisonment for a term which may extend to six months, or with fine or with both.",
+       "pdf_page": 22
+      },
+      {
+       "id": "provincial-insolvency-1920/s72/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Where the Court has reason to believe that an undischarged insolvent has committed the offence referred to in sub-section (1), the Court, after making any preliminary inquiry that may be necessary, may send the case for trial to the nearest Magistrate of the first class, and may send the accused in custody or take sufficient security for his appearance before such Magistrate; and may bind over any person to appear and give evidence on such trial.",
+       "pdf_page": 22
+      }
+     ]
+    },
+    {
+     "id": "provincial-insolvency-1920/s73",
+     "kind": "section",
+     "number": "73",
+     "heading": "Disqualifications of insolvent",
+     "pdf_page": 22,
+     "children": [
+      {
+       "id": "provincial-insolvency-1920/s73/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "Where a debtor is adjudged or re-adjudged insolvent under this Act, he shall, subject to the provisions of this section, be in disqualified from—",
+       "pdf_page": 22,
+       "children": [
+        {
+         "id": "provincial-insolvency-1920/s73/1/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "being appointed or acting as a Magistrate;",
+         "pdf_page": 22
+        },
+        {
+         "id": "provincial-insolvency-1920/s73/1/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "being elected to any office of any local authority where the appointment to such office is by election or holding or exercising any such office to which no salary is attached; and",
+         "pdf_page": 22
+        },
+        {
+         "id": "provincial-insolvency-1920/s73/1/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "being elected or sitting or voting as member of any local authority.",
+         "pdf_page": 22
+        }
+       ]
+      },
+      {
+       "id": "provincial-insolvency-1920/s73/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The disqualifications which an insolvent is subject to under this section shall be removed, and shall cease if—",
+       "pdf_page": 22,
+       "children": [
+        {
+         "id": "provincial-insolvency-1920/s73/2/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "the order of adjudication is annulled under section 35, or",
+         "pdf_page": 22
+        },
+        {
+         "id": "provincial-insolvency-1920/s73/2/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "he obtains from the Court an order of discharge, whether absolute or conditional, with a certificate that his insolvency was caused by misfortune without any misconduct on his part.",
+         "pdf_page": 22
+        }
+       ]
+      },
+      {
+       "id": "provincial-insolvency-1920/s73/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "The Court may grant or refuse such certificate as it thinks fit, but any order of refusal shall be subject to appeal.",
+       "pdf_page": 22
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "provincial-insolvency-1920/part5",
+   "kind": "part",
+   "number": "V",
+   "heading": "SUMMARY ADMINISTRATION",
+   "pdf_page": 22,
+   "children": [
+    {
+     "id": "provincial-insolvency-1920/s74",
+     "kind": "section",
+     "number": "74",
+     "heading": "Summary administration",
+     "text": "When a petition is presented by or against a debtor, if the Court is satisfied by affidavit or otherwise that the property of the debtor is not likely to exceed in value five hundred rupees the Court may make an order that the debtor's estate be administered in a summary manner, and thereupon the provisions of this Act shall be subject to the following modifications, namely:—",
+     "pdf_page": 22,
+     "amendment_notes": [
+      "In Punjab read “two thousand rupees”, see the Punjab Relief of Indebtedness Act, 1934 (Pun. 7 of 1937), s. 4."
+     ],
+     "children": [
+      {
+       "id": "provincial-insolvency-1920/s74/i",
+       "kind": "subclause",
+       "number": "i",
+       "text": "unless the Court otherwise directs, no notice required under this Act shall be published in the Official Gazette;",
+       "pdf_page": 23
+      },
+      {
+       "id": "provincial-insolvency-1920/s74/ii",
+       "kind": "subclause",
+       "number": "ii",
+       "text": "on the admission of a petition by a debtor, the property of the debtor shall vest in the Court as a receiver;",
+       "pdf_page": 23
+      },
+      {
+       "id": "provincial-insolvency-1920/s74/iii",
+       "kind": "subclause",
+       "number": "iii",
+       "text": "at the hearing of the petition, the Court shall inquire into the debts and assets of the debtor and determine the same by order in writing, and it shall not be necessary to frame a schedule under the provisions of section 33;",
+       "pdf_page": 23
+      },
+      {
+       "id": "provincial-insolvency-1920/s74/iv",
+       "kind": "subclause",
+       "number": "iv",
+       "text": "the property of the debtor shall be realised with all reasonable dispatch and thereafter, when practicable, distributed in a single dividend;",
+       "pdf_page": 23
+      },
+      {
+       "id": "provincial-insolvency-1920/s74/v",
+       "kind": "subclause",
+       "number": "v",
+       "text": "the debtor shall apply for his discharge within six months from the date of adjudication; and",
+       "pdf_page": 23
+      },
+      {
+       "id": "provincial-insolvency-1920/s74/vi",
+       "kind": "subclause",
+       "number": "vi",
+       "text": "such other modifications as may be prescribed with the view of saving expense and simplifying procedure:",
+       "pdf_page": 23
+      },
+      {
+       "id": "provincial-insolvency-1920/s74/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that the Court may at any time direct that the ordinary procedure provided for in this Act shall be followed in regard to the debtor's estate, and thereafter the Act shall have effect accordingly.",
+       "pdf_page": 23
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "provincial-insolvency-1920/part6",
+   "kind": "part",
+   "number": "VI",
+   "heading": "APPEALS",
+   "pdf_page": 23,
+   "children": [
+    {
+     "id": "provincial-insolvency-1920/s75",
+     "kind": "section",
+     "number": "75",
+     "heading": "Appeals",
+     "pdf_page": 23,
+     "children": [
+      {
+       "id": "provincial-insolvency-1920/s75/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The debtor, any creditor, the receiver or any other person aggrieved by a decision come to or an order made in the exercise of insolvency jurisdiction by a Court subordinate to a District Court may appeal to the District Court, and the order of the District Court upon such appeal shall be final:",
+       "pdf_page": 23,
+       "children": [
+        {
+         "id": "provincial-insolvency-1920/s75/1/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that the High Court, for the purpose of satisfying itself that an order made in any appeal decided by the District Court was according to law, may call for the case and pass such order with respect thereto as it thinks fit:",
+         "pdf_page": 23
+        },
+        {
+         "id": "provincial-insolvency-1920/s75/1/proviso-2",
+         "kind": "proviso",
+         "text": "Provided, further, that any such person aggrieved by a decision of the District Court on appeal from a decision of a subordinate Court under section 4 may appeal to the High Court on any of the grounds mentioned in sub-section (1) of section 100 of the Code of Civil Procedure, 1908 (5 of 1908).",
+         "pdf_page": 23
+        }
+       ]
+      },
+      {
+       "id": "provincial-insolvency-1920/s75/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Any such person aggrieved by any such decision or order of a District Court as is specified in Schedule I, come to or made otherwise than in appeal from an order made by a subordinate Court, may appeal to the High Court.",
+       "pdf_page": 23
+      },
+      {
+       "id": "provincial-insolvency-1920/s75/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "Any such person aggrieved by any other order made by a District Court otherwise than in appeal from an order made by a subordinate Court may appeal to the High Court by leave of the District Court or of the High Court.",
+       "pdf_page": 23
+      },
+      {
+       "id": "provincial-insolvency-1920/s75/4",
+       "kind": "subsection",
+       "number": "4",
+       "text": "The periods of limitation for appeals to the District Court and to the High Court under this section shall be thirty days and ninety days, respectively.",
+       "pdf_page": 23
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "provincial-insolvency-1920/part7",
+   "kind": "part",
+   "number": "VII",
+   "heading": "MISCELLANEOUS",
+   "pdf_page": 23,
+   "children": [
+    {
+     "id": "provincial-insolvency-1920/s76",
+     "kind": "section",
+     "number": "76",
+     "heading": "Costs",
+     "text": "The costs of any proceeding under this Act, including the costs of maintaining a debtor in the civil prison, shall subject to any rules made under this Act, be in the discretion of the Court in which the proceeding is had.",
+     "pdf_page": 23
+    },
+    {
+     "id": "provincial-insolvency-1920/s77",
+     "kind": "section",
+     "number": "77",
+     "heading": "Courts to be auxiliary to each other",
+     "text": "All Courts having jurisdiction in insolvency and the officers of such Courts, respectively, shall severally act in aid of and be auxiliary to each other in all matters of insolvency, and an order of a Court seeking aid with a request to another of the said Courts shall be deemed sufficient to enable the latter Court to exercise, in regard to the matters directed by the order, such jurisdiction as either of such Courts could exercise in regard to similar matters within their respective jurisdictions.",
+     "pdf_page": 23
+    },
+    {
+     "id": "provincial-insolvency-1920/s78",
+     "kind": "section",
+     "number": "78",
+     "heading": "Limitation",
+     "pdf_page": 24,
+     "children": [
+      {
+       "id": "provincial-insolvency-1920/s78/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The provisions of sections 5 and 12 of the Indian Limitation Act, 1908 (9 of 1908), shall apply to appeals and applications under this Act, and for the purpose of the said section 12, a decision under section 4 shall be deemed to be a decree.",
+       "pdf_page": 24
+      },
+      {
+       "id": "provincial-insolvency-1920/s78/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Where an order of adjudication has been annulled under this Act, in computing the period of limitation prescribed for any suit or application for the execution of a decree (other than a suit or application in respect of which the leave of the Court was obtained under sub-section (2) of section 28) which might have been brought or made but for the making of an order of adjudication under this Act, the period from the date of the order of adjudication to the date of the order of annulment shall be excluded:",
+       "pdf_page": 24,
+       "children": [
+        {
+         "id": "provincial-insolvency-1920/s78/2/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that nothing in this section shall apply to a suit or application in respect of a debt provable but not proved under this Act.",
+         "pdf_page": 24
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "provincial-insolvency-1920/s79",
+     "kind": "section",
+     "number": "79",
+     "heading": "Power to make rules",
+     "pdf_page": 24,
+     "children": [
+      {
+       "id": "provincial-insolvency-1920/s79/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The High Court may, with the previous sanction of the State Government, make rules for carrying into effect the provisions of this Act.",
+       "pdf_page": 24,
+       "amendment_notes": [
+        "Subs. by the A.O. 1937, for the original sub-section."
+       ]
+      },
+      {
+       "id": "provincial-insolvency-1920/s79/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "In particular and without prejudice to the generality of the foregoing power, such rules may provide-",
+       "pdf_page": 24,
+       "children": [
+        {
+         "id": "provincial-insolvency-1920/s79/2/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "the form of the insolvency noice under clause (a), and the manner in which such notice may be served under clause (b), of sub-section (3) of section 6;",
+         "pdf_page": 24,
+         "amendment_notes": [
+          "Ins. by Act 28 of 1978, s. 3 (w.e.f. 1-9-1979)."
+         ]
+        },
+        {
+         "id": "provincial-insolvency-1920/s79/2/aa",
+         "kind": "clause",
+         "number": "aa",
+         "text": "for the appointment and remuneration of receivers (other than Official Receivers), the audit of the account of all receivers and the costs of such audit,",
+         "pdf_page": 24,
+         "amendment_notes": [
+          "Cl. (a) re-lettered as cl. (aa) thereof by s. 3, ibid. (w.e.f. 1-9-1979).",
+          "In the application of the Act to Bombay, a new cl. (aa) has been ins. here by the Presidency-towns Insolvency and the Provincial Insolvency (Bombay Amendment) Act, 1939 (Bom. 15 of 1939), s. 3."
+         ]
+        },
+        {
+         "id": "provincial-insolvency-1920/s79/2/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "for meetings of creditors,",
+         "pdf_page": 24
+        },
+        {
+         "id": "provincial-insolvency-1920/s79/2/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "for the procedure to be followed where the debtor is a firm,",
+         "pdf_page": 24,
+         "amendment_notes": [
+          "The word “and” rep. by Act 39 of 1926, s. 6."
+         ]
+        },
+        {
+         "id": "provincial-insolvency-1920/s79/2/d",
+         "kind": "clause",
+         "number": "d",
+         "text": "for the procedure to be followed in the case of estates to be administered in a summary manner, and (e) for any matter which is to be or may be prescribed.",
+         "pdf_page": 24,
+         "amendment_notes": [
+          "Ins. by s. 6, ibid."
+         ]
+        }
+       ]
+      },
+      {
+       "id": "provincial-insolvency-1920/s79/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "All rules made under this section shall be published in the Official Gazette, and shall, on such publication, have effect as if enacted in this Act.",
+       "pdf_page": 24,
+       "amendment_notes": [
+        "The words “in the Gazette of India or” rep. by the A.O. 1937.",
+        "The words “as the case may be,” rep. ibid."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "provincial-insolvency-1920/s80",
+     "kind": "section",
+     "number": "80",
+     "heading": "Delegation of powers to Official Receivers",
+     "pdf_page": 24,
+     "children": [
+      {
+       "id": "provincial-insolvency-1920/s80/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The High Court, with the like sanction, may from time to time direct that, in any matters in respect of which jurisdiction is given to the Court by this Act, the Official Receiver shall, subject to the directions of the Court, have all or any of the following powers, namely:-",
+       "pdf_page": 24,
+       "amendment_notes": [
+        "Clause (a), (c) and (d) rep. by Act 39 of 1926, s.7."
+       ],
+       "children": [
+        {
+         "id": "provincial-insolvency-1920/s80/1/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "to frame schedules and to admit or reject proofs of creditors;",
+         "pdf_page": 24,
+         "amendment_notes": [
+          "Clause (a), (c) and (d) rep. by Act 39 of 1926, s.7."
+         ]
+        },
+        {
+         "id": "provincial-insolvency-1920/s80/1/e",
+         "kind": "clause",
+         "number": "e",
+         "text": "to make interim orders in any case of urgency; and",
+         "pdf_page": 24
+        },
+        {
+         "id": "provincial-insolvency-1920/s80/1/f",
+         "kind": "clause",
+         "number": "f",
+         "text": "to hear and determine any unopposed or ex-parte application.",
+         "pdf_page": 24
+        }
+       ]
+      },
+      {
+       "id": "provincial-insolvency-1920/s80/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Subject to the appeal to the Court provided for by section 68, any order made or act done by the Official Receiver in the exercise of the said powers shall be deemed the order or act of the Court.",
+       "pdf_page": 24
+      }
+     ]
+    },
+    {
+     "id": "provincial-insolvency-1920/s81",
+     "kind": "section",
+     "number": "81",
+     "heading": "Power of State Government to bar application of certain provisions to certain Courts",
+     "text": "Any State Government may, by notification in the Official Gazette, declare that any of the provisions of this Act specified in Schedule II shall not apply to insolvency proceedings in any Courts or Courts having jurisdiction under this Act in any part of the territories administered by such Government.",
+     "pdf_page": 25
+    },
+    {
+     "id": "provincial-insolvency-1920/s82",
+     "kind": "section",
+     "number": "82",
+     "heading": "Savings",
+     "text": "Nothing in this Act shall.—",
+     "pdf_page": 25,
+     "children": [
+      {
+       "id": "provincial-insolvency-1920/s82/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "affect the Presidency-towns Insolvency Act, 1909 (3 of 1909), or",
+       "pdf_page": 25
+      },
+      {
+       "id": "provincial-insolvency-1920/s82/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "apply to cases to which Chapter IV of the Dekkan Agriculturists Relief Act, 1879 (17 of 1879), is applicable.",
+       "pdf_page": 25
+      }
+     ]
+    },
+    {
+     "id": "provincial-insolvency-1920/s83",
+     "kind": "section",
+     "number": "83",
+     "heading": "Repeals",
+     "text": "Omitted by the Repealing Act 12 of 1927, s. 2 and the Schedule.",
+     "pdf_page": 25,
+     "status": "omitted",
+     "children": [
+      {
+       "id": "provincial-insolvency-1920/s83/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Where in any enactment or instrument in force at the date of the commencement of this Act, reference is made to Chapter XX (Of Insolvent Judgment-debtors) of the Code of Civil Procedure, 1877 (10 of 1877), or of the Code of Civil Procedure, 1882 (14 of 1882), or to any section of either of those Chapters, such reference shall, so far as may be practicable, be construed as applying to this Act or to the corresponding section thereof. 1. The words “with the previous sanction of the G.G. in C.” omitted by Act 38 of 1920, s. 2 and Schedule I. 2. The words and figures “or s. 8 of the Lower Burma courts Act, 1900” omitted by Act 8 of 1930, s. 3 and Schedule II.",
+       "pdf_page": 25
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "provincial-insolvency-1920/sch1",
+   "kind": "schedule",
+   "number": "I",
+   "text": "[See section 75 (2)] DECISIONS AND ORDERS FROM WHICH AN APPEAL LIES TO THE HIGH COURT UNDER SECTION 75(2). Section Nature of decision or order 4 Decision of questions of title, priority, etc., arising in insolvency. 25 Order dismissing a petition. 26 Order awarding compensation. 27 Order of adjudication 33 Orders regarding entries in the schedule. 35 Order annulling adjudication. 37 Order declaring the conditions on which the debtor's property shall revert to him on annulment of adjudication. 41 Order on applied on for discharge. 50 Order disallowing or reducing entries in the schedule. 53 Order annulling a voluntary transfer. 54 Decision that a transfer of property is a preference in favour of a creditor.",
+   "pdf_page": 26,
+   "amendment_notes": [
+    "The entry relating to s. 69 was rep. by Act 12 of 1927 , s. 2 and Schedule."
+   ]
+  },
+  {
+   "id": "provincial-insolvency-1920/sch2",
+   "kind": "schedule",
+   "number": "II",
+   "text": "(See section 81) PROVISIONS OF THE ACT APPLICATION OF WHICH MAY BE BARRED BY STATE GOVERNMENTS Provisions of the Act Subject Section 26 Award of compensation. 28, Sub-section (3). Reputed property of an insolvent. 34 Debts provable under the Act 38 39 Compositions and schemes of arrangement. 40 42, sub-sections (1) Obligation to refuse absolute discharge. and (2) 45 46 47 Method of proof of debts. 48 51 52 53 Effect of insolvency on antecedent transaction 54 55 61 [except clause (a) Priority of debts. of sub-section (1) and sub-section (4)]. 62 63 64 Dividends. 65 66 Management by an allowance to insolvent. 72 Penalty for obtaining of credit by undischarged insolvent. Schedule. ________",
+   "pdf_page": 27
+  }
+ ]
+}

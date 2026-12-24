@@ -1,0 +1,1653 @@
+{
+ "id": "salary-allowances-pension-members-parliament-1954",
+ "title": "The Salary, Allowances and Pension of Members of Parliament Act, 1954",
+ "cite_as": "Salary, Allowances and Pension of Members of Parliament Act, 1954",
+ "aliases": [
+  "Salary, Allowances and Pension of Members of Parliament Act"
+ ],
+ "act_number": "30 of 1954",
+ "year": 1954,
+ "status": "in_force",
+ "in_force_from": "1954-06-01",
+ "source": {
+  "url": "https://indiacode.gov.in/server/api/core/bitstreams/458c8a65-fb07-4a04-9e4f-601f24c86d2a/content",
+  "publisher": "India Code, Legislative Department, Government of India",
+  "sha256": "355341f8137d01eccc7b3a105cf269a2e5c025081aa7ab4abd125bba0ea72da4",
+  "retrieved_on": "2026-12-24"
+ },
+ "printed_contents": [
+  {
+   "number": "1",
+   "heading": "Short title and commencement"
+  },
+  {
+   "number": "2",
+   "heading": "Definitions"
+  },
+  {
+   "number": "3",
+   "heading": "Salaries and daily allowances"
+  },
+  {
+   "number": "4",
+   "heading": "Travelling allowances"
+  },
+  {
+   "number": "5",
+   "heading": "Travelling allowances for intermediate journeys"
+  },
+  {
+   "number": "5A",
+   "heading": "Transit accommodation"
+  },
+  {
+   "number": "6",
+   "heading": "Free transit by railway"
+  },
+  {
+   "number": "6A",
+   "heading": "Free transit by Steamer"
+  },
+  {
+   "number": "6AA",
+   "heading": "Special facility to members from Ladakh"
+  },
+  {
+   "number": "6B",
+   "heading": "Travel facilities to members"
+  },
+  {
+   "number": "6C",
+   "heading": "Air travel facilities in certain circumstances"
+  },
+  {
+   "number": "6D",
+   "heading": "Special facilities to blind and physically incapacitated Members"
+  },
+  {
+   "number": "7",
+   "heading": "Allowances during short intervals between the termination of one session and the commencement of another session, etc"
+  },
+  {
+   "number": "8",
+   "heading": "Constituency allowance and amenities"
+  },
+  {
+   "number": "8A",
+   "heading": "Pension"
+  },
+  {
+   "number": "8AA",
+   "heading": "Travel facility to ex-Members"
+  },
+  {
+   "number": "8AB",
+   "heading": "Rounding off period of pension"
+  },
+  {
+   "number": "8AC",
+   "heading": "Family pension"
+  },
+  {
+   "number": "8B",
+   "heading": "Advances for purchase of conveyance"
+  },
+  {
+   "number": "9",
+   "heading": "Power to make rules"
+  },
+  {
+   "number": "10",
+   "heading": "[Repealed.]"
+  }
+ ],
+ "provisions": [
+  {
+   "id": "salary-allowances-pension-members-parliament-1954/preamble",
+   "kind": "preamble",
+   "text": "An Act to provide for the salary, allowances and pension of Members of Parliament. BE it enacted by Parliament in the Fifth Year of the Republic of India as follows:―",
+   "pdf_page": 5,
+   "amendment_notes": [
+    "Subs. by Act 105 of 1976, s. 2, for “salaries and allowances” (w.e.f. 9-9-1976)."
+   ]
+  },
+  {
+   "id": "salary-allowances-pension-members-parliament-1954/s1",
+   "kind": "section",
+   "number": "1",
+   "heading": "Short title and commencement",
+   "pdf_page": 5,
+   "children": [
+    {
+     "id": "salary-allowances-pension-members-parliament-1954/s1/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "This Act may be called the Salary, Allowances and Pension of Members of Parliament Act, 1954.",
+     "pdf_page": 5,
+     "amendment_notes": [
+      "Subs. by s. 3, ibid., for “Salaries and Allowances” (w.e.f. 9-9-1976)."
+     ]
+    },
+    {
+     "id": "salary-allowances-pension-members-parliament-1954/s1/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "It shall come into force on the first day of June, 1954.",
+     "pdf_page": 5
+    }
+   ]
+  },
+  {
+   "id": "salary-allowances-pension-members-parliament-1954/s2",
+   "kind": "section",
+   "number": "2",
+   "heading": "Definitions",
+   "text": "In this Act,―",
+   "pdf_page": 5,
+   "children": [
+    {
+     "id": "salary-allowances-pension-members-parliament-1954/s2/a",
+     "kind": "clause",
+     "number": "a",
+     "text": "“committee” means a Committee of either House of Parliament, and includes a Joint Committee of both Houses;",
+     "pdf_page": 5
+    },
+    {
+     "id": "salary-allowances-pension-members-parliament-1954/s2/aa",
+     "kind": "clause",
+     "number": "aa",
+     "text": "“dependent” means any of the following relatives of a deceased member, namely:―",
+     "pdf_page": 5,
+     "amendment_notes": [
+      "Ins. by Act 9 of 2004, s. 2 (w.e.f. 9-1-2004)."
+     ],
+     "children": [
+      {
+       "id": "salary-allowances-pension-members-parliament-1954/s2/aa/i",
+       "kind": "subclause",
+       "number": "i",
+       "text": "a minor legitimate son, and an unmarried legitimate daughter and a widowed mother; or",
+       "pdf_page": 5
+      },
+      {
+       "id": "salary-allowances-pension-members-parliament-1954/s2/aa/ii",
+       "kind": "subclause",
+       "number": "ii",
+       "text": "if wholly dependent on the earnings of the member at the time of his death, a son or a daughter who has attained the age of eighteen years and who is infirm; or",
+       "pdf_page": 5
+      },
+      {
+       "id": "salary-allowances-pension-members-parliament-1954/s2/aa/iii",
+       "kind": "subclause",
+       "number": "iii",
+       "text": "if wholly or in part dependent on the earnings of the member at the time of his death,―",
+       "pdf_page": 5
+      }
+     ]
+    },
+    {
+     "id": "salary-allowances-pension-members-parliament-1954/s2/a-2",
+     "kind": "clause",
+     "number": "a",
+     "text": "the parent; or",
+     "pdf_page": 5
+    },
+    {
+     "id": "salary-allowances-pension-members-parliament-1954/s2/b",
+     "kind": "clause",
+     "number": "b",
+     "text": "a minor brother or an unmarried sister; or",
+     "pdf_page": 5
+    },
+    {
+     "id": "salary-allowances-pension-members-parliament-1954/s2/c",
+     "kind": "clause",
+     "number": "c",
+     "text": "a widowed daughter-in-law; or",
+     "pdf_page": 5
+    },
+    {
+     "id": "salary-allowances-pension-members-parliament-1954/s2/d",
+     "kind": "clause",
+     "number": "d",
+     "text": "a minor child of a pre-deceased son; or",
+     "pdf_page": 5
+    },
+    {
+     "id": "salary-allowances-pension-members-parliament-1954/s2/e",
+     "kind": "clause",
+     "number": "e",
+     "text": "a minor child of a pre-deceased daughter where no parent of the child is alive; or",
+     "pdf_page": 5
+    },
+    {
+     "id": "salary-allowances-pension-members-parliament-1954/s2/f",
+     "kind": "clause",
+     "number": "f",
+     "text": "the paternal grandparent if no parent of the member is alive; or",
+     "pdf_page": 5
+    },
+    {
+     "id": "salary-allowances-pension-members-parliament-1954/s2/g",
+     "kind": "clause",
+     "number": "g",
+     "text": "such other person as may be specified by the rules made under section 9 by the Joint Committee;",
+     "pdf_page": 5
+    },
+    {
+     "id": "salary-allowances-pension-members-parliament-1954/s2/b-2",
+     "kind": "clause",
+     "number": "b",
+     "text": "“member” means a member of either House of Parliament, but, save as otherwise expressly provided in this Act, does not include―",
+     "pdf_page": 5,
+     "amendment_notes": [
+      "Subs. by Act 55 of 1958, s. 2, for “but does not include” (w.e.f. 30-12-1958)."
+     ],
+     "children": [
+      {
+       "id": "salary-allowances-pension-members-parliament-1954/s2/b-2/i",
+       "kind": "subclause",
+       "number": "i",
+       "text": "a Minister as defined in the Salaries and Allowances of Ministers Act, 1952 (58 of 1952);",
+       "pdf_page": 5,
+       "amendment_notes": [
+        "The word “and” omitted by Act 33 of 1977, s. 11 (w.e.f. 1-11-1977)."
+       ]
+      },
+      {
+       "id": "salary-allowances-pension-members-parliament-1954/s2/b-2/ii",
+       "kind": "subclause",
+       "number": "ii",
+       "text": "a Leader of the Opposition as defined in the Salary and Allowances of Leaders of Opposition in Parliament Act, 1977 (33 of 1977); and",
+       "pdf_page": 5,
+       "amendment_notes": [
+        "Ins. by s. 11, ibid. (w.e.f. 1-11-1977)."
+       ]
+      },
+      {
+       "id": "salary-allowances-pension-members-parliament-1954/s2/b-2/iii",
+       "kind": "subclause",
+       "number": "iii",
+       "text": "an officer of Parliament as defined in the Salaries and Allowances of Officers of Parliament Act, 1953 (20 of 1953);",
+       "pdf_page": 5,
+       "amendment_notes": [
+        "Sub-clause (ii) re-numbered as sub-clause (iii) thereof by s. 11, ibid. (w.e.f. 1-11-1977)."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "salary-allowances-pension-members-parliament-1954/s2/c-2",
+     "kind": "clause",
+     "number": "c",
+     "text": "“new member” means a member who takes his seat in either House of Parliament after the commencement of this Act and includes a member who is re-elected or re-nominated;",
+     "pdf_page": 6
+    },
+    {
+     "id": "salary-allowances-pension-members-parliament-1954/s2/d-2",
+     "kind": "clause",
+     "number": "d",
+     "text": "“period of residence on duty” means the period during which a member resides at a place where a session of a House of Parliament or a sitting of a committee is held or where any other business connected with his duties as such member is transacted, for the purpose of attending such session or sitting or for the purpose of attending to such other business, and includes―",
+     "pdf_page": 6,
+     "children": [
+      {
+       "id": "salary-allowances-pension-members-parliament-1954/s2/d-2/i",
+       "kind": "subclause",
+       "number": "i",
+       "text": "in the case of session of a House of Parliament, a period of such residence, not exceeding three days, immediately preceding the commencement of the session and a period of such residence, not exceeding three days, immediately succeeding the date on which the House of Parliament is adjourned sine die or for a period exceeding seven days; and",
+       "pdf_page": 6,
+       "amendment_notes": [
+        "Subs. by Act 55 of 1958, s. 2, for “end of the session” (w.e.f. 1-6-1954)."
+       ]
+      },
+      {
+       "id": "salary-allowances-pension-members-parliament-1954/s2/d-2/ii",
+       "kind": "subclause",
+       "number": "ii",
+       "text": "in the case of a sitting of a committee or any other business a period of such residence, not exceeding two days, immediately preceding the commencement of the business of the committee or other business and a period of such residence, not exceeding two days, immediately succeeding the conclusion of the business of the committee or other business;",
+       "pdf_page": 6,
+       "children": [
+        {
+         "id": "salary-allowances-pension-members-parliament-1954/s2/d-2/ii/explanation-1",
+         "kind": "explanation",
+         "text": "A member who ordinarily resides at a place where a session of a House of Parliament or a sitting of a committee is held or where any other business connected with his duties as such member is transacted shall, for the duration of the session or sitting or the time occupied for the transaction of other business (including the three or two days immediately preceding or succeeding), be deemed to reside at such place for the purpose of attending such session or sitting or, as the case may be, for the purpose of attending to such other business;",
+         "pdf_page": 6
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "salary-allowances-pension-members-parliament-1954/s2/e-2",
+     "kind": "clause",
+     "number": "e",
+     "text": "“term of office” means,―",
+     "pdf_page": 6
+    },
+    {
+     "id": "salary-allowances-pension-members-parliament-1954/s2/a-3",
+     "kind": "clause",
+     "number": "a",
+     "text": "in relation to a person who is a member at the commencement of this Act, the period beginning with such commencement and ending with the date on which his seat becomes vacant;",
+     "pdf_page": 6
+    },
+    {
+     "id": "salary-allowances-pension-members-parliament-1954/s2/b-3",
+     "kind": "clause",
+     "number": "b",
+     "text": "in relation to a new member,―",
+     "pdf_page": 6,
+     "amendment_notes": [
+      "Subs. by Act 105 of 1976, s. 4, for sub-clause (b) (w.e.f. 9-9-1970)."
+     ],
+     "children": [
+      {
+       "id": "salary-allowances-pension-members-parliament-1954/s2/b-3/i",
+       "kind": "subclause",
+       "number": "i",
+       "text": "where such new member is a member of the Council of States elected in a biennial election, or nominated, to that House, the period beginning with the date of publication of the notification in the Official Gazette notifying his name under section 71 of the Representation ofthe People Act, 1951 (43 of 1951); or",
+       "pdf_page": 6
+      },
+      {
+       "id": "salary-allowances-pension-members-parliament-1954/s2/b-3/ii",
+       "kind": "subclause",
+       "number": "ii",
+       "text": "where such new member is a member of the House of the People elected in a general election held for the purpose of constituting a new House of the People, the period beginning with the date of publication of the notification of the Election Commission under section 73 of the said Act; or",
+       "pdf_page": 6
+      },
+      {
+       "id": "salary-allowances-pension-members-parliament-1954/s2/b-3/iii",
+       "kind": "subclause",
+       "number": "iii",
+       "text": "where such new member is a member of either House of Parliament elected in a bye-election to that House or a member nominated to the House of the People, the period beginning with the date of his election referred to in section 67A of the said Act or, as the case may be, the date of his nomination, and ending with, in each such case, the date on which his seat becomes vacant.",
+       "pdf_page": 6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "salary-allowances-pension-members-parliament-1954/s3",
+   "kind": "section",
+   "number": "3",
+   "heading": "Salaries and daily allowances",
+   "pdf_page": 6,
+   "children": [
+    {
+     "id": "salary-allowances-pension-members-parliament-1954/s3/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "A member shall be entitled to receive a salary at the rate of one lakh rupees per mensem during the whole of his term of office and subject to any rules made under this Act an allowance at the rate of two thousand rupees for each day during any period of residence on duty:",
+     "pdf_page": 6,
+     "amendment_notes": [
+      "Section 3 numbered as sub-section (1) thereof by Act 13 of 2018, s. 142 (w.e.f. 1-4-2018).",
+      "Subs. by Act 37 of 2010, s. 2, for “a salary at the rate of sixteen thousand rupees per mensem” (w.e.f. 1-10-2010).",
+      "Subs. by Act 13 of 2018, s. 142, for “fifty thousand rupees” (w.e.f. 1-4-2018).",
+      "Subs. by Act 55 of 1958, s. 3, for “plus” ((w.e.f. 1-6-1954).",
+      "Subs. by Act 37 of 2010, s. 2, for “an allowance at the rate of one thousand rupees for each day” (w.e.f. 1-10-2010)."
+     ]
+    },
+    {
+     "id": "salary-allowances-pension-members-parliament-1954/s3/1a",
+     "kind": "subsection",
+     "number": "1A",
+     "text": "Notwithstanding anything contained in sub-section (1), the salary payable to Members of Parliament under sub-section (1) shall be reduced by thirty per cent. For a period of one year commencing from the 1st April, 2020, to meet the exigencies arising out of Corona Virus (COVID- 19) pandemic.",
+     "pdf_page": 7,
+     "amendment_notes": [
+      "Ins. by Act 19 of 2020, s. 2 (w.e.f. 7-4-2020)."
+     ],
+     "children": [
+      {
+       "id": "salary-allowances-pension-members-parliament-1954/s3/1a/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that no member shall be entitled to the aforesaid allowance unless he signs the register, maintained for this purpose by the Secretariat of the House of the People or, as the case may be, Council of States, on all the days (except intervening holidays for which no such signing is required) of the session of the House for which the allowance is claimed:",
+       "pdf_page": 7,
+       "amendment_notes": [
+        "Ins. by Act 48 of 1993, s. 2 (w.e.f. 9-6-1993)."
+       ]
+      },
+      {
+       "id": "salary-allowances-pension-members-parliament-1954/s3/1a/proviso-2",
+       "kind": "proviso",
+       "text": "Provided further that the rates of salary specified in this section shall be applicable from the 18th day of May, 2009.",
+       "pdf_page": 7,
+       "amendment_notes": [
+        "Subs. by Act 37 of 2010, s. 2, for the second proviso (w.e.f. 1-10-2010)."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "salary-allowances-pension-members-parliament-1954/s3/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "The salary and daily allowance of members shall be increased after every five years commencing from 1st April, 2023 on the basis of Cost Inflation Index provided under clause (v) of Explanation to section 48 of the Income-tax Act, 1961 (43 of 1961).",
+     "pdf_page": 7,
+     "amendment_notes": [
+      "Ins. by Act 13 of 2018, s. 142 (w.e.f. 1-4-2018)."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "salary-allowances-pension-members-parliament-1954/s4",
+   "kind": "section",
+   "number": "4",
+   "heading": "Travelling allowances",
+   "pdf_page": 7,
+   "children": [
+    {
+     "id": "salary-allowances-pension-members-parliament-1954/s4/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "There shall be paid to each member in respect of every journey performed by him in India for the purpose of attending a session of a House of Parliament or a meeting of a committee or for the purpose of attending to any other business connected with his duties as a member, from his usual place of residence to the place where the session or the meeting is to be held or the other business is to be transacted and for the return journey from such place to his usual place of residence―",
+     "pdf_page": 7,
+     "amendment_notes": [
+      "Ins. by Act 55 of 1958, s. 4 (w.e.f. 1-4-1955).",
+      "Cl. (a) omitted by Act 13 of 2018, by s. 143 (w.e.f. 1-4-2018)."
+     ],
+     "children": [
+      {
+       "id": "salary-allowances-pension-members-parliament-1954/s4/1/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "if the journey is performed by air, an amount equal to one air fare for each such journey;",
+       "pdf_page": 7,
+       "amendment_notes": [
+        "The words “and one-fourth of the” omitted by s. 143, ibid. (w.e.f. 1-4-2018)."
+       ]
+      },
+      {
+       "id": "salary-allowances-pension-members-parliament-1954/s4/1/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "if the journey or any part thereof cannot be performed by rail or air―",
+       "pdf_page": 7,
+       "children": [
+        {
+         "id": "salary-allowances-pension-members-parliament-1954/s4/1/c/i",
+         "kind": "subclause",
+         "number": "i",
+         "text": "where the journey or any part thereof is performed by steamer, an amount equal to one fare (without diet) for the highest class in the steamer for each such journey or part thereof, or, if there is no regular steamer service, such amount for each such journey or part thereof as may be prescribed by rules made under section 9;",
+         "pdf_page": 7,
+         "amendment_notes": [
+          "Subs. by Act 55 of 1958, s. 4, for sub-clause (i) (w.e.f. 1-6-1954).",
+          "The words “and three-fifth of the” omitted by Act 13 of 2018, s. 143 (w.e.f. 1-4-2018)."
+         ]
+        },
+        {
+         "id": "salary-allowances-pension-members-parliament-1954/s4/1/c/ii",
+         "kind": "subclause",
+         "number": "ii",
+         "text": "where the journey or any part thereof is performed by road, a road mileage at the rate of sixteen rupees per kilometre for each such journey or part thereof:",
+         "pdf_page": 7,
+         "amendment_notes": [
+          "Subs. by Act 37 of 2010, s. 3, for “a road mileage at the rate ofthirteen rupees per kilometer” (w.e.f. 1-10-2010)."
+         ]
+        }
+       ]
+      },
+      {
+       "id": "salary-allowances-pension-members-parliament-1954/s4/1/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that when Parliament is in session and the spouse of a Member, if any, performs such journey or part thereof by road, unaccompanied by such Member, in respect of which such spouse has been allowed to travel by air or partly by air and partly by rail from the usual place of residence of the Member to Delhi or back under sub-section (2) of section 6B, the road mileage prescribed under this sub-clause shall be allowed to such Member for such journey or part thereof, subject to the condition that the total number of such journeys shall not exceed eight in a year:",
+       "pdf_page": 7,
+       "amendment_notes": [
+        "Subs. by s. 3, ibid., for the first proviso (w.e.f. 1-10-2010)."
+       ]
+      },
+      {
+       "id": "salary-allowances-pension-members-parliament-1954/s4/1/proviso-2",
+       "kind": "proviso",
+       "text": "Provided further that where a member performs journey by road in Delhi from and to an aerodrome, he shall be paid a minimum amount of one hundred and twenty rupees for each such journey.",
+       "pdf_page": 7,
+       "amendment_notes": [
+        "Ins. by Act 48 of 1993, s. 3 (w.e.f. 9-6-1993).",
+        "The third proviso omitted by Act 37 of 2010, s. 3 (w.e.f. 1-10-2010)."
+       ]
+      },
+      {
+       "id": "salary-allowances-pension-members-parliament-1954/s4/1/explanation-1",
+       "kind": "explanation",
+       "text": "For the purposes of sub-clause (ii) of clause (c) of this sub-section, the expression “journey” shall include the journey from and to the railway station, port or aerodrome to and from the usual place of residence of the member or, as the case may be, the residence of the member at the place where the session of the House of Parliament or a meeting of the committee is to be held or where any other business is to be transacted.",
+       "pdf_page": 8
+      }
+     ]
+    },
+    {
+     "id": "salary-allowances-pension-members-parliament-1954/s4/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "Notwithstanding anything contained in sub-section (1), a member who performs a journey by road between places connected by rail or steamer, either wholly or in part, may draw the mileage allowance referred to in sub-clause (ii) of clause (c) of sub-section (1) in place of the travelling allowance which would have been admissible to him if he had travelled by rail or steamer, as the case may be.",
+     "pdf_page": 8,
+     "children": [
+      {
+       "id": "salary-allowances-pension-members-parliament-1954/s4/2/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that the total amount of travelling allowance drawn by such member for the entire journey shall not exceed the amount which would have been admissible to him had he performed such journey by rail or by steamer, as the case may be:",
+       "pdf_page": 8,
+       "amendment_notes": [
+        "Ins. by Act 17 of 2000, s. 2 (w.e.f. 7-6-2000)."
+       ]
+      },
+      {
+       "id": "salary-allowances-pension-members-parliament-1954/s4/2/proviso-2",
+       "kind": "proviso",
+       "text": "Provided further that the first proviso shall be applicable to such journey only where the places of the journey are connected by express, mail or superfast train:",
+       "pdf_page": 8
+      },
+      {
+       "id": "salary-allowances-pension-members-parliament-1954/s4/2/proviso-3",
+       "kind": "proviso",
+       "text": "Provided also that the first proviso shall not be applicable to a member who, in the opinion of the Chairman of the Council of States or, as the case may be, the Speaker of the House of the People, is so incapacitated physically and cannot travel by air or train:",
+       "pdf_page": 8,
+       "amendment_notes": [
+        "Ins. by Act 40 of 2006, s. 3 (w.e.f. 15-9-2006)."
+       ]
+      },
+      {
+       "id": "salary-allowances-pension-members-parliament-1954/s4/2/proviso-4",
+       "kind": "proviso",
+       "text": "Provided also that in case a member resides within a distance of three hundred kilometers from Delhi, he or his spouse, for the journey performed by him by road, may draw the mileage allowance referred to in sub-clause (ii) of clause (c) of sub-section (1) in place of the travelling allowance which would have been admissible to him had he performed such journey by rail or by road, as the case may be:",
+       "pdf_page": 8,
+       "amendment_notes": [
+        "Ins. by Act 9 of 2004, s. 3 (w.e.f. 9-1-2004)."
+       ]
+      },
+      {
+       "id": "salary-allowances-pension-members-parliament-1954/s4/2/proviso-5",
+       "kind": "proviso",
+       "text": "Provided also that in case a member resides in the States of Arunachal Pradesh, Assam, Manipur, Meghalaya, Mizoram, Nagaland, Sikkim or Tripura, he or his spouse may draw the mileage allowance referred to in sub-clause (ii) of clause (c) of sub-section (1) for journey performed by him by road from his residence in any of the said States to the nearest airport.",
+       "pdf_page": 8
+      }
+     ]
+    },
+    {
+     "id": "salary-allowances-pension-members-parliament-1954/s4/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "There shall be paid to a member in respect of a journey performed by him in the course of a tour outside India undertaken in the discharge of his duties as such member, such travelling and daily allowances as may be prescribed by rules made under section 9.",
+     "pdf_page": 8,
+     "amendment_notes": [
+      "Ins. by Act 55 of 1958, s. 4 (w.e.f. 30-12-1958)."
+     ]
+    },
+    {
+     "id": "salary-allowances-pension-members-parliament-1954/s4/4",
+     "kind": "subsection",
+     "number": "4",
+     "text": "There shall be paid to a person―",
+     "pdf_page": 8,
+     "amendment_notes": [
+      "Ins. by Act 9 of 2004, s. 3 (w.e.f. 9-1-2004)."
+     ],
+     "children": [
+      {
+       "id": "salary-allowances-pension-members-parliament-1954/s4/4/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "who has been elected in a biennial election as a member of the Council of States but the notification in the Official Gazette notifying his name under section 71 of the Representation of the People Act, 1951 (43 of 1951) has not been published in the Official Gazette; or",
+       "pdf_page": 8
+      },
+      {
+       "id": "salary-allowances-pension-members-parliament-1954/s4/4/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "who has been elected as a member of the House of the People in a general election held for the purpose of constituting a new House of the People but the notification in the Official Gazette notifying his name under section 73 of the Representation of the People Act, 1951(43 of 1951) has not been published in the Official Gazette; or",
+       "pdf_page": 8
+      },
+      {
+       "id": "salary-allowances-pension-members-parliament-1954/s4/4/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "who has been elected in a bye-election as a member of either House of Parliament or nominated as a member to either House of Parliament, an amount equivalent to the fare in respect of every journey performed by him for coming to Delhi before the publication of notification referred to in clause (a) or clause (b), or election or nomination under clause (c):",
+       "pdf_page": 8
+      },
+      {
+       "id": "salary-allowances-pension-members-parliament-1954/s4/4/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that in case the journey is performed by rail or steamer or road, he shall be entitled to the reimbursement of the fare or road mileage to which a member is entitled:",
+       "pdf_page": 8
+      },
+      {
+       "id": "salary-allowances-pension-members-parliament-1954/s4/4/proviso-2",
+       "kind": "proviso",
+       "text": "Provided further that in case he performs the journey by air, such journey shall be included for the purpose of counting thirty-twojourneys referred to in the first proviso to sub-section (2) of section 5.",
+       "pdf_page": 9
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "salary-allowances-pension-members-parliament-1954/s5",
+   "kind": "section",
+   "number": "5",
+   "heading": "Travelling allowances for intermediate journeys",
+   "pdf_page": 9,
+   "children": [
+    {
+     "id": "salary-allowances-pension-members-parliament-1954/s5/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "Where a member absents himself for less than fifteen days during a session of a House of Parliament or a sitting of a committee for visiting any place in India, he shall be entitled to receive travelling allowances in respect of such journey to such place and for the return journey―",
+     "pdf_page": 9,
+     "amendment_notes": [
+      "Section 5 renumbered as sub-section (1) of that section by Act 105 of 1976, s. 5 (w.e.f. 9-9-1976)."
+     ],
+     "children": [
+      {
+       "id": "salary-allowances-pension-members-parliament-1954/s5/1/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "if the journey is performed by rail, equal to one first class fare for each such journey irrespective of the class in which the member actually travels;",
+       "pdf_page": 9,
+       "amendment_notes": [
+        "Subs. by Act 9 of 1955, s. 2, for “one second class fare” (w.e.f. 1-4-1955)."
+       ]
+      },
+      {
+       "id": "salary-allowances-pension-members-parliament-1954/s5/1/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "if the journey, being a journey during the sitting of the Committee is performed by air, equal to one fare by air, for each such journey:",
+       "pdf_page": 9,
+       "amendment_notes": [
+        "Subs. by Act 74 of 1985, s. 3, for “if the journey” (w.e.f. 26-12-1985)."
+       ]
+      },
+      {
+       "id": "salary-allowances-pension-members-parliament-1954/s5/1/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that such travelling allowances shall not exceed the total amount of daily allowances which would have been admissible to such member under section 3 for the days of absence if he had not so remained absent:",
+       "pdf_page": 9
+      },
+      {
+       "id": "salary-allowances-pension-members-parliament-1954/s5/1/proviso-2",
+       "kind": "proviso",
+       "text": "Provided further that nothing in the first proviso shall apply, if the member performs the journey by air for visiting any place in India not more than once during a sitting of the Committee;",
+       "pdf_page": 9,
+       "amendment_notes": [
+        "Subs. by s. 3, ibid., for the second proviso and the Explanation (w.e.f. 26-12-1985)."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "salary-allowances-pension-members-parliament-1954/s5/1a",
+     "kind": "subsection",
+     "number": "1A",
+     "text": "Notwithstanding anything contained in sub-section (1), a member shall be entitled to receive travelling allowances in respect of every journey performed by air for visiting any place in India during the interval not exceeding five days between two sittings of a Department related Standing Committee when a House of Parliament is adjourned for a fixed period during the Budget Session:",
+     "pdf_page": 9,
+     "amendment_notes": [
+      "Ins. by Act 18 of 1995, s. 2 (w.e.f. 1-4-1995).",
+      "Subs. by Act 40 of 2006, s. 4, for “seven days” (w.e.f. 15-9-2006)."
+     ],
+     "children": [
+      {
+       "id": "salary-allowances-pension-members-parliament-1954/s5/1a/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that such travelling allowances, excluding the air fare, shall not exceed the total amount of daily allowances which would have been admissible to such member under section 3 for the days of absence if he had not remained absent.",
+       "pdf_page": 9
+      }
+     ]
+    },
+    {
+     "id": "salary-allowances-pension-members-parliament-1954/s5/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "Every member shall be entitled to an amount equal to the fare by air for each single journey by air (other than a journey referred to in section 4 or the second proviso to sub-section (1) of this section or section 6C) performed by him either alone or along with spouse or any number of companions or relatives, from any place in India to any other place in India during his term of office as such member:",
+     "pdf_page": 9,
+     "amendment_notes": [
+      "Subs. by Act 74 of 1985, s. 3, for sub-section (2) (w.e.f. 26-12-1985).",
+      "Subs. by Act 16 of 1999, s. 2, for “either alone or along with companion or spouse,” (w.e.f. 22-3-1999)."
+     ],
+     "children": [
+      {
+       "id": "salary-allowances-pension-members-parliament-1954/s5/2/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that the total number of such journeys under this sub-section shall be thirty-four journeys per year:",
+       "pdf_page": 9,
+       "amendment_notes": [
+        "Subs. by Act 40 of 2006, s. 4, for the first proviso (w.e.f. 15-9-2006)."
+       ]
+      },
+      {
+       "id": "salary-allowances-pension-members-parliament-1954/s5/2/proviso-2",
+       "kind": "proviso",
+       "text": "Provided further that where the number of journeys performed by any member by air is less than thirty-four, then, such number of journeys not performed by him shall be carried over to the following year:",
+       "pdf_page": 9,
+       "amendment_notes": [
+        "The proviso ins. by Act 28 of 1998, s. 4 (w.e.f. 20-8-1998).",
+        "Subs. by Act 40 of 2006, s. 4, for “less than thirty-two” (w.e.f. 15-9-2006)."
+       ]
+      },
+      {
+       "id": "salary-allowances-pension-members-parliament-1954/s5/2/proviso-3",
+       "kind": "proviso",
+       "text": "Provided also that the spouse or companion of a member, as the case may be, may alone perform maximum eight journeys by air from any place of India to the place in India for the purpose of visiting such member and such journey shall be included for the purpose of counting thirty-four journeys referred to in the first proviso to sub-section (2):",
+       "pdf_page": 9,
+       "amendment_notes": [
+        "Ins. by Act 9 of 2004, s. 4 (w.e.f. 9-1-2004).",
+        "Subs. by Act 40 of 2006, s. 4, for “thirty-two journeys” (w.e.f. 15-9-2006)."
+       ]
+      },
+      {
+       "id": "salary-allowances-pension-members-parliament-1954/s5/2/proviso-4",
+       "kind": "proviso",
+       "text": "Provided also that in case any member avails a total number of journeys by air more than thirty-four, such journeys permissible to him, in the year, he may be allowed to adjust not exceeding eight such journeys from the entitled number of journeys which may accrue in his credit in the next following year.",
+       "pdf_page": 10,
+       "amendment_notes": [
+        "Ins. by Act 40 of 2006, s. 4 (w.e.f. 15-9-2006)."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "salary-allowances-pension-members-parliament-1954/s5/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "Notwithstanding anything contained in sub-section (2), there shall be paid to a member who, in the opinion of the Chairman of the Council of States or, as the case may be, the Speaker of the House of the People, is so incapacitated physically and, therefore cannot perform air or travel journey, road mileage for the entire journey.",
+     "pdf_page": 10,
+     "amendment_notes": [
+      "Ins. by s. 4, ibid. (w.e.f. 15-9-2006)."
+     ],
+     "children": [
+      {
+       "id": "salary-allowances-pension-members-parliament-1954/s5/3/explanation-1",
+       "kind": "explanation",
+       "number": "1",
+       "text": "The provisions of clause (c) of sub-section (1) and sub-section (2) of section 4 shall, so far as may be, apply to travelling allowances payable under this section as they apply to travelling allowances payable under that section.",
+       "pdf_page": 10
+      }
+     ]
+    },
+    {
+     "id": "salary-allowances-pension-members-parliament-1954/s5/explanation-ii",
+     "kind": "explanation",
+     "number": "II",
+     "text": "For the purposes of this section, “year” means,― (i) in the case of a person who is a member at the commencement of the Salary, Allowances and Pension of Members of Parliament (Amendment) Act, 1985 (74 of 1985), the year beginning with such commencement and each of the subsequent years; (ii) in the case of a person who becomes a member after such commencement, the year beginning with the date on which his term of office as such member commences and each of the subsequent years.]",
+     "pdf_page": 10
+    },
+    {
+     "id": "salary-allowances-pension-members-parliament-1954/s5/explanation-iii",
+     "kind": "explanation",
+     "number": "III",
+     "text": "For the purposes of sub-section (2), any journey performed by the “spouse, companions or relatives shall be added in computing the limit of thirty-four journeys specified in the proviso to that sub-section.",
+     "pdf_page": 10,
+     "amendment_notes": [
+      "Ins. by Act 3 of 1993, s. 2 (w.e.f. 5-1-1993).",
+      "Subs. by Act 16 of 1999, s. 2, for “the companion or the spouse shall be added in computing the limit of twenty-eight journeys specified in the proviso to that sub-section.” (w.e.f. 22-3-1999).",
+      "Subs. by Act 40 of 2006, s. 4, for “thirty-two journeys” (w.e.f. 15-9-2006)."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "salary-allowances-pension-members-parliament-1954/s5a",
+   "kind": "section",
+   "number": "5A",
+   "heading": "Transit accommodation",
+   "text": "Where a person referred to in sub-section (4) of section 4 comes to Delhi, he shall be entitled to such transit accommodation for such period as may be specified by the rules made under clause (ccc) of sub-section (3) of section 9 by the Joint Committee.",
+   "pdf_page": 10,
+   "amendment_notes": [
+    "Ins. by Act 9 of 2004, s. 5 (w.e.f. 9-1-2004)."
+   ]
+  },
+  {
+   "id": "salary-allowances-pension-members-parliament-1954/s6",
+   "kind": "section",
+   "number": "6",
+   "heading": "Free transit by railway",
+   "pdf_page": 10,
+   "amendment_notes": [
+    "Subs. by Act 55 of 1958, s. 5, for section 6 (w.e.f. 30-12-1958)."
+   ],
+   "children": [
+    {
+     "id": "salary-allowances-pension-members-parliament-1954/s6/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "Every member shall be provided with one free non-transferable first class air-conditioned or executive class of any train pass which shall entitle him to travel at any time by any railway in India.",
+     "pdf_page": 10,
+     "amendment_notes": [
+      "Subs. by Act 16 of 1999, s. 3, for “air-conditioned two tier” (w.e.f. 22-3-1999)."
+     ],
+     "children": [
+      {
+       "id": "salary-allowances-pension-members-parliament-1954/s6/1/explanation-1",
+       "kind": "explanation",
+       "text": "For the purposes of this sub-section and sections 6A and 6B, a member shall include a Minister as defined in the Salaries and Allowances of Ministers Act, 1952 (58 of 1952), a Leader of the Opposition as defined in the Salary and Allowances of Leader of Opposition in Parliament Act, 1977 (33 of 1977) and an officer of Parliament as defined in the Salaries and Allowances of Officers of Parliament Act, 1953 (20 of 1953), other than the Chairman of the Council of States.",
+       "pdf_page": 10,
+       "amendment_notes": [
+        "Subs. by Act 29 of 1972, s. 3, for “For the purposes of this sub-section and section 6A” (w.e.f. 9-6-1972).",
+        "Ins. by Act 33 of 1977, s. 11 (w.e.f. 1-11-1977)."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "salary-allowances-pension-members-parliament-1954/s6/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "A free railway pass issued to a member under sub-section (1) shall be valid for the term of his office and on the expiration of such term, the pass shall be surrendered to the Secretary of the House of the People or the Council of States, as the case may be:",
+     "pdf_page": 10,
+     "children": [
+      {
+       "id": "salary-allowances-pension-members-parliament-1954/s6/2/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that where any such pass is issued to a new member before he takes his seat in either House of Parliament, he shall be entitled to use the pass for attending a session of that House for taking his seat therein.",
+       "pdf_page": 10
+      }
+     ]
+    },
+    {
+     "id": "salary-allowances-pension-members-parliament-1954/s6/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "Until a member is provided with a free railway pass under sub-section (1) he shall be, and shall be deemed always to have been entitled to an amount equal to one first class air-conditioned or executive class of any train fare for any journey of the nature referred to in sub-section (1) of section 4 performed by him by rail.",
+     "pdf_page": 11,
+     "amendment_notes": [
+      "Subs. by Act 16 of 1999, s. 3, for “air-conditioned two-tier” (w.e.f. 22-3-1999)."
+     ]
+    },
+    {
+     "id": "salary-allowances-pension-members-parliament-1954/s6/4",
+     "kind": "subsection",
+     "number": "4",
+     "text": "A member who on ceasing to be a member surrenders his pass shall, if he performs any return journey by rail of the nature referred to in sub-section (1) of section 4, be entitled and be deemed always to have been entitled in respect of that journey to an amount equal to one first class air-conditioned or executive class of any trains fare.",
+     "pdf_page": 11,
+     "amendment_notes": [
+      "Subs. by Act 16 of 1999, s. 3, for “air-conditioned two-tier” (w.e.f. 22-3-1999)."
+     ]
+    },
+    {
+     "id": "salary-allowances-pension-members-parliament-1954/s6/5",
+     "kind": "subsection",
+     "number": "5",
+     "text": "Nothing in this section shall be construed as disentitling a member to any travelling allowances to which he is otherwise entitled under the provisions of this Act.",
+     "pdf_page": 11
+    }
+   ]
+  },
+  {
+   "id": "salary-allowances-pension-members-parliament-1954/s6a",
+   "kind": "section",
+   "number": "6A",
+   "heading": "Free transit by Steamer",
+   "pdf_page": 11,
+   "amendment_notes": [
+    "Ins. by Act 29 of 1972, s. 4 (w.e.f. 9-6-1972)."
+   ],
+   "children": [
+    {
+     "id": "salary-allowances-pension-members-parliament-1954/s6a/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "Without prejudice to the provisions of section 6, every member representing the Union territory of Andaman and Nicobar Islands or the Union territory of Lakshadweep shall―",
+     "pdf_page": 11,
+     "amendment_notes": [
+      "Subs. by Act 60 of 1988, s. 5, for the opening paragraph (w.e.f. 1-4-1988)."
+     ],
+     "children": [
+      {
+       "id": "salary-allowances-pension-members-parliament-1954/s6a/1/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "be provided with one free non-transferable pass which shall entitle him to travel at any time by the highest class by steamer to and from any part of his constituency and any other part of his constituency or the nearest part in the main land of India; and",
+       "pdf_page": 11
+      },
+      {
+       "id": "salary-allowances-pension-members-parliament-1954/s6a/1/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "be entitled to an amount equal to the fare by air from his usual place of residence to the nearest airport in the main land of India and back:",
+       "pdf_page": 11,
+       "amendment_notes": [
+        "Ins. by Act 30 of 1989, s. 2 (w.e.f. 28-8-1989)."
+       ]
+      },
+      {
+       "id": "salary-allowances-pension-members-parliament-1954/s6a/1/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that nothing in this sub-section shall be construed as absolving the member from payment of any diet charges payable by him during such travel.",
+       "pdf_page": 11
+      }
+     ]
+    },
+    {
+     "id": "salary-allowances-pension-members-parliament-1954/s6a/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "A free steamer pass issued to a member under sub-section (1) shall be valid for the term of his office and on the expiration of his term, the pass shall be surrendered to the Secretary of the House of the People:",
+     "pdf_page": 11,
+     "children": [
+      {
+       "id": "salary-allowances-pension-members-parliament-1954/s6a/2/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that where any such pass is issued to a new member before he takes his seat in the House of the People, he shall be entitled to use the pass for attending a session of that House for taking his seat therein.",
+       "pdf_page": 11
+      }
+     ]
+    },
+    {
+     "id": "salary-allowances-pension-members-parliament-1954/s6a/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "Until a member is provided with a free steamer pass under sub-section (1), he shall be entitled to an amount equal to one fare (without diet) for the highest class for any journey of the nature referred to in sub-section (1) of section 4 performed by him by steamer.",
+     "pdf_page": 11
+    },
+    {
+     "id": "salary-allowances-pension-members-parliament-1954/s6a/4",
+     "kind": "subsection",
+     "number": "4",
+     "text": "A member who on ceasing to be a member surrenders the steamer pass issued to him under sub-section (1), shall, if he performs any return journey by steamer of the nature referred to in sub-section (1) of section 4, be entitled in respect of that journey to an amount equal to one fare (without diet) for the highest class.",
+     "pdf_page": 11
+    },
+    {
+     "id": "salary-allowances-pension-members-parliament-1954/s6a/5",
+     "kind": "subsection",
+     "number": "5",
+     "text": "Nothing in this section shall be construed as disentitling a member to any travelling allowances to which he is otherwise entitled under the provisions of this Act.",
+     "pdf_page": 11
+    },
+    {
+     "id": "salary-allowances-pension-members-parliament-1954/s6a/6",
+     "kind": "subsection",
+     "number": "6",
+     "text": "In addition to the facilities provided to a member under sub-section (1), he shall also be entitled―",
+     "pdf_page": 11,
+     "amendment_notes": [
+      "Subs. by Act 60 of 1988, s. 5, for “a free steamer pass issued to a member” (w.e.f. 1-4-1988)."
+     ],
+     "children": [
+      {
+       "id": "salary-allowances-pension-members-parliament-1954/s6a/6/i",
+       "kind": "subclause",
+       "number": "i",
+       "text": "to one free pass for one person to accompany the member and travel by the highest class by steamer to and from any part of the constituency of the member and any other part of his constituency or the nearest port in the main land of India; or",
+       "pdf_page": 11,
+       "amendment_notes": [
+        "Subs. by s. 5, ibid., for “lowest class” (w.e.f. 1-4-1988).",
+        "Subs. by s. 5, ibid., for “and” (w.e.f. 1-4-1988)."
+       ]
+      },
+      {
+       "id": "salary-allowances-pension-members-parliament-1954/s6a/6/ii",
+       "kind": "subclause",
+       "number": "ii",
+       "text": "to one free non-transferable pass for the spouse, if any, of the member to travel by the highest class by steamer to and from the usual place of residence of the member in his constituency and the nearest port in the main land of India, at any time between the Island and the main land of India; and",
+       "pdf_page": 12,
+       "amendment_notes": [
+        "Subs. by Act 60 of 1988, s. 5, for “once during every session” (w.e.f. 1-4-1988)."
+       ]
+      },
+      {
+       "id": "salary-allowances-pension-members-parliament-1954/s6a/6/iii",
+       "kind": "subclause",
+       "number": "iii",
+       "text": "to an amount equal to the fare by air either for the spouse, if any, of the member or for one person to accompany the member from the usual place of residence in the Island to the nearest airport ofthe main land of India and back:",
+       "pdf_page": 12,
+       "amendment_notes": [
+        "Ins. by s. 5, ibid. (w.e.f. 1-4-1988).",
+        "Ins. by Act 30 of 1989, s. 2 (w.e.f. 28-8-1989)."
+       ]
+      },
+      {
+       "id": "salary-allowances-pension-members-parliament-1954/s6a/6/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that nothing in this sub-section shall be construed as absolving the person accompanying the member or the spouse of the member from payment of any diet charges payable by such person or spouse during such travel.",
+       "pdf_page": 12
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "salary-allowances-pension-members-parliament-1954/s6aa",
+   "kind": "section",
+   "number": "6AA",
+   "heading": "Special facility to members from Ladakh",
+   "pdf_page": 12,
+   "amendment_notes": [
+    "Ins. by Act 60 of 1988, s. 6 (w.e.f. 1-4-1988)."
+   ],
+   "children": [
+    {
+     "id": "salary-allowances-pension-members-parliament-1954/s6aa/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "Without prejudice to the provisions of section 6, every member who has his ordinary place of residence in the Ladakh area of the State of Jammu and Kashmir* shall be entitled to an amount equal to the fare by air for each single journey by air performed by him from any airport in Ladakh to the airport in Delhi and back at any time.",
+     "pdf_page": 12
+    },
+    {
+     "id": "salary-allowances-pension-members-parliament-1954/s6aa/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "In addition to the air travel provided to a member under sub-section (1), he shall also be entitled to an amount equal to the fare by air for each single journey by air performed by the spouse, if any, of the member or one person to accompany such member, from any airport in Ladakh area to the airport in Delhi and back at any time.",
+     "pdf_page": 12
+    }
+   ]
+  },
+  {
+   "id": "salary-allowances-pension-members-parliament-1954/s6b",
+   "kind": "section",
+   "number": "6B",
+   "heading": "Travel facilities to members",
+   "pdf_page": 12,
+   "amendment_notes": [
+    "Subs. by Act 16 of 1999, s. 4, for section 6B (w.e.f. 22-3-1999)."
+   ],
+   "children": [
+    {
+     "id": "salary-allowances-pension-members-parliament-1954/s6b/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "Without prejudice to the other provisions of this Act, every member shall be entitled to―",
+     "pdf_page": 12,
+     "amendment_notes": [
+      "Section 6B renumbered as sub-section (1) by Act 17 of 2000, s. 3 (w.e.f. 7-6-2000)."
+     ],
+     "children": [
+      {
+       "id": "salary-allowances-pension-members-parliament-1954/s6b/1/i",
+       "kind": "subclause",
+       "number": "i",
+       "text": "one free air-conditioned two-tier class railway pass for one person to accompany the member when he travels by rail; and",
+       "pdf_page": 12
+      },
+      {
+       "id": "salary-allowances-pension-members-parliament-1954/s6b/1/ii",
+       "kind": "subclause",
+       "number": "ii",
+       "text": "free travel by any railway in India in first class air-conditioned or executive class in any train with the spouse, if any, of the member from any place in India to any other place in India and if such journey or part thereof is performed by air, from any place other than usual place of residence of the member, to Delhi and back, to an amount equal to the fare by air for such journey or part thereof or the amount equal to the journey performed by air from the usual place of the residence of the member to Delhi and back, whichever is less:",
+       "pdf_page": 12
+      },
+      {
+       "id": "salary-allowances-pension-members-parliament-1954/s6b/1/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that where a member has no spouse, such member may be accompanied by any person in place of the spouse, and notwithstanding anything containing in clause (i), the person so accompanying shall be entitled to every facility available to the spouse.",
+       "pdf_page": 12,
+       "amendment_notes": [
+        "Ins. by s. 3, ibid. (w.e.f. 7-6-2000)."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "salary-allowances-pension-members-parliament-1954/s6b/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "Notwithstanding anything contained in clause (ii) of sub-section (1), the spouse of a Member shall be entitled to travel,―",
+     "pdf_page": 12,
+     "amendment_notes": [
+      "Subs. by Act 37 of 2010, s. 4, for sub-section (2) (w.e.f. 1-10-2010)."
+     ],
+     "children": [
+      {
+       "id": "salary-allowances-pension-members-parliament-1954/s6b/2/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "any number of times, by railway in first class air-conditioned or executive class in any train from the usual place of residence of the Member to Delhi and back; and",
+       "pdf_page": 12
+      },
+      {
+       "id": "salary-allowances-pension-members-parliament-1954/s6b/2/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "when Parliament is in session, by air or partly by air and partly by rail, from the usual place of residence of the Member to Delhi or back, subject to the condition that the total number of such air journeys shall not exceed eight in a year:",
+       "pdf_page": 12
+      },
+      {
+       "id": "salary-allowances-pension-members-parliament-1954/s6b/2/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that where any such journey or part thereof is performed by air from any place other than the usual place of residence of the Member to Delhi and back, then, such spouse shall be entitled to an amount equal to the fare by air for such journey or part thereof, as the case may be, or to the amount equal to the journey performed by air from the usual place of residence of the Member to Delhi and back, whichever is less.",
+       "pdf_page": 12
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "salary-allowances-pension-members-parliament-1954/s6c",
+   "kind": "section",
+   "number": "6C",
+   "heading": "Air travel facilities in certain circumstances",
+   "text": "Without prejudice to the other provisions of this Act, where during any part of a year the usual place of residence of a member in his constituency is inaccessible to or from any place outside his constituency by road, rail or steamer due to climatic conditions, but there is air service between any place in his constituency, and the nearest place, having rail service, outside his constituency, such member shall be entitled to travel to and from by air from the nearest place in his constituency where there is air service to such place having rail service:",
+   "pdf_page": 13,
+   "amendment_notes": [
+    "Ins. by Act 105 of 1976, s. 6 (w.e.f. 9-9-1976)."
+   ],
+   "children": [
+    {
+     "id": "salary-allowances-pension-members-parliament-1954/s6c/proviso-1",
+     "kind": "proviso",
+     "text": "Provided that where the nearest place having air service is outside his constituency, such member shall be entitled to travel to and from by air only from such place to the nearest place having rail service.",
+     "pdf_page": 13
+    }
+   ]
+  },
+  {
+   "id": "salary-allowances-pension-members-parliament-1954/s6d",
+   "kind": "section",
+   "number": "6D",
+   "heading": "Special facilities to blind and physically incapacitated Members",
+   "text": "A member who is blind or who is, in the opinion of the Chairman of the Council of States or, as the case may be, the Speaker of the House of the People, so incapacitated physically as to require the facility of an attendant shall, with respect to each such journey―",
+   "pdf_page": 13,
+   "amendment_notes": [
+    "Subs. by Act 17 of 2000, s. 4, for section 6D (w.e.f.7-6-2000)."
+   ],
+   "children": [
+    {
+     "id": "salary-allowances-pension-members-parliament-1954/s6d/i",
+     "kind": "subclause",
+     "number": "i",
+     "text": "by air as is referred to in clause (b) of sub-section (1) of section 4 or clause (b) of sub-section (1) or sub-section (2) of section 5 or section 6C which he performs along with an attendant be entitled (in addition to the allowances which he is entitled under section 4 or section 5 or, as the case may be, section 6C) to an amount equal to one fare by air for such journey;",
+     "pdf_page": 13
+    },
+    {
+     "id": "salary-allowances-pension-members-parliament-1954/s6d/ii",
+     "kind": "subclause",
+     "number": "ii",
+     "text": "by rail as is referred to in section 4, section 5, section 6 or section 6B be allowed the facility of the one free railway pass for an attendant, to attend such member, in the same class in which such member travels in lieu of one free air-conditioned two-tier class railway pass under clause (i) of sub-section (1) of section 6B.",
+     "pdf_page": 13
+    },
+    {
+     "id": "salary-allowances-pension-members-parliament-1954/s6d/iii",
+     "kind": "subclause",
+     "number": "iii",
+     "text": "by road as is referred to in section 4 or section 5, be entitled to an amount equal to one road mileage.",
+     "pdf_page": 13,
+     "amendment_notes": [
+      "Ins. by Act 40 of 2006, s. 5 (w.e.f. 17-5-2004)."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "salary-allowances-pension-members-parliament-1954/s7",
+   "kind": "section",
+   "number": "7",
+   "heading": "Allowances during short intervals between the termination of one session and the commencement of another session, etc",
+   "text": "Where the intervals between the adjournment of a House of Parliament or, as the case may be, one sitting of a committee and the re-assembly of that House or the next sitting of the committee at the same place does not exceed five days and the member concerned elects to remain at such place during the interval, he shall be entitled to draw for each day of residence at such place a daily allowance at the rate specified in section 3:",
+   "pdf_page": 13,
+   "amendment_notes": [
+    "Subs. by Act 55 of 1958, s. 6, for “Where the interval between the termination of one session of a House of Parliament or, as the case may be, one sitting of a committee and the commencement of another session or sitting at the same place” (w.e.f. 30-12-1958).",
+    "Subs. by Act 40 of 2006, s. 6, for “seven days” (w.e.f. 15-9-2006)."
+   ],
+   "children": [
+    {
+     "id": "salary-allowances-pension-members-parliament-1954/s7/proviso-1",
+     "kind": "proviso",
+     "text": "Provided that, if the member leaves such place during the interval, his absence from the place shall be treated as absence during a session of a House of Parliament or a sitting of the committee, as the case may be, and the provisions of section 5 shall apply accordingly.",
+     "pdf_page": 13
+    }
+   ]
+  },
+  {
+   "id": "salary-allowances-pension-members-parliament-1954/s8",
+   "kind": "section",
+   "number": "8",
+   "heading": "Constituency allowance and amenities",
+   "text": "A member shall be entitled to such constituency allowance office expense allowance and to such medical facilities for himself and for members of his family and to such housing, telephone, water, electricity facilities or such amount in cash in lieu of all or any of such facilities, as may be prescribed by rules under section 9:",
+   "pdf_page": 13,
+   "amendment_notes": [
+    "Subs. by Act 74 of 1985, s. 5, for section 8 (w.e.f. 26-12-1985).",
+    "Ins. by Act 60 of 1988, s. 8 (w.e.f. 1-4-1988)."
+   ],
+   "children": [
+    {
+     "id": "salary-allowances-pension-members-parliament-1954/s8/proviso-1",
+     "kind": "proviso",
+     "text": "Provided that where the House of the People is sooner dissolved before completing five years from the date appointed for its first meeting, the member of such House may be allowed without payment, to such extent of the quota of free telephone calls or free units of electricity or free units in kilolitres of water, available to him for a year in which such dissolution of such House takes place, as remains unutilised on the date of such dissolution, to avail during the period commencing on and from the date of such dissolution and ending on the date immediately preceding the date on which the notification under section 73 of the Representation of the People Act, 1951 (43 of 1951) has been issued for the constitution of subsequent House of the People subject to the condition that such Member shall be liable to pay for any telephone calls, in excess of the calls so allowed to be made during such period on the telephone provided to him by the Government for such purpose, and units of electricity or kilolitres of water consumed in excess of the free electricity or kilolitres of water allowed:",
+     "pdf_page": 13,
+     "amendment_notes": [
+      "Ins. by Act 17 of 2000, s. 5 (w.e.f. 26-4-1999)."
+     ]
+    },
+    {
+     "id": "salary-allowances-pension-members-parliament-1954/s8/proviso-2",
+     "kind": "proviso",
+     "text": "Provided further that where the member referred to in the first proviso becomes member of the subsequent House of the People as referred to be constituted in that proviso, then, he shall be entitled for the adjustment of the excess telephone calls, units of electricity, kilolitres of water for the payment of which he is liable under the first proviso against the quota of free telephone calls, units of electricity and kilolitres of water for which he is entitled during the first year of the duration of such subsequent House of the People.",
+     "pdf_page": 14
+    }
+   ]
+  },
+  {
+   "id": "salary-allowances-pension-members-parliament-1954/s8a",
+   "kind": "section",
+   "number": "8A",
+   "heading": "Pension",
+   "pdf_page": 14,
+   "amendment_notes": [
+    "Ins. by Act 105 of 1976, s. 7 (w.e.f. 9-9-1976)."
+   ],
+   "children": [
+    {
+     "id": "salary-allowances-pension-members-parliament-1954/s8a/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "With effect from the 18th day of May, 2009, there shall be paid a pension of twenty-five thousand rupees per mensem to every person who has served for any period as a Member of the Provisional Parliament or either House of Parliament:",
+     "pdf_page": 14,
+     "amendment_notes": [
+      "Subs. by Act 37 of 2010, s. 5, for sub-section (1) (w.e.f. 1-10-2010).",
+      "Subs. by Act 13 of 2018, s.144, for “twenty thousand rupees” (w.e.f. 1-4-2018)."
+     ],
+     "children": [
+      {
+       "id": "salary-allowances-pension-members-parliament-1954/s8a/1/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that where a person has served as a Member of the Provisional Parliament or either House of Parliament for a period exceeding five years, there shall be paid to him an additional pension of two thousand rupees per mensem for every year served in excess of five years.",
+       "pdf_page": 14,
+       "amendment_notes": [
+        "Subs. by s. 144, ibid., for “fifteen hundred rupees” (w.e.f. 1-4-2018)."
+       ]
+      },
+      {
+       "id": "salary-allowances-pension-members-parliament-1954/s8a/1/explanation-1",
+       "kind": "explanation",
+       "text": "For the purpose of this sub-section, “Provisional Parliament” shall include the body which functioned as the Constituent Assembly of the Dominion of India immediately before the commencement of the Constitution.",
+       "pdf_page": 14
+      }
+     ]
+    },
+    {
+     "id": "salary-allowances-pension-members-parliament-1954/s8a/1a",
+     "kind": "subsection",
+     "number": "1A",
+     "text": "The pension and additional pension to every person shall be increased after every five years commencing from 1st April, 2023 on the basis of Cost Inflation Index provided under clause (v) of Explanation to section 48 of the Income-tax Act, 1961 (43 of 1961).",
+     "pdf_page": 14,
+     "amendment_notes": [
+      "Ins. by s.144, ibid. (w.e.f. 1-4-2018).",
+      "Sub-section (1A) and the Explanation thereunder omitted by Act 40 of 2006, s. 7 (w.e.f. 15-9-2006)."
+     ]
+    },
+    {
+     "id": "salary-allowances-pension-members-parliament-1954/s8a/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "Where any person entitled to pension under sub-section (1),―",
+     "pdf_page": 14,
+     "children": [
+      {
+       "id": "salary-allowances-pension-members-parliament-1954/s8a/2/i",
+       "kind": "subclause",
+       "number": "i",
+       "text": "is elected to the office of the President or Vice-President or is appointed to the office of the Governor of any State or the Administrator of any Union territory; or",
+       "pdf_page": 14
+      },
+      {
+       "id": "salary-allowances-pension-members-parliament-1954/s8a/2/ii",
+       "kind": "subclause",
+       "number": "ii",
+       "text": "becomes a member of the Council of States or the House of the People or any Legislative Assembly of a State or Union territory or any Legislative Council of a State or the Metropolitan Council of Delhi constituted under section 3 of the Delhi Administration Act, 1966 (19 of 1966); or",
+       "pdf_page": 14
+      },
+      {
+       "id": "salary-allowances-pension-members-parliament-1954/s8a/2/iii",
+       "kind": "subclause",
+       "number": "iii",
+       "text": "is employed on a salary under the Central Government or any State Government or any corporation owned or controlled by the Central Government or any State Government, or any local authority or becomes otherwise entitled to any remuneration from such Government, corporation or local authority, such person shall not be entitled to any pension under sub-section (1) for the period during which he continues to hold such office or as such member, or is so employed, or continues to be entitled to such remuneration:",
+       "pdf_page": 14
+      },
+      {
+       "id": "salary-allowances-pension-members-parliament-1954/s8a/2/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that where the salary payable to such person for holding such office or being such member or so employed, or where the remuneration referred to in clause (iii) payable to such person, is, in either case, less than the pension payable to him under sub-section (1), such person shall be entitled only to receive the balance as pension under that sub-section.",
+       "pdf_page": 15
+      }
+     ]
+    },
+    {
+     "id": "salary-allowances-pension-members-parliament-1954/s8a/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "Where any person entitled to pension under sub-section (1) is also entitled to any other pension, such person shall be entitled to receive the pension under sub-section (1) in addition to such other pension.",
+     "pdf_page": 15,
+     "amendment_notes": [
+      "Subs. by Act 48 of 1993, s. 4, for sub-section (3) (w.e.f. 9-6-1993)."
+     ]
+    },
+    {
+     "id": "salary-allowances-pension-members-parliament-1954/s8a/4",
+     "kind": "subsection",
+     "number": "4",
+     "text": "In computing the number of years, for the purposes of sub-section (1), the period during which a person has served as a Minister as defined in the Salaries and Allowances of Ministers Act, 1952 (58 of 1952) or as an officer of Parliament as defined in the Salaries and Allowances of Officers of Parliament Act,1953 (20 of 1953), (other than the Chairman of the Council of States) or as a Leader of the Opposition as defined in the Salary and Allowances of Leaders of Opposition in Parliament Act, 1977 (33 of 1977), or has served in all or any two of such capacities by virtue of his membership in the House of the People or in the Council of States shall also be taken into account.",
+     "pdf_page": 15,
+     "amendment_notes": [
+      "Subs. by Act 33 of 1977, s. 11, for “an officer of Parliament” (w.e.f. 1-11-1977).",
+      "Subs. by s. 11, ibid., for “or both” (w.e.f. 1-11-1977)."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "salary-allowances-pension-members-parliament-1954/s8aa",
+   "kind": "section",
+   "number": "8AA",
+   "heading": "Travel facility to ex-Members",
+   "pdf_page": 15,
+   "amendment_notes": [
+    "Subs. by Act 9 of 2004, s. 7, for section 8AA (w.e.f. 9-1-2004)."
+   ],
+   "children": [
+    {
+     "id": "salary-allowances-pension-members-parliament-1954/s8aa/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "Every person who is not a sitting Member but has served for any period as a Member of either House of Parliament shall be,―",
+     "pdf_page": 15,
+     "amendment_notes": [
+      "Section 8AA numbered as sub-section (1) by Act 40 of 2006, s. 8 (w.e.f. 15-9-2006)."
+     ],
+     "children": [
+      {
+       "id": "salary-allowances-pension-members-parliament-1954/s8aa/1/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "with effect from the 18th day of January, 1999, entitled along with a companion to travel in any train by any railway in India in air-conditioned two-tier class; or",
+       "pdf_page": 15
+      },
+      {
+       "id": "salary-allowances-pension-members-parliament-1954/s8aa/1/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "entitled to travel alone in any train by any railway in India in air-conditioned first class, without payment of any charges on the basis of an authorisation issued for this purpose by the Secretariat of either House of Parliament, as the case may be.",
+       "pdf_page": 15
+      }
+     ]
+    },
+    {
+     "id": "salary-allowances-pension-members-parliament-1954/s8aa/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "Every person who is not a sitting member but has served for any period as a member from the Andaman and Nicobar Islands or the Lakshadweep, shall be entitled to travel by the highest class of accommodation in any steamer sailing between the Andaman and Nicobar Islands or, as the case may be, the Lakshadweep and the main land territory of India in addition to the facilities available to such member under sub-section (1), without payment of any charges on the basis of an authorisation issued for this purpose by the Secretariat of either House of Parliament.",
+     "pdf_page": 15,
+     "amendment_notes": [
+      "Ins. by s. 8, ibid. (w.e.f. 15-9-2006)."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "salary-allowances-pension-members-parliament-1954/s8ab",
+   "kind": "section",
+   "number": "8AB",
+   "heading": "Rounding off period of pension",
+   "text": "Where the period for which the pension is payable under this Act contains a part of a year, then, if such part is nine months or more, it shall be reckoned equivalent to complete one year for the purpose of payment of additional pension under sub-section (1) of section 8A and if such part is less than nine months, it shall be ignored.",
+   "pdf_page": 15,
+   "amendment_notes": [
+    "Ins. by Act 9 of 2004, s. 8 (w.e.f. 9-1-2004)."
+   ]
+  },
+  {
+   "id": "salary-allowances-pension-members-parliament-1954/s8ac",
+   "kind": "section",
+   "number": "8AC",
+   "heading": "Family pension",
+   "pdf_page": 15,
+   "amendment_notes": [
+    "Ins. by Act 40 of 2006, s. 9 (w.e.f. 15-9-2006)."
+   ],
+   "children": [
+    {
+     "id": "salary-allowances-pension-members-parliament-1954/s8ac/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "On the death of a member of either House of Parliament during his term of office, his spouse, if any, or dependent of such member shall be paid during the remaining period of life of such spouse or, as the case may be, such dependent so long as such dependent continues to be a dependent within the meaning of clause (aa) of section 2, family pension equivalent to one-half of the pension which such member of Parliament would have received had he retired:",
+     "pdf_page": 15,
+     "children": [
+      {
+       "id": "salary-allowances-pension-members-parliament-1954/s8ac/1/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that no such family pension shall be payable to a dependent if such dependent is a sitting member of Parliament or is drawing pension under section 8A.",
+       "pdf_page": 15
+      }
+     ]
+    },
+    {
+     "id": "salary-allowances-pension-members-parliament-1954/s8ac/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "The family pension payable under sub-section (1) shall also be payable to the spouse or dependent of a person who was a member of either House of Parliament or the Provisional Parliament at any time and died after serving as such member:",
+     "pdf_page": 16,
+     "children": [
+      {
+       "id": "salary-allowances-pension-members-parliament-1954/s8ac/2/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that such spouse or dependent is not drawing any pension under this Act or is not entitled to draw family pension under the proviso to sub-section (1):",
+       "pdf_page": 16
+      },
+      {
+       "id": "salary-allowances-pension-members-parliament-1954/s8ac/2/proviso-2",
+       "kind": "proviso",
+       "text": "Provided further that no person shall be entitled to claim arrears of any family pension under this sub-section in respect of a period before the commencement of the Salary, Allowances and Pension of Members of Parliament (Amendment) Act, 2006 (40 of 2006).",
+       "pdf_page": 16
+      }
+     ]
+    },
+    {
+     "id": "salary-allowances-pension-members-parliament-1954/s8ac/explanation-1",
+     "kind": "explanation",
+     "text": "For the purposes of this section, “Provisional Parliament” shall include the body which functioned as the Constituent Assembly of the Dominion of India immediately before the commencement of the Constitution.",
+     "pdf_page": 16
+    }
+   ]
+  },
+  {
+   "id": "salary-allowances-pension-members-parliament-1954/s8b",
+   "kind": "section",
+   "number": "8B",
+   "heading": "Advances for purchase of conveyance",
+   "text": "There may be paid to a member by way of re-payable advance such sum of money not exceeding four lakh rupees as may be determined by rules made in this behalf under section 9 for the purchase of a conveyance.",
+   "pdf_page": 16,
+   "amendment_notes": [
+    "Ins. by Act 74 of 1985, s. 7 (w.e.f. 26-12-1985).",
+    "Subs. by Act 37 of 2010, s. 6, for “one lakh rupees” (w.e.f. 1-10-2010)."
+   ]
+  },
+  {
+   "id": "salary-allowances-pension-members-parliament-1954/s9",
+   "kind": "section",
+   "number": "9",
+   "heading": "Power to make rules",
+   "pdf_page": 16,
+   "children": [
+    {
+     "id": "salary-allowances-pension-members-parliament-1954/s9/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "For the purpose of making rules under this section, there shall be constituted a Joint Committee of both Houses of Parliament consisting of five members from the Council of States nominated by the Chairman and ten members from the House of the People nominated by the Speaker.",
+     "pdf_page": 16
+    },
+    {
+     "id": "salary-allowances-pension-members-parliament-1954/s9/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "The Joint Committee constituted under sub-section (1) shall elect its Chairman and shall have power to regulate its procedure.",
+     "pdf_page": 16
+    },
+    {
+     "id": "salary-allowances-pension-members-parliament-1954/s9/2a",
+     "kind": "subsection",
+     "number": "2A",
+     "text": "A member of the Joint Committee shall hold office as such member for one year from the date of his nomination and any casual vacancy in the Joint Committee may be filled by nomination by the Chairman of the Council of States or the Speaker of the House of the People, as the case may be.",
+     "pdf_page": 16,
+     "amendment_notes": [
+      "Ins. by Act 55 of 1958, s. 8 (w.e.f. 30-12-1958)."
+     ],
+     "children": [
+      {
+       "id": "salary-allowances-pension-members-parliament-1954/s9/2a/explanation-1",
+       "kind": "explanation",
+       "text": "In the case of a member of a Joint Committee holding office as such immediately before the commencement of the Salaries and Allowances of Members of Parliament (Amendment) Act, 1958 (55 of 1958), the period of one year shall be computed from the date of such commencement.",
+       "pdf_page": 16
+      }
+     ]
+    },
+    {
+     "id": "salary-allowances-pension-members-parliament-1954/s9/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "The Joint Committee constituted under sub-section (1) may after consultation with the Central Government make rules to provide for all or any of the following matters, namely:―",
+     "pdf_page": 16,
+     "amendment_notes": [
+      "Ins. by Act 55 of 1958, s. 8 (w.e.f. 30-12-1958)."
+     ],
+     "children": [
+      {
+       "id": "salary-allowances-pension-members-parliament-1954/s9/3/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "the routes for the performance of any journey;",
+       "pdf_page": 16
+      },
+      {
+       "id": "salary-allowances-pension-members-parliament-1954/s9/3/aa",
+       "kind": "clause",
+       "number": "aa",
+       "text": "the person who may be specified as dependent under sub-clause (g) of clause (aa) of section 2;",
+       "pdf_page": 16,
+       "amendment_notes": [
+        "Ins. by Act 9 of 2004, s. 9 (w.e.f. 9-1-2004)."
+       ]
+      },
+      {
+       "id": "salary-allowances-pension-members-parliament-1954/s9/3/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "the manner in which fractions of a day shall be dealt with for the purpose of determining the daily allowance admissible for that day;",
+       "pdf_page": 16
+      },
+      {
+       "id": "salary-allowances-pension-members-parliament-1954/s9/3/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "the travelling allowance admissible where a member is provided with free transit for the whole or any part of a journey and the reduction of the daily allowance where a member is provided with free board or lodging at the expense of the Government or a local authority;",
+       "pdf_page": 16,
+       "amendment_notes": [
+        "Ins. by Act 55 of 1958, s. 8 (w.e.f. 30-12-1958)."
+       ],
+       "children": [
+        {
+         "id": "salary-allowances-pension-members-parliament-1954/s9/3/c/cc",
+         "kind": "subclause",
+         "number": "cc",
+         "text": "the rate at which road mileage shall be paid under sub-clause (ii) of clause (c) of sub-section (1) of section 4;",
+         "pdf_page": 16,
+         "amendment_notes": [
+          "Ins. by Act 61 of 1982, s. 4 (w.e.f. 6-11-1982)."
+         ]
+        },
+        {
+         "id": "salary-allowances-pension-members-parliament-1954/s9/3/c/ccc",
+         "kind": "subclause",
+         "number": "ccc",
+         "text": "the transit accommodation and the period for which such accommodation may be provided under section 5A; 1. The words, brackets and figures “before the commencement of the Salary, Allowances and Pension of Members of Parliament (Amendment) Act, 2006 (40 of 2006)” omitted by Act 13 of 2018, s. 145 (w.e.f. 1-4-2018).",
+         "pdf_page": 16,
+         "amendment_notes": [
+          "Ins. by Act 9 of 2004, s. 9 (w.e.f. 9-1-2004)."
+         ]
+        }
+       ]
+      },
+      {
+       "id": "salary-allowances-pension-members-parliament-1954/s9/3/d",
+       "kind": "clause",
+       "number": "d",
+       "text": "the travelling allowance admissible where the place from which a member commences his journey or to which he returns is not his usual place of residence;",
+       "pdf_page": 17
+      },
+      {
+       "id": "salary-allowances-pension-members-parliament-1954/s9/3/dd",
+       "kind": "clause",
+       "number": "dd",
+       "text": "the travelling allowance admissible in respect of journeys performed by any vessel where there is no regular steamer service;",
+       "pdf_page": 17,
+       "amendment_notes": [
+        "Ins. by Act 55 of 1958, s. 8 (w.e.f. 30-12-1958)."
+       ]
+      },
+      {
+       "id": "salary-allowances-pension-members-parliament-1954/s9/3/ddd",
+       "kind": "clause",
+       "number": "ddd",
+       "text": "the travelling and daily allowances admissible for journeys performed by a member in the course of a tour outside India undertaken in connection with his duties as such member;",
+       "pdf_page": 17
+      },
+      {
+       "id": "salary-allowances-pension-members-parliament-1954/s9/3/e",
+       "kind": "clause",
+       "number": "e",
+       "text": "the form in which certificates, if any, shall be furnished by a member for the purpose of claiming any allowance under this Act;",
+       "pdf_page": 17
+      },
+      {
+       "id": "salary-allowances-pension-members-parliament-1954/s9/3/ee",
+       "kind": "clause",
+       "number": "ee",
+       "text": "the form in which certificates, if any, shall be furnished by any person for the purpose ofclaiming any pension under this Act;",
+       "pdf_page": 17,
+       "amendment_notes": [
+        "Ins. by Act 105 of 1976, s. 8 (w.e.f. 9-9-1976)."
+       ]
+      },
+      {
+       "id": "salary-allowances-pension-members-parliament-1954/s9/3/f",
+       "kind": "clause",
+       "number": "f",
+       "text": "the constituency allowance and medical and other facilities mentioned in section 8 and the amount to be paid in cash in lieu of such facilities;",
+       "pdf_page": 17,
+       "amendment_notes": [
+        "Subs. by Act 74 of 1985, s. 8, for “clause (f)” (w.e.f. 26-12-1985)"
+       ]
+      },
+      {
+       "id": "salary-allowances-pension-members-parliament-1954/s9/3/ff",
+       "kind": "clause",
+       "number": "ff",
+       "text": "the amount which may be paid by way of repayable advance for the purchase of conveyance; the rate of interest thereon and the mode of recovery of such amount and interest thereon; and",
+       "pdf_page": 17
+      },
+      {
+       "id": "salary-allowances-pension-members-parliament-1954/s9/3/fff",
+       "kind": "clause",
+       "number": "fff",
+       "text": "to provide for carry forward of unutilised free telephone calls pertaining to any year beginning on or after the 1st day of April, 2002 to any subsequent year;",
+       "pdf_page": 17,
+       "amendment_notes": [
+        "Ins. by Act 9 of 2004, s. 9 (w.e.f. 9-1-2004)."
+       ]
+      },
+      {
+       "id": "salary-allowances-pension-members-parliament-1954/s9/3/g",
+       "kind": "clause",
+       "number": "g",
+       "text": "generally for regulating the payment of daily and travelling allowances and pension under this Act.",
+       "pdf_page": 17,
+       "amendment_notes": [
+        "Subs. by Act 105 of 1976, s. 8, for “daily and travelling allowances” (w.e.f. 9-9-1976)."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "salary-allowances-pension-members-parliament-1954/s9/4",
+     "kind": "subsection",
+     "number": "4",
+     "text": "Any rules made under sub-section (3) shall not take effect until they are approved and confirmed by the Chairman of the Council of States and the Speaker of the House of the People and are published in the Official Gazette, and such publication of the rules shall be conclusive proof that they have been duly made.",
+     "pdf_page": 17
+    }
+   ]
+  },
+  {
+   "id": "salary-allowances-pension-members-parliament-1954/s10",
+   "kind": "section",
+   "number": "10",
+   "heading": "Validation of payment of certain travelling allowances",
+   "text": "Rep. by the Repealing and Amending Act, 1960 (58 of1960), s. 2 and the First Schedule.",
+   "pdf_page": 17,
+   "status": "repealed"
+  }
+ ]
+}

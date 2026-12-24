@@ -1,0 +1,2795 @@
+{
+ "id": "fema-1999",
+ "title": "The Foreign Exchange Management Act, 1999",
+ "cite_as": "FEMA",
+ "aliases": [
+  "Foreign Exchange Act",
+  "Foreign Exchange Management Act"
+ ],
+ "act_number": "42 of 1999",
+ "year": 1999,
+ "status": "in_force",
+ "in_force_from": "2000-06-01",
+ "source": {
+  "url": "https://indiacode.gov.in/server/api/core/bitstreams/8024e4a4-c5b7-4f53-9326-0f9591087b39/content",
+  "publisher": "India Code, Legislative Department, Government of India",
+  "sha256": "1e4b9ea188c27c795a448a2e80a471ca0d18843f82ab0e6782a3d40a818aafa3",
+  "retrieved_on": "2026-12-24"
+ },
+ "printed_contents": [
+  {
+   "number": "1",
+   "heading": "Short title, extent, application and commencement"
+  },
+  {
+   "number": "2",
+   "heading": "Definitions"
+  },
+  {
+   "number": "3",
+   "heading": "Dealing in foreign exchange, etc"
+  },
+  {
+   "number": "4",
+   "heading": "Holding of foreign exchange, etc"
+  },
+  {
+   "number": "5",
+   "heading": "Current account transactions"
+  },
+  {
+   "number": "6",
+   "heading": "Capital account transactions"
+  },
+  {
+   "number": "7",
+   "heading": "Export of goods and services"
+  },
+  {
+   "number": "8",
+   "heading": "Realisation and repatriation of foreign exchange"
+  },
+  {
+   "number": "9",
+   "heading": "Exemption from realisation and repatriation in certain cases"
+  },
+  {
+   "number": "10",
+   "heading": "Authorised person"
+  },
+  {
+   "number": "11",
+   "heading": "Reserve Bank’s powers to issue directions to authorised person"
+  },
+  {
+   "number": "12",
+   "heading": "Power of Reserve Bank to inspect authorised person"
+  },
+  {
+   "number": "13",
+   "heading": "Penalties"
+  },
+  {
+   "number": "14",
+   "heading": "Enforcement of the orders of Adjudicating Authority"
+  },
+  {
+   "number": "14A",
+   "heading": "Power of recover arrears of penalty"
+  },
+  {
+   "number": "15",
+   "heading": "Power to compound contravention"
+  },
+  {
+   "number": "16",
+   "heading": "Appointment of Adjudicating Authority"
+  },
+  {
+   "number": "17",
+   "heading": "Appeal to Special Director (Appeals)"
+  },
+  {
+   "number": "18",
+   "heading": "Appellate Tribunal"
+  },
+  {
+   "number": "19",
+   "heading": "Appeal to Appellate Tribunal"
+  },
+  {
+   "number": "20",
+   "heading": "[Omitted.]"
+  },
+  {
+   "number": "21",
+   "heading": "Qualifications, for appointment of Special Director (Appeals)"
+  },
+  {
+   "number": "22",
+   "heading": "[Omitted.]"
+  },
+  {
+   "number": "23",
+   "heading": "Terms and conditions of service Special Director (Appeals)"
+  },
+  {
+   "number": "24",
+   "heading": "[Omitted.]"
+  },
+  {
+   "number": "25",
+   "heading": "[Omitted.]"
+  },
+  {
+   "number": "26",
+   "heading": "[Omitted.]"
+  },
+  {
+   "number": "27",
+   "heading": "Staff of Special Director (Appeals)"
+  },
+  {
+   "number": "28",
+   "heading": "Procedure and powers of Appellate Tribunal and Special Director (Appeals)"
+  },
+  {
+   "number": "29",
+   "heading": "[Omitted.]"
+  },
+  {
+   "number": "30",
+   "heading": "[Omitted.]"
+  },
+  {
+   "number": "31",
+   "heading": "[Omitted.]"
+  },
+  {
+   "number": "32",
+   "heading": "Right of appellant to take assistance of legal practitioner or chartered accountant and of Government, to appoint presenting officers"
+  },
+  {
+   "number": "33",
+   "heading": "Officers and employees, etc., to be public servant"
+  },
+  {
+   "number": "34",
+   "heading": "Civil court not to have jurisdiction"
+  },
+  {
+   "number": "35",
+   "heading": "Appeal to High Court"
+  },
+  {
+   "number": "36",
+   "heading": "Directorate of Enforcement"
+  },
+  {
+   "number": "37",
+   "heading": "Power of search, seizure, etc"
+  },
+  {
+   "number": "37A",
+   "heading": "Special provisions relating to assets held outside India in contravention of section 4"
+  },
+  {
+   "number": "38",
+   "heading": "Empowering other officers"
+  },
+  {
+   "number": "39",
+   "heading": "Presumption as to documents in certain cases"
+  },
+  {
+   "number": "40",
+   "heading": "Suspension of operation of this Act"
+  },
+  {
+   "number": "41",
+   "heading": "Power of Central Government to give directions"
+  },
+  {
+   "number": "42",
+   "heading": "Contravention by companies"
+  },
+  {
+   "number": "43",
+   "heading": "Death or insolvency in certain cases"
+  },
+  {
+   "number": "44",
+   "heading": "Bar of legal proceedings"
+  },
+  {
+   "number": "44A",
+   "heading": "Powers of Reserve Bank not to apply to International Financial Services Centre"
+  },
+  {
+   "number": "45",
+   "heading": "Removal of difficulties"
+  },
+  {
+   "number": "46",
+   "heading": "Power to make rules"
+  },
+  {
+   "number": "47",
+   "heading": "Power to make regulations"
+  },
+  {
+   "number": "48",
+   "heading": "Rules and regulations to be laid before Parliament"
+  },
+  {
+   "number": "49",
+   "heading": "Repeal and saving"
+  }
+ ],
+ "provisions": [
+  {
+   "id": "fema-1999/preamble",
+   "kind": "preamble",
+   "text": "An Act to consolidate and amend the law relating to foreign exchange with the objective of facilitating external trade and payments and for promoting the orderly development and maintenance of foreign exchange market in India. BE it enacted by Parliament in the Fiftieth Year of the Republic of India as follows:—",
+   "pdf_page": 5
+  },
+  {
+   "id": "fema-1999/ch1",
+   "kind": "chapter",
+   "number": "I",
+   "heading": "PRELIMINARY",
+   "pdf_page": 5,
+   "children": [
+    {
+     "id": "fema-1999/s1",
+     "kind": "section",
+     "number": "1",
+     "heading": "Short title, extent, application and commencement",
+     "pdf_page": 5,
+     "children": [
+      {
+       "id": "fema-1999/s1/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "This Act may be called the Foreign Exchange Management Act, 1999.",
+       "pdf_page": 5
+      },
+      {
+       "id": "fema-1999/s1/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "It extends to the whole of India.",
+       "pdf_page": 5
+      },
+      {
+       "id": "fema-1999/s1/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "It shall also apply to all branches, offices and agencies outside India owned or controlled by a person resident in India and also to any contravention thereunder committed outside India by any person to whom this Act applies.",
+       "pdf_page": 5
+      },
+      {
+       "id": "fema-1999/s1/4",
+       "kind": "subsection",
+       "number": "4",
+       "text": "It shall come into force on such date as the Central Government may, by notification in the Official Gazette, appoint:",
+       "pdf_page": 5,
+       "amendment_notes": [
+        "1st June, 2000, vide notification no. G.S.R. 371(E), dated 1st May, 2000, see Gazette of India, Extraordinary, Part II, sec. 3(i)."
+       ],
+       "children": [
+        {
+         "id": "fema-1999/s1/4/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that different dates may be appointed for different provisions of this Act and any reference in any such provision to the commencement of this Act shall be construed as a reference to the coming into force of that provision.",
+         "pdf_page": 5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "fema-1999/s2",
+     "kind": "section",
+     "number": "2",
+     "heading": "Definitions",
+     "text": "In this Act, unless the context otherwise requires,—",
+     "pdf_page": 5,
+     "children": [
+      {
+       "id": "fema-1999/s2/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "“Adjudicating Authority” means an officer authorised under sub-section (1) of section 16;",
+       "pdf_page": 5
+      },
+      {
+       "id": "fema-1999/s2/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "“Appellate Tribunal” means the Appellate Tribunal referred to in section 18;",
+       "pdf_page": 5,
+       "amendment_notes": [
+        "Subs. by Act 7 of 2017, s. 165, for cl. (b) (w.e.f. 26-5-2017)."
+       ]
+      },
+      {
+       "id": "fema-1999/s2/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "“authorised person” means an authorised dealer, money changer, off-shore banking unit or any other person for the time being authorised under sub-section (1) of section 10 to deal in foreign exchange or foreign securities;",
+       "pdf_page": 5,
+       "children": [
+        {
+         "id": "fema-1999/s2/c/cc",
+         "kind": "subclause",
+         "number": "cc",
+         "text": "“Authorised Officer” means an officer of the Directorate of Enforcement authorised by the Central Government under section 37A;",
+         "pdf_page": 5,
+         "amendment_notes": [
+          "Ins. by Act 20 of 2015, s. 138 (w.e.f. 9-9-2015)."
+         ]
+        }
+       ]
+      },
+      {
+       "id": "fema-1999/s2/d",
+       "kind": "clause",
+       "number": "d",
+       "text": "“Bench” means a Bench of the Appellate Tribunal;",
+       "pdf_page": 5
+      },
+      {
+       "id": "fema-1999/s2/e",
+       "kind": "clause",
+       "number": "e",
+       "text": "“capital account transaction” means a transaction which alters the assets or liabilities, including contingent liabilities, outside India of persons resident in India or assets or liabilities in India of persons resident outside India, and includes transactions referred to in sub-section (3) of section 6;",
+       "pdf_page": 5
+      },
+      {
+       "id": "fema-1999/s2/f",
+       "kind": "clause",
+       "number": "f",
+       "text": "“Chairperson” means the Chairperson of the Appellate Tribunal;",
+       "pdf_page": 5
+      },
+      {
+       "id": "fema-1999/s2/g",
+       "kind": "clause",
+       "number": "g",
+       "text": "“chartered accountant” shall have the meaning assigned to it in clause (b) of sub-section (1) of section 2 of the Chartered Accountants Act, 1949 (38 of 1949);",
+       "pdf_page": 5
+      },
+      {
+       "id": "fema-1999/s2/gg",
+       "kind": "clause",
+       "number": "gg",
+       "text": "“Competent Authority” means the Authority appointed by the Central Government under sub-section (2) of section 37A;",
+       "pdf_page": 5,
+       "amendment_notes": [
+        "Ins. by Act 20 of 2015, s. 138 (w.e.f. 9-9-2015)."
+       ]
+      },
+      {
+       "id": "fema-1999/s2/h",
+       "kind": "clause",
+       "number": "h",
+       "text": "“currency” includes all currency notes, postal notes, postal orders, money orders, cheques, drafts, travellers cheques, letters of credit, bills of exchange and promissory notes, credit cards or such other similar instruments, as may be notified by the Reserve Bank;",
+       "pdf_page": 5
+      },
+      {
+       "id": "fema-1999/s2/i",
+       "kind": "clause",
+       "number": "i",
+       "text": "“currency notes” means and includes cash in the form of coins and bank notes;",
+       "pdf_page": 6
+      },
+      {
+       "id": "fema-1999/s2/j",
+       "kind": "clause",
+       "number": "j",
+       "text": "“current account transaction” means a transaction other than a capital account transaction and without prejudice to the generality of the foregoing such transaction includes,—",
+       "pdf_page": 6,
+       "children": [
+        {
+         "id": "fema-1999/s2/j/i",
+         "kind": "subclause",
+         "number": "i",
+         "text": "payments due in connection with foreign trade, other current business, services, and short-term banking and credit facilities in the ordinary course of business,",
+         "pdf_page": 6
+        },
+        {
+         "id": "fema-1999/s2/j/ii",
+         "kind": "subclause",
+         "number": "ii",
+         "text": "payments due as interest on loans and as net income from investments,",
+         "pdf_page": 6
+        },
+        {
+         "id": "fema-1999/s2/j/iii",
+         "kind": "subclause",
+         "number": "iii",
+         "text": "remittances for living expenses of parents, spouse and children residing abroad, and",
+         "pdf_page": 6
+        },
+        {
+         "id": "fema-1999/s2/j/iv",
+         "kind": "subclause",
+         "number": "iv",
+         "text": "expenses in connection with foreign travel, education and medical care of parents, spouse and children;",
+         "pdf_page": 6
+        }
+       ]
+      },
+      {
+       "id": "fema-1999/s2/k",
+       "kind": "clause",
+       "number": "k",
+       "text": "“Director of Enforcement” means the Director of Enforcement appointed under sub-section (1) of section 36;",
+       "pdf_page": 6
+      },
+      {
+       "id": "fema-1999/s2/l",
+       "kind": "clause",
+       "number": "l",
+       "text": "“export”, with its grammatical variations and cognate expressions, means—",
+       "pdf_page": 6,
+       "children": [
+        {
+         "id": "fema-1999/s2/l/i",
+         "kind": "subclause",
+         "number": "i",
+         "text": "the taking out of India to a place outside India any goods,",
+         "pdf_page": 6
+        },
+        {
+         "id": "fema-1999/s2/l/ii",
+         "kind": "subclause",
+         "number": "ii",
+         "text": "provision of services from India to any person outside India;",
+         "pdf_page": 6
+        }
+       ]
+      },
+      {
+       "id": "fema-1999/s2/m",
+       "kind": "clause",
+       "number": "m",
+       "text": "“foreign currency” means any currency other than Indian currency;",
+       "pdf_page": 6
+      },
+      {
+       "id": "fema-1999/s2/n",
+       "kind": "clause",
+       "number": "n",
+       "text": "“foreign exchange” means foreign currency and includes,—",
+       "pdf_page": 6,
+       "children": [
+        {
+         "id": "fema-1999/s2/n/i",
+         "kind": "subclause",
+         "number": "i",
+         "text": "deposits, credits and balances payable in any foreign currency,",
+         "pdf_page": 6
+        },
+        {
+         "id": "fema-1999/s2/n/ii",
+         "kind": "subclause",
+         "number": "ii",
+         "text": "drafts, travellers cheques, letters of credit or bills of exchange, expressed or drawn in Indian currency but payable in any foreign currency,",
+         "pdf_page": 6
+        },
+        {
+         "id": "fema-1999/s2/n/iii",
+         "kind": "subclause",
+         "number": "iii",
+         "text": "drafts, travellers cheques, letters of credit or bills of exchange drawn by banks, institutions or persons outside India, but payable in Indian currency;",
+         "pdf_page": 6
+        }
+       ]
+      },
+      {
+       "id": "fema-1999/s2/o",
+       "kind": "clause",
+       "number": "o",
+       "text": "“foreign security” means any security, in the form of shares, stocks, bonds, debentures or any other instrument denominated or expressed in foreign currency and includes securities expressed in foreign currency, but where redemption or any form of return such as interest or dividends is payable in Indian currency;",
+       "pdf_page": 6
+      },
+      {
+       "id": "fema-1999/s2/p",
+       "kind": "clause",
+       "number": "p",
+       "text": "“import”, with its grammatical variations and cognate expressions, means bringing into India any goods or services;",
+       "pdf_page": 6
+      },
+      {
+       "id": "fema-1999/s2/q",
+       "kind": "clause",
+       "number": "q",
+       "text": "“Indian currency” means currency which is expressed or drawn in Indian rupees but does not include special bank notes and special one rupee notes issued under section 28A of the Reserve Bank of India Act, 1934 (2 of 1934);",
+       "pdf_page": 6
+      },
+      {
+       "id": "fema-1999/s2/r",
+       "kind": "clause",
+       "number": "r",
+       "text": "“legal practitioner” shall have the meaning assigned to it in clause (i) of sub-section (1) of section 2 of the Advocates Act, 1961 (25 of 1961);",
+       "pdf_page": 6
+      },
+      {
+       "id": "fema-1999/s2/s",
+       "kind": "clause",
+       "number": "s",
+       "text": "“Member” means a Member of the Appellate Tribunal and includes the Chairperson thereof;",
+       "pdf_page": 6
+      },
+      {
+       "id": "fema-1999/s2/t",
+       "kind": "clause",
+       "number": "t",
+       "text": "“notify” means to notify in the Official Gazette and the expression “notification” shall be construed accordingly;",
+       "pdf_page": 6
+      },
+      {
+       "id": "fema-1999/s2/u",
+       "kind": "clause",
+       "number": "u",
+       "text": "“person” includes—",
+       "pdf_page": 6,
+       "children": [
+        {
+         "id": "fema-1999/s2/u/i",
+         "kind": "subclause",
+         "number": "i",
+         "text": "an individual,",
+         "pdf_page": 6
+        },
+        {
+         "id": "fema-1999/s2/u/ii",
+         "kind": "subclause",
+         "number": "ii",
+         "text": "a Hindu undivided family,",
+         "pdf_page": 6
+        },
+        {
+         "id": "fema-1999/s2/u/iii",
+         "kind": "subclause",
+         "number": "iii",
+         "text": "a company,",
+         "pdf_page": 6
+        },
+        {
+         "id": "fema-1999/s2/u/iv",
+         "kind": "subclause",
+         "number": "iv",
+         "text": "a firm,",
+         "pdf_page": 6
+        },
+        {
+         "id": "fema-1999/s2/u/v",
+         "kind": "subclause",
+         "number": "v",
+         "text": "an association of persons or a body of individuals, whether incorporated or not,",
+         "pdf_page": 6
+        },
+        {
+         "id": "fema-1999/s2/u/vi",
+         "kind": "subclause",
+         "number": "vi",
+         "text": "every artificial juridical person, not falling within any of the preceding sub-clauses, and",
+         "pdf_page": 6
+        },
+        {
+         "id": "fema-1999/s2/u/vii",
+         "kind": "subclause",
+         "number": "vii",
+         "text": "any agency, office or branch owned or controlled by such person;",
+         "pdf_page": 6
+        }
+       ]
+      },
+      {
+       "id": "fema-1999/s2/v",
+       "kind": "clause",
+       "number": "v",
+       "text": "“person resident in India” means—",
+       "pdf_page": 7,
+       "children": [
+        {
+         "id": "fema-1999/s2/v/i",
+         "kind": "subclause",
+         "number": "i",
+         "text": "a person residing in India for more than one hundred and eighty-two days during the course of the preceding financial year but does not include—",
+         "pdf_page": 7,
+         "children": [
+          {
+           "id": "fema-1999/s2/v/i/a",
+           "kind": "paragraph",
+           "number": "A",
+           "text": "a person who has gone out of India or who stays outside India, in either case—",
+           "pdf_page": 7
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "fema-1999/s2/a-2",
+       "kind": "clause",
+       "number": "a",
+       "text": "for or on taking up employment outside India, or",
+       "pdf_page": 7
+      },
+      {
+       "id": "fema-1999/s2/b-2",
+       "kind": "clause",
+       "number": "b",
+       "text": "for carrying on outside India a business or vocation outside India, or",
+       "pdf_page": 7
+      },
+      {
+       "id": "fema-1999/s2/c-2",
+       "kind": "clause",
+       "number": "c",
+       "text": "for any other purpose, in such circumstances as would indicate his intention to stay outside India for an uncertain period;",
+       "pdf_page": 7,
+       "children": [
+        {
+         "id": "fema-1999/s2/c-2/b",
+         "kind": "paragraph",
+         "number": "B",
+         "text": "a person who has come to or stays in India, in either case, otherwise than—",
+         "pdf_page": 7
+        }
+       ]
+      },
+      {
+       "id": "fema-1999/s2/a-3",
+       "kind": "clause",
+       "number": "a",
+       "text": "for or on taking up employment in India, or",
+       "pdf_page": 7
+      },
+      {
+       "id": "fema-1999/s2/b-3",
+       "kind": "clause",
+       "number": "b",
+       "text": "for carrying on in India a business or vocation in India, or",
+       "pdf_page": 7
+      },
+      {
+       "id": "fema-1999/s2/c-3",
+       "kind": "clause",
+       "number": "c",
+       "text": "for any other purpose, in such circumstances as would indicate his intention to stay in India for an uncertain period;",
+       "pdf_page": 7,
+       "children": [
+        {
+         "id": "fema-1999/s2/c-3/ii",
+         "kind": "subclause",
+         "number": "ii",
+         "text": "any person or body corporate registered or incorporated in India,",
+         "pdf_page": 7
+        },
+        {
+         "id": "fema-1999/s2/c-3/iii",
+         "kind": "subclause",
+         "number": "iii",
+         "text": "an office, branch or agency in India owned or controlled by a person resident outside India,",
+         "pdf_page": 7
+        },
+        {
+         "id": "fema-1999/s2/c-3/iv",
+         "kind": "subclause",
+         "number": "iv",
+         "text": "an office, branch or agency outside India owned or controlled by a person resident in India;",
+         "pdf_page": 7
+        }
+       ]
+      },
+      {
+       "id": "fema-1999/s2/w",
+       "kind": "clause",
+       "number": "w",
+       "text": "“person resident outside India” means a person who is not resident in India;",
+       "pdf_page": 7
+      },
+      {
+       "id": "fema-1999/s2/x",
+       "kind": "clause",
+       "number": "x",
+       "text": "“prescribed” means prescribed by rules made under this Act;",
+       "pdf_page": 7
+      },
+      {
+       "id": "fema-1999/s2/y",
+       "kind": "clause",
+       "number": "y",
+       "text": "“repatriate to India” means bringing into India the realised foreign exchange and—",
+       "pdf_page": 7,
+       "children": [
+        {
+         "id": "fema-1999/s2/y/i",
+         "kind": "subclause",
+         "number": "i",
+         "text": "the selling of such foreign exchange to an authorised person in India in exchange for rupees, or",
+         "pdf_page": 7
+        },
+        {
+         "id": "fema-1999/s2/y/ii",
+         "kind": "subclause",
+         "number": "ii",
+         "text": "the holding of realised amount in an account with an authorised person in India to the extent notified by the Reserve Bank, and includes use of the realised amount for discharge of a debt or liability denominated in foreign exchange and the expression “repatriation” shall be construed accordingly;",
+         "pdf_page": 7
+        }
+       ]
+      },
+      {
+       "id": "fema-1999/s2/z",
+       "kind": "clause",
+       "number": "z",
+       "text": "“Reserve Bank” means the Reserve Bank of India constituted under sub-section (1) of section 3 of the Reserve Bank of India Act, 1934 (2 of 1934);",
+       "pdf_page": 7
+      },
+      {
+       "id": "fema-1999/s2/za",
+       "kind": "clause",
+       "number": "za",
+       "text": "“security” means shares, stocks, bonds and debentures, Government securities as defined in the Public Debt Act, 1944 (18 of 1944), savings certificates to which the Government Savings Certificates Act, 1959 (46 of 1959) applies, deposit receipts in respect of deposits of securities and units of the Unit Trust of India established under sub-section (1) of section 3 of the Unit Trust of India Act, 1963 (52 of 1963)* or of any mutual fund and includes certificates of title to securities, but does not include bills of exchange or promissory notes other than Government promissory notes or any other instruments which may be notified by the Reserve Bank as security for the purposes of this Act;",
+       "pdf_page": 7
+      },
+      {
+       "id": "fema-1999/s2/zb",
+       "kind": "clause",
+       "number": "zb",
+       "text": "“service” means service of any description which is made available to potential users and includes the provision of facilities in connection with banking, financing, insurance, medical assistance, legal assistance, chit fund, real estate, transport, processing, supply of electrical or other energy, boarding or lodging or both, entertainment, amusement or the purveying of news or other information, but does not include the rendering of any service free of charge or under a contract of personal service;",
+       "pdf_page": 7
+      },
+      {
+       "id": "fema-1999/s2/zc",
+       "kind": "clause",
+       "number": "zc",
+       "text": "“Special Director (Appeals)” means an officer appointed under section 17;",
+       "pdf_page": 7,
+       "amendment_notes": [
+        "Subs. by Act 7 of 2017, s.165, for “section 18” (w.e.f. 26-5-2017). *Now see the Unit Trust of India (transfer of Undertaking of Repeal) Act, 2002 (58 of 2002)."
+       ]
+      },
+      {
+       "id": "fema-1999/s2/zd",
+       "kind": "clause",
+       "number": "zd",
+       "text": "“specify” means to specify by regulations made under this Act and the expression “specified” shall be construed accordingly;",
+       "pdf_page": 8
+      },
+      {
+       "id": "fema-1999/s2/ze",
+       "kind": "clause",
+       "number": "ze",
+       "text": "“transfer” includes sale, purchase, exchange, mortgage, pledge, gift, loan or any other form of transfer of right, title, possession or lien.",
+       "pdf_page": 8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fema-1999/ch2",
+   "kind": "chapter",
+   "number": "II",
+   "heading": "REGULATION AND MANAGEMENT OF FOREIGN EXCHANGE",
+   "pdf_page": 8,
+   "children": [
+    {
+     "id": "fema-1999/s3",
+     "kind": "section",
+     "number": "3",
+     "heading": "Dealing in foreign exchange, etc",
+     "text": "Save as otherwise provided in this Act, rules or regulations made thereunder, or with the general or special permission of the Reserve Bank, no person shall—",
+     "pdf_page": 8,
+     "children": [
+      {
+       "id": "fema-1999/s3/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "deal in or transfer any foreign exchange or foreign security to any person not being an authorised person;",
+       "pdf_page": 8
+      },
+      {
+       "id": "fema-1999/s3/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "make any payment to or for the credit of any person resident outside India in any manner;",
+       "pdf_page": 8
+      },
+      {
+       "id": "fema-1999/s3/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "receive otherwise through an authorised person, any payment by order or on behalf of any person resident outside India in any manner;",
+       "pdf_page": 8,
+       "children": [
+        {
+         "id": "fema-1999/s3/c/explanation-1",
+         "kind": "explanation",
+         "text": "For the purpose of this clause, where any person in, or resident in, India receives any payment by order or on behalf of any person resident outside India through any other person (including an authorised person) without a corresponding inward remittance from any place outside India, then, such person shall be deemed to have received such payment otherwise than through an authorised person;",
+         "pdf_page": 8
+        }
+       ]
+      },
+      {
+       "id": "fema-1999/s3/d",
+       "kind": "clause",
+       "number": "d",
+       "text": "enter into any financial transaction in India as consideration for or in association with acquisition or creation or transfer of a right to acquire, any asset outside India by any person.",
+       "pdf_page": 8
+      },
+      {
+       "id": "fema-1999/s3/explanation-1",
+       "kind": "explanation",
+       "text": "For the purpose of this clause, “financial transaction” means making any payment to, or for the credit of any person, or receiving any payment for, by order or on behalf of any person, or drawing, issuing or negotiating any bill of exchange or promissory note, or transferring any security or acknowledging any debt.",
+       "pdf_page": 8
+      }
+     ]
+    },
+    {
+     "id": "fema-1999/s4",
+     "kind": "section",
+     "number": "4",
+     "heading": "Holding of foreign exchange, etc",
+     "text": "Save as otherwise provided in this Act, no person resident in India shall acquire, hold, own, possess or transfer any foreign exchange, foreign security or any immovable property situated outside India.",
+     "pdf_page": 8
+    },
+    {
+     "id": "fema-1999/s5",
+     "kind": "section",
+     "number": "5",
+     "heading": "Current account transactions",
+     "text": "Any person may sell or draw foreign exchange to or from an authorised person if such sale or drawal is a current account transaction:",
+     "pdf_page": 8,
+     "children": [
+      {
+       "id": "fema-1999/s5/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that the Central Government may, in public interest and in consultation with the Reserve Bank, impose such reasonable restrictions for current account transactions as may be prescribed.",
+       "pdf_page": 8
+      }
+     ]
+    },
+    {
+     "id": "fema-1999/s6",
+     "kind": "section",
+     "number": "6",
+     "heading": "Capital account transactions",
+     "pdf_page": 8,
+     "children": [
+      {
+       "id": "fema-1999/s6/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "Subject to the provisions of sub-section (2), any person may sell or draw foreign exchange to or from an authorised person for a capital account transaction.",
+       "pdf_page": 8
+      },
+      {
+       "id": "fema-1999/s6/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The Reserve Bank may, in consultation with the Central Government, specify—",
+       "pdf_page": 8,
+       "children": [
+        {
+         "id": "fema-1999/s6/2/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "any class or classes of capital account transactions, involving debt instruments, which are permissible;",
+         "pdf_page": 8,
+         "amendment_notes": [
+          "Subs. by Act 20 of 2015, s. 139, for Cl. (a) (w.e.f. 15-10-2019)."
+         ]
+        },
+        {
+         "id": "fema-1999/s6/2/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "the limit up to which foreign exchange shall be admissible for such transactions:",
+         "pdf_page": 8
+        },
+        {
+         "id": "fema-1999/s6/2/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "any conditions which may be placed on such transactions;",
+         "pdf_page": 8,
+         "amendment_notes": [
+          "Ins. by s. 139, ibid. (w.e.f. 15-10-2019)."
+         ]
+        },
+        {
+         "id": "fema-1999/s6/2/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that the Reserve Bank or the Central Government shall not impose any restrictions on the drawal of foreign exchange for payment due on account of amortisation of loans or for depreciation of direct investments in the ordinary course of business.",
+         "pdf_page": 8,
+         "amendment_notes": [
+          "Subs. by s. 139, ibid., for proviso (w.e.f. 15-10-2019)."
+         ]
+        }
+       ]
+      },
+      {
+       "id": "fema-1999/s6/2a",
+       "kind": "subsection",
+       "number": "2A",
+       "text": "The Central Government may, in consultation with the Reserve Bank, prescribe—",
+       "pdf_page": 9,
+       "amendment_notes": [
+        "Ins. by Act 20 of 2015, s. 139 (w.e.f. 15-10-2019)."
+       ],
+       "children": [
+        {
+         "id": "fema-1999/s6/2a/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "any class or classes of capital account transactions, not involving debt instruments, which are permissible;",
+         "pdf_page": 9
+        },
+        {
+         "id": "fema-1999/s6/2a/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "the limit up to which foreign exchange shall be admissible for such transactions; and",
+         "pdf_page": 9
+        },
+        {
+         "id": "fema-1999/s6/2a/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "any conditions which may be placed on such transactions.",
+         "pdf_page": 9,
+         "amendment_notes": [
+          "Sub-section (3) omitted by s. 139, ibid. (w.e.f. 15-10-2019)."
+         ]
+        }
+       ]
+      },
+      {
+       "id": "fema-1999/s6/4",
+       "kind": "subsection",
+       "number": "4",
+       "text": "A person resident in India may hold, own, transfer or invest in foreign currency, foreign security or any immovable property situated outside India if such currency, security or property was acquired, held or owned by such person when he was resident outside India or inherited from a person who was resident outside India.",
+       "pdf_page": 9
+      },
+      {
+       "id": "fema-1999/s6/5",
+       "kind": "subsection",
+       "number": "5",
+       "text": "A person resident outside India may hold, own, transfer or invest in Indian currency, security or any immovable property situated in India if such currency, security or property was acquired, held or owned by such person when he was resident in India or inherited from a person who was resident in India.",
+       "pdf_page": 9
+      },
+      {
+       "id": "fema-1999/s6/6",
+       "kind": "subsection",
+       "number": "6",
+       "text": "Without prejudice to the provisions of this section, the Reserve Bank may, by regulation, prohibit, restrict, or regulate establishment in India of a branch, office or other place of business by a person resident outside India, for carrying on any activity relating to such branch, office or other place of business.",
+       "pdf_page": 9
+      },
+      {
+       "id": "fema-1999/s6/7",
+       "kind": "subsection",
+       "number": "7",
+       "text": "For the purposes of this section, the term “debt instruments” shall mean, such instruments as may be determined by the Central Government in consultation with the Reserve Bank.",
+       "pdf_page": 9,
+       "amendment_notes": [
+        "Ins. by s. 139, ibid. (w.e.f. 15-10-2019)."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "fema-1999/s7",
+     "kind": "section",
+     "number": "7",
+     "heading": "Export of goods and services",
+     "pdf_page": 9,
+     "children": [
+      {
+       "id": "fema-1999/s7/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "Every exporter of goods shall—",
+       "pdf_page": 9,
+       "children": [
+        {
+         "id": "fema-1999/s7/1/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "furnish to the Reserve Bank or to such other authority a declaration in such form and in such manner as may be specified, containing true and correct material particulars, including the amount representing the full export value or, if the full export value of the goods is not ascertainable at the time of export, the value which the exporter, having regard to the prevailing market conditions, expects to receive on the sale of the goods in a market outside India;",
+         "pdf_page": 9
+        },
+        {
+         "id": "fema-1999/s7/1/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "furnish to the Reserve Bank such other information as may be required by the Reserve Bank for the purpose of ensuring the realisation of the export proceeds by such exporter.",
+         "pdf_page": 9
+        }
+       ]
+      },
+      {
+       "id": "fema-1999/s7/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The Reserve Bank may, for the purpose of ensuring that the full export value of the goods or such reduced value of the goods as the Reserve Bank determines, having regard to the prevailing market conditions, is received without any delay, direct any exporter to comply with such requirements as it deems fit.",
+       "pdf_page": 9
+      },
+      {
+       "id": "fema-1999/s7/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "Every exporter of services shall furnish to the Reserve Bank or to such other authorities a declaration in such form and in such manner as may be specified, containing the true and correct material particulars in relation to payment for such services.",
+       "pdf_page": 9
+      }
+     ]
+    },
+    {
+     "id": "fema-1999/s8",
+     "kind": "section",
+     "number": "8",
+     "heading": "Realisation and repatriation of foreign exchange",
+     "text": "Save as otherwise provided in this Act, where any amount of foreign exchange is due or has accrued to any person resident in India, such person shall take all reasonable steps to realise and repatriate to India such foreign exchange within such period and in such manner as may be specified by the Reserve Bank.",
+     "pdf_page": 9
+    },
+    {
+     "id": "fema-1999/s9",
+     "kind": "section",
+     "number": "9",
+     "heading": "Exemption from realisation and repatriation in certain cases",
+     "text": "The provisions of sections 4 and 8 shall not apply to the following, namely:—",
+     "pdf_page": 9,
+     "children": [
+      {
+       "id": "fema-1999/s9/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "possession of foreign currency or foreign coins by any person up to such limit as the Reserve Bank may specify;",
+       "pdf_page": 9
+      },
+      {
+       "id": "fema-1999/s9/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "foreign currency account held or operated by such person or class of persons and the limit up to which the Reserve Bank may specify;",
+       "pdf_page": 10
+      },
+      {
+       "id": "fema-1999/s9/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "foreign exchange acquired or received before the 8th day of July, 1947 or any income arising or accruing thereon which is held outside India by any person in pursuance of a general or special permission granted by the Reserve Bank;",
+       "pdf_page": 10
+      },
+      {
+       "id": "fema-1999/s9/d",
+       "kind": "clause",
+       "number": "d",
+       "text": "foreign exchange held by a person resident in India up to such limit as the Reserve Bank may specify, if such foreign exchange was acquired by way of gift or inheritance from a person referred to in clause (c), including any income arising therefrom;",
+       "pdf_page": 10
+      },
+      {
+       "id": "fema-1999/s9/e",
+       "kind": "clause",
+       "number": "e",
+       "text": "foreign exchange acquired from employment, business, trade, vocation, services, honorarium, gifts, inheritance or any other legitimate means up to such limit as the Reserve Bank may specify; and",
+       "pdf_page": 10
+      },
+      {
+       "id": "fema-1999/s9/f",
+       "kind": "clause",
+       "number": "f",
+       "text": "such other receipts in foreign exchange as the Reserve Bank may specify.",
+       "pdf_page": 10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fema-1999/ch3",
+   "kind": "chapter",
+   "number": "III",
+   "heading": "AUTHORISED PERSON",
+   "pdf_page": 10,
+   "children": [
+    {
+     "id": "fema-1999/s10",
+     "kind": "section",
+     "number": "10",
+     "heading": "Authorised person",
+     "pdf_page": 10,
+     "children": [
+      {
+       "id": "fema-1999/s10/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The Reserve Bank may, on an application made to it in this behalf, authorise any person to be known as authorised person to deal in foreign exchange or in foreign securities, as an authorised dealer, money changer or off-shore banking unit or in any other manner as it deems fit.",
+       "pdf_page": 10
+      },
+      {
+       "id": "fema-1999/s10/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "An authorisation under this section shall be in writing and shall be subject to the conditions laid down therein.",
+       "pdf_page": 10
+      },
+      {
+       "id": "fema-1999/s10/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "An authorisation granted under sub-section (1) may be revoked by the Reserve Bank at any time if the Reserve Bank is satisfied that—",
+       "pdf_page": 10,
+       "children": [
+        {
+         "id": "fema-1999/s10/3/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "it is in public interest so to do; or",
+         "pdf_page": 10
+        },
+        {
+         "id": "fema-1999/s10/3/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "the authorised person has failed to comply with the condition subject to which the authorisation was granted or has contravened any of the provisions of the Act or any rule, regulation, notification, direction or order made thereunder:",
+         "pdf_page": 10
+        },
+        {
+         "id": "fema-1999/s10/3/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that no such authorisation shall be revoked on any ground referred to in clause (b) unless the authorised person has been given a reasonable opportunity of making a representation in the matter.",
+         "pdf_page": 10
+        }
+       ]
+      },
+      {
+       "id": "fema-1999/s10/4",
+       "kind": "subsection",
+       "number": "4",
+       "text": "An authorised person shall, in all his dealings in foreign exchange or foreign security, comply with such general or special directions or orders as the Reserve Bank may, from time to time, think fit to give, and, except with the previous permission of the Reserve Bank, an authorised person shall not engage in any transaction involving any foreign exchange or foreign security which is not in conformity with the terms of his authorisation under this section.",
+       "pdf_page": 10
+      },
+      {
+       "id": "fema-1999/s10/5",
+       "kind": "subsection",
+       "number": "5",
+       "text": "An authorised person shall, before undertaking any transaction in foreign exchange on behalf of any person, require that person to make such declaration and to give such information as will reasonably satisfy him that the transaction will not involve, and is not designed for the purpose of any contravention or evasion of the provisions of this Act or of any rule, regulation, notification, direction or order made thereunder, and where the said person refuses to comply with any such requirement or makes only unsatisfactory compliance therewith, the authorised person shall refuse in writing to undertake the transaction and shall, if he has reason to believe that any such contravention or evasion as aforesaid is contemplated by the person, report the matter to the Reserve Bank.",
+       "pdf_page": 10
+      },
+      {
+       "id": "fema-1999/s10/6",
+       "kind": "subsection",
+       "number": "6",
+       "text": "Any person, other than an authorised person, who has acquired or purchased foreign exchange for any purpose mentioned in the declaration made by him to authorised person under sub-section (5) does not use it for such purpose or does not surrender it to authorised person within the specified period or uses the foreign exchange so acquired or purchased for any other purpose for which purchase or acquisition of foreign exchange is not permissible under the provisions of the Act or the rules or regulations or direction or order made thereunder shall be deemed to have committed contravention of the provisions of the Act for the purpose of this section.",
+       "pdf_page": 10
+      }
+     ]
+    },
+    {
+     "id": "fema-1999/s11",
+     "kind": "section",
+     "number": "11",
+     "heading": "Reserve Bank’s powers to issue directions to authorised person",
+     "pdf_page": 11,
+     "children": [
+      {
+       "id": "fema-1999/s11/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The Reserve Bank may, for the purpose of securing compliance with the provisions of this Act and of any rules, regulations, notifications or directions made thereunder, give to the authorised persons any direction in regard to making of payment or the doing or desist from doing any act relating to foreign exchange or foreign security.",
+       "pdf_page": 11
+      },
+      {
+       "id": "fema-1999/s11/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The Reserve Bank may, for the purpose of ensuring the compliance with the provisions of this Act or of any rule, regulation, notification, direction or order made thereunder, direct any authorised person to furnish such information, in such manner, as it deems fit.",
+       "pdf_page": 11
+      },
+      {
+       "id": "fema-1999/s11/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "Where any authorised person contravenes any direction given by the Reserve Bank under this Act or fails to file any return as directed by the Reserve Bank, the Reserve Bank may, after giving reasonable opportunity of being heard, impose on the authorised person a penalty which may extend to ten thousand rupees and in the case of continuing contravention with an additional penalty which may extend to two thousand rupees for every day during which such contravention continues.",
+       "pdf_page": 11
+      }
+     ]
+    },
+    {
+     "id": "fema-1999/s12",
+     "kind": "section",
+     "number": "12",
+     "heading": "Power of Reserve Bank to inspect authorised person",
+     "pdf_page": 11,
+     "children": [
+      {
+       "id": "fema-1999/s12/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The Reserve Bank may, at any time, cause an inspection to be made, by any officer of the Reserve Bank specially authorised in writing by the Reserve Bank in this behalf, of the business of any authorised person as may appear to it to be necessary or expedient for the purpose of—",
+       "pdf_page": 11,
+       "children": [
+        {
+         "id": "fema-1999/s12/1/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "verifying the correctness of any statement, information or particulars furnished to the Reserve Bank;",
+         "pdf_page": 11
+        },
+        {
+         "id": "fema-1999/s12/1/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "obtaining any information or particulars which such authorised person has failed to furnish on being called upon to do so;",
+         "pdf_page": 11
+        },
+        {
+         "id": "fema-1999/s12/1/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "securing compliance with the provisions of this Act or of any rules, regulations, directions or orders made thereunder.",
+         "pdf_page": 11
+        }
+       ]
+      },
+      {
+       "id": "fema-1999/s12/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "It shall be the duty of every authorised person, and where such person is a company or a firm, every director, partner or other officer of such company or firm, as the case may be, to produce to any officer making an inspection under sub-section (1), such books, accounts and other documents in his custody or power and to furnish any statement or information relating to the affairs of such person, company or firm as the said officer may require within such time and in such manner as the said officer may direct.",
+       "pdf_page": 11
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fema-1999/ch4",
+   "kind": "chapter",
+   "number": "IV",
+   "heading": "CONTRAVENTION AND PENALTIES",
+   "pdf_page": 11,
+   "children": [
+    {
+     "id": "fema-1999/s13",
+     "kind": "section",
+     "number": "13",
+     "heading": "Penalties",
+     "pdf_page": 11,
+     "children": [
+      {
+       "id": "fema-1999/s13/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "If any person contravenes any provision of this Act, or contravenes any rule, regulation, notification, direction or order issued in exercise of the powers under this Act, or contravenes any condition subject to which an authorisation is issued by the Reserve Bank, he shall, upon adjudication, be liable to a penalty up to thrice the sum involved in such contravention where such amount is quantifiable, or up to two lakh rupees where the amount is not quantifiable, and where such contravention is a continuing one, further penalty which may extend to five thousand rupees for every day after the first day during which the contravention continues.",
+       "pdf_page": 11
+      },
+      {
+       "id": "fema-1999/s13/1a",
+       "kind": "subsection",
+       "number": "1A",
+       "text": "If any person is found to have acquired any foreign exchange, foreign security or immovable property, situated outside India, of the aggregate value exceeding the threshold prescribed under the proviso to sub-section (1) of section 37A, he shall be liable to a penalty up to three times the sum involved in such contravention and confiscation of the value equivalent, situated in India, the Foreign exchange, foreign security or immovable property.",
+       "pdf_page": 11,
+       "amendment_notes": [
+        "Ins. by Act 20 of 2015, s. 140 (w.e.f. 9-9-2015)."
+       ]
+      },
+      {
+       "id": "fema-1999/s13/1b",
+       "kind": "subsection",
+       "number": "1B",
+       "text": "If the Adjudicating Authority, in a proceeding under sub-section (1A) deems fits, he may, after recording the reasons in writing, recommend for the initiation of prosecution and if the Director of Enforcement is satisfied, he may, after recording the reasons in writing, may direct prosecution by filing a Criminal Complaint against the guilty person by an officer not below the rank of Assistant Director.",
+       "pdf_page": 12
+      },
+      {
+       "id": "fema-1999/s13/1c",
+       "kind": "subsection",
+       "number": "1C",
+       "text": "If any person is found to have acquired any foreign exchange, foreign security or immovable property, situated outside India, of the aggregate value exceeding the threshold prescribed under the proviso to sub-section (1) of section 37A, he shall be, in addition to the penalty imposed under sub-section (1A), punishable with imprisonment for a term which may extend to five years and with fine.",
+       "pdf_page": 12
+      },
+      {
+       "id": "fema-1999/s13/1d",
+       "kind": "subsection",
+       "number": "1D",
+       "text": "No court shall take cognizance of an offence under sub-section (1C) of section 13 except as on complaint in writing by an officer not below the rank of Assistant Director referred to in sub-section (1B).",
+       "pdf_page": 12
+      },
+      {
+       "id": "fema-1999/s13/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Any Adjudicating Authority adjudging any contravention under sub-section (1), may, if he thinks fit in addition to any penalty which he may impose for such contravention direct that any currency, security or any other money or property in respect of which the contravention has taken place shall be confiscated to the Central Government and further direct that the foreign exchange holdings, if any, of the persons committing the contraventions or any part thereof, shall be brought back into India or shall be retained outside India in accordance with the directions made in this behalf.",
+       "pdf_page": 12,
+       "children": [
+        {
+         "id": "fema-1999/s13/2/explanation-1",
+         "kind": "explanation",
+         "text": "For the purposes of this sub-section, “property” in respect of which contravention has taken place, shall include— (a) deposits in a bank, where the said property is converted into such deposits; (b) Indian currency, where the said property is converted into that currency; and (c) any other property which has resulted out of the conversion of that property.",
+         "pdf_page": 12
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "fema-1999/s14",
+     "kind": "section",
+     "number": "14",
+     "heading": "Enforcement of the orders of Adjudicating Authority",
+     "pdf_page": 12,
+     "children": [
+      {
+       "id": "fema-1999/s14/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "Subject to the provisions of sub-section (2) of section 19, if any person fails to make full payment of the penalty imposed on him under section 13 within a period of ninety days from the date on which the notice for payment of such penalty is served on him, he shall be liable to civil imprisonment under this section.",
+       "pdf_page": 12
+      },
+      {
+       "id": "fema-1999/s14/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "No order for the arrest and detention in civil prison of a defaulter shall be made unless the Adjudicating Authority has issued and served a notice upon the defaulter calling upon him to appear before him on the date specified in the notice and to show cause why he should not be committed to the civil prison, and unless the Adjudicating Authority, for reasons in writing, is satisfied—",
+       "pdf_page": 12,
+       "children": [
+        {
+         "id": "fema-1999/s14/2/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "that the defaulter, with the object or effect of obstructing the recovery of penalty, has after the issue of notice by the Adjudicating Authority, dishonestly transferred, concealed, or removed any part of his property, or",
+         "pdf_page": 12
+        },
+        {
+         "id": "fema-1999/s14/2/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "that the defaulter has, or has had since the issuing of notice by the Adjudicating Authority, the means to pay the arrears or some substantial part thereof and refuses or neglects or has refused or neglected to pay the same.",
+         "pdf_page": 12
+        }
+       ]
+      },
+      {
+       "id": "fema-1999/s14/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "Notwithstanding anything contained in sub-section (1), a warrant for the arrest of the defaulter may be issued by the Adjudicating Authority if the Adjudicating Authority is satisfied, by affidavit or otherwise, that with the object or effect of delaying the execution of the certificate the defaulter is likely to abscond or leave the local limits of the jurisdiction of the Adjudicating Authority.",
+       "pdf_page": 12
+      },
+      {
+       "id": "fema-1999/s14/4",
+       "kind": "subsection",
+       "number": "4",
+       "text": "Where appearance is not made pursuant to a notice issued and served under sub-section (1), the Adjudicating Authority may issue a warrant for the arrest of the defaulter.",
+       "pdf_page": 12
+      },
+      {
+       "id": "fema-1999/s14/5",
+       "kind": "subsection",
+       "number": "5",
+       "text": "A warrant of arrest issued by the Adjudicating Authority under sub-section (3) or sub-section (4) may also be executed by any other Adjudicating Authority within whose jurisdiction the defaulter may for the time being be found.",
+       "pdf_page": 12
+      },
+      {
+       "id": "fema-1999/s14/6",
+       "kind": "subsection",
+       "number": "6",
+       "text": "Every person arrested in pursuance of a warrant of arrest under this section shall be brought before the Adjudicating Authority issuing the warrant as soon as practicable and in any event within twenty-four hours of his arrest (exclusive of the time required for the journey):",
+       "pdf_page": 12,
+       "children": [
+        {
+         "id": "fema-1999/s14/6/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that, if the defaulter pays the amount entered in the warrant of arrest as due and the costs of the arrest to the officer arresting him, such officer shall at once release him.",
+         "pdf_page": 13
+        },
+        {
+         "id": "fema-1999/s14/6/explanation-1",
+         "kind": "explanation",
+         "text": "For the purposes of this sub-section, where the defaulter is a Hindu undivided family, the karta thereof shall be deemed to be the defaulter.",
+         "pdf_page": 13
+        }
+       ]
+      },
+      {
+       "id": "fema-1999/s14/7",
+       "kind": "subsection",
+       "number": "7",
+       "text": "When a defaulter appears before the Adjudicating Authority pursuant to a notice to show cause or is brought before the Adjudicating Authority under this section, the Adjudicating Authority shall give the defaulter an opportunity showing cause why he should not be committed to the civil prison.",
+       "pdf_page": 13
+      },
+      {
+       "id": "fema-1999/s14/8",
+       "kind": "subsection",
+       "number": "8",
+       "text": "Pending the conclusion of the inquiry, the Adjudicating Authority may, in his discretion, order the defaulter to be detained in the custody of such officer as the Adjudicating Authority may think fit or release him on his furnishing the security to the satisfaction of the Adjudicating Authority for his appearance as and when required.",
+       "pdf_page": 13
+      },
+      {
+       "id": "fema-1999/s14/9",
+       "kind": "subsection",
+       "number": "9",
+       "text": "Upon the conclusion of the inquiry, the Adjudicating Authority may make an order for the detention of the defaulter in the civil prison and shall in that event cause him to be arrested if he is not already under arrest:",
+       "pdf_page": 13,
+       "children": [
+        {
+         "id": "fema-1999/s14/9/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that in order to give a defaulter an opportunity of satisfying the arrears, the Adjudicating Authority may, before making the order of detention, leave the defaulter in the custody of the officer arresting him or of any other officer for a specified period not exceeding fifteen days, or release him on his furnishing security to the satisfaction of the Adjudicating Authority for his appearance at the expiration of the specified period if the arrears are not satisfied.",
+         "pdf_page": 13
+        }
+       ]
+      },
+      {
+       "id": "fema-1999/s14/10",
+       "kind": "subsection",
+       "number": "10",
+       "text": "When the Adjudicating Authority does not make an order of detention under sub-section (9), he shall, if the defaulter is under arrest, direct his release.",
+       "pdf_page": 13
+      },
+      {
+       "id": "fema-1999/s14/11",
+       "kind": "subsection",
+       "number": "11",
+       "text": "Every person detained in the civil prison in execution of the certificate may be so detained,—",
+       "pdf_page": 13,
+       "children": [
+        {
+         "id": "fema-1999/s14/11/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "where the certificate is for a demand of an amount exceeding rupees one crore, up to three years, and",
+         "pdf_page": 13
+        },
+        {
+         "id": "fema-1999/s14/11/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "in any other case, up to six months:",
+         "pdf_page": 13
+        },
+        {
+         "id": "fema-1999/s14/11/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that he shall be released from such detention on the amount mentioned in the warrant for his detention being paid to the officer-in-charge of the civil prison.",
+         "pdf_page": 13
+        }
+       ]
+      },
+      {
+       "id": "fema-1999/s14/12",
+       "kind": "subsection",
+       "number": "12",
+       "text": "A defaulter released from detention under this section shall not, merely by reason of his release, be discharged from his liability for the arrears, but he shall not be liable to be arrested under the certificate in execution of which he was detained in the civil prison.",
+       "pdf_page": 13
+      },
+      {
+       "id": "fema-1999/s14/13",
+       "kind": "subsection",
+       "number": "13",
+       "text": "A detention order may be executed at any place in India in the manner provided for the execution of warrant of arrest under the Code of Criminal Procedure, 1973 (2 of 1974).",
+       "pdf_page": 13
+      }
+     ]
+    },
+    {
+     "id": "fema-1999/s14a",
+     "kind": "section",
+     "number": "14A",
+     "heading": "Power of recover arrears of penalty",
+     "pdf_page": 13,
+     "amendment_notes": [
+      "Ins. by Act 28 of 2016, s. 229."
+     ],
+     "children": [
+      {
+       "id": "fema-1999/s14a/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "Save as otherwise provided in this Act, the Adjudicating Authority may, by order in writing, authorise an officer of Enforcement not below the rank of Assistant Director to recover any arrears of penalty from any person who fails to make full payment of penalty imposed on him under section 13 within the period of ninety days from the date on which the notice for payment of such penalty is served on him.",
+       "pdf_page": 13
+      },
+      {
+       "id": "fema-1999/s14a/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The officer referred to in sub-section (1) shall exercise all the like powers which are conferred on the income-tax authority in relation to recovery of tax under the Income-tax Act, 1961 (43 of 1961) and the procedure laid down under the Second Schedule to the said Act shall mutatis mutandis apply in relation to recovery of arrears of penalty under this Act.",
+       "pdf_page": 13
+      }
+     ]
+    },
+    {
+     "id": "fema-1999/s15",
+     "kind": "section",
+     "number": "15",
+     "heading": "Power to compound contravention",
+     "pdf_page": 13,
+     "children": [
+      {
+       "id": "fema-1999/s15/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "Any contravention under section 13 may, on an application made by the person committing such contravention, be compounded within one hundred and eighty days from the date of receipt of application by the Director of Enforcement or such other officers of the Directorate of Enforcement and officers of the Reserve Bank as may be authorised in this behalf by the Central Government in such manner as may be prescribed.",
+       "pdf_page": 13
+      },
+      {
+       "id": "fema-1999/s15/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Where a contravention has been compounded under sub-section (1), no proceeding or further proceeding, as the case may be, shall be initiated or continued, as the case may be, against the person committing such contravention under that section, in respect of the contravention so compounded.",
+       "pdf_page": 14
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fema-1999/ch5",
+   "kind": "chapter",
+   "number": "V",
+   "heading": "ADJUDICATION AND APPEAL",
+   "pdf_page": 14,
+   "children": [
+    {
+     "id": "fema-1999/s16",
+     "kind": "section",
+     "number": "16",
+     "heading": "Appointment of Adjudicating Authority",
+     "pdf_page": 14,
+     "children": [
+      {
+       "id": "fema-1999/s16/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "For the purpose of adjudication under section 13, the Central Government may, by an order published in the Official Gazette, appoint as many officers of the Central Government as it may think fit, as the Adjudicating Authorities for holding an inquiry in the manner prescribed after giving the person alleged to have committed contravention under section 13, against whom a complaint has been made under sub-section (3) (hereinafter in this section referred to as the said person) a reasonable opportunity of being heard for the purpose of imposing any penalty:",
+       "pdf_page": 14,
+       "children": [
+        {
+         "id": "fema-1999/s16/1/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that where the Adjudicating Authority is of opinion that the said person is likely to abscond or is likely to evade in any manner, the payment of penalty, if levied, it may direct the said person to furnish a bond or guarantee for such amount and subject to such conditions as it may deem fit.",
+         "pdf_page": 14
+        }
+       ]
+      },
+      {
+       "id": "fema-1999/s16/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The Central Government shall, while appointing the Adjudicating Authorities under sub-section (1), also specify in the order published in the Official Gazette, their respective jurisdictions.",
+       "pdf_page": 14
+      },
+      {
+       "id": "fema-1999/s16/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "No Adjudicating Authority shall hold an enquiry under sub-section (1) except upon a complaint in writing made by any officer authorised by a general or special order by the Central Government.",
+       "pdf_page": 14
+      },
+      {
+       "id": "fema-1999/s16/4",
+       "kind": "subsection",
+       "number": "4",
+       "text": "The said person may appear either in person or take the assistance of a legal practitioner or a chartered accountant of his choice for presenting his case before the Adjudicating Authority.",
+       "pdf_page": 14
+      },
+      {
+       "id": "fema-1999/s16/5",
+       "kind": "subsection",
+       "number": "5",
+       "text": "Every Adjudicating Authority shall have the same powers of a civil court which are conferred on the Appellate Tribunal under sub-section (2) of section 28 and—",
+       "pdf_page": 14,
+       "children": [
+        {
+         "id": "fema-1999/s16/5/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "all proceedings before it shall be deemed to be judicial proceedings within the meaning of sections 193 and 228 of the Indian Penal Code (45 of 1860);",
+         "pdf_page": 14
+        },
+        {
+         "id": "fema-1999/s16/5/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "shall be deemed to be a civil court for the purposes of sections 345 and 346 of the Code of Criminal Procedure, 1973 (2 of 1974).",
+         "pdf_page": 14
+        }
+       ]
+      },
+      {
+       "id": "fema-1999/s16/6",
+       "kind": "subsection",
+       "number": "6",
+       "text": "Every Adjudicating Authority shall deal with the complaint under sub-section (2) as expeditiously as possible and endeavour shall be made to dispose of the complaint finally within one year from the date of receipt of the complaint:",
+       "pdf_page": 14,
+       "children": [
+        {
+         "id": "fema-1999/s16/6/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that where the complaint cannot be disposed of within the said period, the Adjudicating Authority shall record periodically the reasons in writing for not disposing of the complaint within the said period.",
+         "pdf_page": 14
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "fema-1999/s17",
+     "kind": "section",
+     "number": "17",
+     "heading": "Appeal to Special Director (Appeals)",
+     "pdf_page": 14,
+     "children": [
+      {
+       "id": "fema-1999/s17/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The Central Government shall, by notification, appoint one or more Special Directors (Appeals) to hear appeals against the orders of the Adjudicating Authorities under this section and shall also specify in the said notification the matter and places in relation to which the Special Director (Appeals) may exercise jurisdiction.",
+       "pdf_page": 14
+      },
+      {
+       "id": "fema-1999/s17/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Any person aggrieved by an order made by the Adjudicating Authority, being an Assistant Director of Enforcement or a Deputy Director of Enforcement, may prefer an appeal to the Special Director (Appeals).",
+       "pdf_page": 14
+      },
+      {
+       "id": "fema-1999/s17/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "Every appeal under sub-section (1) shall be filed within forty-five days from the date on which the copy of the order made by the Adjudicating Authority is received by the aggrieved person and it shall be in such form, verified in such manner and be accompanied by such fee as may be prescribed:",
+       "pdf_page": 14,
+       "children": [
+        {
+         "id": "fema-1999/s17/3/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that the Special Director (Appeals) may entertain an appeal after the expiry of the said period of forty-five days, if he is satisfied that there was sufficient cause for not filing it within that period.",
+         "pdf_page": 14
+        }
+       ]
+      },
+      {
+       "id": "fema-1999/s17/4",
+       "kind": "subsection",
+       "number": "4",
+       "text": "On receipt of an appeal under sub-section (1), the Special Director (Appeals) may after giving the parties to the appeal an opportunity of being heard, pass such order thereon as he thinks fit, confirming, modifying or setting aside the order appealed against.",
+       "pdf_page": 14
+      },
+      {
+       "id": "fema-1999/s17/5",
+       "kind": "subsection",
+       "number": "5",
+       "text": "The Special Director (Appeals) shall send a copy of every order made by him to the parties to appeal and to the concerned Adjudicating Authority.",
+       "pdf_page": 15
+      },
+      {
+       "id": "fema-1999/s17/6",
+       "kind": "subsection",
+       "number": "6",
+       "text": "The Special Director (Appeals) shall have the same powers of a civil court which are conferred on the Appellate Tribunal under sub-section (2) of section 28 and—",
+       "pdf_page": 15,
+       "children": [
+        {
+         "id": "fema-1999/s17/6/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "all proceedings before him shall be deemed to be judicial proceedings within the meaning of sections 193 and 228 of the Indian Penal Code (45 of 1860);",
+         "pdf_page": 15
+        },
+        {
+         "id": "fema-1999/s17/6/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "shall be deemed to be a civil court for the purposes of sections 345 and 346 of the Code of Criminal Procedure, 1973 (2 of 1974).",
+         "pdf_page": 15
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "fema-1999/s18",
+     "kind": "section",
+     "number": "18",
+     "heading": "Appellate Tribunal",
+     "text": "The Appellate Tribunal constituted under sub-section (1) of section 12 of the Smugglers and Foreign Exchange Manipulators (Forfeiture of Property) Act, 1976 (13 of 1976), shall, on and from the commencement of Part XIV of Chapter VI of the Finance Act, 2017 (7 of 2017), be the Appellate Tribunal for the purposes of this Act and the said Appellate Tribunal shall exercise the jurisdiction, powers and authority conferred on it by or under this Act.",
+     "pdf_page": 15,
+     "amendment_notes": [
+      "Subs. by Act 7 of 2017, s. 165, for s. 18 (w.e.f. 26-5-2017)."
+     ]
+    },
+    {
+     "id": "fema-1999/s19",
+     "kind": "section",
+     "number": "19",
+     "text": "Appeal to Appellate Tribunal—(1) Save as provided in sub-section (2), the Central Government or any person aggrieved by an order made by an Adjudicating Authority, other than those referred to in sub-section (1) of section 17, or the Special Director (Appeals), may prefer an appeal to the Appellate Tribunal: Provided that any person appealing against the order of the Adjudicating Authority or the Special Director (Appeals) levying any penalty, shall while filing the appeal, deposit the amount of such penalty with such authority as may be notified by the Central Government:",
+     "pdf_page": 15,
+     "children": [
+      {
+       "id": "fema-1999/s19/proviso-1",
+       "kind": "proviso",
+       "text": "Provided further that where in any particular case, the Appellate Tribunal is of the opinion that the deposit of such penalty would cause undue hardship to such person, the Appellate Tribunal may dispense with such deposit subject to such conditions as it may deem fit to impose so as to safeguard the realisation of penalty.",
+       "pdf_page": 15
+      },
+      {
+       "id": "fema-1999/s19/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Every appeal under sub-section (1) shall be filed within a period of forty-five days from the date on which a copy of the order made by the Adjudicating Authority or the Special Director (Appeals) is received by the aggrieved person or by the Central Government and it shall be in such form, verified in such manner and be accompanied by such fee as may be prescribed:",
+       "pdf_page": 15,
+       "children": [
+        {
+         "id": "fema-1999/s19/2/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that the Appellate Tribunal may entertain an appeal after the expiry of the said period of forty-five days if it is satisfied that there was sufficient cause for not filing it within that period.",
+         "pdf_page": 15
+        }
+       ]
+      },
+      {
+       "id": "fema-1999/s19/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "On receipt of an appeal under sub-section (1), the Appellate Tribunal may, after giving the parties to the appeal an opportunity of being heard, pass such orders thereon as it thinks fit, confirming, modifying or setting aside the order appealed against.",
+       "pdf_page": 15
+      },
+      {
+       "id": "fema-1999/s19/4",
+       "kind": "subsection",
+       "number": "4",
+       "text": "The Appellate Tribunal shall send a copy of every order made by it to the parties to the appeal and to the concerned Adjudicating Authority or the Special Director (Appeals), as the case may be.",
+       "pdf_page": 15
+      },
+      {
+       "id": "fema-1999/s19/5",
+       "kind": "subsection",
+       "number": "5",
+       "text": "The appeal filed before the Appellate Tribunal under sub-section (1) shall be dealt with by it as expeditiously as possible and endeavour shall be made by it to dispose of the appeal finally within one hundred and eighty days from the date of receipt of the appeal:",
+       "pdf_page": 15,
+       "children": [
+        {
+         "id": "fema-1999/s19/5/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that where any appeal could not be disposed of within the said period of one hundred and eighty days, the Appellate Tribunal shall record its reasons in writing for not disposing off the appeal within the said period.",
+         "pdf_page": 15
+        }
+       ]
+      },
+      {
+       "id": "fema-1999/s19/6",
+       "kind": "subsection",
+       "number": "6",
+       "text": "The Appellate Tribunal may, for the purpose of examining the legality, propriety or correctness of any order made by the Adjudicating Authority under section 16 in relation to any proceeding, on its own motion or otherwise, call for the records of such proceedings and make such order in the case as it thinks fit.",
+       "pdf_page": 15
+      }
+     ]
+    },
+    {
+     "id": "fema-1999/s20",
+     "kind": "section",
+     "number": "20",
+     "heading": "Composition of Appellate Tribunal",
+     "text": "Omitted by the Finance Act, 2017 (7 of 2017), s. 165 (w.e.f. 26-5-2017).",
+     "pdf_page": 15,
+     "status": "omitted"
+    },
+    {
+     "id": "fema-1999/s21",
+     "kind": "section",
+     "number": "21",
+     "heading": "Qualifications, for appointment of Special Director (Appeals)",
+     "text": "A person shall not be qualified for appointment as a Special Director (Appeals) unless he—",
+     "pdf_page": 16,
+     "amendment_notes": [
+      "Subs. by Act 7 of 2017, s. 165, for s. 21 (w.e.f. 26-5-2017)."
+     ],
+     "children": [
+      {
+       "id": "fema-1999/s21/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "has been a member of the Indian Legal Service and has held a post in Grade I of that Service; or",
+       "pdf_page": 16
+      },
+      {
+       "id": "fema-1999/s21/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "has been a member of the Indian Revenue Service and has held a post equivalent to a Joint Secretary to the Government of India.",
+       "pdf_page": 16
+      }
+     ]
+    },
+    {
+     "id": "fema-1999/s22",
+     "kind": "section",
+     "number": "22",
+     "heading": "Term of office",
+     "text": "Omitted by the Finance Act, 2017 (7 of2017), s. 165 (w.e.f. 26-5-2017).",
+     "pdf_page": 16,
+     "status": "omitted"
+    },
+    {
+     "id": "fema-1999/s23",
+     "kind": "section",
+     "number": "23",
+     "heading": "Terms and Condition of service of Special Director of (Appeals)",
+     "text": "The salary and allowances payable to and the other terms and conditions of service of the Special Director (Appeals) shall be such as may be prescribed.",
+     "pdf_page": 16,
+     "amendment_notes": [
+      "Subs. by s. 165, ibid., for s. 23 (w.e.f. 26-5-2017)."
+     ]
+    },
+    {
+     "id": "fema-1999/s24",
+     "kind": "section",
+     "number": "24",
+     "heading": "Vacancies",
+     "text": "Omitted by the Finance Act, 2017 (7 of2017), s. 165 (w.e.f. 26-5-2017).",
+     "pdf_page": 16,
+     "status": "omitted"
+    },
+    {
+     "id": "fema-1999/s25",
+     "kind": "section",
+     "number": "25",
+     "heading": "Resignation and removal",
+     "text": "Omitted by s. 165, ibid. (w.e.f. 26-5-2017).",
+     "pdf_page": 16,
+     "status": "omitted"
+    },
+    {
+     "id": "fema-1999/s26",
+     "kind": "section",
+     "number": "26",
+     "heading": "Member to act as Chairperson in certain circumstances",
+     "text": "Omitted by s. 165, ibid. (w.e.f. 26-5-2017).",
+     "pdf_page": 16,
+     "status": "omitted"
+    },
+    {
+     "id": "fema-1999/s27",
+     "kind": "section",
+     "number": "27",
+     "heading": "Staff of Special Director (Appeal)",
+     "pdf_page": 16,
+     "amendment_notes": [
+      "Subs. by s. 165, ibid., for s. 27 (w.e.f. 26-5-2017)."
+     ],
+     "children": [
+      {
+       "id": "fema-1999/s27/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The Central Government shall provide the office of the Special Director (Appeals) with such officers and employees as it may deem fit.",
+       "pdf_page": 16
+      },
+      {
+       "id": "fema-1999/s27/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The officers and employees of the office of the Special Director (Appeals) shall discharge their functions under the general superintendence of the Special Director (Appeals).",
+       "pdf_page": 16
+      },
+      {
+       "id": "fema-1999/s27/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "The salaries and allowances and other terms and conditions of service of the officers and employees of the office of the Special Director (Appeals) shall be such as may be prescribed.",
+       "pdf_page": 16
+      }
+     ]
+    },
+    {
+     "id": "fema-1999/s28",
+     "kind": "section",
+     "number": "28",
+     "heading": "Procedure and powers of Appellate Tribunal and Special Director (Appeals)",
+     "pdf_page": 16,
+     "children": [
+      {
+       "id": "fema-1999/s28/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The Appellate Tribunal and the Special Director (Appeals) shall not be bound by the procedure laid down by the Code of Civil Procedure, 1908 (5 of 1908), but shall be guided by the principles of natural justice and, subject to the other provisions of this Act, the Appellate Tribunal and the Special Director (Appeals) shall have powers to regulate its own procedure.",
+       "pdf_page": 16
+      },
+      {
+       "id": "fema-1999/s28/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The Appellate Tribunal and the Special Director (Appeals) shall have, for the purposes of discharging its functions under this Act, the same powers as are vested in a civil court under the Code of Civil Procedure, 1908 (5 of 1908), while trying a suit, in respect of the following matters, namely:—",
+       "pdf_page": 16,
+       "children": [
+        {
+         "id": "fema-1999/s28/2/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "summoning and enforcing the attendance of any person and examining him on oath;",
+         "pdf_page": 16
+        },
+        {
+         "id": "fema-1999/s28/2/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "requiring the discovery and production of documents;",
+         "pdf_page": 16
+        },
+        {
+         "id": "fema-1999/s28/2/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "receiving evidence on affidavits;",
+         "pdf_page": 16
+        },
+        {
+         "id": "fema-1999/s28/2/d",
+         "kind": "clause",
+         "number": "d",
+         "text": "subject to the provisions of sections 123 and 124 of the Indian Evidence Act, 1872 (1 of 1872), requisitioning any public record or document or copy of such record or document from any office;",
+         "pdf_page": 16
+        },
+        {
+         "id": "fema-1999/s28/2/e",
+         "kind": "clause",
+         "number": "e",
+         "text": "issuing commissions for the examination of witnesses or documents;",
+         "pdf_page": 16
+        },
+        {
+         "id": "fema-1999/s28/2/f",
+         "kind": "clause",
+         "number": "f",
+         "text": "reviewing its decisions;",
+         "pdf_page": 16
+        },
+        {
+         "id": "fema-1999/s28/2/g",
+         "kind": "clause",
+         "number": "g",
+         "text": "dismissing a representation of default or deciding it ex parte;",
+         "pdf_page": 16
+        },
+        {
+         "id": "fema-1999/s28/2/h",
+         "kind": "clause",
+         "number": "h",
+         "text": "setting aside any order of dismissal of any representation for default or any order passed by it ex parte; and",
+         "pdf_page": 16
+        },
+        {
+         "id": "fema-1999/s28/2/i",
+         "kind": "clause",
+         "number": "i",
+         "text": "any other matter which may be prescribed by the Central Government.",
+         "pdf_page": 16
+        }
+       ]
+      },
+      {
+       "id": "fema-1999/s28/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "An order made by the Appellate Tribunal or the Special Director (Appeals) under this Act shall be executable by the Appellate Tribunal or the Special Director (Appeals) as a decree of civil court and, for this purpose, the Appellate Tribunal and the Special Director (Appeals) shall have all the powers of a civil court.",
+       "pdf_page": 16
+      },
+      {
+       "id": "fema-1999/s28/4",
+       "kind": "subsection",
+       "number": "4",
+       "text": "Notwithstanding anything contained in sub-section (3), the Appellate Tribunal or the Special Director (Appeals) may transmit any order made by it to a civil court having local jurisdiction and such civil court shall execute the order as if it were a decree made by that court.",
+       "pdf_page": 17
+      },
+      {
+       "id": "fema-1999/s28/5",
+       "kind": "subsection",
+       "number": "5",
+       "text": "All proceedings before the Appellate Tribunal and the Special Director (Appeals) shall be deemed to be judicial proceedings within the meaning of sections 193 and 228 of the Indian Penal Code (45 of 1860) and the Appellate Tribunal shall be deemed to be a civil court for the purposes of sections 345 and 346 of the Code of Criminal Procedure, 1973 (2 of 1974).",
+       "pdf_page": 17
+      }
+     ]
+    },
+    {
+     "id": "fema-1999/s29",
+     "kind": "section",
+     "number": "29",
+     "heading": "Distribution of business amongst Benches",
+     "text": "Omitted by the Finance Act, 2017 (7 of 2017), s. 165 (w.e.f. 26-5-2017).",
+     "pdf_page": 17,
+     "status": "omitted"
+    },
+    {
+     "id": "fema-1999/s30",
+     "kind": "section",
+     "number": "30",
+     "heading": "Power of Chairperson to transfer cases",
+     "text": "Omitted by s. 165, ibid. (w.e.f. 26-5-2017).",
+     "pdf_page": 17,
+     "status": "omitted"
+    },
+    {
+     "id": "fema-1999/s31",
+     "kind": "section",
+     "number": "31",
+     "heading": "Decision to be by majority",
+     "text": "Omitted by s. 165, ibid. (w.e.f. 26-5-2017).",
+     "pdf_page": 17,
+     "status": "omitted"
+    },
+    {
+     "id": "fema-1999/s32",
+     "kind": "section",
+     "number": "32",
+     "heading": "Right of appellant to take assistance of legal practitioner or chartered accountant and of Government, to appoint presenting officers",
+     "pdf_page": 17,
+     "children": [
+      {
+       "id": "fema-1999/s32/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "A person preferring an appeal to the Special Director (Appeals) under this Act may either appear in person or take the assistance of a legal practitioner or a chartered accountant of his choice to present his case before the Special Director (Appeals).",
+       "pdf_page": 17,
+       "amendment_notes": [
+        "Subs by Act 7 of 2017, s. 165, for “Appellate Tribunal or the Special Director (Appeals” (w.e.f. 26-5-2017).",
+        "Subs. by s. 165, ibid., for “Appellate Tribunal or the Special Director (Appeals), as the case may be” (w.e.f. 26-5-2017)."
+       ]
+      },
+      {
+       "id": "fema-1999/s32/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The Central Government may authorise one or more legal practitioners or chartered accountants or any of its officers to act as presenting officers and every person so authorised may present the case with respect to any appeal before the Special Director (Appeals).",
+       "pdf_page": 17,
+       "amendment_notes": [
+        "Subs. by s. 165, ibid., for “Appellate Tribunal or the Special Director (Appeals), as the case may be” (w.e.f. 26-5-2017)."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "fema-1999/s33",
+     "kind": "section",
+     "number": "33",
+     "heading": "Officers and employees, etc., to be public servant",
+     "text": "The Adjudicating Authority, Competent Authority and the Special Director (Appeals) and other officers and employees of the Special Director (Appeals) shall be deemed to be public servants within the meaning of section 21 of the Indian Penal Code, 1860 (45 of 1860).",
+     "pdf_page": 17,
+     "amendment_notes": [
+      "Subs. by s. 165, ibid., for s. 33 (w.e.f. 26-5-2017)."
+     ]
+    },
+    {
+     "id": "fema-1999/s34",
+     "kind": "section",
+     "number": "34",
+     "heading": "Civil court not to have jurisdiction",
+     "text": "No civil court shall have jurisdiction to entertain any suit or proceeding in respect of any matter which an Adjudicating Authority or the Appellate Tribunal or the Special Director (Appeals) is empowered by or under this Act to determine and no injunction shall be granted by any court or other authority in respect of any action taken or to be taken in pursuance of any power conferred by or under this Act.",
+     "pdf_page": 17
+    },
+    {
+     "id": "fema-1999/s35",
+     "kind": "section",
+     "number": "35",
+     "heading": "Appeal to High Court",
+     "text": "Any person aggrieved by any decision or order of the Appellate Tribunal may file an appeal to the High Court within sixty days from the date of communication of the decision or order of the Appellate Tribunal to him on any question of law arising out of such order:",
+     "pdf_page": 17,
+     "children": [
+      {
+       "id": "fema-1999/s35/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that the High Court may, if it is satisfied that the appellant was prevented by sufficient cause from filing the appeal within the said period, allow it to be filed within a further period not exceeding sixty days.",
+       "pdf_page": 17
+      },
+      {
+       "id": "fema-1999/s35/explanation-1",
+       "kind": "explanation",
+       "text": "In this section “High Court” means— (a) the High Court within the jurisdiction of which the aggrieved party ordinarily resides or carries on business or personally works for gain; and (b) where the Central Government is the aggrieved party, the High Court within the jurisdiction of which the respondent, or in a case where there are more than one respondent, any of the respondents, ordinarily resides or carries on business or personally works for gain.",
+       "pdf_page": 17
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fema-1999/ch6",
+   "kind": "chapter",
+   "number": "VI",
+   "heading": "DIRECTORATE OF ENFORCEMENT",
+   "pdf_page": 18,
+   "children": [
+    {
+     "id": "fema-1999/s36",
+     "kind": "section",
+     "number": "36",
+     "heading": "Directorate of Enforcement",
+     "pdf_page": 18,
+     "children": [
+      {
+       "id": "fema-1999/s36/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The Central Government shall establish a Directorate of Enforcement with a Director and such other officers or class of officers as it thinks fit, who shall be called officers of Enforcement, for the purposes of this Act.",
+       "pdf_page": 18
+      },
+      {
+       "id": "fema-1999/s36/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Without prejudice to the provisions of sub-section (1), the Central Government may authorise the Director of Enforcement or an Additional Director of Enforcement or a Special Director of Enforcement or a Deputy Director of Enforcement to appoint officers of Enforcement below the rank of an Assistant Director of Enforcement.",
+       "pdf_page": 18
+      },
+      {
+       "id": "fema-1999/s36/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "Subject to such conditions and limitations as the Central Government may impose, an officer of Enforcement may exercise the powers and discharge the duties conferred or imposed on him under this Act.",
+       "pdf_page": 18
+      }
+     ]
+    },
+    {
+     "id": "fema-1999/s37",
+     "kind": "section",
+     "number": "37",
+     "heading": "Power of search, seizure, etc",
+     "pdf_page": 18,
+     "children": [
+      {
+       "id": "fema-1999/s37/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The Director of Enforcement and other officers of Enforcement, not below the rank of an Assistant Director, shall take up for investigation the contravention referred to in section 13.",
+       "pdf_page": 18
+      },
+      {
+       "id": "fema-1999/s37/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Without prejudice to the provisions of sub-section (1), the Central Government may also, by notification, authorise any officer or class of officers in the Central Government, State Government or the Reserve Bank, not below the rank of an Under Secretary to the Government of India to investigate any contravention referred to in section 13.",
+       "pdf_page": 18
+      },
+      {
+       "id": "fema-1999/s37/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "The officers referred to in sub-section (1) shall exercise the like powers which are conferred on income-tax authorities under the Income-tax Act, 1961 (43 of 1961) and shall exercise such powers, subject to such limitations laid down under that Act.",
+       "pdf_page": 18
+      }
+     ]
+    },
+    {
+     "id": "fema-1999/s37a",
+     "kind": "section",
+     "number": "37A",
+     "heading": "Special provisions relating to assets held outside India in contravention of section 4",
+     "pdf_page": 18,
+     "amendment_notes": [
+      "Ins. by Act 20 of 2015, s. 142 (w.e.f. 9-9-2015)."
+     ],
+     "children": [
+      {
+       "id": "fema-1999/s37a/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "Upon receipt of any information or otherwise, if the Authorised Officer prescribed by the Central Government has reason to believe that any foreign exchange, foreign security, or any immovable property, situated outside India, is suspected to have been held in contravention of section 4, he may after recording the reasons in writing, by an order, seize value equivalent, situated within India, of such foreign exchange, foreign security or immovable property:",
+       "pdf_page": 18,
+       "children": [
+        {
+         "id": "fema-1999/s37a/1/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that no such seizure shall be made in case where the aggregate value of such foreign exchange, foreign security or any immovable property, situated outside India, is less than the value as may be prescribed.",
+         "pdf_page": 18
+        }
+       ]
+      },
+      {
+       "id": "fema-1999/s37a/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The order of seizure along with relevant material shall be placed before the Competent Authority, appointed by the Central Government, who shall be an officer not below the rank of Joint Secretary to the Government of India by the Authorised Officer within a period of thirty days from the date of such seizure.",
+       "pdf_page": 18
+      },
+      {
+       "id": "fema-1999/s37a/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "The Competent Authority shall dispose of the petition within a period of one hundred eighty days from the date of seizure by either confirming or by setting aside such order, after giving an opportunity of being heard to the representatives of the Directorate of Enforcement and the aggrieved person.",
+       "pdf_page": 18,
+       "children": [
+        {
+         "id": "fema-1999/s37a/3/explanation-1",
+         "kind": "explanation",
+         "text": "While computing the period of one hundred eighty days, the period of stay granted by court shall be excluded and a further period of at least thirty days shall be granted from the date of communication of vacation of such stay order.",
+         "pdf_page": 18
+        }
+       ]
+      },
+      {
+       "id": "fema-1999/s37a/4",
+       "kind": "subsection",
+       "number": "4",
+       "text": "The order of the Competent Authority confirming seizure of equivalent asset shall continue till the disposal of adjudication proceedings and thereafter, the Adjudicating Authority shall pass appropriate directions in the adjudication order with regard to further action as regards the seizure made under sub-section (1):",
+       "pdf_page": 18,
+       "children": [
+        {
+         "id": "fema-1999/s37a/4/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that if, at any stage of the proceedings under this Act, the aggrieved person discloses the fact of such foreign exchange, foreign security or immovable property and brings back the same into India, then the Competent Authority or the Adjudicating Authority, as the case may be, on receipt of an application in this regard from the aggrieved person, and after affording an opportunity of being heard to the aggrieved person and representatives of the Directorate of Enforcement, shall pass an appropriate order as it deems fit, including setting aside of the seizure made under sub-section (1).",
+         "pdf_page": 18
+        }
+       ]
+      },
+      {
+       "id": "fema-1999/s37a/5",
+       "kind": "subsection",
+       "number": "5",
+       "text": "Any person aggrieved by any order passed by the Competent Authority may prefer an appeal to the Appellate Tribunal.",
+       "pdf_page": 19
+      },
+      {
+       "id": "fema-1999/s37a/6",
+       "kind": "subsection",
+       "number": "6",
+       "text": "Nothing contained in section 15 shall apply to this section.",
+       "pdf_page": 19
+      }
+     ]
+    },
+    {
+     "id": "fema-1999/s38",
+     "kind": "section",
+     "number": "38",
+     "heading": "Empowering other officers",
+     "pdf_page": 19,
+     "children": [
+      {
+       "id": "fema-1999/s38/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The Central Government may, by order and subject to such conditions and limitations as it thinks fit to impose, authorise any officer of customs or any central excise officer or any police officer or any other officer of the Central Government or a State Government to exercise such of the powers and discharge such of the duties of the Director of Enforcement or any other officer of Enforcement under this Act as may be stated in the order.",
+       "pdf_page": 19
+      },
+      {
+       "id": "fema-1999/s38/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The officers referred to in sub-section (1) shall exercise the like powers which are conferred on the income-tax authorities under the Income-tax Act, 1961 (43 of 1961), subject to such conditions and limitations as the Central Government may impose.",
+       "pdf_page": 19
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fema-1999/ch7",
+   "kind": "chapter",
+   "number": "VII",
+   "heading": "MISCELLANEOUS",
+   "pdf_page": 19,
+   "children": [
+    {
+     "id": "fema-1999/s39",
+     "kind": "section",
+     "number": "39",
+     "heading": "Presumption as to documents in certain cases",
+     "text": "Where any document—",
+     "pdf_page": 19,
+     "children": [
+      {
+       "id": "fema-1999/s39/i",
+       "kind": "subclause",
+       "number": "i",
+       "text": "is produced or furnished by any person or has been seized from the custody or control of any person, in either case, under this Act or under any other law; or",
+       "pdf_page": 19
+      },
+      {
+       "id": "fema-1999/s39/ii",
+       "kind": "subclause",
+       "number": "ii",
+       "text": "has been received from any place outside India (duly authenticated by such authority or person and in such manner as may be prescribed) in the course of investigation of any contravention under this Act alleged to have been committed by any person, and such document is tendered in any proceeding under this Act in evidence against him, or against him and any other person who is proceeded against jointly with him, the court or the Adjudicating Authority, as the case may be, shall—",
+       "pdf_page": 19
+      },
+      {
+       "id": "fema-1999/s39/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "presume, unless the contrary is proved, that the signature and every other part of such document which purports to be in the handwriting of any particular person or which the court may reasonably assume to have been signed by, or to be in the handwriting of, any particular person, is in that person’s handwriting, and in the case of a document executed or attested, that it was executed or attested by the person by whom it purports to have been so executed or attested;",
+       "pdf_page": 19
+      },
+      {
+       "id": "fema-1999/s39/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "admit the document in evidence notwithstanding that it is not duly stamped, if such document is otherwise admissible in evidence;",
+       "pdf_page": 19
+      },
+      {
+       "id": "fema-1999/s39/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "in a case falling under clause (i), also presume, unless the contrary is proved, the truth of the contents of such document.",
+       "pdf_page": 19
+      }
+     ]
+    },
+    {
+     "id": "fema-1999/s40",
+     "kind": "section",
+     "number": "40",
+     "heading": "Suspension of operation of this Act",
+     "pdf_page": 19,
+     "children": [
+      {
+       "id": "fema-1999/s40/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "If the Central Government is satisfied that circumstances have arisen rendering it necessary that any permission granted or restriction imposed by this Act should cease to be granted or imposed, or if it considers necessary or expedient so to do in public interest, the Central Government may, by notification, suspend or relax to such extent either indefinitely or for such period as may be notified, the operation of all or any of the provisions of this Act.",
+       "pdf_page": 19
+      },
+      {
+       "id": "fema-1999/s40/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Where the operation of any provision of this Act has under sub-section (1) been suspended or relaxed indefinitely, such suspension or relaxation may, at any time while this Act remains in force, be removed by the Central Government by notification.",
+       "pdf_page": 19
+      },
+      {
+       "id": "fema-1999/s40/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "Every notification issued under this section shall be laid, as soon as may be after it is issued, before each House of Parliament, while it is in session, for a total period of thirty days which may be comprised in one session or in two or more successive sessions, and if, before the expiry of the session immediately following the session or the successive sessions aforesaid, both Houses agree in making any modification in the notification or both Houses agree that the notification should not be issued, the notification shall thereafter have effect only in such modified form or be of no effect, as the case may be; so, however, that any such modification or annulment shall be without prejudice to the validity of anything previously done under that notification.",
+       "pdf_page": 19
+      }
+     ]
+    },
+    {
+     "id": "fema-1999/s41",
+     "kind": "section",
+     "number": "41",
+     "heading": "Power of Central Government to give directions",
+     "text": "For the purposes of this Act, the Central Government may, from time to time, give to the Reserve Bank such general or special directions as it thinks fit, and the Reserve Bank shall, in the discharge of its functions under this Act, comply with any such directions.",
+     "pdf_page": 20
+    },
+    {
+     "id": "fema-1999/s42",
+     "kind": "section",
+     "number": "42",
+     "heading": "Contravention by companies",
+     "pdf_page": 20,
+     "children": [
+      {
+       "id": "fema-1999/s42/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "Where a person committing a contravention of any of the provisions of this Act or of any rule, direction or order made thereunder is a company, every person who, at the time the contravention was committed, was in charge of, and was responsible to, the company for the conduct of the business of the company as well as the company, shall be deemed to be guilty of the contravention and shall be liable to be proceeded against and punished accordingly:",
+       "pdf_page": 20,
+       "children": [
+        {
+         "id": "fema-1999/s42/1/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that nothing contained in this sub-section shall render any such person liable to punishment if he proves that the contravention took place without his knowledge or that he exercised due diligence to prevent such contravention.",
+         "pdf_page": 20
+        }
+       ]
+      },
+      {
+       "id": "fema-1999/s42/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Notwithstanding anything contained in sub-section (1), where a contravention of any of the provisions of this Act or of any rule, direction or order made thereunder has been committed by a company and it is proved that the contravention has taken place with the consent or connivance of, or is attributable to any neglect on the part of, any director, manager, secretary or other officer of the company, such director, manager, secretary or other officer shall also be deemed to be guilty of the contravention and shall be liable to be proceeded against and punished accordingly.",
+       "pdf_page": 20
+      },
+      {
+       "id": "fema-1999/s42/explanation-1",
+       "kind": "explanation",
+       "text": "For the purposes of this section— (i) “company” means any body corporate and includes a firm or other association of individuals; and (ii) “director”, in relation to a firm, means a partner in the firm.",
+       "pdf_page": 20
+      }
+     ]
+    },
+    {
+     "id": "fema-1999/s43",
+     "kind": "section",
+     "number": "43",
+     "heading": "Death or insolvency in certain cases",
+     "text": "Any right, obligation, liability, proceeding or appeal arising in relation to the provisions of section 13 shall not abate by reason of death or insolvency of the person liable under that section and upon such death or insolvency such rights and obligations shall devolve on the legal representative of such person or the official receiver or the official assignee, as the case may be:",
+     "pdf_page": 20,
+     "children": [
+      {
+       "id": "fema-1999/s43/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that a legal representative of the deceased shall be liable only to the extent of the inheritance or estate of the deceased.",
+       "pdf_page": 20
+      }
+     ]
+    },
+    {
+     "id": "fema-1999/s44",
+     "kind": "section",
+     "number": "44",
+     "heading": "Bar of legal proceedings",
+     "text": "No suit, prosecution or other legal proceeding shall lie against the Central Government or the Reserve Bank or any officer of that Government or of the Reserve Bank or any other person exercising any power or discharging any functions or performing any duties under this Act, for anything in good faith done or intended to be done under this Act or any rule, regulation, notification, direction or order made thereunder.",
+     "pdf_page": 20
+    },
+    {
+     "id": "fema-1999/s44a",
+     "kind": "section",
+     "number": "44A",
+     "heading": "Powers of Reserve Bank not to apply to International Financial Services Centre",
+     "text": "Notwithstanding anything contained in any other law for the time being in force, the powers exercisable by the Reserve Bank under this Act,—",
+     "pdf_page": 20,
+     "amendment_notes": [
+      "Ins. by Act 50 of 2019, s. 33 and Sch. II (w.e.f. 1-10-2020)."
+     ],
+     "children": [
+      {
+       "id": "fema-1999/s44a/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "shall not extend to an International Financial Services Centre set up under sub-section (1) of section 18 of the Special Economic Zones Act, 2005 (28 of 2005);",
+       "pdf_page": 20
+      },
+      {
+       "id": "fema-1999/s44a/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "shall be exercisable by the International Financial Services Centres Authority established under sub-section (1) of section 4 of the International Financial Services Centres Authority Act, 2019 (50 of 2019), in so far as regulation of financial products, financial services and financial institutions that are permitted in the International Financial Services Centres are concerned.",
+       "pdf_page": 20
+      }
+     ]
+    },
+    {
+     "id": "fema-1999/s45",
+     "kind": "section",
+     "number": "45",
+     "heading": "Removal of difficulties",
+     "pdf_page": 21,
+     "children": [
+      {
+       "id": "fema-1999/s45/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "If any difficulty arises in giving effect to the provisions of this Act, the Central Government may, by order, do anything not inconsistent with the provisions of this Act for the purpose of removing the difficulty:",
+       "pdf_page": 21,
+       "children": [
+        {
+         "id": "fema-1999/s45/1/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that no such order shall be made under this section after the expiry of two years from the commencement of this Act.",
+         "pdf_page": 21
+        }
+       ]
+      },
+      {
+       "id": "fema-1999/s45/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Every order made under this section shall be laid, as soon as may be after it is made, before each House of Parliament.",
+       "pdf_page": 21
+      }
+     ]
+    },
+    {
+     "id": "fema-1999/s46",
+     "kind": "section",
+     "number": "46",
+     "heading": "Power to make rules",
+     "pdf_page": 21,
+     "children": [
+      {
+       "id": "fema-1999/s46/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The Central Government may, by notification, make rules to carry out the provisions of this Act.",
+       "pdf_page": 21
+      },
+      {
+       "id": "fema-1999/s46/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Without prejudice to the generality of the foregoing power, such rules may provide for,—",
+       "pdf_page": 21,
+       "children": [
+        {
+         "id": "fema-1999/s46/2/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "the imposition of reasonable restrictions on current account transactions under section 5;",
+         "pdf_page": 21
+        },
+        {
+         "id": "fema-1999/s46/2/aa",
+         "kind": "clause",
+         "number": "aa",
+         "text": "the instruments which are determined to be debt instruments under sub-section (7) of section 6;",
+         "pdf_page": 21,
+         "amendment_notes": [
+          "Ins. by Act 20 of 2015, s. 143 (w.e.f. 15-10-2019)."
+         ]
+        },
+        {
+         "id": "fema-1999/s46/2/ab",
+         "kind": "clause",
+         "number": "ab",
+         "text": "the permissible classes of capital account transactions in accordance with sub-section (2A) of section 6, the limits of admissibility of foreign exchange, and the prohibition, restriction or regulation of such transactions;",
+         "pdf_page": 21
+        },
+        {
+         "id": "fema-1999/s46/2/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "the manner in which the contravention may be compounded under sub-section (1) of section 15;",
+         "pdf_page": 21
+        },
+        {
+         "id": "fema-1999/s46/2/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "the manner of holding an inquiry by the Adjudicating Authority under sub-section (1) of section 16;",
+         "pdf_page": 21
+        },
+        {
+         "id": "fema-1999/s46/2/d",
+         "kind": "clause",
+         "number": "d",
+         "text": "the form of appeal and fee for filing such appeal under sections 17 and 19;",
+         "pdf_page": 21
+        },
+        {
+         "id": "fema-1999/s46/2/e",
+         "kind": "clause",
+         "number": "e",
+         "text": "the salary and allowances payable to and the other terms and conditions of service of the Special Director (Appeals) under section 23;",
+         "pdf_page": 21,
+         "amendment_notes": [
+          "Subs. by Act 7 of 2017, s. 165, for “Chairperson and other Member of the Appellate Tribunal and the Special Director (Appeals)” (w.e.f. 26-5-2017)."
+         ]
+        },
+        {
+         "id": "fema-1999/s46/2/f",
+         "kind": "clause",
+         "number": "f",
+         "text": "the salaries and allowances and other conditions of service of the officers and employees of the office of the Special Director (Appeals) under sub-section (3) of section 27;",
+         "pdf_page": 21,
+         "amendment_notes": [
+          "Subs. by s. 165, ibid., for “Appellate Tribunal and the office of the Special Director (Appeals)” (w.e.f. 26-5-2017)."
+         ]
+        },
+        {
+         "id": "fema-1999/s46/2/g",
+         "kind": "clause",
+         "number": "g",
+         "text": "the additional matters in respect of which the Appellate Tribunal and the Special Director (Appeals) may exercise the powers of a civil court under clause (i) of sub-section (2) of section 28;",
+         "pdf_page": 21
+        },
+        {
+         "id": "fema-1999/s46/2/gg",
+         "kind": "clause",
+         "number": "gg",
+         "text": "the aggregate value of foreign exchange referred to in sub-section (1) of section 37A;",
+         "pdf_page": 21,
+         "amendment_notes": [
+          "Ins. by Act 20 of 2015, s. 143 (w.e.f. 15-10-2019)."
+         ]
+        },
+        {
+         "id": "fema-1999/s46/2/h",
+         "kind": "clause",
+         "number": "h",
+         "text": "the authority or person and the manner in which any document may be authenticated under clause (ii) of section 39; and",
+         "pdf_page": 21
+        },
+        {
+         "id": "fema-1999/s46/2/i",
+         "kind": "clause",
+         "number": "i",
+         "text": "any other matter which is required to be, or may be, prescribed.",
+         "pdf_page": 21
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "fema-1999/s47",
+     "kind": "section",
+     "number": "47",
+     "heading": "Power to make regulations",
+     "pdf_page": 21,
+     "children": [
+      {
+       "id": "fema-1999/s47/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The Reserve Bank may, by notification, make regulations to carry out the provisions of this Act and the rules made thereunder.",
+       "pdf_page": 21
+      },
+      {
+       "id": "fema-1999/s47/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Without prejudice to the generality of the foregoing power, such regulations may provide for,—",
+       "pdf_page": 21,
+       "children": [
+        {
+         "id": "fema-1999/s47/2/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "the permissible classes of capital account transactions involving debt instruments determined under sub-section (7) of section 6, the limits of admissibility of foreign exchange for such transactions, and the prohibition, restriction or regulation of such capital account transactions under section 6;",
+         "pdf_page": 21,
+         "amendment_notes": [
+          "Subs. by s. 144, ibid., for cl. (a) (w.e.f. 15-10-2019)."
+         ]
+        },
+        {
+         "id": "fema-1999/s47/2/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "the manner and the form in which the declaration is to be furnished under clause (a) of sub-section (1) of section 7;",
+         "pdf_page": 21
+        },
+        {
+         "id": "fema-1999/s47/2/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "the period within which and the manner of repatriation of foreign exchange under section 8;",
+         "pdf_page": 22
+        },
+        {
+         "id": "fema-1999/s47/2/d",
+         "kind": "clause",
+         "number": "d",
+         "text": "the limit up to which any person may possess foreign currency or foreign coins under clause (a) of section 9;",
+         "pdf_page": 22
+        },
+        {
+         "id": "fema-1999/s47/2/e",
+         "kind": "clause",
+         "number": "e",
+         "text": "the class of persons and the limit up to which foreign currency account may be held or operated under clause (b) of section 9;",
+         "pdf_page": 22
+        },
+        {
+         "id": "fema-1999/s47/2/f",
+         "kind": "clause",
+         "number": "f",
+         "text": "the limit up to which foreign exchange acquired may be exempted under clause (d) of section 9;",
+         "pdf_page": 22
+        },
+        {
+         "id": "fema-1999/s47/2/g",
+         "kind": "clause",
+         "number": "g",
+         "text": "the limit up to which foreign exchange acquired may be retained under clause (e) of section 9;",
+         "pdf_page": 22
+        },
+        {
+         "id": "fema-1999/s47/2/ga",
+         "kind": "clause",
+         "number": "ga",
+         "text": "export, import or holding of currency or currency notes;",
+         "pdf_page": 22,
+         "amendment_notes": [
+          "Ins. by Act 20 of 2015, s. 144 (w.e.f. 15-10-2019)."
+         ]
+        },
+        {
+         "id": "fema-1999/s47/2/h",
+         "kind": "clause",
+         "number": "h",
+         "text": "any other matter which is required to be, or may be, specified.",
+         "pdf_page": 22
+        }
+       ]
+      },
+      {
+       "id": "fema-1999/s47/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "All regulations made by the Reserve Bank before the date on which the provisions of this section are notified under section 6 and section 47 of this Act on capital account transactions, the regulation making power in respect of which now vests with the Central Government, shall continue to be valid, until amended or rescinded by the Central Government.",
+       "pdf_page": 22,
+       "amendment_notes": [
+        "Ins. by Act 20 of 2015, s. 144 (w.e.f. 15-10-2019)."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "fema-1999/s48",
+     "kind": "section",
+     "number": "48",
+     "heading": "Rules and regulations to be laid before Parliament",
+     "text": "Every rule and regulation made under this Act shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session for a total period of thirty days which may be comprised in one session or in two or more successive sessions, and if, before the expiry of the session immediately following the session or the successive sessions aforesaid, both Houses agree in making any modification in the rule or regulation, or both Houses agree that the rule or regulation should not be made, the rule or regulation shall thereafter have effect only in such modified form or be of no effect, as the case may be; so, however, that any such modification or annulment shall be without prejudice to the validity of anything previously done under that rule or regulation.",
+     "pdf_page": 22
+    },
+    {
+     "id": "fema-1999/s49",
+     "kind": "section",
+     "number": "49",
+     "heading": "Repeal and saving",
+     "pdf_page": 22,
+     "children": [
+      {
+       "id": "fema-1999/s49/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The Foreign Exchange Regulation Act, 1973 (46 of 1973) is hereby repealed and the Appellate Board constituted under sub-section (1) of section 52 of the said Act (hereinafter referred to as the repealed Act) shall stand dissolved.",
+       "pdf_page": 22
+      },
+      {
+       "id": "fema-1999/s49/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "On the dissolution of the said Appellate Board, the person appointed as Chairman of the Appellate Board and every other person appointed as Member and holding office as such immediately before such date shall vacate their respective offices and no such Chairman or other person shall be entitled to claim any compensation for the premature termination of the term of his office or of any contract of service.",
+       "pdf_page": 22
+      },
+      {
+       "id": "fema-1999/s49/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "Notwithstanding anything contained in any other law for the time being in force, no court shall take cognizance of an offence under the repealed Act and no adjudicating officer shall take notice of any contravention under section 51 of the repealed Act after the expiry of a period of two years from the date of the commencement of this Act.",
+       "pdf_page": 22
+      },
+      {
+       "id": "fema-1999/s49/4",
+       "kind": "subsection",
+       "number": "4",
+       "text": "Subject to the provisions of sub-section (3) all offences committed under the repealed Act shall continue to be governed by the provisions of the repealed Act as if that Act had not been repealed.",
+       "pdf_page": 22
+      },
+      {
+       "id": "fema-1999/s49/5",
+       "kind": "subsection",
+       "number": "5",
+       "text": "Notwithstanding such repeal,—",
+       "pdf_page": 22,
+       "children": [
+        {
+         "id": "fema-1999/s49/5/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "anything done or any action taken or purported to have been done or taken including any rule, notification, inspection, order or notice made or issued or any appointment, confirmation or declaration made or any license, permission, authorization or exemption granted or any document or instrument executed or any direction given under the Act hereby repealed shall, in so far as it is not inconsistent with the provisions of this Act, be deemed to have been done or taken under the corresponding provisions of this Act;",
+         "pdf_page": 22
+        },
+        {
+         "id": "fema-1999/s49/5/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "any appeal preferred to the Appellate Board under sub-section (2) of section 52 of the repealed Act but not disposed of before the commencement of this Act shall stand transferred to and shall disposed of by the Appellate Tribunal constituted under this Act;",
+         "pdf_page": 22
+        },
+        {
+         "id": "fema-1999/s49/5/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "every appeal from any decision or order of the Appellate Board under sub-section (3) or sub-section (4) of section 52 of the repealed Act shall, if not filed before the commencement of this Act, be filled before the High Court within a period of sixty days of such commencement:",
+         "pdf_page": 23
+        },
+        {
+         "id": "fema-1999/s49/5/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that the High Court may entertain such appeal after the expiry of the said period of sixty days if it is satisfied that the appellant was prevented by sufficient cause from filing the appeal within the said period.",
+         "pdf_page": 23
+        }
+       ]
+      },
+      {
+       "id": "fema-1999/s49/6",
+       "kind": "subsection",
+       "number": "6",
+       "text": "Save as otherwise provided in sub-section (3), the mention of particular matters in sub-sections (2), (4) and (5) shall not be held to prejudice or affect the general application of section 6 of the General Clauses Act, 1897 (10 of 1897) with regard to the effect of repeal.",
+       "pdf_page": 23
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

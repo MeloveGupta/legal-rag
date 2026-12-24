@@ -1,0 +1,1066 @@
+{
+ "id": "police-1861",
+ "title": "The Police Act, 1861",
+ "cite_as": "Police Act, 1861",
+ "act_number": "5 of 1861",
+ "year": 1861,
+ "status": "in_force",
+ "in_force_from": "1861-03-22",
+ "source": {
+  "url": "https://indiacode.gov.in/server/api/core/bitstreams/a19fa746-bdc1-4fd3-88e1-d6aa86da82b8/content",
+  "publisher": "India Code, Legislative Department, Government of India",
+  "sha256": "9801dc7d2ac122bdda24763c610835e44c92293f2c3f177cf8aa116ea7f74dfa",
+  "retrieved_on": "2026-12-24"
+ },
+ "printed_contents": [
+  {
+   "number": "1",
+   "heading": "Interpretation clause"
+  },
+  {
+   "number": "2",
+   "heading": "Constitution of the force"
+  },
+  {
+   "number": "3",
+   "heading": "Superintendence in the State Government"
+  },
+  {
+   "number": "4",
+   "heading": "Inspector-General of Police, etc"
+  },
+  {
+   "number": "5",
+   "heading": "Powers of Inspector General. Exercise of power"
+  },
+  {
+   "number": "6",
+   "heading": "[Repealed.]"
+  },
+  {
+   "number": "7",
+   "heading": "Appointment, dismissal, etc., of inferior officers"
+  },
+  {
+   "number": "8",
+   "heading": "Certificates to police officers. Surrender of certificate"
+  },
+  {
+   "number": "9",
+   "heading": "Police-officers not to resign without leave or two months’ notice"
+  },
+  {
+   "number": "10",
+   "heading": "Police-officers not to engage inother employment"
+  },
+  {
+   "number": "11",
+   "heading": "[Repealed.]"
+  },
+  {
+   "number": "12",
+   "heading": "Power of Inspector-General to make rules"
+  },
+  {
+   "number": "13",
+   "heading": "Additional police-officer employed at cost of individuals"
+  },
+  {
+   "number": "14",
+   "heading": "Appointment of additional force in the neighbourhood of railway and other works"
+  },
+  {
+   "number": "15",
+   "heading": "Quartering of additional police in disturbed or dangerous districts"
+  },
+  {
+   "number": "15A",
+   "heading": "Awarding compensation to sufferers from misconduct of inhabitants or persons interested in land"
+  },
+  {
+   "number": "16",
+   "heading": "Recovery of moneys payable under sections 13, 14, 15 and 15A, and disposal of same when recovered"
+  },
+  {
+   "number": "17",
+   "heading": "Special police-officers"
+  },
+  {
+   "number": "18",
+   "heading": "Powers of special police-officers"
+  },
+  {
+   "number": "19",
+   "heading": "Refusal to serve as special police-officers"
+  },
+  {
+   "number": "20",
+   "heading": "Authority to be exercised by police-officers"
+  },
+  {
+   "number": "21",
+   "heading": "Village police-officers. Police-chaukidars in the Presidency of Fort William"
+  },
+  {
+   "number": "22",
+   "heading": "Police-officers always on duty and may be employed in any part of district"
+  },
+  {
+   "number": "23",
+   "heading": "Duties of police-officers"
+  },
+  {
+   "number": "24",
+   "heading": "Police-officers may lay information, etc"
+  },
+  {
+   "number": "25",
+   "heading": "Police-officers to take charge of unclaimed property, and be subject to Magistrate’s orders as to disposal"
+  },
+  {
+   "number": "26",
+   "heading": "Magistrate may detain property and issue proclamation"
+  },
+  {
+   "number": "27",
+   "heading": "Confiscation of property if no claimant appears"
+  },
+  {
+   "number": "28",
+   "heading": "Persons refusing to deliver up certificate, etc., on ceasing to be police-officers"
+  },
+  {
+   "number": "29",
+   "heading": "Penalties for neglect of duty, etc"
+  },
+  {
+   "number": "30",
+   "heading": "Regulation of public assemblies and processions and licensing of the same. Music in the streets"
+  },
+  {
+   "number": "30A",
+   "heading": "Powers with regard to assemblies and processions violating conditions of license"
+  },
+  {
+   "number": "31",
+   "heading": "Police to keep order in public roads, etc"
+  },
+  {
+   "number": "32",
+   "heading": "Penalty for disobeying orders issued under last three sections, etc"
+  },
+  {
+   "number": "33",
+   "heading": "Saving of control of Magistrate of district"
+  },
+  {
+   "number": "34",
+   "heading": "Punishment for certain offences on roads, etc. Power of police-officers Slaughtering cattle, furious riding, etc. Cruelty to animals. Obstructing passengers. Exposing goods for sale. Throwing dirt into street. Beingfound drunk or riotous. Indecent exposure of person. Neglect to protect dangerous places"
+  },
+  {
+   "number": "35",
+   "heading": "Jurisdiction"
+  },
+  {
+   "number": "36",
+   "heading": "Power to prosecute under other law not affected. Proviso"
+  },
+  {
+   "number": "37",
+   "heading": "Recovery of penalties and fines imposed by Magistrates"
+  },
+  {
+   "number": "41",
+   "heading": "[Repealed.]"
+  },
+  {
+   "number": "42",
+   "heading": "Limitation of actions. Tender of amends. Proviso"
+  },
+  {
+   "number": "43",
+   "heading": "Plea that act was done under warrant. Proviso"
+  },
+  {
+   "number": "44",
+   "heading": "Police-officers to keep diary"
+  },
+  {
+   "number": "45",
+   "heading": "State Government may prescribe form of returns"
+  },
+  {
+   "number": "46",
+   "heading": "Scope of Act"
+  },
+  {
+   "number": "47",
+   "heading": "Authority of District Superintendent of Police over village police"
+  }
+ ],
+ "provisions": [
+  {
+   "id": "police-1861/preamble",
+   "kind": "preamble",
+   "text": "An Act for the Regulation of Police. Preamble.—WHEREAS it is expedient to re-organise the police and to make it a more efficient instrument for the prevention and detection of crime; It is enacted as follows: —",
+   "pdf_page": 4
+  },
+  {
+   "id": "police-1861/s1",
+   "kind": "section",
+   "number": "1",
+   "heading": "Interpretation clause",
+   "text": "The following words and expressions in this Act shall have the meaning assigned to them, unless there be something in the subject or context repugnant to such construction, that is to say— the words “Magistrate of the district” shall mean the chief officer charged with the executive administration of a district and exercising the powers of a Magistrate, by whatever designation the chief officer charged with such executive administration is styled: the word “ Magistrate” shall include all persons within the general police-district, exercising all or any of the power of a Magistrate: the word “police” shall include all persons who shall beenrolled under this Act: the words “general police-district” shall embrace anypresidency, State or place, or any part of any presidency,State or place, in which this Act shall be ordered to take effect: the words “District Superintendent” and “District Superintendent of Police” shall include any Assistant District Superintendent or other person appointed by general or special order of the State Government to perform all or any of the duties of a District Superintendent of Police under this Act in any district: the word “property” shall include any moveable property money, or valuable security: the word “person” shall include a company or corporation: the word “month” shall mean a calendar month: the word “cattle” shall, besides horned cattle, include elephants, camels, horses, asses, mules, sheep, goats and swine. References to the subordinate ranks of a police force shall be construed as references to members of that force below the rank of Deputy Superintendent.",
+   "pdf_page": 4,
+   "amendment_notes": [
+    "Under s. 2 of Police Act, 1888 (3 of 1888), the Central Government may, notwithstanding this provision, create a special police-district, consisting of parts of two or more States. As to Delhi State, see Gazette of India, 1912, Pt. I, p. 1105.",
+    "Subs. by the A.O. 1950, for “Province”.",
+    "Subs. by the A.O. 1950, for “Province”.",
+    "Ins. by Act 8 of 1895, s. 1.",
+    "Subs. by the A.O. 1950, for “Provincial Government” which had been subs. by the A.O. 1937, for “L.G.”",
+    "The definitions relating to “number” and “gender” rep. By Act 10 of 1914, s. 3 and the Second Schedule.",
+    "Cf. Definition of “cattle” in s. 3 of the Cattle-trespass Act, 1871 (1 of 1871).",
+    "Ins. by the A.O. 1937."
+   ]
+  },
+  {
+   "id": "police-1861/s2",
+   "kind": "section",
+   "number": "2",
+   "heading": "Constitution of the forces",
+   "text": "The entire police-establishment under a State Government shall for the purposes of this Act, be deemed to be one police force, and shall be formally enrolled; and shall consist of such number of officers and men, and shall be constituted in such manner, as shall from time to time be ordered by the State Government. Subject to the provisions of this Act the pay and all other conditions of service of members of the subordinate ranks of any police force shall be such as may-be determined by theState Government.",
+   "pdf_page": 5,
+   "amendment_notes": [
+    "S. 2, so far as it is related to the provinces under the administration of the Lieutenant-Governor of Bengal, rep. by the Bengal Police Act, 1869 (Ben. 7 of 1869).",
+    "Subs. by the A.O. 1950, for “Provincial Government” which had been subs. by the A.O. 1937, for “L.G.”",
+    "See note to s. 8, infra, as to enrolment of the police force in certain places.",
+    "The words “and the members of such force shall receive such pay” omitted by the A.O. 1937.",
+    "Subs. by the A.O. 1950, for “Provincial Government” which had been subs. by the A.O. 1937, for “L.G.”",
+    "Certain words omitted, ibid.",
+    "Ins. ibid.",
+    "Subs. by the A.O. 1950, for “Province”."
+   ]
+  },
+  {
+   "id": "police-1861/s3",
+   "kind": "section",
+   "number": "3",
+   "heading": "Superintendence in the State Government",
+   "text": "The superintendence of the police throughout a general police-district shall vest in and shall be exercised by the State Government to which such district is subordinate; and except as authorised under the provisions of this Act, no person, officer, or Court shall be empowered by the State Government to supersede, or control any police functionary.",
+   "pdf_page": 5,
+   "amendment_notes": [
+    "Subs. by the A.O. 1950, for “Provincial Government” which had been subs. by the A.O. 1937, for “L.G.”",
+    "See note to s. 8, infra, as to enrolment of the police force in certain places.",
+    "Subs. by the A.O. 1950, for “Provincial Government” which had been subs. by the A.O. 1937, for “L.G.”",
+    "Subs. by the A.O. 1950, for “Provincial Government” which had been subs. by the A.O. 1937, for “L.G.”",
+    "The word “appoint” omitted, ibid."
+   ]
+  },
+  {
+   "id": "police-1861/s4",
+   "kind": "section",
+   "number": "4",
+   "heading": "Inspector-General of Police, etc",
+   "text": "The administration of the police throughout the general police district shall be vested in an officer to be styled the Inspector-General of Police, and in such Deputy Inspectors-General and Assistant Inspectors-General as to the State Government shall been seem fit. The administration of the police throughout the local jurisdiction of the Magistrate of the district shall, under the general control and direction of such Magistrate, be vested in a District Superintendent and such Assistant District Superintendents as the State Government shall consider necessary.",
+   "pdf_page": 5,
+   "amendment_notes": [
+    "In the town and suburbs of Calcutta, the administration of the police vests in the “Commissioner of Police”, See s. 3 of the Calcutta Police Act, 1866 (Ben. 4 of 1866).",
+    "Subs. by the A.O. 1950, for “Provincial Government” which had been subs. by the A.O. 1937, for “L.G.”.",
+    "Subs. by the A.O. 1950, for “Provincial Government” which had been subs. by the A.O. 1937, for “L.G.”.",
+    "Certain words omitted by the A.O. 1937."
+   ]
+  },
+  {
+   "id": "police-1861/s5",
+   "kind": "section",
+   "number": "5",
+   "heading": "Powers of Inspector General Exercise of power",
+   "text": "The Inspector-General of Police shall have the full powers of a Magistrate throughout the general police-district; but shall exercise those powers subject to such limitation as may from time to time be imposed by the State Government.",
+   "pdf_page": 6,
+   "amendment_notes": [
+    "Subs. by the A.O. 1950, for “Provincial Government” which had been subs. by the A.O. 1937, for “L.G.”."
+   ]
+  },
+  {
+   "id": "police-1861/s6",
+   "kind": "section",
+   "number": "6",
+   "heading": "Magisterial powers of police officers",
+   "text": "Rep.by the Code of Criminal Procedure, 1882 (Act 10 of 1882), s. 2 and Schedule I (b).",
+   "pdf_page": 6,
+   "status": "repealed"
+  },
+  {
+   "id": "police-1861/s7",
+   "kind": "section",
+   "number": "7",
+   "heading": "Appointment, dismissal, etc., of inferior officers",
+   "text": "Subject to the provisions of article 311 of the Constitution, and to such rules as the State Government may from time to time make under this Act, the Inspector-General, Deputy Inspectors-General, Assistant Inspector-General and District Superintendents of Police may at any time dismiss, suspend or reduce any police-officer of the subordinate ranks whom they shall think remiss or negligent in the discharge of his duty, or unfit for the same; or may award any one or more of the following punishments to any police-officerof the subordinate ranks who shall discharge his duty in a careless or negligent manner, or who by any act of his own shall render himself unfit for the discharge thereof, namely: —",
+   "pdf_page": 6,
+   "amendment_notes": [
+    "Subs.,ibid., for certain words.",
+    "Subs. by the A.O. 1950 (as amended by C.O. 29), for “Subject to such rules”.",
+    "Subs. by the A.O. 1950, for “Provincial Government” which had been subs. by the A.O. 1937, for “L.G.”.",
+    "Subs. by Act 8 of 1895, s. 2, for certain words.",
+    "Ins. by the A.O. 1937."
+   ],
+   "children": [
+    {
+     "id": "police-1861/s7/a",
+     "kind": "clause",
+     "number": "a",
+     "text": "fine to any amount not exceeding one month’s pay;",
+     "pdf_page": 6
+    },
+    {
+     "id": "police-1861/s7/b",
+     "kind": "clause",
+     "number": "b",
+     "text": "confinement to quarters for a term not exceeding fifteen days, with or without punishment-drill, extra guard, fatigue or other duty;",
+     "pdf_page": 6
+    },
+    {
+     "id": "police-1861/s7/c",
+     "kind": "clause",
+     "number": "c",
+     "text": "deprivation of good-conduct pay;",
+     "pdf_page": 6
+    },
+    {
+     "id": "police-1861/s7/d",
+     "kind": "clause",
+     "number": "d",
+     "text": "removal from any office of distinction or special emolument.",
+     "pdf_page": 6,
+     "amendment_notes": [
+      "For clause (e), applicable to certain areas in the U.P., see U.P. Act 2 of 1944."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "police-1861/s8",
+   "kind": "section",
+   "number": "8",
+   "heading": "Certificates to police officers",
+   "text": "Every police-officer appointed to the police force other than an officer mentioned in section 4 shall receive on his appointment a certificate in the from annexed to this Act under the seal of the Inspector-General or such other officer as the Inspector-General shall appoint, by virtue of which the person holding such certificate shall be vested with the powers, functions, and privileges of a police-officer. Surrender of certificate.—Such certificate shall cease to have effect whenever the person named in it ceases for any reason to be a police-officer, and, on his ceasing to be such an officer, shall be forthwith surrendered by him to any officer empowered to receive the same. A police-officer shall not by reason of being suspended from office cease to be a police-officer. During the term of such suspension the powers, functions and privileges vested in him as a police-officer shall be in abeyance, but he shall continue subject to the same responsibilities, discipline and penalties and to the same authorities, as if he had not been suspended.",
+   "pdf_page": 6,
+   "amendment_notes": [
+    "As to enrolment, maintenance and discipline of – (1) the Military Police-force employed in— (a) the Andaman and Nicobar Islands, see the Andaman and Nicobar Islands Military Police (Disbandment ) Regulation, 1946 (3of 1946); (b) Assam, see the Assam Rifles Act, 1941 (5 of 1941); (c) Bengal, see the Eastern Frontier Rifles (Bengal Battalion) Act, 1920 (Ben. 2 of 1920); (2) the Punjab Frontier Police-officers, see the Punjab Frontier Police-officer Regulation, 1893 (7 of 1893); (3) the Calcutta and Suburban Police, see the Calcutta Police Act, 1866 (Ben. 4 of 1866) and the Calcutta Suburban Police Act, 1866 (Ben. 2 of 1866), (4) the Police establishment in municipal areas in the U.P., see the U.P. Municipalities Act, 1916 (U.P. 2 of 1916); (5) the Police establishment in municipal areas in the Punjab, see the Punjab Municipal Act, 1911 (Pun. 3 of 1911); (6) the Rural Police in the SonthalParganas, see the SonthalParganas Rural Police Regulation, 1910 (4 of 1910); (7) the Rural Police in Chota Nagpur, see the Chota Nagpur Rural Police Act, 1914 (B. & O. 1 of 1914); (8) the U.P. Special Armed Constabulary, see the U.P. Special Armed Constabulary Act, 1942 (U.P. 5 of 1942); (9) the Delhi Special Police Establishment, see the Delhi Special Police Establishment Act, 1946 (25 of 1946); and (10) Delhi Police, see, Delhi Police Act, 1978 (34 of 1978)",
+    "Subs. by the A.O. 1937, for “so appointed”.",
+    "Subs. by Act 8 of 1895, s. 3, for the second paragraph."
+   ]
+  },
+  {
+   "id": "police-1861/s9",
+   "kind": "section",
+   "number": "9",
+   "heading": "Police-officers not to resign without leave or two months’ notice",
+   "text": "No police-officer shall be at liberty to withdraw himself from the duties of his office unless expressly allowed to do so by the District Superintendent or by some other officer authorised to grant such permission or, without the leave of the District Superintendent, to resign his office unless he shall have given to his superior officer notice in writing, for a period of not less than two months, of his intention to resign.",
+   "pdf_page": 7
+  },
+  {
+   "id": "police-1861/s10",
+   "kind": "section",
+   "number": "10",
+   "heading": "Police-officers not to engage inother employment",
+   "text": "No police-officer shall engage in any employment or office whatever other than his duties under this Act, unless expressly permitted to do so in writing by the Inspector-General.",
+   "pdf_page": 7
+  },
+  {
+   "id": "police-1861/s11",
+   "kind": "section",
+   "number": "11",
+   "heading": "Police superannuation fund",
+   "text": "Rep. by the Repealing Act, 1874 (16 of 1874) s. 1 and Sch., Pt. I.",
+   "pdf_page": 7,
+   "status": "repealed"
+  },
+  {
+   "id": "police-1861/s12",
+   "kind": "section",
+   "number": "12",
+   "heading": "Power of Inspector-General to make rules",
+   "text": "The Inspector-General of Police may, fromtime to time, subject to the approval of the State Government, frame such orders and rules as he shall deem expedient relative to the organization, classification and distribution of the police-force, the places at which the members of the force shall reside, and the particular services to be performed by them; their inspection, the description of arms, accoutrements and other necessaries to be furnished to them; the collecting and communicating by them of intelligence and information; and all such other orders and rules relative to the police-force as the Inspector-General shall, from time to time, deem expedient for preventing abuse or neglect of duty, and for rendering such force efficient in the discharge of its duties.",
+   "pdf_page": 7,
+   "amendment_notes": [
+    "Subs. by the A.O. 1950, for “Provincial Government” which had been subs. by the A.O. 1937, for “L.G.”."
+   ]
+  },
+  {
+   "id": "police-1861/s13",
+   "kind": "section",
+   "number": "13",
+   "heading": "Additional police-officeremployed at cost of individuals",
+   "text": "It shall be lawful for the Inspector-General of Police, or any Deputy Inspector-General, or Assistant Inspector-General, or for the District Superintendent, subject to the general direction of the Magistrate of the district, on the application of any person showing the necessity thereof, to depute any additional number of police-officers to keep the peace at any place within the general police-district, and for such time as shall be deemed proper. Such force shall be exclusively under the orders of the District Superintendent, and shall be at the charge of the person making the application:",
+   "pdf_page": 7,
+   "children": [
+    {
+     "id": "police-1861/s13/proviso-1",
+     "kind": "proviso",
+     "text": "Provided that itshall be lawful for the person on whose application such deputation shall have been made, on giving one month’s notice in writing to the Inspector-General, Deputy Inspector-General, or Assistant Inspector-General, or to the District Superintendent, to require that the police-officers so deputed shall be withdrawn; and such person shall be relieved from the charge of such additional force from the expiration of such notice.",
+     "pdf_page": 7
+    }
+   ]
+  },
+  {
+   "id": "police-1861/s14",
+   "kind": "section",
+   "number": "14",
+   "heading": "Appointment of additional force in the neighbourhood of railway and other works",
+   "text": "Whenever any railway, canal or other public work, or any manufactory or commercial concern shall be carried on, or be in operation in any part of the country, and it shall appear to the Inspector-General that the employment of an additional police-force in such place is rendered necessary by the behaviour or reasonable apprehension of thebehaviour of the persons employed upon such work, manufactory or concern, it shall be lawful for the Inspector-General, with the consent of the State Government, to depute such additional force to such place, and to employ the same so long as such necessity shall continue, and to make orders, from time to time, upon the person having the control or custody of the funds used in carrying on such work, manufactory or concern, for the payment of the extra force so rendered necessary, and such person shall thereupon cause payment to be made accordingly.",
+   "pdf_page": 8,
+   "amendment_notes": [
+    "Subs. by the A.O. 1950, for “Provincial Government” which had been subs. by the A.O. 1937, for “L.G.”."
+   ]
+  },
+  {
+   "id": "police-1861/s15",
+   "kind": "section",
+   "number": "15",
+   "heading": "Quartering of additional police in disturbed or dangerous districts",
+   "pdf_page": 8,
+   "amendment_notes": [
+    "Subs. by Act 8 of 1895, s. 4, for the section 15."
+   ],
+   "children": [
+    {
+     "id": "police-1861/s15/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "It shall be lawful for the State Government, by proclamation to be notified in the Official Gazette, and in such other manner as the State Government shall direct, to declare that any area subject to its authority has been found to be in a disturbed or dangerous state, or that, from the conduct of the inhabitants of such areaor of any class or section of them, it is expedient to increase the number of police.",
+     "pdf_page": 8,
+     "amendment_notes": [
+      "Subs. by the A.O. 1950, for “Provincial Government” which had been subs. by the A.O. 1937, for “L.G.”.",
+      "Subs. by the A.O. 1950, for “Provincial Government” which had been subs. by the A.O. 1937, for “L.G.”."
+     ]
+    },
+    {
+     "id": "police-1861/s15/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "It shall thereupon be lawful for the Inspector-General of Police, or other officer authorised by the State Government in this behalf, with the sanction of the State Government, to employ any police-force in addition to the ordinary fixed complement to be quartered in the area specified in such proclamation as aforesaid.",
+     "pdf_page": 8,
+     "amendment_notes": [
+      "Subs. by the A.O. 1950, for “Provincial Government” which had been subs. by the A.O. 1937, for “L.G.”.",
+      "Subs. by the A.O. 1950, for “Provincial Government” which had been subs. by the A.O. 1937, for “L.G.”."
+     ]
+    },
+    {
+     "id": "police-1861/s15/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "Subject to the provisions of sub-section (5) of this section, the cost of such additional police-force shall be borne by the inhabitants of such area described in the proclamation.",
+     "pdf_page": 8
+    },
+    {
+     "id": "police-1861/s15/4",
+     "kind": "subsection",
+     "number": "4",
+     "text": "The Magistrate of the district, after such enquiry as he may deem necessary, shall apportion such cost among the inhabitants who are, as aforesaid, liable to bear the same and who shall not have been exempted under the next succeeding sub-section. Such apportionment shall be made according to the Magistrate’s judgement of the respective means within such area of such inhabitants.",
+     "pdf_page": 8
+    },
+    {
+     "id": "police-1861/s15/5",
+     "kind": "subsection",
+     "number": "5",
+     "text": "It shall be lawful for the State Government by order to exempt any persons or class or section of such inhabitants from liability to bear any portion of such cost.",
+     "pdf_page": 8,
+     "amendment_notes": [
+      "Subs. by the A.O. 1950, for “Provincial Government” which had been subs. by the A.O. 1937, for “L.G.”."
+     ]
+    },
+    {
+     "id": "police-1861/s15/6",
+     "kind": "subsection",
+     "number": "6",
+     "text": "Every proclamation issued under sub-section (1)of this section shall state the period for which it is to remain in force, but it may be withdrawn at any time or continued from time to time for a further period or periods as the State Government may in each case think fit to direct.",
+     "pdf_page": 8,
+     "amendment_notes": [
+      "Subs. by the A.O. 1950, for “Provincial Government” which had been subs. by the A.O. 1937, for “L.G.”."
+     ]
+    },
+    {
+     "id": "police-1861/s15/explanation-1",
+     "kind": "explanation",
+     "text": "For the purposes of this section, “inhabitants” shall include persons who themselves or by their agents or servants occupy or hold land or other immoveable property within such area, and landlords who themselves or by their agents or servants collect rents direct from raiyats or occupiers in such area, notwithstanding that they do not actually reside therein.",
+     "pdf_page": 8
+    }
+   ]
+  },
+  {
+   "id": "police-1861/s15a",
+   "kind": "section",
+   "number": "15A",
+   "heading": "Awarding compensation to sufferers from misconduct of inhabitants or persons interested in land",
+   "pdf_page": 8,
+   "amendment_notes": [
+    "Ins. by s. 5, ibid."
+   ],
+   "children": [
+    {
+     "id": "police-1861/s15a/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "If, in any area in regard to which any proclamation notified under the last preceding section is in force, death or grievous hurt or loss of, or damage to, property has been caused by or has ensued from the misconduct of the inhabitants of such area or any class or section of them it shall be lawful for any person, being an inhabitant of such area, who claims to have suffered injury from such misconduct to make, within one month from the date of the injury or such shorter period as may be prescribed, an application for compensation to the Magistrate of the district or of the sub-division of a district within which such area is situated.",
+     "pdf_page": 8
+    },
+    {
+     "id": "police-1861/s15a/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "It shall thereupon be lawful for the Magistrate of the district, with the sanction of the State Government after such enquiry as he may deem necessary, and whether any additional police-force has or has not been quartered in such area under the last preceding section, to—",
+     "pdf_page": 9,
+     "amendment_notes": [
+      "Subs. by the A.O. 1950, for “Provincial Government” which had been subs. by the A.O. 1937, for “L.G.”."
+     ],
+     "children": [
+      {
+       "id": "police-1861/s15a/2/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "declare the persons towhom injury has been caused by or has ensued from such misconduct;",
+       "pdf_page": 9
+      },
+      {
+       "id": "police-1861/s15a/2/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "fix the amount of compensation to be paid to such persons and the manner in which it is to be distributed among them; and",
+       "pdf_page": 9
+      },
+      {
+       "id": "police-1861/s15a/2/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "assess the proportion in which the same shall be paid by the inhabitants of such area other than the applicant who shall not have been exempted from liability to pay under the next succeeding sub-section:",
+       "pdf_page": 9
+      },
+      {
+       "id": "police-1861/s15a/2/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that the Magistrate shall not make any declaration or assessment under this sub-section, unless he is of opinion that such injury as aforesaid has arisen from a riot or unlawful assembly within such area, and that the person who suffered the injury was himself free from blame in respect of the occurrences which led to such injury.",
+       "pdf_page": 9
+      }
+     ]
+    },
+    {
+     "id": "police-1861/s15a/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "It shall be lawful for the State Government, by order, to exempt any persons or class or section of such inhabitants from liability to pay any portion of such compensation.",
+     "pdf_page": 9,
+     "amendment_notes": [
+      "Subs. by the A.O. 1950, for “Provincial Government” which had been subs. by the A.O. 1937, for “L.G.”."
+     ]
+    },
+    {
+     "id": "police-1861/s15a/4",
+     "kind": "subsection",
+     "number": "4",
+     "text": "Every declaration or assessment made or order passed by the Magistrate of the district under sub-section (2) shall be subject to revision by the Commissioner of the Division or the State Government, but save as aforesaid shall be final.",
+     "pdf_page": 9,
+     "amendment_notes": [
+      "Subs. by the A.O. 1950, for “Provincial Government” which had been subs. by the A.O. 1937, for “L.G.”."
+     ]
+    },
+    {
+     "id": "police-1861/s15a/5",
+     "kind": "subsection",
+     "number": "5",
+     "text": "No civil suit shall bemaintainable inrespectof any injury for which compensation has been awarded under this section.",
+     "pdf_page": 9
+    },
+    {
+     "id": "police-1861/s15a/6",
+     "kind": "subsection",
+     "number": "6",
+     "text": "Explanation.—Inthis section the word “inhabitants” shall have the same meaning as in the last preceding section.",
+     "pdf_page": 9
+    }
+   ]
+  },
+  {
+   "id": "police-1861/s16",
+   "kind": "section",
+   "number": "16",
+   "heading": "Recovery of moneys payable under sections 13, 14, 15 and 15A, and disposal of same when recovered",
+   "pdf_page": 11,
+   "amendment_notes": [
+    "Subs. by Act 8 of 1895, s. 6, for section 16."
+   ],
+   "children": [
+    {
+     "id": "police-1861/s16/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "All moneys payable under sections 13, 14, 15 and 15A shall be coverable by the Magistrate of the district in the manner provided by sections 386 and 387 of the Code of Criminal Procedure, 1882 (10 of 1882), for the recovery of fines, or by suit any competentCourt.",
+     "pdf_page": 11,
+     "amendment_notes": [
+      "See now ss. 421 and 422 of the Code of Criminal Procedure, 1973 (Act 2 of 1974).",
+      "Subs-section (2) omitted by the A.O. 1937. See however, para. 4 of the India and Burma (Transitory Provisions) Order 1937."
+     ]
+    },
+    {
+     "id": "police-1861/s16/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "All moneys paid or recovered under section 15A shall be paid by the Magistrate of the district to the persons to whom and in the proportions in which the same are payable under that section.",
+     "pdf_page": 11
+    }
+   ]
+  },
+  {
+   "id": "police-1861/s17",
+   "kind": "section",
+   "number": "17",
+   "heading": "Special police-officers",
+   "text": "When it shall appear that any unlawful assembly, or riot or disturbance of the peace has taken place, or may be reasonably apprehended, and that the police-force ordinarily employed for preserving the peace is not sufficient for its preservation and for the protection of the inhabitants and the security of property in the place where such unlawful assembly or riot or disturbance of the peace has occurred, or is apprehended, it shall be lawful for any police-officer not below the rank of Inspector to apply to the nearest Magistrate to appoint so many of the residents of the neighbourhood as such police-officers may require to act as special police-officers for such time and within such limits as he shall deem necessary; and the Magistrate to whom such application is made shall, unless he see cause to the contrary, comply with the application.",
+   "pdf_page": 11
+  },
+  {
+   "id": "police-1861/s18",
+   "kind": "section",
+   "number": "18",
+   "heading": "Powers of special police-officers",
+   "text": "Every special police-officer so appointed shall have the same powers, privileges and protection, and shall be liable to perform the same duties and shall be amenable to the same penalties, and be subordinate to the same authorities, as the ordinary officers of police.",
+   "pdf_page": 11
+  },
+  {
+   "id": "police-1861/s19",
+   "kind": "section",
+   "number": "19",
+   "heading": "Refusal to serve as special police-officers",
+   "text": "If any person being appointed a special police-officer as aforesaid shall without sufficient excuse, neglect or refuse to serve as such, or to obey such lawful order or direction as may be given to him for the performance of his duties, he shall be liable, upon conviction before a Magistrate, to a fine not exceeding fifty rupees for every such neglect, refusal or disobedience.",
+   "pdf_page": 11
+  },
+  {
+   "id": "police-1861/s20",
+   "kind": "section",
+   "number": "20",
+   "heading": "Authority to be exercised by police-officers",
+   "text": "Police-officers enrolled under this Act shall not exercise any authority, except the authority provided for a police-officer under this Act and any Act which shall hereafter be passed for regulating criminal procedure.",
+   "pdf_page": 11,
+   "amendment_notes": [
+    "For some cases in which the application of s. 20 has been restricted, see the Assam Police-officers Regulation, 1883 (2 of 1883), and s. 2 of the Punjab Frontier Police-officer Regulation, 1893 (7 of 1893)."
+   ]
+  },
+  {
+   "id": "police-1861/s21",
+   "kind": "section",
+   "number": "21",
+   "heading": "Village police-officers",
+   "text": "Nothing in this Act shall affect any hereditary or other village police-officer, unless such officer shall be enrolled as a police-officer under this Act. When so enrolled, such officer shall be bound by the provisions of the last preceding section. No hereditary or other village police-officer shall be enrolled without his consent and the consent of those who have the right of nomination. Police-chaukidars in the Presidency of Fort William.—If any police-officer appointed under Act XX of 1856 (to make better provision .for the appointment and maintenance of Police-chaukidars in Cities, Towns, Stations, Suburbs and Bazars in the Presidency of Fort William in Bengal) is employed out of the district for which he shall have been appointed under that Act, he shall not be paid out of the rates levied under the said Act for that district.",
+   "pdf_page": 11,
+   "amendment_notes": [
+    "The Bengal Chaukidari Act, 1856."
+   ]
+  },
+  {
+   "id": "police-1861/s22",
+   "kind": "section",
+   "number": "22",
+   "heading": "Police-officers always on duty and may be employed in, any part of district",
+   "text": "Every police-officer shall, for all purposes in this Act contained, be considered to be always on duty, and may at any time be employed as a police-officer in any part of the general police-district.",
+   "pdf_page": 12
+  },
+  {
+   "id": "police-1861/s23",
+   "kind": "section",
+   "number": "23",
+   "heading": "Duties of police-officers",
+   "text": "It shall be the duty of every police-officer promptly to obey and execute all orders and warrants lawfully issued to him by any competent authority; to collect and communicate intelligence affecting the public peace; to prevent the commission of offences and public nuisances; to detect and bring offenders to justice and to apprehend all persons whom he is legally authorized to apprehend, and for whose apprehension sufficient ground exists; and it shall be lawful for every police-officer, for any of the purposes mentioned in this section, without a warrant, to enter and inspect any drinking-shop, gaming-house or other place of resort of loose and disorderly characters.",
+   "pdf_page": 12
+  },
+  {
+   "id": "police-1861/s24",
+   "kind": "section",
+   "number": "24",
+   "heading": "Police-officers may lay information, etc",
+   "text": "It shall be lawful for any police-officer to lay any information before a Magistrate, and to apply for a summons, warrant, search warrant or such other legal process as may by law issue against any person committing an offence .",
+   "pdf_page": 12,
+   "amendment_notes": [
+    "The words “and to prosecute such person up to final judgment” rep. by Act 10 of 1882, s. 2 and the Schedule 1(b)."
+   ]
+  },
+  {
+   "id": "police-1861/s25",
+   "kind": "section",
+   "number": "25",
+   "heading": "Police-officers to take charge of unclaimed property, and be subject to Magistrate’s orders as to disposal",
+   "text": "It shall be the duty of every police-officer to take charge of all unclaimed property, and to furnish an inventory thereof to the Magistrate of the district. The police-officers shall be guided as to the disposal of such property by such orders as they shall receive from the Magistrate of the district.",
+   "pdf_page": 12
+  },
+  {
+   "id": "police-1861/s26",
+   "kind": "section",
+   "number": "26",
+   "heading": "Magistrate may detain property and issue proclamation",
+   "pdf_page": 12,
+   "children": [
+    {
+     "id": "police-1861/s26/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "The Magistrate of the district may detain the property and issue a proclamation, specifying the articles of which it consists, and requiring any person who has any claim thereto to appear and establish his right to the same within six months from the date of such proclamation.",
+     "pdf_page": 12
+    },
+    {
+     "id": "police-1861/s26/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "The provisions of section 525 of the Code of Criminal Procedure, 1882 (10of 1882), shall be applicable to property referred to in this section.",
+     "pdf_page": 13,
+     "amendment_notes": [
+      "Ins. by Act 8 of 1895, s. 7.",
+      "See now the Code of Criminal Procedure, 1973 (2 of 1974), s. 459."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "police-1861/s27",
+   "kind": "section",
+   "number": "27",
+   "heading": "Confiscation of property if no claimant appears",
+   "pdf_page": 13,
+   "amendment_notes": [
+    "Subs. by Act 8 of 1895, s. 8, for section 27."
+   ],
+   "children": [
+    {
+     "id": "police-1861/s27/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "If no person shall within the period allowed claim such property, or the proceeds thereof, if sold, it may, if not already sold under sub-section (2)of the last preceding section, be sold under the orders of the Magistrate of the district.",
+     "pdf_page": 13
+    },
+    {
+     "id": "police-1861/s27/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "The sale-proceeds of property sold under the preceding sub-section and the proceeds of property sold under section 26 to which no claim has been established shall be the disposal of the State Government.",
+     "pdf_page": 13,
+     "amendment_notes": [
+      "Subs. by the A.O. 1937, for “at the disposal of Govt.”",
+      "Subs. by the A.O. 1950, for “Provincial”."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "police-1861/s28",
+   "kind": "section",
+   "number": "28",
+   "heading": "Persons refusing to deliver up certificate, etc., on ceasing to be police-officers",
+   "text": "Every person, having ceased to be an enrolled police-officer under this Act, who shall not forthwith deliver up his certificate, and the clothing accoutrements, appointments and other necessaries which shall, have been supplied to him for the execution of his duty, shall be liable, on conviction before a Magistrate, to a penalty not exceeding two hundred rupees, or to imprisonment with or without hard labour, for a period not exceeding six months, or to both.",
+   "pdf_page": 13
+  },
+  {
+   "id": "police-1861/s29",
+   "kind": "section",
+   "number": "29",
+   "heading": "Penalties for neglect of duty, etc",
+   "text": "Every police-officer who shall be guilty of any violation of duty or wilful breach or neglect of any rule or regulation or lawful order made by competent authority, or who shall withdraw from the duties of his office without permission, or without having given previous notice for the period of two months,or who, being absent on leave shall fail, without reasonable cause to report himself for duty on the expiration of such leave, or who shall engage without authority in any employment other than his police-duty, or who shall be guilty of cowardice, or who shall offer any unwarrantable personal violence to any person in his custody, shall be liable, on conviction before a Magistrate, to a penalty not exceeding three months’ pay, or to imprisonment with or without hard labour, for a period not exceeding three months, or to both.",
+   "pdf_page": 13,
+   "amendment_notes": [
+    "These words shall be deemed to have been rep. so long as the Police (Resignation of Office) Ordinance, 1942 (11 of 1942), remains in force: see s. 2 and the Schedule of that Ordinance.",
+    "Ins. by Act 8 of 1895, s. 9."
+   ]
+  },
+  {
+   "id": "police-1861/s30",
+   "kind": "section",
+   "number": "30",
+   "heading": "Regulation of public assemblies and processions and licensing of the same",
+   "pdf_page": 13,
+   "amendment_notes": [
+    "Subs. by s. 10, ibid., for section 30."
+   ],
+   "children": [
+    {
+     "id": "police-1861/s30/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "The District Superintendent or Assistant District Superintendent of Police may, as occasion requires, direct the conduct of all assemblies and processions on the public roads, or in the public streets or thoroughfares, and prescribe the routes by which, and the times at which, such processions may pass.",
+     "pdf_page": 13
+    },
+    {
+     "id": "police-1861/s30/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "He may also, on being satisfied that it is intended by any persons or class of persons to convene or collect an assembly in any such road, street or thoroughfare, or to form a procession which would, in the judgment of the Magistrate of the district, or of the sub-division of a district, if uncontrolled, be likely to cause a breach of the peace, require by general or special notice that the persons convening or collecting such assembly or directing or promoting such procession shall apply for a licence.",
+     "pdf_page": 13
+    },
+    {
+     "id": "police-1861/s30/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "On such application being made, he may issue a license specifying the names of the licensees and defining, the conditions on which alone such assembly or such procession is to be permitted to take place and otherwise giving effect to this section:",
+     "pdf_page": 13,
+     "children": [
+      {
+       "id": "police-1861/s30/3/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that no fee shall be charged on the application for, or grant of, any such licence.",
+       "pdf_page": 13
+      }
+     ]
+    },
+    {
+     "id": "police-1861/s30/4",
+     "kind": "subsection",
+     "number": "4",
+     "text": "Music in the streets.—He may also regulate the extent to which music may be used in the streets on the occasion of festivals and ceremonies.",
+     "pdf_page": 14
+    }
+   ]
+  },
+  {
+   "id": "police-1861/s30a",
+   "kind": "section",
+   "number": "30A",
+   "heading": "Powers with regard to assemblies and processions violating conditions of license",
+   "pdf_page": 14,
+   "amendment_notes": [
+    "Ins. by Act 8 of 1895, s. 11."
+   ],
+   "children": [
+    {
+     "id": "police-1861/s30a/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "Any Magistrate or District Superintendent of Police or Assistant District Superintendent of Police or Inspector of Police or any police-officer in charge of a station may stop any procession which violates the conditions of a licence granted under the last foregoing section, and may order it or any assembly which violates any such conditions as aforesaid to disperse.",
+     "pdf_page": 14
+    },
+    {
+     "id": "police-1861/s30a/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "Any procession or assembly which neglects or refuses to obey any order given under the last preceding sub-section shall be deemed to be an unlawful assembly.",
+     "pdf_page": 14
+    }
+   ]
+  },
+  {
+   "id": "police-1861/s31",
+   "kind": "section",
+   "number": "31",
+   "heading": "Police to keep order in public roads, etc",
+   "text": "It shall be the duty of the police to keep order on the public roads, and in the public streets, thoroughfares, ghats and landing-places, and at all other places of public resort, and to prevent obstructions on the occasions of assemblies and processions on the public roads and in the public streets, or in the neighbourhood of places of worship, during the time of public worship, and in any case when any road, street, thoroughfare, ghat or landing-place may be thronged or may be liable to be obstructed.",
+   "pdf_page": 14
+  },
+  {
+   "id": "police-1861/s32",
+   "kind": "section",
+   "number": "32",
+   "heading": "Penalty for disobeying orders issued under last three sections, etc",
+   "text": "Every person opposing or not obeying the orders issued under the last three preceding sections, or violating the conditions of any license granted by the District Superintendent or Assistant District Superintendent of Police for the use of music, or for the conduct of assemblies and processions, shall be liable, on conviction before a Magistrate, to a fine not exceeding two hundred rupees.",
+   "pdf_page": 14,
+   "amendment_notes": [
+    "Subs. by s. 12, ibid., for “two” ."
+   ]
+  },
+  {
+   "id": "police-1861/s33",
+   "kind": "section",
+   "number": "33",
+   "text": "Saving of control of Magistrate of district —Nothing in the last four preceding sections shall be deemed to interfere with the general control of the Magistrate of the district over the matters referred to therein.",
+   "pdf_page": 14,
+   "amendment_notes": [
+    "Subs. by s. 12, ibid., for “three”."
+   ]
+  },
+  {
+   "id": "police-1861/s34",
+   "kind": "section",
+   "number": "34",
+   "heading": "Punishment for certain offences on roads, etc",
+   "text": "Any person who, on any road or in any open place or street or thoroughfare within the limits of any town to which this section shall be specially extended by the State Government, commits any of the following offences, to the obstruction, inconvenience, annoyance, risk, danger or damage of the residents or passengers shall, on conviction before a Magistrate, be liable to a fine not exceeding fifty rupees, or to imprisonment with or without hard labour not exceeding eight days; Power of police-officers.—and it shall be lawful for any police-officer to take into custody, without a warrant, any person who within his view commits any of such offences, namely:— First.—Slaughtering cattle, furious riding, etc.—Any person who slaughters any cattle or cleans any carcass; any person who rides or drives any cattle recklessly or furiously, or trains or breaks any horse or other cattle: Second.—Cruelty to animals.—Any person who wantonly or cruelly beats, abuses or tortures any animal: Third.—Obstructing passengers.—Any person who keeps any cattle or conveyance of any kind standing longer than is required for loading or unloading or for taking up or setting down passengers, or who leaves any conveyance in such a manner as to cause inconvenience or danger to the public: Fourth.—Exposing goods for sale.—Any person who exposes any goods for sale: Fifth.—Throwing dirt into street.—Any person who throws or lays down any dirt, filth, rubbish or any stones or building materials, or who constructs any cowshed, stable or the like, or who causes any offensive matter to run from any house, factory, dungheap, or the like: Sixth.—Being found drunk or riotous.—Any person who is found drunk or riotous or who is incapable of taking care of himself: Seventh.—Indecent exposure of person.—Any person who wilfully and indecently exposes his person, or any offensive deformity or disease, or commits nuisance by easing himself, or by bathing or washing in any tank or reservoir not being a place set apart for that purpose: Eighth.—Neglectto protect dangerous places.—Any person who neglects to fence in or duly to protect any well, tank or other dangerous place or structure.",
+   "pdf_page": 14,
+   "amendment_notes": [
+    "Ins. by s. 13, ibid.,",
+    "Subs. by the A.O. 1950 for “Provincial Government” which had been subs. by the A.O. 1937, for “L.G.”.",
+    "Subs. by Act 8 of 1895, s. 13, for “residents and passengers”.",
+    "Ins. by Act 1 of 1903, s. 3 and the Second Schedule."
+   ]
+  },
+  {
+   "id": "police-1861/s35",
+   "kind": "section",
+   "number": "35",
+   "heading": "Jurisdiction",
+   "text": "Any charge against a police-officer above the rank of a constable under this Act shall be enquired into and determined only by an officer exercising the powers of a Magistrate.",
+   "pdf_page": 16,
+   "amendment_notes": [
+    "See, however, paragraph 4 of the India and Burma (Transitory Provisions) Order, 1937. S. 41 Read as follows: —“All sums paid for the service of process by police-officers, and all rewards, forfeitures and penalties or shares of rewards, forfeitures and penalties which by law are payable to informers shall, when the information is laid by a police-officer, be paid into the General Police Fund”.",
+    "So much of s. 42 (the portion printed in italics) as relates to the limitation of suits rep. by Act 9 of 1871, s. 2 and the First Schedule."
+   ]
+  },
+  {
+   "id": "police-1861/s36",
+   "kind": "section",
+   "number": "36",
+   "heading": "Power to prosecute under other law not affected",
+   "text": "Nothing contained in this Act shall be construed to prevent any person from being prosecuted under any other Regulation or Act for any offence made punishable by this Act, or from being liable under any other Regulation or Act or any other or higher penalty or punishment than is provided for such offence by this Act: Proviso.—Provided that no person shall be punished twice for the same offence.",
+   "pdf_page": 16
+  },
+  {
+   "id": "police-1861/s37",
+   "kind": "section",
+   "number": "37",
+   "heading": "Recovery of penalties and fines imposed by Magistrates",
+   "text": "The provisions of sections 64 to 70, both inclusive, of the Indian Penal Code (45 of 1860), and of sections 386 to 389, both inclusive, of the Code of Criminal Procedure, 1882 (10 of 1882), with respect to fines, shall apply to penalties and fines imposed under this Act .on conviction before Magistrate:",
+   "pdf_page": 16,
+   "amendment_notes": [
+    "Subs. by Act 8 of 1895, s. 14, for sections 37, 38, 39 and 40.",
+    "See now sections 421 to 424 of the Code of Criminal Procedure, 1973 (Act 2 of 1974)."
+   ],
+   "children": [
+    {
+     "id": "police-1861/s37/proviso-1",
+     "kind": "proviso",
+     "text": "Provided that, notwithstanding anything contained in section 65 of the first-mentioned Code, any person sentenced to fine under section 34 of this Act may be imprisoned in default of payment of such fine for any period not exceeding eight days.",
+     "pdf_page": 16
+    }
+   ]
+  },
+  {
+   "id": "police-1861/s41",
+   "kind": "section",
+   "number": "41",
+   "heading": "Rewards to police and informers payable to General Police Fund",
+   "text": "Rep. by the A. O. 1937.",
+   "pdf_page": 16,
+   "status": "repealed"
+  },
+  {
+   "id": "police-1861/s42",
+   "kind": "section",
+   "number": "42",
+   "heading": "Limitation of actions",
+   "text": "All actions and prosecutions against any person, which may be lawfully brought for anything done or intended to be done under the provisions of this Act, or under the general police-powers hereby given shall be commenced within three months after the act complained of shall have been committed, and not otherwise; and notice in writing of such action end of the cause thereof shell be given to the defendant, or to the District Superintendent or an Assistant District Superintendent of the District in which the act was committed, one month at least before the commencement of the action. Tender of amends.—No plaintiff shall recover in any such action if tender of sufficient amend shall have been made before such action brought, or if a sufficient sum of money shall have been paid into Court after such action brought, by or on behalf of the defendant, and, though a decree shall be given for the plaintiff in any such action, such plaintiff shall not have costs against the defendant, unless the Judge before whom the trial is held shall certify his approbation of the action. Proviso.—Provided always that no action shall in any case lie where such officers shall have been prosecuted criminally for the same act.",
+   "pdf_page": 16,
+   "amendment_notes": [
+    "I.e., by a Magistrate of the first class. See s. 3 (1) of the Code of Criminal Procedure, 1973 (Act 2 of 1974)."
+   ]
+  },
+  {
+   "id": "police-1861/s43",
+   "kind": "section",
+   "number": "43",
+   "heading": "Plea that act was done under warrant",
+   "text": "When any action or prosecution shall be brought or any proceedings held against any police-officer for any act done by him in such capacity, it shall be lawful for him to plead that such act was done by him under the authority of a warrant issued by a Magistrate. Such plea shall be proved by the production of the warrant directing the act, and purporting to be signed by such Magistrate and the defendant shall thereupon be entitled to a decree in his favour, notwithstanding any defect of jurisdiction in such Magistrate. No proof of the signature of such Magistrate shall be necessary, unless the Court shall see reason to doubt its being genuine: Proviso.—Provided always that any remedy which the party may have against the authority issuing such warrant shall not be affected by anything contained in this section.",
+   "pdf_page": 17
+  },
+  {
+   "id": "police-1861/s44",
+   "kind": "section",
+   "number": "44",
+   "heading": "Police-officers to keep diary",
+   "text": "It shall be the duty of every officer in charge of a police-station to keep a general diary in such form shall, from time to time, be prescribed by the State Government and to record therein all complaints and charges preferred, the names of all persons arrested, the names of the complainants, the offences charged against them, the weapons or property that shall have been taken from their possession or otherwise, and the names of the witnesses who shall have been examined. The Magistrate of the district shall be at liberty to call for and inspect such diary.",
+   "pdf_page": 17,
+   "amendment_notes": [
+    "Subs. by the A.O. 1950, for “Provincial Government” which had been subs. by the A.O. 1937, for “L.G.”."
+   ]
+  },
+  {
+   "id": "police-1861/s45",
+   "kind": "section",
+   "number": "45",
+   "heading": "State Government may prescribe form of returns",
+   "text": "The State Government may direct the submission of such returns by the Inspector-General and other police-officers as to such State Government shall seem proper, and may prescribe the form in which such returns shall made.",
+   "pdf_page": 17,
+   "amendment_notes": [
+    "Subs. by the A.O. 1950, for “Provincial Government” which had been subs. by the A.O. 1937, for “L.G.”.",
+    "Subs. by the A.O. 1950, for “Provincial Government” which had been subs. by the A.O. 1937, for “L.G.”."
+   ]
+  },
+  {
+   "id": "police-1861/s46",
+   "kind": "section",
+   "number": "46",
+   "heading": "Scope of Act",
+   "pdf_page": 17,
+   "amendment_notes": [
+    "Subs. by Act 8 of 1895, s. 15, for section 46. 3.In the States of Madras and Bombay there are special Police Acts, see the Madras District Police Act, 1859 (24 of 1859) and the Bombay District Police Act, 1867 (Born. 7 of 1867). In the Lower Provinces of Bengal, Bengal Act 7 of 1869 is to be read and taken as part of Act 5 of 1861, see s. 6 of the former Act. This Act has been extended under the power conferred by the original section to— (1) the U. P. including Ajmer-Merwara then under that Government, see Notification No. 964in theNorth-Western Provinces Gazette, 1861, p. 634: [The orders as to enforcement of the Act in 27 districts in the U. P., in Hamirpur, Jalaun, Jhansi, Lalitpur, Naini Tal (including the TaraiParganas) and Almora and Garhwal, issued under the original s. 46, paragraph 2 (after the Act had been extended under paragraph 1 of that section to the whole province) arekept in force by s. 16 of Act 8 of 1895.] (2) Oudh, see Notification No. 34 in the North-Western Provinces Gazette, 1861, p. 1758 ; (3) the tract of land between Allahabad and Jubbulpore ceded in full sovereignty by certain Native States ; (4) the C. P., Districts of Nagpur, Raipur, Bhandara, Chanda and Chhindwara, Sironcha, Nimsar; (5) Bengal and Assam; (6) several districts in the Punjab, see Notification No. 971, dated 15th May, 1861, Calcutta Gazette, 18th May1861, p. 1302. Under the power conferred by the section as it stood before the 1st April 1937, it has been extended as follows to— (1) Madras: ss. 15, 15A, 16, 30, 30A, 31 and 32 of the Act have been extended to the whole of the Madras Presidency, see Notification No. 728, dated 31st October 1895, Gazette of India, 1895, Pt. I., p. 876. (2) Eastern Dooars in the Goalpara District, see Notification No. 230, Gazette of India, 1897, Pt. 1, p. 198. (3) the North and South Lushai Hills and the tract known as Rutton Puiya's villages including Demagri (now known as the Lushai Hills) see Gazette of India, 1898, Pt. 1, p. 370."
+   ],
+   "children": [
+    {
+     "id": "police-1861/s46/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "This Act shall not by its own operation take effect in any presidency, State or place. But the State Government by an order to be published in the Official Gazette may extend the whole or any part of this Act to any presidency, State or place, and the whole or such portion of this Act as shall be specified in such order shall thereupon take effect in such presidency, State or place.",
+     "pdf_page": 17,
+     "amendment_notes": [
+      "Subs. by the A.O. 1950, for “Province”.",
+      "Subs. by the A.O. 1950, for “Provincial Government” which had been subs. by the A.O. 1937, for “G.G. in C.”.",
+      "Subs. by the A.O. 1950, for “Provincial Government” which had been subs. by the A.O. 1937, for “G.G. in C.”.",
+      "Subs. by the A.O. 1950, for “Provincial Government” which had been subs. by the A.O. 1937, for “G.G. in C.”."
+     ]
+    },
+    {
+     "id": "police-1861/s46/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "When the whole or any part of this Act shall have been extended, the State Government may, from time to time, by notification in the Official Gazette, make rules consistent with this Act—",
+     "pdf_page": 18,
+     "amendment_notes": [
+      "Subs. by the A.O. 1950, for “Provincial Government” which had been subs. by the A.O. 1937, for “L.G.”."
+     ],
+     "children": [
+      {
+       "id": "police-1861/s46/2/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "to regulate the procedure to be followed by Magistrates and police-officers in the discharge of any duty imposed upon them by or under this Act;",
+       "pdf_page": 18
+      },
+      {
+       "id": "police-1861/s46/2/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "to prescribe the time, manner and conditions within and under which claims for compensation under section 15A are to be made, the particulars to be stated in such claims, the manner in which the same are to be verified, and the proceedings (including local enquiries if necessary) which are to be taken consequent thereon; and",
+       "pdf_page": 18
+      },
+      {
+       "id": "police-1861/s46/2/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "generally, for giving effect to the provisions of this Act.",
+       "pdf_page": 18
+      }
+     ]
+    },
+    {
+     "id": "police-1861/s46/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "All rules made under this Act may from time to time be amended, added to or cancelled by the State Government.",
+     "pdf_page": 18,
+     "amendment_notes": [
+      "Subs. by the A.O. 1950, for “Provincial Government” which had been subs. by the A.O. 1937, for “L.G.”."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "police-1861/s47",
+   "kind": "section",
+   "number": "47",
+   "heading": "Authority of District Superintendent of Police over village police",
+   "text": "It shall be lawful for the State Government in carrying this Act into effect in any part of the territories subject to such State Government, to declare that any authority which now is or may be exercised by the Magistrate of the district over any village-watchman to or other village police-officer for the purposes of police, shall be exercised, subject to the general control of the Magistrate of the district, by the District Superintendent of Police.",
+   "pdf_page": 18,
+   "amendment_notes": [
+    "Subs. by the A.O. 1950, for “Provincial Government” which had been subs. by the A.O. 1937, for “L.G.”.",
+    "Subs. by the A.O. 1950, for “Provincial Government” which had been subs. by the A.O. 1937, for “L.G.”."
+   ]
+  },
+  {
+   "id": "police-1861/heading-1",
+   "kind": "heading",
+   "heading": "FORM (See section 8) A. B. has been appointed a member of the police-force under Act 5 of 1861, and is vested with the powers, functions and privileges of a police-officer. _________",
+   "pdf_page": 18
+  }
+ ]
+}

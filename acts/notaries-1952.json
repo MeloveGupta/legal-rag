@@ -1,0 +1,714 @@
+{
+ "id": "notaries-1952",
+ "title": "The Notaries Act, 1952",
+ "cite_as": "Notaries Act, 1952",
+ "aliases": [
+  "Notaries Act"
+ ],
+ "act_number": "53 of 1952",
+ "year": 1952,
+ "status": "in_force",
+ "in_force_from": "1956-02-14",
+ "source": {
+  "url": "https://indiacode.gov.in/server/api/core/bitstreams/7dc283d8-4abe-44c8-93be-fe06a4d4b9ea/content",
+  "publisher": "India Code, Legislative Department, Government of India",
+  "sha256": "bba30eef6be90f36494a2ee4b5872e18628dd0ad24bafb558f33aeb13619447e",
+  "retrieved_on": "2026-12-24"
+ },
+ "printed_contents": [
+  {
+   "number": "1",
+   "heading": "Short title, extent and commencement"
+  },
+  {
+   "number": "2",
+   "heading": "Definitions"
+  },
+  {
+   "number": "3",
+   "heading": "Power to appoint notaries"
+  },
+  {
+   "number": "4",
+   "heading": "Registers"
+  },
+  {
+   "number": "5",
+   "heading": "Entry of names in the Register and issue or renewal of certificates of practice"
+  },
+  {
+   "number": "6",
+   "heading": "Annual publication of lists of notaries"
+  },
+  {
+   "number": "7",
+   "heading": "Seal of notaries"
+  },
+  {
+   "number": "8",
+   "heading": "Functions of notaries"
+  },
+  {
+   "number": "9",
+   "heading": "Bar of practice without certificate"
+  },
+  {
+   "number": "10",
+   "heading": "Removal of names from Register"
+  },
+  {
+   "number": "11",
+   "heading": "Construction of references to notaries public in other laws"
+  },
+  {
+   "number": "12",
+   "heading": "Penalty for falsely representing to be a notary, etc"
+  },
+  {
+   "number": "13",
+   "heading": "Cognizance of offence"
+  },
+  {
+   "number": "14",
+   "heading": "Reciprocal arrangements for recognition of notarial acts done by foreign notaries"
+  },
+  {
+   "number": "15",
+   "heading": "Power to make rules"
+  },
+  {
+   "number": "16",
+   "heading": "[Repealed.]"
+  }
+ ],
+ "provisions": [
+  {
+   "id": "notaries-1952/preamble",
+   "kind": "preamble",
+   "text": "An Act to regulate the profession of notaries. BE it enacted by Parliament as follows:—",
+   "pdf_page": 4
+  },
+  {
+   "id": "notaries-1952/s1",
+   "kind": "section",
+   "number": "1",
+   "heading": "Short title, extent and commencement",
+   "pdf_page": 4,
+   "children": [
+    {
+     "id": "notaries-1952/s1/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "This Act may be called the Notaries Act, 1952.",
+     "pdf_page": 4
+    },
+    {
+     "id": "notaries-1952/s1/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "It extends to the whole of India .",
+     "pdf_page": 4,
+     "amendment_notes": [
+      "The words “except the State of Jammu and Kashmir” omitted by Act 25 of 1968, s. 2 and the Sch. (w.e.f. 15-8-1968)."
+     ]
+    },
+    {
+     "id": "notaries-1952/s1/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "It shall come into force on such date as the Central Government may, by notification in the Official Gazette, appoint.",
+     "pdf_page": 4,
+     "amendment_notes": [
+      "14th February, 1956: vide notification No. S.R.O. 317, dated 10th February, 1956, see Gazette of India, Extraordinary, Part II, s. 3."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "notaries-1952/s2",
+   "kind": "section",
+   "number": "2",
+   "heading": "Definitions",
+   "text": "In this Act, unless the context otherwise requires,—",
+   "pdf_page": 4,
+   "amendment_notes": [
+    "Cl. (a) omitted by Act 25 of 1968, s. 2 and the Schedule (w.e.f. 15-8-1968)."
+   ],
+   "children": [
+    {
+     "id": "notaries-1952/s2/b",
+     "kind": "clause",
+     "number": "b",
+     "text": "“instrument” includes every document by which any right or liability is, or purports to be, created, transferred, modified, limited, extended, suspended, extinguished or recorded;",
+     "pdf_page": 4
+    },
+    {
+     "id": "notaries-1952/s2/c",
+     "kind": "clause",
+     "number": "c",
+     "text": "“legal practitioner” means an advocate entered in any roll under the provisions of the Advocates Act, 1961 (25 of 1961);",
+     "pdf_page": 4,
+     "amendment_notes": [
+      "Subs. by Act 36 of 1999, s. 2, for cls. (c) (w.e.f. 17-12-1999)."
+     ]
+    },
+    {
+     "id": "notaries-1952/s2/d",
+     "kind": "clause",
+     "number": "d",
+     "text": "“notary” means a person appointed as such under this Act:",
+     "pdf_page": 4,
+     "children": [
+      {
+       "id": "notaries-1952/s2/d/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that for a period of two years from the commencement of this Act it shall include also a person who, before such commencement was appointed a notary public under the Negotiable Instruments Act, 1881 (26 of 1881), and is, immediately before such commencement, in practice in any part of India:",
+       "pdf_page": 4,
+       "amendment_notes": [
+        "Subs. by Act 25 of 1968, s. 2 and the Sch., for “either under” (w.e.f. 15-8-1968).",
+        "The words “or by Master of Faculties in England” omitted by s. 2 and the Sch., ibid. (w.e.f. 15-8-1968).",
+        "Subs. by s. 2 and the Sch,, ibid., for “any part of India” (w.e.f. 15-8-1968)."
+       ]
+      },
+      {
+       "id": "notaries-1952/s2/d/proviso-2",
+       "kind": "proviso",
+       "text": "Provided further that in relation to the State of Jammu and Kashmir* the said period of two years shall be computed from the date on which this Act comes into force in that State.",
+       "pdf_page": 4
+      }
+     ]
+    },
+    {
+     "id": "notaries-1952/s2/e",
+     "kind": "clause",
+     "number": "e",
+     "text": "“prescribed” means prescribed by rules made under this Act;",
+     "pdf_page": 4
+    },
+    {
+     "id": "notaries-1952/s2/f",
+     "kind": "clause",
+     "number": "f",
+     "text": "“Register” means a Register of Notaries maintained by the Government under section 4;",
+     "pdf_page": 4
+    },
+    {
+     "id": "notaries-1952/s2/g",
+     "kind": "clause",
+     "number": "g",
+     "text": "“State Government”, in relation to a Union territory, means the administrator thereof.",
+     "pdf_page": 4,
+     "amendment_notes": [
+      "Subs. by the A.O. (No. 3), 1956, for cls. (g)."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "notaries-1952/s3",
+   "kind": "section",
+   "number": "3",
+   "heading": "Power to appoint notaries",
+   "text": "The Central Government, for the whole or any part of India, and any State Government, for the whole or any part of the State, may appoint as notaries any legal practitioners or other persons who possess such qualifications as may be prescribed.",
+   "pdf_page": 4
+  },
+  {
+   "id": "notaries-1952/s4",
+   "kind": "section",
+   "number": "4",
+   "heading": "Registers",
+   "pdf_page": 4,
+   "children": [
+    {
+     "id": "notaries-1952/s4/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "The Central Government and every State Government shall maintain, in such form as may be prescribed, a Register of the notaries appointed by that Government and entitled to practice as such under this Act.",
+     "pdf_page": 4
+    },
+    {
+     "id": "notaries-1952/s4/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "Every such Register shall include the following particulars about the notary whose name is entered therein, namely:—",
+     "pdf_page": 4,
+     "children": [
+      {
+       "id": "notaries-1952/s4/2/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "his full name, date of birth, residential and professional address;",
+       "pdf_page": 4
+      },
+      {
+       "id": "notaries-1952/s4/2/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "the date on which his name is entered in the Register;",
+       "pdf_page": 5
+      },
+      {
+       "id": "notaries-1952/s4/2/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "his qualifications; and",
+       "pdf_page": 5
+      },
+      {
+       "id": "notaries-1952/s4/2/d",
+       "kind": "clause",
+       "number": "d",
+       "text": "any other particulars which may be prescribed.",
+       "pdf_page": 5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "notaries-1952/s5",
+   "kind": "section",
+   "number": "5",
+   "heading": "Entry of names in the Register and issue or renewal of certificates of practice",
+   "pdf_page": 5,
+   "children": [
+    {
+     "id": "notaries-1952/s5/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "Every notary who intends to practise as such may on payment to the Government appointing him of the prescribed fee, if any, be entitled—",
+     "pdf_page": 5,
+     "amendment_notes": [
+      "Subs. by Act 36 of 1999, s. 3, for “shall” (w.e.f. 17-12-1999)."
+     ],
+     "children": [
+      {
+       "id": "notaries-1952/s5/1/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "to have his name entered in the Register maintained by that Government under section 4, and",
+       "pdf_page": 5
+      },
+      {
+       "id": "notaries-1952/s5/1/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "to a certificate authorising him to practise for a period of five years from the date on which the certificate is issued to him.",
+       "pdf_page": 5,
+       "amendment_notes": [
+        "Subs. by s. 3, ibid., for “three years” (w.e.f. 17-12-1999)."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "notaries-1952/s5/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "The Government appointing the notary, may, on receipt of an application and the prescribed fee, renew the certificates of practice of any notary for a period of five years at a time.",
+     "pdf_page": 5,
+     "amendment_notes": [
+      "Subs. by s. 3, ibid., for sub-section (2) (w.e.f. 17-12-1999)."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "notaries-1952/s6",
+   "kind": "section",
+   "number": "6",
+   "heading": "Annual publication of lists of notaries",
+   "text": "The Central Government and every State Government shall, during the month of January each year, publish in the Official Gazette a list of notaries appointed by that Government and in practice at the beginning of that year together with such details pertaining to them as may be prescribed.",
+   "pdf_page": 5
+  },
+  {
+   "id": "notaries-1952/s7",
+   "kind": "section",
+   "number": "7",
+   "heading": "Seal of notaries",
+   "text": "Every notary shall have and use, as occasion may arise, a seal of such form and design as may be prescribed.",
+   "pdf_page": 5
+  },
+  {
+   "id": "notaries-1952/s8",
+   "kind": "section",
+   "number": "8",
+   "heading": "Functions of notaries",
+   "pdf_page": 5,
+   "children": [
+    {
+     "id": "notaries-1952/s8/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "A notary may do all or any of the following acts by virtue of his office, namely:—",
+     "pdf_page": 5,
+     "children": [
+      {
+       "id": "notaries-1952/s8/1/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "verify, authenticate, certify or attest the execution of any instrument;",
+       "pdf_page": 5
+      },
+      {
+       "id": "notaries-1952/s8/1/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "present any promissory note, hundi or bill of exchange for acceptance or payment or demand better security;",
+       "pdf_page": 5
+      },
+      {
+       "id": "notaries-1952/s8/1/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "note or protest the dishonour by non-acceptance or non-payment of any promissory note, hundi or bill of exchange or protest for better security or prepare acts of honour under the Negotiable Instruments Act, 1881 (26 of 1881), or serve notice of such note or protest;",
+       "pdf_page": 5
+      },
+      {
+       "id": "notaries-1952/s8/1/d",
+       "kind": "clause",
+       "number": "d",
+       "text": "note and draw up ship's protest, boat's protest or protest relating to demurrage and other commercial matters;",
+       "pdf_page": 5
+      },
+      {
+       "id": "notaries-1952/s8/1/e",
+       "kind": "clause",
+       "number": "e",
+       "text": "administer oath to, or take affidavit from, any person;",
+       "pdf_page": 5
+      },
+      {
+       "id": "notaries-1952/s8/1/f",
+       "kind": "clause",
+       "number": "f",
+       "text": "prepare bottomry and respondentia bonds, charter parties and other mercantile documents;",
+       "pdf_page": 5
+      },
+      {
+       "id": "notaries-1952/s8/1/g",
+       "kind": "clause",
+       "number": "g",
+       "text": "prepare, attest or authenticate any instrument intended to take effect in any country or place outside India in such form and language as may conform to the law of the place where such deed is intended to operate;",
+       "pdf_page": 5
+      },
+      {
+       "id": "notaries-1952/s8/1/h",
+       "kind": "clause",
+       "number": "h",
+       "text": "translate, and verify the translation of, any document from one language into another;",
+       "pdf_page": 5
+      },
+      {
+       "id": "notaries-1952/s8/1/ha",
+       "kind": "clause",
+       "number": "ha",
+       "text": "act as a Commissioner to record evidence in any civil or criminal trial if so directed by any court or authority;",
+       "pdf_page": 5,
+       "amendment_notes": [
+        "Ins. by s. 4, ibid. (w.e.f. 17-12-1999)."
+       ]
+      },
+      {
+       "id": "notaries-1952/s8/1/hb",
+       "kind": "clause",
+       "number": "hb",
+       "text": "act as an arbitrator, mediator or conciliator, if so required;",
+       "pdf_page": 5
+      },
+      {
+       "id": "notaries-1952/s8/1/i",
+       "kind": "clause",
+       "number": "i",
+       "text": "any other act which may be prescribed.",
+       "pdf_page": 5
+      }
+     ]
+    },
+    {
+     "id": "notaries-1952/s8/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "No act specified in sub-section (1) shall be deemed to be a notarial act except when it is done by a notary under his signature and official seal.",
+     "pdf_page": 5
+    }
+   ]
+  },
+  {
+   "id": "notaries-1952/s9",
+   "kind": "section",
+   "number": "9",
+   "heading": "Bar of practice without certificate",
+   "pdf_page": 6,
+   "children": [
+    {
+     "id": "notaries-1952/s9/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "Subject to the provisions of this section, no person shall practise as a notary or do any notarial act under the official seal of a notary unless he holds a certificate of practice in force issued to him under section 5:",
+     "pdf_page": 6,
+     "children": [
+      {
+       "id": "notaries-1952/s9/1/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that nothing in this sub-section shall apply to the presentation of any promissory note, hundi or bill of exchange for acceptance or payment by the clerk of a notary acting on behalf of such notary.",
+       "pdf_page": 6
+      }
+     ]
+    },
+    {
+     "id": "notaries-1952/s9/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "Nothing contained in sub-section (1) shall, until the expiry of two years from the commencement of this Act, apply to any such person as is referred to in the proviso to clause (d) of section 2.",
+     "pdf_page": 6,
+     "children": [
+      {
+       "id": "notaries-1952/s9/2/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that in relation to the State of Jammu and Kashmir* the said period of two years shall be computed from the date on which this Act comes into force in that State.",
+       "pdf_page": 6,
+       "amendment_notes": [
+        "Ins. by Act 25 of 1968, s. 2 and the Sch. (w.e.f. 15-8-1968)."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "notaries-1952/s10",
+   "kind": "section",
+   "number": "10",
+   "heading": "Removal of names from Register",
+   "text": "The Government appointing any notary may, by order, remove from the Register maintained by it under section 4 the name of the notary if he—",
+   "pdf_page": 6,
+   "children": [
+    {
+     "id": "notaries-1952/s10/a",
+     "kind": "clause",
+     "number": "a",
+     "text": "makes a request to that effect; or",
+     "pdf_page": 6
+    },
+    {
+     "id": "notaries-1952/s10/b",
+     "kind": "clause",
+     "number": "b",
+     "text": "has not paid any prescribed fee required to be paid by him; or",
+     "pdf_page": 6
+    },
+    {
+     "id": "notaries-1952/s10/c",
+     "kind": "clause",
+     "number": "c",
+     "text": "is an undischarged insolvent; or",
+     "pdf_page": 6
+    },
+    {
+     "id": "notaries-1952/s10/d",
+     "kind": "clause",
+     "number": "d",
+     "text": "has been found, upon inquiry in the prescribed manner, to be guilty of such professional or other misconduct as, in the opinion of the Government, renders his unfit to practise as a notary; or",
+     "pdf_page": 6,
+     "amendment_notes": [
+      "Ins. by Act 36 of 1999, s. 5, for “or” (w.e.f. 17-12-1999)."
+     ]
+    },
+    {
+     "id": "notaries-1952/s10/e",
+     "kind": "clause",
+     "number": "e",
+     "text": "is convicted by any court for an offence involving moral turpitude; or",
+     "pdf_page": 6,
+     "amendment_notes": [
+      "Ins. by Act 36 of 1999, s. 5, for “or” (w.e.f. 17-12-1999)."
+     ]
+    },
+    {
+     "id": "notaries-1952/s10/f",
+     "kind": "clause",
+     "number": "f",
+     "text": "does not get his certificate ofpractice renewed.",
+     "pdf_page": 6
+    }
+   ]
+  },
+  {
+   "id": "notaries-1952/s11",
+   "kind": "section",
+   "number": "11",
+   "heading": "Construction of references to notaries public in other laws",
+   "text": "Any reference to a notary public in any other law shall be construed as a reference to a notary entitled to practice under this Act.",
+   "pdf_page": 6
+  },
+  {
+   "id": "notaries-1952/s12",
+   "kind": "section",
+   "number": "12",
+   "heading": "Penalty for falsely representing to be a notary, etc",
+   "text": "Any person who—",
+   "pdf_page": 6,
+   "children": [
+    {
+     "id": "notaries-1952/s12/a",
+     "kind": "clause",
+     "number": "a",
+     "text": "falsely represents that he is a notary without being appointed as such, or",
+     "pdf_page": 6
+    },
+    {
+     "id": "notaries-1952/s12/b",
+     "kind": "clause",
+     "number": "b",
+     "text": "practises as a notary or does any notarial act in contravention of section 9, shall be punishable with imprisonment for a term which may extend to one year, or with fine, or with both.",
+     "pdf_page": 6,
+     "amendment_notes": [
+      "Subs. by s. 6, ibid., for “three months” (w.e.f. 17-12-1999)."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "notaries-1952/s13",
+   "kind": "section",
+   "number": "13",
+   "heading": "Cognizance of offence",
+   "pdf_page": 6,
+   "children": [
+    {
+     "id": "notaries-1952/s13/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "No Court shall take cognizance of any offence committed by a notary in the exercise or purported exercise of his functions under this Act save upon complaint in writing made by an officer authorised by the Central Government or a State Government by general or special order in this behalf.",
+     "pdf_page": 6
+    },
+    {
+     "id": "notaries-1952/s13/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "No Magistrate other than a Presidency Magistrate or a Magistrate of the first class shall try an offence punishable under this Act.",
+     "pdf_page": 6
+    }
+   ]
+  },
+  {
+   "id": "notaries-1952/s14",
+   "kind": "section",
+   "number": "14",
+   "heading": "Reciprocal arrangements for recognition of notarial acts done by foreign notaries",
+   "text": "If the Central Government is satisfied that by the law or practice of any country or place outside India, the notarial acts done by notaries within India are recognised for all or any limited purposes in that country or place, the Central Government may, by notification in the Official Gazette, declare that the notarial acts lawfully done by notaries within such country or place shall be recognised within India for all purposes or, as the case may be, for such limited purposes as may be specified in the notification.",
+   "pdf_page": 6
+  },
+  {
+   "id": "notaries-1952/s15",
+   "kind": "section",
+   "number": "15",
+   "heading": "Power to make rules",
+   "pdf_page": 6,
+   "children": [
+    {
+     "id": "notaries-1952/s15/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "The Central Government may, by notification in the Official Gazette, make rules to carry out the purposes of this Act.",
+     "pdf_page": 6
+    },
+    {
+     "id": "notaries-1952/s15/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "In particular, and without prejudice to the generality of the foregoing power, such rules may provide for all or any of the following matters, namely:—",
+     "pdf_page": 6,
+     "children": [
+      {
+       "id": "notaries-1952/s15/2/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "the qualifications of a notary, the form and manner in which applications for appointment as a notary may be made and the disposal of such applications;",
+       "pdf_page": 7
+      },
+      {
+       "id": "notaries-1952/s15/2/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "the certificates, testimonials or proofs as to character, integrity, ability and competence which any person applying for appointment as a notary may be required to furnish;",
+       "pdf_page": 7
+      },
+      {
+       "id": "notaries-1952/s15/2/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "the fees payable for appointment as a notary and for the issue and renewal of a certificate of practice, area of practice or enlargement of area of practice and exemption whether wholly or in part, from such fees in specified classes of cases;",
+       "pdf_page": 7,
+       "amendment_notes": [
+        "Subs. by Act 36 of 1999, s. 7, for clause (c) (w.e.f. 17-12-1999)."
+       ]
+      },
+      {
+       "id": "notaries-1952/s15/2/d",
+       "kind": "clause",
+       "number": "d",
+       "text": "the fees payable to a notary for doing any notarial act;",
+       "pdf_page": 7
+      },
+      {
+       "id": "notaries-1952/s15/2/e",
+       "kind": "clause",
+       "number": "e",
+       "text": "the form of Registers and the particulars to be entered therein;",
+       "pdf_page": 7
+      },
+      {
+       "id": "notaries-1952/s15/2/f",
+       "kind": "clause",
+       "number": "f",
+       "text": "the form and design of the seal of a notary;",
+       "pdf_page": 7
+      },
+      {
+       "id": "notaries-1952/s15/2/g",
+       "kind": "clause",
+       "number": "g",
+       "text": "the manner in which inquiries into allegations of professional or other misconduct of notaries may be made;",
+       "pdf_page": 7
+      },
+      {
+       "id": "notaries-1952/s15/2/h",
+       "kind": "clause",
+       "number": "h",
+       "text": "the acts which a notary may do in addition to those specified in section 8 and the manner in which a notary may perform his functions;",
+       "pdf_page": 7
+      },
+      {
+       "id": "notaries-1952/s15/2/i",
+       "kind": "clause",
+       "number": "i",
+       "text": "any other matter which has to be, or may be, prescribed.",
+       "pdf_page": 7
+      }
+     ]
+    },
+    {
+     "id": "notaries-1952/s15/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "Every rule made by the Central Government under this Act shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty days which may be comprised in one session or in two or more successive sessions, and if, before the expiry of the session immediately following the session or the successive sessions aforesaid, both Houses agree in making any modification in the rule or both Houses agree that the rule should not be made, the rule shall thereafter have effect only in such modified form or be of no effect, as the case may be; so, however, that any such modification or annulment shall be without prejudice to the validity of anything previously done under that rule.",
+     "pdf_page": 7,
+     "amendment_notes": [
+      "Ins. by Act 20 of 1983, s. 2 and the Schedule (w.e.f. 15-3-1984)."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "notaries-1952/s16",
+   "kind": "section",
+   "number": "16",
+   "heading": "Amendment of Act 26 of1881",
+   "text": "Rep. by the Repealing and Amending Act, 1957 (36 of1957), s. 2 and Sch. I.",
+   "pdf_page": 7,
+   "status": "repealed"
+  }
+ ]
+}

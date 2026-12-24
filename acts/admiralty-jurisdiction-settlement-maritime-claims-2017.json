@@ -1,0 +1,1155 @@
+{
+ "id": "admiralty-jurisdiction-settlement-maritime-claims-2017",
+ "title": "The Admiralty (Jurisdiction and Settlement of Maritime Claims) Act, 2017",
+ "cite_as": "Admiralty (Jurisdiction and Settlement of Maritime Claims) Act, 2017",
+ "aliases": [
+  "Admiralty (Jurisdiction and Settlement of Maritime Claims) Act"
+ ],
+ "act_number": "22 of 2017",
+ "year": 2017,
+ "status": "in_force",
+ "source": {
+  "url": "https://indiacode.gov.in/server/api/core/bitstreams/f36a3dd8-5414-4787-9d10-abe8aa52f5d5/content",
+  "publisher": "India Code, Legislative Department, Government of India",
+  "sha256": "cb03e710f3907c81b80987cabe5800f35e59b8e075f7eb41642e0429bbd52e0b",
+  "retrieved_on": "2026-12-24"
+ },
+ "printed_contents": [
+  {
+   "number": "1",
+   "heading": "Short title, application and commencement"
+  },
+  {
+   "number": "2",
+   "heading": "Definitions"
+  },
+  {
+   "number": "3",
+   "heading": "Admiralty jurisdiction"
+  },
+  {
+   "number": "4",
+   "heading": "Maritime claim"
+  },
+  {
+   "number": "5",
+   "heading": "Arrest of vessel in rem"
+  },
+  {
+   "number": "6",
+   "heading": "Admiralty jurisdiction inpersonam"
+  },
+  {
+   "number": "7",
+   "heading": "Restrictions on actions in personam in certain cases"
+  },
+  {
+   "number": "8",
+   "heading": "Vesting of rights on sale of vessels"
+  },
+  {
+   "number": "9",
+   "heading": "Inter se priority on maritime lien"
+  },
+  {
+   "number": "10",
+   "heading": "Order of priority of maritime claims"
+  },
+  {
+   "number": "11",
+   "heading": "Protection of owner, demise charterer, manager or operator or crew of vessel arrested"
+  },
+  {
+   "number": "12",
+   "heading": "Application of Code of Civil Procedure"
+  },
+  {
+   "number": "13",
+   "heading": "Assistance of assessors"
+  },
+  {
+   "number": "14",
+   "heading": "Appeal"
+  },
+  {
+   "number": "15",
+   "heading": "Transfer of proceedings by Supreme Court"
+  },
+  {
+   "number": "16",
+   "heading": "Power to make rules"
+  },
+  {
+   "number": "17",
+   "heading": "Repeal and savings"
+  },
+  {
+   "number": "18",
+   "heading": "Power to remove difficulties"
+  }
+ ],
+ "provisions": [
+  {
+   "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/preamble",
+   "kind": "preamble",
+   "text": "An Act to consolidate the laws relating to admiralty jurisdiction, legal proceedings in connection with vessels, their arrest, detention, sale and other matters connected therewith or incidental thereto. BE it enacted by Parliament in the Sixty-eighth Year of the Republic of India as follows:—",
+   "pdf_page": 4
+  },
+  {
+   "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/ch1",
+   "kind": "chapter",
+   "number": "I",
+   "heading": "PRELIMINARY",
+   "pdf_page": 4,
+   "children": [
+    {
+     "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s1",
+     "kind": "section",
+     "number": "1",
+     "heading": "Short title, application and commencement",
+     "pdf_page": 4,
+     "children": [
+      {
+       "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s1/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "This Act may be called the Admiralty (Jurisdiction and Settlement of Maritime Claims) Act, 2017.",
+       "pdf_page": 4
+      },
+      {
+       "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s1/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "It shall apply to every vessel, irrespective of the place of residence or domicile of the owner:",
+       "pdf_page": 4,
+       "children": [
+        {
+         "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s1/2/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that this Act shall not apply to an inland vessel defined in clause (a) of sub-section (1) of section 2 of the Inland Vessels Act, 1917 (1 of 1917), or a vessel under construction that has not been launched unless it is notified by the Central Government to be a vessel for the purposes of this Act:",
+         "pdf_page": 4
+        },
+        {
+         "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s1/2/proviso-2",
+         "kind": "proviso",
+         "text": "Provided further that this Act shall not apply to a warship, naval auxiliary or other vessel owned or operated by the Central or a State Government and used for any non-commercial purpose, and, shall also not apply to a foreign vessel which is used for any non-commercial purpose as may be notified by the Central Government.",
+         "pdf_page": 4
+        }
+       ]
+      },
+      {
+       "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s1/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "It shall come into force on such date as the Central Government may, by notification in the Official Gazette, appoint.",
+       "pdf_page": 4,
+       "amendment_notes": [
+        "1st April, 2018, vide Notifn. No. S.O. 767(E), dated 22nd February, 2018, see Gazette of India, Extraordinary, Part II, sec. 3(ii)."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s2",
+     "kind": "section",
+     "number": "2",
+     "heading": "Definitions",
+     "pdf_page": 4,
+     "children": [
+      {
+       "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s2/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "In this Act,—",
+       "pdf_page": 4,
+       "children": [
+        {
+         "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s2/1/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "“admiralty jurisdiction” means the jurisdiction exercisable by a High Court under section 3, in respect of maritime claims specified under this Act;",
+         "pdf_page": 4
+        },
+        {
+         "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s2/1/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "“admiralty proceeding” means any proceeding before a High Court, exercising admiralty jurisdiction;",
+         "pdf_page": 4
+        },
+        {
+         "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s2/1/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "“arrest” means detention or restriction for removal of a vessel by order of a High Court to secure a maritime claim including seizure of a vessel in execution or satisfaction of a judgment or order;",
+         "pdf_page": 4
+        },
+        {
+         "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s2/1/d",
+         "kind": "clause",
+         "number": "d",
+         "text": "“goods” means any property including live animals, containers, pallets or such other articles of transport or packaging or luggage irrespective of the fact whether such property is carried, on or under the deck of a vessel;",
+         "pdf_page": 4
+        },
+        {
+         "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s2/1/e",
+         "kind": "clause",
+         "number": "e",
+         "text": "“High Court”, in relation to an admiralty proceeding, means any of the High Court of Calcutta, High Court of Bombay, High Court of Madras, High Court of Karnataka, High Court of Gujarat, High Court of Orissa, High Court of Kerala, High Court of Judicature at Hyderabad for the State of Telangana and the State of Andhra Pradesh or any other High Court, as may be notified by the Central Government for the purposes of this Act;",
+         "pdf_page": 4
+        },
+        {
+         "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s2/1/f",
+         "kind": "clause",
+         "number": "f",
+         "text": "“maritime claim” means a claim referred to in section 4;",
+         "pdf_page": 4
+        },
+        {
+         "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s2/1/g",
+         "kind": "clause",
+         "number": "g",
+         "text": "“maritime lien” means a maritime claim against the owner, demise charterer, manager or operator of the vessel referred to in clauses (a) to (e) of sub-section (1) of section 9, which shall continue to exist under sub-section (2) of that section;",
+         "pdf_page": 4
+        },
+        {
+         "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s2/1/h",
+         "kind": "clause",
+         "number": "h",
+         "text": "“notification” means a notification published in the Official Gazette;",
+         "pdf_page": 4
+        },
+        {
+         "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s2/1/i",
+         "kind": "clause",
+         "number": "i",
+         "text": "“port” shall have the same meaning as assigned to it in the Indian Ports Act, 1908 (15 of 1908);",
+         "pdf_page": 4
+        },
+        {
+         "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s2/1/j",
+         "kind": "clause",
+         "number": "j",
+         "text": "“prescribed” means prescribed by rules made by the Central Government under this Act;",
+         "pdf_page": 4
+        },
+        {
+         "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s2/1/k",
+         "kind": "clause",
+         "number": "k",
+         "text": "“territorial waters” shall have the same meaning as assigned to it in the Territorial Waters, Continental Shelf, Exclusive Economic Zone and Other Maritime Zones Act, 1976 (80 of 1976); and",
+         "pdf_page": 4
+        },
+        {
+         "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s2/1/l",
+         "kind": "clause",
+         "number": "l",
+         "text": "“vessel” includes any ship, boat, sailing vessel or other description of vessel used or constructed for use in navigation by water, whether it is propelled or not, and includes a barge, lighter or other floating vessel, a hovercraft, an off-shore industry mobile unit, a vessel that has sunk or is stranded or abandoned and the remains of such a vessel.",
+         "pdf_page": 4,
+         "children": [
+          {
+           "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s2/1/l/explanation-1",
+           "kind": "explanation",
+           "text": "A vessel shall not be deemed to be a vessel for the purposes of this clause, when it is broken up to such an extent that it cannot be put into use for navigation, as certified by a surveyor.",
+           "pdf_page": 5
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s2/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The words and expressions used herein but not defined and defined in the Merchant Shipping Act, 1958 (44 of 1958) shall have the meanings respectively assigned to them in that Act.",
+       "pdf_page": 5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/ch2",
+   "kind": "chapter",
+   "number": "II",
+   "heading": "ADMIRALTY JURISDICTION AND MARITIMECLAIMS",
+   "pdf_page": 5,
+   "children": [
+    {
+     "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s3",
+     "kind": "section",
+     "number": "3",
+     "heading": "Admiralty jurisdiction",
+     "text": "Subject to the provisions of sections 4 and 5, the jurisdiction in respect of all maritime claims under this Act shall vest in the respective High Courts and be exercisable over the waters up to and including the territorial waters of their respective jurisdictions in accordance with the provisions contained in this Act:",
+     "pdf_page": 5,
+     "children": [
+      {
+       "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s3/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that the Central Government may, by notification, extend the jurisdiction of the High Court up to the limit as defined in section 2 of the Territorial Waters, Continental Shelf, Exclusive Economic Zone and Other Maritime Zones Act, 1976 (80 of 1976).",
+       "pdf_page": 5
+      }
+     ]
+    },
+    {
+     "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s4",
+     "kind": "section",
+     "number": "4",
+     "heading": "Maritime claim",
+     "pdf_page": 5,
+     "children": [
+      {
+       "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s4/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The High Court may exercise jurisdiction to hear and determine any question on a maritime claim, against any vessel, arising out of any—",
+       "pdf_page": 5,
+       "children": [
+        {
+         "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s4/1/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "dispute regarding the possession or ownership of a vessel or the ownership of any share therein;",
+         "pdf_page": 5
+        },
+        {
+         "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s4/1/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "dispute between the co-owners of a vessel as to the employment or earnings of the vessel;",
+         "pdf_page": 5
+        },
+        {
+         "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s4/1/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "mortgage or a charge of the same nature on a vessel;",
+         "pdf_page": 5
+        },
+        {
+         "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s4/1/d",
+         "kind": "clause",
+         "number": "d",
+         "text": "loss or damage caused by the operation of a vessel;",
+         "pdf_page": 5
+        },
+        {
+         "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s4/1/e",
+         "kind": "clause",
+         "number": "e",
+         "text": "loss of life or personal injury occurring whether on land or on water, in direct connection with the operation of a vessel;",
+         "pdf_page": 5
+        },
+        {
+         "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s4/1/f",
+         "kind": "clause",
+         "number": "f",
+         "text": "loss or damage to or in connection with any goods;",
+         "pdf_page": 5
+        },
+        {
+         "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s4/1/g",
+         "kind": "clause",
+         "number": "g",
+         "text": "agreement relating to the carriage of goods or passengers on board a vessel, whether contained in a charter party or otherwise;",
+         "pdf_page": 5
+        },
+        {
+         "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s4/1/h",
+         "kind": "clause",
+         "number": "h",
+         "text": "agreement relating to the use or hire of the vessel, whether contained in a charter party or otherwise;",
+         "pdf_page": 5
+        },
+        {
+         "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s4/1/i",
+         "kind": "clause",
+         "number": "i",
+         "text": "salvage services, including, if applicable, special compensation relating to salvage services in respect of a vessel which by itself or its cargo threatens damage to the environment;",
+         "pdf_page": 5
+        },
+        {
+         "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s4/1/j",
+         "kind": "clause",
+         "number": "j",
+         "text": "towage;",
+         "pdf_page": 5
+        },
+        {
+         "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s4/1/k",
+         "kind": "clause",
+         "number": "k",
+         "text": "pilotage;",
+         "pdf_page": 5
+        },
+        {
+         "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s4/1/l",
+         "kind": "clause",
+         "number": "l",
+         "text": "goods, materials, perishable or non-perishable provisions, bunker fuel, equipment (including containers), supplied or services rendered to the vessel for its operation, management, preservation or maintenance including any fee payable or leviable;",
+         "pdf_page": 5
+        },
+        {
+         "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s4/1/m",
+         "kind": "clause",
+         "number": "m",
+         "text": "construction, reconstruction, repair, converting or equipping of the vessel;",
+         "pdf_page": 5
+        },
+        {
+         "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s4/1/n",
+         "kind": "clause",
+         "number": "n",
+         "text": "dues in connection with any port, harbour, canal, dock or light tolls, other tolls, waterway or any charges of similar kind chargeable under any law for the time being in force;",
+         "pdf_page": 5
+        },
+        {
+         "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s4/1/o",
+         "kind": "clause",
+         "number": "o",
+         "text": "claim by a master or member of the crew of a vessel or their heirs and dependents for wages or any sum due out of wages or adjudged to be due which may be recoverable as wages or cost of repatriation or social insurance contribution payable on their behalf or any amount an employer is under an obligation to pay to a person as an employee, whether the obligation arose out of a contract of employment or by operation of a law (including operation of a law of any country) for the time being in force, and includes any claim arising under a manning and crew agreement relating to a vessel, notwithstanding anything contained in the provisions of sections 150 and 151 of the Merchant Shipping Act, 1958 (44 of 1958);",
+         "pdf_page": 5
+        },
+        {
+         "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s4/1/p",
+         "kind": "clause",
+         "number": "p",
+         "text": "disbursements incurred on behalf of the vessel or its owners;",
+         "pdf_page": 5
+        },
+        {
+         "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s4/1/q",
+         "kind": "clause",
+         "number": "q",
+         "text": "particular average or general average;",
+         "pdf_page": 6
+        },
+        {
+         "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s4/1/r",
+         "kind": "clause",
+         "number": "r",
+         "text": "dispute arising out of a contract for the sale of the vessel;",
+         "pdf_page": 6
+        },
+        {
+         "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s4/1/s",
+         "kind": "clause",
+         "number": "s",
+         "text": "insurance premium (including mutual insurance calls) in respect of the vessel, payable by or on behalf of the vessel owners or demise charterers;",
+         "pdf_page": 6
+        },
+        {
+         "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s4/1/t",
+         "kind": "clause",
+         "number": "t",
+         "text": "commission, brokerage or agency fees payable in respect of the vessel by or on behalf of the vessel owner or demise charterer;",
+         "pdf_page": 6
+        },
+        {
+         "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s4/1/u",
+         "kind": "clause",
+         "number": "u",
+         "text": "damage or threat of damage caused by the vessel to the environment, coastline or related interests; measures taken to prevent, minimise, or remove such damage; compensation for such damage; costs of reasonable measures for the restoration of the environment actually undertaken or to be undertaken; loss incurred or likely to be incurred by third parties in connection with such damage; or any other damage, costs, or loss of a similar nature to those identified in this clause;",
+         "pdf_page": 6
+        },
+        {
+         "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s4/1/v",
+         "kind": "clause",
+         "number": "v",
+         "text": "costs or expenses relating to raising, removal, recovery, destruction or the rendering harmless of a vessel which is sunk, wrecked, stranded or abandoned, including anything that is or has been on board such vessel, and costs or expenses relating to the preservation of an abandoned vessel and maintenance of its crew; and",
+         "pdf_page": 6
+        },
+        {
+         "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s4/1/w",
+         "kind": "clause",
+         "number": "w",
+         "text": "maritime lien.",
+         "pdf_page": 6
+        },
+        {
+         "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s4/1/explanation-1",
+         "kind": "explanation",
+         "text": "For the purposes of clause (q), the expressions “particular average” and “general average” shall have the same meanings as assigned to them in sub-section (1) of section 64 and sub-section (2) of section 66 respectively of the Marine Insurance Act, 1963 (11 of 1963).",
+         "pdf_page": 6
+        }
+       ]
+      },
+      {
+       "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s4/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "While exercising jurisdiction under sub-section (1), the High Court may settle any account outstanding and unsettled between the parties in relation to a vessel, and direct that the vessel, or any share thereof, shall be sold, or make such other order as it may think fit.",
+       "pdf_page": 6
+      },
+      {
+       "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s4/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "Where the High Court orders any vessel to be sold, it may hear and determine any question arising as to the title to the proceeds of the sale.",
+       "pdf_page": 6
+      },
+      {
+       "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s4/4",
+       "kind": "subsection",
+       "number": "4",
+       "text": "Any vessel ordered to be arrested or any proceeds of a vessel on sale under this Act shall be held as security against any claim pending final outcome of the admiralty proceeding.",
+       "pdf_page": 6
+      }
+     ]
+    },
+    {
+     "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s5",
+     "kind": "section",
+     "number": "5",
+     "heading": "Arrest of vessel in rem",
+     "pdf_page": 6,
+     "children": [
+      {
+       "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s5/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The High Court may order arrest of any vessel which is within its jurisdiction for the purpose of providing security against a maritime claim which is the subject of an admiralty proceeding, where the court has reason to believe that—",
+       "pdf_page": 6,
+       "children": [
+        {
+         "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s5/1/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "the person who owned the vessel at the time when the maritime claim arose is liable for the claim and is the owner of the vessel when the arrest is effected; or",
+         "pdf_page": 6
+        },
+        {
+         "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s5/1/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "the demise charterer of the vessel at the time when the maritime claim arose is liable for the claim and is the demise charterer or the owner of the vessel when the arrest is effected; or",
+         "pdf_page": 6
+        },
+        {
+         "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s5/1/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "the claim is based on a mortgage or a charge of the similar nature on the vessel; or",
+         "pdf_page": 6
+        },
+        {
+         "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s5/1/d",
+         "kind": "clause",
+         "number": "d",
+         "text": "the claim relates to the ownership or possession of the vessel; or",
+         "pdf_page": 6
+        },
+        {
+         "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s5/1/e",
+         "kind": "clause",
+         "number": "e",
+         "text": "the claim is against the owner, demise charterer, manager or operator of the vessel and is secured by a maritime lien as provided in section 9.",
+         "pdf_page": 6
+        }
+       ]
+      },
+      {
+       "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s5/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The High Court may also order arrest of any other vessel for the purpose of providing security against a maritime claim, in lieu of the vessel against which a maritime claim has been made under this Act, subject to the provisions of sub-section (1):",
+       "pdf_page": 6,
+       "children": [
+        {
+         "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s5/2/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that no vessel shall be arrested under this sub-section in respect of a maritime claim under clause (a) of sub-section (1) of section 4.",
+         "pdf_page": 6
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s6",
+     "kind": "section",
+     "number": "6",
+     "heading": "Admiralty jurisdiction in personam",
+     "text": "Subject to section 7, the High Court may exercise admiralty jurisdiction by action in personam in respect of any maritime claim referred to in clauses (a) to (w) of sub-section (1) of section 4.",
+     "pdf_page": 6
+    },
+    {
+     "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s7",
+     "kind": "section",
+     "number": "7",
+     "heading": "Restrictions on actions in personam in certain cases",
+     "pdf_page": 6,
+     "children": [
+      {
+       "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s7/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "Where any maritime claim arising in respect of a damage or loss of life or personal injury arising out of any—",
+       "pdf_page": 6,
+       "children": [
+        {
+         "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s7/1/i",
+         "kind": "subclause",
+         "number": "i",
+         "text": "collision between vessels,",
+         "pdf_page": 6
+        },
+        {
+         "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s7/1/ii",
+         "kind": "subclause",
+         "number": "ii",
+         "text": "the carrying out of or omission to carry out, a manoeuvre in the case of one or more vessels,",
+         "pdf_page": 7
+        },
+        {
+         "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s7/1/iii",
+         "kind": "subclause",
+         "number": "iii",
+         "text": "non-compliance, on the part of one or more vessels, with the collision regulations made in pursuance of section 285 of the Merchant Shipping Act, 1958 (44 of 1958), the High Court shall not entertain any action under this section against any defendant unless—",
+         "pdf_page": 7
+        },
+        {
+         "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s7/1/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "the cause of action, wholly or in part, arises in India; or",
+         "pdf_page": 7
+        },
+        {
+         "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s7/1/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "the defendant, at the time of commencement of the action by the High Court, actually and voluntarily resides or carries on business or personally works for gain in India:",
+         "pdf_page": 7
+        },
+        {
+         "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s7/1/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that an action may be entertained in a case, where there are more defendants than one and where one of the defendants who does not actually and voluntarily reside or carry on business or personally work for gain in India is made a party to such action either with the leave of the court, or each of the defendants acquiesces in such action.",
+         "pdf_page": 7
+        }
+       ]
+      },
+      {
+       "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s7/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The High Court shall not entertain any action in personam to enforce a claim to which this section applies until any proceedings previously brought by the plaintiff in any court outside India against the same defendant in respect of the same incident or series of incidents have been discontinued or have otherwise come to an end.",
+       "pdf_page": 7
+      },
+      {
+       "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s7/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "The provisions of sub-section (2) shall apply to counter-claims as they apply to actions except counter-claims in proceedings arising out of the same incident or series of incidents.",
+       "pdf_page": 7
+      },
+      {
+       "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s7/4",
+       "kind": "subsection",
+       "number": "4",
+       "text": "A reference to the plaintiff and the defendant for the purpose of sub-section (3) shall be construed as reference to the plaintiff in the counter-claim and the defendant in the counter-claim respectively.",
+       "pdf_page": 7
+      },
+      {
+       "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s7/5",
+       "kind": "subsection",
+       "number": "5",
+       "text": "The provisions of sub-sections (2) and (3) shall not apply to any action or counter-claim if the defendant submits or agrees to submit to the jurisdiction of the High Court.",
+       "pdf_page": 7
+      },
+      {
+       "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s7/6",
+       "kind": "subsection",
+       "number": "6",
+       "text": "Subject to the provisions of sub-section (2), the High Court shall have jurisdiction to entertain an action in personam to enforce a claim to which this section applies whenever any of the conditions specified, in clauses (a) and (b) of sub-section (1) is satisfied and any law for the time being in force relating to the service of process outside the jurisdiction shall apply.",
+       "pdf_page": 7
+      }
+     ]
+    },
+    {
+     "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s8",
+     "kind": "section",
+     "number": "8",
+     "heading": "Vesting of rights on sale of vessels",
+     "text": "On the sale of a vessel under this Act by the High Court in exercise of its admiralty jurisdiction, the vessel shall vest in the purchaser free from all encumbrances, liens, attachments, registered mortgages and charges of the same nature on the vessel.",
+     "pdf_page": 7
+    },
+    {
+     "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s9",
+     "kind": "section",
+     "number": "9",
+     "heading": "Inter se priority on maritime lien",
+     "pdf_page": 7,
+     "children": [
+      {
+       "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s9/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "Every maritime lien shall have the following order of inter se priority, namely:—",
+       "pdf_page": 7,
+       "children": [
+        {
+         "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s9/1/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "claims for wages and other sums due to the master, officers and other members of the vessel’s complement in respect of their employment on the vessel, including costs of repatriation and social insurance contributions payable on their behalf;",
+         "pdf_page": 7
+        },
+        {
+         "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s9/1/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "claims in respect of loss of life or personal injury occurring, whether on land or on water, in direct connection with the operation of the vessel;",
+         "pdf_page": 7
+        },
+        {
+         "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s9/1/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "claims for reward for salvage services including special compensation relating thereto;",
+         "pdf_page": 7
+        },
+        {
+         "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s9/1/d",
+         "kind": "clause",
+         "number": "d",
+         "text": "claims for port, canal, and other waterway dues and pilotage dues and any other statutory dues related to the vessel;",
+         "pdf_page": 7
+        },
+        {
+         "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s9/1/e",
+         "kind": "clause",
+         "number": "e",
+         "text": "claims based on tort arising out of loss or damage caused by the operation of the vessel other than loss or damage to cargo and containers carried on the vessel.",
+         "pdf_page": 7
+        }
+       ]
+      },
+      {
+       "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s9/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The maritime lien specified in sub-section (1) shall continue to exist on the vessel notwithstanding any change of ownership or of registration or of flag and shall be extinguished after expiry of a period of one year unless, prior to the expiry of such period, the vessel has been arrested or seized and such arrest or seizure has led to a forced sale by the High Court:",
+       "pdf_page": 7,
+       "children": [
+        {
+         "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s9/2/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that for a claim under clause (a) of sub-section (1), the period shall be two years from the date on which the wage, sum, cost of repatriation or social insurance contribution, falls due or becomes payable.",
+         "pdf_page": 7
+        }
+       ]
+      },
+      {
+       "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s9/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "The maritime lien referred to in this section shall commence—",
+       "pdf_page": 8,
+       "children": [
+        {
+         "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s9/3/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "in relation to the maritime lien under clause (a) of sub-section (1), upon the claimant’s discharge from the vessel;",
+         "pdf_page": 8
+        },
+        {
+         "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s9/3/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "in relation to the maritime liens under clauses (b) to (e) of sub-section (1), when the claim arises, and shall run continuously without any suspension or interruption:",
+         "pdf_page": 8
+        },
+        {
+         "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s9/3/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that the period during which the vessel was under arrest or seizure shall be excluded.",
+         "pdf_page": 8
+        }
+       ]
+      },
+      {
+       "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s9/4",
+       "kind": "subsection",
+       "number": "4",
+       "text": "No maritime lien shall attach to a vessel to secure a claim which arises out of or results from—",
+       "pdf_page": 8,
+       "children": [
+        {
+         "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s9/4/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "damage in connection with the carriage of oil or other hazardous or noxious substances by sea for which compensation is payable to the claimants pursuant to any law for the time being in force;",
+         "pdf_page": 8
+        },
+        {
+         "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s9/4/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "the radioactive properties or a combination of radioactive properties with toxic, explosive or other hazardous properties of nuclear fuel or of radioactive products or waste.",
+         "pdf_page": 8
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s10",
+     "kind": "section",
+     "number": "10",
+     "heading": "Order of priority of maritime claims",
+     "pdf_page": 8,
+     "children": [
+      {
+       "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s10/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The order of maritime claims determining the inter se priority in an admiralty proceeding shall be as follows:—",
+       "pdf_page": 8,
+       "children": [
+        {
+         "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s10/1/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "a claim on the vessel where there is a maritime lien;",
+         "pdf_page": 8
+        },
+        {
+         "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s10/1/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "registered mortgages and charges of same nature on the vessel;",
+         "pdf_page": 8
+        },
+        {
+         "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s10/1/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "all other claims.",
+         "pdf_page": 8
+        }
+       ]
+      },
+      {
+       "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s10/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The following principles shall apply in determining the priority of claims inter se—",
+       "pdf_page": 8,
+       "children": [
+        {
+         "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s10/2/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "if there are more claims than one in any single category of priority, they shall rank equally;",
+         "pdf_page": 8
+        },
+        {
+         "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s10/2/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "claims for various salvages shall rank in inverse order of time when the claims thereto accrue.",
+         "pdf_page": 8
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s11",
+     "kind": "section",
+     "number": "11",
+     "heading": "Protection of owner, demise charterer, manager or operator or crew of vessel arrested",
+     "pdf_page": 8,
+     "children": [
+      {
+       "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s11/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The High Court may, as a condition of arrest of a vessel, or for permitting an arrest already effected to be maintained, impose upon the claimant who seeks to arrest or who has procured the arrest of the vessel, an obligation to provide an unconditional undertaking to pay such sums of money as damages or such security of a kind for an amount and upon such terms as may be determined by the High Court, for any loss or damage which may be incurred by the defendant as a result of the arrest, and for which the claimant may be found liable, including but not restricted to the following, namely:—",
+       "pdf_page": 8,
+       "children": [
+        {
+         "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s11/1/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "the arrest having been wrongful or unjustified; or",
+         "pdf_page": 8
+        },
+        {
+         "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s11/1/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "excessive security having been demanded and provided.",
+         "pdf_page": 8
+        }
+       ]
+      },
+      {
+       "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s11/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Where pursuant to sub-section (1), the person providing the security may at any time, apply to the High Court to have the security reduced, modified or cancelled for sufficient reasons as may be stated in the application.",
+       "pdf_page": 8
+      },
+      {
+       "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s11/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "If the owner or demise charterer abandons the vessel after its arrest, the High Court shall cause the vessel to be auctioned and the proceeds appropriated and dealt with in such manner as the court may deem fit within a period of forty-five days from the date of arrest or abandonment:",
+       "pdf_page": 8,
+       "children": [
+        {
+         "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s11/3/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that the High Court shall, for reasons to be recorded in writing, extend the period of auction of the vessel for a further period of thirty days.",
+         "pdf_page": 8
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/ch3",
+   "kind": "chapter",
+   "number": "III",
+   "heading": "PROCEDURE AND APPEALS",
+   "pdf_page": 8,
+   "children": [
+    {
+     "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s12",
+     "kind": "section",
+     "number": "12",
+     "heading": "Application of Code of Civil Procedure",
+     "text": "The provisions of the Code of Civil Procedure, 1908 (5 of 1908) shall apply in all the proceedings before the High Court in so far as they are not inconsistent with or contrary to the provisions of this Act or the rules made thereunder.",
+     "pdf_page": 8
+    },
+    {
+     "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s13",
+     "kind": "section",
+     "number": "13",
+     "heading": "Assistance of assessors",
+     "pdf_page": 8,
+     "children": [
+      {
+       "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s13/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "Notwithstanding anything contained in any other law for the time being in force, the Central Government shall appoint by notification, a list of assessors with such qualifications and experience in admiralty and maritime matters, the nature of duties to be performed by them, the fees to be paid to them and other ancillary or incidental matters for the purposes of this Act, in the manner as may be prescribed.",
+       "pdf_page": 8
+      },
+      {
+       "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s13/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The appointment of assessors shall not be construed as a bar to the examination of expert witnesses by any of the parties in any admiralty proceeding.",
+       "pdf_page": 9
+      }
+     ]
+    },
+    {
+     "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s14",
+     "kind": "section",
+     "number": "14",
+     "heading": "Appeal",
+     "text": "Notwithstanding anything contained in any other law for the time being in force, an appeal shall lie from any judgment, decree or final order or interim order of a single Judge of the High Court under this Act to a Division Bench of the High Court.",
+     "pdf_page": 9
+    },
+    {
+     "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s15",
+     "kind": "section",
+     "number": "15",
+     "heading": "Transfer of proceedings by Supreme Court",
+     "text": "The Supreme Court may on an application of any party, transfer, at any stage, any admiralty proceeding from one High Court to any other High Court and the latter High Court shall proceed to try, hear and determine the matter from the stage at which it stood at the time of transfer:",
+     "pdf_page": 9,
+     "children": [
+      {
+       "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s15/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that no such proceeding shall be transferred unless parties to the proceeding have been given an opportunity of being heard in the matter.",
+       "pdf_page": 9
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/ch4",
+   "kind": "chapter",
+   "number": "IV",
+   "heading": "MISCELLANEOUS",
+   "pdf_page": 9,
+   "children": [
+    {
+     "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s16",
+     "kind": "section",
+     "number": "16",
+     "heading": "Power to make rules",
+     "pdf_page": 9,
+     "children": [
+      {
+       "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s16/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The Central Government may, by notification in the Official Gazette, make rules for carrying out the purposes of this Act.",
+       "pdf_page": 9
+      },
+      {
+       "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s16/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "In particular, and without prejudice to the generality of the foregoing power, the rules may provide for all or any of the following matters, namely:—",
+       "pdf_page": 9,
+       "children": [
+        {
+         "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s16/2/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "the qualification, experience, nature of duties and fee to be paid to the assessors and other ancillary or incidental matters under sub-section (1) of section 13;",
+         "pdf_page": 9
+        },
+        {
+         "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s16/2/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "the practice and procedure of admiralty jurisdiction under this Act including fees, costs and expenses in such proceedings; and",
+         "pdf_page": 9
+        },
+        {
+         "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s16/2/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "any other matter which is required to be, or may be, prescribed.",
+         "pdf_page": 9
+        }
+       ]
+      },
+      {
+       "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s16/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "Until rules are made under sub-section (2) by the Central Government, all rules for the time being in force governing the exercise of admiralty jurisdiction in the High Courts shall be applicable.",
+       "pdf_page": 9
+      },
+      {
+       "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s16/4",
+       "kind": "subsection",
+       "number": "4",
+       "text": "Every rule made under this Act shall be laid, as soon as may be after the rule is made, or notification issued before each House of Parliament while it is in session for a total period of thirty days comprised in one session or in two or more successive sessions and if, before the expiry of the session immediately following the session or the successive sessions aforesaid both Houses agree in making any modification in the rule or notification or both Houses agree that the rule or notification should not be made or issued, the rule or notification shall thereafter have effect, only in such modified form or be of no effect, as the case may be; so, however, that any such modification or annulment shall be without prejudice to the validity of anything previously done under that rule or notification.",
+       "pdf_page": 9
+      }
+     ]
+    },
+    {
+     "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s17",
+     "kind": "section",
+     "number": "17",
+     "heading": "Repeal and savings",
+     "pdf_page": 9,
+     "children": [
+      {
+       "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s17/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The application in India of the following enactments are hereby repealed—",
+       "pdf_page": 9,
+       "children": [
+        {
+         "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s17/1/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "the Admiralty Court Act, 1840 (3 & 4 Vict., c. 65);",
+         "pdf_page": 9
+        },
+        {
+         "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s17/1/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "the Admiralty Court Act, 1861 (24 & 25 Vict., c. 10);",
+         "pdf_page": 9
+        },
+        {
+         "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s17/1/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "the Colonial Courts of Admiralty Act, 1890 (53 and 54 vict., c. 27);",
+         "pdf_page": 9
+        },
+        {
+         "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s17/1/d",
+         "kind": "clause",
+         "number": "d",
+         "text": "the Colonial Courts of Admiralty (India) Act, 1891 (16 of 1891); and",
+         "pdf_page": 9
+        },
+        {
+         "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s17/1/e",
+         "kind": "clause",
+         "number": "e",
+         "text": "the provisions of the Letters Patent, 1865 in so far as they apply to the admiralty jurisdiction of the Bombay, Calcutta and Madras High Courts.",
+         "pdf_page": 9
+        }
+       ]
+      },
+      {
+       "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s17/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Notwithstanding the repeal, all admiralty proceedings pending in any High Court immediately before the commencement of this Act shall continue to be adjudicated by such court in accordance with the provisions of this Act.",
+       "pdf_page": 9
+      },
+      {
+       "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s17/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "Anything done or any action taken, under the provisions of the repealed enactments, shall in so far as such thing or action is not inconsistent with the provisions of this Act, be deemed to have been done or taken under the corresponding provisions of the Act as if the said provisions were in force when such thing was done or such action was taken and shall continue to be in force accordingly until superseded by anything done or any action taken under this Act or rules made thereunder.",
+       "pdf_page": 9
+      },
+      {
+       "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s17/4",
+       "kind": "subsection",
+       "number": "4",
+       "text": "Any rule, regulation, bye-law made or order or notice issued under the repealed enactments, shall so far as it is not inconsistent with the provisions of this Act or rules made thereunder be deemed to have been done or taken under the corresponding provisions of this Act.",
+       "pdf_page": 10
+      }
+     ]
+    },
+    {
+     "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s18",
+     "kind": "section",
+     "number": "18",
+     "heading": "Power to remove difficulties",
+     "pdf_page": 10,
+     "children": [
+      {
+       "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s18/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "If any difficulty arises in giving effect to the provisions of this Act, the Central Government may, by order published in the Official Gazette, make such provisions, not inconsistent with the provisions of this Act as may appear to it to be necessary for removing the difficulty:",
+       "pdf_page": 10,
+       "children": [
+        {
+         "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s18/1/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that no such order shall be made after the expiry of a period of three years from the date of commencement of this Act.",
+         "pdf_page": 10
+        }
+       ]
+      },
+      {
+       "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s18/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Every order made under this section shall be laid, as soon as may be after it is made, before each House of Parliament.",
+       "pdf_page": 10
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

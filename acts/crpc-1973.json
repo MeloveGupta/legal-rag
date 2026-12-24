@@ -2424,16 +2424,14 @@
        "pdf_page": 21,
        "amendment_notes": [
         "Ins. by Act 5 of 2009, s. 2 (w.e.f. 31-12-2009)."
-       ],
-       "children": [
-        {
-         "id": "crpc-1973/s2/wa/x",
-         "kind": "subclause",
-         "number": "x",
-         "text": "“warrant-case” means a case relating to an offence punishable with death, imprisonment for life or imprisonment for a term exceeding two years;",
-         "pdf_page": 21
-        }
        ]
+      },
+      {
+       "id": "crpc-1973/s2/x",
+       "kind": "clause",
+       "number": "x",
+       "text": "“warrant-case” means a case relating to an offence punishable with death, imprisonment for life or imprisonment for a term exceeding two years;",
+       "pdf_page": 21
       },
       {
        "id": "crpc-1973/s2/y",

@@ -1910,16 +1910,14 @@
          "pdf_page": 17,
          "amendment_notes": [
           "Ins. by Act 18 of 2018, s. 13 (w.e.f. 1-10-2018)."
-         ],
-         "children": [
-          {
-           "id": "specific-relief-1963/s41/ha/i",
-           "kind": "subclause",
-           "number": "i",
-           "text": "when the conduct of the plaintiff or his agents has been such as to disentitle him to be the assistance of the court;",
-           "pdf_page": 17
-          }
          ]
+        },
+        {
+         "id": "specific-relief-1963/s41/i",
+         "kind": "clause",
+         "number": "i",
+         "text": "when the conduct of the plaintiff or his agents has been such as to disentitle him to be the assistance of the court;",
+         "pdf_page": 17
         },
         {
          "id": "specific-relief-1963/s41/j",

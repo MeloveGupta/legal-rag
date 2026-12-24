@@ -1,0 +1,3355 @@
+{
+ "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016",
+ "title": "The Aadhaar (Targeted Delivery of Financial and Other Subsidies, Benefits and Services) Act, 2016",
+ "cite_as": "Aadhaar (Targeted Delivery of Financial and Other Subsidies, Benefits and Services) Act, 2016",
+ "aliases": [
+  "Aadhaar (Targeted Delivery of Financial and Other Subsidies, Benefits and Services) Act"
+ ],
+ "act_number": "18 of 2016",
+ "year": 2016,
+ "status": "in_force",
+ "in_force_from": "2016-09-12",
+ "source": {
+  "url": "https://indiacode.gov.in/server/api/core/bitstreams/afb4d7e0-3925-4b37-b1d0-e1398b13e939/content",
+  "publisher": "India Code, Legislative Department, Government of India",
+  "sha256": "06d3c78ecacd1071bf9519edb5e652da0144b5a507e6d34dc03835d30946d0d6",
+  "retrieved_on": "2026-12-24"
+ },
+ "printed_contents": [
+  {
+   "number": "1",
+   "heading": "Short title, extent and commencement"
+  },
+  {
+   "number": "2",
+   "heading": "Definitions"
+  },
+  {
+   "number": "3",
+   "heading": "Aadhaar number"
+  },
+  {
+   "number": "3A",
+   "heading": "Aadhaar number of children"
+  },
+  {
+   "number": "4",
+   "heading": "Properties of Aadhaar number"
+  },
+  {
+   "number": "5",
+   "heading": "Special measures for issuance of Aadhaar number to certain category of persons"
+  },
+  {
+   "number": "6",
+   "heading": "Update of certain information"
+  },
+  {
+   "number": "7",
+   "heading": "Proof of Aadhaar number necessary for receipt of certain subsidies, benefits and services, etc"
+  },
+  {
+   "number": "8",
+   "heading": "Authentication of Aadhaar number"
+  },
+  {
+   "number": "8A",
+   "heading": "Offline verification of Aadhaar number"
+  },
+  {
+   "number": "9",
+   "heading": "Aadhaar number not evidence of citizenship or domicile, etc"
+  },
+  {
+   "number": "10",
+   "heading": "Central Identities Data Repository"
+  },
+  {
+   "number": "11",
+   "heading": "Establishment of Authority"
+  },
+  {
+   "number": "12",
+   "heading": "Composition of Authority"
+  },
+  {
+   "number": "13",
+   "heading": "Qualifications for appointment of Chairperson and Members of Authority"
+  },
+  {
+   "number": "14",
+   "heading": "Term of office and other conditions of service of Chairperson and Members"
+  },
+  {
+   "number": "15",
+   "heading": "Removal of Chairperson and Members"
+  },
+  {
+   "number": "16",
+   "heading": "Restrictions on Chairperson or Members on employment after cessation of office"
+  },
+  {
+   "number": "17",
+   "heading": "Functions of Chairperson"
+  },
+  {
+   "number": "18",
+   "heading": "Chief executive officer"
+  },
+  {
+   "number": "19",
+   "heading": "Meetings of Authority"
+  },
+  {
+   "number": "20",
+   "heading": "Vacancies, etc., not to invalidate proceedings of Authority"
+  },
+  {
+   "number": "21",
+   "heading": "Officers and other employees of Authority"
+  },
+  {
+   "number": "22",
+   "heading": "Transfer of assets, liabilities of Authority"
+  },
+  {
+   "number": "23",
+   "heading": "Powers and functions of Authority"
+  },
+  {
+   "number": "23A",
+   "heading": "Power of Authority to issue directions"
+  },
+  {
+   "number": "24",
+   "heading": "Grants by Central Government"
+  },
+  {
+   "number": "25",
+   "heading": "Fund"
+  },
+  {
+   "number": "26",
+   "heading": "Accounts and audit"
+  },
+  {
+   "number": "27",
+   "heading": "Returns and annual report, etc"
+  },
+  {
+   "number": "28",
+   "heading": "Security and confidentiality of information"
+  },
+  {
+   "number": "29",
+   "heading": "Restriction on sharing information"
+  },
+  {
+   "number": "30",
+   "heading": "Biometric information deemed to be sensitive personal information"
+  },
+  {
+   "number": "31",
+   "heading": "Alteration of demographic information or biometric information"
+  },
+  {
+   "number": "32",
+   "heading": "Access to own information and records of requests for authentication"
+  },
+  {
+   "number": "33",
+   "heading": "Disclosure of information in certain cases"
+  },
+  {
+   "number": "33A",
+   "heading": "Penalty for failure to comply with provisions of this Act, rules, regulations and directions"
+  },
+  {
+   "number": "33B",
+   "heading": "Power to adjudicate"
+  },
+  {
+   "number": "33C",
+   "heading": "Appeals to Appellate Tribunal"
+  },
+  {
+   "number": "33D",
+   "heading": "Procedure and powers of the Appellate Tribunal"
+  },
+  {
+   "number": "33E",
+   "heading": "Appeal to Supreme Court of India"
+  },
+  {
+   "number": "33F",
+   "heading": "Civil court not to have jurisdiction"
+  },
+  {
+   "number": "34",
+   "heading": "Penalty for impersonation at time of enrolment"
+  },
+  {
+   "number": "35",
+   "heading": "Penalty for impersonation of Aadhaar number holder by changing demographic information or biometric information"
+  },
+  {
+   "number": "36",
+   "heading": "Penalty for impersonation"
+  },
+  {
+   "number": "37",
+   "heading": "Penalty for disclosing identity information"
+  },
+  {
+   "number": "38",
+   "heading": "Penalty for unauthorised access to the Central Identities Data Repository"
+  },
+  {
+   "number": "39",
+   "heading": "Penalty for tampering with data in Central Identities Data Repository"
+  },
+  {
+   "number": "40",
+   "heading": "Penalty for unauthorised use by requesting entity or offline verification-seeking entity"
+  },
+  {
+   "number": "41",
+   "heading": "Penalty for non-compliance with intimation requirements"
+  },
+  {
+   "number": "42",
+   "heading": "General penalty"
+  },
+  {
+   "number": "43",
+   "heading": "Offences by companies"
+  },
+  {
+   "number": "44",
+   "heading": "Act to apply for offence or contravention committed outside India"
+  },
+  {
+   "number": "45",
+   "heading": "Power to investigate offences"
+  },
+  {
+   "number": "46",
+   "heading": "Penalties not to interfere with other punishments"
+  },
+  {
+   "number": "47",
+   "heading": "Cognizance of offences"
+  },
+  {
+   "number": "48",
+   "heading": "Power of Central Government to supersede Authority"
+  },
+  {
+   "number": "49",
+   "heading": "Members, officers, etc., to be public servants"
+  },
+  {
+   "number": "50",
+   "heading": "Power of Central Government to issue directions"
+  },
+  {
+   "number": "50A",
+   "heading": "Exemption from tax on income"
+  },
+  {
+   "number": "51",
+   "heading": "Delegation"
+  },
+  {
+   "number": "52",
+   "heading": "Protection of action taken in good faith"
+  },
+  {
+   "number": "53",
+   "heading": "Power of Central Government to make rules"
+  },
+  {
+   "number": "54",
+   "heading": "Power of Authority to make regulations"
+  },
+  {
+   "number": "55",
+   "heading": "Laying of rules and regulations before Parliament"
+  },
+  {
+   "number": "56",
+   "heading": "Application of other laws not barred"
+  },
+  {
+   "number": "57",
+   "heading": "[Omitted.]"
+  },
+  {
+   "number": "58",
+   "heading": "Power to remove difficulties"
+  },
+  {
+   "number": "59",
+   "heading": "Savings"
+  }
+ ],
+ "provisions": [
+  {
+   "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/preamble",
+   "kind": "preamble",
+   "text": "An Act to provide for, as a good governance, efficient, transparent, and targeted delivery of subsidies, benefits and services, the expenditure for which is incurred from the Consolidated Fund of India, or the Consolidated Fund of the State to individuals residing in India through assigning of unique identity numbers to such individuals and for matters connected therewith or incidental thereto. BE it enacted by Parliament in the Sixty-seventh Year of the Republic of India as follows:—",
+   "pdf_page": 6,
+   "amendment_notes": [
+    "Ins. by Act 14 of 2019, s. 2 (w.e.f. 25-7-2019)."
+   ]
+  },
+  {
+   "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/ch1",
+   "kind": "chapter",
+   "number": "I",
+   "heading": "PRELIMINARY",
+   "pdf_page": 6,
+   "children": [
+    {
+     "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s1",
+     "kind": "section",
+     "number": "1",
+     "heading": "Short title, extent and commencement",
+     "pdf_page": 6,
+     "children": [
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s1/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "This Act may be called the Aadhaar (Targeted Delivery of Financial and Other Subsidies, Benefits and Services) Act, 2016.",
+       "pdf_page": 6
+      },
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s1/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "It shall extend to the whole of India and save as otherwise provided in this Act, it shall also apply to any offence or contravention thereunder committed outside India by any person.",
+       "pdf_page": 6,
+       "amendment_notes": [
+        "The words “except the State of Jammu and Kashmir” omitted by Act 34 of 2019, s. 95 and Sch. V (w.e.f. 31-10- 2019)."
+       ]
+      },
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s1/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "It shall come into force on such date as the Central Government may, by notification in the Official Gazette, appoint; and different dates may, be appointed for different provisions of this Act and any reference in any such provision to the commencement of this Act shall be construed as a reference to the commencement of that provision.",
+       "pdf_page": 6,
+       "amendment_notes": [
+        "12th September, 2016 — Sections 1 to 10, 24 to 47, vide Notifn. No. S.O. 2927 (E), dated 12th September, 2016 see Gazette of India Extraordinary, Part II, s. 3 (ii). 12th July, 2016— Sections 11 to 20, 22 and 23, 48 to 59, vide Notifn. No. S.O. 2357 (E), dated 12 the July 2016, see Gazette of India, Extraordinary, Part II, s. 3 (ii). 25th July, 2019 — Sections1 to 30, vide Notifn. No. S.O. 2649 (E), dated 25th July, 2019 see Gazette of India, Extraordinary, Part II, s. 3 (ii)."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s2",
+     "kind": "section",
+     "number": "2",
+     "heading": "Definitions",
+     "text": "In this Act, unless the context otherwise requires,—",
+     "pdf_page": 6,
+     "children": [
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s2/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "“Aadhaar number” means an identification number issued to an individual under sub-section",
+       "pdf_page": 6,
+       "amendment_notes": [
+        "Subs. by Act 14 of 2019, s. 3, for cl. (a) (w.e.f. 25-7-2019)."
+       ]
+      },
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s2/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "of section 3, and includes any alternative virtual identity generated under sub-section (4) of that section;",
+       "pdf_page": 6,
+       "children": [
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s2/3/aa",
+         "kind": "clause",
+         "number": "aa",
+         "text": "“Aadhaar ecosystem” includes enrolling agencies, Registrars, requesting entities, offline verification-seeking entities and any other entity or group of entities as may be specified by regulations;",
+         "pdf_page": 6,
+         "amendment_notes": [
+          "Ins. by s. 3, ibid. (w.e.f. 25-7-2019)."
+         ]
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s2/3/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "“Aadhaar number holder” means an individual who has been issued an Aadhaar number under this Act;",
+         "pdf_page": 6
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s2/3/ba",
+         "kind": "clause",
+         "number": "ba",
+         "text": "“Adjudicating Officer” means an Adjudicating Officer appointed under sub-section (1) of section 33B;",
+         "pdf_page": 6,
+         "amendment_notes": [
+          "Ins. by s. 3, ibid. (w.e.f. 25-7-2019)."
+         ]
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s2/3/bb",
+         "kind": "clause",
+         "number": "bb",
+         "text": "“Appellate Tribunal” means the Appellate Tribunal referred to in sub-section (1) of section 33C;",
+         "pdf_page": 6
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s2/3/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "“authentication” means the process by which the Aadhaar number alongwith demographic information or biometric information of an individual is submitted to the Central Identities Data Repository for its verification and such Repository verifies the correctness, or the lack thereof, on the basis of information available with it;",
+         "pdf_page": 6
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s2/3/d",
+         "kind": "clause",
+         "number": "d",
+         "text": "“authentication record” means the record of the time of authentication and identity of the requesting entity and the response provided by the Authority thereto;",
+         "pdf_page": 7
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s2/3/e",
+         "kind": "clause",
+         "number": "e",
+         "text": "“Authority” means the Unique Identification Authority of India established under sub-section (1) of section 11;",
+         "pdf_page": 7
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s2/3/f",
+         "kind": "clause",
+         "number": "f",
+         "text": "“benefit” means any advantage, gift, reward, relief, or payment, in cash or kind, provided to an individual or a group of individuals and includes such other benefits as may be notified by the Central Government;",
+         "pdf_page": 7
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s2/3/g",
+         "kind": "clause",
+         "number": "g",
+         "text": "“biometric information” means photograph, finger print, Iris scan, or such other biological attributes of an individual as may be specified by regulations;",
+         "pdf_page": 7
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s2/3/h",
+         "kind": "clause",
+         "number": "h",
+         "text": "“Central Identities Data Repository” means a centralised database in one or more locations containing all Aadhaar numbers issued to Aadhaar number holders along with the corresponding demographic information and biometric information of such individuals and other information related thereto;",
+         "pdf_page": 7
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s2/3/i",
+         "kind": "clause",
+         "number": "i",
+         "text": "“Chairperson” means the Chairperson of the Authority appointed under section 12;",
+         "pdf_page": 7
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s2/3/ia",
+         "kind": "clause",
+         "number": "ia",
+         "text": "“child” means a person who has not completed eighteen years of age;",
+         "pdf_page": 7,
+         "amendment_notes": [
+          "Ins. by Act 14 of 2019, s. 3 (w.e.f. 25-7-2019)."
+         ]
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s2/3/j",
+         "kind": "clause",
+         "number": "j",
+         "text": "“core biometric information” means finger print, Iris scan, or such other biological attribute of an individual as may be specified by regulations;",
+         "pdf_page": 7
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s2/3/k",
+         "kind": "clause",
+         "number": "k",
+         "text": "“demographic information” includes information relating to the name, date of birth, address and other relevant information of an individual, as may be specified by regulations for the purpose of issuing an Aadhaar number, but shall not include race, religion, caste, tribe, ethnicity, language, records of entitlement, income or medical history;",
+         "pdf_page": 7
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s2/3/l",
+         "kind": "clause",
+         "number": "l",
+         "text": "“enrolling agency” means an agency appointed by the Authority or a Registrar, as the case may be, for collecting demographic and biometric information of individuals under this Act;",
+         "pdf_page": 7
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s2/3/m",
+         "kind": "clause",
+         "number": "m",
+         "text": "“enrolment” means the process, as may be specified by regulations, to collect demographic and biometric information from individuals by the enrolling agencies for the purpose of issuing Aadhaar numbers to such individuals under this Act;",
+         "pdf_page": 7
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s2/3/n",
+         "kind": "clause",
+         "number": "n",
+         "text": "“identity information” in respect of an individual, includes his Aadhaar number, his biometric information and his demographic information;",
+         "pdf_page": 7
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s2/3/o",
+         "kind": "clause",
+         "number": "o",
+         "text": "“Member” includes the Chairperson and Member of the Authority appointed under section 12;",
+         "pdf_page": 7
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s2/3/p",
+         "kind": "clause",
+         "number": "p",
+         "text": "“notification” means a notification published in the Official Gazette and the expression “notified” with its cognate meanings and grammatical variations shall be construed accordingly;",
+         "pdf_page": 7
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s2/3/pa",
+         "kind": "clause",
+         "number": "pa",
+         "text": "“offline verification” means the process of verifying the identity of the Aadhaar number holder without authentication, through such offline modes as may be specified by regulations;",
+         "pdf_page": 7,
+         "amendment_notes": [
+          "Ins. by Act 14 of 2019, s. 3 (w.e.f. 25-7-2019)."
+         ]
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s2/3/pb",
+         "kind": "clause",
+         "number": "pb",
+         "text": "“offline verification-seeking entity” means any entity desirous of undertaking offline verification of an Aadhaar number holder;",
+         "pdf_page": 7
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s2/3/q",
+         "kind": "clause",
+         "number": "q",
+         "text": "“prescribed” means prescribed by rules made by the Central Government under this Act;",
+         "pdf_page": 7
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s2/3/r",
+         "kind": "clause",
+         "number": "r",
+         "text": "“records of entitlement” means records of benefits, subsidies or services provided to, or availed by, any individual under any programme;",
+         "pdf_page": 7
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s2/3/s",
+         "kind": "clause",
+         "number": "s",
+         "text": "“Registrar” means any entity authorised or recognised by the Authority for the purpose of enrolling individuals under this Act;",
+         "pdf_page": 7
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s2/3/t",
+         "kind": "clause",
+         "number": "t",
+         "text": "“regulations” means the regulations made by the Authority under this Act;",
+         "pdf_page": 7
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s2/3/u",
+         "kind": "clause",
+         "number": "u",
+         "text": "“requesting entity” means an agency or person that submits the Aadhaar number, and demographic information or biometric information, of an individual to the Central Identities Data Repository for authentication;",
+         "pdf_page": 8
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s2/3/v",
+         "kind": "clause",
+         "number": "v",
+         "text": "“resident” means an individual who has resided in India for a period or periods amounting in all to one hundred and eighty-two days or more in the twelve months immediately preceding the date of application for enrolment;",
+         "pdf_page": 8
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s2/3/w",
+         "kind": "clause",
+         "number": "w",
+         "text": "“service” means any provision, facility, utility or any other assistance provided in any form to an individual or a group of individuals and includes such other services as may be notified by the Central Government;",
+         "pdf_page": 8
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s2/3/x",
+         "kind": "clause",
+         "number": "x",
+         "text": "“subsidy” means any form of aid, support, grant, subvention, or appropriation, in cash or kind, to an individual or a group of individuals and includes such other subsidies as may be notified by the Central Government.",
+         "pdf_page": 8
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/ch2",
+   "kind": "chapter",
+   "number": "II",
+   "heading": "ENROLMENT",
+   "pdf_page": 8,
+   "children": [
+    {
+     "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s3",
+     "kind": "section",
+     "number": "3",
+     "heading": "Aadhaar number",
+     "pdf_page": 8,
+     "children": [
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s3/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "Every resident shall be entitled to obtain an Aadhaar number by submitting his demographic information and biometric information by undergoing the process of enrolment:",
+       "pdf_page": 8,
+       "children": [
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s3/1/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that the Central Government may, from time to time, notify such other category of individuals who may be entitled to obtain an Aadhaar number.",
+         "pdf_page": 8
+        }
+       ]
+      },
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s3/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The enrolling agency shall, at the time of enrolment, inform the individual undergoing enrolment of the following details in such manner as may be specified by regulations, namely:—",
+       "pdf_page": 8,
+       "children": [
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s3/2/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "the manner in which the information shall be used;",
+         "pdf_page": 8
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s3/2/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "the nature of recipients with whom the information is intended to be shared during authentication; and",
+         "pdf_page": 8
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s3/2/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "the existence of a right to access information, the procedure for making requests for such access, and details of the person or department in-charge to whom such requests can be made.",
+         "pdf_page": 8
+        }
+       ]
+      },
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s3/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "On receipt of the demographic information and biometric information under sub-section (1), the Authority shall, after verifying the information, in such manner as may be specified by regulations, issue an Aadhaar number to such individual.",
+       "pdf_page": 8
+      },
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s3/4",
+       "kind": "subsection",
+       "number": "4",
+       "text": "The Aadhaar number issued to an individual under sub-section (3) shall be a twelve-digit identification number and any alternative virtual identity as an alternative to the actual Aadhaar number of an individual that shall be generated by the Authority in such manner as may be specified by regulations.",
+       "pdf_page": 8,
+       "amendment_notes": [
+        "Ins. by Act 14 of 2019, s. 4 (w.e.f. 25-7-2019)."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s3a",
+     "kind": "section",
+     "number": "3A",
+     "heading": "Aadhaar number of children",
+     "pdf_page": 8,
+     "amendment_notes": [
+      "Ins. by s. 5, ibid. (w.e.f. 25-7-2019)."
+     ],
+     "children": [
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s3a/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The enrolling agency shall, at the time of enrolment of a child, seek the consent of the parent or guardian of the child, and inform the parent or guardian, the details specified under sub-section (2) of section 3.",
+       "pdf_page": 8
+      },
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s3a/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "A child who is an Aadhaar number holder may, within a period of six months of attaining the eighteen years of age, make an application to the Authority for cancellation of his Aadhaar number, in such manner as may be specified by regulations and the Authority shall cancel his Aadhaar number.",
+       "pdf_page": 8
+      },
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s3a/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "Notwithstanding anything in section 7, a child shall not be denied any subsidy, benefit or service under that section in case of failure to establish his identity by undergoing authentication, or furnishing roof of possession of Aadhaar number, or in the case of a child to whom no Aadhaar number has been assigned, producing an application for enrolment.",
+       "pdf_page": 8
+      }
+     ]
+    },
+    {
+     "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s4",
+     "kind": "section",
+     "number": "4",
+     "heading": "Properties of Aadhaar number",
+     "pdf_page": 9,
+     "children": [
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s4/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "An Aadhaar number, issued to an individual shall not be re-assigned to any other individual.",
+       "pdf_page": 9
+      },
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s4/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "An Aadhaar number shall be a random number and bear no relation to the attributes or identity of the Aadhaar number holder.",
+       "pdf_page": 9
+      },
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s4/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "Every Aadhaar number holder to establish his identity, may voluntarily use his Aadhaar number in physical or electronic form by way of authentication or offline verification, or in such other form as may be notified, in such manner as may be specified by regulations.",
+       "pdf_page": 9,
+       "amendment_notes": [
+        "Subs. by Act 14 of 2019, s. 6, for sub-section (3) (w.e.f. 25-7-2019)."
+       ]
+      },
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s4/explanation-1",
+       "kind": "explanation",
+       "text": "For the purposes of this section, voluntary use of the Aadhaar number by way of authentication means the use of such Aadhaar number only with the informed consent of the Aadhaar number holder.",
+       "pdf_page": 9
+      },
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s4/4",
+       "kind": "subsection",
+       "number": "4",
+       "text": "An entity may be allowed to perform authentication, if the Authority is satisfied that the requesting entity is—",
+       "pdf_page": 9,
+       "children": [
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s4/4/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "compliant with such standards of privacy and security as may be specified by regulations; and",
+         "pdf_page": 9
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s4/4/b",
+         "kind": "clause",
+         "number": "b",
+         "pdf_page": 9,
+         "children": [
+          {
+           "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s4/4/b/i",
+           "kind": "subclause",
+           "number": "i",
+           "text": "permitted to offer authentication services under the provisions of any other law made by Parliament; or",
+           "pdf_page": 9
+          },
+          {
+           "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s4/4/b/ii",
+           "kind": "subclause",
+           "number": "ii",
+           "text": "seeking authentication for such purpose, as the Central Government in consultation with the Authority, and in the interest of State, may prescribe.",
+           "pdf_page": 9
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s4/5",
+       "kind": "subsection",
+       "number": "5",
+       "text": "The Authority may, by regulations, decide whether a requesting entity shall be permitted the use of the actual Aadhaar number during authentication or only an alternative virtual identity.",
+       "pdf_page": 9
+      },
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s4/6",
+       "kind": "subsection",
+       "number": "6",
+       "text": "Every requesting entity to whom an authentication request is made by an Aadhaar number holder under sub-section (3) shall inform to the Aadhaar number holder of alternate and viable means of identification and shall not deny any service to him for refusing to, or being unable to, undergo authentication.",
+       "pdf_page": 9
+      },
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s4/7",
+       "kind": "subsection",
+       "number": "7",
+       "text": "Notwithstanding anything contained in the foregoing provisions, mandatory authentication of an Aadhaar number holder for the provision of any service shall take place if such authentication is required by a law made by Parliament.",
+       "pdf_page": 9
+      }
+     ]
+    },
+    {
+     "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s5",
+     "kind": "section",
+     "number": "5",
+     "heading": "Special measures for issuance of Aadhaar number to certain category of persons",
+     "text": "The Authority shall take special measures to issue Aadhaar number to women, children, senior citizens, persons with disability, unskilled and unorganised workers, nomadic tribes or to such other persons who do not have any permanent dwelling house and such other categories of individuals as may be specified by regulations.",
+     "pdf_page": 9
+    },
+    {
+     "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s6",
+     "kind": "section",
+     "number": "6",
+     "heading": "Update of certain information",
+     "text": "The Authority may require Aadhaar number holders to update their demographic information and biometric information, from time to time, in such manner as may be specified by regulations, so as to ensure continued accuracy of their information in the Central Identities Data Repository.",
+     "pdf_page": 9
+    }
+   ]
+  },
+  {
+   "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/ch3",
+   "kind": "chapter",
+   "number": "III",
+   "heading": "AUTHENTICATION",
+   "pdf_page": 9,
+   "children": [
+    {
+     "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s7",
+     "kind": "section",
+     "number": "7",
+     "heading": "Proof of Aadhaar number necessary for receipt of certain subsidies, benefits and services, etc",
+     "text": "The Central Government or, as the case may be, the State Government may, for the purpose of establishing identity of an individual as a condition for receipt of a subsidy, benefit or service for which the expenditure is incurred from, or the receipt therefrom forms part of, the Consolidated Fund of India, or the Consolidated Fund of State require that such individual undergo authentication, or furnish proof of possession of Aadhaar number or in the case of an individual to whom no Aadhaar number has been assigned, such individual makes an application for enrolment:",
+     "pdf_page": 9,
+     "amendment_notes": [
+      "Ins. by Act 14 of 2019, s. 7 (w.e.f. 25-7-2019)."
+     ],
+     "children": [
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s7/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that if an Aadhaar number is not assigned to an individual, the individual shall be offered alternate and viable means of identification for delivery of the subsidy, benefit or service.",
+       "pdf_page": 10
+      }
+     ]
+    },
+    {
+     "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s8",
+     "kind": "section",
+     "number": "8",
+     "heading": "Authentication of Aadhaar number",
+     "pdf_page": 10,
+     "children": [
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s8/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The Authority shall perform authentication of the Aadhaar number of an Aadhaar number holder submitted by any requesting entity, in relation to his biometric information or demographic information, subject to such conditions and on payment of such fees and in such manner as may be specified by regulations.",
+       "pdf_page": 10
+      },
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s8/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "A requesting entity shall—",
+       "pdf_page": 10,
+       "children": [
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s8/2/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "unless otherwise provided in this Act, obtain the consent of an individual or in the case of a child obtain the consent of his parent or guardian before collecting his identity information for the purposes of authentication in such manner as may be specified by regulations; and",
+         "pdf_page": 10,
+         "amendment_notes": [
+          "Ins. by s. 8, ibid. (w.e.f. 25-7-2019)."
+         ]
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s8/2/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "ensure that the identity information of an individual is only used for submission to the Central Identities Data Repository for authentication.",
+         "pdf_page": 10
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s8/2/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that the requesting entity shall, in case of failure to authenticate due to illness, injury or infirmity owing to old age or otherwise or any technical or other reasons, provide such alternate and viable means of identification of the individual, as may be specified by regulations.",
+         "pdf_page": 10,
+         "amendment_notes": [
+          "Ins. by s. 8, ibid. (w.e.f. 25-7-2019)."
+         ]
+        }
+       ]
+      },
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s8/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "A requesting entity shall inform, in such manner as may be specified by regulations, the individual submitting his identity information for authentication or in the case of a child, his parent or guardian, the following details with respect to authentication, namely:—",
+       "pdf_page": 10,
+       "amendment_notes": [
+        "Ins. by s. 8, ibid. (w.e.f. 25-7-2019)."
+       ],
+       "children": [
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s8/3/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "the nature of information that may be shared upon authentication;",
+         "pdf_page": 10
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s8/3/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "the uses to which the information received during authentication may be put by the requesting entity; and",
+         "pdf_page": 10
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s8/3/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "alternatives to submission of identity information to the requesting entity.",
+         "pdf_page": 10
+        }
+       ]
+      },
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s8/4",
+       "kind": "subsection",
+       "number": "4",
+       "text": "The Authority shall respond to an authentication query with a positive, negative or any other appropriate response sharing such identity information excluding any core biometric information.",
+       "pdf_page": 10
+      }
+     ]
+    },
+    {
+     "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s8a",
+     "kind": "section",
+     "number": "8A",
+     "heading": "Offline verification of Aadhaar number",
+     "pdf_page": 10,
+     "amendment_notes": [
+      "Ins. by s. 9, ibid. (w.e.f. 25-7-2019)."
+     ],
+     "children": [
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s8a/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "Every offline verification of an Aadhaar number holder shall be performed in accordance with the provisions of this section.",
+       "pdf_page": 10
+      },
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s8a/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Every offline verification-seeking entity shall, —",
+       "pdf_page": 10,
+       "children": [
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s8a/2/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "before performing offline verification, obtain the consent of an individual, or in the case of a child, his parent or guardian, in such manner as may be specified by regulations; and",
+         "pdf_page": 10
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s8a/2/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "ensure that the demographic information or any other information collected from the individual for offline verification is only used for the purpose of such verification.",
+         "pdf_page": 10
+        }
+       ]
+      },
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s8a/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "An offline verification-seeking entity shall inform the individual undergoing offline verification, or in the case of a child, his parent or guardian, the following details with respect to offline verification, in such manner as may be specified by regulations, namely:—",
+       "pdf_page": 10,
+       "children": [
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s8a/3/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "the nature of information that may be shared upon offline verification;",
+         "pdf_page": 10
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s8a/3/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "the uses to which the information received during offline verification may be put by the offline verification-seeking entity; and",
+         "pdf_page": 10
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s8a/3/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "alternatives to submission of information requested for, if any.",
+         "pdf_page": 11
+        }
+       ]
+      },
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s8a/4",
+       "kind": "subsection",
+       "number": "4",
+       "text": "No offline verification-seeking entity shall—",
+       "pdf_page": 11,
+       "children": [
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s8a/4/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "subject an Aadhaar number holder to authentication;",
+         "pdf_page": 11
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s8a/4/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "collect, use, or store an Aadhaar number or biometric information of any individual for any purpose;",
+         "pdf_page": 11
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s8a/4/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "take any action contrary to any obligation on it as may be specified by regulations.",
+         "pdf_page": 11
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s9",
+     "kind": "section",
+     "number": "9",
+     "heading": "Aadhaar number not evidence of citizenship or domicile, etc",
+     "text": "The Aadhaar number or the authentication thereof shall not, by itself, confer any right of, or be proof of, citizenship or domicile in respect of an Aadhaar number holder.",
+     "pdf_page": 11
+    },
+    {
+     "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s10",
+     "kind": "section",
+     "number": "10",
+     "heading": "Central Identities Data Repository",
+     "text": "The Authority may engage one or more entities to establish and maintain the Central Identities Data Repository and to perform any other functions as may be specified by regulations.",
+     "pdf_page": 11
+    }
+   ]
+  },
+  {
+   "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/ch4",
+   "kind": "chapter",
+   "number": "IV",
+   "heading": "UNIQUE IDENTIFICATION AUTHORITYOF INIDA",
+   "pdf_page": 11,
+   "children": [
+    {
+     "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s11",
+     "kind": "section",
+     "number": "11",
+     "heading": "Establishment of Authority",
+     "pdf_page": 11,
+     "children": [
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s11/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The Central Government shall, by notification, establish an Authority to be known as the Unique Identification Authority of India to be responsible for the processes of enrolment and authentication and perform such other functions assigned to it under this Act.",
+       "pdf_page": 11
+      },
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s11/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The Authority shall be a body corporate by the name aforesaid, having perpetual succession and a common seal, with power, subject to the provisions of this Act, to acquire, hold and dispose of property, both movable and immovable, and to contract, and shall, by the said name, sue or be sued.",
+       "pdf_page": 11
+      },
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s11/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "The head office of the Authority shall be in New Delhi.",
+       "pdf_page": 11
+      },
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s11/4",
+       "kind": "subsection",
+       "number": "4",
+       "text": "The Authority may, with the prior approval of the Central Government, establish its offices at other places in India.",
+       "pdf_page": 11
+      }
+     ]
+    },
+    {
+     "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s12",
+     "kind": "section",
+     "number": "12",
+     "heading": "Composition of Authority",
+     "text": "The Authority shall consist of a Chairperson, appointed on part-time or full-time basis, two part-time Members, and the chief executive officer who shall be Member-Secretary of the Authority, to be appointed by the Central Government.",
+     "pdf_page": 11
+    },
+    {
+     "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s13",
+     "kind": "section",
+     "number": "13",
+     "heading": "Qualifications for appointment of Chairperson and Members of Authority",
+     "text": "The Chairperson and Members of the Authority shall be persons of ability and integrity having experience and knowledge of at least ten years in matters relating to technology, governance, law, development, economics, finance, management, public affairs or administration.",
+     "pdf_page": 11
+    },
+    {
+     "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s14",
+     "kind": "section",
+     "number": "14",
+     "heading": "Term of office and other conditions of service of Chairperson and Members",
+     "pdf_page": 11,
+     "children": [
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s14/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The Chairperson and the Members appointed under this Act shall hold office for a term of three years from the date on which they assume office and shall be eligible for re-appointment:",
+       "pdf_page": 11,
+       "children": [
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s14/1/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that no person shall hold office as the Chairperson or Member after he has attained the age of sixty-five years.",
+         "pdf_page": 11
+        }
+       ]
+      },
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s14/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The Chairperson and every Member shall, before entering office, make and subscribe to, an oath of office and of secrecy, in such form and in such manner and before such Authority as may be prescribed.",
+       "pdf_page": 11
+      },
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s14/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "Notwithstanding anything contained in sub-section (1), the Chairperson or Member may—",
+       "pdf_page": 11,
+       "children": [
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s14/3/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "relinquish his office, by giving in writing to the Central Government, a notice of not less than thirty days; or",
+         "pdf_page": 11
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s14/3/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "be removed from his office in accordance with the provisions of section 15.",
+         "pdf_page": 11
+        }
+       ]
+      },
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s14/4",
+       "kind": "subsection",
+       "number": "4",
+       "text": "The salaries and allowances payable to, and the other terms and conditions of service of, the Chairperson and allowances or remuneration payable to part-time Members shall be such as may be prescribed.",
+       "pdf_page": 12
+      }
+     ]
+    },
+    {
+     "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s15",
+     "kind": "section",
+     "number": "15",
+     "heading": "Removal of Chairperson and Members",
+     "pdf_page": 12,
+     "children": [
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s15/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The Central Government may remove from office, the Chairperson, or a Member, who—",
+       "pdf_page": 12,
+       "children": [
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s15/1/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "is, or at any time has been adjudged as insolvent;",
+         "pdf_page": 12
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s15/1/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "has become physically or mentally incapable of acting as the Chairperson or, as the case may be, a Member;",
+         "pdf_page": 12
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s15/1/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "has been convicted of an offence which, in the opinion of the Central Government, involves moral turpitude;",
+         "pdf_page": 12
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s15/1/d",
+         "kind": "clause",
+         "number": "d",
+         "text": "has acquired such financial or other interest as is likely to affect prejudicially his functions as the Chairperson or, as the case may be, a Member; or",
+         "pdf_page": 12
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s15/1/e",
+         "kind": "clause",
+         "number": "e",
+         "text": "has, in the opinion of the Central Government, so abused his position as to render his continuance in office detrimental to the public interest.",
+         "pdf_page": 12
+        }
+       ]
+      },
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s15/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The Chairperson or a Member shall not be removed under clause (b), clause (d) or clause (e) of sub-section (1) unless he has been given a reasonable opportunity of being heard.",
+       "pdf_page": 12
+      }
+     ]
+    },
+    {
+     "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s16",
+     "kind": "section",
+     "number": "16",
+     "heading": "Restrictions on Chairperson or Members on employment after cessation of office",
+     "text": "The Chairperson or a Member on ceasing to hold office for any reason, shall not, without previous approval of the Central Government,—",
+     "pdf_page": 12,
+     "children": [
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s16/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "accept any employment in, or be connected with the management of any organisation, company or any other entity which has been associated with any work done or contracted out by the Authority, whether directly or indirectly, during his tenure as Chairperson or Member, as the case may be, for a period of three years from the date on which he ceases to hold office:",
+       "pdf_page": 12,
+       "children": [
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s16/a/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that nothing contained in this clause shall apply to any employment under the Central Government or a State Government or local authority or in any statutory authority or any corporation established by or under any Central, State or provincial Act or a Government Company, as defined in clause (45) of section 2 of the Companies Act, 2013 (18 of 2013);",
+         "pdf_page": 12
+        }
+       ]
+      },
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s16/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "act, for or on behalf of any person or organisation in connection with any specific proceeding or transaction or negotiation or a case to which the Authority is a party and with respect to which the Chairperson or such Member had, before cessation of office, acted for or provided advice to, the Authority;",
+       "pdf_page": 12
+      },
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s16/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "give advice to any person using information which was obtained in his capacity as the Chairperson or a Member and being unavailable to or not being able to be made available to the public; or",
+       "pdf_page": 12
+      },
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s16/d",
+       "kind": "clause",
+       "number": "d",
+       "text": "enter, for a period of three years from his last day in office, into a contract of service with, accept an appointment to a board of directors of, or accept an offer of employment with, an entity with which he had direct and significant official dealings during his term of office.",
+       "pdf_page": 12
+      }
+     ]
+    },
+    {
+     "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s17",
+     "kind": "section",
+     "number": "17",
+     "heading": "Functions of Chairperson",
+     "text": "The Chairperson shall preside over the meetings of the Authority, and without prejudice to any provision of this Act, exercise and discharge such other powers and functions of the Authority as may be prescribed.",
+     "pdf_page": 12
+    },
+    {
+     "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s18",
+     "kind": "section",
+     "number": "18",
+     "heading": "Chief executive officer",
+     "pdf_page": 12,
+     "children": [
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s18/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "There shall be a chief executive officer of the Authority, not below the rank of Additional Secretary to the Government of India, to be appointed by the Central Government.",
+       "pdf_page": 12
+      },
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s18/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The chief executive officer shall be the legal representative of the Authority and shall be responsible for—",
+       "pdf_page": 12,
+       "children": [
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s18/2/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "the day-to-day administration of the Authority;",
+         "pdf_page": 12
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s18/2/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "implementing the work programmes and decisions adopted by the Authority;",
+         "pdf_page": 12
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s18/2/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "drawing up of proposal for the Authority's decisions and work programmes;",
+         "pdf_page": 13
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s18/2/d",
+         "kind": "clause",
+         "number": "d",
+         "text": "the preparation of the statement of revenue and expenditure and the execution of the budget of the Authority; and",
+         "pdf_page": 13
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s18/2/e",
+         "kind": "clause",
+         "number": "e",
+         "text": "performing such other functions, or exercising such other powers, as may be specified by regulations.",
+         "pdf_page": 13
+        }
+       ]
+      },
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s18/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "Every year, the chief executive officer shall submit to the Authority for approval—",
+       "pdf_page": 13,
+       "children": [
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s18/3/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "a general report covering all the activities of the Authority in the previous year;",
+         "pdf_page": 13
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s18/3/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "programmes of work;",
+         "pdf_page": 13
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s18/3/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "the annual accounts for the previous year; and",
+         "pdf_page": 13
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s18/3/d",
+         "kind": "clause",
+         "number": "d",
+         "text": "the budget for the coming year.",
+         "pdf_page": 13
+        }
+       ]
+      },
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s18/4",
+       "kind": "subsection",
+       "number": "4",
+       "text": "The chief executive officer shall have administrative control over the officers and other employees of the Authority.",
+       "pdf_page": 13
+      }
+     ]
+    },
+    {
+     "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s19",
+     "kind": "section",
+     "number": "19",
+     "heading": "Meetings of Authority",
+     "pdf_page": 13,
+     "children": [
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s19/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The Authority shall meet at such times and places and shall observe such rules of procedure in regard to the transaction of business at its meetings, including quorum at such meetings, as may be specified by regulations.",
+       "pdf_page": 13
+      },
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s19/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The Chairperson, or, if for any reason, he is unable to attend a meeting of the Authority, the senior most Member shall preside over the meetings of the Authority.",
+       "pdf_page": 13
+      },
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s19/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "All questions which come up before any meeting of the Authority shall be decided by a majority of votes by the Members present and voting and in the event of anequality of votes, the Chairperson or in his absence the presiding Member shall have a casting vote.",
+       "pdf_page": 13
+      },
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s19/4",
+       "kind": "subsection",
+       "number": "4",
+       "text": "All decisions of the Authority shall be signed by the Chairperson or any other Member or the Member-Secretary authorised by the Authority in this behalf.",
+       "pdf_page": 13
+      },
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s19/5",
+       "kind": "subsection",
+       "number": "5",
+       "text": "If any Member, who is a director of a company and who as such director, has any direct or indirect pecuniary interest in any manner coming up for consideration at a meeting of the Authority, he shall, as soon as possible after relevant circumstances have come to his knowledge, disclose the nature of his interest at such meeting and such disclosure shall be recorded in the proceedings of the Authority, and the Member shall not take part in any deliberation or decision of the Authority with respect to that matter.",
+       "pdf_page": 13
+      }
+     ]
+    },
+    {
+     "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s20",
+     "kind": "section",
+     "number": "20",
+     "heading": "Vacancies, etc., not to invalidate proceedings of Authority",
+     "text": "No act or proceeding of the Authority shall be invalid merely by reason of—",
+     "pdf_page": 13,
+     "children": [
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s20/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "any vacancy in, or any defect in the constitution of, the Authority;",
+       "pdf_page": 13
+      },
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s20/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "any defect in the appointment of a person as Chairperson or Member of the Authority; or",
+       "pdf_page": 13
+      },
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s20/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "any irregularity in the procedure of the Authority not affecting the merits of the case.",
+       "pdf_page": 13
+      }
+     ]
+    },
+    {
+     "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s21",
+     "kind": "section",
+     "number": "21",
+     "heading": "Officers and other employees of Authority",
+     "pdf_page": 13,
+     "amendment_notes": [
+      "Subs. by Act 14 of 2019, s. 10, for section 21 (w.e.f. 25-7-2019)."
+     ],
+     "children": [
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s21/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The Authority shall appoint such officers and employees as may be required for the discharge of its functions under this Act.",
+       "pdf_page": 13
+      },
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s21/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The salaries and allowances payable to, and the other terms and conditions of service of, the officers and employees of the Authority shall be such as may be specified by regulations.",
+       "pdf_page": 13
+      }
+     ]
+    },
+    {
+     "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s22",
+     "kind": "section",
+     "number": "22",
+     "heading": "Transfer of assets, liabilities of Authority",
+     "text": "On and from the establishment of the Authority—",
+     "pdf_page": 13,
+     "children": [
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s22/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "all the assets and liabilities of the Unique Identification Authority of India, established vide notification of the Government of India in the Planning Commission number A-43011/02/2009- Admin. I, dated the 28th January, 2009, shall stand transferred to, and vested in, the Authority.",
+       "pdf_page": 13,
+       "children": [
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s22/a/explanation-1",
+         "kind": "explanation",
+         "text": "The assets of such Unique Identification Authority of India shall be deemed to include all rights and powers, and all properties, whether movable or immovable, including, in particular, cash balances, deposits and all other interests and rights in, or arising out of, such properties as may be in the possession of such Unique Identification Authority of India and all books of account and other documents relating to the same; and liabilities shall be deemed to include all debts, liabilities and obligations of whatever kind;",
+         "pdf_page": 13
+        }
+       ]
+      },
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s22/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "without prejudice to the provisions of clause (a), all data and information collected during enrolment, all details of authentication performed, debts, obligations and liabilities incurred, all contracts entered into and all matters and things engaged to be done by, with or for such Unique Identification Authority of India immediately before that day, for or in connection with the purpose of the said Unique Identification Authority of India, shall be deemed to have been incurred, entered into or engaged to be done by, with or for, the Authority;",
+       "pdf_page": 14
+      },
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s22/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "all sums of money due to the said Unique Identification Authority of India immediately before that day shall be deemed to be due to the Authority; and",
+       "pdf_page": 14
+      },
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s22/d",
+       "kind": "clause",
+       "number": "d",
+       "text": "all suits and other legal proceedings instituted or which could have been instituted by or against such Unique Identification Authority of India immediately before that day may be continued or may be instituted by or against the Authority.",
+       "pdf_page": 14
+      }
+     ]
+    },
+    {
+     "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s23",
+     "kind": "section",
+     "number": "23",
+     "heading": "Powers and functions of Authority",
+     "pdf_page": 14,
+     "children": [
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s23/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The Authority shall develop the policy, procedure and systems for issuing Aadhaar numbers to individuals and perform authentication thereof under this Act.",
+       "pdf_page": 14
+      },
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s23/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Without prejudice to sub-section (1), the powers and functions of the Authority, inter alia, include—",
+       "pdf_page": 14,
+       "children": [
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s23/2/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "specifying, by regulations, demographic information and biometric information required for enrolment and the processes for collection and verification thereof;",
+         "pdf_page": 14
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s23/2/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "collecting demographic information and biometric information from any individual seeking an Aadhaar number in such manner as may be specified by regulations;",
+         "pdf_page": 14
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s23/2/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "appointing of one or more entities to operate the Central Identities Data Repository;",
+         "pdf_page": 14
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s23/2/d",
+         "kind": "clause",
+         "number": "d",
+         "text": "generating and assigning Aadhaar numbers to individuals;",
+         "pdf_page": 14
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s23/2/e",
+         "kind": "clause",
+         "number": "e",
+         "text": "performing authentication of Aadhaar numbers;",
+         "pdf_page": 14
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s23/2/f",
+         "kind": "clause",
+         "number": "f",
+         "text": "maintaining and updating the information of individuals in the Central Identities Data Repository in such manner as may be specified by regulations;",
+         "pdf_page": 14
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s23/2/g",
+         "kind": "clause",
+         "number": "g",
+         "text": "omitting and deactivating of an Aadhaar number and information relating thereto in such manner as may be specified by regulations;",
+         "pdf_page": 14
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s23/2/h",
+         "kind": "clause",
+         "number": "h",
+         "text": "specifying the manner of use of Aadhaar numbers for the purposes of providing or availing of various subsidies, benefits, services and other purposes for which Aadhaar numbers may be used;",
+         "pdf_page": 14
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s23/2/i",
+         "kind": "clause",
+         "number": "i",
+         "text": "specifying, by regulations, the terms and conditions for appointment of Registrars, enrolling agencies and service providers and revocation of appointments thereof;",
+         "pdf_page": 14
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s23/2/j",
+         "kind": "clause",
+         "number": "j",
+         "text": "establishing, operating and maintaining of the Central Identities Data Repository;",
+         "pdf_page": 14
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s23/2/k",
+         "kind": "clause",
+         "number": "k",
+         "text": "sharing, in such manner as may be specified by regulations, the information of Aadhaar number holders, subject to the provisions of this Act;",
+         "pdf_page": 14
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s23/2/l",
+         "kind": "clause",
+         "number": "l",
+         "text": "calling for information and records, conducting inspections, inquiries and audit of the operations for the purposes of this Act of the Central Identities Data Repository, Registrars, enrolling agencies and other agencies appointed under this Act;",
+         "pdf_page": 14
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s23/2/m",
+         "kind": "clause",
+         "number": "m",
+         "text": "specifying, by regulations, various processes relating to data management, security protocols and other technology safeguards under this Act;",
+         "pdf_page": 14
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s23/2/n",
+         "kind": "clause",
+         "number": "n",
+         "text": "specifying, by regulations, the conditions and procedures for issuance of new Aadhaar number to existing Aadhaar number holder;",
+         "pdf_page": 14
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s23/2/o",
+         "kind": "clause",
+         "number": "o",
+         "text": "levying and collecting the fees or authorising the Registrars, enrolling agencies or other service providers to collect such fees for the services provided by them under this Act in such manner as may be specified by regulations;",
+         "pdf_page": 15
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s23/2/p",
+         "kind": "clause",
+         "number": "p",
+         "text": "appointing such committees as may be necessary to assist the Authority in discharge of its functions for the purposes of this Act;",
+         "pdf_page": 15
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s23/2/q",
+         "kind": "clause",
+         "number": "q",
+         "text": "promoting research and development for advancement in biometrics and related areas, including usage of Aadhaar numbers through appropriate mechanisms;",
+         "pdf_page": 15
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s23/2/r",
+         "kind": "clause",
+         "number": "r",
+         "text": "evolving of, and specifying, by regulations, policies and practices for Registrars, enrolling agencies and other service providers;",
+         "pdf_page": 15
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s23/2/s",
+         "kind": "clause",
+         "number": "s",
+         "text": "setting up facilitation centres and grievance redressal mechanism for redressal of grievances of individuals, Registrars, enrolling agencies and other service providers;",
+         "pdf_page": 15
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s23/2/t",
+         "kind": "clause",
+         "number": "t",
+         "text": "such other powers and functions as may be prescribed.",
+         "pdf_page": 15
+        }
+       ]
+      },
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s23/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "The Authority may,—",
+       "pdf_page": 15,
+       "children": [
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s23/3/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "enter into Memorandum of Understanding or agreement, as the case may be, with the Central Government or State Governments or Union territories or other agencies for the purpose of performing any of the functions in relation to collecting, storing, securing or processing of information or delivery of Aadhaar numbers to individuals or performing authentication;",
+         "pdf_page": 15
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s23/3/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "by notification, appoint such number of Registrars, engage and authorise such agencies to collect, store, secure, process information or do authentication or perform such other functions in relation thereto, as may be necessary for the purposes of this Act.",
+         "pdf_page": 15
+        }
+       ]
+      },
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s23/4",
+       "kind": "subsection",
+       "number": "4",
+       "text": "The Authority may engage such consultants, advisors and other persons as may be required for efficient discharge of its functions under this Act on such allowances or remuneration and terms and conditions as may be specified by contract.",
+       "pdf_page": 15
+      }
+     ]
+    },
+    {
+     "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s23a",
+     "kind": "section",
+     "number": "23A",
+     "heading": "Power of Authority to issue directions",
+     "pdf_page": 15,
+     "amendment_notes": [
+      "Ins. by Act 14 of 2019, s. 11 (w.e.f. 25-7-2019)."
+     ],
+     "children": [
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s23a/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The Authority may for the discharge of its functions under this Act, or any rules or regulations made there under, by order, issue such directions from time to time to any entity in the Aadhaar ecosystem, as it may consider necessary.",
+       "pdf_page": 15
+      },
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s23a/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Every direction issued under sub-section (1) shall be complied with by the entity in the Aadhaar ecosystem to whom such direction is issued.",
+       "pdf_page": 15
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/ch5",
+   "kind": "chapter",
+   "number": "V",
+   "heading": "GRANTS, ACCOUNTS AND AUDIT AND ANNUAL REPORT",
+   "pdf_page": 15,
+   "children": [
+    {
+     "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s24",
+     "kind": "section",
+     "number": "24",
+     "heading": "Grants by Central Government",
+     "text": "The Central Government may, after due appropriation made by Parliament by law in this behalf, make to the Authority, grants of such sums of money as the Central Government may think fit for being utilised for the purposes of this Act.",
+     "pdf_page": 15
+    },
+    {
+     "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s25",
+     "kind": "section",
+     "number": "25",
+     "heading": "Fund",
+     "pdf_page": 15,
+     "amendment_notes": [
+      "Subs. by s. 12, ibid., for section 25 (w.e.f. 25-7-2019)."
+     ],
+     "children": [
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s25/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "There shall be constituted a Fund to be called the Unique Identification Authority of India Fund and there shall be credited thereto—",
+       "pdf_page": 15,
+       "children": [
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s25/1/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "all grants, fees and charges received by the Authority under this Act; and",
+         "pdf_page": 15
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s25/1/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "all sums received by the Authority from such other sources as may be decided upon by the Central Government.",
+         "pdf_page": 15
+        }
+       ]
+      },
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s25/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The Fund shall be applied for meeting—",
+       "pdf_page": 15,
+       "children": [
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s25/2/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "the salaries and allowances payable to the Chairperson and members and administrative expenses including the salaries, allowances and pension payable to or in respect of officers and other employees of the Authority; and",
+         "pdf_page": 15
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s25/2/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "the expenses on objects and for purposes authorised by this Act.",
+         "pdf_page": 15
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s26",
+     "kind": "section",
+     "number": "26",
+     "heading": "Accounts and audit",
+     "pdf_page": 16,
+     "children": [
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s26/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The Authority shall maintain proper accounts and other relevant records and prepare an annual statement of accounts in such form as may be prescribed by the Central Government in consultation with the Comptroller and Auditor-General of India.",
+       "pdf_page": 16
+      },
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s26/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The accounts of the Authority shall be audited annually by the Comptroller and Auditor-General of India at such intervals as may be specified by him and any expenditure incurred in connection with such audit shall be payable by the Authority to the Comptroller and Auditor-General.",
+       "pdf_page": 16
+      },
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s26/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "The Comptroller and Auditor-General of India and any person appointed by him in connection with the audit the accounts of the Authority under this Act shall have the same rights and privileges and authority in connection with such audit as the Comptroller and Auditor-General generally has in connection with the audit of Government accounts, and in particular, shall have the right to demand production of books, accounts, connected vouchers and other documents and papers, and to inspect any of the offices of the Authority.",
+       "pdf_page": 16
+      },
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s26/4",
+       "kind": "subsection",
+       "number": "4",
+       "text": "The accounts of the Authority, as certified by the Comptroller and Auditor-General of India or any other person appointed by him in this behalf, together with the audit report thereon shall be forwarded annually to the Central Government by the Authority and the Central Government shall cause the audit report to be laid, as soon as may be after it is received, before each House of Parliament.",
+       "pdf_page": 16
+      }
+     ]
+    },
+    {
+     "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s27",
+     "kind": "section",
+     "number": "27",
+     "heading": "Returns and annual report, etc",
+     "pdf_page": 16,
+     "children": [
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s27/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The Authority shall furnish to the Central Government at such time and in such form and manner as may be prescribed or as the Central Government may direct, such returns and statements and particulars in regard to any matter under the jurisdiction of the Authority, as the Central Government may from time to time require.",
+       "pdf_page": 16
+      },
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s27/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The Authority shall prepare, once in every year, and in such form and manner and at such time as may be prescribed, an annual report giving—",
+       "pdf_page": 16,
+       "children": [
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s27/2/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "a description of all the activities of the Authority for the previous years;",
+         "pdf_page": 16
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s27/2/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "the annual accounts for the previous year; and",
+         "pdf_page": 16
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s27/2/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "the programmes of work for coming year.",
+         "pdf_page": 16
+        }
+       ]
+      },
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s27/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "A copy of the report received under sub-section (2) shall be laid by the Central Government, as soon as may be after it is received, before each House of Parliament.",
+       "pdf_page": 16
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/ch6",
+   "kind": "chapter",
+   "number": "VI",
+   "heading": "PROTECTIONOF INFORMATION",
+   "pdf_page": 16,
+   "children": [
+    {
+     "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s28",
+     "kind": "section",
+     "number": "28",
+     "heading": "Security and confidentiality of information",
+     "pdf_page": 16,
+     "children": [
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s28/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The Authority shall ensure the security of identity information and authentication records of individuals.",
+       "pdf_page": 16
+      },
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s28/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Subject to the provisions of this Act, the Authority shall ensure confidentiality of identity information and authentication records of individuals.",
+       "pdf_page": 16
+      },
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s28/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "The Authority shall take all necessary measures to ensure that the information in the possession or control of the Authority, including information stored in the Central Identities Data Repository, is secured and protected against access, use or disclosure not permitted under this Act or regulations made thereunder, and against accidental or intentional destruction, loss or damage.",
+       "pdf_page": 16
+      },
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s28/4",
+       "kind": "subsection",
+       "number": "4",
+       "text": "Without prejudice to sub-sections (1) and (2), the Authority shall—",
+       "pdf_page": 16,
+       "children": [
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s28/4/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "adopt and implement appropriate technical and organisational security measures;",
+         "pdf_page": 16
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s28/4/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "ensure that the agencies, consultants, advisors or other persons appointed or engaged for performing any function of the Authority under this Act, have in place appropriate technical and organisational security measures for the information; and",
+         "pdf_page": 16
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s28/4/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "ensure that the agreements or arrangements entered into with such agencies, consultants, advisors or other persons, impose obligations equivalent to those imposed on the Authority under this Act, and require such agencies, consultants, advisors and other persons to act only on instructions from the Authority.",
+         "pdf_page": 16
+        }
+       ]
+      },
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s28/5",
+       "kind": "subsection",
+       "number": "5",
+       "text": "Notwithstanding anything contained in any other law for the time being in force, and save as otherwise provided in this Act, the Authority or any of its officers or other employees or any agency that maintains the Central Identities Data Repository shall not, whether during his service or thereafter, reveal any information stored in the Central Identities Data Repository or authentication record to anyone:",
+       "pdf_page": 17,
+       "children": [
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s28/5/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that an Aadhaar number holder may request the Authority to provide access to his identity information excluding his core biometric information in such manner as may be specified by regulations.",
+         "pdf_page": 17
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s29",
+     "kind": "section",
+     "number": "29",
+     "heading": "Restriction on sharing information",
+     "pdf_page": 17,
+     "children": [
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s29/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "No core biometric information, collected or created under this Act, shall be—",
+       "pdf_page": 17,
+       "children": [
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s29/1/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "shared with anyone for any reason whatsoever; or",
+         "pdf_page": 17
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s29/1/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "used for any purpose other than generation of Aadhaar numbers and authentication under this Act.",
+         "pdf_page": 17
+        }
+       ]
+      },
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s29/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The identity information, other than core biometric information, collected or created under this Act may be shared only in accordance with the provisions of this Act and in such manner as may be specified by regulations.",
+       "pdf_page": 17
+      },
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s29/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "No identity information available with a requesting entity or offline verification-seeking entity shall be—",
+       "pdf_page": 17,
+       "amendment_notes": [
+        "Subs. by Act 14 of 2019, s. 13, for sub-section (3) (w.e.f. 25-7-2019)."
+       ],
+       "children": [
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s29/3/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "used for any purpose, other than the purposes informed in writing to the individual at the time of submitting any information for authentication or offline verification; or",
+         "pdf_page": 17
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s29/3/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "disclosed for any purpose, other than purposes informed in writing to the individual at the time of submitting any information for authentication or offline verification:",
+         "pdf_page": 17
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s29/3/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that the purposes under clauses (a) and (b) shall be in clear and precise language understandable to the individual.",
+         "pdf_page": 17
+        }
+       ]
+      },
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s29/4",
+       "kind": "subsection",
+       "number": "4",
+       "text": "No Aadhaar number , demographic information or photograph collected or created under this Act in respect of an Aadhaar number holder shall be published, displayed or posted publicly, except for the purposes as may be specified by regulations.",
+       "pdf_page": 17,
+       "amendment_notes": [
+        "Subs. by s. 13, ibid., for “or core biometric information” (w.e.f. 25-7-2019)."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s30",
+     "kind": "section",
+     "number": "30",
+     "heading": "Biometric information deemed to be sensitive personal information",
+     "text": "The biometric information collected and stored in electronic form, in accordance with this Act and regulations made thereunder, shall be deemed to be “electronic record” and “sensitive personal data or information”, and the provisions contained in the Information Technology Act, 2000 (21 of 2000) and the rules made thereunder shall apply to such information, in addition to, and to the extent not in derogation of the provisions of this Act.",
+     "pdf_page": 17,
+     "children": [
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s30/explanation-1",
+       "kind": "explanation",
+       "text": "For the purposes of this section, the expressions— (a) “electronic form” shall have the same meaning as assigned to it in clause (r) of sub-section (1) of section 2 of the Information Technology Act, 2000 (21 of 2000); (b) “electronic record” shall have the same meaning as assigned to it in clause (t) of sub-section",
+       "pdf_page": 17
+      },
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s30/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "of section 2 of the Information Technology Act, 2000 (21 of 2000);",
+       "pdf_page": 17,
+       "children": [
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s30/1/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "“sensitive personal data or information” shall have the same meaning as assigned to it in clause (iii) of the Explanation to section 43A of the Information Technology Act, 2000 (21 of 2000).",
+         "pdf_page": 17
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s31",
+     "kind": "section",
+     "number": "31",
+     "heading": "Alteration of demographic information or biometric information",
+     "pdf_page": 17,
+     "children": [
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s31/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "In case any demographic information of an Aadhaar number holder is found incorrect or changes subsequently, the Aadhaar number holder shall request the Authority to alter such demographic information in his record in the Central Identities Data Repository in such manner as may be specified by regulations.",
+       "pdf_page": 17
+      },
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s31/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "In case any biometric information of Aadhaar number holder is lost or changes subsequently for any reason, the Aadhaar number holder shall request the Authority to make necessary alteration in his record in the Central Identities Data Repository in such manner as may be specified by regulations.",
+       "pdf_page": 17
+      },
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s31/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "On receipt of any request under sub-section (1) or sub-section (2), the Authority may, if it is satisfied, make such alteration as may be required in the record relating to such Aadhaar number holder and intimate such alteration to the concerned Aadhaar number holder.",
+       "pdf_page": 18
+      },
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s31/4",
+       "kind": "subsection",
+       "number": "4",
+       "text": "No identity information in the Central Identities Data Repository shall be altered except in the manner provided in this Act or regulations made in this behalf.",
+       "pdf_page": 18
+      }
+     ]
+    },
+    {
+     "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s32",
+     "kind": "section",
+     "number": "32",
+     "heading": "Access to own information and records of requests for authentication",
+     "pdf_page": 18,
+     "children": [
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s32/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The Authority shall maintain authentication records in such manner and for such period as may be specified by regulations.",
+       "pdf_page": 18
+      },
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s32/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Every Aadhaar number holder shall be entitled to obtain his authentication record in such manner as may be specified by regulations.",
+       "pdf_page": 18
+      },
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s32/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "The Authority shall not, either by itself or through any entity under its control, collect, keep or maintain any information about the purpose of authentication.",
+       "pdf_page": 18
+      }
+     ]
+    },
+    {
+     "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s33",
+     "kind": "section",
+     "number": "33",
+     "heading": "Disclosure of information in certain cases",
+     "pdf_page": 18,
+     "children": [
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s33/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "Nothing contained in sub-section (2) or sub-section (5) of section 28 or sub-section (2) of section 29 shall apply in respect of any disclosure of information, including identity information or authentication records, made pursuant to an order of a court not inferior to that of a Judge of a High Court:",
+       "pdf_page": 18,
+       "amendment_notes": [
+        "Subs. by Act 14 of 2019, s. 14, for “District Judge” (w.e.f. 25-7-2019)."
+       ],
+       "children": [
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s33/1/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that no order by the court under this sub-section shall be made without giving an opportunity of hearing to the Authority and the concerned Aadhaar number holder.",
+         "pdf_page": 18,
+         "amendment_notes": [
+          "Ins. by s. 14, ibid. (w.e.f. 25-7-2019)."
+         ]
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s33/1/proviso-2",
+         "kind": "proviso",
+         "text": "Provided further that the core biometric information shall not be disclosed under this sub-section.",
+         "pdf_page": 18,
+         "amendment_notes": [
+          "Ins. by s. 14, ibid. (w.e.f. 25-7-2019)."
+         ]
+        }
+       ]
+      },
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s33/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Nothing contained in sub-section (2) or sub-section (5) of section 28 and clause (b) of sub-section (1), sub-section (2) or sub-section (3) of section 29 shall apply in respect of any disclosure of information, including identity information or authentication records, made in the interest of national security in pursuance of a direction of an officer not below the rank of Secretary to the Government of India specially authorised in this behalf by an order of the Central Government:",
+       "pdf_page": 18,
+       "amendment_notes": [
+        "Subs. by s. 14, ibid., for “Joint Secretary” (w.e.f. 25-7-2019)."
+       ],
+       "children": [
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s33/2/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that every direction issued under this sub-section, shall be reviewed by an Oversight Committee consisting of the Cabinet Secretary and the Secretaries to the Government of India in the Department of Legal Affairs and the Department of Electronics and Information Technology, before it takes effect:",
+         "pdf_page": 18
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s33/2/proviso-2",
+         "kind": "proviso",
+         "text": "Provided further that any direction issued under this sub-section shall be valid for a period of three months from the date of its issue, which may be extended for a further period of three months after the review by the Oversight Committee.",
+         "pdf_page": 18
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/ch6a",
+   "kind": "chapter",
+   "number": "VIA",
+   "heading": "CIVIL PENALTIES",
+   "pdf_page": 18,
+   "children": [
+    {
+     "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s33a",
+     "kind": "section",
+     "number": "33A",
+     "heading": "Penalty for failure to comply with provisions of this Act, rules, regulations and directions",
+     "pdf_page": 18,
+     "children": [
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s33a/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "Where an entity in the Aadhaar ecosystem fails to comply with the provision of this Act, the rules or regulations made there under or directions issued by the Authority under section 23A, or fails to furnish any information, document, or return of report required by the Authority, such entity shall be liable to a civil penalty which may extend to one crore rupees for each contravention and in case of a continuing failure, with additional penalty which may extend to ten lakh rupees for every day during which the failure continues after the first contravention.",
+       "pdf_page": 18
+      },
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s33a/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The amount of any penalty imposed under this section, if not paid, may be recovered as if it were an arrear of land revenue.",
+       "pdf_page": 18
+      }
+     ]
+    },
+    {
+     "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s33b",
+     "kind": "section",
+     "number": "33B",
+     "heading": "Power to adjudicate",
+     "pdf_page": 19,
+     "children": [
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s33b/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "For the purposes of adjudication under section 33A and imposing a penalty there under, the Authority shall appoint an officer of the Authority, who is not below the rank of a Joint Secretary to the Government of India and possessing such qualification and experience as may be prescribed, to be an Adjudicating Officer for holding an inquiry in such manner as may be prescribed.",
+       "pdf_page": 19
+      },
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s33b/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "No inquiry under sub-section (1) shall be initiated except by a complaint made by the Authority.",
+       "pdf_page": 19
+      },
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s33b/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "While holding an inquiry, the Adjudicating Officer shall—",
+       "pdf_page": 19,
+       "children": [
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s33b/3/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "provide the entity in the Aadhaar ecosystem against whom complaint is made, an opportunity of being heard;",
+         "pdf_page": 19
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s33b/3/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "have the power to summon and enforce the attendance of any person acquainted with the facts and circumstances of the case to give evidence or to produce any document which, in the opinion of the Adjudicating Officer, may be useful for or relevant to the subject matter of the inquiry.",
+         "pdf_page": 19
+        }
+       ]
+      },
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s33b/4",
+       "kind": "subsection",
+       "number": "4",
+       "text": "If the Adjudicating Officer, on such inquiry, is satisfied that the entity in the Aadhaar ecosystem has failed to comply with any provision of this Act or the rules or regulations made there under or directions issued by the Authority under section 23A, or has failed to furnish any information, document, or return of report required by the Authority, the Adjudicating Officer may, by order, impose such penalty under section 33A as he thinks fit.",
+       "pdf_page": 19
+      }
+     ]
+    },
+    {
+     "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s33c",
+     "kind": "section",
+     "number": "33C",
+     "heading": "Appeals to Appellate Tribunal",
+     "pdf_page": 19,
+     "children": [
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s33c/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The Telecom Disputes Settlement and Appellate Tribunal established under section 14 of the Telecom Regulatory Authority of India Act, 1997 (24 of 1997), shall be Appellate Tribunal for the purposes of hearing appeals against the decision of the Adjudicating Officer under this Act.",
+       "pdf_page": 19
+      },
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s33c/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "A person or entity in the Aadhaar ecosystem aggrieved by an order of the Adjudicating Officer under section 33B, may prefer an appeal to the Appellate Tribunal within a period of forty-five days from the date of receipt of the order appealed against, in such form and manner and accompanied with such fee as may be prescribed:",
+       "pdf_page": 19,
+       "children": [
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s33c/2/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that the Appellate Tribunal may entertain an appeal after the expiry of the said period of forty-five days if it is satisfied that there was sufficient cause for not filing it within that period.",
+         "pdf_page": 19
+        }
+       ]
+      },
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s33c/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "On receipt of an appeal under sub-section (2), the Appellate Tribunal may, after giving the parties to the appeal an opportunity of being heard, pass such orders thereon as it thinks fit, confirming, modifying or setting aside the order appealed against.",
+       "pdf_page": 19
+      },
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s33c/4",
+       "kind": "subsection",
+       "number": "4",
+       "text": "The Appellate Tribunal shall send a copy of every order made by it to the parties to the appeal and to the Adjudicating Officer.",
+       "pdf_page": 19
+      },
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s33c/5",
+       "kind": "subsection",
+       "number": "5",
+       "text": "Any appeal filed under sub-section (2) shall be dealt with by the Appellate Tribunal as expeditiously as possible and every endeavour shall be made by it to dispose of the appeal within six months from the date on which it is presented to it.",
+       "pdf_page": 19
+      },
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s33c/6",
+       "kind": "subsection",
+       "number": "6",
+       "text": "The Appellate Tribunal may, for the purpose of deciding an appeal before it, call for the records relevant to disposing of such appeal and make such orders as it thinks fit.",
+       "pdf_page": 19
+      }
+     ]
+    },
+    {
+     "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s33d",
+     "kind": "section",
+     "number": "33D",
+     "heading": "Procedure and powers of the Appellate Tribunal",
+     "text": "The provisions of sections 14-I to 14K (both inclusive), 16 and 17 of the Telecom Regulatory Authority of India Act, 1997 (24 of 1997) shall, mutatis mutandis, apply to the Appellate Tribunal in the discharge of its functions under this Act, as they apply to it in the discharge of its functions under that Act.",
+     "pdf_page": 19
+    },
+    {
+     "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s33e",
+     "kind": "section",
+     "number": "33E",
+     "heading": "Appeal to Supreme Court of India",
+     "pdf_page": 19,
+     "children": [
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s33e/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "Notwithstanding anything contained in the Code of Civil Procedure, 1908 (5 of 1908) or in any other law for the time being in force, an appeal shall lie against any order, not being an interlocutory order, of the Appellate Tribunal to the Supreme Court on any substantial question of law arising out of such order.",
+       "pdf_page": 19
+      },
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s33e/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "No appeal shall lie against any decision or order made by the Appellate Tribunal which the parties have consented to.",
+       "pdf_page": 20
+      },
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s33e/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "Every appeal under this section shall be preferred within a period of forty-five days from the date of the decision or order appealed against:",
+       "pdf_page": 20,
+       "children": [
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s33e/3/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that the Supreme Court may entertain an appeal after the expiry of the said period of forty-five days if it is satisfied that there was sufficient cause for not filing it within that period.",
+         "pdf_page": 20
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s33f",
+     "kind": "section",
+     "number": "33F",
+     "heading": "Civil court not to have jurisdiction",
+     "text": "No civil court shall have jurisdiction to entertain any suit or proceeding in respect of any matter which an Adjudicating Officer appointed under this Act or the Appellate Tribunal is empowered, by or under this Act to determine, and no injunction shall be granted by any court or other authority in respect of any action taken or to be taken in pursuance of any power conferred by or under this Act.]",
+     "pdf_page": 20
+    }
+   ]
+  },
+  {
+   "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/ch7",
+   "kind": "chapter",
+   "number": "VII",
+   "heading": "OFFENCESAND PENALTIES",
+   "pdf_page": 20,
+   "children": [
+    {
+     "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s34",
+     "kind": "section",
+     "number": "34",
+     "heading": "Penalty for impersonation at time of enrolment",
+     "text": "Whoever impersonates or attempts to impersonate another person, whether dead or alive, real or imaginary, by providing any false demographic information or biometric information, shall be punishable with imprisonment for a term which may extend to three years or with a fine which may extend to ten thousand rupees or with both.",
+     "pdf_page": 20
+    },
+    {
+     "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s35",
+     "kind": "section",
+     "number": "35",
+     "heading": "Penalty for impersonation of Aadhaar number holder by changing demographic information or biometric information",
+     "text": "Whoever, with the intention of causing harm or mischief to an Aadhaar number holder, or with the intention of appropriating the identity of an Aadhaar number holder changes or attempts to change any demographic information or biometric information of an Aadhaar number holder by impersonating or attempting to impersonate another person, dead or alive, real or imaginary, shall be punishable with imprisonment for a term which may extend to three years and shall also be liable to a fine which may extend to ten thousand rupees.",
+     "pdf_page": 20
+    },
+    {
+     "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s36",
+     "kind": "section",
+     "number": "36",
+     "heading": "Penalty for impersonation",
+     "text": "Whoever, not being authorised to collect identity information under the provisions of this Act, by words, conduct or demeanour pretends that he is authorised to do so, shall be punishable with imprisonment for a term which may extend to three years or with a fine which may extend to ten thousand rupees or, in the case of a company, with a fine which may extend to one lakh rupees or with both.",
+     "pdf_page": 20
+    },
+    {
+     "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s37",
+     "kind": "section",
+     "number": "37",
+     "heading": "Penalty for disclosing identity information",
+     "text": "Whoever, intentionally discloses, transmits, copies or otherwise disseminates any identity information collected in the course of enrolment or authentication to any person not authorised under this Act or regulations made thereunder or in contravention of any agreement or arrangement entered into pursuant to the provisions of this Act, shall be punishable with imprisonment for a term which may extend to three years or with a fine which may extend to ten thousand rupees or, in the case of a company, with a fine which may extend to one lakh rupees or with both.",
+     "pdf_page": 20
+    },
+    {
+     "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s38",
+     "kind": "section",
+     "number": "38",
+     "heading": "Penalty for unauthorised access to the Central Identities Data Repository",
+     "text": "Whoever, not being authorised by the Authority, intentionally,—",
+     "pdf_page": 20,
+     "children": [
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s38/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "accesses or secures access to the Central Identities Data Repository;",
+       "pdf_page": 20
+      },
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s38/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "downloads, copies or extracts any data from the Central Identities Data Repository or stored in any removable storage medium;",
+       "pdf_page": 20
+      },
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s38/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "introduces or causes to be introduced any virus or other computer contaminant in the Central Identities Data Repository;",
+       "pdf_page": 20
+      },
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s38/d",
+       "kind": "clause",
+       "number": "d",
+       "text": "damages or causes to be damaged the data in the Central Identities Data Repository;",
+       "pdf_page": 20
+      },
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s38/e",
+       "kind": "clause",
+       "number": "e",
+       "text": "disrupts or causes disruption of the access to the Central Identities Data Repository;",
+       "pdf_page": 21
+      },
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s38/f",
+       "kind": "clause",
+       "number": "f",
+       "text": "denies or causes a denial of access to any person who is authorised to access the Central Identities Data Repository;",
+       "pdf_page": 21
+      },
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s38/g",
+       "kind": "clause",
+       "number": "g",
+       "text": "reveals any information in contravention of sub-section (5) of section 28, or shares, uses or displays information in contravention of section 29 or assists any person in any of the aforementioned acts;",
+       "pdf_page": 21
+      },
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s38/h",
+       "kind": "clause",
+       "number": "h",
+       "text": "destroys, deletes or alters any information stored in any removable storage media or in the Central Identities Data Repository or diminishes its value or utility or affects it injuriously by any means; or",
+       "pdf_page": 21
+      },
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s38/i",
+       "kind": "clause",
+       "number": "i",
+       "text": "steals, conceals, destroys or alters or causes any person to steal, conceal, destroy or alter any computer source code used by the Authority with an intention to cause damage, shall be punishable with imprisonment for a term which may extend to ten years and shall also be liable to a fine which shall not be less than ten lakh rupees.",
+       "pdf_page": 21,
+       "amendment_notes": [
+        "Subs. by Act 14 of 2019, s. 16 for “three years” (w.e.f. 25-7-2019)."
+       ]
+      },
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s38/explanation-1",
+       "kind": "explanation",
+       "text": "For the purposes of this section, the expressions “computer contaminant”, “computer virus” and “damage” shall have the meanings respectively assigned to them in the Explanation to section 43 of the Information Technology Act, 2000 (21 of 2000), and the expression “computer source code” shall have the meaning assigned to it in the Explanation to section 65 of the said Act.",
+       "pdf_page": 21
+      }
+     ]
+    },
+    {
+     "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s39",
+     "kind": "section",
+     "number": "39",
+     "heading": "Penalty for tampering with data in Central Identities Data Repository",
+     "text": "Whoever, not being authorised by the Authority, uses or tampers with the data in the Central Identities Data Repository or in any removable storage medium with the intent of modifying information relating to Aadhaar number holder or discovering any information thereof, shall be punishable with imprisonment for a term which may extend to ten years and shall also be liable to a fine which may extend to ten thousand rupees.",
+     "pdf_page": 21,
+     "amendment_notes": [
+      "Subs. by s. 17, ibid., for “three years” (w.e.f. 25-7-2019)."
+     ]
+    },
+    {
+     "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s40",
+     "kind": "section",
+     "number": "40",
+     "heading": "Penalty for unauthorised use by requesting entity or offline verification-seeking entity",
+     "text": "Whoever,—(a) being a requesting entity, uses the identity information of an individual in contravention of sub-section (2) of section 8; or",
+     "pdf_page": 21,
+     "amendment_notes": [
+      "Subs. by s. 18, ibid., for section 40 (w.e.f. 25-7-2019)."
+     ],
+     "children": [
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s40/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "being an offline verification-seeking entity, uses the identity information of an individual in contravention of sub-section (2) of section 8A, shall be punishable with imprisonment which may extend to three years or with a fine which may extend to ten thousand rupees or, in the case of a company, with a fine which may extend to one lakh rupees or with both.",
+       "pdf_page": 21
+      }
+     ]
+    },
+    {
+     "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s41",
+     "kind": "section",
+     "number": "41",
+     "heading": "Penalty for non-compliance with intimation requirements",
+     "text": "Whoever, being an enrolling agency or a requesting entity, fails to comply with the requirements of sub-section (2) of section 3 or sub-section (3) of section 8, shall be liable to penalty which may extend to one lakh rupees, or in the case of a company, with penalty which may extend to ten lakh rupees.",
+     "pdf_page": 21,
+     "amendment_notes": [
+      "Subs. by Act 18 of 2023, s. 2 and Sch., for certain words (w.e.f. 30-11-2023)."
+     ]
+    },
+    {
+     "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s42",
+     "kind": "section",
+     "number": "42",
+     "heading": "General penalty",
+     "text": "Whoever commits an offence under this Act or any rules or regulations made thereunder for which no specific penalty is provided elsewhere than this section, shall be punishable with imprisonment for a term which may extend to three year or with a fine which may extend to twenty-five thousand rupees or, in the case of a company, with a fine which may extend to one lakh rupees, or with both.",
+     "pdf_page": 21,
+     "amendment_notes": [
+      "Subs. by Act 14 of 2019, s. 19, for “One year” (w.e.f. 25-7-2019)."
+     ]
+    },
+    {
+     "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s43",
+     "kind": "section",
+     "number": "43",
+     "heading": "Offences by companies",
+     "pdf_page": 21,
+     "children": [
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s43/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "Where an offence under this Act has been committed by a company, every person who at the time the offence was committed was in charge of, and was responsible to, the company for the conduct of the business of the company, as well as the company, shall be deemed to be guilty of the offence and shall be liable to be proceeded against and punished accordingly:",
+       "pdf_page": 21,
+       "children": [
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s43/1/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that nothing contained in this sub-section shall render any such person liable to any punishment provided in this Act if he proves that the offence was committed without his knowledge or that he had exercised all due diligence to prevent the commission of such offence.",
+         "pdf_page": 22
+        }
+       ]
+      },
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s43/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Notwithstanding anything contained in sub-section (1), where any offence under this Act has been committed by a company and it is proved that the offence has been committed with the consent or connivance of, or is attributable to, any neglect on the part of any director, manager, secretary or other officer of the company, such director, manager, secretary or other officer shall also be deemed to be guilty of the offence and shall be liable to be proceeded against and punished accordingly.",
+       "pdf_page": 22
+      },
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s43/explanation-1",
+       "kind": "explanation",
+       "text": "For the purposes of this section— (a) “company” means any body corporate and includes a firm or other association of individuals; and (b) “director”, in relation to a firm, means a partner in the firm.",
+       "pdf_page": 22
+      }
+     ]
+    },
+    {
+     "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s44",
+     "kind": "section",
+     "number": "44",
+     "heading": "Act to apply for offence or contravention committed outside India",
+     "pdf_page": 22,
+     "children": [
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s44/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "Subject to the provisions of sub-section (2), the provisions of this Act shall apply also to any offence or contravention committed outside India by any person, irrespective of his nationality.",
+       "pdf_page": 22
+      },
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s44/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "For the purposes of sub-section (1), the provisions of this Act shall apply to any offence or contravention committed outside India by any person, if the act or conduct constituting the offence or contravention involves any data in the Central Identities Data Repository.",
+       "pdf_page": 22
+      }
+     ]
+    },
+    {
+     "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s45",
+     "kind": "section",
+     "number": "45",
+     "heading": "Power to investigate offences",
+     "text": "Notwithstanding anything contained in the Code of Criminal Procedure, 1973 (2 of 1974), a police officer not below the rank of Inspector of Police shall investigate any offence under this Act.",
+     "pdf_page": 22
+    },
+    {
+     "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s46",
+     "kind": "section",
+     "number": "46",
+     "heading": "Penalties not to interfere with other punishments",
+     "text": "No penalty imposed under this Act shall prevent the imposition of any other penalty or punishment under any other law for the time being in force.",
+     "pdf_page": 22
+    },
+    {
+     "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s47",
+     "kind": "section",
+     "number": "47",
+     "heading": "Cognizance of offences",
+     "pdf_page": 22,
+     "children": [
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s47/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "No court shall take cognizance of any offence punishable under this Act, save on a complaint made by the Authority or any officer or person authorised by it.",
+       "pdf_page": 22,
+       "children": [
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s47/1/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that the court may, on a complaint made by an Aadhaar number holder or individual take cognizance of any offence punishable under section 34 or 35 or 36 or 37 or 40 or section 41.",
+         "pdf_page": 22,
+         "amendment_notes": [
+          "Ins. by Act 14 of 2019, s. 20 (w.e.f. 25-7-2019)."
+         ]
+        }
+       ]
+      },
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s47/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "No court inferior to that of a Chief Metropolitan Magistrate or a Chief Judicial Magistrate shall try any offence punishable under this Act.",
+       "pdf_page": 22
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/ch8",
+   "kind": "chapter",
+   "number": "VIII",
+   "heading": "MISCELLANEOUS",
+   "pdf_page": 22,
+   "children": [
+    {
+     "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s48",
+     "kind": "section",
+     "number": "48",
+     "heading": "Power of Central Government to supersede Authority",
+     "pdf_page": 22,
+     "children": [
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s48/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "If, at any time, the Central Government is of the opinion,—",
+       "pdf_page": 22,
+       "children": [
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s48/1/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "that, on account of circumstances beyond the control of the Authority, it is unable to discharge the functions or perform the duties imposed on it by or under the provisions of this Act; or",
+         "pdf_page": 22
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s48/1/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "that the Autho rity has persistently defaulted in complying with any direction given by the Central Government under this Act or in the discharge of the functions or performance of the duties imposed on it by or under the provisions of this Act and as a result of such default the financial position of the Authority or the administration of the Authority has suffered; or",
+         "pdf_page": 22
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s48/1/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "that a public emergency exists, the Central Government may, by notification, supersede the Authority for such period, not exceeding six months, as may be specified in the notification and appoint a person or persons as the President may direct to exercise powers and discharge functions under this Act:",
+         "pdf_page": 22
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s48/1/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that before issuing any such notification, the Central Government shall give a reasonable opportunity to the Authority to make representations against the proposed supersession and shall consider the representations, if any, of the Authority.",
+         "pdf_page": 23
+        }
+       ]
+      },
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s48/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Upon the publication of a notification under sub-section (1), superseding the Authority,—",
+       "pdf_page": 23,
+       "children": [
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s48/2/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "the Chairperson and other Members shall, as from the date of supersession, vacate their offices as such;",
+         "pdf_page": 23
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s48/2/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "all the powers, functions and duties which may, by or under the provisions of this Act, be exercised or discharged by or on behalf of the Authority shall, until the Authority is reconstituted under sub-section (3), be exercised and discharged by the person or persons referred to in sub-section",
+         "pdf_page": 23
+        }
+       ]
+      },
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s48/1-2",
+       "kind": "subsection",
+       "number": "1",
+       "text": "; and",
+       "pdf_page": 23,
+       "children": [
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s48/1-2/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "all properties owned or controlled by the Authority shall, until the Authority is reconstituted under sub-section (3), vest in the Central Government.",
+         "pdf_page": 23
+        }
+       ]
+      },
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s48/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "On or before the expiration of the period of supersession specified in the notification issued under sub-section (1), the Central Government shall reconstitute the Authority by a fresh appointment of its Chairperson and other Members and in such case any person who had vacated his office under clause (a) of sub-section (2) shall not be deemed to be disqualified for reappointment.",
+       "pdf_page": 23
+      },
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s48/4",
+       "kind": "subsection",
+       "number": "4",
+       "text": "The Central Government shall cause a copy of the notification issued under sub-section (1) and a full report of any action taken under this section and the circumstances leading to such action to be laid before each House of Parliament at the earliest.",
+       "pdf_page": 23
+      }
+     ]
+    },
+    {
+     "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s49",
+     "kind": "section",
+     "number": "49",
+     "heading": "Members, officers, etc., to be public servants",
+     "text": "The Chairperson, Members, officers and other employees of the Authority shall be deemed, while acting or purporting to act in pursuance of any of the provisions of this Act, to be public servants within the meaning of section 21 of the Indian Penal Code (45 of 1860).",
+     "pdf_page": 23
+    },
+    {
+     "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s50",
+     "kind": "section",
+     "number": "50",
+     "heading": "Power of Central Government to issue directions",
+     "pdf_page": 23,
+     "children": [
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s50/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "Without prejudice to the foregoing provisions of this Act, the Authority shall, in exercise of its powers or the performance of its functions under this Act be bound by such directions on questions of policy, as the Central Government may give, in writing to it, from time to time:",
+       "pdf_page": 23,
+       "children": [
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s50/1/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that the Authority shall, as far as practicable, be given an opportunity to express its views before any direction is given under this sub-section:",
+         "pdf_page": 23
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s50/1/proviso-2",
+         "kind": "proviso",
+         "text": "Provided further that nothing in this section shall empower the Central Government to issue directions pertaining to technical or administrative matters undertaken by the Authority.",
+         "pdf_page": 23
+        }
+       ]
+      },
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s50/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The decision of the Central Government, whether a question is one of policy or not, shall be final.",
+       "pdf_page": 23
+      }
+     ]
+    },
+    {
+     "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s50a",
+     "kind": "section",
+     "number": "50A",
+     "heading": "Exemption from tax on income",
+     "text": "Notwithstanding anything contained in the Income-tax Act, 1961 (43 of 1961) or any other enactment for the time being in force relating to tax on income, profits or gains, the Authority shall not be liable to pay income-tax or any other tax in respect of its income, profits or gains.",
+     "pdf_page": 23,
+     "amendment_notes": [
+      "Ins. by Act 14 of 2019, s. 21 (w.e.f. 25-7-2019)."
+     ]
+    },
+    {
+     "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s51",
+     "kind": "section",
+     "number": "51",
+     "heading": "Delegation",
+     "text": "The Authority may, by general or special order in writing, delegate to any Member or officer of the Authority or any other person, subject to such conditions, if any, as may be specified in the order, such of its powers and functions under this Act (except the power under section 54) as it may deem necessary.",
+     "pdf_page": 23,
+     "amendment_notes": [
+      "Subs. by s. 22, ibid., for “Member, officer” (w.e.f. 25-7-2019)."
+     ]
+    },
+    {
+     "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s52",
+     "kind": "section",
+     "number": "52",
+     "heading": "Protection of action taken in good faith",
+     "text": "No suit, prosecution or other legal proceeding shall lie against the Central Government or the Authority or the Chairperson or any Member or any officer, or other employees of the Authority for anything which is in good faith done or intended to be done under this Act or the rule or regulation made thereunder.",
+     "pdf_page": 23
+    },
+    {
+     "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s53",
+     "kind": "section",
+     "number": "53",
+     "heading": "Power of Central Government to make rules",
+     "pdf_page": 24,
+     "children": [
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s53/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The Central Government may, by notification, make rules to carry out the provisions of this Act.",
+       "pdf_page": 24
+      },
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s53/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "In particular, and without prejudice to the generality of the foregoing power, such rules may provide for all or any of the following matters, namely:—",
+       "pdf_page": 24,
+       "children": [
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s53/2/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "the form and manner in which and the authority before whom the oath of office and of secrecy is to be subscribed by the Chairperson and Members under sub-section (2) of section 14;",
+         "pdf_page": 24
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s53/2/aa",
+         "kind": "clause",
+         "number": "aa",
+         "text": "the purpose for which the requesting entity may be allowed by the Authority to perform authentication under sub-clause (ii) of clause (b) of sub-section (4) of section 4;",
+         "pdf_page": 24,
+         "amendment_notes": [
+          "Ins. by Act 14 of 2019, s. 23 (w.e.f. 25-7-2019)."
+         ]
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s53/2/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "the salary and allowances payable to, and other terms and conditions of service of, the Chairperson and the allowances or remuneration payable to Members of the Authority under sub-section (4) of section 14;",
+         "pdf_page": 24
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s53/2/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "the other powers and functions of the Chairperson of the Authority under section 17;",
+         "pdf_page": 24
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s53/2/d",
+         "kind": "clause",
+         "number": "d",
+         "text": "the other powers and functions of the Authority under clause (t) of sub-section (2) of section 23;",
+         "pdf_page": 24
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s53/2/e",
+         "kind": "clause",
+         "number": "e",
+         "text": "the form of annual statement of accounts to be prepared by Authority under sub-section (1) of section 26;",
+         "pdf_page": 24
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s53/2/f",
+         "kind": "clause",
+         "number": "f",
+         "text": "the form and the manner in which and the time within which returns and statements and particulars are to be furnished under sub-section (1) of section 27;",
+         "pdf_page": 24
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s53/2/g",
+         "kind": "clause",
+         "number": "g",
+         "text": "the form and the manner and the time at which the Authority shall furnish annual report under sub-section (2) of section 27;",
+         "pdf_page": 24
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s53/2/ga",
+         "kind": "clause",
+         "number": "ga",
+         "text": "the qualification and experience of, and the manner of appointment of, the Adjudicating Officer under sub-section (1) of section 33B;",
+         "pdf_page": 24,
+         "amendment_notes": [
+          "Ins. by Act 14 of 2019, s. 23 (w.e.f. 25-7-2019)."
+         ]
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s53/2/gb",
+         "kind": "clause",
+         "number": "gb",
+         "text": "the form, manner, and fee for an appeal to be filed under sub-section (2) of section 33C;",
+         "pdf_page": 24
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s53/2/h",
+         "kind": "clause",
+         "number": "h",
+         "text": "any other matter which is required to be, or may be, prescribed, or in respect of which provision is to be or may be made by rules.",
+         "pdf_page": 24
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s54",
+     "kind": "section",
+     "number": "54",
+     "heading": "Power of Authority to make regulations",
+     "pdf_page": 24,
+     "children": [
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s54/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The Authority may, by notification, make regulations consistent with this Act and the rules made thereunder, for carrying out the provisions of this Act.",
+       "pdf_page": 24
+      },
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s54/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "In particular, and without prejudice to the generality of the foregoing power, such regulations may provide for all or any of the following matters, namely:—",
+       "pdf_page": 24,
+       "children": [
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s54/2/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "the entities or group of entities in the Aadhaar ecosystem under clause (aa), the biometric information under clause (g) and the demographic information under clause (k), the process of collecting demographic information and biometric information from the individuals by enrolling agencies under clause (m), and the modes of offline verification of Aadhaar number holder under clause (pa) of section 2;",
+         "pdf_page": 24,
+         "amendment_notes": [
+          "Subs. by s. 24, ibid., for cl. (a) (w.e.f. 25-7-2019)."
+         ]
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s54/2/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "the manner of verifying the demographic information and biometric information for issue of Aadhaar number under sub-section (3) of section 3;",
+         "pdf_page": 24
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s54/2/ba",
+         "kind": "clause",
+         "number": "ba",
+         "text": "the manner of generating an alternative virtual identity under sub-section (4) of section 3;",
+         "pdf_page": 24,
+         "amendment_notes": [
+          "Ins. by s. 24, ibid. (w.e.f. 25-7-2019)."
+         ]
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s54/2/bb",
+         "kind": "clause",
+         "number": "bb",
+         "text": "the manner in which cancellation of an Aadhaar number may be carried out under sub-section",
+         "pdf_page": 24
+        }
+       ]
+      },
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s54/2-2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "of section 3A;",
+       "pdf_page": 24,
+       "children": [
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s54/2-2/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "the conditions for accepting an Aadhaar number as proof of identity of the Aadhaar number holder under sub-section (3) of section 4;",
+         "pdf_page": 24
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s54/2-2/ca",
+         "kind": "clause",
+         "number": "ca",
+         "text": "standards of privacy and security to be complied with by the requesting entities under sub-section (4) of section 4;",
+         "pdf_page": 25,
+         "amendment_notes": [
+          "Ins. by Act 14 of 2019, s. 24 (w.e.f. 25-7-2019)."
+         ]
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s54/2-2/cb",
+         "kind": "clause",
+         "number": "cb",
+         "text": "the classification of requesting entities under sub-section (5) of section 4;",
+         "pdf_page": 25
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s54/2-2/d",
+         "kind": "clause",
+         "number": "d",
+         "text": "the other categories of individuals under section 5 for whom the Authority shall take special measures for allotment of Aadhaar number;",
+         "pdf_page": 25
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s54/2-2/e",
+         "kind": "clause",
+         "number": "e",
+         "text": "the manner of updating biometric information and demographic information under section 6;",
+         "pdf_page": 25
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s54/2-2/f",
+         "kind": "clause",
+         "number": "f",
+         "text": "the procedure for authentication of the Aadhaar number under section 8;",
+         "pdf_page": 25
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s54/2-2/fa",
+         "kind": "clause",
+         "number": "fa",
+         "text": "the alternate and viable means of identification of individual under the proviso to clause (b) of sub-section (2) of section 8;",
+         "pdf_page": 25,
+         "amendment_notes": [
+          "Ins. by Act 14 of 2019, s. 24 (w.e.f. 25-7-2019)."
+         ]
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s54/2-2/fb",
+         "kind": "clause",
+         "number": "fb",
+         "text": "the manner of obtaining consent under clause (a) of sub-section (2), the manner of providing information to the individual undergoing offline verification under sub-section (3), and the obligations of offline verification-seeking entities under clause (c) of sub-section (4) of section 8A;",
+         "pdf_page": 25
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s54/2-2/g",
+         "kind": "clause",
+         "number": "g",
+         "text": "the other functions to be performed by the Central Identities Data Repository under section 10;",
+         "pdf_page": 25
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s54/2-2/h",
+         "kind": "clause",
+         "number": "h",
+         "text": "the time and places of meetings of the Authority and the procedure for transaction of business to be followed by it, including the quorum, under sub-section (1) of section 19;",
+         "pdf_page": 25
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s54/2-2/i",
+         "kind": "clause",
+         "number": "i",
+         "text": "the salary and allowances payable to, and other terms and conditions of service of, the chief executive officer, officers and other employees of the Authority under sub-section (2) of section 21;",
+         "pdf_page": 25
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s54/2-2/j",
+         "kind": "clause",
+         "number": "j",
+         "text": "the demographic information and biometric information under clause (a) and the manner of their collection under clause (b) of sub-section (2) of section 23;",
+         "pdf_page": 25
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s54/2-2/k",
+         "kind": "clause",
+         "number": "k",
+         "text": "the manner of maintaining and updating the information of individuals in the Central Identities Data Repository under clause (f) of sub-section (2) of section 23;",
+         "pdf_page": 25
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s54/2-2/l",
+         "kind": "clause",
+         "number": "l",
+         "text": "the manner of omitting and deactivating an Aadhaar number and information relating thereto under clause (g) of sub-section (2) of section 23;",
+         "pdf_page": 25
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s54/2-2/m",
+         "kind": "clause",
+         "number": "m",
+         "text": "the manner of use of Aadhaar numbers for the purposes of providing or availing of various subsidies, benefits, services and other purposes for which Aadhaar numbers may be used under clause (h) of sub-section (2) of section 23;",
+         "pdf_page": 25
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s54/2-2/n",
+         "kind": "clause",
+         "number": "n",
+         "text": "the terms and conditions for appointment of Registrars, enrolling agencies and other service providers and the revocation of appointments thereof under clause (i) of sub-section (2) of section 23;",
+         "pdf_page": 25
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s54/2-2/o",
+         "kind": "clause",
+         "number": "o",
+         "text": "the manner of sharing information of Aadhaar number holder under clause (k) of sub-section (2) of section 23;",
+         "pdf_page": 25
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s54/2-2/p",
+         "kind": "clause",
+         "number": "p",
+         "text": "various processes relating to data management, security protocol and other technology safeguards under clause (m) of sub-section (2) of section 23;",
+         "pdf_page": 25
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s54/2-2/q",
+         "kind": "clause",
+         "number": "q",
+         "text": "the procedure for issuance of new Aadhaar number to existing Aadhaar number holder under clause (n) of sub-section (2) of section 23;",
+         "pdf_page": 25
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s54/2-2/r",
+         "kind": "clause",
+         "number": "r",
+         "text": "manner of authorising Registrars, enrolling agencies or other service providers to collect such fees for services provided by them under clause (o) of sub-section (2) of section 23;",
+         "pdf_page": 25
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s54/2-2/s",
+         "kind": "clause",
+         "number": "s",
+         "text": "policies and practices to be followed by the Registrar, enrolling agencies and other service providers under clause (r) of sub-section (2) of section 23;",
+         "pdf_page": 25
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s54/2-2/t",
+         "kind": "clause",
+         "number": "t",
+         "text": "the manner of accessing the identity information by the Aadhaar number holder under the proviso to sub-section (5) of section 28;",
+         "pdf_page": 25
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s54/2-2/u",
+         "kind": "clause",
+         "number": "u",
+         "text": "the manner of sharing the identity information, other than core biometric information, collected or created under this Act under sub-section (2) of section 29;",
+         "pdf_page": 25
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s54/2-2/v",
+         "kind": "clause",
+         "number": "v",
+         "text": "the manner of alteration of demographic information under sub-section (1) and biometric information under sub-section (2) of section 31;",
+         "pdf_page": 26
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s54/2-2/w",
+         "kind": "clause",
+         "number": "w",
+         "text": "the manner of and the time for maintaining the request for authentication and the response thereon under sub-section (1), and the manner of obtaining, by the Aadhaar number holder, the authentication records under sub-section (2) of section 32;",
+         "pdf_page": 26
+        },
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s54/2-2/x",
+         "kind": "clause",
+         "number": "x",
+         "text": "any other matter which is required to be, or may be, specified, or in respect of which provision is to be or may be made by regulations.",
+         "pdf_page": 26
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s55",
+     "kind": "section",
+     "number": "55",
+     "heading": "Laying of rules and regulations before Parliament",
+     "text": "Every rule and every regulation made under this Act shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty days which may be comprised in one session or in two or more successive sessions, and if, before the expiry of the session immediately following the session or the successive sessions aforesaid, both Houses agree in making any modification in the rule or regulation, or both the Houses agree that the rule or regulation should not be made, the rule or regulation shall thereafter have effect only in such modified form or be of no effect, as the case may be; so, however, that any such modification or annulment shall be without prejudice to the validity of anything previously done under that rule or regulation.",
+     "pdf_page": 26
+    },
+    {
+     "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s56",
+     "kind": "section",
+     "number": "56",
+     "heading": "Application of other laws not barred",
+     "text": "The provisions of this Act shall be in addition to, and not in derogation of, any other law for the time being in force.",
+     "pdf_page": 26
+    },
+    {
+     "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s57",
+     "kind": "section",
+     "number": "57",
+     "heading": "Act not to prevent use of Aadhaar number for other purposes under law",
+     "text": "Omitted by the Aadhaar and Other Laws (Amendment) Act 2019 (Act 14 of2019), s. 25 (w.e.f. 25-07-2019)",
+     "pdf_page": 26,
+     "status": "omitted"
+    },
+    {
+     "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s58",
+     "kind": "section",
+     "number": "58",
+     "heading": "Power to remove difficulties",
+     "pdf_page": 26,
+     "children": [
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s58/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "If any difficulty arises in giving effect to the provisions of this Act, the Central Government may, by order, published in the Official Gazette, make such provisions not inconsistent with the provisions of this Act as may appear to be necessary for removing the difficulty:",
+       "pdf_page": 26,
+       "children": [
+        {
+         "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s58/1/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that no such order shall be made under this section after the expiry of three years from the commencement of this Act.",
+         "pdf_page": 26
+        }
+       ]
+      },
+      {
+       "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s58/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Every order made under this section shall be laid, as soon as may be after it is made, before each House of Parliament.",
+       "pdf_page": 26
+      }
+     ]
+    },
+    {
+     "id": "aadhaar-targeted-delivery-financial-other-subsidies-benefits-services-2016/s59",
+     "kind": "section",
+     "number": "59",
+     "heading": "Savings",
+     "text": "Anything done or any action taken by the Central Government under the Resolution of the Government of India, Planning Commission bearing notification number A-43011/02/2009-Admin. I, dated the 28th January, 2009, or by the Department of Electronics and Information Technology under the Cabinet Secretariat Notification bearing notification number S.O.2492 (E), dated the 12th September, 2015, as the case may be, shall be deemed to have been validly done or taken under this Act.",
+     "pdf_page": 26
+    }
+   ]
+  }
+ ]
+}

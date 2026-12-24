@@ -1,0 +1,977 @@
+{
+ "id": "technology-development-board-1995",
+ "title": "The Technology Development Board Act, 1995",
+ "cite_as": "Technology Development Board Act, 1995",
+ "aliases": [
+  "Technology Development Board Act"
+ ],
+ "act_number": "44 of 1995",
+ "year": 1995,
+ "status": "in_force",
+ "in_force_from": "1996-11-01",
+ "source": {
+  "url": "https://indiacode.gov.in/server/api/core/bitstreams/c15e8143-919f-446d-bb76-d71df82d008b/content",
+  "publisher": "India Code, Legislative Department, Government of India",
+  "sha256": "b98b8e09cdc1352445cf564a8e57f1747dae18ff54d948e32f120cfa07a10b52",
+  "retrieved_on": "2026-12-24"
+ },
+ "printed_contents": [
+  {
+   "number": "1",
+   "heading": "Short title and commencement"
+  },
+  {
+   "number": "2",
+   "heading": "Definitions"
+  },
+  {
+   "number": "3",
+   "heading": "Constitution and incorporation of the Board"
+  },
+  {
+   "number": "4",
+   "heading": "Secretary and other officers and employees of the Board"
+  },
+  {
+   "number": "5",
+   "heading": "Committees of the Board"
+  },
+  {
+   "number": "6",
+   "heading": "Functions of the Board"
+  },
+  {
+   "number": "7",
+   "heading": "Application for grant of financial assistance, etc"
+  },
+  {
+   "number": "8",
+   "heading": "Grants and loans by the Central Government"
+  },
+  {
+   "number": "9",
+   "heading": "Fund for Technology Development and Application"
+  },
+  {
+   "number": "10",
+   "heading": "Transfer of money receipts and liabilities"
+  },
+  {
+   "number": "11",
+   "heading": "Budget"
+  },
+  {
+   "number": "12",
+   "heading": "Annual report"
+  },
+  {
+   "number": "13",
+   "heading": "Accounts and audit"
+  },
+  {
+   "number": "14",
+   "heading": "Annual report and auditor’s report to be laid before Parliament"
+  },
+  {
+   "number": "15",
+   "heading": "Returns to be furnished to the Board"
+  },
+  {
+   "number": "16",
+   "heading": "Power of the Central Government to issue directions"
+  },
+  {
+   "number": "17",
+   "heading": "Power of Central Government to supersede the Board"
+  },
+  {
+   "number": "18",
+   "heading": "Delegation"
+  },
+  {
+   "number": "19",
+   "heading": "Members, officers and employees of the Board to be public servants"
+  },
+  {
+   "number": "20",
+   "heading": "Protection of action taken in good faith"
+  },
+  {
+   "number": "21",
+   "heading": "Power of Central Government to make rules"
+  },
+  {
+   "number": "22",
+   "heading": "Power of Board to make regulations"
+  },
+  {
+   "number": "23",
+   "heading": "Rules and regulations to be laid before Parliament"
+  }
+ ],
+ "provisions": [
+  {
+   "id": "technology-development-board-1995/preamble",
+   "kind": "preamble",
+   "text": "An Act to provide for the constitution of a Board for payment of equity capital or any other financial assistance to industrial concerns and other agencies attempting development and commercial application of indigenous technology or adapting imported technology to wider domestic applications and for matters connected therewith or incidental thereto. BE it enacted by Parliament in the Forty-sixth Year of the Republic of India as follows:—",
+   "pdf_page": 4
+  },
+  {
+   "id": "technology-development-board-1995/ch1",
+   "kind": "chapter",
+   "number": "I",
+   "heading": "PRELIMINARY",
+   "pdf_page": 4,
+   "children": [
+    {
+     "id": "technology-development-board-1995/s1",
+     "kind": "section",
+     "number": "1",
+     "heading": "Short title and commencement",
+     "pdf_page": 4,
+     "children": [
+      {
+       "id": "technology-development-board-1995/s1/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "This Act may be called the Technology Development Board Act, 1995.",
+       "pdf_page": 4
+      },
+      {
+       "id": "technology-development-board-1995/s1/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "It shall come into force on such date as the Central Government may, by notification in the Official Gazette, appoint.",
+       "pdf_page": 4,
+       "amendment_notes": [
+        "1st November, 1996, vide notification No. S.O. 602(E), dated 29th August, 1996, see Gazette of India, Extraordinary, Part II, sec. 3(ii)."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "technology-development-board-1995/s2",
+     "kind": "section",
+     "number": "2",
+     "heading": "Definitions",
+     "text": "In this Act, unless the context otherwise requires,—",
+     "pdf_page": 4,
+     "children": [
+      {
+       "id": "technology-development-board-1995/s2/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "“Board” means the Technology Development Board constituted under sub-section (1) of section 3;",
+       "pdf_page": 4
+      },
+      {
+       "id": "technology-development-board-1995/s2/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "“Chairperson” means the Chairperson of the Board;",
+       "pdf_page": 4
+      },
+      {
+       "id": "technology-development-board-1995/s2/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "“Fund” means the Fund for Technology Development and Application constituted under sub-section (1) of section 9;",
+       "pdf_page": 4
+      },
+      {
+       "id": "technology-development-board-1995/s2/d",
+       "kind": "clause",
+       "number": "d",
+       "text": "“member” means a member of the Board and includes the Chairperson;",
+       "pdf_page": 4
+      },
+      {
+       "id": "technology-development-board-1995/s2/e",
+       "kind": "clause",
+       "number": "e",
+       "text": "“prescribed” means prescribed by rules made under this Act;",
+       "pdf_page": 4
+      },
+      {
+       "id": "technology-development-board-1995/s2/f",
+       "kind": "clause",
+       "number": "f",
+       "text": "“Secretary” means the Secretary ofthe Board appointed under sub-section (1) of section 4;",
+       "pdf_page": 4
+      },
+      {
+       "id": "technology-development-board-1995/s2/g",
+       "kind": "clause",
+       "number": "g",
+       "text": "words and expressions used herein and not defined but defined in the Research and Development Cess Act, 1986 (32 of 1986), shall have the meanings respectively assigned to them in that Act.",
+       "pdf_page": 4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "technology-development-board-1995/ch2",
+   "kind": "chapter",
+   "number": "II",
+   "heading": "TECHNOLOGY DEVELOPMENT BOARD",
+   "pdf_page": 4,
+   "children": [
+    {
+     "id": "technology-development-board-1995/s3",
+     "kind": "section",
+     "number": "3",
+     "heading": "Constitution and incorporation of the Board",
+     "pdf_page": 4,
+     "children": [
+      {
+       "id": "technology-development-board-1995/s3/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The Central Government shall, by notification in the Official Gazette, constitute, for the purposes of this Act, a Board to be called the Technology Development Board.",
+       "pdf_page": 4
+      },
+      {
+       "id": "technology-development-board-1995/s3/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The Board shall be a body corporate by the name aforesaid having perpetual succession and a common seal with power, subject to the provisions of this Act, to contract and shall, by the said name, sue and be sued.",
+       "pdf_page": 4
+      },
+      {
+       "id": "technology-development-board-1995/s3/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "The Board shall consist of the following members, namely:—",
+       "pdf_page": 4,
+       "children": [
+        {
+         "id": "technology-development-board-1995/s3/3/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "the Secretary to the Government of India incharge of the Ministry or Department of the Central Government dealing with Science and Technology ex officio Chairperson;",
+         "pdf_page": 4
+        },
+        {
+         "id": "technology-development-board-1995/s3/3/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "the Secretary to the Government of India incharge of the Ministry or Department of the Central Government dealing with Scientific and Industrial ex officio; Research",
+         "pdf_page": 5
+        },
+        {
+         "id": "technology-development-board-1995/s3/3/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "the Secretary to the Government of India incharge of the Ministry or Department of the Central Government dealing with Finance (Expenditure) ex officio;",
+         "pdf_page": 5
+        },
+        {
+         "id": "technology-development-board-1995/s3/3/d",
+         "kind": "clause",
+         "number": "d",
+         "text": "the Secretary to the Government of India incharge of the Ministry or Department of the Central Government dealing with Defence Research and ex officio; Development",
+         "pdf_page": 5
+        },
+        {
+         "id": "technology-development-board-1995/s3/3/e",
+         "kind": "clause",
+         "number": "e",
+         "text": "the Secretary to the Government of India incharge of the Ministry or Department of the Central ex officio; Government dealing with Industrial Development",
+         "pdf_page": 5
+        },
+        {
+         "id": "technology-development-board-1995/s3/3/f",
+         "kind": "clause",
+         "number": "f",
+         "text": "the Secretary to the Government of India incharge of the Ministry or Department of the Central ex officio; Government dealing with Rural Development",
+         "pdf_page": 5
+        },
+        {
+         "id": "technology-development-board-1995/s3/3/g",
+         "kind": "clause",
+         "number": "g",
+         "text": "such number of persons, not exceeding four as may be prescribed, to be appointed by the Central Government from amongst persons having experience in technology development and application, banking and finance, industry, agriculture and rural development; and",
+         "pdf_page": 5
+        },
+        {
+         "id": "technology-development-board-1995/s3/3/h",
+         "kind": "clause",
+         "number": "h",
+         "text": "Secretary of the Board. ex officio.",
+         "pdf_page": 5
+        }
+       ]
+      },
+      {
+       "id": "technology-development-board-1995/s3/4",
+       "kind": "subsection",
+       "number": "4",
+       "text": "The term of office and other conditions of service of members specified in clause (g) of sub-section (3) shall be such as may be prescribed.",
+       "pdf_page": 5
+      },
+      {
+       "id": "technology-development-board-1995/s3/5",
+       "kind": "subsection",
+       "number": "5",
+       "text": "The Chairperson shall, in addition to presiding over the meetings of the Board, exercise and discharge such powers and duties of the Board as may be delegated to him by the Board and such other powers and duties as may be prescribed.",
+       "pdf_page": 5
+      },
+      {
+       "id": "technology-development-board-1995/s3/6",
+       "kind": "subsection",
+       "number": "6",
+       "text": "No act or proceeding of the Board shall be invalidated merely by reason of—",
+       "pdf_page": 5,
+       "children": [
+        {
+         "id": "technology-development-board-1995/s3/6/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "any vacancy in, or any defect in the constitution of, the Board;",
+         "pdf_page": 5
+        },
+        {
+         "id": "technology-development-board-1995/s3/6/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "any defect in the appointment of a person acting as a member of the Board;",
+         "pdf_page": 5
+        },
+        {
+         "id": "technology-development-board-1995/s3/6/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "any irregularity in the procedure of the Board not affecting the merits of the case.",
+         "pdf_page": 5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "technology-development-board-1995/s4",
+     "kind": "section",
+     "number": "4",
+     "heading": "Secretary and other officers and employees of the Board",
+     "pdf_page": 5,
+     "children": [
+      {
+       "id": "technology-development-board-1995/s4/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The Board may appoint the Secretary and such other officers and employees as it considers necessary for the efficient discharge of its functions under this Act.",
+       "pdf_page": 5
+      },
+      {
+       "id": "technology-development-board-1995/s4/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The terms and conditions of service of the Secretary and other officers and employees of the Board shall be such as may be determined by regulations.",
+       "pdf_page": 5
+      }
+     ]
+    },
+    {
+     "id": "technology-development-board-1995/s5",
+     "kind": "section",
+     "number": "5",
+     "heading": "Committees of the Board",
+     "pdf_page": 5,
+     "children": [
+      {
+       "id": "technology-development-board-1995/s5/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "Subject to the rules made in this behalf, the Board may appoint such committees as may be necessary for the efficient discharge of its duties and performance of its functions under this Act.",
+       "pdf_page": 5
+      },
+      {
+       "id": "technology-development-board-1995/s5/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The Board shall have the power to co-opt as members of any committee appointed under sub-section (1), such number of persons who are not members of the Board as it may think fit, and the person so co-opted shall have the right to attend the meetings of the committee, and take part in the proceedings of the committee, but shall not have the right to vote.",
+       "pdf_page": 5
+      }
+     ]
+    },
+    {
+     "id": "technology-development-board-1995/s6",
+     "kind": "section",
+     "number": "6",
+     "heading": "Functions of the Board",
+     "text": "The Board may—",
+     "pdf_page": 6,
+     "children": [
+      {
+       "id": "technology-development-board-1995/s6/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "provide equity capital, subject to such conditions as may be determind by regulations, or any other financial assistance to industrial concerns and other agencies attempting commercial application of indigenous technology or adapting imported technology to wider domestic applications;",
+       "pdf_page": 6
+      },
+      {
+       "id": "technology-development-board-1995/s6/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "provide financial assistance to such research and development institutions engaged in developing indigenous technology or adaptation of imported technology for commercial application, as may be recognised by the Central Government;",
+       "pdf_page": 6
+      },
+      {
+       "id": "technology-development-board-1995/s6/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "perform such other functions as may be entrusted to it by the Central Government.",
+       "pdf_page": 6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "technology-development-board-1995/ch3",
+   "kind": "chapter",
+   "number": "III",
+   "heading": "APPLICATION FOR GRANT OF FINANCIAL ASSISTANCE",
+   "pdf_page": 6,
+   "children": [
+    {
+     "id": "technology-development-board-1995/s7",
+     "kind": "section",
+     "number": "7",
+     "heading": "Application for grant of financial assistance, etc",
+     "pdf_page": 6,
+     "children": [
+      {
+       "id": "technology-development-board-1995/s7/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "An application for grant of financial assistance for the purposes mentioned under section 6 shall be made to the Board in such form as may be prescribed.",
+       "pdf_page": 6
+      },
+      {
+       "id": "technology-development-board-1995/s7/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The Board may, after examining the application and after making such enquiries as it deems necessary by order in writing, either grant the financial assistance or refuse to grant the same:",
+       "pdf_page": 6,
+       "children": [
+        {
+         "id": "technology-development-board-1995/s7/2/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that no refusal of grant shall be made unless an opportunity is given to the applicant of being heard.",
+         "pdf_page": 6
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "technology-development-board-1995/ch4",
+   "kind": "chapter",
+   "number": "IV",
+   "heading": "FINANCE, ACCOUNTS AND AUDIT",
+   "pdf_page": 6,
+   "children": [
+    {
+     "id": "technology-development-board-1995/s8",
+     "kind": "section",
+     "number": "8",
+     "heading": "Grants and loans by the Central Government",
+     "text": "The Central Government may, after due appropriation made by Parliament by law, in this behalf, make to the Board grants and loans of such sums of money as that Government may consider necessary.",
+     "pdf_page": 6
+    },
+    {
+     "id": "technology-development-board-1995/s9",
+     "kind": "section",
+     "number": "9",
+     "heading": "Fund for Technology Development and Application",
+     "pdf_page": 6,
+     "children": [
+      {
+       "id": "technology-development-board-1995/s9/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "There shall be constituted a Fund to be called the Fund for Technology Development and Application and there shall be credited to the Fund—",
+       "pdf_page": 6,
+       "children": [
+        {
+         "id": "technology-development-board-1995/s9/1/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "any grants and loans made to the Board by the Central Government under section 8;",
+         "pdf_page": 6
+        },
+        {
+         "id": "technology-development-board-1995/s9/1/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "all sums received by the Board from any other source;",
+         "pdf_page": 6
+        },
+        {
+         "id": "technology-development-board-1995/s9/1/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "recoveries made of the amounts granted from the Fund; and",
+         "pdf_page": 6
+        },
+        {
+         "id": "technology-development-board-1995/s9/1/d",
+         "kind": "clause",
+         "number": "d",
+         "text": "any income from investment of the amount of the Fund.",
+         "pdf_page": 6
+        }
+       ]
+      },
+      {
+       "id": "technology-development-board-1995/s9/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The Fund shall be applied for meeting—",
+       "pdf_page": 6,
+       "children": [
+        {
+         "id": "technology-development-board-1995/s9/2/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "expenses on the objects and for the purposes authorised by this Act;",
+         "pdf_page": 6
+        },
+        {
+         "id": "technology-development-board-1995/s9/2/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "salaries, allowances and other expenses of officers and other employees of the Board; and",
+         "pdf_page": 6
+        },
+        {
+         "id": "technology-development-board-1995/s9/2/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "expenses of the Board in the discharge of its functions under this Act.",
+         "pdf_page": 6
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "technology-development-board-1995/s10",
+     "kind": "section",
+     "number": "10",
+     "heading": "Transfer of money receipts and liabilities",
+     "text": "On and from the commencement of this Act,—",
+     "pdf_page": 6,
+     "children": [
+      {
+       "id": "technology-development-board-1995/s10/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "the moneys standing at the credit of the Venture Capital Fund formed under section 5 of the Research and Development Cess Act, 1986 (32 of 1986) which is part of the Development Assistance Fund established by the Development Bank under section 14 of the Industrial Development Bank of India Act, 1964 (18 of 1964) shall stand transferred to and vest in the Board;",
+       "pdf_page": 6
+      },
+      {
+       "id": "technology-development-board-1995/s10/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "all sums of money due to the Development Bank immediately before such commencement shall be deemed to be due to the Board;",
+       "pdf_page": 6
+      },
+      {
+       "id": "technology-development-board-1995/s10/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "all debts, obligations and liabilities incurred, all contracts or agreements entered into and all matters and things engaged to be done by, with or for the Development Bank immediately before such commencement for or in connection with the purpose of the Venture Capital Fund shall be deemed to have been incurred, entered into or engaged to be done by, with or for the Board; and",
+       "pdf_page": 6
+      },
+      {
+       "id": "technology-development-board-1995/s10/d",
+       "kind": "clause",
+       "number": "d",
+       "text": "all suits and other legal proceedings instituted or which could have been instituted by or against the Development Bank immediately before such commencement may be continued or instituted by or against the Board.",
+       "pdf_page": 7
+      }
+     ]
+    },
+    {
+     "id": "technology-development-board-1995/s11",
+     "kind": "section",
+     "number": "11",
+     "heading": "Budget",
+     "text": "The Board shall prepare, in such form and at such time in each financial year, as may be prescribed, its budget for the next financial year, showing the estimated receipts and expenditure of the Board and forward the same to the Central Government.",
+     "pdf_page": 7
+    },
+    {
+     "id": "technology-development-board-1995/s12",
+     "kind": "section",
+     "number": "12",
+     "heading": "Annual report",
+     "text": "The Board shall prepare, in such form and at such time in each financial year, as may be prescribed, its annual report, giving a full account of its activities during the previous financial year, and submit a copy thereof to the Central Government.",
+     "pdf_page": 7
+    },
+    {
+     "id": "technology-development-board-1995/s13",
+     "kind": "section",
+     "number": "13",
+     "heading": "Accounts and audit",
+     "pdf_page": 7,
+     "children": [
+      {
+       "id": "technology-development-board-1995/s13/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The Board shall maintain proper accounts and other relevant records and prepare an annual statement of accounts in such form as may be prescribed by the Central Government in consultation with the Comptroller and Auditor-General of India.",
+       "pdf_page": 7
+      },
+      {
+       "id": "technology-development-board-1995/s13/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The Comptroller and Auditor-General of India or any other person appointed by him in connection with the auditing of the accounts of the Board under this Act shall have the same rights and privileges and the authority in connection with such audit as the Comptroller and Auditor-General of India has in connection with the auditing of the Government accounts and, in particular, shall have the right to demand the production of books, accounts, connected vouchers and other documents and papers and to inspect any of the offices of the Board under this Act.",
+       "pdf_page": 7
+      },
+      {
+       "id": "technology-development-board-1995/s13/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "The accounts of the Board shall be audited by the Comptroller and Auditor-General of India annually and any expenditure incurred in connection with such audit shall be payable by the Board to the Comptroller and Auditor-General of India.",
+       "pdf_page": 7
+      },
+      {
+       "id": "technology-development-board-1995/s13/4",
+       "kind": "subsection",
+       "number": "4",
+       "text": "The Board shall furnish to the Central Government before such date as may be prescribed its audited copy of accounts together with auditor’s report.",
+       "pdf_page": 7
+      }
+     ]
+    },
+    {
+     "id": "technology-development-board-1995/s14",
+     "kind": "section",
+     "number": "14",
+     "heading": "Annual report and auditor’s report to be laid before Parliament",
+     "text": "The Central Government shall cause the annual report and auditor’s report to be laid, as soon as may be after they are received, before each House of Parliament.",
+     "pdf_page": 7
+    }
+   ]
+  },
+  {
+   "id": "technology-development-board-1995/ch5",
+   "kind": "chapter",
+   "number": "V",
+   "heading": "MISCELLANEOUS",
+   "pdf_page": 7,
+   "children": [
+    {
+     "id": "technology-development-board-1995/s15",
+     "kind": "section",
+     "number": "15",
+     "heading": "Returns to be furnished to the Board",
+     "pdf_page": 7,
+     "children": [
+      {
+       "id": "technology-development-board-1995/s15/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "An industrial concern or an institution receiving financial assistance from the Board shall furnish returns to the Board in such form and at such time as may be determined by regulations.",
+       "pdf_page": 7
+      },
+      {
+       "id": "technology-development-board-1995/s15/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The Board may authorise an officer to visit any industrial concern or institution referred to in sub-section (1) at any time to verify the accuracy of any return made under this section.",
+       "pdf_page": 7
+      }
+     ]
+    },
+    {
+     "id": "technology-development-board-1995/s16",
+     "kind": "section",
+     "number": "16",
+     "heading": "Power of the Central Government to issue directions",
+     "pdf_page": 7,
+     "children": [
+      {
+       "id": "technology-development-board-1995/s16/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "Without prejudice to the foregoing provisions of this Act, the Board shall, in the discharge of its functions and duties under this Act, be bound by such directions on questions of policy as the Central Government may give in writing to it from time to time:",
+       "pdf_page": 7,
+       "children": [
+        {
+         "id": "technology-development-board-1995/s16/1/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that the Board shall, as far as practicable, be given an opportunity to express its views before any direction is given under this sub-section.",
+         "pdf_page": 7
+        }
+       ]
+      },
+      {
+       "id": "technology-development-board-1995/s16/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The decision of the Central Government whether a question is one of the policy or not shall be final.",
+       "pdf_page": 7
+      }
+     ]
+    },
+    {
+     "id": "technology-development-board-1995/s17",
+     "kind": "section",
+     "number": "17",
+     "heading": "Power of Central Government to supersede the Board",
+     "pdf_page": 7,
+     "children": [
+      {
+       "id": "technology-development-board-1995/s17/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "If at any time the Central Government is of opinion—",
+       "pdf_page": 7,
+       "children": [
+        {
+         "id": "technology-development-board-1995/s17/1/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "that on account of grave emergency, the Board is unable to discharge the functions and the duties imposed on it by or under the provisions of this Act; or",
+         "pdf_page": 7
+        },
+        {
+         "id": "technology-development-board-1995/s17/1/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "that the Board has persistently made default in complying with any direction issued by the Central Government under this Act or in the discharge of the functions and duties imposed on it by or under the provisions of this Act and as a result of such default the financial position of the Board or the administration of the Board has deteriorated; or",
+         "pdf_page": 8
+        },
+        {
+         "id": "technology-development-board-1995/s17/1/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "that circumstances exist which render it necessary in the public interest so to do, the Central Government may, by notification in the Official Gazette, supersede the Board for such period, not exceeding six months, as may be specified in the notification.",
+         "pdf_page": 8
+        }
+       ]
+      },
+      {
+       "id": "technology-development-board-1995/s17/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Upon the publication of a notification under sub-section (1) superseding the Board,—",
+       "pdf_page": 8,
+       "children": [
+        {
+         "id": "technology-development-board-1995/s17/2/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "all the members shall, as from the date of supersession, vacate their offices as such;",
+         "pdf_page": 8
+        },
+        {
+         "id": "technology-development-board-1995/s17/2/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "all the powers, functions and duties which may, by or under the provisions of this Act, be exercised or discharged by or on behalf of the Board shall, until the Board is reconstituted under sub-section (3), be exercised and discharged by such person or persons as the Central Government may direct; and",
+         "pdf_page": 8
+        },
+        {
+         "id": "technology-development-board-1995/s17/2/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "all property owned or controlled by the Board shall, until the Board is reconstituted under sub-section (3), vest in the Central Government.",
+         "pdf_page": 8
+        }
+       ]
+      },
+      {
+       "id": "technology-development-board-1995/s17/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "On the expiration of the period of supersession specified in the notification issued under sub-section (1), the Central Government may reconstitute the Board by a fresh appointment and in such case any person or persons who vacated their offices under clause (a) of sub-section (2), shall not be deemed to be disqualified for appointment:",
+       "pdf_page": 8,
+       "children": [
+        {
+         "id": "technology-development-board-1995/s17/3/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that the Central Government may, at any time, before the expiration of the period of supersession, take action under this sub-section.",
+         "pdf_page": 8
+        }
+       ]
+      },
+      {
+       "id": "technology-development-board-1995/s17/4",
+       "kind": "subsection",
+       "number": "4",
+       "text": "The Central Government shall cause a notification issued under sub-section (1) and a full report of any action taken under this section and the circumstances leading to such action to be laid before each House of Parliament at the earliest.",
+       "pdf_page": 8
+      }
+     ]
+    },
+    {
+     "id": "technology-development-board-1995/s18",
+     "kind": "section",
+     "number": "18",
+     "heading": "Delegation",
+     "text": "The Board may, by general or special order in writing, delegate to the Chairperson or any other member or to any officer of the Board, subject to such conditions and limitations, if any, as may be specified in the order, such of its powers and functions under this Act (except the power under section 22) as it may deem necessary.",
+     "pdf_page": 8
+    },
+    {
+     "id": "technology-development-board-1995/s19",
+     "kind": "section",
+     "number": "19",
+     "heading": "Members, officers and employees of the Board to be public servants",
+     "text": "All members, officers and another employees of the Board shall be deemed, when acting or purporting to act in pursuance of any of the provisions of this Act, to be public servants within the meaning of section 21 of the Indian Penal Code (45 of 1860).",
+     "pdf_page": 8
+    },
+    {
+     "id": "technology-development-board-1995/s20",
+     "kind": "section",
+     "number": "20",
+     "heading": "Protection of action taken in good faith",
+     "text": "No prosecution or other legal proceeding shall lie against the Government, or the Board or any committee appointed by it, or any member of the Board or such committee, or any officer or employee of the Government or the Board or any other person authorised by the Government or the Board, for anything which is in good faith done or intended to be done under this Act or the rules or regulations made thereunder.",
+     "pdf_page": 8
+    },
+    {
+     "id": "technology-development-board-1995/s21",
+     "kind": "section",
+     "number": "21",
+     "heading": "Power of Central Government to make rules",
+     "pdf_page": 8,
+     "children": [
+      {
+       "id": "technology-development-board-1995/s21/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The Central Government may, by notification in the Official Gazette, make rules to carry out the provisions of this Act.",
+       "pdf_page": 8
+      },
+      {
+       "id": "technology-development-board-1995/s21/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Without prejudice to the generality of the forgoing power, such rules may provide for all or any of the following matters, namely:—",
+       "pdf_page": 8,
+       "children": [
+        {
+         "id": "technology-development-board-1995/s21/2/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "the number of members of the Board under clause (g) of sub-section (3) of section 3;",
+         "pdf_page": 8
+        },
+        {
+         "id": "technology-development-board-1995/s21/2/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "the term of office and other conditions of service of the members of the Board under sub-section (4) of section 3;",
+         "pdf_page": 8
+        },
+        {
+         "id": "technology-development-board-1995/s21/2/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "the powers and duties of the Chairperson under sub-section (5) of section 3;",
+         "pdf_page": 8
+        },
+        {
+         "id": "technology-development-board-1995/s21/2/d",
+         "kind": "clause",
+         "number": "d",
+         "text": "the constitution of committees under sub-section (1) of section 5;",
+         "pdf_page": 8
+        },
+        {
+         "id": "technology-development-board-1995/s21/2/e",
+         "kind": "clause",
+         "number": "e",
+         "text": "the form of application under sub-section (1) of section 7;",
+         "pdf_page": 9
+        },
+        {
+         "id": "technology-development-board-1995/s21/2/f",
+         "kind": "clause",
+         "number": "f",
+         "text": "the form in which, and the time at which, the Board shall prepare its budget under section 11 and its annual report under section 12;",
+         "pdf_page": 9
+        },
+        {
+         "id": "technology-development-board-1995/s21/2/g",
+         "kind": "clause",
+         "number": "g",
+         "text": "the form of annual statement of accounts under sub-section (1) of section 13 and the date before which the audited copy of the accounts may be furnished to the Central Government under sub-section (4) of that section;",
+         "pdf_page": 9
+        },
+        {
+         "id": "technology-development-board-1995/s21/2/h",
+         "kind": "clause",
+         "number": "h",
+         "text": "any other matter which is to be, or may be, prescribed or in respect of which provisions is to be, or may be, made by rules.",
+         "pdf_page": 9
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "technology-development-board-1995/s22",
+     "kind": "section",
+     "number": "22",
+     "heading": "Power of Board to make regulations",
+     "pdf_page": 9,
+     "children": [
+      {
+       "id": "technology-development-board-1995/s22/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The Board may, with the previous approval of the Central Government, by notification in the Official Gazette, make regulations consistent with this Act and the rules generally to carry out the provisions of this Act.",
+       "pdf_page": 9
+      },
+      {
+       "id": "technology-development-board-1995/s22/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "In particular, and without prejudice to the generality of the foregoing power, such regulations may provide for all or any ofthe following matters, namely:—",
+       "pdf_page": 9,
+       "children": [
+        {
+         "id": "technology-development-board-1995/s22/2/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "the terms and conditions of service of the Secretary and other officers and employees of the Board under sub-section (2) of section 4;",
+         "pdf_page": 9
+        },
+        {
+         "id": "technology-development-board-1995/s22/2/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "the conditions subject to which equity capital may be provided by the Board under clause (a) of section 6;",
+         "pdf_page": 9
+        },
+        {
+         "id": "technology-development-board-1995/s22/2/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "the form in which and the time at which the returns may be furnished to the Board under sub-section (1) of section 15.",
+         "pdf_page": 9
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "technology-development-board-1995/s23",
+     "kind": "section",
+     "number": "23",
+     "heading": "Rules and regulations to be laid before Parliament",
+     "text": "Every rule and every regulation made under this Act shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty days which may be comprised in one session or in two or more successive sessions, and if, before the expiry of the session immediately following the session or the successive sessions aforesaid, both Houses agree in making any modification in the rule or regulation or both Houses agree that the rule or regulation should not be made, the rule or regulation shall thereafter have effect only in such modified form or be of no effect, as the case may be; so, however, that any such modification or annulment shall be without prejudice to the validity of anything previously done under that rule or regulation.",
+     "pdf_page": 9
+    }
+   ]
+  }
+ ]
+}

@@ -424,11 +424,78 @@
          "id": "domestic-violence-2005/s3/d/explanation-i",
          "kind": "explanation",
          "number": "I",
-         "text": "For the purposes of this section,— (i) “physical abuse” means any act or conduct which is of such a nature as to cause bodily pain, harm, or danger to life, limb, or health or impair the health or development of the aggrieved person and includes assault, criminal intimidation and criminal force; (ii) “sexual abuse” includes any conduct of a sexual nature that abuses, humiliates, degrades or otherwise violates the dignity of woman; (iii) “verbal and emotional abuse” includes— (a) insults, ridicule, humiliation, name calling and insults or ridicule specially with regard to not having a child or a male child; and (b) repeated threats to cause physical pain to any person in whom the aggrieved person is interested; (iv) “economic abuse” includes— (a) deprivation of all or any economic or financial resources to which the aggrieved person is entitled under any law or custom whether payable under an order of a court or otherwise or which the aggrieved person requires out of necessity including, but not limited to, household necessities for the aggrieved person and her children, if any, stridhan, property, jointly or separately owned by the aggrieved person, payment of rental related to the shared house hold and maintenance; (b) disposal of household effects, any alienation of assets whether movable or immovable, valuables, shares, securities, bonds and the like or other property in which the aggrieved person has an interest or is entitled to use by virtue of the domestic relationship or which may be reasonably required by the aggrieved person or her children or her stridhan or any other property jointly or separately held by the aggrieved person; and (c) prohibition or restriction to continued access to resources or facilities which the aggrieved person is entitled to use or enjoy by virtue of the domestic relationship including access to the shared household.",
+         "text": "For the purposes of this section,—",
          "pdf_page": 6
         },
         {
-         "id": "domestic-violence-2005/s3/d/explanation-ii",
+         "id": "domestic-violence-2005/s3/d/i",
+         "kind": "subclause",
+         "number": "i",
+         "text": "“physical abuse” means any act or conduct which is of such a nature as to cause bodily pain, harm, or danger to life, limb, or health or impair the health or development of the aggrieved person and includes assault, criminal intimidation and criminal force;",
+         "pdf_page": 6
+        },
+        {
+         "id": "domestic-violence-2005/s3/d/ii",
+         "kind": "subclause",
+         "number": "ii",
+         "text": "“sexual abuse” includes any conduct of a sexual nature that abuses, humiliates, degrades or otherwise violates the dignity of woman;",
+         "pdf_page": 6
+        },
+        {
+         "id": "domestic-violence-2005/s3/d/iii",
+         "kind": "subclause",
+         "number": "iii",
+         "text": "“verbal and emotional abuse” includes—",
+         "pdf_page": 6
+        }
+       ]
+      },
+      {
+       "id": "domestic-violence-2005/s3/a-2",
+       "kind": "clause",
+       "number": "a",
+       "text": "insults, ridicule, humiliation, name calling and insults or ridicule specially with regard to not having a child or a male child; and",
+       "pdf_page": 6
+      },
+      {
+       "id": "domestic-violence-2005/s3/b-2",
+       "kind": "clause",
+       "number": "b",
+       "text": "repeated threats to cause physical pain to any person in whom the aggrieved person is interested;",
+       "pdf_page": 6,
+       "children": [
+        {
+         "id": "domestic-violence-2005/s3/b-2/iv",
+         "kind": "subclause",
+         "number": "iv",
+         "text": "“economic abuse” includes—",
+         "pdf_page": 6
+        }
+       ]
+      },
+      {
+       "id": "domestic-violence-2005/s3/a-3",
+       "kind": "clause",
+       "number": "a",
+       "text": "deprivation of all or any economic or financial resources to which the aggrieved person is entitled under any law or custom whether payable under an order of a court or otherwise or which the aggrieved person requires out of necessity including, but not limited to, household necessities for the aggrieved person and her children, if any, stridhan, property, jointly or separately owned by the aggrieved person, payment of rental related to the shared house hold and maintenance;",
+       "pdf_page": 6
+      },
+      {
+       "id": "domestic-violence-2005/s3/b-3",
+       "kind": "clause",
+       "number": "b",
+       "text": "disposal of household effects, any alienation of assets whether movable or immovable, valuables, shares, securities, bonds and the like or other property in which the aggrieved person has an interest or is entitled to use by virtue of the domestic relationship or which may be reasonably required by the aggrieved person or her children or her stridhan or any other property jointly or separately held by the aggrieved person; and",
+       "pdf_page": 7
+      },
+      {
+       "id": "domestic-violence-2005/s3/c-2",
+       "kind": "clause",
+       "number": "c",
+       "text": "prohibition or restriction to continued access to resources or facilities which the aggrieved person is entitled to use or enjoy by virtue of the domestic relationship including access to the shared household.",
+       "pdf_page": 7,
+       "children": [
+        {
+         "id": "domestic-violence-2005/s3/c-2/explanation-ii",
          "kind": "explanation",
          "number": "II",
          "text": "For the purpose of determining whether any act, omission, commission or conduct of the respondent constitutes “domestic violence” under this section, the overall facts and circumstances of the case shall be taken into consideration.",

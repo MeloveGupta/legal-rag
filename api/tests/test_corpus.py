@@ -1,6 +1,7 @@
 import pytest
 
 from pramaan.corpus.build import Correction, correct
+from pramaan.corpus.mappings import Sections, says_the_same
 from pramaan.corpus.pages import MARK_CLOSE, MARK_OPEN, Document, Line
 from pramaan.corpus.tree import parse_act
 from pramaan.law import ContentsEntry, Provision, ProvisionStatus
@@ -184,3 +185,25 @@ def test_corrections_repair_the_printed_contents() -> None:
     )
     assert [e.number for e in fixed] == ["1", "2", "3", "4"]
     assert fixed[-1].heading == "Boats"
+
+
+@pytest.mark.parametrize(
+    ("after", "same"),
+    [
+        ("Whoever steals, under section 9 of the Sanhita, shall be jailed for three years.", True),
+        ("Whoever steals, under section 5 of the Code, shall be jailed for five years.", False),
+        ("Whoever steals shall be jailed for three years and shall also pay a large fine.", False),
+    ],
+)
+def test_a_link_is_the_same_only_if_the_words_are(after: str, same: bool) -> None:
+    before = "Whoever steals, under section 5 of the Code, shall be jailed for three years."
+    assert says_the_same(before, after) is same
+
+
+def test_a_table_cell_becomes_ids_that_exist() -> None:
+    parts = {f"x-1900/{path}" for path in ("s376", "s376/1", "s376/2", "s29a", "s30", "s31", "s32")}
+    act = Sections("x-1900", {i: Provision.model_construct(id=i) for i in parts})
+    assert act.find("376(1) & 376(2)") == ["x-1900/s376/1", "x-1900/s376/2"]
+    assert act.find("376 (1)/(2)") == ["x-1900/s376/1", "x-1900/s376/2"]
+    assert act.find("29A, 30 to 32") == ["x-1900/s29a", "x-1900/s30", "x-1900/s31", "x-1900/s32"]
+    assert act.find("376(9)") == ["x-1900/s376"]

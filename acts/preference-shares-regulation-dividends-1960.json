@@ -1,0 +1,460 @@
+{
+ "id": "preference-shares-regulation-dividends-1960",
+ "title": "The Preference Shares (Regulation of Dividends) Act, 1960",
+ "cite_as": "Preference Shares (Regulation of Dividends) Act, 1960",
+ "aliases": [
+  "Preference Shares (Regulation of Dividends) Act"
+ ],
+ "act_number": "63 of 1960",
+ "year": 1960,
+ "status": "in_force",
+ "in_force_from": "1960-12-28",
+ "source": {
+  "url": "https://indiacode.gov.in/server/api/core/bitstreams/aefaaa03-b004-45a9-9571-093664d3bdda/content",
+  "publisher": "India Code, Legislative Department, Government of India",
+  "sha256": "bfc106117434bfd95de034f556d4380087e94b1ff90cb4604c37a59791fa1f7c",
+  "retrieved_on": "2026-12-24"
+ },
+ "printed_contents": [
+  {
+   "number": "1",
+   "heading": "Short title and commencement"
+  },
+  {
+   "number": "2",
+   "heading": "Definitions"
+  },
+  {
+   "number": "3",
+   "heading": "Regulation of dividends on preference shares in certain cases"
+  },
+  {
+   "number": "4",
+   "heading": "Special provisions in relation to companies where a portion of their income is not chargeable to income-tax"
+  },
+  {
+   "number": "4A",
+   "heading": "Deduction of income-tax"
+  },
+  {
+   "number": "5",
+   "heading": "Over-riding effect of Act"
+  },
+  {
+   "number": "6",
+   "heading": "Act not to apply to participating preference dividends"
+  },
+  {
+   "number": "7",
+   "heading": "Power to make rules"
+  }
+ ],
+ "provisions": [
+  {
+   "id": "preference-shares-regulation-dividends-1960/preamble",
+   "kind": "preamble",
+   "text": "An Act to regulate dividends on preference shares of certain companies. BE it enacted by Parliament in the Eleventh Year of the Republic of India as follows:—",
+   "pdf_page": 4
+  },
+  {
+   "id": "preference-shares-regulation-dividends-1960/s1",
+   "kind": "section",
+   "number": "1",
+   "heading": "Short title and commencement",
+   "text": "This Act may be called the Preference Shares (Regulation of Dividends) Act, 1960.",
+   "pdf_page": 4,
+   "children": [
+    {
+     "id": "preference-shares-regulation-dividends-1960/s1/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "It extends to the whole of India:",
+     "pdf_page": 4,
+     "children": [
+      {
+       "id": "preference-shares-regulation-dividends-1960/s1/2/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that it shall not apply to the State of Jammu and Kashmir* except to the extend to which the provision of this Act relate to the regulation of dividends on preference shares of banking and insurance companies and financial corporations.",
+       "pdf_page": 4
+      }
+     ]
+    },
+    {
+     "id": "preference-shares-regulation-dividends-1960/s1/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "Notwithstanding anything contained in sub-section (2) the provision of this Act shall, in their application to the Union territory of Pondicherry, have effect subject to the modifications specified in the Schedule.",
+     "pdf_page": 4,
+     "amendment_notes": [
+      "Ins. by Act 26 of 1968, s. 3 and Sch. (w.e.f. 24-5-1968)."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "preference-shares-regulation-dividends-1960/s2",
+   "kind": "section",
+   "number": "2",
+   "heading": "Definitions",
+   "text": "In this Act, unless the context otherwise requires,—",
+   "pdf_page": 4,
+   "children": [
+    {
+     "id": "preference-shares-regulation-dividends-1960/s2/a",
+     "kind": "clause",
+     "number": "a",
+     "text": "“Companies Act,” means the Companies Act, 1956 (1 of 1956);",
+     "pdf_page": 4
+    },
+    {
+     "id": "preference-shares-regulation-dividends-1960/s2/b",
+     "kind": "clause",
+     "number": "b",
+     "text": "“company” means an Indian company as defined in clause (26) of section 2 of the Income-tax Act, 1961 (43 of 1961) and includes a company referred to in sub-clause (ii) of clause (17) of the said section which has made arrangements for the declaration and payment of dividends within Indian in accordance with the rules made under the said Act;",
+     "pdf_page": 4,
+     "amendment_notes": [
+      "Subs. by Act 10 of 1965, s. 72, for “clause (7A) of section 2 of the Indian Income-tax Act, 1922 and includes a company referred to in sub-clause (ii) of clause (5A)” (w.e.f. 1-4-1965)."
+     ]
+    },
+    {
+     "id": "preference-shares-regulation-dividends-1960/s2/c",
+     "kind": "clause",
+     "number": "c",
+     "text": "“preference share” means a share which carries, as respects dividends, a preferential right to be paid a fixed amount or an amount calculated at a fixed rate;",
+     "pdf_page": 4,
+     "amendment_notes": [
+      "The words, figures and letters “having been issued and subscribed for before the 1st day of April, 1960” omitted by s. 72, ibid. (w.e.f. 1-4-1965)."
+     ]
+    },
+    {
+     "id": "preference-shares-regulation-dividends-1960/s2/d",
+     "kind": "clause",
+     "number": "d",
+     "text": "“previous year” has the same meaning as in the Income-tax Act, 1961 (43 of 1961);",
+     "pdf_page": 4,
+     "amendment_notes": [
+      "Subs. by s. 72, ibid., for “Indian Income-tax Act, 1922 (11 of 1922)” (w.e.f. 1-4-1965)."
+     ]
+    },
+    {
+     "id": "preference-shares-regulation-dividends-1960/s2/e",
+     "kind": "clause",
+     "number": "e",
+     "text": "“stipulated dividend”, in relation to a preference share, means the fixed amount or the amount calculated at fixed rate which the holder of such share has a preferential right to be paid as dividend;",
+     "pdf_page": 4
+    },
+    {
+     "id": "preference-shares-regulation-dividends-1960/s2/f",
+     "kind": "clause",
+     "number": "f",
+     "text": "all other word and expressions used but not defined in this Act and defined in the Companies Act shall have the meanings respectively assigned to them in that Act.",
+     "pdf_page": 4
+    }
+   ]
+  },
+  {
+   "id": "preference-shares-regulation-dividends-1960/s3",
+   "kind": "section",
+   "number": "3",
+   "heading": "Regulation of dividends on preference shares in certain cases",
+   "pdf_page": 4,
+   "children": [
+    {
+     "id": "preference-shares-regulation-dividends-1960/s3/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "Where the stipulated dividend in respect of a preference share of a company issued and subscribed for before the 1st April, 1960,—",
+     "pdf_page": 4,
+     "amendment_notes": [
+      "Ins. by s. 72, ibid. (w.e.f. 1-4-1965)."
+     ],
+     "children": [
+      {
+       "id": "preference-shares-regulation-dividends-1960/s3/1/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "is specified to be free of income-tax and no deduction is made therefrom on account of the income-tax payable by the company, or",
+       "pdf_page": 4
+      },
+      {
+       "id": "preference-shares-regulation-dividends-1960/s3/1/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "was being paid before the 1st April, 1960, without any deduction therefrom on account of the income-tax payable by the company, notwithstanding the absence of any specification that the dividend would be free of income-tax, every such share shall, as respects dividends declared after the commencement of this Act, carry a preferential right to be paid without any deduction aforesaid such amount as would exceed the stipulated dividend by thirty per cent. thereof.",
+       "pdf_page": 4
+      }
+     ]
+    },
+    {
+     "id": "preference-shares-regulation-dividends-1960/s3/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "Where the stipulated dividend in respect of preference share of a company issued and subscribed for after the 31st March, 1959 and before the 1st April, 1960 is free of income-tax, and the company, besides paying the stipulated dividend to the holder such share, pays to Government on his behalf any sum on account of income-tax payable thereon, then, every such share shall, as respects dividends declared after the commencement of this Act, carry a preferential right to be paid free of income-tax such amount as together with the sum aforesaid would exceed the stipulated dividend by thirty per cent. thereof.",
+     "pdf_page": 5,
+     "amendment_notes": [
+      "Ins. by Act 10 of 1965, s. 72 (w.e.f. 1-4-1965)."
+     ]
+    },
+    {
+     "id": "preference-shares-regulation-dividends-1960/s3/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "Where the stipulated dividend in respect of a preference share of a company issued and subscribed for before the 1st April, 1960—",
+     "pdf_page": 5,
+     "amendment_notes": [
+      "Ins. by Act 10 of 1965, s. 72 (w.e.f. 1-4-1965)."
+     ],
+     "children": [
+      {
+       "id": "preference-shares-regulation-dividends-1960/s3/3/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "is specified to be subject to income-tax and a deduction is made therefrom on account of the income-tax payable by the company, or",
+       "pdf_page": 5
+      },
+      {
+       "id": "preference-shares-regulation-dividends-1960/s3/3/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "was being paid before the 1st April, 1960, subject to a deduction therefrom on account of the income-tax payable by the company, notwithstanding the absence of any specification that the dividend would be subject to income-tax, then every such share shall, as respects dividends declared after the commencement of this Act, carry a preferential right to be paid subject to the deduction aforesaid such amount as would exceed the stipulated dividend by eleven per cent. thereof.",
+       "pdf_page": 5
+      }
+     ]
+    },
+    {
+     "id": "preference-shares-regulation-dividends-1960/s3/4",
+     "kind": "subsection",
+     "number": "4",
+     "text": "Where a company has in relation to a preference share issued and subscribed for before the 1st April, 1960 declared,—",
+     "pdf_page": 5,
+     "amendment_notes": [
+      "Ins. by Act 10 of 1965, s. 72 (w.e.f. 1-4-1965)."
+     ],
+     "children": [
+      {
+       "id": "preference-shares-regulation-dividends-1960/s3/4/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "after the 31st March, 1959, and before he 1st July, 1960, a dividend in respect of a previous year relevant to its assessment year 1960-61 or a subsequent assessment year, or",
+       "pdf_page": 5
+      },
+      {
+       "id": "preference-shares-regulation-dividends-1960/s3/4/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "after the 30th June, 1960, and before the commencement of this Act, a dividend in respect of any previous year, it shall declare, in respect of the said previous year, an additional dividend of such amount as, together with the dividend already declared, would exceed the stipulated dividend—",
+       "pdf_page": 5,
+       "children": [
+        {
+         "id": "preference-shares-regulation-dividends-1960/s3/4/b/i",
+         "kind": "subclause",
+         "number": "i",
+         "text": "by thirty per cent. of the stipulated dividend in the cases referred to in sub-section (1), or",
+         "pdf_page": 5
+        },
+        {
+         "id": "preference-shares-regulation-dividends-1960/s3/4/b/ii",
+         "kind": "subclause",
+         "number": "ii",
+         "text": "by eleven per cent. of the stipulated dividend in the cases referred to in sub-section (3).",
+         "pdf_page": 5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "preference-shares-regulation-dividends-1960/s3/5",
+     "kind": "subsection",
+     "number": "5",
+     "text": "For the purposes of sub-section (1), sub-section (3) and sub-section (4), any reference therein to the stipulated dividend shall, in respect of a preference share issued and subscribed for on or before the 31st March, 1959, be construed as a reference to the stipulated dividend as on that day.",
+     "pdf_page": 5
+    },
+    {
+     "id": "preference-shares-regulation-dividends-1960/s3/6",
+     "kind": "subsection",
+     "number": "6",
+     "text": "For the removal of doubts, it is hereby declared that any reference in this section and section 4A to deduction made from a dividend “on account of income-tax payable by the company” does not include any amount deducted by the company from the dividend under section 194 of the Income-tax Act, 1961 (43 of 1961).",
+     "pdf_page": 5,
+     "amendment_notes": [
+      "Ins. by Act 10 of 1965, s. 72 (w.e.f. 1-4-1965).",
+      "Subs. by s. 72, ibid., for “sub-section (3D) of section 18 of the Indian Income-tax Act, 1922 (11 of 1922)” (w.e.f. 1-4-1965)."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "preference-shares-regulation-dividends-1960/s4",
+   "kind": "section",
+   "number": "4",
+   "heading": "Special provisions in relation to companies where a portion of their income is not chargeable to income-tax",
+   "text": "Where any preference share of a company has been issued and subscribed for before the 1st April, 1960, and any portion of the profits and gains of the company in respect of the relevant period is exempt from income-tax under the Income-tax Act, 1961 (43 of 1961), by reason of such portion being agricultural income, then, for the purpose of the increase in the dividend in relation to any such preference share under the provisions of section 3, the increase of thirty per cent. or eleven per cent. referred to therein shall be taken to be such proportion of the said thirty per cent. or eleven per cent. as the case may be, as the total amount of the profits and gains of the company excluding the portion of the profits and gains which is so exempt in respect of the relevant period bears to the total amount of the profits and gains thereof in respect of that period.",
+   "pdf_page": 5,
+   "amendment_notes": [
+    "Subs. by s. 72, ibid., for certain words (w.e.f. 1-4-1965).",
+    "Subs. by s. 72, ibid., for “Indian Income-tax Act, 1922 (11 of 1922)” (w.e.f. 1-4-1965)."
+   ],
+   "children": [
+    {
+     "id": "preference-shares-regulation-dividends-1960/s4/explanation-1",
+     "kind": "explanation",
+     "text": "For the purpose of this section, “relevant period”, in relation to the profits and gains of a company, shall mean— (a) the previous years relevant to such of the three assessment years as immediately precede the assessment year ending on the 31st March, 1961, and in each of which the net result of the computation of profits and gains of the company has not been loss or where there are only two such years, such two years, or where there is only one such year, such one year; or (b) in any case where clause (a) is not applicable, the previous year relevant to the assessment year ending on the 31st March, 1961 or a subsequent assessment year immediately following thereafter in which the net result of the computation of profits and gains has not been a loss.",
+     "pdf_page": 6
+    }
+   ]
+  },
+  {
+   "id": "preference-shares-regulation-dividends-1960/s4a",
+   "kind": "section",
+   "number": "4A",
+   "heading": "Deduction of income-tax",
+   "text": "Where the stipulated dividend in respect of a preference share of a company—",
+   "pdf_page": 6,
+   "amendment_notes": [
+    "Ins. by Act 10 of 1965, s. 72 (w.e.f. 1-4-1965)."
+   ],
+   "children": [
+    {
+     "id": "preference-shares-regulation-dividends-1960/s4a/a",
+     "kind": "clause",
+     "number": "a",
+     "text": "is specified to be subject to income-tax and a deduction is made therefrom on account of the income-tax payable by the company, or",
+     "pdf_page": 6
+    },
+    {
+     "id": "preference-shares-regulation-dividends-1960/s4a/b",
+     "kind": "clause",
+     "number": "b",
+     "text": "is being paid subject to a deduction therefrom on account of the income-tax payable by the company, notwithstanding the absence of any specification that the dividend would be subject to income-tax, such deduction made by the company from any dividend declared after the 28th day of February, 1966 shall in no case exceed twenty-seven and a half per cent. of the aggregate of—",
+     "pdf_page": 6,
+     "amendment_notes": [
+      "Subs. by Act 13 of 1966, s. 52, for certain words, figures, letters and brackets (w.e.f. 1-4-1966)."
+     ],
+     "children": [
+      {
+       "id": "preference-shares-regulation-dividends-1960/s4a/b/i",
+       "kind": "subclause",
+       "number": "i",
+       "text": "the stipulated dividend, and",
+       "pdf_page": 6
+      },
+      {
+       "id": "preference-shares-regulation-dividends-1960/s4a/b/ii",
+       "kind": "subclause",
+       "number": "ii",
+       "text": "an amount equal to eleven per cent. of the stipulated dividend as specified in sub-section (3) of section 3.",
+       "pdf_page": 6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "preference-shares-regulation-dividends-1960/s5",
+   "kind": "section",
+   "number": "5",
+   "heading": "Over-riding effect of Act",
+   "pdf_page": 6,
+   "children": [
+    {
+     "id": "preference-shares-regulation-dividends-1960/s5/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "The provisions of this Act shall have effect notwithstanding anything to the contrary contained in any law for the time being in force or in the memorandum or articles of a company or in any agreement between the company and its shareholders or in any resolution passed by the company in a general meeting or by its Board of directors.",
+     "pdf_page": 6
+    },
+    {
+     "id": "preference-shares-regulation-dividends-1960/s5/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "Notwithstanding anything contained in this Act, a company may, in the manner provided in section 106 of the Companies Act, increase the amount of dividend in respect of a preference shall beyond the limit specified in section 3 or section 4 of this Act.",
+     "pdf_page": 6
+    }
+   ]
+  },
+  {
+   "id": "preference-shares-regulation-dividends-1960/s6",
+   "kind": "section",
+   "number": "6",
+   "heading": "Act not to apply to participating preference dividends",
+   "text": "Nothing contained in section 3 or section 4 shall apply to such part of any dividend on preference shares as is referred to in clause (i) of the Explanation to sub-section (1) of section 85 of the Companies Act.",
+   "pdf_page": 6,
+   "amendment_notes": [
+    "Subs. by Act 10 of 1965, s. 72, for “this Act” (w.e.f. 1-4-1965)."
+   ]
+  },
+  {
+   "id": "preference-shares-regulation-dividends-1960/s7",
+   "kind": "section",
+   "number": "7",
+   "heading": "Power to make rules",
+   "pdf_page": 6,
+   "children": [
+    {
+     "id": "preference-shares-regulation-dividends-1960/s7/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "The Central Government may, by notification in the Official Gazette, make rules for carrying out the purposes of this Act.",
+     "pdf_page": 6
+    },
+    {
+     "id": "preference-shares-regulation-dividends-1960/s7/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "Every rule made under this section shall be laid as soon as may be after it is made before each House of Parliament while it is in session for a total period of thirty days which may be comprised in one session or in two successive sessions, and if, before the expiry of the session in which it is so laid or the session immediately following, both Houses agree in making any modification in the rule or both Houses agree that the rule should not be made, the rule shall thereafter have effect only in such modified form or be of no effect, as the case may be, so, however, that any such modification or annulment shall be without prejudice to the validity of anything previously done under that rule.",
+     "pdf_page": 6
+    }
+   ]
+  },
+  {
+   "id": "preference-shares-regulation-dividends-1960/sch1",
+   "kind": "schedule",
+   "text": "[See section 1(3)] Modifications of the Act in its application to the Union territory of Pondicherry",
+   "pdf_page": 8,
+   "children": [
+    {
+     "id": "preference-shares-regulation-dividends-1960/sch1/1",
+     "kind": "entry",
+     "number": "1",
+     "text": "Sections 3 and 4 shall be omitted.",
+     "pdf_page": 8
+    },
+    {
+     "id": "preference-shares-regulation-dividends-1960/sch1/2",
+     "kind": "entry",
+     "number": "2",
+     "text": "In section 4A, for the words, brackets, letters and figures “twenty-seven and a half per cent. of the aggregate of (i) the stipulated dividend, and (ii) an amount equal to eleven per cent. of the stipulated dividend as specified in sub-section (3) of section 3”, the following shall be substituted, namely:— “Twenty-seven and a half per cent. of the stipulated dividend:",
+     "pdf_page": 8,
+     "children": [
+      {
+       "id": "preference-shares-regulation-dividends-1960/sch1/2/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that in a case where the preference shares in respect of which the dividend is declared or paid form part of the preference share capital of a company which, in respect of the greater part of its total income, is entitled to a deduction from tax chargeable form it under the Income-tax Act, 1961 (43 of 1961), under a notification issued by the Central Government under section 294A of that Act, the reference to twenty-seven and a half per cent. of the stipulated dividend shall be construed as a reference to— (i) where the stipulated dividend in respect of such preference share is declared or paid in respect of the previous year relevant to the assessment year commencing on the 1st day of April, 1965, the said twenty-seven and a half per cent. as reduced by forty-five per cent. thereof; (ii) where such dividend is declared or paid in respect of the previous year relevant to the assessment year commencing on the 1st day of April, 1966, the said twenty-seven and a half per cent. as reduced by twenty-five per cent. thereof; (iii) where such dividend is declared or paid in respect of the previous year relevant to the assessment year commencing on the 1st day of April, 1967, or the 1st day of April, 1968, or the 1st day of April, 1969, the said twenty-seven and a half per cent. as reduced by ten per cent. thereof.",
+       "pdf_page": 8
+      },
+      {
+       "id": "preference-shares-regulation-dividends-1960/sch1/2/explanation-1",
+       "kind": "explanation",
+       "text": "For the removal of doubts it is hereby declared that any reference in this section to deduction made from a dividend on account of the income-tax payable by the company does not include any amount deducted by the company from that dividend under section 194 of the Income-tax, 1961 (43 of 1961).”.",
+       "pdf_page": 8
+      }
+     ]
+    },
+    {
+     "id": "preference-shares-regulation-dividends-1960/sch1/3",
+     "kind": "entry",
+     "number": "3",
+     "text": "In section 5, sub-section (2) shall be omitted.",
+     "pdf_page": 8
+    },
+    {
+     "id": "preference-shares-regulation-dividends-1960/sch1/4",
+     "kind": "entry",
+     "number": "4",
+     "text": "Section 6 shall be omitted.]",
+     "pdf_page": 8
+    }
+   ]
+  }
+ ]
+}

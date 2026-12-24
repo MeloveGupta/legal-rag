@@ -1,0 +1,913 @@
+{
+ "id": "anti-hijacking-2016",
+ "title": "The Anti-Hijacking Act, 2016",
+ "cite_as": "Anti-Hijacking Act, 2016",
+ "aliases": [
+  "Anti-Hijacking Act"
+ ],
+ "act_number": "30 of 2016",
+ "year": 2016,
+ "status": "in_force",
+ "in_force_from": "2017-07-05",
+ "source": {
+  "url": "https://indiacode.gov.in/server/api/core/bitstreams/67637a27-1c65-4222-b2e7-16fb1de35ef6/content",
+  "publisher": "India Code, Legislative Department, Government of India",
+  "sha256": "538a097c192e9f6b238f84a9c1015c00c98129cafc4716627e0a558e72349991",
+  "retrieved_on": "2026-12-24"
+ },
+ "printed_contents": [
+  {
+   "number": "1",
+   "heading": "Short title, extent, application and commencement"
+  },
+  {
+   "number": "2",
+   "heading": "Definitions"
+  },
+  {
+   "number": "3",
+   "heading": "Hijacking"
+  },
+  {
+   "number": "4",
+   "heading": "Punishment for hijacking"
+  },
+  {
+   "number": "5",
+   "heading": "Punishment for acts of violence connected with hijacking"
+  },
+  {
+   "number": "6",
+   "heading": "Conferment of powers of investigations, etc"
+  },
+  {
+   "number": "7",
+   "heading": "Jurisdiction"
+  },
+  {
+   "number": "8",
+   "heading": "Designated Court"
+  },
+  {
+   "number": "9",
+   "heading": "Offences triable by Designated Court"
+  },
+  {
+   "number": "10",
+   "heading": "Application of Code to proceedings before Designated Court"
+  },
+  {
+   "number": "11",
+   "heading": "Provisions as to extradition"
+  },
+  {
+   "number": "12",
+   "heading": "Provision as to bail"
+  },
+  {
+   "number": "13",
+   "heading": "Contracting parties to Convention"
+  },
+  {
+   "number": "14",
+   "heading": "Power to treat certain aircraft to be registered in Convention countries"
+  },
+  {
+   "number": "15",
+   "heading": "Previous sanction necessary for prosecution"
+  },
+  {
+   "number": "16",
+   "heading": "Presumption as to offences under sections 3 and 5"
+  },
+  {
+   "number": "17",
+   "heading": "Protection of action taken in good faith"
+  },
+  {
+   "number": "18",
+   "heading": "Powers of investigating officers to seize or attach property"
+  },
+  {
+   "number": "19",
+   "heading": "Confiscation and forfeiture of property"
+  },
+  {
+   "number": "20",
+   "heading": "General power to make rules"
+  },
+  {
+   "number": "21",
+   "heading": "Repeal and savings"
+  }
+ ],
+ "provisions": [
+  {
+   "id": "anti-hijacking-2016/preamble",
+   "kind": "preamble",
+   "text": "An Act to give effect to the Convention for the Suppression of Unlawful Seizure of Aircraft and for matters connected therewith. WHEREAS a Convention for the Suppression of Unlawful Seizure of Aircraft was signed at The Hague on the 16th day of December, 1970; AND WHEREAS India acceded to the said Convention and enacted the Anti-Hijacking Act, 1982 (65 of 1982) to give effect to the provisions of the Convention; AND WHEREAS India has signed the Protocol Supplementary to the Convention at Beijing on the 10th day of September, 2010 which deals with unlawful acts against Civil Aviation by new types of threats which require comprehensive amendments to the said Act; AND WHEREAS it is considered expedient that the unlawful acts of seizure or exercise of control of aircraft which jeopardize safety of persons and property is a matter of great concern to be addressed effectively by making suitable provisions for giving effect to the Convention and the Protocol and for matters connected therewith. BE it enacted by Parliament in the Sixty-seventh Year of the Republic of India as follows:––",
+   "pdf_page": 4
+  },
+  {
+   "id": "anti-hijacking-2016/ch1",
+   "kind": "chapter",
+   "number": "I",
+   "heading": "PRELIMINARY",
+   "pdf_page": 4,
+   "children": [
+    {
+     "id": "anti-hijacking-2016/s1",
+     "kind": "section",
+     "number": "1",
+     "heading": "Short title, extent, application and commencement",
+     "pdf_page": 4,
+     "children": [
+      {
+       "id": "anti-hijacking-2016/s1/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "This Act may be called the Anti-Hijacking Act, 2016.",
+       "pdf_page": 4
+      },
+      {
+       "id": "anti-hijacking-2016/s1/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "It extends to the whole of India and, save as otherwise provided in this Act, it applies also to any offence thereunder committed outside India by any person.",
+       "pdf_page": 4
+      },
+      {
+       "id": "anti-hijacking-2016/s1/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "It shall come into force on such date as the Central Government may, by notification in the Official Gazette, appoint.",
+       "pdf_page": 4,
+       "amendment_notes": [
+        "5th July, 2017, vide Notifn. No. G.S.R. 827(E), dated 5th July, 2017, see Gazette of India, Part II, s. 3(i)."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "anti-hijacking-2016/s2",
+     "kind": "section",
+     "number": "2",
+     "heading": "Definitions",
+     "text": "In this Act, unless the context otherwise requires,––",
+     "pdf_page": 4,
+     "children": [
+      {
+       "id": "anti-hijacking-2016/s2/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "“Agency” means the National Investigation Agency constituted under section 3 of the National Investigation Agency Act, 2008 (34 of 2008);",
+       "pdf_page": 4
+      },
+      {
+       "id": "anti-hijacking-2016/s2/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "“aircraft” means any aircraft, whether or not registered in India, other than a military aircraft or an aircraft used in customs or police service;",
+       "pdf_page": 4
+      },
+      {
+       "id": "anti-hijacking-2016/s2/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "“aircraft registered in India” means an aircraft which is for the time being registered in India;",
+       "pdf_page": 4
+      },
+      {
+       "id": "anti-hijacking-2016/s2/d",
+       "kind": "clause",
+       "number": "d",
+       "text": "“Convention country” means a country in which the Hague Convention is for the time being in force;",
+       "pdf_page": 4
+      },
+      {
+       "id": "anti-hijacking-2016/s2/e",
+       "kind": "clause",
+       "number": "e",
+       "text": "“Hague Convention” means the Convention for the Suppression of Unlawful Seizure of Aircraft signed at The Hague on the 16th day of December, 1970 and includes the Protocol Supplementary to the Convention signed at Beijing on the 10th day of September, 2010;",
+       "pdf_page": 4
+      },
+      {
+       "id": "anti-hijacking-2016/s2/f",
+       "kind": "clause",
+       "number": "f",
+       "text": "“hostage” means a passenger or a crew member of an aircraft or any security personnel on board the aircraft or a ground support staff involved in the maintenance of the aircraft, who is unlawfully seized or detained without his consent, or with his consent obtained by fraud or duress, by an individual or by a group of persons, during the transit of an aircraft or when it is stationed at an airport, with an intention to secure any demand or fulfilment of any condition made by such individual or such group of persons;",
+       "pdf_page": 4
+      },
+      {
+       "id": "anti-hijacking-2016/s2/g",
+       "kind": "clause",
+       "number": "g",
+       "text": "“military aircraft” means an aircraft of the naval, military, air force or any other armed forces of any country and includes every aircraft commanded for the time being by a person in any such force detailed for the purpose;",
+       "pdf_page": 5
+      },
+      {
+       "id": "anti-hijacking-2016/s2/h",
+       "kind": "clause",
+       "number": "h",
+       "text": "“notification” means a notification published in the Official Gazette;",
+       "pdf_page": 5
+      },
+      {
+       "id": "anti-hijacking-2016/s2/i",
+       "kind": "clause",
+       "number": "i",
+       "text": "“security personnel” means security personnel deployed by the Central Government or appointed by any agency authorised by that Government to ensure security of civil aviation against acts of unlawful interference.",
+       "pdf_page": 5,
+       "children": [
+        {
+         "id": "anti-hijacking-2016/s2/i/explanation-1",
+         "kind": "explanation",
+         "text": "for the purposes of this clause “acts of unlawful interference” means acts or attempted acts to jeopardize the safety of civil aviation and air transport, including–– (i) unlawful seizure of aircraft in flight;",
+         "pdf_page": 5
+        }
+       ]
+      },
+      {
+       "id": "anti-hijacking-2016/s2/ii",
+       "kind": "clause",
+       "number": "ii",
+       "text": "unlawful seizure of aircraft on the ground;",
+       "pdf_page": 5
+      },
+      {
+       "id": "anti-hijacking-2016/s2/iii",
+       "kind": "clause",
+       "number": "iii",
+       "text": "hostage-taking on board aircraft or on aerodromes;",
+       "pdf_page": 5
+      },
+      {
+       "id": "anti-hijacking-2016/s2/iv",
+       "kind": "clause",
+       "number": "iv",
+       "text": "forcible intrusion on board aircraft, at an aerodrome or on the premises on an aeronautical facility;",
+       "pdf_page": 5
+      },
+      {
+       "id": "anti-hijacking-2016/s2/v",
+       "kind": "clause",
+       "number": "v",
+       "text": "introduction on board an aircraft or at an aerodrome, of a weapon, explosive or other hazardous device, article or substances intended for criminal purposes;",
+       "pdf_page": 5
+      },
+      {
+       "id": "anti-hijacking-2016/s2/vi",
+       "kind": "clause",
+       "number": "vi",
+       "text": "communication of false information with a view to jeopardize the safety of an aircraft in flight or on the ground, of passengers, crew, ground personnel or the general public, at an aerodrome or on the premises of a civil aviation facility.",
+       "pdf_page": 5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "anti-hijacking-2016/ch2",
+   "kind": "chapter",
+   "number": "II",
+   "heading": "HIJACKING AND CONNECTED OFFENCES",
+   "pdf_page": 5,
+   "children": [
+    {
+     "id": "anti-hijacking-2016/s3",
+     "kind": "section",
+     "number": "3",
+     "heading": "Hijacking",
+     "pdf_page": 5,
+     "children": [
+      {
+       "id": "anti-hijacking-2016/s3/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "Whoever unlawfully and intentionally seizes or exercises control of an aircraft in service by force or threat thereof, or by coercion, or by any other form of intimidation, or by any technological means, commits the offence of hijacking.",
+       "pdf_page": 5
+      },
+      {
+       "id": "anti-hijacking-2016/s3/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "A person shall also be deemed to have committed the offence of hijacking specified in sub-section (1), if, such person––",
+       "pdf_page": 5,
+       "children": [
+        {
+         "id": "anti-hijacking-2016/s3/2/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "makes a threat to commit such offence or unlawfully and intentionally causes any person to receive such threat under circumstances which indicate that the threat is credible; or",
+         "pdf_page": 5
+        },
+        {
+         "id": "anti-hijacking-2016/s3/2/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "attempts to commit or abets the commission of such offence; or",
+         "pdf_page": 5
+        },
+        {
+         "id": "anti-hijacking-2016/s3/2/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "organises or directs others to commit such offence or the offence specified in clause (a) or clause (b) above;",
+         "pdf_page": 5
+        },
+        {
+         "id": "anti-hijacking-2016/s3/2/d",
+         "kind": "clause",
+         "number": "d",
+         "text": "participates as an accomplice in such offence or the offence specified in clause (a) or clause (b) above;",
+         "pdf_page": 5
+        },
+        {
+         "id": "anti-hijacking-2016/s3/2/e",
+         "kind": "clause",
+         "number": "e",
+         "text": "unlawfully and intentionally assists another person to evade investigation, prosecution or punishment, knowing that such person has committed any such offence or the offence specified in clause (a) or clause (b) or clause (c) or clause (d) above, or that such person is wanted for criminal prosecution by law enforcement authorities for such an offence or has been sentenced for such an offence.",
+         "pdf_page": 5
+        }
+       ]
+      },
+      {
+       "id": "anti-hijacking-2016/s3/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "A person also commits the offence of hijacking, when committed intentionally, whether or not any of the offences specified in sub-section (1) or in clause (a) of sub-section (2) is actually committed or attempted, either or both of the following:––",
+       "pdf_page": 5,
+       "children": [
+        {
+         "id": "anti-hijacking-2016/s3/3/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "agreeing with one or more other persons to commit an offence specified in sub-section (1) or in clause (a) of sub-section (2), involving an act undertaken by one of the participants in furtherance of the agreement; or",
+         "pdf_page": 5
+        },
+        {
+         "id": "anti-hijacking-2016/s3/3/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "contributing in any manner to the commission of an offence specified in sub-section (1) or in clause (a) of sub-section (2) by a group of persons acting with a common purpose and such contribution shall either––",
+         "pdf_page": 6,
+         "children": [
+          {
+           "id": "anti-hijacking-2016/s3/3/b/i",
+           "kind": "subclause",
+           "number": "i",
+           "text": "be made with the aim of furthering the general criminal activity or purpose of the group, where such activity or purpose involves the commission of such an offence; or",
+           "pdf_page": 6
+          },
+          {
+           "id": "anti-hijacking-2016/s3/3/b/ii",
+           "kind": "subclause",
+           "number": "ii",
+           "text": "be made in the knowledge of the intention of the group to commit such offence.",
+           "pdf_page": 6
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "anti-hijacking-2016/s3/4",
+       "kind": "subsection",
+       "number": "4",
+       "text": "For the purposes of this Act, an aircraft shall be considered to be “in service” from the beginning of the pre-flight preparation of the aircraft by ground personnel or by the crew for a specific flight until twenty-four hours after any landing and in the case of a forced landing, the flight shall be deemed to continue until the competent authorities take over the responsibility for the aircraft and for persons and property on board.",
+       "pdf_page": 6
+      }
+     ]
+    },
+    {
+     "id": "anti-hijacking-2016/s4",
+     "kind": "section",
+     "number": "4",
+     "heading": "Punishment for hijacking",
+     "text": "Whoever commits the offence of hijacking shall be punished––",
+     "pdf_page": 6,
+     "children": [
+      {
+       "id": "anti-hijacking-2016/s4/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "with death where such offence results in the death of a hostage or of a security personnel or of any person not involved in the offence, as a direct consequence of the office of hijacking; or",
+       "pdf_page": 6
+      },
+      {
+       "id": "anti-hijacking-2016/s4/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "with imprisonment for life which shall mean imprisonment for the remainder of that person's natural life and with fine, and the movable and immovable property of such person shall also be liable to be confiscated.",
+       "pdf_page": 6
+      }
+     ]
+    },
+    {
+     "id": "anti-hijacking-2016/s5",
+     "kind": "section",
+     "number": "5",
+     "heading": "Punishment for acts of violence connected with hijacking",
+     "text": "Whoever, being a person committing the offence of hijacking of an aircraft, commits, in connection with such offence, any act of violence against any passenger or member of the crew of such aircraft, shall be punished with the same punishment with which he would have been punishable under any law for the time being in force in India if such act had been committed in India.",
+     "pdf_page": 6
+    },
+    {
+     "id": "anti-hijacking-2016/s6",
+     "kind": "section",
+     "number": "6",
+     "heading": "Conferment of powers of investigations, etc",
+     "pdf_page": 6,
+     "children": [
+      {
+       "id": "anti-hijacking-2016/s6/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "For the purposes of this Act, the Central Government may, notwithstanding anything contained in the Code of Criminal Procedure, 1973 (2 of 1974), by notification, confer on any officer of the Central Government or any officer of the Agency, powers of arrest, investigation and prosecution exercisable by a police officer under the said Code.",
+       "pdf_page": 6
+      },
+      {
+       "id": "anti-hijacking-2016/s6/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "All officers of police and all officers of Government are hereby required and empowered to assist the officer of the Central Government referred to in sub-section (1) in the execution of the provisions of this Act.",
+       "pdf_page": 6
+      }
+     ]
+    },
+    {
+     "id": "anti-hijacking-2016/s7",
+     "kind": "section",
+     "number": "7",
+     "heading": "Jurisdiction",
+     "pdf_page": 6,
+     "children": [
+      {
+       "id": "anti-hijacking-2016/s7/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "Subject to the provisions of sub-section (2), where an offence under section 3 or section 5 is committed outside India, the person committing such offence may be dealt with in respect thereof as if such offence had been committed at any place within India at which he may be found.",
+       "pdf_page": 6
+      },
+      {
+       "id": "anti-hijacking-2016/s7/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "No Court shall take cognizance of an offence punishable under section 3 or section 5 which is committed outside India unless,––",
+       "pdf_page": 6,
+       "children": [
+        {
+         "id": "anti-hijacking-2016/s7/2/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "such offence is committed within the territory of India;",
+         "pdf_page": 6
+        },
+        {
+         "id": "anti-hijacking-2016/s7/2/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "such offence is committed against or on board an aircraft registered in India;",
+         "pdf_page": 6
+        },
+        {
+         "id": "anti-hijacking-2016/s7/2/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "such offence is committed on board and the aircraft in which the offence is committed lands in India with the alleged offender still on board;",
+         "pdf_page": 6
+        },
+        {
+         "id": "anti-hijacking-2016/s7/2/d",
+         "kind": "clause",
+         "number": "d",
+         "text": "such offence is committed against or on board an aircraft which is for the time being leased without crew to a lessee who has his principal place of business or where he has no such place of business, his permanent residence is in India;",
+         "pdf_page": 6
+        },
+        {
+         "id": "anti-hijacking-2016/s7/2/e",
+         "kind": "clause",
+         "number": "e",
+         "text": "such offence is committed by or against a citizen of India;",
+         "pdf_page": 6
+        },
+        {
+         "id": "anti-hijacking-2016/s7/2/f",
+         "kind": "clause",
+         "number": "f",
+         "text": "such offence is committed by a stateless person whose habitual residence is in the territory of India;",
+         "pdf_page": 6
+        },
+        {
+         "id": "anti-hijacking-2016/s7/2/g",
+         "kind": "clause",
+         "number": "g",
+         "text": "such offence is committed by the alleged offender who is present in India but not extradited under section 11.",
+         "pdf_page": 7
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "anti-hijacking-2016/s8",
+     "kind": "section",
+     "number": "8",
+     "heading": "Designated Court",
+     "pdf_page": 7,
+     "children": [
+      {
+       "id": "anti-hijacking-2016/s8/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "For the purpose of providing for speedy trial, the State Government shall, with the concurrence of the Chief Justice of the High Court, by notification, specify a Court of Sessions to be a Designated Court for such area or areas as may be specified in the notification.",
+       "pdf_page": 7
+      },
+      {
+       "id": "anti-hijacking-2016/s8/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Notwithstanding the provisions of sub-section (1), the Special Court Constituted under section 11 or, as the case may be, under section 22 of the National Investigation Agency Act, 2008 (34 of 2008) shall be the Designated Court for the purposes of this Act in case where the power of arrest, investigation and prosecution is exercised by the Agency under sub-section (1) of section 6.",
+       "pdf_page": 7
+      },
+      {
+       "id": "anti-hijacking-2016/s8/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "Notwithstanding anything contained in the Code of Criminal Procedure, 1973 (2 of 1974), a Designated Court shall, as far as practicable, hold the trial on a day-to-day basis.",
+       "pdf_page": 7
+      }
+     ]
+    },
+    {
+     "id": "anti-hijacking-2016/s9",
+     "kind": "section",
+     "number": "9",
+     "heading": "Offences triable by Designated Court",
+     "pdf_page": 7,
+     "children": [
+      {
+       "id": "anti-hijacking-2016/s9/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "Notwithstanding anything contained in the Code of Criminal Procedure, 1973 (2 of 1974),––",
+       "pdf_page": 7,
+       "children": [
+        {
+         "id": "anti-hijacking-2016/s9/1/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "all offences under this Act shall be triable by the Designated Court referred to in section 8.",
+         "pdf_page": 7
+        },
+        {
+         "id": "anti-hijacking-2016/s9/1/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "where a person who is accused or suspected of the commission of an offence under this Act is forwarded to the Magistrate under sub-section (2) or sub-section (2A) of section 167 of the Code of Criminal Procedure, 1973 (2 of 1974), such Magistrate may authorise detention of such person in such custody, as he thinks fit, for a period not exceeding thirty days in the whole, where such Magistrate is a Judicial Magistrate, and seven days in the whole, where such Magistrate is an Executive Magistrate:",
+         "pdf_page": 7,
+         "children": [
+          {
+           "id": "anti-hijacking-2016/s9/1/b/proviso-1",
+           "kind": "proviso",
+           "text": "Provided that the Magistrate may, if he considers that the detention of such person is not required,–– (i) when such person is forwarded to him as aforesaid; or (ii) upon or at any time before the expiry of the period of detention authorised by him, he shall order such person to be forwarded to the Designated Court having jurisdiction;",
+           "pdf_page": 7
+          }
+         ]
+        },
+        {
+         "id": "anti-hijacking-2016/s9/1/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "the Designated Court may exercise, in relation to the person forwarded to it under clause (b), the same power which a Magistrate having jurisdiction to try a case may exercise under section 167 of the Code of Criminal Procedure, 1973 (2 of 1974), in relation to an accused person in such case who has been forwarded to him under that section;",
+         "pdf_page": 7
+        },
+        {
+         "id": "anti-hijacking-2016/s9/1/d",
+         "kind": "clause",
+         "number": "d",
+         "text": "the Designated Court may, upon perusal of the report filled by the Agency or a complaint made by an officer of the Central Government, or the State Government, as the case may be, authorised in this behalf, take cognizance of the offence without the accused being committed to it for trial.",
+         "pdf_page": 7
+        }
+       ]
+      },
+      {
+       "id": "anti-hijacking-2016/s9/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "When trying an offence under this Act, a Designated Court may also try an offence other than an offence under this Act, which the accused may, under the Code of Criminal Procedure, 1973 (2 of 1974), be charged at the same trial.",
+       "pdf_page": 7
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "anti-hijacking-2016/ch3",
+   "kind": "chapter",
+   "number": "III",
+   "heading": "MISCELLANEOUS",
+   "pdf_page": 7,
+   "children": [
+    {
+     "id": "anti-hijacking-2016/s10",
+     "kind": "section",
+     "number": "10",
+     "heading": "Application of Code to proceedings before Designated Court",
+     "text": "Save as otherwise provided in this Act, the provisions of the Code of Criminal Procedure, 1973 (2 of 1974) shall apply to the proceedings before a Designated Court and the person conducting a prosecution before a Designated Court shall be deemed to be a Public Prosecutor.",
+     "pdf_page": 7
+    },
+    {
+     "id": "anti-hijacking-2016/s11",
+     "kind": "section",
+     "number": "11",
+     "heading": "Provisions as to extradition",
+     "pdf_page": 7,
+     "children": [
+      {
+       "id": "anti-hijacking-2016/s11/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The offences under section 3 and section 5 shall be deemed to have been included as extraditable offences and provided for in all the extradition treaties made by India with Convention countries and which extend to, and are binding on, India on the date of commencement of this Act.",
+       "pdf_page": 7
+      },
+      {
+       "id": "anti-hijacking-2016/s11/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "For the purposes of the application of the Extradition Act, 1962 (34 of 1962) to offences under this Act, any aircraft registered in a Convention country shall, at any time while that aircraft is in service, be deemed to be within the jurisdiction of that country, whether or not it is for the time being also within the jurisdiction of any other country.",
+       "pdf_page": 8
+      },
+      {
+       "id": "anti-hijacking-2016/s11/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "None of the offences mentioned in section 3 shall be regarded, for the purposes of extradition or mutual legal assistance, as a political offence or as an offence connected with a political offence or as an offence inspired by political motives and a request for extradition or for mutual legal assistance based on such an offence shall not be refused on the sole ground that it concerns a political offence or an offence connected with a political offence or an offence inspired by political motives.",
+       "pdf_page": 8
+      }
+     ]
+    },
+    {
+     "id": "anti-hijacking-2016/s12",
+     "kind": "section",
+     "number": "12",
+     "heading": "Provision as to bail",
+     "pdf_page": 8,
+     "children": [
+      {
+       "id": "anti-hijacking-2016/s12/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "Notwithstanding anything contained in the Code of Criminal Procedure, 1973 (2 of 1974), no person accused of an offence punishable under this Act shall, if in custody, be released on bail or on his own bond, unless,––",
+       "pdf_page": 8,
+       "children": [
+        {
+         "id": "anti-hijacking-2016/s12/1/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "the Public Prosecutor has been given an opportunity to oppose the application for such release; and",
+         "pdf_page": 8
+        },
+        {
+         "id": "anti-hijacking-2016/s12/1/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "where Public Prosecutor opposes the application, the Designated Court is satisfied that there are reasonable grounds for believing that he is not guilty of such offence and that he is not likely to commit any offence while on bail.",
+         "pdf_page": 8
+        }
+       ]
+      },
+      {
+       "id": "anti-hijacking-2016/s12/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The limitations on granting of bail as specified in sub-section (1) are in addition to the limitation under the Code of Criminal Procedure, 1973 (2 of 1974), or any other law for the time being in force, on granting bail.",
+       "pdf_page": 8
+      },
+      {
+       "id": "anti-hijacking-2016/s12/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "Nothing contained in this section shall be deemed to affect the special powers of the High Court regarding bail under section 439 of the Code of Criminal Procedure, 1973 (2 of 1974).",
+       "pdf_page": 8
+      }
+     ]
+    },
+    {
+     "id": "anti-hijacking-2016/s13",
+     "kind": "section",
+     "number": "13",
+     "heading": "Contracting parties to Convention",
+     "text": "The Central Government may, by notification, certify as to who are the contracting parties to the Hague Convention and to what extent they have availed themselves of the provisions of the Convention, and any such notification shall be conclusive evidence of the matters certified therein.",
+     "pdf_page": 8
+    },
+    {
+     "id": "anti-hijacking-2016/s14",
+     "kind": "section",
+     "number": "14",
+     "heading": "Power to treat certain aircraft to be registered in Convention countries",
+     "pdf_page": 8,
+     "children": [
+      {
+       "id": "anti-hijacking-2016/s14/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "If the Central Government is satisfied that the requirements of sub-section (2) have been satisfied in relation to any aircraft, it may, by notification, direct that such aircraft shall, for the purposes of this Act, be treated as registered in such Convention country as may be specified in the notification.",
+       "pdf_page": 8
+      },
+      {
+       "id": "anti-hijacking-2016/s14/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Where the Convention countries establish joint air transport operating organisations or international operating agencies, which operate aircraft which are subject to joint or international registration, shall, by appropriate means, designate for each aircraft, the country among them which shall exercise the jurisdiction and have the attributes of the country of registry for the purposes of the Convention and shall give notice thereof to the Secretary General of the International Civil Aviation Organisation who shall communicate the notice to all Convention countries.",
+       "pdf_page": 8
+      }
+     ]
+    },
+    {
+     "id": "anti-hijacking-2016/s15",
+     "kind": "section",
+     "number": "15",
+     "heading": "Previous sanction necessary for prosecution",
+     "text": "No prosecution for an offence under this Act shall be instituted except with the previous sanction of the Central Government.",
+     "pdf_page": 8
+    },
+    {
+     "id": "anti-hijacking-2016/s16",
+     "kind": "section",
+     "number": "16",
+     "heading": "Presumption as to offences under sections 3 and 5",
+     "text": "In a prosecution for an offence under section 3 or section 5, if it is proved that––",
+     "pdf_page": 8,
+     "children": [
+      {
+       "id": "anti-hijacking-2016/s16/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "the arms, ammunitions or explosives were recovered from the possession of the accused and there is reason to believe that such arms, ammunitions or explosives of similar nature were used in the commission of such offence; or",
+       "pdf_page": 8
+      },
+      {
+       "id": "anti-hijacking-2016/s16/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "there is evidence of use of force, threat of force or any other form of intimidation caused to the crew or passengers in connection with the commission of such offence, the Designated Court shall presume, unless the contrary is proved, that the accused has committed such offence.",
+       "pdf_page": 8
+      }
+     ]
+    },
+    {
+     "id": "anti-hijacking-2016/s17",
+     "kind": "section",
+     "number": "17",
+     "heading": "Protection of action taken in good faith",
+     "pdf_page": 9,
+     "children": [
+      {
+       "id": "anti-hijacking-2016/s17/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "No suit, prosecution or other legal proceeding shall lie against any person for anything which is in good faith done or intended to be done in pursuance of the provisions of this Act.",
+       "pdf_page": 9
+      },
+      {
+       "id": "anti-hijacking-2016/s17/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "No suit or other legal proceeding shall lie against the Central Government for any damage caused or likely to be caused for anything which is in good faith done or intended to be done in pursuance of the provisions of this Act.",
+       "pdf_page": 9
+      }
+     ]
+    },
+    {
+     "id": "anti-hijacking-2016/s18",
+     "kind": "section",
+     "number": "18",
+     "heading": "Powers of investigating officers to seize or attach property",
+     "pdf_page": 9,
+     "children": [
+      {
+       "id": "anti-hijacking-2016/s18/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "Where any officer, referred to in section 6, while conducting an inquiry or investigation has a reason to believe that any property, movable or immovable, or both, is relatable to the commission of the offence in relation to which such inquiry or investigation is being conducted, is likely to be concealed, transferred or dealt with in any manner which will result in disposal of such property, he may make an order for seizing such property and where it is not practicable to seize such property, he may make an order of attachment directing that such property shall not be transferred or otherwise dealt with, except with the prior permission of the officer making such order, and a copy of such order shall be served on the person concerned.",
+       "pdf_page": 9
+      },
+      {
+       "id": "anti-hijacking-2016/s18/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Any order made under sub-section (1) shall have no effect unless the said order is confirmed by an order of the Designated Court, within a period of forty-eight hours of its being made.",
+       "pdf_page": 9
+      },
+      {
+       "id": "anti-hijacking-2016/s18/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "The Designated Court may either confirm or revoke the order of seizure or attachment referred to in sub-section (2).",
+       "pdf_page": 9
+      },
+      {
+       "id": "anti-hijacking-2016/s18/4",
+       "kind": "subsection",
+       "number": "4",
+       "text": "Notwithstanding the confirmation of the order by the Designated Court under sub-section (3), any person aggrieved by the order of attachment made under sub-section (1), may make an application to the Designated Court for revocation of said order within a period of thirty days from the date of confirmation of the order under sub-section (3).",
+       "pdf_page": 9
+      }
+     ]
+    },
+    {
+     "id": "anti-hijacking-2016/s19",
+     "kind": "section",
+     "number": "19",
+     "heading": "Confiscation and forfeiture of property",
+     "text": "Where any order is made by the Designated Court under section 4 for confiscation of movable or immovable property or both, of the accused, then, such property shall stand forfeited to the Government free from all encumbrances:",
+     "pdf_page": 9,
+     "children": [
+      {
+       "id": "anti-hijacking-2016/s19/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that the Designated Court may, during the period of such trial, order that all or any of the properties, movable or immovable, or both, belonging to the accused be attached, and in case such trial ends in conviction, then, the property so attached shall stand forfeited to Government free from all encumbrances.",
+       "pdf_page": 9
+      }
+     ]
+    },
+    {
+     "id": "anti-hijacking-2016/s20",
+     "kind": "section",
+     "number": "20",
+     "heading": "General power to make rules",
+     "pdf_page": 9,
+     "children": [
+      {
+       "id": "anti-hijacking-2016/s20/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The Central Government may, by notification, make rules for carrying out the provisions of this Act.",
+       "pdf_page": 9
+      },
+      {
+       "id": "anti-hijacking-2016/s20/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Every rule made under this Act by the Central Government shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty days which may be comprised in one session or in two or more successive sessions, and if, before the expiry of the session immediately following the session or the successive sessions aforesaid, both Houses agree in making any modification in the rule or both Houses agree that the rule should not be made, the rule shall thereafter have effect only in such modified form or be of no effect, as the case may be; so, however, that any such modification or annulment shall be without prejudice to the validity of anything previously done under that rule.",
+       "pdf_page": 9
+      }
+     ]
+    },
+    {
+     "id": "anti-hijacking-2016/s21",
+     "kind": "section",
+     "number": "21",
+     "heading": "Repeal and savings",
+     "pdf_page": 9,
+     "children": [
+      {
+       "id": "anti-hijacking-2016/s21/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The Anti-Hijacking Act, 1982 (65 of 1982) is hereby repealed.",
+       "pdf_page": 9
+      },
+      {
+       "id": "anti-hijacking-2016/s21/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The repeal of the said Act shall not affect––",
+       "pdf_page": 9,
+       "children": [
+        {
+         "id": "anti-hijacking-2016/s21/2/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "the previous operation of, or anything duly done or suffered under, or any action taken or purported to have been done or taken including any notification, order or notice made or issued, or any appointment, confirmation or declaration made or any authorisation granted or any document or instrument executed or any direction given, under the Act so repealed, shall, in so far as it is not inconsistent with the provisions of this Act, be deemed to have been done or taken under the corresponding provisions of this Act; or",
+         "pdf_page": 9
+        },
+        {
+         "id": "anti-hijacking-2016/s21/2/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "any right, privilege or obligation or liability acquired, accrued or incurred under the said Act; or",
+         "pdf_page": 10
+        },
+        {
+         "id": "anti-hijacking-2016/s21/2/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "any penalty, forfeiture or punishment incurred in respect of any offence under the said Act; or",
+         "pdf_page": 10
+        },
+        {
+         "id": "anti-hijacking-2016/s21/2/d",
+         "kind": "clause",
+         "number": "d",
+         "text": "any investigation, legal proceeding or remedy in respect of any such right, privilege, obligation, liability, penalty, forfeiture or punishment as aforesaid, and, any such investigation, legal proceeding or remedy may be instituted, continued or enforced and any such penalty, forfeiture or punishment may be imposed as if the said Act had not been repealed.",
+         "pdf_page": 10
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

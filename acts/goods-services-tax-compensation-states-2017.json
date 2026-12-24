@@ -1,0 +1,1044 @@
+{
+ "id": "goods-services-tax-compensation-states-2017",
+ "title": "The Goods and Services Tax (Compensation to States) Act, 2017",
+ "cite_as": "Goods and Services Tax (Compensation to States) Act, 2017",
+ "aliases": [
+  "Goods and Services Tax (Compensation to States) Act"
+ ],
+ "act_number": "15 of 2017",
+ "year": 2017,
+ "status": "in_force",
+ "in_force_from": "2017-07-01",
+ "source": {
+  "url": "https://indiacode.gov.in/server/api/core/bitstreams/5e3db301-ffce-4092-ada0-7f50a06eb7a9/content",
+  "publisher": "India Code, Legislative Department, Government of India",
+  "sha256": "9ac6669afe36187130e40db073b4755742bed537a94db58bb00a7784b998867b",
+  "retrieved_on": "2026-12-24"
+ },
+ "printed_contents": [
+  {
+   "number": "1",
+   "heading": "Short title, extent and commencement"
+  },
+  {
+   "number": "2",
+   "heading": "Definitions"
+  },
+  {
+   "number": "3",
+   "heading": "Projected growth rate"
+  },
+  {
+   "number": "4",
+   "heading": "Base year"
+  },
+  {
+   "number": "5",
+   "heading": "Base year revenue"
+  },
+  {
+   "number": "6",
+   "heading": "Projected revenue for any year"
+  },
+  {
+   "number": "7",
+   "heading": "Calculation and release of compensation"
+  },
+  {
+   "number": "8",
+   "heading": "Levy and collection of cess"
+  },
+  {
+   "number": "8A",
+   "heading": "Power not to recover cess not levied or short levied as a result of general practice"
+  },
+  {
+   "number": "9",
+   "heading": "Returns, payments and refunds"
+  },
+  {
+   "number": "10",
+   "heading": "Crediting proceeds of cess to Fund"
+  },
+  {
+   "number": "11",
+   "heading": "Other provisions relating to cess"
+  },
+  {
+   "number": "12",
+   "heading": "Power to make rules"
+  },
+  {
+   "number": "13",
+   "heading": "Laying of rules before Parliament"
+  },
+  {
+   "number": "14",
+   "heading": "Power to remove difficulties"
+  }
+ ],
+ "provisions": [
+  {
+   "id": "goods-services-tax-compensation-states-2017/preamble",
+   "kind": "preamble",
+   "text": "An Act to provide for compensation to the States for the loss of revenue arising on account of implementation of the goods and services tax in pursuance of the provisions of the Constitution (One Hundred and First Amendment) Act, 2016. BE it enacted by Parliament in the Sixty-eighth Year of the Republic of India as follows:—",
+   "pdf_page": 4
+  },
+  {
+   "id": "goods-services-tax-compensation-states-2017/s1",
+   "kind": "section",
+   "number": "1",
+   "heading": "Short title, extent and commencement",
+   "pdf_page": 4,
+   "children": [
+    {
+     "id": "goods-services-tax-compensation-states-2017/s1/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "This Act may be called the Goods and Services Tax (Compensation to States) Act, 2017.",
+     "pdf_page": 4
+    },
+    {
+     "id": "goods-services-tax-compensation-states-2017/s1/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "It extends to the whole of India.",
+     "pdf_page": 4
+    },
+    {
+     "id": "goods-services-tax-compensation-states-2017/s1/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "It shall come into force on such date as the Central Government may, by notification in the Official Gazette, appoint.",
+     "pdf_page": 4,
+     "amendment_notes": [
+      "1st July, 2017 vide notification No. G.S.R. 700 (E) dated the 28 June, 2017, see Gazette of India, Extraordinary, Part II, sec. 3(i)."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "goods-services-tax-compensation-states-2017/s2",
+   "kind": "section",
+   "number": "2",
+   "heading": "Definitions",
+   "pdf_page": 4,
+   "children": [
+    {
+     "id": "goods-services-tax-compensation-states-2017/s2/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "In this Act, unless the context otherwise requires,—",
+     "pdf_page": 4,
+     "children": [
+      {
+       "id": "goods-services-tax-compensation-states-2017/s2/1/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "“central tax” means the central goods and services tax levied and collected under the Central Goods and Services Tax Act;",
+       "pdf_page": 4
+      },
+      {
+       "id": "goods-services-tax-compensation-states-2017/s2/1/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "“Central Goods and Services Tax Act” means the Central Goods and Services Tax Act, 2017 (12 of 2017);",
+       "pdf_page": 4
+      },
+      {
+       "id": "goods-services-tax-compensation-states-2017/s2/1/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "“cess” means the goods and services tax compensation cess levied under section 8;",
+       "pdf_page": 4
+      },
+      {
+       "id": "goods-services-tax-compensation-states-2017/s2/1/d",
+       "kind": "clause",
+       "number": "d",
+       "text": "“compensation” means an amount, in the form of goods and services tax compensation, as determined under section 7;",
+       "pdf_page": 4
+      },
+      {
+       "id": "goods-services-tax-compensation-states-2017/s2/1/e",
+       "kind": "clause",
+       "number": "e",
+       "text": "“Council” means the Goods and Services Tax Council constituted under the provisions of article 279A of the Constitution;",
+       "pdf_page": 4
+      },
+      {
+       "id": "goods-services-tax-compensation-states-2017/s2/1/f",
+       "kind": "clause",
+       "number": "f",
+       "text": "“Fund” means the Goods and Services Tax Compensation Fund referred to in section 10;",
+       "pdf_page": 4
+      },
+      {
+       "id": "goods-services-tax-compensation-states-2017/s2/1/g",
+       "kind": "clause",
+       "number": "g",
+       "text": "“input tax” in relation to a taxable person, means,––",
+       "pdf_page": 4,
+       "children": [
+        {
+         "id": "goods-services-tax-compensation-states-2017/s2/1/g/i",
+         "kind": "subclause",
+         "number": "i",
+         "text": "cess charged on any supply of goods or services or both made to him;",
+         "pdf_page": 4
+        },
+        {
+         "id": "goods-services-tax-compensation-states-2017/s2/1/g/ii",
+         "kind": "subclause",
+         "number": "ii",
+         "text": "cess charged on import of goods and includes the cess payable on reverse charge basis;",
+         "pdf_page": 4
+        }
+       ]
+      },
+      {
+       "id": "goods-services-tax-compensation-states-2017/s2/1/h",
+       "kind": "clause",
+       "number": "h",
+       "text": "“Integrated Goods and Services Tax Act” means the Integrated Goods and Services Tax Act, 2017 (13 of 2017);",
+       "pdf_page": 4
+      },
+      {
+       "id": "goods-services-tax-compensation-states-2017/s2/1/i",
+       "kind": "clause",
+       "number": "i",
+       "text": "“integrated tax” means the integrated goods and services tax levied and collected under the Integrated Goods and Services Tax Act;",
+       "pdf_page": 4
+      },
+      {
+       "id": "goods-services-tax-compensation-states-2017/s2/1/j",
+       "kind": "clause",
+       "number": "j",
+       "text": "“prescribed” means prescribed by rules made, on the recommendations of the Council, under this Act;",
+       "pdf_page": 4
+      },
+      {
+       "id": "goods-services-tax-compensation-states-2017/s2/1/k",
+       "kind": "clause",
+       "number": "k",
+       "text": "“projected growth rate” means the rate of growth projected for the transition period as per section 3;",
+       "pdf_page": 4
+      },
+      {
+       "id": "goods-services-tax-compensation-states-2017/s2/1/l",
+       "kind": "clause",
+       "number": "l",
+       "text": "“Schedule” means the Schedule appended to this Act;",
+       "pdf_page": 4
+      },
+      {
+       "id": "goods-services-tax-compensation-states-2017/s2/1/m",
+       "kind": "clause",
+       "number": "m",
+       "text": "“State” means,––",
+       "pdf_page": 4,
+       "children": [
+        {
+         "id": "goods-services-tax-compensation-states-2017/s2/1/m/i",
+         "kind": "subclause",
+         "number": "i",
+         "text": "for the purposes of sections 3, 4, 5, 6 and 7 the States as defined under the Central Goods and Services Tax Act; and",
+         "pdf_page": 4
+        },
+        {
+         "id": "goods-services-tax-compensation-states-2017/s2/1/m/ii",
+         "kind": "subclause",
+         "number": "ii",
+         "text": "for the purposes of sections 8, 9, 10, 11, 12, 13 and 14 the States as defined under the Central Goods and Services Tax Act and the Union territories as defined under the Union Territories Goods and Services Tax Act;",
+         "pdf_page": 4
+        }
+       ]
+      },
+      {
+       "id": "goods-services-tax-compensation-states-2017/s2/1/n",
+       "kind": "clause",
+       "number": "n",
+       "text": "“State tax” means the State goods and services tax levied and collected under the respective State Goods and Services Tax Act;",
+       "pdf_page": 4
+      },
+      {
+       "id": "goods-services-tax-compensation-states-2017/s2/1/o",
+       "kind": "clause",
+       "number": "o",
+       "text": "“State Goods and Services Tax Act” means the law to be made by the State Legislature for levy and collection of tax by the concerned State on supply of goods or services or both;",
+       "pdf_page": 4
+      },
+      {
+       "id": "goods-services-tax-compensation-states-2017/s2/1/p",
+       "kind": "clause",
+       "number": "p",
+       "text": "“taxable supply” means a supply of goods or services or both which is chargeable to the cess under this Act;",
+       "pdf_page": 5
+      },
+      {
+       "id": "goods-services-tax-compensation-states-2017/s2/1/q",
+       "kind": "clause",
+       "number": "q",
+       "text": "“transition date” shall mean, in respect of any State, the date on which the State Goods and Services Tax Act of the concerned State comes into force;",
+       "pdf_page": 5
+      },
+      {
+       "id": "goods-services-tax-compensation-states-2017/s2/1/r",
+       "kind": "clause",
+       "number": "r",
+       "text": "“transition period” means a period of five years from the transition date; and",
+       "pdf_page": 5
+      },
+      {
+       "id": "goods-services-tax-compensation-states-2017/s2/1/s",
+       "kind": "clause",
+       "number": "s",
+       "text": "“Union Territories Goods and Services Tax Act” means the Union Territories Goods and Services Tax Act, 2017 (14 of 2017).",
+       "pdf_page": 5
+      }
+     ]
+    },
+    {
+     "id": "goods-services-tax-compensation-states-2017/s2/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "The words and expressions used and not defined in this Act but defined in the Central Goods and Services Tax Act and the Integrated Goods and Services Tax Act shall have the meanings respectively assigned to them in those Acts.",
+     "pdf_page": 5
+    }
+   ]
+  },
+  {
+   "id": "goods-services-tax-compensation-states-2017/s3",
+   "kind": "section",
+   "number": "3",
+   "heading": "Projected growth rate",
+   "text": "The projected nominal growth rate of revenue subsumed for a State during the transition period shall be fourteen per cent. per annum.",
+   "pdf_page": 5
+  },
+  {
+   "id": "goods-services-tax-compensation-states-2017/s4",
+   "kind": "section",
+   "number": "4",
+   "heading": "Base year",
+   "text": "For the purpose of calculating the compensation amount payable in any financial year during the transition period, the financial year ending 31st March, 2016, shall be taken as the base year.",
+   "pdf_page": 5
+  },
+  {
+   "id": "goods-services-tax-compensation-states-2017/s5",
+   "kind": "section",
+   "number": "5",
+   "heading": "Base year revenue",
+   "pdf_page": 5,
+   "children": [
+    {
+     "id": "goods-services-tax-compensation-states-2017/s5/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "Subject to the provision of sub-sections (2), (3), (4), (5) and (6), the base year revenue for a State shall be the sum of the revenue collected by the State and the local bodies during the base year, on account of the taxes levied by the respective State or Union and net of refunds, with respect to the following taxes, imposed by the respective State or Union, which are subsumed into goods and services tax, namely:––",
+     "pdf_page": 5,
+     "children": [
+      {
+       "id": "goods-services-tax-compensation-states-2017/s5/1/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "the value added tax, sales tax, purchase tax, tax collected on works contract, or any other tax levied by the concerned State under the erstwhile entry 54 of List-II (State List) of the Seventh Schedule to the Constitution;",
+       "pdf_page": 5
+      },
+      {
+       "id": "goods-services-tax-compensation-states-2017/s5/1/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "the central sales tax levied under the Central Sales Tax Act, 1956 (74 of 1956);",
+       "pdf_page": 5
+      },
+      {
+       "id": "goods-services-tax-compensation-states-2017/s5/1/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "the entry tax, octroi, local body tax or any other tax levied by the concerned State under the erstwhile entry 52 of List-II (State List) of the Seventh Schedule to the Constitution;",
+       "pdf_page": 5
+      },
+      {
+       "id": "goods-services-tax-compensation-states-2017/s5/1/d",
+       "kind": "clause",
+       "number": "d",
+       "text": "the taxes on luxuries, including taxes on entertainments, amusements, betting and gambling or any other tax levied by the concerned State under the erstwhile entry 62 of List-II (State List) of the Seventh Schedule to the Constitution;",
+       "pdf_page": 5
+      },
+      {
+       "id": "goods-services-tax-compensation-states-2017/s5/1/e",
+       "kind": "clause",
+       "number": "e",
+       "text": "the taxes on advertisement or any other tax levied by the concerned State under the erstwhile entry 55 of List-II (State List) of the Seventh Schedule to the Constitution;",
+       "pdf_page": 5
+      },
+      {
+       "id": "goods-services-tax-compensation-states-2017/s5/1/f",
+       "kind": "clause",
+       "number": "f",
+       "text": "the duties of excise on medicinal and toilet preparations levied by the Union but collected and retained by the concerned State Government under the erstwhile article 268 of the Constitution;",
+       "pdf_page": 5
+      },
+      {
+       "id": "goods-services-tax-compensation-states-2017/s5/1/g",
+       "kind": "clause",
+       "number": "g",
+       "text": "any cess or surcharge or fee leviable under entry 66 read with entries 52, 54, 55 and 62 of List-II of the Seventh Schedule to the Constitution by the State Government under any Act notified under sub-section (4), prior to the commencement of the provisions of the Constitution (One Hundred and First Amendment) Act, 2016:",
+       "pdf_page": 5
+      },
+      {
+       "id": "goods-services-tax-compensation-states-2017/s5/1/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that the revenue collected during the base year in a State, net of refunds, under the following taxes shall not be included in the calculation of the base year revenue for that State, namely:— (a) any taxes levied under any Act enacted under the erstwhile entry 54 of List-II (State List) of the Seventh Schedule to the Constitution, prior to the coming into force of the provisions of the Constitution (One Hundred and First Amendment) Act, 2016, on the sale or purchase of petroleum crude, high speed diesel, motor spirit (commonly known as petrol), natural gas, aviation turbine fuel and alcoholic liquor for human consumption; (b) tax levied under the Central Sales Tax Act, 1956 (74 of 1956), on the sale or purchase of petroleum crude, high speed diesel, motor spirit (commonly known as petrol), natural gas, aviation turbine fuel and alcoholic liquor for human consumption; (c) any cess imposed by the State Government on the sale or purchase of petroleum crude, high speed diesel, motor spirit (commonly known as petrol), natural gas, aviation turbine fuel and alcoholic liquor for human consumption; and (d) the entertainment tax levied by the State but collected by local bodies, under any Act enacted under the erstwhile entry 62 of List-II (State List) of the Seventh Schedule to the Constitution, prior to coming into force of the provisions of the Constitution (One Hundred and First Amendment) Act, 2016.",
+       "pdf_page": 5
+      }
+     ]
+    },
+    {
+     "id": "goods-services-tax-compensation-states-2017/s5/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "In respect of the State of Jammu and Kashmir*, the base year revenue shall include the amount of tax collected on sale of services by the said State Government during the base year.",
+     "pdf_page": 6
+    },
+    {
+     "id": "goods-services-tax-compensation-states-2017/s5/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "In respect of the States mentioned in sub-clause (g) of clause (4) of article 279A of the Constitution, the amount of revenue foregone on account of exemptions or remission given by the said State Governments to promote industrial investment in the State, with respect to such specific taxes referred to in sub-section (1), shall be included in the total base year revenue of the State, subject to such conditions as may be prescribed.",
+     "pdf_page": 6
+    },
+    {
+     "id": "goods-services-tax-compensation-states-2017/s5/4",
+     "kind": "subsection",
+     "number": "4",
+     "text": "The Acts of the Central Government and State Governments under which the specific taxes are being subsumed into the goods and services tax shall be such as may be notified.",
+     "pdf_page": 6
+    },
+    {
+     "id": "goods-services-tax-compensation-states-2017/s5/5",
+     "kind": "subsection",
+     "number": "5",
+     "text": "The base year revenue shall be calculated as per sub-sections (1), (2), (3) and (4) on the basis of the figures of revenue collected and net of refunds given in that year, as audited by the Comptroller and Auditor-General of India.",
+     "pdf_page": 6
+    },
+    {
+     "id": "goods-services-tax-compensation-states-2017/s5/6",
+     "kind": "subsection",
+     "number": "6",
+     "text": "In respect of any State, if any part of revenues mentioned in sub-sections (1), (2), (3) and (4) are not credited in the Consolidated Fund of the respective State, the same shall be included in the total base year revenue of the State, subject to such conditions as may be prescribed.",
+     "pdf_page": 6
+    }
+   ]
+  },
+  {
+   "id": "goods-services-tax-compensation-states-2017/s6",
+   "kind": "section",
+   "number": "6",
+   "heading": "Projected revenue for any year",
+   "text": "The projected revenue for any year in a State shall be calculated by applying the projected growth rate over the base year revenue of that State. Illustration.—If the base year revenue for 2015-16 for a concerned State, calculated as per section 5 is one hundred rupees, then the projected revenue for financial year 2018-19 shall be as follows— Projected Revenue for 2018-19=100 (1+14/100)",
+   "pdf_page": 6
+  },
+  {
+   "id": "goods-services-tax-compensation-states-2017/s7",
+   "kind": "section",
+   "number": "7",
+   "heading": "Calculation and release of compensation",
+   "pdf_page": 6,
+   "children": [
+    {
+     "id": "goods-services-tax-compensation-states-2017/s7/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "The compensation under this Act shall be payable to any State during the transition period.",
+     "pdf_page": 6
+    },
+    {
+     "id": "goods-services-tax-compensation-states-2017/s7/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "The compensation payable to a State shall be provisionally calculated and released at the end of every two months period, and shall be finally calculated for every financial year after the receipt of final revenue figures, as audited by the Comptroller and Auditor-General of India:",
+     "pdf_page": 6,
+     "children": [
+      {
+       "id": "goods-services-tax-compensation-states-2017/s7/2/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that in case any excess amount has been released as compensation to a State in any financial year during the transition period, as per the audited figures of revenue collected, the excess amount so released shall be adjusted against the compensation amount payable to such State in the subsequent financial year.",
+       "pdf_page": 6
+      }
+     ]
+    },
+    {
+     "id": "goods-services-tax-compensation-states-2017/s7/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "The total compensation payable for any financial year during the transition period to any State shall be calculated in the following manner, namely:––",
+     "pdf_page": 6,
+     "children": [
+      {
+       "id": "goods-services-tax-compensation-states-2017/s7/3/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "the projected revenue for any financial year during the transition period, which could have accrued to a State in the absence of the goods and services tax, shall be calculated as per section 6;",
+       "pdf_page": 6
+      },
+      {
+       "id": "goods-services-tax-compensation-states-2017/s7/3/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "the actual revenue collected by a State in any financial year during the transition period shall be—",
+       "pdf_page": 6,
+       "children": [
+        {
+         "id": "goods-services-tax-compensation-states-2017/s7/3/b/i",
+         "kind": "subclause",
+         "number": "i",
+         "text": "the actual revenue from State tax collected by the State, net of refunds given by the said State under Chapters XI and XX of the State Goods and Services Tax Act;",
+         "pdf_page": 6
+        },
+        {
+         "id": "goods-services-tax-compensation-states-2017/s7/3/b/ii",
+         "kind": "subclause",
+         "number": "ii",
+         "text": "the integrated goods and services tax apportioned to that State; and",
+         "pdf_page": 6
+        },
+        {
+         "id": "goods-services-tax-compensation-states-2017/s7/3/b/iii",
+         "kind": "subclause",
+         "number": "iii",
+         "text": "any collection of taxes on account of the taxes levied by the respective State under the Acts specified in sub-section (4) of section 5, net of refund of such taxes, as certified by the Comptroller and Auditor-General of India;",
+         "pdf_page": 6
+        }
+       ]
+      },
+      {
+       "id": "goods-services-tax-compensation-states-2017/s7/3/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "the total compensation payable in any financial year shall be the difference between the projected revenue for any financial year and the actual revenue collected by a State referred to in clause (b).",
+       "pdf_page": 6
+      }
+     ]
+    },
+    {
+     "id": "goods-services-tax-compensation-states-2017/s7/4",
+     "kind": "subsection",
+     "number": "4",
+     "text": "The loss of revenue at the end of every two months period in any year for a State during the transition period shall be calculated, at the end of the said period, in the following manner, namely:––",
+     "pdf_page": 7,
+     "children": [
+      {
+       "id": "goods-services-tax-compensation-states-2017/s7/4/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "the projected revenue that could have been earned by the State in absence of the goods and services tax till the end of the relevant two months period of the respective financial year shall be calculated on a pro-rata basis as a percentage of the total projected revenue for any financial year during the transition period, calculated in accordance with section 6. Illustration.—If the projected revenue for any year calculated in accordance with section 6 is one hundred rupees, for calculating the projected revenue that could be earned till the end of the period of ten months for the purpose of this sub-section shall be 100x(5/6) = Rs. 83.33;",
+       "pdf_page": 7
+      },
+      {
+       "id": "goods-services-tax-compensation-states-2017/s7/4/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "the actual revenue collected by a State till the end of relevant two months period in any financial year during the transition period shall be—",
+       "pdf_page": 7,
+       "children": [
+        {
+         "id": "goods-services-tax-compensation-states-2017/s7/4/b/i",
+         "kind": "subclause",
+         "number": "i",
+         "text": "the actual revenue from State tax collected by the State, net of refunds given by the State under Chapters XI and XX of the State Goods and Services Tax Act;",
+         "pdf_page": 7
+        },
+        {
+         "id": "goods-services-tax-compensation-states-2017/s7/4/b/ii",
+         "kind": "subclause",
+         "number": "ii",
+         "text": "the integrated goods and services tax apportioned to that State, as certified by the Principal Chief Controller of Accounts of the Central Board of Indirect Taxes and Customs; and",
+         "pdf_page": 7,
+         "amendment_notes": [
+          "Subs. by Act 34 of 2018, s. 2, for “Central Board of Excise and Customs” (w.e.f. 1-2-2019)."
+         ]
+        },
+        {
+         "id": "goods-services-tax-compensation-states-2017/s7/4/b/iii",
+         "kind": "subclause",
+         "number": "iii",
+         "text": "any collection of taxes levied by the said State, under the Acts specified in sub-section (4) of section 5, net of refund of such taxes;",
+         "pdf_page": 7
+        }
+       ]
+      },
+      {
+       "id": "goods-services-tax-compensation-states-2017/s7/4/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "the provisional compensation payable to any State at the end of the relevant two months period in any financial year shall be the difference between the projected revenue till the end of the relevant period in accordance with clause (a) and the actual revenue collected by a State in the said period as referred to in clause (b), reduced by the provisional compensation paid to a State till the end of the previous two months period in the said financial year during the transition period.",
+       "pdf_page": 7
+      }
+     ]
+    },
+    {
+     "id": "goods-services-tax-compensation-states-2017/s7/5",
+     "kind": "subsection",
+     "number": "5",
+     "text": "In case of any difference between the final compensation amount payable to a State calculated in accordance with the provisions of sub-section (3) upon receipt of the audited revenue figures from the Comptroller and Auditor-General of India, and the total provisional compensation amount released to a State in the said financial year in accordance with the provisions of sub-section (4), the same shall be adjusted against release of compensation to the State in the subsequent financial year.",
+     "pdf_page": 7
+    },
+    {
+     "id": "goods-services-tax-compensation-states-2017/s7/6",
+     "kind": "subsection",
+     "number": "6",
+     "text": "Where no compensation is due to be released in any financial year, and in case any excess amount has been released to a State in the previous year, this amount shall be refunded by the State to the Central Government and such amount shall be credited to the Fund in such manner as may be prescribed.",
+     "pdf_page": 7
+    }
+   ]
+  },
+  {
+   "id": "goods-services-tax-compensation-states-2017/s8",
+   "kind": "section",
+   "number": "8",
+   "heading": "Levy and collection of cess",
+   "pdf_page": 7,
+   "children": [
+    {
+     "id": "goods-services-tax-compensation-states-2017/s8/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "There shall be levied a cess on such intra-State supplies of goods or services or both, as provided for in section 9 of the Central Goods and Services Tax Act, and such inter-State supplies of goods or services or both as provided for in section 5 of the Integrated Goods and Services Tax Act, and collected in such manner as may be prescribed, on the recommendations of the Council, for the purposes of providing compensation to the States for loss of revenue arising on account of implementation of the goods and services tax with effect from the date from which the provisions of the Central Goods and Services Tax Act is brought into force, for a period of five years or for such period as may be prescribed on the recommendations of the Council:",
+     "pdf_page": 7,
+     "children": [
+      {
+       "id": "goods-services-tax-compensation-states-2017/s8/1/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that no such cess shall be leviable on supplies made by a taxable person who has decided to opt for composition levy under section 10 of the Central Goods and Services Tax Act.",
+       "pdf_page": 7
+      }
+     ]
+    },
+    {
+     "id": "goods-services-tax-compensation-states-2017/s8/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "The cess shall be levied on such supplies of goods and services as are specified in column (2) of the Schedule, on the basis of value, quantity or on such basis at such rate not exceeding the rate set forth in the corresponding entry in column (4) of the Schedule, as the Central Government may, on the recommendations of the Council, by notification in the Official Gazette, specify:",
+     "pdf_page": 7,
+     "children": [
+      {
+       "id": "goods-services-tax-compensation-states-2017/s8/2/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that where the cess is chargeable on any supply of goods or services or both with reference to their value, for each such supply the value shall be determined under section 15 of the Central Goods and Services Tax Act for all intra-State and inter-State supplies of goods or services or both:",
+       "pdf_page": 7
+      },
+      {
+       "id": "goods-services-tax-compensation-states-2017/s8/2/proviso-2",
+       "kind": "proviso",
+       "text": "Provided further that the cess on goods imported into India shall be levied and collected in accordance with the provisions of section 3 of the Customs Tariff Act, 1975 (51 of 1975), at the point when duties of customs are levied on the said goods under section 12 of the Customs Act, 1962 (52 of 1962), on a value determined under the Customs Tariff Act, 1975.",
+       "pdf_page": 7
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "goods-services-tax-compensation-states-2017/s8a",
+   "kind": "section",
+   "number": "8A",
+   "heading": "Power not to recover cess not levied or short levied as a result of general practice",
+   "text": "Notwithstanding anything contained in this Act, if the Government is satisfied that––",
+   "pdf_page": 8,
+   "amendment_notes": [
+    "Ins. by Act 15 of 2024 s. 157 (w.e.f. 1-11-2024)."
+   ],
+   "children": [
+    {
+     "id": "goods-services-tax-compensation-states-2017/s8a/a",
+     "kind": "clause",
+     "number": "a",
+     "text": "a practice was, or is, generally prevalent regarding levy of cess (including non-levy thereof) on any supply of goods or services or both; and",
+     "pdf_page": 8
+    },
+    {
+     "id": "goods-services-tax-compensation-states-2017/s8a/b",
+     "kind": "clause",
+     "number": "b",
+     "text": "such supplies were, or are, liable to,—",
+     "pdf_page": 8,
+     "children": [
+      {
+       "id": "goods-services-tax-compensation-states-2017/s8a/b/i",
+       "kind": "subclause",
+       "number": "i",
+       "text": "cess, in cases where according to the said practice, cess was not, or is not being, levied; or",
+       "pdf_page": 8
+      },
+      {
+       "id": "goods-services-tax-compensation-states-2017/s8a/b/ii",
+       "kind": "subclause",
+       "number": "ii",
+       "text": "a higher amount of cess than what was, or is being, levied, in accordance with the said practice, the Government may, on the recommendation of the Council, by notification in the Official Gazette, direct that the whole of the cess payable on such supplies, or, as the case may be, the cess in excess of that payable on such supplies, but for the said practice, shall not be required to be paid in respect of the supplies on which the cess was not, or is not being, levied, or was, or is being, short-levied, in accordance with the said practice.",
+       "pdf_page": 8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "goods-services-tax-compensation-states-2017/s9",
+   "kind": "section",
+   "number": "9",
+   "heading": "Returns, payments and refunds",
+   "pdf_page": 8,
+   "children": [
+    {
+     "id": "goods-services-tax-compensation-states-2017/s9/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "Every taxable person, making a taxable supply of goods or services or both, shall—",
+     "pdf_page": 8,
+     "children": [
+      {
+       "id": "goods-services-tax-compensation-states-2017/s9/1/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "pay the amount of cess as payable under this Act in such manner;",
+       "pdf_page": 8
+      },
+      {
+       "id": "goods-services-tax-compensation-states-2017/s9/1/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "furnish such returns in such forms, along with the returns to be filed under the Central Goods and Services Tax Act; and",
+       "pdf_page": 8
+      },
+      {
+       "id": "goods-services-tax-compensation-states-2017/s9/1/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "apply for refunds of such cess paid in such form, as may be prescribed.",
+       "pdf_page": 8
+      }
+     ]
+    },
+    {
+     "id": "goods-services-tax-compensation-states-2017/s9/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "For all purposes of furnishing of returns and claiming refunds, except for the form to be filed, the provisions of the Central Goods and Services Tax Act and the rules made thereunder, shall, as far as may be, apply in relation to the levy and collection of the cess leviable under section 8 on all taxable supplies of goods or services or both, as they apply in relation to the levy and collection of central tax on such supplies under the said Act or the rules made thereunder.",
+     "pdf_page": 8
+    }
+   ]
+  },
+  {
+   "id": "goods-services-tax-compensation-states-2017/s10",
+   "kind": "section",
+   "number": "10",
+   "heading": "Crediting proceeds of cess to Fund",
+   "pdf_page": 8,
+   "children": [
+    {
+     "id": "goods-services-tax-compensation-states-2017/s10/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "The proceeds of the cess leviable under section 8 and such other amounts as may be recommended by the Council, shall be credited to a non-lapsable Fund known as the Goods and Services Tax Compensation Fund, which shall form part of the public account of India and shall be utilised for purposes specified in the said section.",
+     "pdf_page": 8
+    },
+    {
+     "id": "goods-services-tax-compensation-states-2017/s10/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "All amounts payable to the States under section 7 shall be paid out of the Fund.",
+     "pdf_page": 8
+    },
+    {
+     "id": "goods-services-tax-compensation-states-2017/s10/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "Fifty per cent. of the amount remaining unutilised in the Fund at the end of the transition period shall be transferred to the Consolidated Fund of India as the share of Centre, and the balance fifty per cent. shall be distributed amongst the States in the ratio of their total revenues from the State tax or the Union territory goods and services tax, as the case may be, in the last year of the transition period.",
+     "pdf_page": 8
+    },
+    {
+     "id": "goods-services-tax-compensation-states-2017/s10/3a",
+     "kind": "subsection",
+     "number": "3A",
+     "text": "Notwithstanding anything contained in sub-section (3), fifty per cent. of such amount, as may be recommended by the Council, which remains unutilised in the Fund, at any point of time in any financial year during the transition period shall be transferred to the Consolidated Fund of India as the share of Centre, and the balance fifty per cent. shall be distributed amongst the States in the ratio of their base year revenue determined in accordance with the provisions of section 5:",
+     "pdf_page": 8,
+     "amendment_notes": [
+      "Ins. by Act 34 of 2018, s. 3 (w.e.f. 1-2-2019)."
+     ],
+     "children": [
+      {
+       "id": "goods-services-tax-compensation-states-2017/s10/3a/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that in case of shortfall in the amount collected in the Fund against the requirement of compensation to be released under section 7 for any two months' period, fifty per cent. of the same, but not exceeding the total amount transferred to the Centre and the States as recommended by the Council, shall be recovered from the Centre and the balance fifty per cent. from the States in the ratio of their base year revenue determined in accordance with the provisions of section 5.",
+       "pdf_page": 8
+      }
+     ]
+    },
+    {
+     "id": "goods-services-tax-compensation-states-2017/s10/4",
+     "kind": "subsection",
+     "number": "4",
+     "text": "The accounts relating to Fund shall be audited by the Comptroller and Auditor-General of India or any person appointed by him at such intervals as may be specified by him and any expenditure in connection with such audit shall be payable by the Central Government to the Comptroller and Auditor-General of India.",
+     "pdf_page": 9
+    },
+    {
+     "id": "goods-services-tax-compensation-states-2017/s10/5",
+     "kind": "subsection",
+     "number": "5",
+     "text": "The accounts of the Fund, as certified by the Comptroller and Auditor-General of India or any other person appointed by him in this behalf together with the audit report thereon shall be laid before each House of Parliament.",
+     "pdf_page": 9
+    }
+   ]
+  },
+  {
+   "id": "goods-services-tax-compensation-states-2017/s11",
+   "kind": "section",
+   "number": "11",
+   "heading": "Other provisions relating to cess",
+   "pdf_page": 9,
+   "children": [
+    {
+     "id": "goods-services-tax-compensation-states-2017/s11/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "The provisions of the Central Goods and Services Tax Act, and the rules made thereunder, including those relating to assessment, input tax credit, non-levy, short-levy, interest, appeals, offences and penalties, shall, as far as may be, mutatis mutandis, apply, in relation to the levy and collection of the cess leviable under section 8 on the intra-State supply of goods and services, as they apply in relation to the levy and collection of central tax on such intra-State supplies under the said Act or the rules made thereunder.",
+     "pdf_page": 9
+    },
+    {
+     "id": "goods-services-tax-compensation-states-2017/s11/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "The provisions of the Integrated Goods and Services Tax Act, and the rules made thereunder, including those relating to assessment, input tax credit, non-levy, short-levy, interest, appeals, offences and penalties, shall, mutatis mutandis, apply in relation to the levy and collection of the cess leviable under section 8 on the inter-State supply of goods and services, as they apply in relation to the levy and collection of integrated tax on such inter-State supplies under the said Act or the rules made thereunder:",
+     "pdf_page": 9,
+     "children": [
+      {
+       "id": "goods-services-tax-compensation-states-2017/s11/2/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that the input tax credit in respect of cess on supply of goods and services leviable under section 8, shall be utilised only towards payment of said cess on supply of goods and services leviable under the said section.",
+       "pdf_page": 9
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "goods-services-tax-compensation-states-2017/s12",
+   "kind": "section",
+   "number": "12",
+   "heading": "Power to make rules",
+   "pdf_page": 9,
+   "children": [
+    {
+     "id": "goods-services-tax-compensation-states-2017/s12/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "The Central Government shall, on the recommendations of the Council, by notification in the Official Gazette, make rules for carrying out the provisions of this Act.",
+     "pdf_page": 9
+    },
+    {
+     "id": "goods-services-tax-compensation-states-2017/s12/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "In particular, and without prejudice to the generality of the foregoing power, such rules may provide for all or any of the following matters, namely:—",
+     "pdf_page": 9,
+     "children": [
+      {
+       "id": "goods-services-tax-compensation-states-2017/s12/2/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "the conditions which were included in the total base year revenue of the States, referred to in sub-clause (g) of clause (4) of article 279A of the Constitution, under sub-section (3) of section 5;",
+       "pdf_page": 9
+      },
+      {
+       "id": "goods-services-tax-compensation-states-2017/s12/2/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "the conditions subject to which any part of revenues not credited in the Consolidated Fund of the respective State shall be included in the total base year revenue of the State, under sub-section (6) of section 5;",
+       "pdf_page": 9
+      },
+      {
+       "id": "goods-services-tax-compensation-states-2017/s12/2/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "the manner of refund of compensation by the States to the Central Government under sub-section (6) of section 7;",
+       "pdf_page": 9
+      },
+      {
+       "id": "goods-services-tax-compensation-states-2017/s12/2/d",
+       "kind": "clause",
+       "number": "d",
+       "text": "the manner of levy and collection of cess and the period of its imposition under sub-section (1) of section 8;",
+       "pdf_page": 9
+      },
+      {
+       "id": "goods-services-tax-compensation-states-2017/s12/2/e",
+       "kind": "clause",
+       "number": "e",
+       "text": "the manner and forms for payment of cess, furnishing of returns and refund of cess under sub-section (1) of section 9; and",
+       "pdf_page": 9
+      },
+      {
+       "id": "goods-services-tax-compensation-states-2017/s12/2/f",
+       "kind": "clause",
+       "number": "f",
+       "text": "any other matter which is to be, or may be, prescribed, or in respect of which provision is to be made, by rules.",
+       "pdf_page": 9
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "goods-services-tax-compensation-states-2017/s13",
+   "kind": "section",
+   "number": "13",
+   "heading": "Laying of rules before Parliament",
+   "text": "Every rule made under this Act by the Central Government shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty days which may be comprised in one session or in two or more successive sessions, and if, before the expiry of the session immediately following the session or the successive sessions aforesaid, both Houses agree in making any modification in the rule or both Houses agree that the rule should not be made, the rule shall thereafter have effect only in such modified form or be of no effect, as the case may be; so, however, that any such modification or annulment shall be without prejudice to the validity of anything previously done under that rule.",
+   "pdf_page": 9
+  },
+  {
+   "id": "goods-services-tax-compensation-states-2017/s14",
+   "kind": "section",
+   "number": "14",
+   "heading": "Power to remove difficulties",
+   "pdf_page": 9,
+   "children": [
+    {
+     "id": "goods-services-tax-compensation-states-2017/s14/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "If any difficulty arises in giving effect to the provisions of this Act, the Central Government may, on the recommendations of the Council, by order published in the Official Gazette, make such provisions, not inconsistent with the provisions of this Act, as appear to it to be necessary or expedient for removing the difficulty:",
+     "pdf_page": 9,
+     "children": [
+      {
+       "id": "goods-services-tax-compensation-states-2017/s14/1/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that no order shall be made under this section after the expiry of five years from the commencement of this Act.",
+       "pdf_page": 10,
+       "amendment_notes": [
+        "Subs. by Act 12 of 2020, s. 140, for “three years” (w.e.f. 27-3-2020)."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "goods-services-tax-compensation-states-2017/s14/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "Every order made under this section shall, as soon as may be after it is made, be laid before each House of Parliament. ________",
+     "pdf_page": 10
+    }
+   ]
+  },
+  {
+   "id": "goods-services-tax-compensation-states-2017/sch1",
+   "kind": "schedule",
+   "text": "[See section 8 (2)]",
+   "pdf_page": 11,
+   "children": [
+    {
+     "id": "goods-services-tax-compensation-states-2017/sch1/1",
+     "kind": "entry",
+     "number": "1",
+     "text": "In this Schedule, reference to a “tariff item”, “heading”, “sub-heading” and “Chapter”, wherever they occur, shall mean respectively a tariff item, heading, sub-heading and Chapter in the First Schedule to the Customs Tariff Act, 1975 (51 of 1975).",
+     "pdf_page": 11
+    },
+    {
+     "id": "goods-services-tax-compensation-states-2017/sch1/2",
+     "kind": "entry",
+     "number": "2",
+     "text": "The rules for the interpretation of the First Schedule to the Customs Tariff Act, 1975 (51 of 1975), the section and Chapter Notes and the General Explanatory Notes of the First Schedule shall, so far as may be, apply to the interpretation of this Schedule. S. No. Description of supply of goods or Tariff item, heading, The maximum rate at services sub-heading, Chapter, or which goods and services supply of goods or tax compensation cess services, as the case may may be collected be",
+     "pdf_page": 11,
+     "children": [
+      {
+       "id": "goods-services-tax-compensation-states-2017/sch1/2/1",
+       "kind": "subsection",
+       "number": "1",
+       "pdf_page": 11
+      },
+      {
+       "id": "goods-services-tax-compensation-states-2017/sch1/2/2",
+       "kind": "subsection",
+       "number": "2",
+       "pdf_page": 11
+      },
+      {
+       "id": "goods-services-tax-compensation-states-2017/sch1/2/3",
+       "kind": "subsection",
+       "number": "3",
+       "pdf_page": 11
+      },
+      {
+       "id": "goods-services-tax-compensation-states-2017/sch1/2/4",
+       "kind": "subsection",
+       "number": "4",
+       "text": "1. Pan Masala. 2106 90 20 fifty-one per cent. of retail sale price per unit 2. Tobacco and manufactured tobacco 24 Four thousand one substitutes, including tobacco hundred and seventy products. rupees per thousand sticks or two hundred and ninety per cent. ad valorem or a combination thereof, but not exceeding four thousand one hundred and seventy rupees per thousand sticks plus two hundred and ninety per cent. ad valorem or hundred per cent. of retail sale price per unit.",
+       "pdf_page": 11,
+       "amendment_notes": [
+        "Subs. by Act 8 of 2023, s. 163, for “One hundred and thirty-five per cent. ad valorem” (w.e.f. 1-4-2023).",
+        "Subs. by s. 163, ibid., for certain words (w.e.f. 1-4-2023)."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "goods-services-tax-compensation-states-2017/sch1/3",
+     "kind": "entry",
+     "number": "3",
+     "text": "Coal, briquettes, ovoids and similar 2701, 2702 or 2703 Four hundred rupees per solid fuels manufactured from coal, tonne. lignite, whether or not agglomerated, excluding jet, peat (including peat litter), whether or not agglomerated.",
+     "pdf_page": 11
+    },
+    {
+     "id": "goods-services-tax-compensation-states-2017/sch1/4",
+     "kind": "entry",
+     "number": "4",
+     "text": "Aerated waters. 2202 10 10 Fifteen per cent. ad valorem.",
+     "pdf_page": 11
+    },
+    {
+     "id": "goods-services-tax-compensation-states-2017/sch1/4a",
+     "kind": "entry",
+     "number": "4A",
+     "text": "Motor vehicles for the transport of not 8702 10, 8702 20,8702 30 Twenty-five per cent. ad more than thirteen persons, including or 8702 90 valorem. the driver.",
+     "pdf_page": 11,
+     "amendment_notes": [
+      "Ins. by Act 9 of 2018, s. 2 (w.e.f. 2-9-2017)."
+     ]
+    },
+    {
+     "id": "goods-services-tax-compensation-states-2017/sch1/5",
+     "kind": "entry",
+     "number": "5",
+     "text": "Motor cars and other motor vehicles 8703 Twenty-five per cent. principally designed for the transport ad valorem. of persons (other than motor vehicles for the transport of ten or more persons, including the driver), including station wagons and racing cars.",
+     "pdf_page": 11,
+     "amendment_notes": [
+      "Subs. by s. 2, ibid., for “fifty per cent. ad valorem” (w.e.f. 2-9-2017)."
+     ]
+    },
+    {
+     "id": "goods-services-tax-compensation-states-2017/sch1/6",
+     "kind": "entry",
+     "number": "6",
+     "text": "Any other supplies. Fifteen per cent. ad valorem.",
+     "pdf_page": 11,
+     "children": [
+      {
+       "id": "goods-services-tax-compensation-states-2017/sch1/6/explanation-1",
+       "kind": "explanation",
+       "text": "For the purposes of this Schedule,— (i) “retail sale price” means the maximum price at which the concerned goods in packaged form may be sold to the ultimate consumer and includes all taxes, local or otherwise, freight, transport charges, commission payable to dealers, and all charges towards advertisement, delivery, packing, forwarding and the like and the price is the sole consideration for such sale:",
+       "pdf_page": 12,
+       "amendment_notes": [
+        "Ins. by Act 8 of 2023, s. 163 (w.e.f. 1-4-2023)."
+       ]
+      },
+      {
+       "id": "goods-services-tax-compensation-states-2017/sch1/6/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that where the provisions of the Legal Metrology Act, 2009 (1 of 2010) or the rules made thereunder or any other law for the time being in force require to declare on the package, the retail sale price excluding any taxes, local or otherwise, the retail sale price shall be construed accordingly; (ii) where on the package of any concerned goods more than one retail sale price is declared, the maximum of such retail sale price shall be deemed to be the retail sale price; (iii) where the retail sale price, declared on the package of any concerned goods at the time of its clearance from the place of manufacture, is altered to increase the retail sale price, such altered retail sale price shall be deemed to be the retail sale price; (iv) where different retail sale prices are declared on different packages for the sale of any concerned goods in packaged form in different areas, each such retail sale price shall be the retail sale prices for the purposes of determination of the rate of cess for the said goods intended to be sold in the area to which the retail sale price relates. ________",
+       "pdf_page": 12
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

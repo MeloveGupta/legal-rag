@@ -1,0 +1,463 @@
+{
+ "id": "madras-city-civil-court-1892",
+ "title": "The Madras City Civil Court Act, 1892",
+ "cite_as": "Madras City Civil Court Act, 1892",
+ "aliases": [
+  "Madras City Civil Court Act"
+ ],
+ "act_number": "7 of 1892",
+ "year": 1892,
+ "status": "in_force",
+ "in_force_from": "1892-08-12",
+ "source": {
+  "url": "https://indiacode.gov.in/server/api/core/bitstreams/05788cb8-920e-43f1-a512-09b26ef1e632/content",
+  "publisher": "India Code, Legislative Department, Government of India",
+  "sha256": "5d118402dc405ec598f90c349c537ed2b424f4b26564e296ae01225309ff08cb",
+  "retrieved_on": "2026-12-24"
+ },
+ "printed_contents": [
+  {
+   "number": "1",
+   "heading": "Title and commencement"
+  },
+  {
+   "number": "2",
+   "heading": "Definitions"
+  },
+  {
+   "number": "3",
+   "heading": "Constitution of the City Court"
+  },
+  {
+   "number": "4",
+   "heading": "Appointment, suspension and removal of Judges"
+  },
+  {
+   "number": "5",
+   "heading": "Judge of City Court to be Judge of Small Clause Court"
+  },
+  {
+   "number": "6",
+   "heading": "Powers of Judges when City Court consists of more than one Judge"
+  },
+  {
+   "number": "7",
+   "heading": "Appointment, powers, duties and punishment of ministerial officers"
+  },
+  {
+   "number": "8",
+   "heading": "Questions arising in suits, etc., under Act to be dealt with according to law administered by High Court"
+  },
+  {
+   "number": "9",
+   "heading": "Valuation of immoveable property for jurisdictional purposes"
+  },
+  {
+   "number": "10",
+   "heading": "Process-fees"
+  },
+  {
+   "number": "11",
+   "heading": "Appointment of Receivers"
+  },
+  {
+   "number": "12",
+   "heading": "[Repealed.]"
+  },
+  {
+   "number": "13",
+   "heading": "Repayment of half fees on settlement before hearing"
+  },
+  {
+   "number": "14",
+   "heading": "Allowance for fees paid in City Court in cases removed to High Court"
+  },
+  {
+   "number": "15",
+   "heading": "Appeals"
+  },
+  {
+   "number": "16",
+   "heading": "Saving of original civil jurisdiction of High Court"
+  },
+  {
+   "number": "17",
+   "heading": "Seal to be used"
+  },
+  {
+   "number": "18",
+   "heading": "Holidays and vacations. Subject to verification"
+  }
+ ],
+ "provisions": [
+  {
+   "id": "madras-city-civil-court-1892/preamble",
+   "kind": "preamble",
+   "text": "An Act to establish an additional Civil Court for the City of Madras. WHEREAS it is expedient to establish an additional Civil Court for the City of Madras; It is hereby enacted as follows:—",
+   "pdf_page": 2
+  },
+  {
+   "id": "madras-city-civil-court-1892/s1",
+   "kind": "section",
+   "number": "1",
+   "heading": "Title and commencement",
+   "pdf_page": 2,
+   "children": [
+    {
+     "id": "madras-city-civil-court-1892/s1/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "This Act may be called the Madras City Civil Court Act, 1892;",
+     "pdf_page": 2,
+     "amendment_notes": [
+      "The word “and” omitted by Act 17 of 1914, s. 3 and the Second Schedule (w.e.f. 16-9-1914).",
+      "Sub-section (2) omitted by s. 3 and the Second Schedule, ibid. (w.e.f. 16-9-1914)."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "madras-city-civil-court-1892/s2",
+   "kind": "section",
+   "number": "2",
+   "heading": "Definitions",
+   "text": "In this Act, unless there is something repugnant in the subject or context,—",
+   "pdf_page": 2,
+   "children": [
+    {
+     "id": "madras-city-civil-court-1892/s2/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "“City Court” means the Court established under the next following section;",
+     "pdf_page": 2
+    },
+    {
+     "id": "madras-city-civil-court-1892/s2/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "“City of Madras” means the area within the local limits for the time being of the ordinary original civil jurisdiction of the High Court;",
+     "pdf_page": 2
+    },
+    {
+     "id": "madras-city-civil-court-1892/s2/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "“High Court” means the High Court of Judicature at Madras; and",
+     "pdf_page": 2
+    },
+    {
+     "id": "madras-city-civil-court-1892/s2/4",
+     "kind": "subsection",
+     "number": "4",
+     "text": "“Small Cause Court” means the Court of Small Causes of Madras.",
+     "pdf_page": 2
+    }
+   ]
+  },
+  {
+   "id": "madras-city-civil-court-1892/s3",
+   "kind": "section",
+   "number": "3",
+   "heading": "Constitution of the City Court",
+   "text": "The Local Government may, by notification in the official Gazette, establish a Court, to be called the Madras City Civil Court, with jurisdiction to receive, try and dispose of all suits and other proceedings of a civil nature not exceeding two thousand five hundred rupees in value and arising within the City of Madras, except suits or proceedings which are cognizable—",
+   "pdf_page": 2,
+   "children": [
+    {
+     "id": "madras-city-civil-court-1892/s3/a",
+     "kind": "clause",
+     "number": "a",
+     "text": "by the High Court as a Court of Admiralty or Vice-Admiralty or as a Colonial Court of Admiralty, or as a Court having testamentary, intestate or matrimonial jurisdiction, or",
+     "pdf_page": 2
+    },
+    {
+     "id": "madras-city-civil-court-1892/s3/b",
+     "kind": "clause",
+     "number": "b",
+     "text": "by the Court for the relief of inso0lvent debtors, or",
+     "pdf_page": 2
+    },
+    {
+     "id": "madras-city-civil-court-1892/s3/c",
+     "kind": "clause",
+     "number": "c",
+     "text": "by the Small Cause Court.",
+     "pdf_page": 2
+    }
+   ]
+  },
+  {
+   "id": "madras-city-civil-court-1892/s4",
+   "kind": "section",
+   "number": "4",
+   "heading": "Appointment, suspension and removal of Judges",
+   "text": "The Local Government may, by notification in the official Gazette, appoint so many persons as it may think fit to be Judges of the City Court; and may, for any misconduct by a like notification, suspend or remove any Judge so appointed.",
+   "pdf_page": 2
+  },
+  {
+   "id": "madras-city-civil-court-1892/s5",
+   "kind": "section",
+   "number": "5",
+   "heading": "Judge of City Court to be Judge of Small Clause Court",
+   "pdf_page": 2,
+   "children": [
+    {
+     "id": "madras-city-civil-court-1892/s5/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "Every person appointed a Judge of the City Court shall be, by virtue of his office, a Judge of the Small Cause Court with respect to cases cognizable by that Court.",
+     "pdf_page": 2
+    },
+    {
+     "id": "madras-city-civil-court-1892/s5/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "Every such Judge shall be liable to perform any duties of a Judge of the Small Cause Court which the Chief Justice of the High Court may require him to perform.",
+     "pdf_page": 2
+    }
+   ]
+  },
+  {
+   "id": "madras-city-civil-court-1892/s6",
+   "kind": "section",
+   "number": "6",
+   "heading": "Powers of Judges when City Court consists of more than one Judge",
+   "text": "When the City Court consists of more than one Judge,—",
+   "pdf_page": 2,
+   "children": [
+    {
+     "id": "madras-city-civil-court-1892/s6/a",
+     "kind": "clause",
+     "number": "a",
+     "text": "each of the Judges may exercise all or any of the powers conferred on the Court by this Act or any other law for the time being in force; Subject to verification",
+     "pdf_page": 2
+    },
+    {
+     "id": "madras-city-civil-court-1892/s6/b",
+     "kind": "clause",
+     "number": "b",
+     "text": "the Local Government may appoint any one of the Judges to be the principal Judge; and",
+     "pdf_page": 3
+    },
+    {
+     "id": "madras-city-civil-court-1892/s6/c",
+     "kind": "clause",
+     "number": "c",
+     "text": "the principal Judge may, from time to time, make such arrangements as he may think fit for the distribution of the business of the Court among the various Judges thereof.",
+     "pdf_page": 3
+    }
+   ]
+  },
+  {
+   "id": "madras-city-civil-court-1892/s7",
+   "kind": "section",
+   "number": "7",
+   "heading": "Appointment, powers, duties and punishment of ministerial officers",
+   "pdf_page": 3,
+   "children": [
+    {
+     "id": "madras-city-civil-court-1892/s7/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "The Judge of the City Court, or, when the Court consists of more than on Judge, the principal Judge, may from time to time, with the sanction of the Local Government, appoint as many clerks, bailiffs and other ministerial officers as may be necessary for the administration of justice by the Court and for the exercise and performance of the powers and duties conferred and imposed on it by this Act or any other law for the time being in force.",
+     "pdf_page": 3
+    },
+    {
+     "id": "madras-city-civil-court-1892/s7/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "The officers so appointed shall exercise such powers and discharge such duties of a ministerial nature as the said Judge or principal Judge may from time to time direct.",
+     "pdf_page": 3
+    },
+    {
+     "id": "madras-city-civil-court-1892/s7/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "The said Judge or principal Judge may, subject to the control of the High Court,—",
+     "pdf_page": 3,
+     "children": [
+      {
+       "id": "madras-city-civil-court-1892/s7/3/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "suspend or remove any officer so appointed, or",
+       "pdf_page": 3
+      },
+      {
+       "id": "madras-city-civil-court-1892/s7/3/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "fine any such officer who is guilty of misconduct or neglect in the performance of the duties of his office.",
+       "pdf_page": 3
+      }
+     ]
+    },
+    {
+     "id": "madras-city-civil-court-1892/s7/4",
+     "kind": "subsection",
+     "number": "4",
+     "text": "Any fine imposed on an officer under sub-section (3) may be deducted from his salary.",
+     "pdf_page": 3
+    }
+   ]
+  },
+  {
+   "id": "madras-city-civil-court-1892/s8",
+   "kind": "section",
+   "number": "8",
+   "heading": "Questions arising in suits, etc., under Act to be dealt with according to law administered by High Court",
+   "text": "All questions which arise in suits or other proceedings under this Act in the City Court shall be dealt with and determined according to the law for the time being administered by the High Court in the exercise of its ordinary original civil jurisdiction.",
+   "pdf_page": 3
+  },
+  {
+   "id": "madras-city-civil-court-1892/s9",
+   "kind": "section",
+   "number": "9",
+   "heading": "Valuation of immoveable property for jurisdictional purposes",
+   "text": "When the subject-matter of any suit or other proceeding is land or a house or a garden, its value for the purposes of the jurisdiction conferred on the City Court by this Act shall, subject to the other provisions of this Act, be fixed in manner provided by the Court-fees Act, 1870 (7 of 1870), section 7, clause v.",
+   "pdf_page": 3
+  },
+  {
+   "id": "madras-city-civil-court-1892/s10",
+   "kind": "section",
+   "number": "10",
+   "heading": "Process-fees",
+   "text": "Fees chargeable for serving or executing processes issued by the City Court, or served or executed under its direction or control, shall be such as the High Court may prescribe with the approval of the Governor of Fort St. George in Council .",
+   "pdf_page": 3,
+   "amendment_notes": [
+    "The words “and the sanction of the Governor General in Council” omitted by Act 4 of 1914, s. 2 and the Schedule, Part I, (w.e.f. 24-2-1914)."
+   ]
+  },
+  {
+   "id": "madras-city-civil-court-1892/s11",
+   "kind": "section",
+   "number": "11",
+   "heading": "Appointment of Receivers",
+   "text": "The powers conferred by Chapter XXXVI of the Code of Civil Procedure (14 of 1882), on High Courts and District Courts as to the appointment of Receivers may be exercised by the City Court or any Judge thereof.",
+   "pdf_page": 3
+  },
+  {
+   "id": "madras-city-civil-court-1892/s12",
+   "kind": "section",
+   "number": "12",
+   "heading": "Amendment of Act 15 of 1882, section 31",
+   "text": "Rep. by the Repealing Act, 1938 (1 of 1938), s. 2 and the Schedule (w.e.f. 26-2-1938).",
+   "pdf_page": 3,
+   "status": "repealed"
+  },
+  {
+   "id": "madras-city-civil-court-1892/s13",
+   "kind": "section",
+   "number": "13",
+   "heading": "Repayment of half fees on settlement before hearing",
+   "text": "Whenever any suit or proceeding in the City Court is settled by agreement of the parties before issues have been settled or any evidence recorded, half the amount of the institution fees paid by the plaintiff shall be repaid to him by the Court.",
+   "pdf_page": 3
+  },
+  {
+   "id": "madras-city-civil-court-1892/s14",
+   "kind": "section",
+   "number": "14",
+   "heading": "Allowance for fees paid in City Court in cases removed to High Court",
+   "text": "When, under section 13 of the letters Patent for the High Court, dated the twenty-eight day of December, 1865, or under section 25 of the Code of Civil Procedure (14 of 1882), the High Court has removed for trial by itself any suit from the City Court, fees on the scale for the time being in force in the High Court as a Court of ordinary original civil jurisdiction shall be payable in that Court in respect of the suit and proceedings therein:",
+   "pdf_page": 3,
+   "children": [
+    {
+     "id": "madras-city-civil-court-1892/s14/proviso-1",
+     "kind": "proviso",
+     "text": "Provided that, in the levy of any such fees which, according to the practice of the Court, are credited to the Government, credit shall be given to the plaintiff in the suit for any fee which in the City Court he has already paid under the Court-fees Act, 1870, on the plaint.",
+     "pdf_page": 4
+    }
+   ]
+  },
+  {
+   "id": "madras-city-civil-court-1892/s15",
+   "kind": "section",
+   "number": "15",
+   "heading": "Appeals",
+   "pdf_page": 4,
+   "children": [
+    {
+     "id": "madras-city-civil-court-1892/s15/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "The Court authorized to hear appeals from the City Court shall be the High Court.",
+     "pdf_page": 4
+    },
+    {
+     "id": "madras-city-civil-court-1892/s15/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "The period of limitation for an appeal from a decree or order of the City Court shall be the same as that provided by law for an appeal from a decree or order of the High Court in the exercise of its original jurisdiction.",
+     "pdf_page": 4
+    }
+   ]
+  },
+  {
+   "id": "madras-city-civil-court-1892/s16",
+   "kind": "section",
+   "number": "16",
+   "heading": "Saving of original civil jurisdiction of High Court",
+   "text": "Nothing in this Act contained shall affect the original civil jurisdiction of the High Court:",
+   "pdf_page": 4,
+   "children": [
+    {
+     "id": "madras-city-civil-court-1892/s16/proviso-1",
+     "kind": "proviso",
+     "text": "Provided that—",
+     "pdf_page": 4
+    },
+    {
+     "id": "madras-city-civil-court-1892/s16/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "if any suit or other proceeding is instituted in the High Court which, in the opinion of the Judge who tries the same (whose opinion shall be final), ought to have been instituted in the City Court, no costs shall be allowed to a successful plaintiff, and a successful defendant shall be allowed his costs as between attorney and client;",
+     "pdf_page": 4
+    },
+    {
+     "id": "madras-city-civil-court-1892/s16/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "in any suit or other proceeding pending at any time in the High Court, and Judge of such Court may at any stage thereof make an order transferring the same to the City Court if in his opinion such suit or proceeding is within the jurisdiction of that Court and should be tried therein;",
+     "pdf_page": 4
+    },
+    {
+     "id": "madras-city-civil-court-1892/s16/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "in any suit or other proceeding so transferred, the Court-fees Act, 1870 (7 of 1870), shall apply, credit being given for any fees levied in the High Court.",
+     "pdf_page": 4
+    }
+   ]
+  },
+  {
+   "id": "madras-city-civil-court-1892/s17",
+   "kind": "section",
+   "number": "17",
+   "heading": "Seal to be used",
+   "text": "The City Court shall use a seal of such form and dimensions as may be for the time being prescribed by the local Government.",
+   "pdf_page": 4
+  },
+  {
+   "id": "madras-city-civil-court-1892/s18",
+   "kind": "section",
+   "number": "18",
+   "heading": "Holidays and vacations",
+   "pdf_page": 4,
+   "children": [
+    {
+     "id": "madras-city-civil-court-1892/s18/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "The Judge of the City Court, or, when the Court consists of more than one Judge, the principal Judge, shall, at the commencement of each year, draw up a list of holidays and vacations to be observed in the Court, and shall submit the same for the approval of the Local Government.",
+     "pdf_page": 4
+    },
+    {
+     "id": "madras-city-civil-court-1892/s18/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "Such list, when it has received such approval, shall be published in the official Gazette, and the said holidays and vacations shall be observed accordingly. ___________",
+     "pdf_page": 4
+    }
+   ]
+  }
+ ]
+}

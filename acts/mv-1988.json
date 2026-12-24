@@ -15312,16 +15312,14 @@
        "pdf_page": 115,
        "amendment_notes": [
         "Ins. by Act 8 of 2026, s. 2 and Sch. (w.e.f. 15-8-2026)."
-       ],
-       "children": [
-        {
-         "id": "mv-1988/s210c/ba/c",
-         "kind": "subclause",
-         "number": "c",
-         "text": "any other matter which is, or has to be, prescribed by the Central Government.",
-         "pdf_page": 115
-        }
        ]
+      },
+      {
+       "id": "mv-1988/s210c/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "any other matter which is, or has to be, prescribed by the Central Government.",
+       "pdf_page": 115
       }
      ]
     },

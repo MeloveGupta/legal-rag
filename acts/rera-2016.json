@@ -755,16 +755,255 @@
         {
          "id": "rera-2016/s2/za/explanation-1",
          "kind": "explanation",
-         "text": "For the purpose of this clause— (i) the rate of interest chargeable from the allottee by the promoter, in case of default, shall be equal to the rate of interest which the promoter shall be liable to pay the allottee, in case of default; (ii) the interest payable by the promoter to the allottee shall be from the date the promoter received the amount or any part thereof till the date the amount or part thereof and interest thereon is refunded, and the interest payable by the allottee to the promoter shall be from the date the allottee defaults in payment to the promoter till the date it is paid; (zb) “internal development works” means roads, footpaths, water supply, sewers, drains, parks, tree planting, street lighting, provision for community buildings and for treatment and disposal of sewage and sullage water, solid waste management and disposal, water conservation, energy management, fire protection and fire safety requirements, social infrastructure such as education health and other public amenities or any other work in a project for its benefit, as per sanctioned plans; (zc) “local authority” means the Municipal Corporation or Municipality or Panchayats or any other Local Body constituted under any law for the time being in force for providing municipal services or basic services, as the case may be, in respect of areas under its jurisdiction; (zd) “Member” means the member of the Real Estate Regulatory Authority appointed under section 21 and includes the Chairperson; (ze) “notification” means a notification published in the Official Gazette and the expression “notify” shall be construed accordingly; (zf) “occupancy certificate” means the occupancy certificate, or such other certificate, by whatever name called, issued by the competent authority permitting occupation of any building, as provided under local laws, which has provision for civic infrastructure such as water, sanitation and electricity; (zg) “Person” includes,— (i) an individual; (ii) a Hindu undivided family; (iii) a company; (iv) a firm under the Indian Partnership Act, 1932 (9 of 1932) or the Limited Liability Partnership Act, 2008 (6 of 2009), as the case may be; (v) a competent authority; (vi) an association of persons or a body of individuals whether incorporated or not; (vii) a co-operative society registered under any law relating to co-operative societies; (viii) any such other entity as the appropriate Government may, by notification, specify in this behalf; (zh) “planning area” means a planning area or a development area or a local planning area or a regional development plan area, by whatever name called, or any other area specified as such by the appropriate Government or any competent authority and includes any area designated by the appropriate Government or the competent authority to be a planning area for future planned development, under the law relating to Town and Country Planning for the time being in force and as revised from time to time; (zi) “prescribed” means prescribed by rules made under this Act; (zj) “project” means the real estate project as defined in clause (zn); (zk) “promoter” means,— (i) a person who constructs or causes to be constructed an independent building or a building consisting of apartments, or converts an existing building or a part thereof into apartments, for the purpose of selling all or some of the apartments to other persons and includes his assignees; or (ii) a person who develops land into a project, whether or not the person also constructs structures on any of the plots, for the purpose of selling to other persons all or some of the plots in the said project, whether with or without structures thereon; or (iii) any development authority or any other public body in respect of allottees of— (a) buildings or apartments, as the case may be, constructed by such authority or body on lands owned by them or placed at their disposal by the Government; or (b) plots owned by such authority or body or placed at their disposal by the Government, for the purpose of selling all or some of the apartments or plots; or (iv) an apex State level co-operative housing finance society and a primary co-operative housing society which constructs apartments or buildings for its Members or in respect of the allottees of such apartments or buildings; or (v) any other person who acts himself as a builder, coloniser, contractor, developer, estate developer or by any other name or claims to be acting as the holder of a power of attorney from the owner of the land on which the building or apartment is constructed or plot is developed for sale; or (vi) such other person who constructs any building or apartment for sale to the general public.",
+         "text": "For the purpose of this clause— (i) the rate of interest chargeable from the allottee by the promoter, in case of default, shall be equal to the rate of interest which the promoter shall be liable to pay the allottee, in case of default; (ii) the interest payable by the promoter to the allottee shall be from the date the promoter received the amount or any part thereof till the date the amount or part thereof and interest thereon is refunded, and the interest payable by the allottee to the promoter shall be from the date the allottee defaults in payment to the promoter till the date it is paid;",
          "pdf_page": 8
+        }
+       ]
+      },
+      {
+       "id": "rera-2016/s2/zb",
+       "kind": "clause",
+       "number": "zb",
+       "text": "“internal development works” means roads, footpaths, water supply, sewers, drains, parks, tree planting, street lighting, provision for community buildings and for treatment and disposal of sewage and sullage water, solid waste management and disposal, water conservation, energy management, fire protection and fire safety requirements, social infrastructure such as education health and other public amenities or any other work in a project for its benefit, as per sanctioned plans;",
+       "pdf_page": 9
+      },
+      {
+       "id": "rera-2016/s2/zc",
+       "kind": "clause",
+       "number": "zc",
+       "text": "“local authority” means the Municipal Corporation or Municipality or Panchayats or any other Local Body constituted under any law for the time being in force for providing municipal services or basic services, as the case may be, in respect of areas under its jurisdiction;",
+       "pdf_page": 9
+      },
+      {
+       "id": "rera-2016/s2/zd",
+       "kind": "clause",
+       "number": "zd",
+       "text": "“Member” means the member of the Real Estate Regulatory Authority appointed under section 21 and includes the Chairperson;",
+       "pdf_page": 9
+      },
+      {
+       "id": "rera-2016/s2/ze",
+       "kind": "clause",
+       "number": "ze",
+       "text": "“notification” means a notification published in the Official Gazette and the expression “notify” shall be construed accordingly;",
+       "pdf_page": 9
+      },
+      {
+       "id": "rera-2016/s2/zf",
+       "kind": "clause",
+       "number": "zf",
+       "text": "“occupancy certificate” means the occupancy certificate, or such other certificate, by whatever name called, issued by the competent authority permitting occupation of any building, as provided under local laws, which has provision for civic infrastructure such as water, sanitation and electricity;",
+       "pdf_page": 9
+      },
+      {
+       "id": "rera-2016/s2/zg",
+       "kind": "clause",
+       "number": "zg",
+       "text": "“Person” includes,—",
+       "pdf_page": 9,
+       "children": [
+        {
+         "id": "rera-2016/s2/zg/i",
+         "kind": "subclause",
+         "number": "i",
+         "text": "an individual;",
+         "pdf_page": 9
         },
         {
-         "id": "rera-2016/s2/za/explanation-2",
-         "kind": "explanation",
-         "text": "For the purposes of this clause, where the person who constructs or converts a building into apartments or develops a plot for sale and the person who sells apartments or plots are different person, both of them shall be deemed to be the promoters and shall be jointly liable as such for the functions and responsibilities specified under this Act or the rules and regulations made thereunder; (zl) “prospectus” means any document described or issued as a prospectus or any notice, circular, or other document offering for sale of any real estate project or inviting any person to make advances or deposits for such purposes; (zm) “real estate agent” means any person, who negotiates or acts on behalf of one person in a transaction of transfer of his plot, apartment or building, as the case may be, in a real estate project, by way of sale, with another person or transfer of plot, apartment or building, as the case may be, of any other person to him and receives remuneration or fees or any other charges for his services whether as a commission or otherwise and includes a person who introduces, through any medium, prospective buyers and sellers to each other for negotiation for sale or purchase of plot, apartment or building, as the case may be, and includes property dealers, brokers, middlemen by whatever name called; (zn) “real estate project” means the development of a building or a building consisting of apartments, or converting an existing building or a part thereof into apartments, or the development of land into plots or apartments, as the case may be, for the purpose of selling all or some of the said apartments or plots or building, as the case may be, and includes the common areas, the development works, all improvements and structures thereon, and all easement, rights and appurtenances belonging thereto; (zo) “regulations” means the regulations made by the Authority under this Act; (zp) “rule” means the rules made under this Act by the appropriate Government; (zq) “sanctioned plan” means the site plan, building plan, service plan, parking and circulation plan, landscape plan, layout plan, zoning plan and such other plan and includes structural designs, if applicable, permissions such as environment permission and such other permissions, which are approved by the competent authority prior to start of a real estate project; (zr) words and expressions used herein but not defined in this Act and defined in any law for the time being in force or in the municipal laws or such other relevant laws of the appropriate Government shall have the same meanings respectively assigned to them in those laws.",
+         "id": "rera-2016/s2/zg/ii",
+         "kind": "subclause",
+         "number": "ii",
+         "text": "a Hindu undivided family;",
+         "pdf_page": 9
+        },
+        {
+         "id": "rera-2016/s2/zg/iii",
+         "kind": "subclause",
+         "number": "iii",
+         "text": "a company;",
+         "pdf_page": 9
+        },
+        {
+         "id": "rera-2016/s2/zg/iv",
+         "kind": "subclause",
+         "number": "iv",
+         "text": "a firm under the Indian Partnership Act, 1932 (9 of 1932) or the Limited Liability Partnership Act, 2008 (6 of 2009), as the case may be;",
+         "pdf_page": 9
+        },
+        {
+         "id": "rera-2016/s2/zg/v",
+         "kind": "subclause",
+         "number": "v",
+         "text": "a competent authority;",
+         "pdf_page": 9
+        },
+        {
+         "id": "rera-2016/s2/zg/vi",
+         "kind": "subclause",
+         "number": "vi",
+         "text": "an association of persons or a body of individuals whether incorporated or not;",
+         "pdf_page": 9
+        },
+        {
+         "id": "rera-2016/s2/zg/vii",
+         "kind": "subclause",
+         "number": "vii",
+         "text": "a co-operative society registered under any law relating to co-operative societies;",
+         "pdf_page": 9
+        },
+        {
+         "id": "rera-2016/s2/zg/viii",
+         "kind": "subclause",
+         "number": "viii",
+         "text": "any such other entity as the appropriate Government may, by notification, specify in this behalf;",
+         "pdf_page": 9
+        }
+       ]
+      },
+      {
+       "id": "rera-2016/s2/zh",
+       "kind": "clause",
+       "number": "zh",
+       "text": "“planning area” means a planning area or a development area or a local planning area or a regional development plan area, by whatever name called, or any other area specified as such by the appropriate Government or any competent authority and includes any area designated by the appropriate Government or the competent authority to be a planning area for future planned development, under the law relating to Town and Country Planning for the time being in force and as revised from time to time;",
+       "pdf_page": 9
+      },
+      {
+       "id": "rera-2016/s2/zi",
+       "kind": "clause",
+       "number": "zi",
+       "text": "“prescribed” means prescribed by rules made under this Act;",
+       "pdf_page": 9
+      },
+      {
+       "id": "rera-2016/s2/zj",
+       "kind": "clause",
+       "number": "zj",
+       "text": "“project” means the real estate project as defined in clause (zn);",
+       "pdf_page": 9
+      },
+      {
+       "id": "rera-2016/s2/zk",
+       "kind": "clause",
+       "number": "zk",
+       "text": "“promoter” means,—",
+       "pdf_page": 9,
+       "children": [
+        {
+         "id": "rera-2016/s2/zk/i",
+         "kind": "subclause",
+         "number": "i",
+         "text": "a person who constructs or causes to be constructed an independent building or a building consisting of apartments, or converts an existing building or a part thereof into apartments, for the purpose of selling all or some of the apartments to other persons and includes his assignees; or",
+         "pdf_page": 9
+        },
+        {
+         "id": "rera-2016/s2/zk/ii",
+         "kind": "subclause",
+         "number": "ii",
+         "text": "a person who develops land into a project, whether or not the person also constructs structures on any of the plots, for the purpose of selling to other persons all or some of the plots in the said project, whether with or without structures thereon; or",
+         "pdf_page": 10
+        },
+        {
+         "id": "rera-2016/s2/zk/iii",
+         "kind": "subclause",
+         "number": "iii",
+         "text": "any development authority or any other public body in respect of allottees of—",
          "pdf_page": 10
         }
        ]
+      },
+      {
+       "id": "rera-2016/s2/a-2",
+       "kind": "clause",
+       "number": "a",
+       "text": "buildings or apartments, as the case may be, constructed by such authority or body on lands owned by them or placed at their disposal by the Government; or",
+       "pdf_page": 10
+      },
+      {
+       "id": "rera-2016/s2/b-2",
+       "kind": "clause",
+       "number": "b",
+       "text": "plots owned by such authority or body or placed at their disposal by the Government, for the purpose of selling all or some of the apartments or plots; or",
+       "pdf_page": 10,
+       "children": [
+        {
+         "id": "rera-2016/s2/b-2/iv",
+         "kind": "subclause",
+         "number": "iv",
+         "text": "an apex State level co-operative housing finance society and a primary co-operative housing society which constructs apartments or buildings for its Members or in respect of the allottees of such apartments or buildings; or",
+         "pdf_page": 10
+        },
+        {
+         "id": "rera-2016/s2/b-2/v",
+         "kind": "subclause",
+         "number": "v",
+         "text": "any other person who acts himself as a builder, coloniser, contractor, developer, estate developer or by any other name or claims to be acting as the holder of a power of attorney from the owner of the land on which the building or apartment is constructed or plot is developed for sale; or",
+         "pdf_page": 10
+        },
+        {
+         "id": "rera-2016/s2/b-2/vi",
+         "kind": "subclause",
+         "number": "vi",
+         "text": "such other person who constructs any building or apartment for sale to the general public.",
+         "pdf_page": 10,
+         "children": [
+          {
+           "id": "rera-2016/s2/b-2/vi/explanation-1",
+           "kind": "explanation",
+           "text": "For the purposes of this clause, where the person who constructs or converts a building into apartments or develops a plot for sale and the person who sells apartments or plots are different person, both of them shall be deemed to be the promoters and shall be jointly liable as such for the functions and responsibilities specified under this Act or the rules and regulations made thereunder;",
+           "pdf_page": 10
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "rera-2016/s2/zl",
+       "kind": "clause",
+       "number": "zl",
+       "text": "“prospectus” means any document described or issued as a prospectus or any notice, circular, or other document offering for sale of any real estate project or inviting any person to make advances or deposits for such purposes;",
+       "pdf_page": 10
+      },
+      {
+       "id": "rera-2016/s2/zm",
+       "kind": "clause",
+       "number": "zm",
+       "text": "“real estate agent” means any person, who negotiates or acts on behalf of one person in a transaction of transfer of his plot, apartment or building, as the case may be, in a real estate project, by way of sale, with another person or transfer of plot, apartment or building, as the case may be, of any other person to him and receives remuneration or fees or any other charges for his services whether as a commission or otherwise and includes a person who introduces, through any medium, prospective buyers and sellers to each other for negotiation for sale or purchase of plot, apartment or building, as the case may be, and includes property dealers, brokers, middlemen by whatever name called;",
+       "pdf_page": 10
+      },
+      {
+       "id": "rera-2016/s2/zn",
+       "kind": "clause",
+       "number": "zn",
+       "text": "“real estate project” means the development of a building or a building consisting of apartments, or converting an existing building or a part thereof into apartments, or the development of land into plots or apartments, as the case may be, for the purpose of selling all or some of the said apartments or plots or building, as the case may be, and includes the common areas, the development works, all improvements and structures thereon, and all easement, rights and appurtenances belonging thereto;",
+       "pdf_page": 10
+      },
+      {
+       "id": "rera-2016/s2/zo",
+       "kind": "clause",
+       "number": "zo",
+       "text": "“regulations” means the regulations made by the Authority under this Act;",
+       "pdf_page": 10
+      },
+      {
+       "id": "rera-2016/s2/zp",
+       "kind": "clause",
+       "number": "zp",
+       "text": "“rule” means the rules made under this Act by the appropriate Government;",
+       "pdf_page": 10
+      },
+      {
+       "id": "rera-2016/s2/zq",
+       "kind": "clause",
+       "number": "zq",
+       "text": "“sanctioned plan” means the site plan, building plan, service plan, parking and circulation plan, landscape plan, layout plan, zoning plan and such other plan and includes structural designs, if applicable, permissions such as environment permission and such other permissions, which are approved by the competent authority prior to start of a real estate project;",
+       "pdf_page": 10
+      },
+      {
+       "id": "rera-2016/s2/zr",
+       "kind": "clause",
+       "number": "zr",
+       "text": "words and expressions used herein but not defined in this Act and defined in any law for the time being in force or in the municipal laws or such other relevant laws of the appropriate Government shall have the same meanings respectively assigned to them in those laws.",
+       "pdf_page": 10
       }
      ]
     }

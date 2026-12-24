@@ -1,0 +1,1371 @@
+{
+ "id": "requisitioning-acquisition-immovable-property-1952",
+ "title": "The Requisitioning and Acquisition of Immovable Property Act, 1952",
+ "cite_as": "Requisitioning and Acquisition of Immovable Property Act, 1952",
+ "aliases": [
+  "Requisitioning and Acquisition of Immovable Property Act"
+ ],
+ "act_number": "30 of 1952",
+ "year": 1952,
+ "status": "in_force",
+ "in_force_from": "1952-03-14",
+ "source": {
+  "url": "https://indiacode.gov.in/server/api/core/bitstreams/fc6fd193-243c-430f-9a34-1865e5bde803/content",
+  "publisher": "India Code, Legislative Department, Government of India",
+  "sha256": "0813b6f27f4e00fb69d828ebb160aeb958417695f8b71b5a30d7e9468cb19c78",
+  "retrieved_on": "2026-12-24"
+ },
+ "printed_contents": [
+  {
+   "number": "1",
+   "heading": "Short title, extent and duration"
+  },
+  {
+   "number": "2",
+   "heading": "Definitions"
+  },
+  {
+   "number": "3",
+   "heading": "Power to requisition immovable property"
+  },
+  {
+   "number": "4",
+   "heading": "Power to take possession of requisitioned property"
+  },
+  {
+   "number": "5",
+   "heading": "Rights over requisitioned property"
+  },
+  {
+   "number": "6",
+   "heading": "Release from requisitioning"
+  },
+  {
+   "number": "7",
+   "heading": "Power to acquire requisitioned property"
+  },
+  {
+   "number": "8",
+   "heading": "Principles and method of determining compensation"
+  },
+  {
+   "number": "9",
+   "heading": "Payment of compensation"
+  },
+  {
+   "number": "10",
+   "heading": "Appeals from orders of requisitioning"
+  },
+  {
+   "number": "11",
+   "heading": "Appeals from awards in respect of compensation"
+  },
+  {
+   "number": "12",
+   "heading": "Competent authority and arbitrator to have certain powers of civil courts"
+  },
+  {
+   "number": "13",
+   "heading": "Power to obtain information"
+  },
+  {
+   "number": "14",
+   "heading": "Power to enter and inspect"
+  },
+  {
+   "number": "15",
+   "heading": "Service of notice and orders"
+  },
+  {
+   "number": "16",
+   "heading": "Easement not to be disturbed"
+  },
+  {
+   "number": "17",
+   "heading": "Delegation of powers"
+  },
+  {
+   "number": "18",
+   "heading": "Protection of action taken in good faith"
+  },
+  {
+   "number": "19",
+   "heading": "Bar of jurisdiction of civil courts"
+  },
+  {
+   "number": "20",
+   "heading": "Penalty for offences"
+  },
+  {
+   "number": "20A",
+   "heading": "Adjudication of penalties"
+  },
+  {
+   "number": "20B",
+   "heading": "Appeal"
+  },
+  {
+   "number": "21",
+   "heading": "Certain persons to be public servants"
+  },
+  {
+   "number": "22",
+   "heading": "Power to make rules"
+  },
+  {
+   "number": "23",
+   "heading": "Validation of certain requisitions and acquisitions"
+  },
+  {
+   "number": "24",
+   "heading": "Repeals and savings"
+  },
+  {
+   "number": "25",
+   "heading": "Special provision as to certain requisitions under Act 51 of 1962"
+  },
+  {
+   "number": "26",
+   "heading": "Special provision as to certain requisitions under Act 42 of 1971"
+  }
+ ],
+ "provisions": [
+  {
+   "id": "requisitioning-acquisition-immovable-property-1952/preamble",
+   "kind": "preamble",
+   "text": "An Act to provide for the requisitioning and acquisition of immovable property for the purposes of the Union. BE it enacted by Parliament as follows:—",
+   "pdf_page": 4
+  },
+  {
+   "id": "requisitioning-acquisition-immovable-property-1952/s1",
+   "kind": "section",
+   "number": "1",
+   "heading": "Short title, extent and duration",
+   "pdf_page": 4,
+   "children": [
+    {
+     "id": "requisitioning-acquisition-immovable-property-1952/s1/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "This Act may be called the Requisitioning and Acquisition of Immovable Property Act, 1952.",
+     "pdf_page": 4
+    },
+    {
+     "id": "requisitioning-acquisition-immovable-property-1952/s1/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "It extends to the whole of India except the State of Jammu and Kashmir*.",
+     "pdf_page": 4,
+     "amendment_notes": [
+      "Sub-section (3) omitted by Act 1 of 1970, s. 2 (w.e.f. 11-3-1970)."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "requisitioning-acquisition-immovable-property-1952/s2",
+   "kind": "section",
+   "number": "2",
+   "heading": "Definitions",
+   "text": "In this Act, unless the context otherwise requires,—",
+   "pdf_page": 4,
+   "children": [
+    {
+     "id": "requisitioning-acquisition-immovable-property-1952/s2/a",
+     "kind": "clause",
+     "number": "a",
+     "text": "“award” means any award of an arbitrator made under section 8;",
+     "pdf_page": 4
+    },
+    {
+     "id": "requisitioning-acquisition-immovable-property-1952/s2/b",
+     "kind": "clause",
+     "number": "b",
+     "text": "“competent authority” means any person or authority authorised by the Central Government, by notification in the Official Gazette, to perform the functions of the competent authority under this Act for such area as may be specified in the notification;",
+     "pdf_page": 4
+    },
+    {
+     "id": "requisitioning-acquisition-immovable-property-1952/s2/c",
+     "kind": "clause",
+     "number": "c",
+     "text": "“landlord” means any person who for the time being is receiving, or is entitled to receive, the rent of any premises, whether on his own account, or on account or on behalf or for the benefit, of any other person or as a trustee, guardian or receiver for any other person, or who would so receive the rent or be entitled to receive the rent if the premises were let to a tenant;",
+     "pdf_page": 4
+    },
+    {
+     "id": "requisitioning-acquisition-immovable-property-1952/s2/d",
+     "kind": "clause",
+     "number": "d",
+     "text": "the expression “person interested”, in relation to any property, includes all persons claiming, or entitled to claim, an interest in the compensation payable on account of the requisitioning or acquisition of that property under this Act;",
+     "pdf_page": 4
+    },
+    {
+     "id": "requisitioning-acquisition-immovable-property-1952/s2/e",
+     "kind": "clause",
+     "number": "e",
+     "text": "“premises” means any building or part of a building and includes—",
+     "pdf_page": 4,
+     "children": [
+      {
+       "id": "requisitioning-acquisition-immovable-property-1952/s2/e/i",
+       "kind": "subclause",
+       "number": "i",
+       "text": "the garden, grounds and outhouses, if any, appertaining to such building or part of a building;",
+       "pdf_page": 4
+      },
+      {
+       "id": "requisitioning-acquisition-immovable-property-1952/s2/e/ii",
+       "kind": "subclause",
+       "number": "ii",
+       "text": "any fittings affixed to such building or part of a building for the more beneficial enjoyment thereof;",
+       "pdf_page": 4
+      }
+     ]
+    },
+    {
+     "id": "requisitioning-acquisition-immovable-property-1952/s2/f",
+     "kind": "clause",
+     "number": "f",
+     "text": "“prescribed” means prescribed by rules made under this Act;",
+     "pdf_page": 4
+    },
+    {
+     "id": "requisitioning-acquisition-immovable-property-1952/s2/g",
+     "kind": "clause",
+     "number": "g",
+     "text": "“property” means immovable property of every kind and includes any rights in or over such property;",
+     "pdf_page": 4
+    },
+    {
+     "id": "requisitioning-acquisition-immovable-property-1952/s2/h",
+     "kind": "clause",
+     "number": "h",
+     "text": "“tenant” means any person by whom or on whose account rent is payable for any premises and includes such sub-tenants and other persons as have derived title under the tenant under any law for the time being in force.",
+     "pdf_page": 4
+    }
+   ]
+  },
+  {
+   "id": "requisitioning-acquisition-immovable-property-1952/s3",
+   "kind": "section",
+   "number": "3",
+   "heading": "Power to requisition immovable property",
+   "pdf_page": 4,
+   "children": [
+    {
+     "id": "requisitioning-acquisition-immovable-property-1952/s3/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "Where the competent authority is of opinion that any property is needed or likely to be needed for any public purpose, being a purpose of the Union, and that the property should be requisitioned, the competent authority—",
+     "pdf_page": 4,
+     "children": [
+      {
+       "id": "requisitioning-acquisition-immovable-property-1952/s3/1/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "shall call upon the owner or any other person who may be in possession of the property by notice in writing (specifying therein the purpose of the requisition) to show cause, within fifteen days of the date of the service of such notice on him, why the property should not be requisitioned; and",
+       "pdf_page": 4
+      },
+      {
+       "id": "requisitioning-acquisition-immovable-property-1952/s3/1/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "may, by order, direct that neither the owner of the property nor any other person shall, without permission of the competent authority, dispose of, or structurally alter, the property or let it out to a tenant until the expiry of such period, not exceeding two months, as may be specified in the order.",
+       "pdf_page": 5
+      }
+     ]
+    },
+    {
+     "id": "requisitioning-acquisition-immovable-property-1952/s3/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "If, after considering the cause, if any, shown by any person interested in the property or in possession thereof, the competent authority is satisfied that it is necessary or expedient so to do, it may, by order in writing, requisition the property and may make such further orders as appear to it to be necessary or expedient in connection with the requisitioning:",
+     "pdf_page": 5,
+     "children": [
+      {
+       "id": "requisitioning-acquisition-immovable-property-1952/s3/2/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that no property or part thereof— (a) which is bona fide used by the owner thereof as the residence of himself or his family, or (b) which is exclusively used either for religious worship by the public or as a school, hospital, public library or an orphanage or for the purpose of accommodation of persons connected with the management of such place of worship or such school, hospital, library or orphanage, shall be requisitioned:",
+       "pdf_page": 5
+      },
+      {
+       "id": "requisitioning-acquisition-immovable-property-1952/s3/2/proviso-2",
+       "kind": "proviso",
+       "text": "Provided further that where the requisitioned property consists of premises which are being used as a residence by a tenant for not less than two months immediately preceding the date of the service of notice under sub-section (1), the competent authority shall provide such tenant with alternative accommodation which, in its opinion, is suitable.",
+       "pdf_page": 5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "requisitioning-acquisition-immovable-property-1952/s4",
+   "kind": "section",
+   "number": "4",
+   "heading": "Power to take possession of requisitioned property",
+   "pdf_page": 5,
+   "children": [
+    {
+     "id": "requisitioning-acquisition-immovable-property-1952/s4/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "Where any property has been requisitioned under section 3, the competent authority may, by notice in writing, order the owner as well as any other person who may be in possession of the property to surrender or deliver possession thereof to the competent authority or any person duly authorised by it in this behalf within thirty days of the service of the notice.",
+     "pdf_page": 5
+    },
+    {
+     "id": "requisitioning-acquisition-immovable-property-1952/s4/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "If any person refuses or fails to comply with an order made under sub-section (1), the competent authority may take possession of the property and may, for that purpose, use such force as may be necessary.",
+     "pdf_page": 5
+    }
+   ]
+  },
+  {
+   "id": "requisitioning-acquisition-immovable-property-1952/s5",
+   "kind": "section",
+   "number": "5",
+   "heading": "Rights over requisitioned property",
+   "pdf_page": 5,
+   "children": [
+    {
+     "id": "requisitioning-acquisition-immovable-property-1952/s5/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "All property requisitioned under section 3, shall be used for such purposes as may be mentioned in the notice of requisition.",
+     "pdf_page": 5
+    },
+    {
+     "id": "requisitioning-acquisition-immovable-property-1952/s5/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "Where any premises are requisitioned under section 3, the competent authority may order the landlord to execute such repairs as may be necessary and are usually made by landlords in that locality and as may be specified in the notice, within such reasonable time as may be mentioned therein, and if the landlord fails to execute any repairs in pursuance of such order, the competent authority may cause the repairs specified in the order to be executed at the expense of the landlord and the cost thereof may, without prejudice to any other mode of recovery, be deducted from the compensation payable to the landlord.",
+     "pdf_page": 5
+    }
+   ]
+  },
+  {
+   "id": "requisitioning-acquisition-immovable-property-1952/s6",
+   "kind": "section",
+   "number": "6",
+   "heading": "Release from requisitioning",
+   "pdf_page": 5,
+   "children": [
+    {
+     "id": "requisitioning-acquisition-immovable-property-1952/s6/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "The Central Government may at any time release from requisition any property requisitioned under this Act and shall, as far as possible, restore the property in as good a condition as it was when possession thereof was taken subject only to the changes caused by reasonable wear and tear and irresistible force:",
+     "pdf_page": 5,
+     "children": [
+      {
+       "id": "requisitioning-acquisition-immovable-property-1952/s6/1/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that where the purposes for which any requisitioned property was being used cease to exist, the Central Government shall, unless the property is acquired under section 7, release that property, as soon as may be, from requisition.",
+       "pdf_page": 5
+      }
+     ]
+    },
+    {
+     "id": "requisitioning-acquisition-immovable-property-1952/s6/1a",
+     "kind": "subsection",
+     "number": "1A",
+     "text": "Notwithstanding anything contained in sub-section (1), the Central Government shall release from requisition,—",
+     "pdf_page": 5,
+     "amendment_notes": [
+      "Ins. by Act 1 of 1970, s. 3 (w.e.f. 11-3-1970)."
+     ],
+     "children": [
+      {
+       "id": "requisitioning-acquisition-immovable-property-1952/s6/1a/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "any property requisitioned or deemed to be requisitioned under this Act before the commencement of the Requisitioning and Acquisition of Immovable Property (Amendment) Act, 1970 (1 of 1970), on or before the expiry of a period of seventeen years from such commencement;",
+       "pdf_page": 5,
+       "amendment_notes": [
+        "Subs. by Act 20 of 1985, s. 2, for “fifteen years” (w.e.f. 8-3-1985)."
+       ]
+      },
+      {
+       "id": "requisitioning-acquisition-immovable-property-1952/s6/1a/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "any property requisitioned under this Act after such commencement, on or before the expiry of a period of seventeen years from the date on which possession of such property was surrendered or delivered to, or taken by, the competent authority under section 4, unless such property is acquired under section 7 within the period of seventeen years aforesaid.",
+       "pdf_page": 6,
+       "amendment_notes": [
+        "Subs. by Act 20 of 1985, s. 2, for “fifteen years” (w.e.f. 8-3-1985).",
+        "Subs. by Act 20 of 1985, s. 2, for “fifteen years” (w.e.f. 8-3-1985)."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "requisitioning-acquisition-immovable-property-1952/s6/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "Where any property is to be released from requisition, under sub-section (1) or sub-section (1A) the competent authority may, after such inquiry, if any, as it may in any case consider necessary to make or cause to be made, specify by order in writing the person to whom possession of the property shall be given and such possession shall, as far as practicable, be given to the person from whom possession was taken at the time of the requisition or to the successors-in-interest of such person.",
+     "pdf_page": 6,
+     "amendment_notes": [
+      "Ins. by Act 1 of 1970, s. 3 (w.e.f. 11-3-1970)."
+     ]
+    },
+    {
+     "id": "requisitioning-acquisition-immovable-property-1952/s6/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "The delivery of possession of the property to the person specified in an order under sub-section (2) shall be a full discharge of the Central Government from all liability in respect of the property, but shall not prejudice any rights in respect of the property which any other person may be entitled by due process of law to enforce against the person to whom possession of the property is given.",
+     "pdf_page": 6
+    },
+    {
+     "id": "requisitioning-acquisition-immovable-property-1952/s6/4",
+     "kind": "subsection",
+     "number": "4",
+     "text": "Where any person to whom possession of any requisitioned property is to be given is not found and has no agent or other person empowered to accept delivery on his behalf, the competent authority shall cause a notice declaring that the property is released from requisition to be affixed on some conspicuous part of the property and shall also publish the notice in the Official Gazette.",
+     "pdf_page": 6
+    },
+    {
+     "id": "requisitioning-acquisition-immovable-property-1952/s6/5",
+     "kind": "subsection",
+     "number": "5",
+     "text": "When a notice referred to in sub-section (4) is published in the Official Gazette, the property specified in such notice shall cease to be subject to requisition on and from the date of such publication and shall be deemed to have been delivered to the person entitled to possession thereof and the Central Government shall not be liable for any compensation or other claim in respect of the property for any period after the said date.",
+     "pdf_page": 6
+    },
+    {
+     "id": "requisitioning-acquisition-immovable-property-1952/s6/6",
+     "kind": "subsection",
+     "number": "6",
+     "text": "Where any property requisitioned under this Act or any material part thereof is wholly destroyed or rendered substantially and permanently unfit for the purpose for which it was requisitioned by reason of fire, earthquake, tempest, flood or violence of any army or of a mob or other irresistible force, the requisition shall, at the option of the Central Government, be void:",
+     "pdf_page": 6,
+     "children": [
+      {
+       "id": "requisitioning-acquisition-immovable-property-1952/s6/6/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that the benefit of this sub-section shall not be available to the Central Government where the injury to such property is caused by any wrongful act or default of that Government.",
+       "pdf_page": 6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "requisitioning-acquisition-immovable-property-1952/s7",
+   "kind": "section",
+   "number": "7",
+   "heading": "Power to acquire requisitioned property",
+   "pdf_page": 6,
+   "children": [
+    {
+     "id": "requisitioning-acquisition-immovable-property-1952/s7/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "Where any property is subject to requisition, the Central Government may, if it is of opinion that it is necessary to acquire the property for a public purpose, at any time acquire such property by publishing in the Official Gazette a notice to the effect that the Central Government has decided to acquire the property in pursuance of this section:",
+     "pdf_page": 6,
+     "children": [
+      {
+       "id": "requisitioning-acquisition-immovable-property-1952/s7/1/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that before issuing such notice, the Central Government shall call upon the owner of, or any other person who, in the opinion of the Central Government, may be interested in, such property to show cause why the property should not be acquired; and after considering the cause, if any, shown by any person interested in the property and after giving the parties an opportunity of being heard, the Central Government may pass such orders as it deems fit.",
+       "pdf_page": 6
+      }
+     ]
+    },
+    {
+     "id": "requisitioning-acquisition-immovable-property-1952/s7/1a",
+     "kind": "subsection",
+     "number": "1A",
+     "text": "Notwithstanding any judgment or order by a court or any other authority, setting aside a notice under sub-section (1) on the ground that the owner or any other person who may be interested in the property was not given adequate opportunity to show cause or personal hearing, the Central Government may re-issue the notice to the owner or such other person interested in the property, for the purpose of giving opportunity of being heard:",
+     "pdf_page": 6,
+     "amendment_notes": [
+      "Ins. by Act 21 of 2018, s. 2 (w.e.f. 14-3-1952)."
+     ],
+     "children": [
+      {
+       "id": "requisitioning-acquisition-immovable-property-1952/s7/1a/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that where a notice is re-issued, the owner or such other person interested in the property shall be entitled to the same annual rate of interest, prevalent at any relevant time on the domestic fixed deposit offered by the State Bank of India, as defined under clause (g) of section 2 of the State Bank of India Act, 1955 (23 of 1955), on the compensation payable under this Act, from the date of publication of the first notice, till the final payment of the compensation under this Act:",
+       "pdf_page": 6
+      },
+      {
+       "id": "requisitioning-acquisition-immovable-property-1952/s7/1a/proviso-2",
+       "kind": "proviso",
+       "text": "Provided further that any enhanced compensation with or without interest awarded by the court or other authority, before the date of commencement of the Requisitioning and Acquisition of Immovable Property (Amendment) Act, 2018 (21 of 2018), shall be subject to the re-issuance of a notice under this sub-section and shall be applicable only to the cases of land being acquired for national security and defence purpose:",
+       "pdf_page": 7
+      },
+      {
+       "id": "requisitioning-acquisition-immovable-property-1952/s7/1a/proviso-3",
+       "kind": "proviso",
+       "text": "Provided also that in the cases, where the final award under this Act has been made any compensation thereof has been accepted by the owner or such other person interested in the property, before the commencement of the Requisitioning and Acquisition of the immovable Property (Amendment) Act, 2018 (21 of 2018), shall not be reopened.",
+       "pdf_page": 7
+      }
+     ]
+    },
+    {
+     "id": "requisitioning-acquisition-immovable-property-1952/s7/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "When a notice as aforesaid is published in the Official Gazette, the requisitioned property shall, on and from the beginning of the day on which the notice is so published, vest absolutely in the Central Government free from all encumbrances and the period of requisition of such property shall end.",
+     "pdf_page": 7
+    },
+    {
+     "id": "requisitioning-acquisition-immovable-property-1952/s7/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "No property shall be acquired under this section except in the following circumstances, namely:—",
+     "pdf_page": 7,
+     "children": [
+      {
+       "id": "requisitioning-acquisition-immovable-property-1952/s7/3/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "Where any works have, during the period of requisition, been constructed on, in or over, the property wholly or partially at the expense of the Central Government and the Government decides that the value of, or the right to use, such works should be secured or preserved for the purposes of Government; or",
+       "pdf_page": 7
+      },
+      {
+       "id": "requisitioning-acquisition-immovable-property-1952/s7/3/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "where the cost of restoring the property to its condition at the time of its requisition would, in the determination of the Central Government, be excessive and the owner declines to accept release from requisition of the property without payment of compensation for so restoring the property.",
+       "pdf_page": 7
+      }
+     ]
+    },
+    {
+     "id": "requisitioning-acquisition-immovable-property-1952/s7/4",
+     "kind": "subsection",
+     "number": "4",
+     "text": "Any decision or determination of the Central Government under sub-section (3) shall be final and shall not be called in question in any Court.",
+     "pdf_page": 7
+    },
+    {
+     "id": "requisitioning-acquisition-immovable-property-1952/s7/5",
+     "kind": "subsection",
+     "number": "5",
+     "text": "For the purposes of clause (a) of sub-section (3) \"works\" includes buildings, structures and improvements of every description.",
+     "pdf_page": 7
+    }
+   ]
+  },
+  {
+   "id": "requisitioning-acquisition-immovable-property-1952/s8",
+   "kind": "section",
+   "number": "8",
+   "heading": "Principles and method of determining compensation",
+   "pdf_page": 7,
+   "children": [
+    {
+     "id": "requisitioning-acquisition-immovable-property-1952/s8/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "Where any property is requisitioned or acquired under this Act, there shall be paid compensation the amount of which shall be determined in the manner and in accordance with the principles hereinafter set out, that is to say,—",
+     "pdf_page": 7,
+     "children": [
+      {
+       "id": "requisitioning-acquisition-immovable-property-1952/s8/1/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "where the amount of compensation can be fixed by agreement, it shall be paid in accordance with such agreement;",
+       "pdf_page": 7
+      },
+      {
+       "id": "requisitioning-acquisition-immovable-property-1952/s8/1/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "where no such agreement can be reached, the Central Government shall appoint as arbitrator a person who is, or has been, or is qualified for appointment as, a Judge of a High Court;",
+       "pdf_page": 7
+      },
+      {
+       "id": "requisitioning-acquisition-immovable-property-1952/s8/1/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "the Central Government may, in any particular case, nominate a person having expert knowledge as to the nature of the property requisitioned or acquired to assist the arbitrator and where such nomination is made, the person to be compensated may also nominate an assessor for the same purpose;",
+       "pdf_page": 7
+      },
+      {
+       "id": "requisitioning-acquisition-immovable-property-1952/s8/1/d",
+       "kind": "clause",
+       "number": "d",
+       "text": "at the commencement of the proceedings before the arbitrator, the Central Government and the person to be compensated shall state what in their respective opinion is a fair amount of compensation;",
+       "pdf_page": 7
+      },
+      {
+       "id": "requisitioning-acquisition-immovable-property-1952/s8/1/e",
+       "kind": "clause",
+       "number": "e",
+       "text": "the arbitrator shall, after hearing the dispute, make an award determining the amount of compensation which appears to him to be just and specifying the person or persons to whom such compensation shall be paid; and in making the award, he shall have regard to the circumstances of each case and the provisions of sub-sections (2) and (3), so far as they are applicable;",
+       "pdf_page": 7
+      },
+      {
+       "id": "requisitioning-acquisition-immovable-property-1952/s8/1/f",
+       "kind": "clause",
+       "number": "f",
+       "text": "where there is any dispute as to the person or persons who are entitled to the compensation, the arbitrator shall decide such dispute and if the arbitrator finds that more persons than one are entitled to compensation, he shall apportion the amount thereof amongst such persons;",
+       "pdf_page": 7
+      },
+      {
+       "id": "requisitioning-acquisition-immovable-property-1952/s8/1/g",
+       "kind": "clause",
+       "number": "g",
+       "text": "nothing in the Arbitration Act, 1940 (10 of 1940) shall apply to arbitrations under this section.",
+       "pdf_page": 8
+      }
+     ]
+    },
+    {
+     "id": "requisitioning-acquisition-immovable-property-1952/s8/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "The amount of compensation payable for the requisitioning of any property shall, subject to the provisions of sub-sections (2A) and (2B), consist of—",
+     "pdf_page": 8,
+     "amendment_notes": [
+      "Subs. by Act 2 of 1975, s. 3, for “The amount of compensation payable for the requisitioning of any property shall consist of—” (w.e.f. 1-3-1975)."
+     ],
+     "children": [
+      {
+       "id": "requisitioning-acquisition-immovable-property-1952/s8/2/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "a recurring payment, in respect of the period of requisition, of a sum equal to the rent which would have been payable for the use and occupation of the property, if it had been taken on lease for that period; and",
+       "pdf_page": 8
+      },
+      {
+       "id": "requisitioning-acquisition-immovable-property-1952/s8/2/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "such sum or sums, if any, as may be found necessary to compensate the person interested for all or any of the following matters, namely:—",
+       "pdf_page": 8,
+       "children": [
+        {
+         "id": "requisitioning-acquisition-immovable-property-1952/s8/2/b/i",
+         "kind": "subclause",
+         "number": "i",
+         "text": "pecuniary loss due to requisitioning;",
+         "pdf_page": 8
+        },
+        {
+         "id": "requisitioning-acquisition-immovable-property-1952/s8/2/b/ii",
+         "kind": "subclause",
+         "number": "ii",
+         "text": "expenses on account of vacating the requisitioned premises;",
+         "pdf_page": 8
+        },
+        {
+         "id": "requisitioning-acquisition-immovable-property-1952/s8/2/b/iii",
+         "kind": "subclause",
+         "number": "iii",
+         "text": "expenses on account of reoccupying the premises upon release from requisition; and",
+         "pdf_page": 8
+        },
+        {
+         "id": "requisitioning-acquisition-immovable-property-1952/s8/2/b/iv",
+         "kind": "subclause",
+         "number": "iv",
+         "text": "damages (other than normal wear and tear) caused to the property during the period of requisition, including the expenses that may have to be incurred for restoring the property to the condition in which it was at the time of requisition.",
+         "pdf_page": 8
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "requisitioning-acquisition-immovable-property-1952/s8/2a",
+     "kind": "subsection",
+     "number": "2A",
+     "text": "The recurring payment, referred to in clause (a) of sub-section (2), in respect of any property shall, unless the property is sooner released from requisition under section 6 or acquired under section 7, be revised in accordance with the provisions of sub-section (2B)—",
+     "pdf_page": 8,
+     "amendment_notes": [
+      "Ins. by s. 3, ibid. (w.e.f. 7-3-1975)."
+     ],
+     "children": [
+      {
+       "id": "requisitioning-acquisition-immovable-property-1952/s8/2a/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "in a case where such property has been subject to requisition under this Act for the period of five years or a longer period immediately preceding the commencement of the Requisitioning and Acquisition of Immovable Property (Amendment) Act, 1975 (2 of 1975)—",
+       "pdf_page": 8,
+       "children": [
+        {
+         "id": "requisitioning-acquisition-immovable-property-1952/s8/2a/a/i",
+         "kind": "subclause",
+         "number": "i",
+         "text": "first with effect from the date of such commencement, and",
+         "pdf_page": 8
+        },
+        {
+         "id": "requisitioning-acquisition-immovable-property-1952/s8/2a/a/ii",
+         "kind": "subclause",
+         "number": "ii",
+         "text": "secondly with effect from the expiry of five years, and thirdly with effect from the expiry often years, from such commencement;",
+         "pdf_page": 8,
+         "amendment_notes": [
+          "Subs. by Act 35 of 1980, s. 3, for sub-clause (ii) (w.e.f. 7-3-1980)."
+         ]
+        }
+       ]
+      },
+      {
+       "id": "requisitioning-acquisition-immovable-property-1952/s8/2a/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "in a case where such property has been subject to requisition under this Act immediately before such commencement for a period shorter than five years and the maximum period within which such property shall, in accordance with the provisions of sub-section (1A) of section 6, be released from requisition or acquired, extends beyond five years from such commencement,—",
+       "pdf_page": 8,
+       "children": [
+        {
+         "id": "requisitioning-acquisition-immovable-property-1952/s8/2a/b/i",
+         "kind": "subclause",
+         "number": "i",
+         "text": "first with effect from the date of expiry of five years from the date on which possession of such property has been surrendered or delivered to, or taken by, the competent authority under section 4, and",
+         "pdf_page": 8
+        },
+        {
+         "id": "requisitioning-acquisition-immovable-property-1952/s8/2a/b/ii",
+         "kind": "subclause",
+         "number": "ii",
+         "text": "secondly with effect from the date of expiry of five years, and thirdly with effect from the date of expiry of ten years, from the date on which the revision made under sub-clause (i) takes effect;",
+         "pdf_page": 8,
+         "amendment_notes": [
+          "Subs. by Act 35 of 1980, s. 3, for sub-clause (ii) (w.e.f. 7-3-1980)."
+         ]
+        }
+       ]
+      },
+      {
+       "id": "requisitioning-acquisition-immovable-property-1952/s8/2a/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "in any other case,—",
+       "pdf_page": 8,
+       "amendment_notes": [
+        "Subs. by s. 3, ibid., for cl. (c) (w.e.f. 7-3-1980)."
+       ],
+       "children": [
+        {
+         "id": "requisitioning-acquisition-immovable-property-1952/s8/2a/c/i",
+         "kind": "subclause",
+         "number": "i",
+         "text": "first with effect from the date of expiry of five years from the date on which possession of such property has been surrendered or delivered to, or taken by, the competent authority under section 4, and",
+         "pdf_page": 8
+        },
+        {
+         "id": "requisitioning-acquisition-immovable-property-1952/s8/2a/c/ii",
+         "kind": "subclause",
+         "number": "ii",
+         "text": "secondly with effect from the date of expiry of five years, and thirdly with effect from the date of expiry of ten years, from the date on which the revision under sub-clause (i) takes effect.",
+         "pdf_page": 8,
+         "amendment_notes": [
+          "Subs. by Act 20 of 1985, s. 3, for sub-clause (ii) (w.e.f. 8-3-1985)."
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "requisitioning-acquisition-immovable-property-1952/s8/2b",
+     "kind": "subsection",
+     "number": "2B",
+     "text": "The recurring payment in respect of any property shall be revised by re-determining such payment in the manner and in accordance with the principles set out in sub-section (1), read with clause (a) of sub-section (2), as if such property had been requisitioned under this Act on the date with effect from which the revision has to be made under sub-section (2A).]",
+     "pdf_page": 9
+    },
+    {
+     "id": "requisitioning-acquisition-immovable-property-1952/s8/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "The compensation payable for the acquisition of any property under section 7 shall be the price which the requisitioned property would have fetched in the open market, if it had remained in the same condition as it was at the time of requisitioning and been sold on the date of acquisition.",
+     "pdf_page": 9,
+     "amendment_notes": [
+      "Subs. by Act 31 of 1968, s. 2, for sub-section (3) (w.e.f. 9-8-1968)."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "requisitioning-acquisition-immovable-property-1952/s9",
+   "kind": "section",
+   "number": "9",
+   "heading": "Payment of compensation",
+   "text": "The amount of compensation payable under an award shall, subject to any rules made under this Act, be paid by the competent authority to the person or persons entitled thereto in such manner and within such time as may be specified in the award.",
+   "pdf_page": 9
+  },
+  {
+   "id": "requisitioning-acquisition-immovable-property-1952/s10",
+   "kind": "section",
+   "number": "10",
+   "heading": "Appeals from orders of requisitioning",
+   "pdf_page": 9,
+   "children": [
+    {
+     "id": "requisitioning-acquisition-immovable-property-1952/s10/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "Any person aggrieved by an order of requisition made by the competent authority under sub-section (2) of section 3 may, within twenty-one days from the date of service of the order, prefer an appeal to the Central Government:",
+     "pdf_page": 9,
+     "children": [
+      {
+       "id": "requisitioning-acquisition-immovable-property-1952/s10/1/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that the Central Government may entertain the appeal after the expiry of the said period of twenty-one days, if it is satisfied that the appellant was prevented by sufficient cause from filing the appeal in time.",
+       "pdf_page": 9
+      }
+     ]
+    },
+    {
+     "id": "requisitioning-acquisition-immovable-property-1952/s10/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "On receipt of an appeal under sub-section (1), the Central Government may, after calling for a report from the competent authority and giving an opportunity to the parties of being heard and after making such further inquiry, if any, as may be necessary, pass such orders as it thinks fit and the order of the Central Government shall be final.",
+     "pdf_page": 9
+    },
+    {
+     "id": "requisitioning-acquisition-immovable-property-1952/s10/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "Where an appeal is preferred under sub-section (1), the Central Government may stay the enforcement of the order of the competent authority for such period and on such conditions as it thinks fit.",
+     "pdf_page": 9
+    }
+   ]
+  },
+  {
+   "id": "requisitioning-acquisition-immovable-property-1952/s11",
+   "kind": "section",
+   "number": "11",
+   "heading": "Appeals from awards in respect of compensation",
+   "text": "Any person aggrieved by an award of the arbitrator made under section 8 may, within thirty days from the dale of such award, prefer an appeal to the High Court within whose jurisdiction the requisitioned or acquired property is situate:",
+   "pdf_page": 9,
+   "children": [
+    {
+     "id": "requisitioning-acquisition-immovable-property-1952/s11/proviso-1",
+     "kind": "proviso",
+     "text": "Provided that the High Court may entertain the appeal after the expiry of the said period of thirty days, if it is satisfied that the appellant was prevented by sufficient cause from filing the appeal in time.",
+     "pdf_page": 9
+    }
+   ]
+  },
+  {
+   "id": "requisitioning-acquisition-immovable-property-1952/s12",
+   "kind": "section",
+   "number": "12",
+   "heading": "Competent authority and arbitrator to have certain powers of civil courts",
+   "text": "The competent authority and the arbitrator appointed under section 8, while holding an inquiry or, as the case may be, arbitration proceedings under this Act, shall have all the powers of a civil court, while trying a suit, under the Code of Civil Procedure, 1908 (5 of 1908) in respect of the following matters, namely:—",
+   "pdf_page": 9,
+   "children": [
+    {
+     "id": "requisitioning-acquisition-immovable-property-1952/s12/a",
+     "kind": "clause",
+     "number": "a",
+     "text": "summoning and enforcing the attendance of any person and examining him on oath;",
+     "pdf_page": 9
+    },
+    {
+     "id": "requisitioning-acquisition-immovable-property-1952/s12/b",
+     "kind": "clause",
+     "number": "b",
+     "text": "requiring the discovery and production of any document;",
+     "pdf_page": 9
+    },
+    {
+     "id": "requisitioning-acquisition-immovable-property-1952/s12/c",
+     "kind": "clause",
+     "number": "c",
+     "text": "reception of evidence on affidavits;",
+     "pdf_page": 9
+    },
+    {
+     "id": "requisitioning-acquisition-immovable-property-1952/s12/d",
+     "kind": "clause",
+     "number": "d",
+     "text": "requisitioning any public record from any court or office;",
+     "pdf_page": 9
+    },
+    {
+     "id": "requisitioning-acquisition-immovable-property-1952/s12/e",
+     "kind": "clause",
+     "number": "e",
+     "text": "issuing commissions for examination of witnesses.",
+     "pdf_page": 9
+    }
+   ]
+  },
+  {
+   "id": "requisitioning-acquisition-immovable-property-1952/s13",
+   "kind": "section",
+   "number": "13",
+   "heading": "Power to obtain information",
+   "text": "The Central Government or the competent authority may, with a view to carrying out the purposes of section 3 or section 6, or section 7, or section 8, by order require any person to furnish to such officer, as may be specified in the order, such information in his possession as may be specified relating to any property which is requisitioned or acquired, or intended to be requisitioned or acquired, under this Act.",
+   "pdf_page": 9
+  },
+  {
+   "id": "requisitioning-acquisition-immovable-property-1952/s14",
+   "kind": "section",
+   "number": "14",
+   "heading": "Power to enter and inspect",
+   "text": "The competent authority or any officer, empowered in this behalf by such authority by general or special order, may enter and inspect any property for the purposes of determining whether, and if so, in what manner, an order under this Act should be made in relation to such property or with a view to securing compliance with an order made under this Act.",
+   "pdf_page": 9
+  },
+  {
+   "id": "requisitioning-acquisition-immovable-property-1952/s15",
+   "kind": "section",
+   "number": "15",
+   "heading": "Service of notice and orders",
+   "pdf_page": 10,
+   "children": [
+    {
+     "id": "requisitioning-acquisition-immovable-property-1952/s15/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "Subject to the provisions of this section and any rules that may be made under this Act, every notice or order issued or made under this Act shall,—",
+     "pdf_page": 10,
+     "children": [
+      {
+       "id": "requisitioning-acquisition-immovable-property-1952/s15/1/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "in the case of any notice or order of a general nature or affecting a class of persons, be published in the Official Gazette; and",
+       "pdf_page": 10
+      },
+      {
+       "id": "requisitioning-acquisition-immovable-property-1952/s15/1/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "in the case of any notice or order affecting an individual, corporation or firm be served in the manner provided for the service of summons in Rule 2 of Order XXIX or Rule 3 of Order XXX, as the case may be, in the First Schedule of the Code of Civil Procedure, 1908 (5 of 1908); and",
+       "pdf_page": 10
+      },
+      {
+       "id": "requisitioning-acquisition-immovable-property-1952/s15/1/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "in the case of any notice or order affecting an individual person (not being a corporation or firm), be served on such person—",
+       "pdf_page": 10,
+       "children": [
+        {
+         "id": "requisitioning-acquisition-immovable-property-1952/s15/1/c/i",
+         "kind": "subclause",
+         "number": "i",
+         "text": "by delivering or tendering it to that person; or",
+         "pdf_page": 10
+        },
+        {
+         "id": "requisitioning-acquisition-immovable-property-1952/s15/1/c/ii",
+         "kind": "subclause",
+         "number": "ii",
+         "text": "if it cannot be so delivered or tendered, by delivering or tendering it to any officer of such person or any adult male member of the family of such person, or by affixing a copy thereof on the outer door or on some conspicuous part of the premises in which that person is known to have last resided or carried on business or personally worked for gain; or failing service by these means;",
+         "pdf_page": 10
+        },
+        {
+         "id": "requisitioning-acquisition-immovable-property-1952/s15/1/c/iii",
+         "kind": "subclause",
+         "number": "iii",
+         "text": "by post.",
+         "pdf_page": 10
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "requisitioning-acquisition-immovable-property-1952/s15/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "Where the ownership of the property is in dispute or where the persons interested in the property are not readily traceable and the notice or order cannot be served without undue delay, the notice or order may be served by publishing it in the Official Gazette, and where possible, by affixing a copy thereof on any conspicuous part of the property to which it relates.",
+     "pdf_page": 10
+    }
+   ]
+  },
+  {
+   "id": "requisitioning-acquisition-immovable-property-1952/s16",
+   "kind": "section",
+   "number": "16",
+   "heading": "Easement not to be disturbed",
+   "text": "No person interested in any property requisitioned or acquired under this Act shall, without the previous written consent of the competent authority or except for the purposes of effecting repairs or complying with a municipal requirement, wilfully disturb any convenience or easement attached to such property or remove, destroy or render unserviceable anything provided for permanent use therewith or discontinue or cause to be discontinued any supply or service provided for the property.",
+   "pdf_page": 10
+  },
+  {
+   "id": "requisitioning-acquisition-immovable-property-1952/s17",
+   "kind": "section",
+   "number": "17",
+   "heading": "Delegation of powers",
+   "pdf_page": 10,
+   "children": [
+    {
+     "id": "requisitioning-acquisition-immovable-property-1952/s17/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "The Central Government may, by notification in the Official Gazette, direct that the powers exercisable by it under this Act shall, in such circumstances and under such conditions, if any, as may be specified in the notification, be exercisable also by an officer subordinate to that Government or by the State Government or by an officer subordinate to the State Government.",
+     "pdf_page": 10,
+     "amendment_notes": [
+      "The words “by or” omitted by Act 42 of 1953, s. 4 and the Sch. III (w.e.f. 23-12-1953).",
+      "Subs. by s. 4 and the Sch. III, ibid., for “the State Government” (w.e.f. 23-12-1953)."
+     ]
+    },
+    {
+     "id": "requisitioning-acquisition-immovable-property-1952/s17/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "All notifications issued under sub-section (1) shall be laid, as soon as may be, before Parliament.",
+     "pdf_page": 10
+    }
+   ]
+  },
+  {
+   "id": "requisitioning-acquisition-immovable-property-1952/s18",
+   "kind": "section",
+   "number": "18",
+   "heading": "Protection of action taken in good faith",
+   "pdf_page": 10,
+   "children": [
+    {
+     "id": "requisitioning-acquisition-immovable-property-1952/s18/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "No suit, prosecution or other legal proceeding shall lie against any person for anything which is in good faith done or intended to be done in pursuance of this Act or any order made thereunder.",
+     "pdf_page": 10
+    },
+    {
+     "id": "requisitioning-acquisition-immovable-property-1952/s18/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "No suit or other legal proceeding shall lie against the Central Government or the competent authority for any damage caused or likely to be caused by anything which is in good faith done or intended to be done in pursuance of this Act or any order made thereunder.",
+     "pdf_page": 10
+    }
+   ]
+  },
+  {
+   "id": "requisitioning-acquisition-immovable-property-1952/s19",
+   "kind": "section",
+   "number": "19",
+   "heading": "Bar of jurisdiction of civil courts",
+   "text": "Save as otherwise expressly provided in this Act, no civil court shall have jurisdiction in respect of any matter which the competent authority or arbitrator is empowered by or under this Act to determine, and no injunction shall be granted by any court or other authority in respect of any action taken or to be taken in pursuance of any power conferred by or under this Act.",
+   "pdf_page": 10
+  },
+  {
+   "id": "requisitioning-acquisition-immovable-property-1952/s20",
+   "kind": "section",
+   "number": "20",
+   "heading": "Penalty for offences",
+   "text": "Whoever contravenes any provision of this Act, or any rule made thereunder, or any order made or direction given under this Act, or obstructs the lawful exercise of any power conferred by or under this Act, shall be punishable with fine which may extend to one thousand rupees.",
+   "pdf_page": 11
+  },
+  {
+   "id": "requisitioning-acquisition-immovable-property-1952/s20a",
+   "kind": "section",
+   "number": "20A",
+   "heading": "Adjudication of penalties",
+   "text": "For the purpose of adjudicating penalties under section 20, the Central Government shall, appoint an officer at least one rank higher than the competent authority as an adjudicating officer for holding an inquiry and imposing penalties in such manner as may be prescribed:",
+   "pdf_page": 11,
+   "amendment_notes": [
+    "Ins. by Act 8 of 2026, s. 2 and Sch. (w.e.f. 1-7-2026). 2.Subs. by s. 2 and Sch., ibid., for “section 21 of the Indian Penal Code (45 of 1860)” (w.e.f. 1-7-2026)."
+   ],
+   "children": [
+    {
+     "id": "requisitioning-acquisition-immovable-property-1952/s20a/proviso-1",
+     "kind": "proviso",
+     "text": "Provided that the Central Government may appoint as many adjudicating officers as may be required:",
+     "pdf_page": 11
+    },
+    {
+     "id": "requisitioning-acquisition-immovable-property-1952/s20a/proviso-2",
+     "kind": "proviso",
+     "text": "Provided further that no such penalty shall be imposed without giving the person concerned a reasonable opportunity of being heard.",
+     "pdf_page": 11
+    }
+   ]
+  },
+  {
+   "id": "requisitioning-acquisition-immovable-property-1952/s20b",
+   "kind": "section",
+   "number": "20B",
+   "heading": "Appeal",
+   "pdf_page": 11,
+   "children": [
+    {
+     "id": "requisitioning-acquisition-immovable-property-1952/s20b/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "Any person aggrieved by an order of the adjudicating officer under section 20A may, within thirty days from the date of receipt ofsuch order, prefer an appeal to such officer, at least one rank higher than the adjudicating officer, as may be appointed by the Central Government as an appellate authority, in such form and manner as may be prescribed.",
+     "pdf_page": 11
+    },
+    {
+     "id": "requisitioning-acquisition-immovable-property-1952/s20b/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "An appeal may be admitted after the expiry of the said period of thirty days, if the appellant satisfies the appellate authority that he had sufficient cause for not preferring the appeal within that period.",
+     "pdf_page": 11
+    },
+    {
+     "id": "requisitioning-acquisition-immovable-property-1952/s20b/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "The appellate authority may, after giving the parties to the appeal an opportunity of being heard, pass such an order as he may deem fit.",
+     "pdf_page": 11
+    },
+    {
+     "id": "requisitioning-acquisition-immovable-property-1952/s20b/4",
+     "kind": "subsection",
+     "number": "4",
+     "text": "An appeal under sub-section (1) shall be disposed of within sixty days from the date of filing.",
+     "pdf_page": 11
+    },
+    {
+     "id": "requisitioning-acquisition-immovable-property-1952/s20b/5",
+     "kind": "subsection",
+     "number": "5",
+     "text": "If penalty imposed by the adjudicating officer under section 20A or by an order of the appellate authority under this section, as the case may be, is not deposited, the amount shall be recovered as an arrear of land revenue.",
+     "pdf_page": 11
+    }
+   ]
+  },
+  {
+   "id": "requisitioning-acquisition-immovable-property-1952/s21",
+   "kind": "section",
+   "number": "21",
+   "heading": "Certain persons to be public servants",
+   "text": "The competent authority, every arbitrator and every officer empowered by the Central Government or the competent authority, while exercising any power or performing any duty under this Act, shall be deemed to be a public servant within the meaning of clause (28) of section 2 ofthe Bharatiya Nyaya Sanhita, 2023 (45 of 2023).",
+   "pdf_page": 11
+  },
+  {
+   "id": "requisitioning-acquisition-immovable-property-1952/s22",
+   "kind": "section",
+   "number": "22",
+   "heading": "Power to make rules",
+   "pdf_page": 11,
+   "children": [
+    {
+     "id": "requisitioning-acquisition-immovable-property-1952/s22/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "The Central Government may, by notification in the Official Gazette, make rules for carrying out the purposes of this Act.",
+     "pdf_page": 11,
+     "amendment_notes": [
+      "For Requisitioning and Acquisition of Immovable Property Rules, 1953, see Notifn. No. S.R.O 948, dated the 18th May, 1953, Gazette of India, Pt. II, sec. 3, p. 733."
+     ]
+    },
+    {
+     "id": "requisitioning-acquisition-immovable-property-1952/s22/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "In particular, and without prejudice to the generality of the foregoing power, such rules may provide for all or any of the following matters, namely:—",
+     "pdf_page": 11,
+     "children": [
+      {
+       "id": "requisitioning-acquisition-immovable-property-1952/s22/2/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "the procedure to be followed by the competent authority in making inquiries under section 3 or section 6;",
+       "pdf_page": 11
+      },
+      {
+       "id": "requisitioning-acquisition-immovable-property-1952/s22/2/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "the procedure to be followed in arbitration proceedings and appeals under this Act;",
+       "pdf_page": 11
+      },
+      {
+       "id": "requisitioning-acquisition-immovable-property-1952/s22/2/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "the principles to be followed in determining the amount of compensation and method of payment of such compensation;",
+       "pdf_page": 11
+      },
+      {
+       "id": "requisitioning-acquisition-immovable-property-1952/s22/2/d",
+       "kind": "clause",
+       "number": "d",
+       "text": "the principles to be followed in apportioning the cost of proceedings before the arbitrator and on appeal under this Act;",
+       "pdf_page": 11
+      },
+      {
+       "id": "requisitioning-acquisition-immovable-property-1952/s22/2/e",
+       "kind": "clause",
+       "number": "e",
+       "text": "the manner of service of notices and orders;",
+       "pdf_page": 11
+      },
+      {
+       "id": "requisitioning-acquisition-immovable-property-1952/s22/2/ea",
+       "kind": "clause",
+       "number": "ea",
+       "text": "the manner of holding an inquiry and imposing penalties under section 20A;",
+       "pdf_page": 11,
+       "amendment_notes": [
+        "Ins. by Act 8 of 2026, s. 2 and Sch. (w.e.f. 1-7-2026). 2.Subs. by s. 2 and Sch., ibid., for “section 21 of the Indian Penal Code (45 of 1860)” (w.e.f. 1-7-2026)."
+       ]
+      },
+      {
+       "id": "requisitioning-acquisition-immovable-property-1952/s22/2/eb",
+       "kind": "clause",
+       "number": "eb",
+       "text": "the form and manner of preferring appeal to the appellate authority against the order of adjudicating officer under sub-section (1) of section 20B.",
+       "pdf_page": 12
+      },
+      {
+       "id": "requisitioning-acquisition-immovable-property-1952/s22/2/f",
+       "kind": "clause",
+       "number": "f",
+       "text": "any other matter which has to be, or may be, prescribed.",
+       "pdf_page": 12
+      }
+     ]
+    },
+    {
+     "id": "requisitioning-acquisition-immovable-property-1952/s22/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "Every rule made under this Act shall be laid, as soon as may be after it is made, before each House of Parliament while it is in session, for a total period of thirty days which may be comprised in one session or in two or more successive sessions, and if, before the expiry of the session immediately following the session or the successive sessions aforesaid, both Houses agree in making any modification in the rule or both Houses agree that the rule should not be made, the rule shall thereafter have effect only in such modified form or be of no effect, as the case may be; so, however, that any such modification or annulment shall be without prejudice to the validity of anything previously done under that rule.",
+     "pdf_page": 12,
+     "amendment_notes": [
+      "Subs. by Act 35 of 1980, s. 4, for sub-section (3) (w.e.f. 5-4-1980)."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "requisitioning-acquisition-immovable-property-1952/s23",
+   "kind": "section",
+   "number": "23",
+   "heading": "Validation of certain requisitions and acquisitions",
+   "pdf_page": 12,
+   "children": [
+    {
+     "id": "requisitioning-acquisition-immovable-property-1952/s23/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "All immovable property which purports to have been requisitioned by a State Government for any public purpose, being a purpose of the Union, under any Provincial or State Act and which, immediately before the 25th day of January, 1952, was used or occupied by the Central Government or by an officer or authority subordinate to that Government shall, as from that date, be deemed to be property duly requisitioned under section 3 of this Act, and every such requisition shall, notwithstanding any judgment, decree or order of any Court, be deemed always to have been valid as if this Act had been in force on and from the date of the requisition and the requisition had been duly made by a competent authority under this Act, and all the provisions of this Act shall apply accordingly:",
+     "pdf_page": 12,
+     "children": [
+      {
+       "id": "requisitioning-acquisition-immovable-property-1952/s23/1/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that all agreements and awards for the payment of compensation in respect of any such property for any period of requisition before the 25th day of January, 1952 and in force immediately before that date shall be valid and shall be deemed always to have been valid and shall continue to be in force and shall apply to the payment of compensation in respect of that property for any period of requisition after that date.",
+       "pdf_page": 12
+      }
+     ]
+    },
+    {
+     "id": "requisitioning-acquisition-immovable-property-1952/s23/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "Every acquisition of immovable property purporting to have been made before the commencement of this Act by a State Government for any public purpose, being a purpose of the Union, under any enactment for the time being in force in that State and which, immediately before such commencement, was used or occupied by the Central Government or by an officer or authority subordinate to that Government shall, notwithstanding any defect in, or invalidity of, the enactment or order under which the acquisition was made, be deemed for all purposes to have been validly made as if the provisions of the said enactment or order had been included and enacted in this section and this section had been in force on and from the date of the acquisition.",
+     "pdf_page": 12
+    }
+   ]
+  },
+  {
+   "id": "requisitioning-acquisition-immovable-property-1952/s24",
+   "kind": "section",
+   "number": "24",
+   "heading": "Repeals and savings",
+   "pdf_page": 12,
+   "children": [
+    {
+     "id": "requisitioning-acquisition-immovable-property-1952/s24/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "The Requisitioned Land (Continuance of Powers) Act, 1947 (17 of 1947), the Delhi Premises (Requisition and Eviction) Act, 1947 (49 of 1947) and the Requisitioning and Acquisition of Immovable Property Ordinance, 1952 (6 of 1952) are hereby repealed.",
+     "pdf_page": 12
+    },
+    {
+     "id": "requisitioning-acquisition-immovable-property-1952/s24/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "For the removal of doubts, it is hereby declared that any property which immediately before such repeal was subject to requisition under the provisions of either of the said Acts or the said Ordinance shall, on the commencement of this Act, be deemed to be property requisitioned under section 3 of this Act, and all the provisions of this Act shall apply accordingly:",
+     "pdf_page": 12,
+     "children": [
+      {
+       "id": "requisitioning-acquisition-immovable-property-1952/s24/2/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that— (a) all agreements and awards for the payment of compensation in respect of any such property for any period of requisition before the commencement of this Act and in force immediately before such commencement, shall continue to be in force and shall apply to the payment of compensation in respect of that property for any period of requisition after such commencement; (b) anything done or any action taken (including any orders, notifications or rules made or issued) in exercise of the powers conferred by or under either of the said Acts or the said Ordinance shall, in so far as it is not inconsistent with the provisions of this Act, be deemed to have been done or taken in the exercise of the powers conferred by or under this Act as if this Act was in force on the day in which such thing was done or action was taken.",
+       "pdf_page": 12
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "requisitioning-acquisition-immovable-property-1952/s25",
+   "kind": "section",
+   "number": "25",
+   "heading": "Special provision as to certain requisitions under Act 51 of 1962",
+   "pdf_page": 13,
+   "amendment_notes": [
+    "Ins. by Act 31 of 1968, s. 3 (w.e.f. 10-1-1968)."
+   ],
+   "children": [
+    {
+     "id": "requisitioning-acquisition-immovable-property-1952/s25/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "Notwithstanding anything contained in this Act, any immovable property requisitioned by the Central Government or by any officer or authority to whom powers in this behalf have been delegated by that Government, under the Defence of India Act, 1962 (51 of 1962), and the rules made thereunder (including any immovable property deemed to have been requisitioned under the said Act) which has not been released from such requisition before the 10th January, 1968, shall, as from that date, be deemed to have been requisitioned by the competent authority under the provisions of this Act for the purpose for which such property was held immediately before the said date and all the provisions of this Act shall apply accordingly:",
+     "pdf_page": 13,
+     "children": [
+      {
+       "id": "requisitioning-acquisition-immovable-property-1952/s25/1/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that— (a) all determinations, agreements and awards for the payment of compensation in respect of any such property for any period of requisition before the said date and in force immediately before the said date, shall continue to be in force and shall apply to the payment of compensation in respect of that property for any period of requisition as from the said date; (b) anything done or any action taken (including any orders, notifications or rules made or issued) by the Central Government or by any officer or authority to whom powers in this behalf have been delegated by that Government, in exercise of the powers conferred by or under Chapter VI of the Defence of India Act, 1962 (51 of 1962), shall, in so far as it is not inconsistent with the provisions of this Act, be deemed to have been done or taken in the exercise of the powers conferred by or under this Act as if this section was in force on the date on which such thing was done or action was taken.",
+       "pdf_page": 13
+      }
+     ]
+    },
+    {
+     "id": "requisitioning-acquisition-immovable-property-1952/s25/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "Save as otherwise provided in sub-section (1), the provisions of the Defence of India Act, 1962 (51 of 1962), and the rules made thereunder, in so far as those provisions relate to the requisitioning of any such immovable property as is referred to in sub-section (1), shall as from the 10th January, 1968, cease to operate except as respects things done or omitted to be done before such cesser and section 6 of the General Clauses Act, 1897 (10 of 1897), shall apply upon such cesser of operation as if such cesser were a repeal of an enactment by a Central Act.",
+     "pdf_page": 13
+    }
+   ]
+  },
+  {
+   "id": "requisitioning-acquisition-immovable-property-1952/s26",
+   "kind": "section",
+   "number": "26",
+   "heading": "Special provision as to certain requisitions under Act 42 of 1971",
+   "pdf_page": 13,
+   "amendment_notes": [
+    "Ins. by Act 44 of 1977, s. 2 (w.e.f. 21-3-1977)."
+   ],
+   "children": [
+    {
+     "id": "requisitioning-acquisition-immovable-property-1952/s26/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "Notwithstanding anything contained in this Act, any immovable property requisitioned or purported to have been requisitioned by the Central Government or by any officer or authority to whom powers in this behalf have been delegated by that Government, under the Defence of India Act, 1971 (42 of 1971), and the rules made thereunder (including any immovable property deemed to have been requisitioned under the said Act), which has not been released from such requisition before the appointed day, shall,—",
+     "pdf_page": 13,
+     "children": [
+      {
+       "id": "requisitioning-acquisition-immovable-property-1952/s26/1/i",
+       "kind": "subclause",
+       "number": "i",
+       "text": "if such property was requisitioned on or before the 21st day of March, 1977, as from that date, and",
+       "pdf_page": 13
+      },
+      {
+       "id": "requisitioning-acquisition-immovable-property-1952/s26/1/ii",
+       "kind": "subclause",
+       "number": "ii",
+       "text": "if such property was requisitioned at any time after such date, as from the date of its requisition, be deemed to have been requisitioned by the competent authority under the provisions of this Act for the purpose for which such property was held immediately before the appointed day and all the provisions of this Act shall apply accordingly:",
+       "pdf_page": 13
+      },
+      {
+       "id": "requisitioning-acquisition-immovable-property-1952/s26/1/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that in determining the compensation payable under this Act in respect of any property so deemed to have been requisitioned under this Act, the sum or sums, if any, as may be found necessary to compensate the person interested for all or any of the matters specified in clause (b) of sub-section (2) of section 8 shall be reduced by the sum or sums, if any, paid or payable in respect of such matter or matters as compensation in respect of such property under the Defence of India Act, 1971 (42 of 1971), and the rules made thereunder.",
+       "pdf_page": 13
+      }
+     ]
+    },
+    {
+     "id": "requisitioning-acquisition-immovable-property-1952/s26/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "Save as otherwise provided in sub-section (1), the provisions of the Defence of India Act, 1971 (42 of 1971), and the rules made thereunder, in so far as those provisions relate to the requisitioning of any such immovable property as is referred to in sub-section (1), shall, as from the 21st March, 1977, cease to operate except as respects things done or omitted to be done before such cesser and section 6 of the General Clauses Act, 1897 (10 of 1897), shall apply upon such cesser of operation as if such cesser were a repeal of an enactment by a Central Act.",
+     "pdf_page": 14
+    },
+    {
+     "id": "requisitioning-acquisition-immovable-property-1952/s26/explanation-1",
+     "kind": "explanation",
+     "text": "In this section “appointed day” means the 23rd September, 1977.",
+     "pdf_page": 14
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1001 @@
+{
+ "id": "terrorist-affected-areas-special-courts-1984",
+ "title": "The Terrorist Affected Areas (Special Courts) Act, 1984",
+ "cite_as": "Terrorist Affected Areas (Special Courts) Act, 1984",
+ "aliases": [
+  "Terrorist Affected Areas (Special Courts) Act"
+ ],
+ "act_number": "61 of 1984",
+ "year": 1984,
+ "status": "in_force",
+ "in_force_from": "1984-07-14",
+ "source": {
+  "url": "https://indiacode.gov.in/server/api/core/bitstreams/23c2d862-e206-4a59-85b1-f2ed641ec7e1/content",
+  "publisher": "India Code, Legislative Department, Government of India",
+  "sha256": "ee99e2263d76b1170287ae0853220a76a494c32c2bfb8c950281763b3c7d09cb",
+  "retrieved_on": "2026-12-24"
+ },
+ "printed_contents": [
+  {
+   "number": "1",
+   "heading": "Short title, extent and commencement"
+  },
+  {
+   "number": "2",
+   "heading": "Definitions"
+  },
+  {
+   "number": "3",
+   "heading": "Declaration of terrorist affected area"
+  },
+  {
+   "number": "4",
+   "heading": "Establishment of Special Courts"
+  },
+  {
+   "number": "5",
+   "heading": "Composition and appointment of Judges of Special Courts"
+  },
+  {
+   "number": "6",
+   "heading": "Place of sitting"
+  },
+  {
+   "number": "7",
+   "heading": "Jurisdiction of Special Court"
+  },
+  {
+   "number": "8",
+   "heading": "Powers of Special Courts with respect to other offences"
+  },
+  {
+   "number": "9",
+   "heading": "Public Prosecutors"
+  },
+  {
+   "number": "10",
+   "heading": "Procedure and powers of Special Courts"
+  },
+  {
+   "number": "11",
+   "heading": "Power of Supreme Court to transfer case"
+  },
+  {
+   "number": "12",
+   "heading": "Protection of witnesses"
+  },
+  {
+   "number": "13",
+   "heading": "Power to transfer cases to regular courts"
+  },
+  {
+   "number": "14",
+   "heading": "Appeal"
+  },
+  {
+   "number": "15",
+   "heading": "Modified application of certain provisions of the Code"
+  },
+  {
+   "number": "15A",
+   "heading": "Abolition of certain Special Courts"
+  },
+  {
+   "number": "16",
+   "heading": "Overriding effect of Act"
+  },
+  {
+   "number": "17",
+   "heading": "Delegation"
+  },
+  {
+   "number": "18",
+   "heading": "Power to make rules"
+  },
+  {
+   "number": "19",
+   "heading": "Saving"
+  },
+  {
+   "number": "20",
+   "heading": "Amendment of Act 1 of 1872"
+  },
+  {
+   "number": "21",
+   "heading": "Repeal and saving"
+  }
+ ],
+ "provisions": [
+  {
+   "id": "terrorist-affected-areas-special-courts-1984/preamble",
+   "kind": "preamble",
+   "text": "An Act to provide for the speedy trial of certain offences in terrorist affected areas and for matters connected therewith. BE it enacted by Parliament in the Thirty-fifth Year of the Republic of India as follows:—",
+   "pdf_page": 4
+  },
+  {
+   "id": "terrorist-affected-areas-special-courts-1984/s1",
+   "kind": "section",
+   "number": "1",
+   "heading": "Short title, extent and commencement",
+   "pdf_page": 4,
+   "children": [
+    {
+     "id": "terrorist-affected-areas-special-courts-1984/s1/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "This Act may be called the Terrorist Affected Areas (Special Courts) Act, 1984.",
+     "pdf_page": 4
+    },
+    {
+     "id": "terrorist-affected-areas-special-courts-1984/s1/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "It extends to the whole of India except the State of Jammu and Kashmir*.",
+     "pdf_page": 4
+    },
+    {
+     "id": "terrorist-affected-areas-special-courts-1984/s1/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "It shall be deemed to have come into force on the 14th day of July, 1984.",
+     "pdf_page": 4
+    }
+   ]
+  },
+  {
+   "id": "terrorist-affected-areas-special-courts-1984/s2",
+   "kind": "section",
+   "number": "2",
+   "heading": "Definitions",
+   "pdf_page": 4,
+   "children": [
+    {
+     "id": "terrorist-affected-areas-special-courts-1984/s2/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "In this Act, unless the context otherwise requires,—",
+     "pdf_page": 4,
+     "children": [
+      {
+       "id": "terrorist-affected-areas-special-courts-1984/s2/1/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "“Code” means the Code of Criminal Procedure, 1973 (2 of 1974);",
+       "pdf_page": 4
+      },
+      {
+       "id": "terrorist-affected-areas-special-courts-1984/s2/1/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "“High Court”, in relation to a Special Court, means the High Court within the territorial limits of whose jurisdiction such Special Court is proposed to be, or is, established;",
+       "pdf_page": 4
+      },
+      {
+       "id": "terrorist-affected-areas-special-courts-1984/s2/1/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "“judicial zone” means a judicial zone constituted under sub-section (1) of section 3;",
+       "pdf_page": 4
+      },
+      {
+       "id": "terrorist-affected-areas-special-courts-1984/s2/1/d",
+       "kind": "clause",
+       "number": "d",
+       "text": "“notification” means a notification published in the Official Gazette;",
+       "pdf_page": 4
+      },
+      {
+       "id": "terrorist-affected-areas-special-courts-1984/s2/1/e",
+       "kind": "clause",
+       "number": "e",
+       "text": "“Public Prosecutor” means a Public Prosecutor or an Additional Public Prosecutor or a Special Public Prosecutor appointed under section 9 and includes any person acting under the directions of the Public Prosecutor;",
+       "pdf_page": 4
+      },
+      {
+       "id": "terrorist-affected-areas-special-courts-1984/s2/1/f",
+       "kind": "clause",
+       "number": "f",
+       "text": "“scheduled offence” means an offence specified in the Schedule being an offence committed in a terrorist affected area;",
+       "pdf_page": 4
+      },
+      {
+       "id": "terrorist-affected-areas-special-courts-1984/s2/1/g",
+       "kind": "clause",
+       "number": "g",
+       "text": "“Special Court” means a Special Court or an Additional Special Court established under section 4;",
+       "pdf_page": 4
+      },
+      {
+       "id": "terrorist-affected-areas-special-courts-1984/s2/1/h",
+       "kind": "clause",
+       "number": "h",
+       "text": "“terrorist” means a person who indulges in wanton killing of persons or in violence or in the disruption of services or means of communications essential to the community or in damaging property with a view to—",
+       "pdf_page": 4
+      },
+      {
+       "id": "terrorist-affected-areas-special-courts-1984/s2/1/i",
+       "kind": "clause",
+       "number": "i",
+       "text": "putting the public or any section of the public in fear; or",
+       "pdf_page": 4
+      },
+      {
+       "id": "terrorist-affected-areas-special-courts-1984/s2/1/ii",
+       "kind": "clause",
+       "number": "ii",
+       "text": "affecting adversely the harmony between different religious, racial, language or regional groups or castes or communities; or",
+       "pdf_page": 4
+      },
+      {
+       "id": "terrorist-affected-areas-special-courts-1984/s2/1/iii",
+       "kind": "clause",
+       "number": "iii",
+       "text": "coercing or overawing the Government established by law; or",
+       "pdf_page": 4
+      },
+      {
+       "id": "terrorist-affected-areas-special-courts-1984/s2/1/iv",
+       "kind": "clause",
+       "number": "iv",
+       "text": "endangering the sovereignty and integrity of India;",
+       "pdf_page": 4,
+       "children": [
+        {
+         "id": "terrorist-affected-areas-special-courts-1984/s2/1/iv/i",
+         "kind": "subclause",
+         "number": "i",
+         "text": "“terrorist affected area” means an area declared as a terrorist affected area under section 3;",
+         "pdf_page": 4
+        }
+       ]
+      },
+      {
+       "id": "terrorist-affected-areas-special-courts-1984/s2/1/j",
+       "kind": "clause",
+       "number": "j",
+       "text": "words and expressions used but not defined in this Act and defined in the Code shall have the meanings respectively assigned to them in the Code.",
+       "pdf_page": 4
+      }
+     ]
+    },
+    {
+     "id": "terrorist-affected-areas-special-courts-1984/s2/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "Any reference in this Act to the Code or any provision thereof shall, in relation to an area in which the Code or such provision is not in force, be construed as a reference to the corresponding law or the relevant provision of the corresponding law, if any, in force in that area.",
+     "pdf_page": 4
+    }
+   ]
+  },
+  {
+   "id": "terrorist-affected-areas-special-courts-1984/s3",
+   "kind": "section",
+   "number": "3",
+   "heading": "Declaration of terrorist affected area",
+   "pdf_page": 4,
+   "children": [
+    {
+     "id": "terrorist-affected-areas-special-courts-1984/s3/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "If the Central Government is of the opinion that offences of the nature specified in the Schedule are being committed in any area by terrorists on such a scale and in such a manner that it is expedient for the purpose of coping with the activities of such terrorists to have recourse to the provisions of this Act, it may, by notification,—",
+     "pdf_page": 4,
+     "children": [
+      {
+       "id": "terrorist-affected-areas-special-courts-1984/s3/1/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "declare such area to be a terrorist affected area; and",
+       "pdf_page": 4
+      },
+      {
+       "id": "terrorist-affected-areas-special-courts-1984/s3/1/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "constitute such area into a single judicial zone or into as many judicial zones as it may deem fit.",
+       "pdf_page": 5
+      }
+     ]
+    },
+    {
+     "id": "terrorist-affected-areas-special-courts-1984/s3/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "A notification issued under sub-section (1) in respect of an area shall specify the period during which the area shall, for the purposes of this Act, be a terrorist affected area, and where the Central Government is of the opinion that terrorists had been committing in that area, from a date earlier than the date of issue of the notification, offences of the nature specified in the Schedule on such a scale and in such a manner that it is expedient to commence the period specified in the notification from such earlier date, the period specified in the notification may commence from that date:",
+     "pdf_page": 5,
+     "children": [
+      {
+       "id": "terrorist-affected-areas-special-courts-1984/s3/2/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that— (a) no period commencing from a date earlier than six months from the date of publication of the notification shall be specified therein; and (b) so much of the period specified in such notification as is subsequent to the date of publication of the notification shall not, in the first instance, exceed six months, but the Central Government may, by notification, extend such period from time to time by any period not exceeding six months at any one time, if the Central Government, having regard to the activities of terrorists in such area, is of the opinion that it is expedient so to do.",
+       "pdf_page": 5
+      },
+      {
+       "id": "terrorist-affected-areas-special-courts-1984/s3/2/explanation-1",
+       "kind": "explanation",
+       "text": "For the avoidance of doubts, it is hereby declared that the period specified in a notification issued under this section may commence from a date earlier than the date of commencement of this Act.",
+       "pdf_page": 5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "terrorist-affected-areas-special-courts-1984/s4",
+   "kind": "section",
+   "number": "4",
+   "heading": "Establishment of Special Courts",
+   "pdf_page": 5,
+   "children": [
+    {
+     "id": "terrorist-affected-areas-special-courts-1984/s4/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "For the purpose of providing for speedy trial of scheduled offences committed in a judicial zone, the Central Government may establish, by notification, a Special Court in relation to such judicial zone—",
+     "pdf_page": 5,
+     "children": [
+      {
+       "id": "terrorist-affected-areas-special-courts-1984/s4/1/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "within such judicial zone; or",
+       "pdf_page": 5
+      },
+      {
+       "id": "terrorist-affected-areas-special-courts-1984/s4/1/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "if the Central Government having regard to the exigencies of the situation in such judicial zone considers it expedient so to do, at any place outside such judicial zone but within the State in which such judicial zone is situated.",
+       "pdf_page": 5
+      }
+     ]
+    },
+    {
+     "id": "terrorist-affected-areas-special-courts-1984/s4/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "Notwithstanding anything contained in sub-section (1), if, having regard to the exigencies of the situation prevailing in a State, the State Government is of the opinion that it is expedient to establish in relation to a judicial zone, or in relation to two or more judicial zones, in the State, an Additional Special Court outside the State, for the trial of such scheduled offences committed in the judicial zone or judicial zones, the trial whereof within the State—",
+     "pdf_page": 5,
+     "children": [
+      {
+       "id": "terrorist-affected-areas-special-courts-1984/s4/2/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "is not likely to be fair or impartial or completed with utmost dispatch; or",
+       "pdf_page": 5
+      },
+      {
+       "id": "terrorist-affected-areas-special-courts-1984/s4/2/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "is not likely to be feasible without occasioning a breach of peace or grave risk to the safety of the accused, the witnesses, the Public Prosecutor and the Judge or any of them; or",
+       "pdf_page": 5
+      },
+      {
+       "id": "terrorist-affected-areas-special-courts-1984/s4/2/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "is not otherwise in the interests of justice, the State Government may request the Central Government to establish in relation to such judicial zone or judicial zones an Additional Special Court outside the State and thereupon the Central Government may, after taking into account the information furnished by the State Government and making such inquiry, if any, as it may deem fit, establish, by notification, such Additional Special Court at such place outside the State as may be specified in the notification.",
+       "pdf_page": 5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "terrorist-affected-areas-special-courts-1984/s5",
+   "kind": "section",
+   "number": "5",
+   "heading": "Composition and appointment of Judges of Special Courts",
+   "pdf_page": 5,
+   "children": [
+    {
+     "id": "terrorist-affected-areas-special-courts-1984/s5/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "A Special Court shall be presided over by a judge to be appointed by the Central Government with the concurrence of the Chief Justice of the High Court.",
+     "pdf_page": 5
+    },
+    {
+     "id": "terrorist-affected-areas-special-courts-1984/s5/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "The Central Government may also appoint, with the concurrence of the Chief Justice of the High Court, Additional judges to exercise jurisdiction in a Special Court.",
+     "pdf_page": 5
+    },
+    {
+     "id": "terrorist-affected-areas-special-courts-1984/s5/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "A person shall not be qualified for appointment as a Judge or an Additional judge of a Special Court unless he is immediately before such appointment a Sessions Judge or an Additional Sessions Judge in any State.",
+     "pdf_page": 6
+    },
+    {
+     "id": "terrorist-affected-areas-special-courts-1984/s5/4",
+     "kind": "subsection",
+     "number": "4",
+     "text": "For the removal of doubts, it is hereby provided that the attainment by a person, appointed as a Judge or an Additional Judge of a Special Court, of age of superannuation under the rules applicable to him in the Service to which he belongs, shall not affect his continuance as such Judge or Additional Judge.",
+     "pdf_page": 6
+    },
+    {
+     "id": "terrorist-affected-areas-special-courts-1984/s5/5",
+     "kind": "subsection",
+     "number": "5",
+     "text": "Where any Additional Judge or Additional Judges is, or are, appointed in a Special Court, the Judge of the Special Court may, from time to time, by general or special order, in writing, provide for the distribution of business of the Special Court among himself and the Additional Judge or Additional Judges and also for the disposal of urgent business in the event of his absence or the absence of any Additional Judge.",
+     "pdf_page": 6
+    }
+   ]
+  },
+  {
+   "id": "terrorist-affected-areas-special-courts-1984/s6",
+   "kind": "section",
+   "number": "6",
+   "heading": "Place of sitting",
+   "text": "A Special Court may, if it considers it expedient or desirable so to do, sit for any of its proceedings at any place, other than the ordinary place of its sitting, in the State in which it is established:",
+   "pdf_page": 6,
+   "children": [
+    {
+     "id": "terrorist-affected-areas-special-courts-1984/s6/proviso-1",
+     "kind": "proviso",
+     "text": "Provided that if the Public Prosecutor certifies to the Special Court that it is in his opinion necessary for the protection of the accused or any witness or otherwise expedient in the interests of justice that the whole or any part of the trial should be held at some place other than the ordinary place of its sitting, the Special Court may, after hearing the accused, make an order to that effect unless, for reasons to be recorded in writing, the Special Court thinks fit to make any other order.",
+     "pdf_page": 6
+    }
+   ]
+  },
+  {
+   "id": "terrorist-affected-areas-special-courts-1984/s7",
+   "kind": "section",
+   "number": "7",
+   "heading": "Jurisdiction of Special Court",
+   "pdf_page": 6,
+   "children": [
+    {
+     "id": "terrorist-affected-areas-special-courts-1984/s7/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "Notwithstanding anything contained in the Code or in any other law, a scheduled offence committed in a judicial zone in a State at any time during the period during which such judicial zone is, or is part of, a terrorist affected area shall be triable, whether during or after the expiry of such period, only by the Special Court established for such judicial zone in the State:",
+     "pdf_page": 6,
+     "children": [
+      {
+       "id": "terrorist-affected-areas-special-courts-1984/s7/1/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that where the period specified under sub-section (2) of section 3 as the period during which an area declared by notification under sub-section (1) of that section to be a terrorist affected area commences from a date earlier than the date on which such notification is issued, then— (a) nothing in the foregoing provisions of this sub-section shall apply to a scheduled offence committed in such area in which the whole of the evidence for the prosecution has been taken before the date of issue of such notification; and (b) all other cases involving scheduled offences committed in such area and pending before any court immediately before the date of issue of such notification shall stand transferred to the Special Court having jurisdiction under this section and the Special Court to which such proceedings stand transferred shall proceed with such cases from the stage at which they were pending at that time.",
+       "pdf_page": 6
+      }
+     ]
+    },
+    {
+     "id": "terrorist-affected-areas-special-courts-1984/s7/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "Notwithstanding anything contained in sub-section (1), if in respect of a case involving a scheduled offence committed in any judicial zone in a State, the Central Government, having regard to the provisions of sub-section (2) of section 4 and the facts and circumstances of the case and all other relevant factors, is of the opinion that it is expedient that such offence should be tried by the Additional Special Court established in relation to such judicial zone outside the State, the Central Government may make a declaration to that effect:",
+     "pdf_page": 6,
+     "children": [
+      {
+       "id": "terrorist-affected-areas-special-courts-1984/s7/2/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that no such declaration shall be made unless the State Government has forwarded to the Central Government a report in writing containing a request for making of such declaration.",
+       "pdf_page": 6
+      },
+      {
+       "id": "terrorist-affected-areas-special-courts-1984/s7/2/explanation-1",
+       "kind": "explanation",
+       "text": "Where an Additional Special Court is established in relation to two or more judicial zones, such Additional Special Court shall be deemed, for the purposes of this sub-section, to have been established in relation to each of such judicial zones.",
+       "pdf_page": 6
+      }
+     ]
+    },
+    {
+     "id": "terrorist-affected-areas-special-courts-1984/s7/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "A declaration made under sub-section (2) shall not be called in question in any court.",
+     "pdf_page": 6
+    },
+    {
+     "id": "terrorist-affected-areas-special-courts-1984/s7/4",
+     "kind": "subsection",
+     "number": "4",
+     "text": "Where any declaration is made in respect of any offence committed in a judicial zone in a State, any prosecution in respect of such offence shall be instituted only in the Additional Special Court established in relation to such judicial zone outside the State, and if any prosecution in respect of such offence is pending immediately before such declaration in any other court, the same shall stand transferred to such Additional Special Court and such Additional Special Court shall proceed with such case from the stage at which it was pending at that time.",
+     "pdf_page": 6
+    }
+   ]
+  },
+  {
+   "id": "terrorist-affected-areas-special-courts-1984/s8",
+   "kind": "section",
+   "number": "8",
+   "heading": "Powers of Special Courts with respect to other offences",
+   "pdf_page": 7,
+   "children": [
+    {
+     "id": "terrorist-affected-areas-special-courts-1984/s8/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "When trying any scheduled offence, a Special Court may also try any offence other than the scheduled offence with which the accused may, under the Code, be charged at the same trial if the offence is connected with the scheduled offence.",
+     "pdf_page": 7
+    },
+    {
+     "id": "terrorist-affected-areas-special-courts-1984/s8/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "If, in the course of any trial under this Act, it is found that the accused person has committed any offence, the Special Court may, whether such offence is or is not a scheduled offence, convict such person of such offence and pass any sentence authorised by law for the punishment thereof.",
+     "pdf_page": 7
+    }
+   ]
+  },
+  {
+   "id": "terrorist-affected-areas-special-courts-1984/s9",
+   "kind": "section",
+   "number": "9",
+   "heading": "Public Prosecutors",
+   "pdf_page": 7,
+   "children": [
+    {
+     "id": "terrorist-affected-areas-special-courts-1984/s9/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "For every Special Court, the Central Government shall appoint a person to be the Public Prosecutor and may appoint one or more persons to be the Additional Public Prosecutor or Additional Public Prosecutors:",
+     "pdf_page": 7,
+     "children": [
+      {
+       "id": "terrorist-affected-areas-special-courts-1984/s9/1/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that the Central Government may also appoint for any case or class of cases a Special Public Prosecutor.",
+       "pdf_page": 7
+      }
+     ]
+    },
+    {
+     "id": "terrorist-affected-areas-special-courts-1984/s9/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "A person shall be eligible to be appointed as a Public Prosecutor or an Additional Public Prosecutor or a Special Public Prosecutor under this section only if he has been in practice as an Advocate for not less than seven years or has held any post, for a period of not less than seven years, under the Union or a State, requiring special knowledge of law.",
+     "pdf_page": 7
+    },
+    {
+     "id": "terrorist-affected-areas-special-courts-1984/s9/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "Every person appointed as a Public Prosecutor or an Additional Public Prosecutor or a Special Public Prosecutor under this section shall be deemed to be a Public Prosecutor within the meaning of clause (u) of section 2 of the Code, and the provisions of the Code shall have effect accordingly.",
+     "pdf_page": 7
+    }
+   ]
+  },
+  {
+   "id": "terrorist-affected-areas-special-courts-1984/s10",
+   "kind": "section",
+   "number": "10",
+   "heading": "Procedure and powers of Special Courts",
+   "pdf_page": 7,
+   "children": [
+    {
+     "id": "terrorist-affected-areas-special-courts-1984/s10/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "A Special Court may take cognizance of any scheduled offence, without the accused being committed to it for trial, upon receiving a complaint of facts which constitute such offence or upon a police report of such facts.",
+     "pdf_page": 7
+    },
+    {
+     "id": "terrorist-affected-areas-special-courts-1984/s10/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "Where a scheduled offence is punishable with imprisonment for a term not exceeding three years or with fine or with both, a Special Court may, notwithstanding anything contained in sub-section (1) of section 260 or section 262 of the Code, try the offence in a summary way in accordance with the procedure prescribed in the Code and the provisions of sections 263 to 265 of the Code, shall, so far as may be, apply to such trial:",
+     "pdf_page": 7,
+     "children": [
+      {
+       "id": "terrorist-affected-areas-special-courts-1984/s10/2/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that when, in the course of a summary trial under this sub-section, it appears to the Special Court that the nature of the case is such that it is undesirable to try it in a summary way, the Special Court shall recall any witnesses who may have been examined and proceed to re-hear the case in the manner provided by the provisions of the Code for the trial of such offence and the said provisions shall apply to and in relation to a Special Court as they apply to and in relation to a Magistrate:",
+       "pdf_page": 7
+      },
+      {
+       "id": "terrorist-affected-areas-special-courts-1984/s10/2/proviso-2",
+       "kind": "proviso",
+       "text": "Provided further that in the case of any conviction in a summary trial under this section, it shall be lawful for a Special Court to pass a sentence of imprisonment for a term not exceeding two years.",
+       "pdf_page": 7
+      }
+     ]
+    },
+    {
+     "id": "terrorist-affected-areas-special-courts-1984/s10/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "A Special Court may, with a view to obtaining the evidence of any person supposed to have been directly or indirectly concerned in, or privy to, an offence, tender a pardon to such person on condition of his making a full and true disclosure of the whole circumstances within his knowledge relative to the offence and to every other person concerned whether as principal or abettor in the commission thereof, and any pardon so tendered shall, for the purposes of section 308 of the Code, be deemed to have been tendered under section 307 thereof.",
+     "pdf_page": 7
+    },
+    {
+     "id": "terrorist-affected-areas-special-courts-1984/s10/4",
+     "kind": "subsection",
+     "number": "4",
+     "text": "Subject to the other provisions of this Act, a Special Court shall, for the purpose of trial of any offence, have all the powers of a Court of Session and shall try such offence as if it were a Court of Session so far as may be in accordance with the procedure prescribed in the Code for the trial before a Court of Session.",
+     "pdf_page": 7
+    },
+    {
+     "id": "terrorist-affected-areas-special-courts-1984/s10/5",
+     "kind": "subsection",
+     "number": "5",
+     "text": "Subject to the other provisions of this Act, every case before an Additional Special Court shall be dealt with as if such case had been transferred under section 406 of the Code to such Additional Special Court.",
+     "pdf_page": 8
+    }
+   ]
+  },
+  {
+   "id": "terrorist-affected-areas-special-courts-1984/s11",
+   "kind": "section",
+   "number": "11",
+   "heading": "Power of Supreme Court to transfer case",
+   "text": "Whenever it is made to appear to the Supreme Court that an order under this section is expedient for the ends of justice, it may direct that any particular case be transferred from one Special Court to another Special Court.",
+   "pdf_page": 8
+  },
+  {
+   "id": "terrorist-affected-areas-special-courts-1984/s12",
+   "kind": "section",
+   "number": "12",
+   "heading": "Protection of witnesses",
+   "pdf_page": 8,
+   "children": [
+    {
+     "id": "terrorist-affected-areas-special-courts-1984/s12/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "Notwithstanding anything contained in the Code, all proceedings before a Special Court shall be conducted in camera:",
+     "pdf_page": 8,
+     "children": [
+      {
+       "id": "terrorist-affected-areas-special-courts-1984/s12/1/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that where the Public Prosecutor so applies, any proceedings or part thereof may be held in open court.",
+       "pdf_page": 8
+      }
+     ]
+    },
+    {
+     "id": "terrorist-affected-areas-special-courts-1984/s12/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "A Special Court may, on an application made by a witness in any proceedings before it or by the Public Prosecutor in relation to such witness or on its own motion, take such measures as it deems fit for keeping the identity and address of the witness secret.",
+     "pdf_page": 8
+    },
+    {
+     "id": "terrorist-affected-areas-special-courts-1984/s12/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "In particular and without prejudice to the generality of the provisions of sub-section (2), the measures which a Special Court may take under that sub-section may include—",
+     "pdf_page": 8,
+     "children": [
+      {
+       "id": "terrorist-affected-areas-special-courts-1984/s12/3/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "the holding of the proceeding at a protected place;",
+       "pdf_page": 8
+      },
+      {
+       "id": "terrorist-affected-areas-special-courts-1984/s12/3/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "the avoiding of the mention of the names and addresses of the witnesses in its orders or judgments or in any records of the case accessible to public;",
+       "pdf_page": 8
+      },
+      {
+       "id": "terrorist-affected-areas-special-courts-1984/s12/3/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "the issuing of any directions for securing that the identity and addresses of the witnesses are not disclosed.",
+       "pdf_page": 8
+      }
+     ]
+    },
+    {
+     "id": "terrorist-affected-areas-special-courts-1984/s12/4",
+     "kind": "subsection",
+     "number": "4",
+     "text": "Any person who contravenes any direction issued under sub-section (2) shall be punishable with imprisonment for a term which may extend to one year and with fine which may extend to one thousand rupees.",
+     "pdf_page": 8
+    }
+   ]
+  },
+  {
+   "id": "terrorist-affected-areas-special-courts-1984/s13",
+   "kind": "section",
+   "number": "13",
+   "heading": "Power to transfer cases to regular courts",
+   "text": "Where after taking cognizance of any offence, a Special Court is of opinion that the offence is not a scheduled offence, it shall, notwithstanding that it has no jurisdiction to try such offence, transfer the case for trial of such offence to any court having jurisdiction under the Code and the court to which the case is transferred may proceed with the trial of the offence as if it has taken cognizance of the offence.",
+   "pdf_page": 8
+  },
+  {
+   "id": "terrorist-affected-areas-special-courts-1984/s14",
+   "kind": "section",
+   "number": "14",
+   "heading": "Appeal",
+   "pdf_page": 8,
+   "children": [
+    {
+     "id": "terrorist-affected-areas-special-courts-1984/s14/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "Notwithstanding anything contained in the Code, an appeal shall lie as a matter of right from any judgment, sentence or order, not being interlocutory order, of a Special Court to the Supreme Court both on facts and on law.",
+     "pdf_page": 8
+    },
+    {
+     "id": "terrorist-affected-areas-special-courts-1984/s14/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "Except as aforesaid, no appeal or revision shall lie to any court from any judgment, sentence or order of a Special Court.",
+     "pdf_page": 8
+    },
+    {
+     "id": "terrorist-affected-areas-special-courts-1984/s14/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "Every appeal under this section shall be preferred within a period of thirty days from the date of the judgment, sentence or order appealed from:",
+     "pdf_page": 8,
+     "children": [
+      {
+       "id": "terrorist-affected-areas-special-courts-1984/s14/3/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that the Supreme Court may entertain an appeal after the expiry of the said period of thirty days if it is satisfied that the appellant had sufficient cause for not preferring the appeal within the period of thirty days.",
+       "pdf_page": 8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "terrorist-affected-areas-special-courts-1984/s15",
+   "kind": "section",
+   "number": "15",
+   "heading": "Modified application of certain provisions of the Code",
+   "pdf_page": 8,
+   "children": [
+    {
+     "id": "terrorist-affected-areas-special-courts-1984/s15/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "Notwithstanding anything contained in the Code or any other law, every scheduled offence shall be deemed to be a cognizable offence within the meaning of clause (c) of section 2 of the Code and “cognizable case” as defined in that clause shall be construed accordingly.",
+     "pdf_page": 8
+    },
+    {
+     "id": "terrorist-affected-areas-special-courts-1984/s15/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "Section 167 of the Code shall apply in relation to a case involving a scheduled offence subject to the modifications that—",
+     "pdf_page": 8,
+     "children": [
+      {
+       "id": "terrorist-affected-areas-special-courts-1984/s15/2/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "the reference in sub-section (1) thereof to “Judicial Magistrate” shall be construed as a reference to “Judicial Magistrate or Executive Magistrate”;",
+       "pdf_page": 8
+      },
+      {
+       "id": "terrorist-affected-areas-special-courts-1984/s15/2/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "the references in sub-section (2) thereof to “fifteen days”, “ninety days” and sixty days”, wherever they occur, shall be construed as references to “thirty days”, “one year” and “one year”, respectively; and",
+       "pdf_page": 9
+      },
+      {
+       "id": "terrorist-affected-areas-special-courts-1984/s15/2/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "sub-section (2A) thereof shall be deemed to have been omitted.",
+       "pdf_page": 9
+      }
+     ]
+    },
+    {
+     "id": "terrorist-affected-areas-special-courts-1984/s15/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "Sections 366 to 371 and section 392 of the Code shall apply in relation to a case involving a scheduled offence subject to the modifications that the references to “Court of Session” and “High Court”, wherever occurring therein, shall be construed as references to “Special Court” and “Supreme Court”, respectively.",
+     "pdf_page": 9
+    },
+    {
+     "id": "terrorist-affected-areas-special-courts-1984/s15/4",
+     "kind": "subsection",
+     "number": "4",
+     "text": "Nothing in section 438 of the Code shall apply in relation to any case involving the arrest of any person on an accusation of having committed a scheduled offence in a terrorist affected area.",
+     "pdf_page": 9
+    },
+    {
+     "id": "terrorist-affected-areas-special-courts-1984/s15/5",
+     "kind": "subsection",
+     "number": "5",
+     "text": "Notwithstanding anything contained in the Code, no person accused of a scheduled offence shall, if in custody, be released on bail or on his own bond unless—",
+     "pdf_page": 9,
+     "children": [
+      {
+       "id": "terrorist-affected-areas-special-courts-1984/s15/5/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "the Public Prosecutor has been given an opportunity to oppose the application for such release, and",
+       "pdf_page": 9
+      },
+      {
+       "id": "terrorist-affected-areas-special-courts-1984/s15/5/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "where the Public Prosecutor opposes the application, the court is satisfied that there are reasonable grounds for believing that he is not guilty of such offence and that he is not likely to commit any offence while on bail.",
+       "pdf_page": 9
+      }
+     ]
+    },
+    {
+     "id": "terrorist-affected-areas-special-courts-1984/s15/6",
+     "kind": "subsection",
+     "number": "6",
+     "text": "The limitations on granting of bail specified in sub-section (5) are in addition to the limitations under the Code or any other law for the time being in force on granting of bail.",
+     "pdf_page": 9
+    }
+   ]
+  },
+  {
+   "id": "terrorist-affected-areas-special-courts-1984/s15a",
+   "kind": "section",
+   "number": "15A",
+   "heading": "Abolition of certain Special Courts",
+   "text": "Where the area comprising a judicial zone has ceased to be a terrorist affected area and no cases are pending before a Special Court or an Additional Special Court established in relation to such judicial zone, the Central Government may, by notification in the Official Gazette, abolish such Special Court or Additional Special Court.",
+   "pdf_page": 9,
+   "amendment_notes": [
+    "Ins. by Act 45 of 1985, s. 2 (w.e.f. 26-8-1985)."
+   ]
+  },
+  {
+   "id": "terrorist-affected-areas-special-courts-1984/s16",
+   "kind": "section",
+   "number": "16",
+   "heading": "Overriding effect of Act",
+   "pdf_page": 9,
+   "children": [
+    {
+     "id": "terrorist-affected-areas-special-courts-1984/s16/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "The provisions of this Act shall have effect notwithstanding anything contained in the Code or any other law, but save as expressly provided in this Act, the provisions of the Code shall, in so far as they are not inconsistent with the provisions of this Act, apply to the proceedings before a Special Court; and for the purpose of the said provisions of the Code, the Special Court shall be deemed to be a Court of Session.",
+     "pdf_page": 9
+    },
+    {
+     "id": "terrorist-affected-areas-special-courts-1984/s16/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "In particular and without prejudice to the generality of the provisions contained in sub-section (1), the provisions of sections 326 and 475 of the Code shall, as far as may be, apply to the proceedings before a Special Court, and for this purpose any reference in those provisions to a Magistrate shall be construed as a reference to the Special Court.",
+     "pdf_page": 9
+    }
+   ]
+  },
+  {
+   "id": "terrorist-affected-areas-special-courts-1984/s17",
+   "kind": "section",
+   "number": "17",
+   "heading": "Delegation",
+   "text": "The Central Government may, by notification, delegate, subject to such conditions as may be specified, all or any of the powers exercisable by it under this Act [except the power under sub-section (2) of section 4 and the power under sub-section (2) of section 7] to the State Government.",
+   "pdf_page": 9
+  },
+  {
+   "id": "terrorist-affected-areas-special-courts-1984/s18",
+   "kind": "section",
+   "number": "18",
+   "heading": "Power to make rules",
+   "text": "The Supreme Court may, by notification, make such rules, if any, as it may deem necessary for carrying out the purposes of this Act.",
+   "pdf_page": 9
+  },
+  {
+   "id": "terrorist-affected-areas-special-courts-1984/s19",
+   "kind": "section",
+   "number": "19",
+   "heading": "Saving",
+   "pdf_page": 9,
+   "children": [
+    {
+     "id": "terrorist-affected-areas-special-courts-1984/s19/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "Nothing in this Act shall affect the jurisdiction exercisable by, or the procedure applicable to, any court or other authority under any law relating to the naval, military or air forces or any other armed forces of the Union.",
+     "pdf_page": 9
+    },
+    {
+     "id": "terrorist-affected-areas-special-courts-1984/s19/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "For the removal of doubts, it is hereby declared that for the purposes of any such law as is referred to in sub-section (1), a Special Court shall be deemed to be a Court of ordinary criminal justice.",
+     "pdf_page": 9
+    }
+   ]
+  },
+  {
+   "id": "terrorist-affected-areas-special-courts-1984/s20",
+   "kind": "section",
+   "number": "20",
+   "heading": "Amendment of Act 1 of 1872",
+   "text": "In the Indian Evidence Act, 1872, after section 111, the following section shall be inserted, namely:— “111A.Presumption as to certain offences.—(1) Where a person is accused of having committed any offence specified in sub-section (2), in—",
+   "pdf_page": 9,
+   "children": [
+    {
+     "id": "terrorist-affected-areas-special-courts-1984/s20/a",
+     "kind": "clause",
+     "number": "a",
+     "text": "any area declared to be a disturbed area under any enactment, for the time being in force, making provision for the suppression of disorder and restoration and maintenance of public order; or",
+     "pdf_page": 10
+    },
+    {
+     "id": "terrorist-affected-areas-special-courts-1984/s20/b",
+     "kind": "clause",
+     "number": "b",
+     "text": "any area in which there has been, over a period of more than one month, extensive disturbance of the public peace, and it is shown that such person had been at a place in such area at a time when firearms or explosives were used at or from that place to attack or resist the members of any armed forces or the forces charged with the maintenance of public order acting in the discharge of their duties, it shall be presumed, unless the contrary is shown, that such person had committed such offence.",
+     "pdf_page": 10
+    },
+    {
+     "id": "terrorist-affected-areas-special-courts-1984/s20/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "The offences referred to in sub-section (1) are the following, namely:—",
+     "pdf_page": 10,
+     "children": [
+      {
+       "id": "terrorist-affected-areas-special-courts-1984/s20/2/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "an offence under section 121, section 121A, section 122 or section 123 of the Indian Code (45 of 1860);",
+       "pdf_page": 10
+      },
+      {
+       "id": "terrorist-affected-areas-special-courts-1984/s20/2/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "criminal conspiracy or attempt to commit, or abetment of, an offence under section 122 or section 123 of the Indian Penal Code (45 of 1860).”",
+       "pdf_page": 10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "terrorist-affected-areas-special-courts-1984/s21",
+   "kind": "section",
+   "number": "21",
+   "heading": "Repeal and saving",
+   "pdf_page": 10,
+   "children": [
+    {
+     "id": "terrorist-affected-areas-special-courts-1984/s21/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "The Terrorist Affected Areas (Special Courts) Ordinance, 1984(9 of 1984), is hereby repealed.",
+     "pdf_page": 10
+    },
+    {
+     "id": "terrorist-affected-areas-special-courts-1984/s21/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "Notwithstanding such repeal, anything done or any action taken under the said Ordinance shall be deemed to have been done or taken under the corresponding provisions of this Act.",
+     "pdf_page": 10
+    }
+   ]
+  },
+  {
+   "id": "terrorist-affected-areas-special-courts-1984/sch1",
+   "kind": "schedule",
+   "text": "[See section 2 (f)]",
+   "pdf_page": 11,
+   "children": [
+    {
+     "id": "terrorist-affected-areas-special-courts-1984/sch1/1",
+     "kind": "entry",
+     "number": "1",
+     "text": "Offences under the following provisions of the Indian Penal Code (45 of 1860):— sections 121, 121A, 122 and 123.",
+     "pdf_page": 11
+    },
+    {
+     "id": "terrorist-affected-areas-special-courts-1984/sch1/2",
+     "kind": "entry",
+     "number": "2",
+     "text": "Offences under the following provisions of the Anti-Hijacking Act, 1982 (65 of 1982):— sections 4 and 5. NOTE 1.—The offence of criminal conspiracy or attempt to commit, or abetment of, an offence specified in this Schedule shall be deemed to be a scheduled offence. NOTE 2.—The commission of an offence specified in this Schedule by any member of an unlawful assembly shall be deemed to be the commission of that scheduled offence by every other member of the unlawful assembly.]",
+     "pdf_page": 11
+    }
+   ]
+  }
+ ]
+}

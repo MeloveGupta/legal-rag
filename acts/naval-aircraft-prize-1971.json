@@ -1,0 +1,862 @@
+{
+ "id": "naval-aircraft-prize-1971",
+ "title": "The Naval and Aircraft Prize Act, 1971",
+ "cite_as": "Naval and Aircraft Prize Act, 1971",
+ "aliases": [
+  "Naval and Aircraft Prize Act"
+ ],
+ "act_number": "59 of 1971",
+ "year": 1971,
+ "status": "in_force",
+ "in_force_from": "1971-12-16",
+ "source": {
+  "url": "https://indiacode.gov.in/server/api/core/bitstreams/412c3ce8-840f-452f-926a-7aa841596010/content",
+  "publisher": "India Code, Legislative Department, Government of India",
+  "sha256": "4b0a2b5dd1c04f1b37c3e16da91250ce2c4c3071342facfc94adfccd70a63a09",
+  "retrieved_on": "2026-12-24"
+ },
+ "printed_contents": [
+  {
+   "number": "1",
+   "heading": "Short title"
+  },
+  {
+   "number": "2",
+   "heading": "Definitions"
+  },
+  {
+   "number": "3",
+   "heading": "Establishment of Prize Courts"
+  },
+  {
+   "number": "4",
+   "heading": "Jurisdiction of Prize Courts in prize cases"
+  },
+  {
+   "number": "5",
+   "heading": "Transfer of cases"
+  },
+  {
+   "number": "6",
+   "heading": "Appeals"
+  },
+  {
+   "number": "7",
+   "heading": "General powers of Prize Courts"
+  },
+  {
+   "number": "8",
+   "heading": "Procedure on capture of prize"
+  },
+  {
+   "number": "9",
+   "heading": "Ship and aircraft papers to be brought in Registry"
+  },
+  {
+   "number": "10",
+   "heading": "Goods"
+  },
+  {
+   "number": "11",
+   "heading": "Preemption"
+  },
+  {
+   "number": "12",
+   "heading": "Prize proceedings not to apply to enemy warships and military aircraft"
+  },
+  {
+   "number": "13",
+   "heading": "Capture to belong to Central Government"
+  },
+  {
+   "number": "14",
+   "heading": "Prize salvage"
+  },
+  {
+   "number": "15",
+   "heading": "Offences in respect of prize"
+  },
+  {
+   "number": "16",
+   "heading": "Indemnity against legal proceedings"
+  },
+  {
+   "number": "17",
+   "heading": "Power to make rules"
+  },
+  {
+   "number": "18",
+   "heading": "Dissolution of Prize Courts"
+  },
+  {
+   "number": "19",
+   "heading": "Repeals"
+  },
+  {
+   "number": "20",
+   "heading": "Savings"
+  }
+ ],
+ "provisions": [
+  {
+   "id": "naval-aircraft-prize-1971/preamble",
+   "kind": "preamble",
+   "text": "An Act to provide for the establishment and procedure of Prize Courts and for matters connected therewith or incidental thereto. BE it enacted by Parliament in the Twenty-second Year of the Republic of India as follows:—",
+   "pdf_page": 2
+  },
+  {
+   "id": "naval-aircraft-prize-1971/s1",
+   "kind": "section",
+   "number": "1",
+   "heading": "Short title",
+   "text": "This Act may be called the Naval and Aircraft Prize Act, 1971.",
+   "pdf_page": 2
+  },
+  {
+   "id": "naval-aircraft-prize-1971/s2",
+   "kind": "section",
+   "number": "2",
+   "heading": "Definitions",
+   "text": "In this Act, unless the context otherwise requires,—",
+   "pdf_page": 2,
+   "children": [
+    {
+     "id": "naval-aircraft-prize-1971/s2/a",
+     "kind": "clause",
+     "number": "a",
+     "text": "“aircraft” has the meaning assigned to it in clause (ii) of section 4 of the Air Force Act, 1950 (45 of 1950);",
+     "pdf_page": 2
+    },
+    {
+     "id": "naval-aircraft-prize-1971/s2/b",
+     "kind": "clause",
+     "number": "b",
+     "text": "“aircraft papers” includes all books, passes, charter parties, bills of lading, customs receipts, manifests, certificates, licences, lists, tickets, notes, letters and other documents and writings delivered up or found on board a captured aircraft;",
+     "pdf_page": 2
+    },
+    {
+     "id": "naval-aircraft-prize-1971/s2/c",
+     "kind": "clause",
+     "number": "c",
+     "text": "“Armed Forces” means the Army, Navy and Air Force or any part of any one or more of them and includes any other armed force in the service of, or employed with, the Army, Navy or Air Force during hostilities;",
+     "pdf_page": 2
+    },
+    {
+     "id": "naval-aircraft-prize-1971/s2/d",
+     "kind": "clause",
+     "number": "d",
+     "text": "“goods” includes all such things as may be subject to adjudication as prize, but in the case of a naval prize does not include any aircraft or boat unless the aircraft or boat is a part of the cargo of a ship;",
+     "pdf_page": 2
+    },
+    {
+     "id": "naval-aircraft-prize-1971/s2/e",
+     "kind": "clause",
+     "number": "e",
+     "text": "“Prize Court” means a prize court established under section 3;",
+     "pdf_page": 2
+    },
+    {
+     "id": "naval-aircraft-prize-1971/s2/f",
+     "kind": "clause",
+     "number": "f",
+     "text": "“Indian citizen” includes a company registered in India and having its principal place of business in India;",
+     "pdf_page": 2
+    },
+    {
+     "id": "naval-aircraft-prize-1971/s2/g",
+     "kind": "clause",
+     "number": "g",
+     "text": "“military aircraft” means any aircraft belonging to the Armed Forces and includes any armed aircraft in the service of the Armed Forces and any other aircraft used as a transport or auxiliary or in any other way for the purpose of prosecuting or aiding hostilities;",
+     "pdf_page": 2
+    },
+    {
+     "id": "naval-aircraft-prize-1971/s2/h",
+     "kind": "clause",
+     "number": "h",
+     "text": "“prize” means anything which, subject to this Act and the rules made thereunder, may be subjected to adjudication and includes a ship or an aircraft and goods carried therein, irrespective of whether the ship is captured at sea or seized in port or whether the aircraft is on or over land or sea at the time of capture or seizure;",
+     "pdf_page": 2
+    },
+    {
+     "id": "naval-aircraft-prize-1971/s2/i",
+     "kind": "clause",
+     "number": "i",
+     "text": "“ship” includes a vessel and a boat with the tackle, furniture and apparel of the ship, vessel or boat;",
+     "pdf_page": 2
+    },
+    {
+     "id": "naval-aircraft-prize-1971/s2/j",
+     "kind": "clause",
+     "number": "j",
+     "text": "“ship-of-war” means any ship belonging to the Armed Forces and includes any armed ship in the service of the Armed Forces and any other ship used as transport or auxiliary or in any other way for the purpose of prosecuting or aiding hostilities;",
+     "pdf_page": 2
+    },
+    {
+     "id": "naval-aircraft-prize-1971/s2/k",
+     "kind": "clause",
+     "number": "k",
+     "text": "“ship papers” includes all books, passes, sea briefs, charter parties, bills of lading, customs receipts, manifests, certificates, licences, lists, tickets, notes, letters and other documents and writings delivered up or found on board a ship captured at sea or seized in port.",
+     "pdf_page": 2
+    }
+   ]
+  },
+  {
+   "id": "naval-aircraft-prize-1971/s3",
+   "kind": "section",
+   "number": "3",
+   "heading": "Establishment of Prize Courts",
+   "pdf_page": 2,
+   "children": [
+    {
+     "id": "naval-aircraft-prize-1971/s3/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "The Central Government may, by notification in the Official Gazette, constitute from time to time as many Prize Courts as the Central Government may determine to exercise the powers and discharge the functions conferred on a Prize Court by this Act and every such Prize Court shall exercise jurisdiction within the local limits of such area or areas as may be specified by the Central Government in the said notification.",
+     "pdf_page": 2
+    },
+    {
+     "id": "naval-aircraft-prize-1971/s3/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "Every Prize Court shall consist of such one or more than one member as the Central Government may from time to time deem it necessary to appoint.",
+     "pdf_page": 2
+    },
+    {
+     "id": "naval-aircraft-prize-1971/s3/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "A person shall not be qualified for appointment as a member of a Prize Court unless he is a citizen of India and has been or is qualified to be appointed as a Judge of a High Court.",
+     "pdf_page": 3
+    },
+    {
+     "id": "naval-aircraft-prize-1971/s3/4",
+     "kind": "subsection",
+     "number": "4",
+     "text": "Subject to the provisions of section 18, the conditions of service of a member of a Prize Court shall be such as the Central Government may by order determine.",
+     "pdf_page": 3
+    }
+   ]
+  },
+  {
+   "id": "naval-aircraft-prize-1971/s4",
+   "kind": "section",
+   "number": "4",
+   "heading": "Jurisdiction of Prize Courts in prize cases",
+   "pdf_page": 3,
+   "children": [
+    {
+     "id": "naval-aircraft-prize-1971/s4/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "Notwithstanding anything contained in any other law for the time being in force, every Prize Court shall have exclusive jurisdiction in respect of each prize and each proceeding for the condemnation of property as prize, whether such prize is taken before or after the commencement of this Act, if the prize is—",
+     "pdf_page": 3,
+     "children": [
+      {
+       "id": "naval-aircraft-prize-1971/s4/1/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "brought into or seized within the territory of India;",
+       "pdf_page": 3
+      },
+      {
+       "id": "naval-aircraft-prize-1971/s4/1/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "brought into or seized within a locality in the temporary or permanent possession of, or occupied by, the Armed Forces of the Union; or",
+       "pdf_page": 3
+      },
+      {
+       "id": "naval-aircraft-prize-1971/s4/1/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "appropriated for the use of the Central Government, and is brought within the territorial jurisdiction of that Prize Court:",
+       "pdf_page": 3
+      },
+      {
+       "id": "naval-aircraft-prize-1971/s4/1/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that in the case of a Naval prize, the Prize Court shall have jurisdiction only if the prize captured or seized is brought to a port or place lying within the territorial jurisdiction of that Prize Court.",
+       "pdf_page": 3
+      }
+     ]
+    },
+    {
+     "id": "naval-aircraft-prize-1971/s4/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "Every Prize Court shall also have exclusive jurisdiction in respect of a prize in which the prize property—",
+     "pdf_page": 3,
+     "children": [
+      {
+       "id": "naval-aircraft-prize-1971/s4/2/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "is lost or entirely destroyed; or",
+       "pdf_page": 3
+      },
+      {
+       "id": "naval-aircraft-prize-1971/s4/2/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "cannot be brought in for adjudication because of its nature and condition.",
+       "pdf_page": 3
+      }
+     ]
+    },
+    {
+     "id": "naval-aircraft-prize-1971/s4/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "Without prejudice to the generality of the powers conferred by sub-section (1) , a Prize Court shall take cognizance of and judicially proceed upon all manners of captures, seizures, prizes and reprisals of all ships, vessels, aircrafts and goods that are captured or seized, and shall hear and determine the same, and in accordance with this Act and rules made thereunder, shall adjudge and condemn all such ships, vessels, aircrafts and goods belonging to any country or State or the nationals, citizens or subjects thereof, as may be captured or seized as prize during a war or as a measure of reprisal during an armed conflict or in the exercise of the right of self-defence.",
+     "pdf_page": 3
+    },
+    {
+     "id": "naval-aircraft-prize-1971/s4/4",
+     "kind": "subsection",
+     "number": "4",
+     "text": "Notwithstanding anything contained in this section, the Prize Court may in respect of any matter for which no provision or insufficient provision is made, by or under this Act, apply the principles of the International Law regulating that matter.",
+     "pdf_page": 3
+    }
+   ]
+  },
+  {
+   "id": "naval-aircraft-prize-1971/s5",
+   "kind": "section",
+   "number": "5",
+   "heading": "Transfer of cases",
+   "pdf_page": 3,
+   "children": [
+    {
+     "id": "naval-aircraft-prize-1971/s5/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "Where proceedings are pending in any Prize Court against any ship, aircraft or goods, the Prize Court may, at any stage of the proceedings, on application being made by the proper officer of the Central Government and upon being satisfied that the proceedings so far as they relate to the ship, aircraft or goods, or any part thereof, would be more conveniently conducted in another Prize Court, make an order remitting the proceedings or the proceedings so far as they relate to the ship, aircraft or goods, or any part of the goods, as the case may be, to such other Prize Court.",
+     "pdf_page": 3
+    },
+    {
+     "id": "naval-aircraft-prize-1971/s5/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "Where any proceedings have been so remitted to another Prize Court, that other Prize Court shall have the same jurisdiction to deal with the matter as if the subject matter of those proceedings had originally been seized within its jurisdiction or brought within its jurisdiction after capture or seizure, as the case may be, and any order made or action taken in those proceedings before the order of remission shall be deemed to have been made or taken by or in that Court.",
+     "pdf_page": 3
+    }
+   ]
+  },
+  {
+   "id": "naval-aircraft-prize-1971/s6",
+   "kind": "section",
+   "number": "6",
+   "heading": "Appeals",
+   "pdf_page": 3,
+   "children": [
+    {
+     "id": "naval-aircraft-prize-1971/s6/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "Any person aggrieved by an order or decree of the Prize Court may prefer an appeal to the Central Government within a period of ninety days from the date on which such order or decree has been made.",
+     "pdf_page": 3
+    },
+    {
+     "id": "naval-aircraft-prize-1971/s6/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "The provisions of sections 5 and 12 of the Limitation Act, 1963 (36 of 1963), shall so far as may be, apply for computation of the period specified in sub-section (1).",
+     "pdf_page": 3
+    }
+   ]
+  },
+  {
+   "id": "naval-aircraft-prize-1971/s7",
+   "kind": "section",
+   "number": "7",
+   "heading": "General powers of Prize Courts",
+   "pdf_page": 4,
+   "children": [
+    {
+     "id": "naval-aircraft-prize-1971/s7/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "A Prize Court shall, for the purposes of this Act, have the same powers as are vested in a Civil Court while trying a suit under the Code of Civil Procedure, 1908 (5 of 1908), in respect of the following matters, namely:—",
+     "pdf_page": 4,
+     "children": [
+      {
+       "id": "naval-aircraft-prize-1971/s7/1/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "summoning and enforcing the attendance of persons and examining them on oath;",
+       "pdf_page": 4
+      },
+      {
+       "id": "naval-aircraft-prize-1971/s7/1/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "requiring the discovery and production of documents;",
+       "pdf_page": 4
+      },
+      {
+       "id": "naval-aircraft-prize-1971/s7/1/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "receiving evidence on affidavits;",
+       "pdf_page": 4
+      },
+      {
+       "id": "naval-aircraft-prize-1971/s7/1/d",
+       "kind": "clause",
+       "number": "d",
+       "text": "requisitioning any public record or copies thereof from any court or office;",
+       "pdf_page": 4
+      },
+      {
+       "id": "naval-aircraft-prize-1971/s7/1/e",
+       "kind": "clause",
+       "number": "e",
+       "text": "issuing commissions for the examination of witnesses or documents;",
+       "pdf_page": 4
+      },
+      {
+       "id": "naval-aircraft-prize-1971/s7/1/f",
+       "kind": "clause",
+       "number": "f",
+       "text": "any other matter which may be prescribed by rules.",
+       "pdf_page": 4
+      }
+     ]
+    },
+    {
+     "id": "naval-aircraft-prize-1971/s7/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "Without prejudice to the provisions of sub-section (1), every Prize Court shall have the power to enforce—",
+     "pdf_page": 4,
+     "children": [
+      {
+       "id": "naval-aircraft-prize-1971/s7/2/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "any order or decree of another Prize Court passed in a prize proceeding under this Act;",
+       "pdf_page": 4
+      },
+      {
+       "id": "naval-aircraft-prize-1971/s7/2/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "any order of the Central Government passed in a prize appeal under section 6.",
+       "pdf_page": 4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "naval-aircraft-prize-1971/s8",
+   "kind": "section",
+   "number": "8",
+   "heading": "Procedure on capture of prize",
+   "pdf_page": 4,
+   "children": [
+    {
+     "id": "naval-aircraft-prize-1971/s8/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "Every ship and every aircraft taken as prize and brought into port or to a place within the jurisdiction of a Prize Court shall forthwith and without bulk broken, be delivered to the Marshal of the Court.",
+     "pdf_page": 4
+    },
+    {
+     "id": "naval-aircraft-prize-1971/s8/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "If there is no such Marshal then the ship or aircraft shall be in like manner delivered to such person as the Central Government may appoint in this behalf.",
+     "pdf_page": 4
+    },
+    {
+     "id": "naval-aircraft-prize-1971/s8/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "The ship or aircraft shall, subject to the orders of the Court, remain in the custody of the Marshal, or the person appointed under sub-section (2).",
+     "pdf_page": 4
+    }
+   ]
+  },
+  {
+   "id": "naval-aircraft-prize-1971/s9",
+   "kind": "section",
+   "number": "9",
+   "heading": "Ship and aircraft papers to be brought in Registry",
+   "pdf_page": 4,
+   "children": [
+    {
+     "id": "naval-aircraft-prize-1971/s9/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "The captors shall with all convenient speed after the ship or aircraft is brought into port or to a place within the jurisdiction of a Prize Court bring the ship papers or the aircraft papers, as the case may be, into the Registry of the Prize Court.",
+     "pdf_page": 4
+    },
+    {
+     "id": "naval-aircraft-prize-1971/s9/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "The commanding officer or the captain of the capturing ship or aircraft or the commanding officer of the capturing force, or any other officer or person seizing the ship or aircraft at any port or aerodrome or any officer designated by the commanding officer or his superior authority as a Prize Officer or such other officer or person who was present at the capture and saw the ship papers or aircraft papers delivered up or found on board shall make oath that they are brought in as they were taken without fraud, addition, or subduction or alteration or else shall account on oath to the satisfaction of the Prize Court for the absence or altered condition of the ship papers or aircraft papers or any of them.",
+     "pdf_page": 4
+    },
+    {
+     "id": "naval-aircraft-prize-1971/s9/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "Where no ship papers or aircraft papers are delivered up or found on board the captured ship or captured aircraft, the commanding officer or the captain of the capturing ship or aircraft or the commanding officer of the capturing force or any other officer or person seizing the ship or aircraft or the Prize Officer or such other officer or person who was present at the capture shall make an oath to that effect.",
+     "pdf_page": 4
+    }
+   ]
+  },
+  {
+   "id": "naval-aircraft-prize-1971/s10",
+   "kind": "section",
+   "number": "10",
+   "heading": "Goods",
+   "text": "The provisions of sections 8 and 9 relating to ships and aircraft shall, so far as may be, extend and apply to goods taken as prize on board a ship or aircraft and the Prize Court may direct such goods to be unladen, inventoried and warehoused.",
+   "pdf_page": 4
+  },
+  {
+   "id": "naval-aircraft-prize-1971/s11",
+   "kind": "section",
+   "number": "11",
+   "heading": "Preemption",
+   "text": "Where a ship of a foreign State passing the seas or an aircraft of a foreign State, laden with military or victualling stores intended to be carried to any place under the control of an enemy is taken in circumstances making it subject to adjudication as prize, and is brought under the control of the Government of India, and the purchase of such stores for the service of the Central Government appears to the said Government expedient without the condemnation thereof in a Prize Court, then the Central Government may purchase on account or for the service of the Central Government all or any of such stores.",
+   "pdf_page": 4
+  },
+  {
+   "id": "naval-aircraft-prize-1971/s12",
+   "kind": "section",
+   "number": "12",
+   "heading": "Prize proceedings not to apply to enemy warships and military aircraft",
+   "text": "Nothing in this Act shall apply to a ship-of-war or military aircraft of the enemy or any other ship or aircraft owned by the enemy whether or not registered in the territory of the enemy or goods carried therein and no proceedings of prize shall be necessary for the condemnation of such ship-of-war or military aircraft or other ship or aircraft or goods carried therein.",
+   "pdf_page": 5
+  },
+  {
+   "id": "naval-aircraft-prize-1971/s13",
+   "kind": "section",
+   "number": "13",
+   "heading": "Capture to belong to Central Government",
+   "pdf_page": 5,
+   "children": [
+    {
+     "id": "naval-aircraft-prize-1971/s13/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "Subject to the provisions of sub-section (2), all prizes captured by the Armed Forces of the Union and condemned where necessary in the Prize Court shall be the exclusive property of the Central Government.",
+     "pdf_page": 5
+    },
+    {
+     "id": "naval-aircraft-prize-1971/s13/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "The Central Government may, at its discretion, out of the proceeds of the prize, make a grant of such sum of money as it deems fit to the benevolent funds of the Armed Forces of the Union.",
+     "pdf_page": 5
+    }
+   ]
+  },
+  {
+   "id": "naval-aircraft-prize-1971/s14",
+   "kind": "section",
+   "number": "14",
+   "heading": "Prize salvage",
+   "pdf_page": 5,
+   "children": [
+    {
+     "id": "naval-aircraft-prize-1971/s14/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "Where any ship or goods or aircraft belonging to an Indian citizen, after being taken as prize by the enemy is or are retaken from the enemy, the same shall be restored by decree of a Prize Court to the owner on his paying to the Central Government as prize salvage one-eighth part of the value of the prize to be decreed and ascertained by the Prize Court or such sum not exceeding one-eighth part of the estimated value of the prize as may be agreed upon between the owner and the Central Government and approved by the order of the Prize Court:",
+     "pdf_page": 5,
+     "children": [
+      {
+       "id": "naval-aircraft-prize-1971/s14/1/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that where the recapture is made in the circumstances of special difficulty or danger, the Prize Court may if it thinks fit award to the Central Government as prize salvage a larger part than one-eighth but not exceeding in any case one-fourth part of the value of the prize:",
+       "pdf_page": 5
+      },
+      {
+       "id": "naval-aircraft-prize-1971/s14/1/proviso-2",
+       "kind": "proviso",
+       "text": "Provided further that where a ship or aircraft after being so taken is set forth or used by the enemy as a ship-of-war or military aircraft, the aforesaid provision for restitution shall not apply and subject to such compensation to the owner as the Prize Court may determine, the ownership of such ship or aircraft shall vest in the Central Government.",
+       "pdf_page": 5
+      }
+     ]
+    },
+    {
+     "id": "naval-aircraft-prize-1971/s14/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "Where a ship belonging to any Indian citizen, after being taken as prize, is retaken from the enemy, such ship may, with the consent of the recaptors, prosecute her voyage and it will not be necessary for the Central Government to proceed to adjudication till her return to a port in India.",
+     "pdf_page": 5
+    },
+    {
+     "id": "naval-aircraft-prize-1971/s14/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "The master or owner of the ship or his agent may, with the consent of the Central Government, unload and dispose of the goods on board the ship before adjudication.",
+     "pdf_page": 5
+    },
+    {
+     "id": "naval-aircraft-prize-1971/s14/4",
+     "kind": "subsection",
+     "number": "4",
+     "text": "In case the ship does not return within six months to a port in India, the Central Government may nevertheless institute proceedings against the ship or goods in a Prize Court and the Prize Court may thereupon award prize salvage as aforesaid and may enforce payment thereof.",
+     "pdf_page": 5
+    },
+    {
+     "id": "naval-aircraft-prize-1971/s14/5",
+     "kind": "subsection",
+     "number": "5",
+     "text": "The provisions of sub-sections (2), (3) and (4) shall mutatis mutandis apply also to an aircraft belonging to any Indian citizen which, after being taken as prize, is retaken from the enemy.",
+     "pdf_page": 5
+    }
+   ]
+  },
+  {
+   "id": "naval-aircraft-prize-1971/s15",
+   "kind": "section",
+   "number": "15",
+   "heading": "Offences in respect of prize",
+   "text": "Every person who is guilty of a prize offence, that is to say, an offence which if committed by a person subject to naval law would be punishable under section 63, section 64, section 65, section 66 or section 67 of the Navy Act, 1957 (62 of 1957), shall be punished with imprisonment which may extend to two years or with fine or both.",
+   "pdf_page": 5
+  },
+  {
+   "id": "naval-aircraft-prize-1971/s16",
+   "kind": "section",
+   "number": "16",
+   "heading": "Indemnity against legal proceedings",
+   "pdf_page": 5,
+   "children": [
+    {
+     "id": "naval-aircraft-prize-1971/s16/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "Notwithstanding anything contained in any other law for the time being in force, no suit, prosecution or other legal proceedings shall lie against any officer of the Armed Forces of the Union or any other person for anything which is in good faith done or intended to be done in pursuance of this Act or any rules made thereunder.",
+     "pdf_page": 5
+    },
+    {
+     "id": "naval-aircraft-prize-1971/s16/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "Save as otherwise expressly provided under this Act, no suit or other legal proceedings shall lie against the Central Government for any damage caused or likely to be caused by anything in good faith done or intended to be done in pursuance of this Act or any rules made thereunder.",
+     "pdf_page": 5
+    }
+   ]
+  },
+  {
+   "id": "naval-aircraft-prize-1971/s17",
+   "kind": "section",
+   "number": "17",
+   "heading": "Power to make rules",
+   "pdf_page": 5,
+   "children": [
+    {
+     "id": "naval-aircraft-prize-1971/s17/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "The Central Government may, by notification in the Official Gazette, make rules for regulating the practice and procedure of a Prize Court and for generally carrying out the purposes of this Act.",
+     "pdf_page": 5
+    },
+    {
+     "id": "naval-aircraft-prize-1971/s17/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "Without prejudice to the generality of the foregoing power, such rules may provide for all or any of the following matters, namely:—",
+     "pdf_page": 6,
+     "children": [
+      {
+       "id": "naval-aircraft-prize-1971/s17/2/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "the institution of cases, issue and service of writs, summons and other processes, and entering appearance and making of claims;",
+       "pdf_page": 6
+      },
+      {
+       "id": "naval-aircraft-prize-1971/s17/2/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "affidavits concerning ship papers or aircraft papers and other affidavits to be or which may be made in a Prize Court or for the purpose of proceedings in a Prize Court;",
+       "pdf_page": 6
+      },
+      {
+       "id": "naval-aircraft-prize-1971/s17/2/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "pleadings, particulars, discovery and inspection of documents and facts, evidence and hearing;",
+       "pdf_page": 6
+      },
+      {
+       "id": "naval-aircraft-prize-1971/s17/2/d",
+       "kind": "clause",
+       "number": "d",
+       "text": "issue of warrants for arrest of prize, and detention of prize;",
+       "pdf_page": 6
+      },
+      {
+       "id": "naval-aircraft-prize-1971/s17/2/e",
+       "kind": "clause",
+       "number": "e",
+       "text": "sale, appraisement, safe custody and inspection of prize;",
+       "pdf_page": 6
+      },
+      {
+       "id": "naval-aircraft-prize-1971/s17/2/f",
+       "kind": "clause",
+       "number": "f",
+       "text": "bail and release;",
+       "pdf_page": 6
+      },
+      {
+       "id": "naval-aircraft-prize-1971/s17/2/g",
+       "kind": "clause",
+       "number": "g",
+       "text": "requisition by Central Government of ships, aircraft or goods in the custody of a Prize Court;",
+       "pdf_page": 6
+      },
+      {
+       "id": "naval-aircraft-prize-1971/s17/2/h",
+       "kind": "clause",
+       "number": "h",
+       "text": "appointment of assessors and their fees;",
+       "pdf_page": 6
+      },
+      {
+       "id": "naval-aircraft-prize-1971/s17/2/i",
+       "kind": "clause",
+       "number": "i",
+       "text": "enforcement and execution of decrees and orders;",
+       "pdf_page": 6
+      },
+      {
+       "id": "naval-aircraft-prize-1971/s17/2/j",
+       "kind": "clause",
+       "number": "j",
+       "text": "stay of proceedings;",
+       "pdf_page": 6
+      },
+      {
+       "id": "naval-aircraft-prize-1971/s17/2/k",
+       "kind": "clause",
+       "number": "k",
+       "text": "costs of or incidental to any proceedings in the Prize Court and as to the fees to be charged in respect of proceedings therein and as to the taking of security of costs;",
+       "pdf_page": 6
+      },
+      {
+       "id": "naval-aircraft-prize-1971/s17/2/l",
+       "kind": "clause",
+       "number": "l",
+       "text": "procedure for hearing appeals and other matters pertaining to appeals;",
+       "pdf_page": 6
+      },
+      {
+       "id": "naval-aircraft-prize-1971/s17/2/m",
+       "kind": "clause",
+       "number": "m",
+       "text": "appointment, duties and conduct of the officers of a Prize Court and costs, charges and expenses to be allowed to petitioners therein;",
+       "pdf_page": 6
+      },
+      {
+       "id": "naval-aircraft-prize-1971/s17/2/n",
+       "kind": "clause",
+       "number": "n",
+       "text": "the manner in which and the conditions subject to which the right of visit, search, detention or capture of any ship or aircraft or goods thereon may be exercised and the penalty for impeding the exercise of any such right;",
+       "pdf_page": 6
+      },
+      {
+       "id": "naval-aircraft-prize-1971/s17/2/o",
+       "kind": "clause",
+       "number": "o",
+       "text": "the manner in which any such ship or aircraft or goods seized by or under the authority of any officer of the Armed Forces of the Union shall be kept in custody or disposed of;",
+       "pdf_page": 6
+      },
+      {
+       "id": "naval-aircraft-prize-1971/s17/2/p",
+       "kind": "clause",
+       "number": "p",
+       "text": "the conditions for declaring any ship or aircraft or cargo thereon as hostile and for condemnation thereof;",
+       "pdf_page": 6
+      },
+      {
+       "id": "naval-aircraft-prize-1971/s17/2/q",
+       "kind": "clause",
+       "number": "q",
+       "text": "the manner in which a ship or aircraft recaptured from the enemy may be disposed of;",
+       "pdf_page": 6
+      },
+      {
+       "id": "naval-aircraft-prize-1971/s17/2/r",
+       "kind": "clause",
+       "number": "r",
+       "text": "the conditions subject to which a right of unhindered passage may be allowed to a ship or aircraft within the territory of India on the outbreak of hostilities or an armed conflict on the basis of reciprocity;",
+       "pdf_page": 6
+      },
+      {
+       "id": "naval-aircraft-prize-1971/s17/2/s",
+       "kind": "clause",
+       "number": "s",
+       "text": "any other matter which may be, or is required to be, prescribed by rules.",
+       "pdf_page": 6
+      }
+     ]
+    },
+    {
+     "id": "naval-aircraft-prize-1971/s17/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "All rules made under this section shall be laid, as soon as may be, after they are made, before each house of Parliament while it is in session for a total period of thirty days, which may be comprised in one or in two or more successive sessions, and if, before the expiry of the session immediately following the session or the successive sessions aforesaid both Houses agree in making any modification in the rules or both Houses agree that the rules should not be made, the rules shall thereafter have effect only in such modified form or be of no effect, as the case may be; so however that any such modification or annulment shall be without prejudice to the validity of anything previously done under those rules.",
+     "pdf_page": 6,
+     "amendment_notes": [
+      "Subs. by Act 20 of 1983, s. 2, for certain words (w.e.f. 5-3-1984)."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "naval-aircraft-prize-1971/s18",
+   "kind": "section",
+   "number": "18",
+   "heading": "Dissolution of Prize Courts",
+   "text": "The Central Government may at any time when there is no prize proceeding pending before a Prize Court dissolve that Prize Court, and make such further orders as to the custody of the records of that Court as may be considered necessary.",
+   "pdf_page": 6
+  },
+  {
+   "id": "naval-aircraft-prize-1971/s19",
+   "kind": "section",
+   "number": "19",
+   "heading": "Repeals",
+   "text": "The Naval Prize Act, 1864, the Naval Agency and Distribution Act, 1864, the Prize Courts Act, 1894, the Prize Courts Procedure Act, 1914, the Prize Courts Act, 1915, the Naval Prize Act, 1918, the Prize Act, 1939, in so far as they apply in India are hereby repealed.",
+   "pdf_page": 7
+  },
+  {
+   "id": "naval-aircraft-prize-1971/s20",
+   "kind": "section",
+   "number": "20",
+   "heading": "Savings",
+   "text": "Nothing in this Act shall—",
+   "pdf_page": 7,
+   "children": [
+    {
+     "id": "naval-aircraft-prize-1971/s20/a",
+     "kind": "clause",
+     "number": "a",
+     "text": "give to the officers and seamen of the Indian Naval ships or officers and airmen of the Indian Military aircraft or to any other person concerned in the capture of the prize any right or claim in or to any ships, aircraft or goods taken as prize or the proceeds thereof; or",
+     "pdf_page": 7
+    },
+    {
+     "id": "naval-aircraft-prize-1971/s20/b",
+     "kind": "clause",
+     "number": "b",
+     "text": "affect the operation of any existing treaty or convention with any foreign State; or",
+     "pdf_page": 7
+    },
+    {
+     "id": "naval-aircraft-prize-1971/s20/c",
+     "kind": "clause",
+     "number": "c",
+     "text": "take away or abridge the powers of the Central Government to enter into any treaty or convention with any foreign State containing any stipulation that the Central Government may deem appropriate concerning any matter to which this Act relates.",
+     "pdf_page": 7
+    }
+   ]
+  }
+ ]
+}

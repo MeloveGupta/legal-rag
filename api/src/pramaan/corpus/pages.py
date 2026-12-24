@@ -7,9 +7,11 @@ later step can tell which provision the footnote belongs to.
 import ctypes
 import math
 import re
+import unicodedata
 from collections import Counter
 from collections.abc import Iterator
 from dataclasses import dataclass
+from itertools import pairwise
 from pathlib import Path
 
 import pypdfium2 as pdfium
@@ -23,6 +25,7 @@ _NOTE_WORDS = re.compile(
     r"|Short title given|has been (extended|applied|declared)|^\S+ \d+\w* \w+,? \d{4}\b"
 )
 _FOOTNOTE = re.compile(r"^\*?(\d{1,2}|\*+)\s*\.?\s+(?=\S)")
+_SYMBOLS = re.compile("[\U0001d400-\U0001d7ff\u210e\u037e]")
 _RAISED = re.compile(f"{MARK_OPEN}(.*?){MARK_CLOSE}")
 _PAGE_NUMBER = re.compile(r"^\d{1,4}$")
 
@@ -68,6 +71,22 @@ def read_pdf(path: Path) -> Document:
                 lines.append(line)
         footnotes.update({(number, mark): text for mark, text in _footnotes(notes).items()})
     return Document(tuple(lines), footnotes)
+
+
+def table_cells(
+    page: pdfium.PdfPage, columns: list[int], spans: list[tuple[int, int]]
+) -> Iterator[list[str]]:
+    """The text in each cell of a ruled table, given where its lines are."""
+    chars = list(_chars(page))
+    for top, bottom in spans:
+        row = [c for c in chars if bottom - 1 < c.baseline < top]
+        yield [
+            " ".join(
+                _text(line, None).strip()
+                for line in _rows([c for c in row if left - 1 <= c.left < right - 1])
+            )
+            for left, right in pairwise(columns)
+        ]
 
 
 def _chars(page: pdfium.PdfPage) -> Iterator[_Char]:
@@ -228,4 +247,6 @@ def _text(row: _Row, body_size: float | None) -> str:
         out.append(MARK_CLOSE)
     # PDFium gives rare characters as two halves, which only mean something together.
     whole = "".join(out).encode("utf-16", "surrogatepass").decode("utf-16", "replace")
-    return re.sub(r"\s+", " ", whole)
+    # A few PDFs set italics and asterisks in symbol fonts.
+    plain = _SYMBOLS.sub(lambda m: unicodedata.normalize("NFKC", m[0]), whole)
+    return re.sub(r"\s+", " ", plain.replace("\uf02a", "*"))

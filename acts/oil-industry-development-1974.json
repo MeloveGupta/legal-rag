@@ -1,0 +1,1766 @@
+{
+ "id": "oil-industry-development-1974",
+ "title": "The Oil Industry (Development) Act, 1974",
+ "cite_as": "Oil Industry (Development) Act, 1974",
+ "aliases": [
+  "Oil Industry (Development) Act"
+ ],
+ "act_number": "47 of 1974",
+ "year": 1974,
+ "status": "in_force",
+ "in_force_from": "1974-09-26",
+ "source": {
+  "url": "https://indiacode.gov.in/server/api/core/bitstreams/6763d498-eb47-4828-9c37-7ae40d4430c3/content",
+  "publisher": "India Code, Legislative Department, Government of India",
+  "sha256": "e9f0b88223162b6ce7a4fd9009a5b9c609c50a9fdb8717256a3274a13bca1948",
+  "retrieved_on": "2026-12-24"
+ },
+ "printed_contents": [
+  {
+   "number": "1",
+   "heading": "Short title and extent"
+  },
+  {
+   "number": "2",
+   "heading": "Definitions"
+  },
+  {
+   "number": "3",
+   "heading": "Establishment and constitution of the Board"
+  },
+  {
+   "number": "4",
+   "heading": "Conditions of service of members"
+  },
+  {
+   "number": "5",
+   "heading": "Secretary, officers, consultants and employees of the Board"
+  },
+  {
+   "number": "6",
+   "heading": "Functions of the Board"
+  },
+  {
+   "number": "7",
+   "heading": "Principles and conditions of assistance"
+  },
+  {
+   "number": "8",
+   "heading": "Power to call for repayment before agreed period"
+  },
+  {
+   "number": "9",
+   "heading": "Special provisions for enforcement of claims by the Board"
+  },
+  {
+   "number": "10",
+   "heading": "Power of Board to appoint Directors of oil industrial concern"
+  },
+  {
+   "number": "11",
+   "heading": "Effect of notified order appointing Director"
+  },
+  {
+   "number": "12",
+   "heading": "Powers and duties of the Directors"
+  },
+  {
+   "number": "13",
+   "heading": "No right to compensation for loss of office"
+  },
+  {
+   "number": "14",
+   "heading": "Application of Act 1 of 1956"
+  },
+  {
+   "number": "15",
+   "heading": "Duties of excise"
+  },
+  {
+   "number": "16",
+   "heading": "Crediting of proceeds of duty to Consolidated Fund of India"
+  },
+  {
+   "number": "17",
+   "heading": "Grants and loans by the Central Government"
+  },
+  {
+   "number": "18",
+   "heading": "Oil Industry Development Fund"
+  },
+  {
+   "number": "19",
+   "heading": "Power to borrow"
+  },
+  {
+   "number": "20",
+   "heading": "Accounts and audit"
+  },
+  {
+   "number": "21",
+   "heading": "Power to require persons engaged in oil industry to maintain and produce books, accounts and records relating to business and inspection thereof"
+  },
+  {
+   "number": "22",
+   "heading": "Directions by the Central Government"
+  },
+  {
+   "number": "22A",
+   "heading": "[Omitted.]"
+  },
+  {
+   "number": "23",
+   "heading": "Punishments"
+  },
+  {
+   "number": "23A",
+   "heading": "Certain persons to be public servants"
+  },
+  {
+   "number": "24",
+   "heading": "Adjudication of penalties"
+  },
+  {
+   "number": "24A",
+   "heading": "Appeal"
+  },
+  {
+   "number": "25",
+   "heading": "Offences or contravention by companies"
+  },
+  {
+   "number": "26",
+   "heading": "Jurisdiction of courts"
+  },
+  {
+   "number": "27",
+   "heading": "Previous sanction of Central Government"
+  },
+  {
+   "number": "28",
+   "heading": "Protection of action taken in good faith"
+  },
+  {
+   "number": "29",
+   "heading": "Dissolution of the Board"
+  },
+  {
+   "number": "30",
+   "heading": "Act to have overriding effect"
+  },
+  {
+   "number": "31",
+   "heading": "Power to make rules"
+  }
+ ],
+ "provisions": [
+  {
+   "id": "oil-industry-development-1974/preamble",
+   "kind": "preamble",
+   "text": "An Act to provide for the establishment of a Board for the development of oil industry and for that purpose to levy a duty of excise on crude oil and natural gas and for matters connected therewith. BE it enacted by Parliament in the Twenty-fifth Year of the Republic of India as follows:—",
+   "pdf_page": 5
+  },
+  {
+   "id": "oil-industry-development-1974/ch1",
+   "kind": "chapter",
+   "number": "I",
+   "heading": "PRELIMINARY",
+   "pdf_page": 5,
+   "children": [
+    {
+     "id": "oil-industry-development-1974/s1",
+     "kind": "section",
+     "number": "1",
+     "heading": "Short title and extent",
+     "pdf_page": 5,
+     "children": [
+      {
+       "id": "oil-industry-development-1974/s1/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "This Act may be called the Oil Industry (Development) Act, 1974.",
+       "pdf_page": 5
+      },
+      {
+       "id": "oil-industry-development-1974/s1/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "It extends to the whole of India.",
+       "pdf_page": 5
+      }
+     ]
+    },
+    {
+     "id": "oil-industry-development-1974/s2",
+     "kind": "section",
+     "number": "2",
+     "heading": "Definitions",
+     "text": "In this Act, unless the context otherwise requires,—",
+     "pdf_page": 5,
+     "children": [
+      {
+       "id": "oil-industry-development-1974/s2/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "“assistance” means assistance rendered under section 6;",
+       "pdf_page": 5
+      },
+      {
+       "id": "oil-industry-development-1974/s2/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "“Board” means the Oil Industry Development Board established under section 3;",
+       "pdf_page": 5
+      },
+      {
+       "id": "oil-industry-development-1974/s2/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "“Chairman” means the Chairman of the Board;",
+       "pdf_page": 5
+      },
+      {
+       "id": "oil-industry-development-1974/s2/d",
+       "kind": "clause",
+       "number": "d",
+       "text": "“court” means the High Court or the Court of Judicial Commissioner within the local limits of whose jurisdiction the defendant or respondent carries on the whole or a substantial part of his business, and where the Central Government has, by notification in the Official Gazette, and subject to such restrictions, limitations and conditions, as it thinks fit, empowered any court of civil jurisdiction subordinate to the High Court or, as the case may be, the Court of the Judicial Commissioner, to exercise all or any of the powers conferred by this Act, such court;",
+       "pdf_page": 5
+      },
+      {
+       "id": "oil-industry-development-1974/s2/e",
+       "kind": "clause",
+       "number": "e",
+       "text": "“crude oil” means petroleum in its natural state before it is refined or otherwise treated but from which water and foreign substances have been extracted;",
+       "pdf_page": 5
+      },
+      {
+       "id": "oil-industry-development-1974/s2/f",
+       "kind": "clause",
+       "number": "f",
+       "text": "“fertilisers” means such oil based chemical compounds which when employed in agriculture provide either single or multiple plant nutrients in any one or more of the forms of nitrogen, phosphorus and potash;",
+       "pdf_page": 5
+      },
+      {
+       "id": "oil-industry-development-1974/s2/g",
+       "kind": "clause",
+       "number": "g",
+       "text": "“member” means a member of the Board and includes the Chairman;",
+       "pdf_page": 5
+      },
+      {
+       "id": "oil-industry-development-1974/s2/h",
+       "kind": "clause",
+       "number": "h",
+       "text": "“mineral oil” includes petroleum and natural gas;",
+       "pdf_page": 5
+      },
+      {
+       "id": "oil-industry-development-1974/s2/i",
+       "kind": "clause",
+       "number": "i",
+       "text": "“natural gas” means gas consisting primarily of hydrocarbons obtained from oil wells or gas wells;",
+       "pdf_page": 5
+      },
+      {
+       "id": "oil-industry-development-1974/s2/j",
+       "kind": "clause",
+       "number": "j",
+       "text": "“oil industrial concern” means any company, corporation or co-operative society, which is engaged or which is to engage in any activity referred to in clause (k);",
+       "pdf_page": 5
+      },
+      {
+       "id": "oil-industry-development-1974/s2/k",
+       "kind": "clause",
+       "number": "k",
+       "text": "“oil industry” includes all activities by way of prospecting or exploring for or production of mineral oil, refining, processing, transportation, storage, handling and marketing, of mineral oil, production and marketing of all products, down-stream of an oil refinery and the production of fertilisers and petro-chemicals and all activities directly or indirectly connected therewith;",
+       "pdf_page": 5
+      },
+      {
+       "id": "oil-industry-development-1974/s2/l",
+       "kind": "clause",
+       "number": "l",
+       "text": "“petro-chemicals” means chemicals, whether organic or inorganic, derived from petroleum including crude oil, natural gas, condensates, refined petroleum fractions and refinery gases;",
+       "pdf_page": 5
+      },
+      {
+       "id": "oil-industry-development-1974/s2/m",
+       "kind": "clause",
+       "number": "m",
+       "text": "“petroleum product” means any commodity made from petroleum or natural gas and includes refined crude oil, processed crude petroleum, residuum from crude petroleum cracking stock, uncracked fuel oil, fuel oil, treated crude oil residuum, casing head gasoline, natural gas gasoline, naphtha, distillate gasoline, kerosene, bitumen, asphalt and tar, waste oil, blended gasoline, lubricating oil, blends or mixture of oil with one or more liquid products or by-products derived from oil or gas and blends or mixtures of two or more liquid products or by-products derived from oil condensate and gas or petroleum hydrocarbons not specified hereinbefore;",
+       "pdf_page": 5
+      },
+      {
+       "id": "oil-industry-development-1974/s2/n",
+       "kind": "clause",
+       "number": "n",
+       "text": "“prescribed” means prescribed by rules made under this Act.",
+       "pdf_page": 6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "oil-industry-development-1974/ch2",
+   "kind": "chapter",
+   "number": "II",
+   "heading": "THE OIL INDUSTRY DEVELOPMENT BOARD",
+   "pdf_page": 6,
+   "children": [
+    {
+     "id": "oil-industry-development-1974/s3",
+     "kind": "section",
+     "number": "3",
+     "heading": "Establishment and constitution of the Board",
+     "pdf_page": 6,
+     "children": [
+      {
+       "id": "oil-industry-development-1974/s3/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "With effect from such date as the Central Government may, by notification in the Official Gazette, appoint in this behalf, there shall be established for the purposes of this Act a Board to be called the Oil Industry Development Board.",
+       "pdf_page": 6
+      },
+      {
+       "id": "oil-industry-development-1974/s3/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The Board shall be a body corporate by the name aforesaid having perpetual succession and a common seal, with power to acquire, hold and dispose of property, both movable and immovable, and to contract, and shall by the said name sue and be sued.",
+       "pdf_page": 6
+      },
+      {
+       "id": "oil-industry-development-1974/s3/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "The Board shall consist of the following members, namely:—",
+       "pdf_page": 6,
+       "children": [
+        {
+         "id": "oil-industry-development-1974/s3/3/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "not more than three members to be appointed by the Central Government to represent the Ministry or Ministries of the Central Government dealing with petroleum and chemicals;",
+         "pdf_page": 6
+        },
+        {
+         "id": "oil-industry-development-1974/s3/3/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "two members to be appointed by the Central Government to represent the Ministry of the Central Government dealing with finance;",
+         "pdf_page": 6
+        },
+        {
+         "id": "oil-industry-development-1974/s3/3/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "not more than five members to be appointed by the Central Government to represent the Corporations, being Corporations owned or controlled by the Central Government, engaged in activities referred to in clause (k) of section 2;",
+         "pdf_page": 6
+        },
+        {
+         "id": "oil-industry-development-1974/s3/3/d",
+         "kind": "clause",
+         "number": "d",
+         "text": "two members of whom one shall be appointed by the Central Government from amongst persons who, in the opinion of that Government, have special knowledge or experience of oil industry and the other shall be appointed by that Government to represent labour employed in the oil industry;",
+         "pdf_page": 6
+        },
+        {
+         "id": "oil-industry-development-1974/s3/3/e",
+         "kind": "clause",
+         "number": "e",
+         "text": "the Secretary to the Board, ex officio.",
+         "pdf_page": 6
+        }
+       ]
+      },
+      {
+       "id": "oil-industry-development-1974/s3/4",
+       "kind": "subsection",
+       "number": "4",
+       "text": "The Central Government shall appoint the Chairman of the Board.",
+       "pdf_page": 6
+      },
+      {
+       "id": "oil-industry-development-1974/s3/5",
+       "kind": "subsection",
+       "number": "5",
+       "text": "The term of office of the members of the Board (other than the members appointed by virtue of office) and the manner of filling vacancies among, and the procedure to be followed in the discharge of their functions by, the members shall be such as may be prescribed.",
+       "pdf_page": 6
+      },
+      {
+       "id": "oil-industry-development-1974/s3/6",
+       "kind": "subsection",
+       "number": "6",
+       "text": "Subject to such conditions and restrictions as may be prescribed, the Board may constitute Standing Committees or ad hoc Committees for exercising any power or discharging any duty of the Board or for inquiring into, reporting and advising on, any matter which the Board may refer to them:",
+       "pdf_page": 6,
+       "children": [
+        {
+         "id": "oil-industry-development-1974/s3/6/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that a Standing Committee shall consist exclusively of members of the Board.",
+         "pdf_page": 6
+        }
+       ]
+      },
+      {
+       "id": "oil-industry-development-1974/s3/7",
+       "kind": "subsection",
+       "number": "7",
+       "text": "No act or proceeding of the Board or of any Committee constituted under sub-section (6) shall be invalidated merely by reason of—",
+       "pdf_page": 6,
+       "children": [
+        {
+         "id": "oil-industry-development-1974/s3/7/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "any vacancy in, or any defect in the constitution of, the Board or such Committee; or",
+         "pdf_page": 6
+        },
+        {
+         "id": "oil-industry-development-1974/s3/7/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "any defect in the appointment of a person acting as a member of the Board or such Committee; or",
+         "pdf_page": 6
+        },
+        {
+         "id": "oil-industry-development-1974/s3/7/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "any irregularity in the procedure of the Board or such Committee not affecting the merits of the case.",
+         "pdf_page": 6
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "oil-industry-development-1974/s4",
+     "kind": "section",
+     "number": "4",
+     "heading": "Conditions of service of members",
+     "text": "Every person appointed as a whole-time member of the Board shall be entitled to such salary and allowances and such conditions of service in respect of leave, pension, provident fund and other matters as may, from time to time, be fixed by the Central Government and the other members of the Board and such of the members of any ad hoc Committee constituted under sub-section (6) of section 3 as are not members of the Board shall be entitled to such allowances, if any, and such other conditions of service, as may be prescribed.",
+     "pdf_page": 6
+    },
+    {
+     "id": "oil-industry-development-1974/s5",
+     "kind": "section",
+     "number": "5",
+     "heading": "Secretary, officers, consultants and employees of the Board",
+     "pdf_page": 7,
+     "children": [
+      {
+       "id": "oil-industry-development-1974/s5/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The Central Government shall appoint a Secretary to the Board.",
+       "pdf_page": 7
+      },
+      {
+       "id": "oil-industry-development-1974/s5/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Subject to rules made in this behalf, the Secretary shall exercise such powers and perform such duties as may be prescribed or as may be delegated to him by the Board.",
+       "pdf_page": 7
+      },
+      {
+       "id": "oil-industry-development-1974/s5/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "The Secretary shall be entitled to such salary and allowances and such conditions of service in respect of leave, pension, provident fund and other matters as may, from time to time, be fixed by the Central Government.",
+       "pdf_page": 7
+      },
+      {
+       "id": "oil-industry-development-1974/s5/4",
+       "kind": "subsection",
+       "number": "4",
+       "text": "Subject to such conditions and restrictions as may be prescribed, the Board may appoint such consultants as may be necessary for the performance of its functions on such terms and conditions as it may determine from time to time.",
+       "pdf_page": 7
+      },
+      {
+       "id": "oil-industry-development-1974/s5/5",
+       "kind": "subsection",
+       "number": "5",
+       "text": "Subject to such conditions and restrictions as may be prescribed, the Board may appoint such other officers and employees as may be necessary for the performance of its functions and pay them such salaries and allowances as it may determine from time to time.",
+       "pdf_page": 7
+      }
+     ]
+    },
+    {
+     "id": "oil-industry-development-1974/s6",
+     "kind": "section",
+     "number": "6",
+     "heading": "Functions of the Board",
+     "pdf_page": 7,
+     "children": [
+      {
+       "id": "oil-industry-development-1974/s6/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "Subject to the provisions of this Act and the rules made thereunder, the Board shall render, in such manner, to such extent and on such terms and conditions as it may deem fit, financial and other assistance for the promotion of all such measures as are, in its opinion, conducive to the development of oil industry.",
+       "pdf_page": 7
+      },
+      {
+       "id": "oil-industry-development-1974/s6/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Without prejudice to the generality of the provisions of sub-section (1), the Board may render assistance under that sub-section by—",
+       "pdf_page": 7,
+       "children": [
+        {
+         "id": "oil-industry-development-1974/s6/2/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "making grants or advancing loans to any oil industrial concern or other person who is engaged or is to engage in any activity referred to in clause (k) of section 2;",
+         "pdf_page": 7
+        },
+        {
+         "id": "oil-industry-development-1974/s6/2/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "guaranteeing on such terms and conditions as may be agreed upon loans raised by any oil industrial concern or other person which are repayable within a period not exceeding twenty-five years and are floated in the market or loans raised by an oil industrial concern or other person from any bank which is a scheduled bank, or a State co-operative bank, as defined in the Reserve Bank of India Act, 1934 (2 of 1934);",
+         "pdf_page": 7
+        },
+        {
+         "id": "oil-industry-development-1974/s6/2/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "guaranteeing on such terms and conditions as may be agreed upon deferred payments due from any oil industrial concern or other person in connection with import of capital goods from outside India or in connection with purchase of capital goods within India by such concern or other person;",
+         "pdf_page": 7
+        },
+        {
+         "id": "oil-industry-development-1974/s6/2/d",
+         "kind": "clause",
+         "number": "d",
+         "text": "guaranteeing on such terms and conditions as may be agreed upon loans raised from, or credit arrangements made with, any bank or financial institution in any country outside India by any oil industrial concern or other person in foreign currency:",
+         "pdf_page": 7,
+         "children": [
+          {
+           "id": "oil-industry-development-1974/s6/2/d/proviso-1",
+           "kind": "proviso",
+           "text": "Provided that no such guarantee shall be given without the prior approval of the Central Government;",
+           "pdf_page": 7
+          }
+         ]
+        },
+        {
+         "id": "oil-industry-development-1974/s6/2/e",
+         "kind": "clause",
+         "number": "e",
+         "text": "underwriting the issue of stock, shares, bonds or debentures by any oil industrial concern and retaining as part of its assets any stock, shares, bonds or debentures which it may have to take up in fulfilment of its obligations thereto;",
+         "pdf_page": 7
+        },
+        {
+         "id": "oil-industry-development-1974/s6/2/f",
+         "kind": "clause",
+         "number": "f",
+         "text": "acting as agent for the Central Government or, with its approval, for any overseas financial organisation or credit agency in the transaction of any business with any oil industrial concern in respect of loans or advances granted, or debentures subscribed by the Central Government or such organisation or agency;",
+         "pdf_page": 7
+        },
+        {
+         "id": "oil-industry-development-1974/s6/2/g",
+         "kind": "clause",
+         "number": "g",
+         "text": "subscribing to the stock or shares of any oil industrial concern;",
+         "pdf_page": 7
+        },
+        {
+         "id": "oil-industry-development-1974/s6/2/h",
+         "kind": "clause",
+         "number": "h",
+         "text": "subscribing to the debentures of any oil industrial concern repayable within a period not exceeding twenty-five years from the date on which they are subscribed to:",
+         "pdf_page": 7
+        },
+        {
+         "id": "oil-industry-development-1974/s6/2/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that nothing contained in this clause shall be deemed to preclude the Board from subscribing to the debentures of any oil industrial concern, the amounts outstanding thereon may be convertible at the option of the Board into stock or shares of that concern within the period the debentures are repayable.",
+         "pdf_page": 8
+        },
+        {
+         "id": "oil-industry-development-1974/s6/2/explanation-1",
+         "kind": "explanation",
+         "text": "In this clause, the expression “amounts outstanding thereon” used in relation to any loan or advance shall mean the principal, interest and other charges payable on such loan or advance as at the time when the amounts are sought to be converted into stock or shares.",
+         "pdf_page": 8
+        }
+       ]
+      },
+      {
+       "id": "oil-industry-development-1974/s6/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "Without prejudice to the generality of the provisions of sub-section (1), the measures for the promotion of which the Board may render assistance under that sub-section may include measures for or by way of—",
+       "pdf_page": 8,
+       "children": [
+        {
+         "id": "oil-industry-development-1974/s6/3/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "prospecting for and exploration of mineral oil within India (including the continental shelf thereof) or outside India;",
+         "pdf_page": 8
+        },
+        {
+         "id": "oil-industry-development-1974/s6/3/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "the establishment of facilities for production, handling, storage and transport of crude oil;",
+         "pdf_page": 8
+        },
+        {
+         "id": "oil-industry-development-1974/s6/3/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "refining and marketing of petroleum and petroleum products;",
+         "pdf_page": 8
+        },
+        {
+         "id": "oil-industry-development-1974/s6/3/d",
+         "kind": "clause",
+         "number": "d",
+         "text": "the manufacture and marketing of petro-chemicals and fertilisers;",
+         "pdf_page": 8
+        },
+        {
+         "id": "oil-industry-development-1974/s6/3/e",
+         "kind": "clause",
+         "number": "e",
+         "text": "scientific, technological and economic research which could be, directly or indirectly, useful to oil industry;",
+         "pdf_page": 8
+        },
+        {
+         "id": "oil-industry-development-1974/s6/3/f",
+         "kind": "clause",
+         "number": "f",
+         "text": "experimental or pilot studies in any field of oil industry;",
+         "pdf_page": 8
+        },
+        {
+         "id": "oil-industry-development-1974/s6/3/g",
+         "kind": "clause",
+         "number": "g",
+         "text": "training of personnel, whether in India or outside, engaged or to be engaged in any field of oil industry, and such other measures as may be prescribed.",
+         "pdf_page": 8
+        }
+       ]
+      },
+      {
+       "id": "oil-industry-development-1974/s6/4",
+       "kind": "subsection",
+       "number": "4",
+       "text": "The Board may charge such fees or receive such commission as it may deem appropriate for any services rendered by it in the exercise of its functions.",
+       "pdf_page": 8
+      },
+      {
+       "id": "oil-industry-development-1974/s6/5",
+       "kind": "subsection",
+       "number": "5",
+       "text": "The Board may transfer for consideration any instrument relating to loans or advances granted by it to any oil industrial concern or other person.",
+       "pdf_page": 8
+      },
+      {
+       "id": "oil-industry-development-1974/s6/6",
+       "kind": "subsection",
+       "number": "6",
+       "text": "The Board may do all such things as may be incidental to or consequential upon the discharge of its functions under this Act.",
+       "pdf_page": 8
+      }
+     ]
+    },
+    {
+     "id": "oil-industry-development-1974/s7",
+     "kind": "section",
+     "number": "7",
+     "heading": "Principles and conditions of assistance",
+     "pdf_page": 8,
+     "children": [
+      {
+       "id": "oil-industry-development-1974/s7/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "Before rendering any assistance to any oil industrial concern or other person, the Board shall have regard to such directions as the Central Government may issue in this behalfand shall satisfy itself that—",
+       "pdf_page": 8,
+       "children": [
+        {
+         "id": "oil-industry-development-1974/s7/1/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "such assistance is not contrary to such directions; and",
+         "pdf_page": 8
+        },
+        {
+         "id": "oil-industry-development-1974/s7/1/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "such assistance is necessary as a matter of priority in the interests of the development of oil industry.",
+         "pdf_page": 8
+        }
+       ]
+      },
+      {
+       "id": "oil-industry-development-1974/s7/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "In rendering any assistance to any oil industrial concern or other person, the Board shall impose such conditions as may be prescribed and may also impose such additional conditions as it may think necessary or expedient for protecting the interests of the Board and for securing that the assistance rendered by it is put to the best use by such concern or other person.",
+       "pdf_page": 8
+      }
+     ]
+    },
+    {
+     "id": "oil-industry-development-1974/s8",
+     "kind": "section",
+     "number": "8",
+     "heading": "Power to call for repayment before agreed period",
+     "text": "Notwithstanding anything in any agreement to the contrary, the Board may, by notice in writing, require any oil industrial concern or other person to which or to whom it has rendered any assistance to discharge forthwith in full its or his liabilities to the Board—",
+     "pdf_page": 8,
+     "children": [
+      {
+       "id": "oil-industry-development-1974/s8/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "if it appears to the Board that false or misleading information in any material particulars was given in the application for such assistance; or",
+       "pdf_page": 8
+      },
+      {
+       "id": "oil-industry-development-1974/s8/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "if the concern or other person has failed to comply with the terms of its or his contract with the Board in the matter of such assistance; or",
+       "pdf_page": 8
+      },
+      {
+       "id": "oil-industry-development-1974/s8/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "if there is a reasonable apprehension that the concern or other person is unable to pay its or his debts or that proceedings for liquidation or in insolvency may be commenced in respect of such concern or person; or",
+       "pdf_page": 9
+      },
+      {
+       "id": "oil-industry-development-1974/s8/d",
+       "kind": "clause",
+       "number": "d",
+       "text": "if the property pledged, mortgaged, hypothecated or assigned to the Board as security is not insured and kept insured by the concern or other person to the satisfaction of the Board; or depreciates in value to such an extent that, in the opinion of the Board, further security to the satisfaction of the Board should be given and such security is not given; or",
+       "pdf_page": 9
+      },
+      {
+       "id": "oil-industry-development-1974/s8/e",
+       "kind": "clause",
+       "number": "e",
+       "text": "if, without the permission of the Board, any machinery, plant or other equipment (whether or not forming part of the security), is removed from the premises of the concern or other person without being replaced; or",
+       "pdf_page": 9
+      },
+      {
+       "id": "oil-industry-development-1974/s8/f",
+       "kind": "clause",
+       "number": "f",
+       "text": "if for any reason it is necessary to protect the interests of the Board.",
+       "pdf_page": 9
+      }
+     ]
+    },
+    {
+     "id": "oil-industry-development-1974/s9",
+     "kind": "section",
+     "number": "9",
+     "heading": "Special provisions for enforcement of claims by the Board",
+     "pdf_page": 9,
+     "children": [
+      {
+       "id": "oil-industry-development-1974/s9/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "Where an oil industrial concern or other person, in breach of any agreement, makes any default in repayment of any loan or advance or any instalment thereof or in meeting its or his obligations in relation to any other assistance rendered by the Board or otherwise fails to comply with the terms of the agreement with the Board or where the Board requires an oil industrial concern or other person to make immediate repayment of any loan or advance and the concern or other person fails to make such repayment, then, without prejudice to the provisions of section 69 of the Transfer of Property Act, 1882 (4 of 1882), any officer of the Board generally or specially authorised by the Board in this behalf may apply to the court for one or more of the following reliefs, namely:—",
+       "pdf_page": 9,
+       "children": [
+        {
+         "id": "oil-industry-development-1974/s9/1/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "for an order for the sale of the property pledged, mortgaged, hypothecated or assigned to the Board as security for the loan or advance; or",
+         "pdf_page": 9
+        },
+        {
+         "id": "oil-industry-development-1974/s9/1/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "for an ad interim injunction where there is apprehension of the machinery or the equipment being removed from the premises of the oil industrial concern or other person without the permission of the Board; or",
+         "pdf_page": 9
+        },
+        {
+         "id": "oil-industry-development-1974/s9/1/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "in the case of an oil industrial concern, for transferring the management of the concern to the Board.",
+         "pdf_page": 9
+        }
+       ]
+      },
+      {
+       "id": "oil-industry-development-1974/s9/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "An application under sub-section (1) shall state the nature and extent of the liability of the oil industrial concern or other person to the Board, the ground on which it is made and such other particulars as may be prescribed.",
+       "pdf_page": 9
+      },
+      {
+       "id": "oil-industry-development-1974/s9/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "When the application is for the relief mentioned in clause (a) or clause (b) of sub-section (1), the court shall pass an ad interim order attaching the property or so much of the property of the oil industrial concern or other person as would on being sold realise in the estimation of the court an amount equivalent in value to the outstanding liability of the concern or other person to the Board together with costs of the proceedings taken under this section with or without an ad interim injunction restraining the oil industrial concern or other person from transferring or removing any machinery or equipment.",
+       "pdf_page": 9
+      },
+      {
+       "id": "oil-industry-development-1974/s9/4",
+       "kind": "subsection",
+       "number": "4",
+       "text": "Where the application is for the relief mentioned in clause (c) of sub-section (1), the court shall grant an ad interim injunction restraining the oil industrial concern from transferring or removing its machinery and equipment and issue a notice calling upon the concern to show cause on a date to be specified in the notice why the management of the concern should not be transferred to the Board.",
+       "pdf_page": 9
+      },
+      {
+       "id": "oil-industry-development-1974/s9/5",
+       "kind": "subsection",
+       "number": "5",
+       "text": "Before passing any order under sub-section (3) or sub-section (4), the court may, if it thinks fit, examine the officer making the application.",
+       "pdf_page": 9
+      },
+      {
+       "id": "oil-industry-development-1974/s9/6",
+       "kind": "subsection",
+       "number": "6",
+       "text": "At the same time as it passed an order under sub-section (3), the court shall issue to the oil industrial concern or other person a notice accompanied by copies of the order, the application and the evidence, if any, recorded by it, calling upon the concern or other person to show cause on a date to be specified in the notice why the ad interim order of attachment should not be made absolute or the injunction confirmed.",
+       "pdf_page": 9
+      },
+      {
+       "id": "oil-industry-development-1974/s9/7",
+       "kind": "subsection",
+       "number": "7",
+       "text": "If no cause is shown before the date specified in the notice under sub-sections (4) and (6), the court shall forthwith make the ad interim order absolute and direct the sale of the attached property or transfer the management of the oil industrial concern to the Board or confirm the injunction.",
+       "pdf_page": 10
+      },
+      {
+       "id": "oil-industry-development-1974/s9/8",
+       "kind": "subsection",
+       "number": "8",
+       "text": "If cause is shown, the court shall proceed to investigate the claim of the Board and the provisions of the Code of Civil Procedure, 1908 (5 of 1908) shall, so far as may be, apply to such proceedings.",
+       "pdf_page": 10
+      },
+      {
+       "id": "oil-industry-development-1974/s9/9",
+       "kind": "subsection",
+       "number": "9",
+       "text": "On an investigation made under sub-section (8), the court shall pass an order—",
+       "pdf_page": 10,
+       "children": [
+        {
+         "id": "oil-industry-development-1974/s9/9/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "confirming the order of attachment and directing the sale of the attached property, or",
+         "pdf_page": 10
+        },
+        {
+         "id": "oil-industry-development-1974/s9/9/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "varying the order of attachment so as to release a portion of the property from attachment and directing the sale of the remainder of the attached property, or",
+         "pdf_page": 10
+        },
+        {
+         "id": "oil-industry-development-1974/s9/9/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "releasing the property from attachment, if it is satisfied that it is not necessary in the interests of the Board, or",
+         "pdf_page": 10
+        },
+        {
+         "id": "oil-industry-development-1974/s9/9/d",
+         "kind": "clause",
+         "number": "d",
+         "text": "confirming or dissolving the injunction, or",
+         "pdf_page": 10
+        },
+        {
+         "id": "oil-industry-development-1974/s9/9/e",
+         "kind": "clause",
+         "number": "e",
+         "text": "transferring the management of the oil industrial concern to the Board or rejecting the claim made in this behalf:",
+         "pdf_page": 10
+        },
+        {
+         "id": "oil-industry-development-1974/s9/9/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that when making any order under clause (c), the court may make such other orders as it thinks necessary to protect the interests of the Board, and, may apportion the costs of the proceedings in such manner as it thinks fit:",
+         "pdf_page": 10
+        },
+        {
+         "id": "oil-industry-development-1974/s9/9/proviso-2",
+         "kind": "proviso",
+         "text": "Provided further that unless the Board intimates the court that it will not appeal against any order releasing any property from attachment, such order shall not be given effect to until the expiry of the period fixed under sub-section (12) within which an appeal may be preferred, or if an appeal is preferred, unless the court empowered to hear appeals from the decisions of the said court otherwise directs, until the appeal is disposed of.",
+         "pdf_page": 10
+        }
+       ]
+      },
+      {
+       "id": "oil-industry-development-1974/s9/10",
+       "kind": "subsection",
+       "number": "10",
+       "text": "An order of attachment or sale of property shall be carried into effect, as far as may be practicable, in the manner provided in the Code of Civil Procedure, 1908 (5 of 1908) for the attachment or sale of property in execution of a decree, as if the Board were the decree-holder.",
+       "pdf_page": 10
+      },
+      {
+       "id": "oil-industry-development-1974/s9/11",
+       "kind": "subsection",
+       "number": "11",
+       "text": "An order under this section transferring the management of an oil industrial concern to the Board shall be carried into effect, as far as may be practicable, in the manner provided in the Code of Civil Procedure, 1908 (5 of 1908) for the possession of immovable property or the delivery of movable property in execution of a decree, as if the Board were the decree-holder.",
+       "pdf_page": 10
+      },
+      {
+       "id": "oil-industry-development-1974/s9/12",
+       "kind": "subsection",
+       "number": "12",
+       "text": "Any party aggrieved by an order under sub-section (7) or sub-section (9) may, within thirty days from the date of the order, appeal to the court empowered to hear appeals from the decisions of the court which passed the order and the appellate court may after hearing the parties pass such orders as it thinks proper.",
+       "pdf_page": 10
+      },
+      {
+       "id": "oil-industry-development-1974/s9/13",
+       "kind": "subsection",
+       "number": "13",
+       "text": "Nothing in this section shall be construed, where proceedings for liquidation or in insolvency in respect of the oil industrial concern or other person have commenced before an application is made under sub-section (1) as giving to the Board any preference over the other creditors of the concern or other person not conferred on it by any other law.",
+       "pdf_page": 10
+      },
+      {
+       "id": "oil-industry-development-1974/s9/14",
+       "kind": "subsection",
+       "number": "14",
+       "text": "For the removal of doubts, it is hereby declared that any court competent to grant an ad interim injunction under this section shall also have the power to appoint a receiver and to exercise all other powers incidental thereto.",
+       "pdf_page": 10
+      }
+     ]
+    },
+    {
+     "id": "oil-industry-development-1974/s10",
+     "kind": "section",
+     "number": "10",
+     "heading": "Power of Board to appoint Directors of oil industrial concern",
+     "text": "When the management of an oil industrial concern is taken over by the Board, the Board may, by order notified in the Official Gazette, appoint as many persons as it thinks fit to be the Directors of that concern and nothing in the Companies Act, 1956 (1 of 1956) or in any law or instrument relating to the concern, in so far as it makes, in relation to a Director, any provision for the holding of any share qualification, age limit, restrictions on the number of directorships, retirement by rotation or removal from office shall apply to any Director appointed by the Board under this section.",
+     "pdf_page": 10
+    },
+    {
+     "id": "oil-industry-development-1974/s11",
+     "kind": "section",
+     "number": "11",
+     "heading": "Effect of notified order appointing Director",
+     "text": "On the issue of a notified order under section 10—",
+     "pdf_page": 11,
+     "children": [
+      {
+       "id": "oil-industry-development-1974/s11/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "all persons holding office as Director of the oil industrial concern or in charge of the management of such concern immediately before the issue of the notified order shall be deemed to have vacated their offices as such;",
+       "pdf_page": 11
+      },
+      {
+       "id": "oil-industry-development-1974/s11/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "the Directors appointed under section 10 shall take such steps as may be necessary to take into their custody or under their control the property, effects and actionable claims to which the oil industrial concern is, or appears to be, entitled and all the property and effects of the concern shall be deemed to be in the custody of the Directors as from the date of the notified order;",
+       "pdf_page": 11
+      },
+      {
+       "id": "oil-industry-development-1974/s11/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "the Directors appointed under section 10 shall for all purposes be the Directors of the oil industrial concern duly constituted under the Companies Act, 1956 (1 of 1956) and shall alone be entitled to exercise all the powers of the Directors of the concern, whether such powers are derived from the said Act or from the memorandum or articles of association of the concern or from any other source.",
+       "pdf_page": 11
+      }
+     ]
+    },
+    {
+     "id": "oil-industry-development-1974/s12",
+     "kind": "section",
+     "number": "12",
+     "heading": "Powers and duties of the Directors",
+     "pdf_page": 11,
+     "children": [
+      {
+       "id": "oil-industry-development-1974/s12/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "Subject to the control of the Board, the Directors appointed under section 10 shall take such steps as may be necessary for the purpose of efficiently managing the business of the oil industrial concern and shall exercise such powers and perform such duties as may be prescribed.",
+       "pdf_page": 11
+      },
+      {
+       "id": "oil-industry-development-1974/s12/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Without prejudice to the generality of the powers vested in them under sub-section (1), the Directors appointed under section 10 may, with the previous approval of the Board, make an application to a court for the purpose of cancelling or varying any contract or agreement entered into, at any time before the issue of the notified order under section 10, between the oil industrial concern and any other person and the court may, if satisfied after due inquiry that such contract or agreement had been entered into in bad faith and is detrimental to the interests of the concern, make an order cancelling or varying (either unconditionally or subject to such conditions as it may think fit to impose) that contract or agreement and the contract or agreement shall accordingly stand cancelled or, as the case may be, have effect as so varied.",
+       "pdf_page": 11
+      }
+     ]
+    },
+    {
+     "id": "oil-industry-development-1974/s13",
+     "kind": "section",
+     "number": "13",
+     "heading": "No right to compensation for loss of office",
+     "pdf_page": 11,
+     "children": [
+      {
+       "id": "oil-industry-development-1974/s13/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "Notwithstanding anything contained in any law for the time being in force, no Director or other person in charge of the management of an oil industrial concern immediately before the issue of a notified order under section 10 in respect of such concern shall be entitled to any compensation for the loss of office or for the premature termination under this Act of the contract entitling him to be in charge of such management.",
+       "pdf_page": 11
+      },
+      {
+       "id": "oil-industry-development-1974/s13/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Nothing contained in sub-section (1) shall affect the right of any Director or other person referred to therein to recover from the oil industrial concern moneys recoverable otherwise than by way of such compensation.",
+       "pdf_page": 11
+      }
+     ]
+    },
+    {
+     "id": "oil-industry-development-1974/s14",
+     "kind": "section",
+     "number": "14",
+     "heading": "Application of Act 1 of 1956",
+     "pdf_page": 11,
+     "children": [
+      {
+       "id": "oil-industry-development-1974/s14/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "Where the management of an oil industrial concern, being a company as defined in the Companies Act, 1956, is taken over by the Board, then, notwithstanding anything contained in the said Act or in the memorandum or articles of association of such concern,—",
+       "pdf_page": 11,
+       "children": [
+        {
+         "id": "oil-industry-development-1974/s14/1/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "it shall not be lawful for the shareholders of such concern or any other person to nominate or appoint any person to be a Director of such concern;",
+         "pdf_page": 11
+        },
+        {
+         "id": "oil-industry-development-1974/s14/1/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "no resolution passed at any meeting of the shareholders of such concern shall be given effect to unless approved by the Board;",
+         "pdf_page": 11
+        },
+        {
+         "id": "oil-industry-development-1974/s14/1/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "no proceeding for the winding up of such concern or for the appointment of a receiver in respect thereof shall lie in any court, except with the consent of the Board.",
+         "pdf_page": 11
+        }
+       ]
+      },
+      {
+       "id": "oil-industry-development-1974/s14/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Subject to the provisions contained in sub-section (1) and to the other provisions contained in this Act and subject to such other exceptions, restrictions and limitations, if any, as the Central Government may, by notification in the Official Gazette, specify in this behalf, the Companies Act, 1956 (1 of 1956) shall continue to apply to such concern in the same manner as it applied thereto before the issue of the notified order under section 10.",
+       "pdf_page": 11
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "oil-industry-development-1974/ch3",
+   "kind": "chapter",
+   "number": "III",
+   "heading": "FINANCE, ACCOUNTS AND AUDIT",
+   "pdf_page": 12,
+   "children": [
+    {
+     "id": "oil-industry-development-1974/s15",
+     "kind": "section",
+     "number": "15",
+     "heading": "Duties of excise",
+     "pdf_page": 12,
+     "children": [
+      {
+       "id": "oil-industry-development-1974/s15/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "There shall be levied and collected, as a cess for the purposes of this Act, on every item specified in column 2 of the Schedule, which is produced in India (including the continental shelf thereof) and—",
+       "pdf_page": 12,
+       "children": [
+        {
+         "id": "oil-industry-development-1974/s15/1/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "removed to a refinery or factory; or",
+         "pdf_page": 12
+        },
+        {
+         "id": "oil-industry-development-1974/s15/1/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "transferred by the person by whom such item is produced to another person, a duty of excise at such rate not exceeding the rate set forth in the corresponding entry in column 3 of the Schedule, as the Central Government may, by notification in the Official Gazette, specify:",
+         "pdf_page": 12
+        },
+        {
+         "id": "oil-industry-development-1974/s15/1/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that until the Central Government specifies by such notification the rate of the duty of excise in respect of crude oil (being an item specified in the Schedule) the duty of excise on crude oil under this sub-section shall be levied and collected at the rate of rupees sixty per tonne.",
+         "pdf_page": 12
+        }
+       ]
+      },
+      {
+       "id": "oil-industry-development-1974/s15/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Every duty of excise leviable under sub-section (1) on any item shall be payable by the person by whom such item is produced, and in the case of crude oil, the duty of excise shall be collected on the quantity received in a refinery.",
+       "pdf_page": 12
+      },
+      {
+       "id": "oil-industry-development-1974/s15/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "The duties of excise under sub-section (1) on the items specified in the Schedule shall be in addition to any cess or duty leviable on those items under any other law for the time being in force.",
+       "pdf_page": 12
+      },
+      {
+       "id": "oil-industry-development-1974/s15/4",
+       "kind": "subsection",
+       "number": "4",
+       "text": "The provisions of the Central Excises and Salt Act, 1944 (1 of 1944) and the rules made thereunder, including those relating to refunds and exemptions from duties shall, as far as may be, apply in relation to the levy and collection of duties of excise leviable under this section and for this purpose the provisions of that Act shall have effect as if that Act provided for the levy of duties of excise on all items specified in the Schedule.",
+       "pdf_page": 12
+      }
+     ]
+    },
+    {
+     "id": "oil-industry-development-1974/s16",
+     "kind": "section",
+     "number": "16",
+     "heading": "Crediting of proceeds of duty to Consolidated Fund of India",
+     "text": "The proceeds of the duties of excise levied under section 15 shall first be credited to the Consolidated Fund of India and the Central Government may, if Parliament by appropriation made by law in this behalf, so provides, pay to the Board from time to time, from out of such proceeds, after deducting the expenses of collection, such sums of money as it may think fit for being utilised exclusively for the purposes of this Act.",
+     "pdf_page": 12
+    },
+    {
+     "id": "oil-industry-development-1974/s17",
+     "kind": "section",
+     "number": "17",
+     "heading": "Grants and loans by the Central Government",
+     "text": "The Central Government may also, after due appropriation made by Parliament by law in this behalf, pay to the Board by way of grants or loans such sums of money as the Central Government may consider necessary.",
+     "pdf_page": 12
+    },
+    {
+     "id": "oil-industry-development-1974/s18",
+     "kind": "section",
+     "number": "18",
+     "heading": "Oil Industry Development Fund",
+     "pdf_page": 12,
+     "children": [
+      {
+       "id": "oil-industry-development-1974/s18/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "There shall be formed a Fund to be called the Oil Industry Development Fund and there shall be credited thereto—",
+       "pdf_page": 12,
+       "children": [
+        {
+         "id": "oil-industry-development-1974/s18/1/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "any sums of money paid under section 16 or section 17;",
+         "pdf_page": 12
+        },
+        {
+         "id": "oil-industry-development-1974/s18/1/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "any grants that may be made by any person or institution for the purposes of this Act;",
+         "pdf_page": 12
+        },
+        {
+         "id": "oil-industry-development-1974/s18/1/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "any borrowings by the Board;",
+         "pdf_page": 12
+        },
+        {
+         "id": "oil-industry-development-1974/s18/1/d",
+         "kind": "clause",
+         "number": "d",
+         "text": "the sums, if any, realised by the Board in carrying out its functions or in the administration of this Act.",
+         "pdf_page": 12
+        }
+       ]
+      },
+      {
+       "id": "oil-industry-development-1974/s18/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The Fund shall be applied—",
+       "pdf_page": 12,
+       "children": [
+        {
+         "id": "oil-industry-development-1974/s18/2/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "for meeting the salaries, allowances, honoraria and other remuneration of the officers and other employees of the Board and of the advisers, consultants or other agencies whose services are availed of by the Board;",
+         "pdf_page": 12
+        },
+        {
+         "id": "oil-industry-development-1974/s18/2/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "for meeting the other administrative expenses of the Board;",
+         "pdf_page": 12
+        },
+        {
+         "id": "oil-industry-development-1974/s18/2/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "for rendering assistance under section 6;",
+         "pdf_page": 12
+        },
+        {
+         "id": "oil-industry-development-1974/s18/2/d",
+         "kind": "clause",
+         "number": "d",
+         "text": "for repayment of any loans taken by the Board or for meeting other liabilities under this Act.",
+         "pdf_page": 12
+        },
+        {
+         "id": "oil-industry-development-1974/s18/2/e",
+         "kind": "clause",
+         "number": "e",
+         "text": "for meeting any expenditure incurred by any Central Public Sector Undertaking in the oil and gas sector, on behalf of the Central Government;",
+         "pdf_page": 13,
+         "amendment_notes": [
+          "Ins. by Act 7 of 2017, s. 140 (w.e.f. 1-4-2017)."
+         ]
+        },
+        {
+         "id": "oil-industry-development-1974/s18/2/f",
+         "kind": "clause",
+         "number": "f",
+         "text": "for meeting expenditure on any scheme or activity by the Central Government relating to oil and gas sector.",
+         "pdf_page": 13
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "oil-industry-development-1974/s19",
+     "kind": "section",
+     "number": "19",
+     "heading": "Power to borrow",
+     "text": "Subject to such rules as may be made in this behalf, the Board shall have the power to borrow on the security of the Oil Industry Development Fund or any other asset for carrying out the purposes of this Act.",
+     "pdf_page": 13
+    },
+    {
+     "id": "oil-industry-development-1974/s20",
+     "kind": "section",
+     "number": "20",
+     "heading": "Accounts and audit",
+     "pdf_page": 13,
+     "children": [
+      {
+       "id": "oil-industry-development-1974/s20/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The Board shall maintain proper accounts and other relevant records and prepare an annual statement of accounts, including the profit and loss account and the balance-sheet in such form as may be prescribed by the Central Government in consultation with the Comptroller and Auditor-General of India.",
+       "pdf_page": 13
+      },
+      {
+       "id": "oil-industry-development-1974/s20/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The accounts of the Board shall be audited by the Comptroller and Auditor-General of India at such intervals as may be specified by him and any expenditure incurred in connection with such audit shall be payable by the Board to the Comptroller and Auditor-General.",
+       "pdf_page": 13
+      },
+      {
+       "id": "oil-industry-development-1974/s20/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "The Comptroller and Auditor-General of India and any person appointed by him in connection with the audit of the accounts of the Board shall have the same rights and privileges and authority in connection with such audit as the Comptroller and Auditor-General has in connection with the audit of Government accounts and, in particular, shall have the right to demand the production of books, accounts, connected vouchers and other documents and papers and to inspect any of the offices of the Board.",
+       "pdf_page": 13
+      },
+      {
+       "id": "oil-industry-development-1974/s20/4",
+       "kind": "subsection",
+       "number": "4",
+       "text": "The accounts of the Board as certified by the Comptroller and Auditor-General of India or any other person appointed by him in this behalf together with the audit report thereon shall be forwarded annually to the Central Government and that Government shall cause the same to be laid before each House of Parliament.",
+       "pdf_page": 13
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "oil-industry-development-1974/ch4",
+   "kind": "chapter",
+   "number": "IV",
+   "heading": "CONTROL BY THE CENTRAL GOVERNMENT",
+   "pdf_page": 13,
+   "children": [
+    {
+     "id": "oil-industry-development-1974/s21",
+     "kind": "section",
+     "number": "21",
+     "heading": "Power to require persons engaged in oil industry to maintain and produce books, accounts and records relating to business and inspection thereof",
+     "text": "The Central Government may, by order notified in the Official Gazette, require all persons engaged in oil industry or any class of such persons—",
+     "pdf_page": 13,
+     "children": [
+      {
+       "id": "oil-industry-development-1974/s21/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "to maintain such books, accounts and records relating to their business as may be specified in the order;",
+       "pdf_page": 13
+      },
+      {
+       "id": "oil-industry-development-1974/s21/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "to produce such books, accounts and records for inspection and to furnish such information relating thereto to such officer or authority and at such times or in such circumstances as may be specified in the order.",
+       "pdf_page": 13
+      }
+     ]
+    },
+    {
+     "id": "oil-industry-development-1974/s22",
+     "kind": "section",
+     "number": "22",
+     "heading": "Directions by the Central Government",
+     "text": "The Board shall carry out such directions as may be issued to it from time to time by the Central Government for the efficient administration of this Act.",
+     "pdf_page": 13
+    },
+    {
+     "id": "oil-industry-development-1974/s22a",
+     "kind": "section",
+     "number": "22A",
+     "heading": "Exemption from liability to pay income-tax",
+     "text": "Omitted by the Finance Act, 2002 (20 of2002), s. 159 (w.e.f. 1-4-2003).",
+     "pdf_page": 13,
+     "status": "omitted"
+    }
+   ]
+  },
+  {
+   "id": "oil-industry-development-1974/ch5",
+   "kind": "chapter",
+   "number": "V",
+   "heading": "MISCELLANEOUS",
+   "pdf_page": 13,
+   "children": [
+    {
+     "id": "oil-industry-development-1974/s23",
+     "kind": "section",
+     "number": "23",
+     "heading": "Punishments",
+     "text": "Any person who,—",
+     "pdf_page": 13,
+     "amendment_notes": [
+      "Subs. by Act 8 of 2026, s. 2 and Sch., for marginal heading (w.e.f. 23-6-2026)."
+     ],
+     "children": [
+      {
+       "id": "oil-industry-development-1974/s23/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "being required under this Act to produce any books, accounts or records or furnish any information, fails to produce such books, accounts or records or fails to furnish such information or furnishes information which is false, and which he either knows or believes to be false, or does not believe to be true shall be liable to penalty which may extend to five crore rupees; or",
+       "pdf_page": 13,
+       "amendment_notes": [
+        "Ins. by Act 8 of 2026, s. 2 and Sch. (w.e.f. 23-6-2026)."
+       ]
+      },
+      {
+       "id": "oil-industry-development-1974/s23/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "obstructs any member or any officer or other employee of the Board or any person authorized in this behalf by the Central Government or by the Board in the exercise of any power conferred or in the discharge of any duty imposed on him by or under this Act, shall be deemed to have committed an offence under section 221 of the Bharatiya Nyaya Sanhita, 2023 (45 of 2023).",
+       "pdf_page": 14,
+       "amendment_notes": [
+        "Subs. by s. 2 and Sch., ibid., for certain words (w.e.f. 23-6-2026)."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "oil-industry-development-1974/s23a",
+     "kind": "section",
+     "number": "23A",
+     "heading": "Certain persons to be public servants",
+     "text": "Member, officer or any other employee of the Board empowered by the Central Government, while exercising any power or performing any duty under this Act, shall be deemed to be a public servant within the meaning of clause (28) of section 2 of the Bharatiya Nyaya Sanhita, 2023 (45 of 2023).",
+     "pdf_page": 14,
+     "amendment_notes": [
+      "Ins. by s. 2 and Sch., ibid. (w.e.f. 23-6-2026)."
+     ]
+    },
+    {
+     "id": "oil-industry-development-1974/s24",
+     "kind": "section",
+     "number": "24",
+     "heading": "Adjudication of penalties",
+     "text": "For the purpose of adjudicating penalties under clause (a) of section 23, the Central Government shall appoint an officer not below the rank of Joint Secretary to the Government of India as an adjudicating officer for holding an inquiry and imposing penalties in such manner as may be prescribed:",
+     "pdf_page": 14,
+     "amendment_notes": [
+      "Subs. by s. 2 and Sch., ibid., for section 24 (w.e.f. 23-6-2026)."
+     ],
+     "children": [
+      {
+       "id": "oil-industry-development-1974/s24/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that no such penalty shall be imposed without giving the person concerned a reasonable opportunity of being heard.",
+       "pdf_page": 14
+      }
+     ]
+    },
+    {
+     "id": "oil-industry-development-1974/s24a",
+     "kind": "section",
+     "number": "24A",
+     "heading": "Appeal",
+     "pdf_page": 14,
+     "children": [
+      {
+       "id": "oil-industry-development-1974/s24a/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "Every appeal against the order of the adjudicating officer under section 24, shall lie with the Appellate Tribunal referred to in section 30 of the Petroleum and Natural Gas Regulatory Board Act, 2006 (19 of 2006) and the provisions contained in sections 33, 34, 35 and 36 of that Act, shall, mutatis mutandis apply, in relation to every such appeal.",
+       "pdf_page": 14
+      },
+      {
+       "id": "oil-industry-development-1974/s24a/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The provisions contained in section 37 of the Petroleum and Natural Gas Regulatory Board Act, 2006 (19 of 2006) shall mutatis mutandis apply, in relation to every appeal against the order of the Appellate Tribunal referred to in sub-section (1).",
+       "pdf_page": 14
+      }
+     ]
+    },
+    {
+     "id": "oil-industry-development-1974/s25",
+     "kind": "section",
+     "number": "25",
+     "heading": "Offence or contravention by companies",
+     "text": "Where an offence or a contravention under this Act has been committed by a company, every person who, at the time the offence or the contravention was committed, was in charge of, and was responsible to, the company for the conduct of the business of the company as well as the company shall be deemed to be guilty of the offence or liable for the contravention and shall be liable to be proceeded against and punished accordingly:",
+     "pdf_page": 14,
+     "amendment_notes": [
+      "Subs. by s. 2 and Sch., ibid., for section 25 (w.e.f. 23-6-2026)."
+     ],
+     "children": [
+      {
+       "id": "oil-industry-development-1974/s25/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that nothing contained in this sub-section shall render any such person liable to any punishment or penalty, if he proves that the offence or the contravention was committed without his knowledge or that he exercised all due diligence to prevent the commission of such offence or the contravention.",
+       "pdf_page": 14
+      },
+      {
+       "id": "oil-industry-development-1974/s25/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Notwithstanding anything contained in sub-section (1), where an offence or a contravention under this Act has been committed by a company and it is proved that the offence or the contravention has been committed with the consent or connivance of, or is attributable to any neglect on the part of, any director, manager, secretary or other officer of the company, such director, manager, secretary or other officer shall also be deemed to be guilty of that offence or liable for that contravention and shall be liable to be proceeded against and punished accordingly.",
+       "pdf_page": 14
+      },
+      {
+       "id": "oil-industry-development-1974/s25/explanation-1",
+       "kind": "explanation",
+       "text": "For the purposes of this section— (a) “company” means any body corporate and includes a firm or other association of individuals; and (b) “director”, in relation to a firm, means a partner in the firm.",
+       "pdf_page": 14
+      }
+     ]
+    },
+    {
+     "id": "oil-industry-development-1974/s26",
+     "kind": "section",
+     "number": "26",
+     "heading": "Jurisdiction of courts",
+     "text": "No court inferior to that of a Metropolitan Magistrate or a Magistrate of the first class shall try any offence punishable under this Act.",
+     "pdf_page": 15
+    },
+    {
+     "id": "oil-industry-development-1974/s27",
+     "kind": "section",
+     "number": "27",
+     "heading": "Previous sanction of Central Government",
+     "text": "No prosecution for any offence punishable under this Act shall be instituted except with the previous sanction of the Central Government.",
+     "pdf_page": 15
+    },
+    {
+     "id": "oil-industry-development-1974/s28",
+     "kind": "section",
+     "number": "28",
+     "heading": "Protection of action taken in good faith",
+     "text": "No suit, prosecution or other legal proceeding shall lie against the Central Government or the Board or any committee constituted by the Board or any member of the Board or of such committee or any officer or other employee of the Central Government or of the Board or any agent of or any other person authorised by the Central Government or the Board, for anything which is in good faith done or intended to be done under this Act or the rules made thereunder.",
+     "pdf_page": 15
+    },
+    {
+     "id": "oil-industry-development-1974/s29",
+     "kind": "section",
+     "number": "29",
+     "heading": "Dissolution of the Board",
+     "pdf_page": 15,
+     "children": [
+      {
+       "id": "oil-industry-development-1974/s29/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The Central Government may, if satisfied that it is necessary so to do in the public interest, direct by notification in the Official Gazette that the Board shall be dissolved from such date and for such period as may be specified in the notification.",
+       "pdf_page": 15
+      },
+      {
+       "id": "oil-industry-development-1974/s29/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "When the Board is dissolved under the provisions of sub-section (1),—",
+       "pdf_page": 15,
+       "children": [
+        {
+         "id": "oil-industry-development-1974/s29/2/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "all members, notwithstanding that their term of office has not expired, shall, from the date of dissolution, vacate their offices as such members;",
+         "pdf_page": 15
+        },
+        {
+         "id": "oil-industry-development-1974/s29/2/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "all powers and duties of the Board shall, during the period of dissolution, be exercised and performed by such person or persons as the Central Government may appoint in this behalf;",
+         "pdf_page": 15
+        },
+        {
+         "id": "oil-industry-development-1974/s29/2/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "all funds and other properties vested in the Board shall, during the period of dissolution, vest in the Central Government.",
+         "pdf_page": 15
+        }
+       ]
+      },
+      {
+       "id": "oil-industry-development-1974/s29/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "As soon as the period of dissolution expires, the Board shall be re-constituted in accordance with the provisions of this Act.",
+       "pdf_page": 15
+      }
+     ]
+    },
+    {
+     "id": "oil-industry-development-1974/s30",
+     "kind": "section",
+     "number": "30",
+     "heading": "Act to have overriding effect",
+     "text": "The provisions of this Act shall have effect, notwithstanding anything inconsistent therewith contained in any enactment other than this Act.",
+     "pdf_page": 15
+    },
+    {
+     "id": "oil-industry-development-1974/s31",
+     "kind": "section",
+     "number": "31",
+     "heading": "Power to make rules",
+     "pdf_page": 15,
+     "children": [
+      {
+       "id": "oil-industry-development-1974/s31/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The Central Government may, by notification in the Official Gazette, make rules to carry out the purposes of this Act.",
+       "pdf_page": 15
+      },
+      {
+       "id": "oil-industry-development-1974/s31/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "In particular and without prejudice to the generality of the foregoing power, such rules may provide for all or any of the following matters, namely:—",
+       "pdf_page": 15,
+       "children": [
+        {
+         "id": "oil-industry-development-1974/s31/2/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "the term of office and other conditions of service of members, the manner of filling vacancies among and the procedure to be followed in the discharge of their functions;",
+         "pdf_page": 15
+        },
+        {
+         "id": "oil-industry-development-1974/s31/2/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "the powers which may be exercised and the duties which shall be performed by the Secretary to the Board;",
+         "pdf_page": 15
+        },
+        {
+         "id": "oil-industry-development-1974/s31/2/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "the circumstances in which and the authority by which a member may be removed;",
+         "pdf_page": 15
+        },
+        {
+         "id": "oil-industry-development-1974/s31/2/d",
+         "kind": "clause",
+         "number": "d",
+         "text": "the holding of minimum number of meetings of the Board every year;",
+         "pdf_page": 15
+        },
+        {
+         "id": "oil-industry-development-1974/s31/2/e",
+         "kind": "clause",
+         "number": "e",
+         "text": "the convening of meetings of the Board and of its committees, the procedure to be followed at the meetings of the Board and of its committees for the conduct of business and the number of members which shall form quorum at a meeting;",
+         "pdf_page": 15
+        },
+        {
+         "id": "oil-industry-development-1974/s31/2/f",
+         "kind": "clause",
+         "number": "f",
+         "text": "the maintenance by the Board of records of business transacted by the Board and the submission of copies thereof to the Central Government;",
+         "pdf_page": 15
+        },
+        {
+         "id": "oil-industry-development-1974/s31/2/g",
+         "kind": "clause",
+         "number": "g",
+         "text": "the powers of the Board, its Chairman and other members, Secretary and committees of the Board with respect to the incurring of expenditure;",
+         "pdf_page": 15
+        },
+        {
+         "id": "oil-industry-development-1974/s31/2/h",
+         "kind": "clause",
+         "number": "h",
+         "text": "the conditions subject to which the Board may incur expenditure outside India;",
+         "pdf_page": 15
+        },
+        {
+         "id": "oil-industry-development-1974/s31/2/i",
+         "kind": "clause",
+         "number": "i",
+         "text": "the preparation of budget estimates of receipts and expenditure of the Board and the authority by which the estimates are to be sanctioned;",
+         "pdf_page": 15
+        },
+        {
+         "id": "oil-industry-development-1974/s31/2/j",
+         "kind": "clause",
+         "number": "j",
+         "text": "the form and manner in which the accounts should be kept by the Board;",
+         "pdf_page": 15
+        },
+        {
+         "id": "oil-industry-development-1974/s31/2/k",
+         "kind": "clause",
+         "number": "k",
+         "text": "the custody and investment of the funds of the Board;",
+         "pdf_page": 16
+        },
+        {
+         "id": "oil-industry-development-1974/s31/2/l",
+         "kind": "clause",
+         "number": "l",
+         "text": "the conditions to be observed by the Board in borrowing money;",
+         "pdf_page": 16
+        },
+        {
+         "id": "oil-industry-development-1974/s31/2/m",
+         "kind": "clause",
+         "number": "m",
+         "text": "the conditions subject to which and the manner in which contracts may be entered into by or on behalf of the Board;",
+         "pdf_page": 16
+        },
+        {
+         "id": "oil-industry-development-1974/s31/2/n",
+         "kind": "clause",
+         "number": "n",
+         "text": "the delegation to the Chairman, Secretary or members or officers of the Board of any of the powers and duties of the Board under this Act;",
+         "pdf_page": 16
+        },
+        {
+         "id": "oil-industry-development-1974/s31/2/o",
+         "kind": "clause",
+         "number": "o",
+         "text": "the additional measures for the promotion of which the Board may render assistance;",
+         "pdf_page": 16
+        },
+        {
+         "id": "oil-industry-development-1974/s31/2/oa",
+         "kind": "clause",
+         "number": "oa",
+         "text": "the manner of holding an inquiry and imposing penalties under section 24;",
+         "pdf_page": 16,
+         "amendment_notes": [
+          "Ins. by Act 8 of 2026, s. 2 and Sch. (w.e.f. 23-6-2026)."
+         ]
+        },
+        {
+         "id": "oil-industry-development-1974/s31/2/p",
+         "kind": "clause",
+         "number": "p",
+         "text": "the remuneration and other allowances payable to the person or persons referred to in clause (b) of sub-section (2) of section 29;",
+         "pdf_page": 16
+        },
+        {
+         "id": "oil-industry-development-1974/s31/2/q",
+         "kind": "clause",
+         "number": "q",
+         "text": "the fees which the Board may charge for any assistance or services rendered by it under this Act;",
+         "pdf_page": 16
+        },
+        {
+         "id": "oil-industry-development-1974/s31/2/r",
+         "kind": "clause",
+         "number": "r",
+         "text": "the staff which may be employed by the Board and the pay and allowances and leave and other conditions of service of officers (other than those appointed by the Central Government) and other employees of the Board;",
+         "pdf_page": 16
+        },
+        {
+         "id": "oil-industry-development-1974/s31/2/s",
+         "kind": "clause",
+         "number": "s",
+         "text": "any other matter which is to be or may be prescribed or provided for by rules under this Act.",
+         "pdf_page": 16
+        }
+       ]
+      },
+      {
+       "id": "oil-industry-development-1974/s31/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "Every rule made by the Central Government under this section shall be laid, as soon as may be after it is made, before each House of Parliament. while it is in session, for a total period of thirty days which may be comprised in one session or in two or more successive sessions, and if before the expiry of the session immediately following the session or the successive sessions aforesaid, both Houses agree in making any modification in the rule or both Houses agree that the rule should not be made, the rule shall thereafter have effect only in such modified form or be of no effect, as the case may be; so, however, that any such modification or annulment shall be without prejudice to the validity of anything previously done under that rule.",
+       "pdf_page": 16
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "oil-industry-development-1974/sch1",
+   "kind": "schedule",
+   "text": "[See section 15 (1)] Sl. No. Name of item The maximum rate at which duty of excise may be collected",
+   "pdf_page": 17,
+   "children": [
+    {
+     "id": "oil-industry-development-1974/sch1/1",
+     "kind": "entry",
+     "number": "1",
+     "text": "2 3 1. Crude oil . . . . . . . Rupees two thousand five hundred per tonne.",
+     "pdf_page": 17,
+     "amendment_notes": [
+      "Subs. by Act 21 of 2006, s. 73, for “Rupees two thousand per tonne” (w.e.f. 18-4-2006)."
+     ]
+    },
+    {
+     "id": "oil-industry-development-1974/sch1/2",
+     "kind": "entry",
+     "number": "2",
+     "text": "Natural gas . . . . . . . Rupees three hundred per thousand cubic meters.",
+     "pdf_page": 17,
+     "amendment_notes": [
+      "Subs. by Act 11 of 1987, s. 106, for “Rupees fifty per thousand cubic metres” (w.e.f. 12-5-1987)."
+     ]
+    }
+   ]
+  }
+ ]
+}

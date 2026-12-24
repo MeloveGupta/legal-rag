@@ -35,7 +35,7 @@ _SCHEDULE = re.compile(
 _GONE_SCHEDULE = re.compile(
     rf"^{_LEAD}(?:THE\s+)?(?:([A-Z]+)\s+)?SCHEDULE\b[^\]]*\]\W*(?:Omitted|Rep)", re.I
 )
-_ORDER = re.compile(rf"^{_LEAD}ORDER\s+([IVXLC]+[A-Z]?)\b[\s.\]]*(.*)$")
+_ORDER = re.compile(rf"^{_LEAD}ORDER\s+([IVXLC]+(?:-?[A-Z]|\s[A-Z](?=\W*$))?)\b[\s.\]]*(.*)$")
 _STATE_AMENDMENT = re.compile(rf"^{_LEAD}STATE AME\w+\W*$", re.I)  # misspelt in a few Acts
 # Some State amendments are printed under the State's name alone.
 _STATE_NAME = re.compile(
@@ -47,7 +47,9 @@ _STATE_NAME = re.compile(
     re.I,
 )
 # Notes on the original Bill, or the rules made under the Act, are printed after some Acts.
-_APPENDED = re.compile(r"^[\W_]*(THE )?STATEMENTS?( OF)? OBJECT|\bRULES, \d{4}\W*$", re.I)
+_APPENDED = re.compile(
+    r"^[\W_]*(?i:(THE )?STATEMENTS?( OF)? OBJECT)|^THE [^a-z]*\bRULES, \d{4}\W*$"
+)
 _HEADING_END = re.compile(rf"\.\s*[\u201d\"\u2019\])]*\s*[{_DASH[:4]}]+\s*|\.\s*-+\s*(?=[A-Z(\[])")
 # An omitted section reads "3. [Licences.] Omitted by ...", often without a dash.
 _GONE_HEADING_END = re.compile(
@@ -55,6 +57,8 @@ _GONE_HEADING_END = re.compile(
 )
 _GONE = re.compile(r"\b(Omitted|Repealed|Rep\.),?\s*(by|ibid)", re.I)
 _ENACTING = re.compile(r"^(BE it enacted|WHEREAS|Preamble|An Act )", re.I)
+_QUOTES = ("\u201c", "\u2018", '"', "'")
+_DEFINED = re.compile(r"\(([a-z]{1,3})\)\s*[\u201c\u2018\"']")
 _BRACKETED = re.compile(rf"^{_LEAD}\((\d{{1,3}}[A-Z]{{0,2}}|[a-z]{{1,5}}|[A-Z]{{1,4}})\)\s*")
 _PROVISO = re.compile(rf"^{_LEAD}Provided\b")
 _EXPLANATION = re.compile(rf"^{_LEAD}Explanation\s*(\d+|[IVX]+)?\s*\.?\s*[:{_DASH}]+\s*", re.I)
@@ -109,6 +113,7 @@ class _Outline:
     entries: tuple[ContentsEntry, ...]
     groups: tuple[tuple[str, str], ...]
     headings: frozenset[str]
+    rules: dict[str, dict[str, str]]  # the heading of each rule, for each order in a schedule
 
 
 def parse_act(
@@ -184,6 +189,8 @@ def _outline(lines: list[Line]) -> _Outline:
     headings: set[str] = set()
     number, words = "", list[str]()
     in_schedule = False
+    rules: dict[str, dict[str, str]] = {}
+    order: dict[str, str] | None = None
 
     def close() -> None:
         nonlocal number, words
@@ -205,6 +212,11 @@ def _outline(lines: list[Line]) -> _Outline:
             in_schedule = in_schedule and _order_key(unit[1]) <= last
             if not in_schedule:
                 number, words = _tidy(unit[1]), [text[unit.end() :]]
+            elif order is not None:
+                order[_tidy(unit[1])] = text[unit.end() :]
+        elif match := _ORDER.match(text):
+            close()
+            order = rules.setdefault(_group_slug(re.sub(r"[-\s]", "", match[1])), {})
         elif group or _SCHEDULE.match(text) or "SCHEDULE" in text:
             close()
             in_schedule = in_schedule or "SCHEDULE" in text
@@ -217,7 +229,8 @@ def _outline(lines: list[Line]) -> _Outline:
                 close()
             headings.add(_plain(text))
     close()
-    return _Outline(tuple(entries), tuple(groups), frozenset(h for h in headings if len(h) > 3))
+    long = frozenset(h for h in headings if len(h) > 3)
+    return _Outline(tuple(entries), tuple(groups), long, rules)
 
 
 class _Builder:
@@ -227,6 +240,7 @@ class _Builder:
         self.groups = list(outline.groups)
         self.outer = outline.groups[0][0] if outline.groups else "PART"
         self.headings = outline.headings
+        self.rules = outline.rules
         self.at = -1  # index of the contents entry being read
         self.current = "0"
         self.skipping = False  # inside a State amendment, which is not part of the central Act
@@ -278,6 +292,8 @@ class _Builder:
                 self.schedule = None
                 self._start_section(line, text, following)
                 return
+            if self.skipping and (_ORDER.match(text) or self._starts_rule(line, text, following)):
+                self.skipping = False
             if not self.skipping:
                 self._in_schedule(line, text, following)
             return
@@ -490,10 +506,26 @@ class _Builder:
 
     # Schedules
 
+    def _starts_rule(self, line: Line, text: str, following: str) -> bool:
+        """Whether a line starts the order's next rule: by its listed heading, or by its looks."""
+        unit = _UNIT.match(text)
+        if not (self.order and unit and unit[2]):
+            return False
+        number = _tidy(unit[1])
+        last = _order_key(self.entry or "0")
+        rest = following[_after_number(line.text) :]
+        listed = self.rules.get(self.order.slug[1:], {}).get(number)
+        if listed and last < _order_key(number) and _similar(rest, listed):
+            return True
+        if _similar(rest, listed or "") or last >= _order_key(number):
+            return False
+        near = _order_key(number) <= (last[0] + 1, "ZZ")
+        return near and line.bold and not self.skipping and _heading_end(rest) is not None
+
     def _in_schedule(self, line: Line, text: str, following: str) -> None:
         assert self.schedule
         if match := _ORDER.match(text):
-            slug = f"o{_group_slug(match[1])}"
+            slug = f"o{_group_slug(re.sub(r'[-\s]', '', match[1]))}"
             self.order = _Node(ProvisionKind.ORDER, line.page, slug, match[1])
             self.order.heading = _plain_marks(match[2]).strip(" []") or None
             self.schedule.children.append(self.order)
@@ -503,24 +535,22 @@ class _Builder:
         unit = _UNIT.match(text)
         number = _tidy(unit[1]) if unit and unit[2] else ""
         last = _order_key(self.entry) if self.entry else (0, "")
-        if unit and number and last < _order_key(number) <= (last[0] + 1, "ZZ"):
-            rest = following[_after_number(line.text) :]
-            if self.order:
-                if line.bold and _heading_end(rest):
-                    rule = _Node(ProvisionKind.RULE, line.page, f"r{number.lower()}", number)
-                    self.order.children.append(rule)
-                    self.entry = number
-                    self._open(rule)
-                    rule.words.append(text[: unit.start(1)] + text[unit.end() :])
-                    self._split_heading(line.page)
-                    return
-            else:
-                entry = _Node(ProvisionKind.ENTRY, line.page, number.lower(), number)
-                self.schedule.children.append(entry)
-                self.entry = number
-                self._open(entry)
-                self._place(text[: unit.start(1)] + text[unit.end() :], line.page)
-                return
+        if unit and self._starts_rule(line, text, following):
+            assert self.order
+            rule = _Node(ProvisionKind.RULE, line.page, f"r{number.lower()}", number)
+            self.order.children.append(rule)
+            self.entry = number
+            self._open(rule)
+            rule.words.append(text[: unit.start(1)] + text[unit.end() :])
+            self._split_heading(line.page)
+            return
+        if unit and number and not self.order and last < _order_key(number) <= (last[0] + 1, "ZZ"):
+            entry = _Node(ProvisionKind.ENTRY, line.page, number.lower(), number)
+            self.schedule.children.append(entry)
+            self.entry = number
+            self._open(entry)
+            self._place(text[: unit.start(1)] + text[unit.end() :], line.page)
+            return
         if self.unit is None:
             assert self.order
             heading = _plain_marks(text).strip("[] ")
@@ -558,7 +588,7 @@ class _Builder:
                 self._illustrate(match, text, page)
                 return
         # A clause such as "(a)" inside an explanation belongs to it, but "(2)" starts afresh.
-        if match and self.aside and not match[1][0].isdigit() and not self._resumes(match[1]):
+        if match and self.aside and not match[1][0].isdigit() and not self._resumes(match, text):
             self.aside.words.append(text)
         elif match:
             self._bracketed(match, text, page)
@@ -580,14 +610,17 @@ class _Builder:
         self.aside = self._child(self._base(rest), kind, page, number, kind.value, rest)
         self.asides.append(self.aside)
 
+    def _defines(self) -> bool:
+        heading = (self.unit and self.unit.heading) or ""
+        return heading.lower().startswith(("definition", "interpretation"))
+
     def _base(self, words: str) -> _Node:
         """What a proviso, explanation or illustration qualifies: the sub-section or section.
 
         If the list of clauses then goes on, _settle_asides moves it to the clause before.
         """
         assert self.unit
-        defining = (self.unit.heading or "").lower().startswith(("definition", "interpretation"))
-        if defining and self.stack:
+        if self._defines() and self.stack:
             return self.stack[-1][1]
         # Notes in a row stay together. "Provided" is never a note on a whole section.
         if self.asides and self.asides[-1] in self.unit.children:
@@ -606,9 +639,16 @@ class _Builder:
                     holder.children.remove(aside)
                     clause.children.append(aside)
 
-    def _resumes(self, number: str) -> bool:
+    def _resumes(self, match: re.Match[str], text: str) -> bool:
         """After a proviso to clause (b), "(c)" carries on the list that the proviso broke."""
+        assert self.aside
+        number = match[1]
         clauses = [n.number for level, n in self.stack if level > 0 and n.number]
+        if self._defines() and text[match.end() :].startswith(_QUOTES):
+            # Definitions are in alphabetical order. An explanation can hold a few of its own.
+            own = _DEFINED.findall(_join(self.aside.words))
+            if not (own and _follows(own[-1], number)):
+                return any(number > clause for clause in clauses if clause.islower())
         return number not in {"a", "i", "A"} and any(_follows(n, number) for n in clauses)
 
     def _bracketed(self, match: re.Match[str], text: str, page: int) -> None:
@@ -763,8 +803,8 @@ def _follows(last: str, number: str) -> bool:
     """Whether a list that reached ``last`` can go on with ``number``. "" means a new list."""
     if not last:
         return number in {"a", "i", "A", "1"}
-    if len(last) == 1 and len(number) == 1 and ord(number) == ord(last) + 1:
-        return True
+    if len(last) <= 2 and len(number) == 1 and ord(number) == ord(last[0]) + 1:
+        return True  # (i) follows (h), and also an inserted (ha)
     if len(number) == 2 and number[0] == number[1] and last == "z":
         return True
     if number[:-1] == last and number[-1] in "aA":  # an inserted clause such as (ba)

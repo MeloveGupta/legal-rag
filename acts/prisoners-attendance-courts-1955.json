@@ -1,0 +1,445 @@
+{
+ "id": "prisoners-attendance-courts-1955",
+ "title": "The Prisoners (Attendance in Courts) Act, 1955",
+ "cite_as": "Prisoners (Attendance in Courts) Act, 1955",
+ "aliases": [
+  "Prisoners (Attendance in Courts) Act"
+ ],
+ "act_number": "32 of 1955",
+ "year": 1955,
+ "status": "in_force",
+ "in_force_from": "1956-01-01",
+ "source": {
+  "url": "https://indiacode.gov.in/server/api/core/bitstreams/d1e278b9-9eb5-4b2e-a57e-84b24ca0e5a6/content",
+  "publisher": "India Code, Legislative Department, Government of India",
+  "sha256": "c3db4b3ce560d67ac33bad39e64c1377d0af4131fdffaba6a60edc386ed9f82f",
+  "retrieved_on": "2026-12-24"
+ },
+ "printed_contents": [
+  {
+   "number": "1",
+   "heading": "Short title, extent and commencement"
+  },
+  {
+   "number": "2",
+   "heading": "Definitions"
+  },
+  {
+   "number": "3",
+   "heading": "Power of courts to require appearance of prisoners to give evidence or answer a charge"
+  },
+  {
+   "number": "4",
+   "heading": "Power of State Government to exempt certain persons from operation of section 3"
+  },
+  {
+   "number": "5",
+   "heading": "Prisoners to be brought up"
+  },
+  {
+   "number": "6",
+   "heading": "Officer in charge of prison when to abstain from carrying out order"
+  },
+  {
+   "number": "7",
+   "heading": "Commissions for examination of prisoners"
+  },
+  {
+   "number": "8",
+   "heading": "Certain provisions of the Code of Criminal Procedure and the Code of Civil Procedure to apply"
+  },
+  {
+   "number": "9",
+   "heading": "Power to make rules"
+  },
+  {
+   "number": "10",
+   "heading": "Repeal"
+  }
+ ],
+ "provisions": [
+  {
+   "id": "prisoners-attendance-courts-1955/preamble",
+   "kind": "preamble",
+   "text": "An Act to provide for the attendance in courts of persons confined in prisons for obtaining their evidence or for answering a criminal charge. BE it enacted by Parliament in the Sixth Year of the Republic of India as follows:—",
+   "pdf_page": 4
+  },
+  {
+   "id": "prisoners-attendance-courts-1955/s1",
+   "kind": "section",
+   "number": "1",
+   "heading": "Short title, extent and commencement",
+   "pdf_page": 4,
+   "children": [
+    {
+     "id": "prisoners-attendance-courts-1955/s1/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "This Act may be called the Prisoners (Attendance in Courts) Act, 1955.",
+     "pdf_page": 4
+    },
+    {
+     "id": "prisoners-attendance-courts-1955/s1/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "It extends to the whole of India except the State of Jammu and Kashmir*.",
+     "pdf_page": 4
+    },
+    {
+     "id": "prisoners-attendance-courts-1955/s1/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "It shall come into force on such date as the Central Government may, by notification in the Official Gazette, appoint.",
+     "pdf_page": 4,
+     "amendment_notes": [
+      "1st January, 1956, vide notification No. S.R.O. 3447, dated 8th November, 1955, see Gazette of India, Extraordinary, Part II, sec. 3, p. 2229."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "prisoners-attendance-courts-1955/s2",
+   "kind": "section",
+   "number": "2",
+   "heading": "Definitions",
+   "text": "In this Act,—",
+   "pdf_page": 4,
+   "children": [
+    {
+     "id": "prisoners-attendance-courts-1955/s2/a",
+     "kind": "clause",
+     "number": "a",
+     "text": "“confinement in a prison”—references to confinement in a prison, by whatever form of words, include references to confinement or detention in a prison under any law providing for preventive detention;",
+     "pdf_page": 4
+    },
+    {
+     "id": "prisoners-attendance-courts-1955/s2/b",
+     "kind": "clause",
+     "number": "b",
+     "text": "“prison” includes—",
+     "pdf_page": 4,
+     "children": [
+      {
+       "id": "prisoners-attendance-courts-1955/s2/b/i",
+       "kind": "subclause",
+       "number": "i",
+       "text": "any place which has been declared by the State Government, by general or special order, to be a subsidiary jail; and",
+       "pdf_page": 4
+      },
+      {
+       "id": "prisoners-attendance-courts-1955/s2/b/ii",
+       "kind": "subclause",
+       "number": "ii",
+       "text": "any reformatory, Borstal institution or other institution of a like nature;",
+       "pdf_page": 4
+      }
+     ]
+    },
+    {
+     "id": "prisoners-attendance-courts-1955/s2/c",
+     "kind": "clause",
+     "number": "c",
+     "text": "“State Government”, in relation to a Union territory, means the Administrator thereof.",
+     "pdf_page": 4,
+     "amendment_notes": [
+      "Subs. by Adaptation of Laws (No. 3) Order, 1956, for clause (c) (w.e.f. 1-11-56)."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "prisoners-attendance-courts-1955/s3",
+   "kind": "section",
+   "number": "3",
+   "heading": "Power of courts to require appearance of prisoners to give evidence or answer a charge",
+   "pdf_page": 4,
+   "children": [
+    {
+     "id": "prisoners-attendance-courts-1955/s3/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "Any civil or criminal court may, if it thinks that the evidence of any person confined in any prison is material in any matter pending before it, make an order in the form set forth in the First Schedule, directed to the officer in charge of the prison:",
+     "pdf_page": 4,
+     "children": [
+      {
+       "id": "prisoners-attendance-courts-1955/s3/1/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that no civil court shall make an order under this sub-section in respect of a person confined in a prison situated outside the State in which the court is held.",
+       "pdf_page": 4
+      }
+     ]
+    },
+    {
+     "id": "prisoners-attendance-courts-1955/s3/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "Any criminal court may, if a charge of an offence against a person confined in any prison is made or pending before it, make an order in the form set forth in the Second Schedule, directed to the officer in charge of the prison.",
+     "pdf_page": 4
+    },
+    {
+     "id": "prisoners-attendance-courts-1955/s3/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "No order made under this section by a civil court which is subordinate to a district judge shall have effect unless it is countersigned by the district judge; and no order made under this section by a criminal court which is inferior to the court of a magistrate of the first class shall have effect unless it is countersigned by the district magistrate to whom that court is subordinate or within the local limits of whose jurisdiction that court is situate.",
+     "pdf_page": 4
+    },
+    {
+     "id": "prisoners-attendance-courts-1955/s3/4",
+     "kind": "subsection",
+     "number": "4",
+     "text": "For the purposes of sub-section (3), a court of small causes outside a presidency town or the city of Hyderabad shall be deemed to be subordinate to the district judge within the local limits of whose jurisdiction such court is situate.",
+     "pdf_page": 5
+    }
+   ]
+  },
+  {
+   "id": "prisoners-attendance-courts-1955/s4",
+   "kind": "section",
+   "number": "4",
+   "heading": "Power of State Government to exempt certain persons from operation of section 3",
+   "pdf_page": 5,
+   "children": [
+    {
+     "id": "prisoners-attendance-courts-1955/s4/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "The State Government may, having regard to the matters specified in sub-section (2), by general or special order, direct that any person or class of persons shall not be removed from the prison in which he or they may be confined, and thereupon so long as any such order remains in force, the provisions of section 3 shall not apply to such person or class of persons.",
+     "pdf_page": 5
+    },
+    {
+     "id": "prisoners-attendance-courts-1955/s4/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "Before making an order under sub-section (1), the State Government shall have regard to the following matters, namely:—",
+     "pdf_page": 5,
+     "children": [
+      {
+       "id": "prisoners-attendance-courts-1955/s4/2/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "the nature of the offence for which or the grounds on which the confinement has been ordered in respect of the person or class of persons;",
+       "pdf_page": 5
+      },
+      {
+       "id": "prisoners-attendance-courts-1955/s4/2/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "the likelihood of the disturbance of public order if the person or class of persons is allowed to be removed from the prison;",
+       "pdf_page": 5
+      },
+      {
+       "id": "prisoners-attendance-courts-1955/s4/2/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "the public interest, generally.",
+       "pdf_page": 5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "prisoners-attendance-courts-1955/s5",
+   "kind": "section",
+   "number": "5",
+   "heading": "Prisoners to be brought up",
+   "text": "Upon delivery of any order made under section 3 to the officer in charge of the prison in which the person named therein is confined, that officer shall cause him to be taken to the court in which his attendance is required, so as to be present in the court at the time of such order mentioned, and shall cause him to be detained in custody in or near the court until he has been examined or until the judge or presiding officer of the court authorises him to be taken back to the prison in which he was confined.",
+   "pdf_page": 5
+  },
+  {
+   "id": "prisoners-attendance-courts-1955/s6",
+   "kind": "section",
+   "number": "6",
+   "heading": "Officer in charge of prison when to abstain from carrying out order",
+   "text": "Where the person in respect of whom an order is made under section 3—",
+   "pdf_page": 5,
+   "children": [
+    {
+     "id": "prisoners-attendance-courts-1955/s6/a",
+     "kind": "clause",
+     "number": "a",
+     "text": "is, in accordance with the rules made in this behalf, declared to be unfit to be removed from the prison where he is confined by reason of sickness or other infirmity; or",
+     "pdf_page": 5
+    },
+    {
+     "id": "prisoners-attendance-courts-1955/s6/b",
+     "kind": "clause",
+     "number": "b",
+     "text": "is under committal for trial; or",
+     "pdf_page": 5
+    },
+    {
+     "id": "prisoners-attendance-courts-1955/s6/c",
+     "kind": "clause",
+     "number": "c",
+     "text": "is under remand pending trial or pending a preliminary investigation; or",
+     "pdf_page": 5
+    },
+    {
+     "id": "prisoners-attendance-courts-1955/s6/d",
+     "kind": "clause",
+     "number": "d",
+     "text": "is in custody for a period which would expire before the expiration of the time required for removing him under this Act and for taking him back to the prison in which he is confined, the officer in charge of the prison shall abstain from carrying out the order and shall send to the court from which the order had been issued a statement of reasons for so abstaining:",
+     "pdf_page": 5
+    },
+    {
+     "id": "prisoners-attendance-courts-1955/s6/proviso-1",
+     "kind": "proviso",
+     "text": "Provided that such officer as aforesaid shall not so abstain where— (i) the order has been made by a criminal court; and (ii) the person named in the order is confined under committal for trial or under remand pending trial or pending a preliminary investigation and is not declared in accordance with the rules made in this behalf to be unfit to be removed from the prison where he is confined by reason of sickness or other infirmity; and (iii) the place, where the evidence of the person named in the order is required, is not more than five miles distant from the prison in which he is confined.",
+     "pdf_page": 5
+    }
+   ]
+  },
+  {
+   "id": "prisoners-attendance-courts-1955/s7",
+   "kind": "section",
+   "number": "7",
+   "heading": "Commissions for examination of prisoners",
+   "text": "In any of the following cases, that is to say,—",
+   "pdf_page": 6,
+   "children": [
+    {
+     "id": "prisoners-attendance-courts-1955/s7/a",
+     "kind": "clause",
+     "number": "a",
+     "text": "where it appears to any civil court that the evidence of a person confined in a prison is material in any matter pending before it and that the attendance of such person in court cannot be secured by reason of the provisions of section 6 or of an order under section 4 or of the district judge declining under sub-section (3) of section 3 to countersign an order for removal; or",
+     "pdf_page": 6
+    },
+    {
+     "id": "prisoners-attendance-courts-1955/s7/b",
+     "kind": "clause",
+     "number": "b",
+     "text": "where it appears to any civil court as aforesaid that the evidence of a person confined in a prison which is situated outside the State in which, or is more than fifty miles distant from the place at which, such court is held is material in any such matter, the court may, if it thinks fit, issue a commission under the provisions of the Code of Civil Procedure, 1908 (5 of 1908), for the examination of the person in the prison in which he is confined.",
+     "pdf_page": 6
+    }
+   ]
+  },
+  {
+   "id": "prisoners-attendance-courts-1955/s8",
+   "kind": "section",
+   "number": "8",
+   "heading": "Certain provisions of the Code of Criminal Procedure and the Code of Civil Procedure to apply",
+   "text": "Save as otherwise provided in this Act and any rules made thereunder, the provisions of the Code of Civil Procedure, 1908 (5 of 1908), and the Code of Criminal Procedure, 1898 (5 of 1898), as the case may be, shall, so far as may be, apply in relation to the examination on commission or otherwise of any person confined in a prison as they apply in relation to the examination on commission of any other person.",
+   "pdf_page": 6
+  },
+  {
+   "id": "prisoners-attendance-courts-1955/s9",
+   "kind": "section",
+   "number": "9",
+   "heading": "Power to make rules",
+   "pdf_page": 6,
+   "children": [
+    {
+     "id": "prisoners-attendance-courts-1955/s9/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "The State Government may, by notification in the Official Gazette, make rules for carrying out the purposes of this Act.",
+     "pdf_page": 6
+    },
+    {
+     "id": "prisoners-attendance-courts-1955/s9/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "In particular and without prejudice to the generality of the foregoing power, such rules may provide for—",
+     "pdf_page": 6,
+     "children": [
+      {
+       "id": "prisoners-attendance-courts-1955/s9/2/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "the procedure for obtaining the countersignature of an order made under section 3;",
+       "pdf_page": 6
+      },
+      {
+       "id": "prisoners-attendance-courts-1955/s9/2/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "the authority by whom and the manner in which a declaration that a person confined in prison is unfit to be removed therefrom, may be made;",
+       "pdf_page": 6
+      },
+      {
+       "id": "prisoners-attendance-courts-1955/s9/2/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "the conditions, including payment of costs and charges, subject to which an order made under section 3 by a civil court may be executed;",
+       "pdf_page": 6
+      },
+      {
+       "id": "prisoners-attendance-courts-1955/s9/2/d",
+       "kind": "clause",
+       "number": "d",
+       "text": "the manner in which a process directed against any person confined in a prison issued from any court may be served upon him;",
+       "pdf_page": 6
+      },
+      {
+       "id": "prisoners-attendance-courts-1955/s9/2/e",
+       "kind": "clause",
+       "number": "e",
+       "text": "the escort of persons confined in a prison to and from courts in which their attendance is required and for their custody during the period of such attendance;",
+       "pdf_page": 6
+      },
+      {
+       "id": "prisoners-attendance-courts-1955/s9/2/f",
+       "kind": "clause",
+       "number": "f",
+       "text": "the amount to be allowed for the costs and charges of such escort; and",
+       "pdf_page": 6
+      },
+      {
+       "id": "prisoners-attendance-courts-1955/s9/2/g",
+       "kind": "clause",
+       "number": "g",
+       "text": "the guidance of officers in all other matters connected with the enforcement of this Act.",
+       "pdf_page": 6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "prisoners-attendance-courts-1955/s10",
+   "kind": "section",
+   "number": "10",
+   "heading": "Repeal",
+   "pdf_page": 6,
+   "children": [
+    {
+     "id": "prisoners-attendance-courts-1955/s10/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "Part IX of the Prisoners Act, 1900 (3 of 1900) and the First and Second Schedules to the said Act are hereby repealed.",
+     "pdf_page": 6
+    },
+    {
+     "id": "prisoners-attendance-courts-1955/s10/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "If immediately before the commencement of this Act, there is in force in any Part B State to which this Act extends any law corresponding to the provisions of this Act, that law shall, in so far as it relates to matters dealt within this Act, stand repealed on such commencement:",
+     "pdf_page": 6,
+     "children": [
+      {
+       "id": "prisoners-attendance-courts-1955/s10/2/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that anything done or any action taken under any such law, shall be deemed to have been done or taken under the corresponding provisions of this Act and shall continue to have effect accordingly, unless and until superseded by anything done or any action taken under this Act.",
+       "pdf_page": 6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "prisoners-attendance-courts-1955/sch1",
+   "kind": "schedule",
+   "number": "1",
+   "text": "[See sub-section (1) of section 3] Court of To the officer in charge ofthe ………………………………………….. (State name of prison). You are hereby required to produce , now confined in , under safe and sure conduct before the Court of at on the day of next by of the clock in the forenoon of the same day, there to give evidence in a matter now pending before the said Court, and after the said has then and there given his evidence before the said Court or the said Court has dispensed with his further attendance, cause him to be conveyed under safe and sure conduct back to the prison. The day of A. B. (Countersigned) C.D.",
+   "pdf_page": 7
+  },
+  {
+   "id": "prisoners-attendance-courts-1955/sch2",
+   "kind": "schedule",
+   "number": "2",
+   "text": "[See sub-section (2) of section 3] Court of To the officer in charge ofthe ………………………………………….. (State name of prison). You are hereby required to produce , now confined in , under safe and sure conduct before the Court of at on the day of next by of the clock in the forenoon of the same day, there to answer a charge now pending before the said Court, and after such charge has been disposed of or the said Court has dispensed with his further attendance, cause him to be conveyed under safe and sure conduct back to the said prison. The day of A. B. (Countersigned) C.D.",
+   "pdf_page": 8
+  }
+ ]
+}

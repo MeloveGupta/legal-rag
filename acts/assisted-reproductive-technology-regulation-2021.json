@@ -1,0 +1,2374 @@
+{
+ "id": "assisted-reproductive-technology-regulation-2021",
+ "title": "The Assisted Reproductive Technology (Regulation) Act, 2021",
+ "cite_as": "Assisted Reproductive Technology (Regulation) Act, 2021",
+ "aliases": [
+  "Assisted Reproductive Technology (Regulation) Act"
+ ],
+ "act_number": "42 of 2021",
+ "year": 2021,
+ "status": "in_force",
+ "in_force_from": "2022-01-25",
+ "source": {
+  "url": "https://indiacode.gov.in/server/api/core/bitstreams/df1b576b-5c49-4e02-b46c-31c60e7db1b9/content",
+  "publisher": "India Code, Legislative Department, Government of India",
+  "sha256": "6018a326a20f975d08f4def61825acceffe651aec7f5826fcaf9854a154f21bc",
+  "retrieved_on": "2026-12-24"
+ },
+ "printed_contents": [
+  {
+   "number": "1",
+   "heading": "Short title, extent and commencement"
+  },
+  {
+   "number": "2",
+   "heading": "Definitions"
+  },
+  {
+   "number": "3",
+   "heading": "National Assisted Reproductive Technology and Surrogacy Board"
+  },
+  {
+   "number": "4",
+   "heading": "Application of provisions of Surrogacy Act with respect to National Board"
+  },
+  {
+   "number": "5",
+   "heading": "Powers and functions of National Board"
+  },
+  {
+   "number": "6",
+   "heading": "State Assisted Reproductive Technology and Surrogacy Board"
+  },
+  {
+   "number": "7",
+   "heading": "Application of provisions of Surrogacy Act with respect to State Board"
+  },
+  {
+   "number": "8",
+   "heading": "Powers and functions of State Board"
+  },
+  {
+   "number": "9",
+   "heading": "Establishment of National Registry of clinics and banks"
+  },
+  {
+   "number": "10",
+   "heading": "Composition of National Registry"
+  },
+  {
+   "number": "11",
+   "heading": "Functions of National Registry"
+  },
+  {
+   "number": "12",
+   "heading": "Appointment of appropriate authority"
+  },
+  {
+   "number": "13",
+   "heading": "Functions of appropriate authority"
+  },
+  {
+   "number": "14",
+   "heading": "Powers of appropriate authority"
+  },
+  {
+   "number": "15",
+   "heading": "Registration of assisted reproductive technology clinic or assisted reproductive technology bank"
+  },
+  {
+   "number": "16",
+   "heading": "Grant of registration"
+  },
+  {
+   "number": "17",
+   "heading": "Renewal of registration"
+  },
+  {
+   "number": "18",
+   "heading": "Suspension or cancellation of registration"
+  },
+  {
+   "number": "19",
+   "heading": "Appeal"
+  },
+  {
+   "number": "20",
+   "heading": "Power to inspect premises, etc"
+  },
+  {
+   "number": "21",
+   "heading": "General duties of assisted reproductive technology clinics and banks"
+  },
+  {
+   "number": "22",
+   "heading": "Written informed consent"
+  },
+  {
+   "number": "23",
+   "heading": "Duties of assisted reproductive technology clinics and banks to keep accurate records"
+  },
+  {
+   "number": "24",
+   "heading": "Duties of assisted reproductive technology clinics using human gametes and embryos"
+  },
+  {
+   "number": "25",
+   "heading": "Preimplantation Genetic Diagnosis"
+  },
+  {
+   "number": "26",
+   "heading": "Sex selection"
+  },
+  {
+   "number": "27",
+   "heading": "Sourcing of gametes by assisted reproductive technology banks"
+  },
+  {
+   "number": "28",
+   "heading": "Storage and handling of human gametes and embryos"
+  },
+  {
+   "number": "29",
+   "heading": "Restriction on sale, etc., of human gametes, zygotes and embryos"
+  },
+  {
+   "number": "30",
+   "heading": "Research on human gametes and embryos"
+  },
+  {
+   "number": "31",
+   "heading": "Rights of child born through assisted reproductive technology"
+  },
+  {
+   "number": "32",
+   "heading": "Sex selective assisted reproductive technology"
+  },
+  {
+   "number": "33",
+   "heading": "Offences and penalties"
+  },
+  {
+   "number": "34",
+   "heading": "Punishment for contravention of provisions of Act or rules for which no specific punishment is provided"
+  },
+  {
+   "number": "35",
+   "heading": "Cognizance of offences"
+  },
+  {
+   "number": "36",
+   "heading": "Offences to be cognizable and bailable"
+  },
+  {
+   "number": "37",
+   "heading": "Offences by clinics or banks"
+  },
+  {
+   "number": "38",
+   "heading": "Power of Central Government to issue directions to National Board, National Registry and appropriate authority"
+  },
+  {
+   "number": "39",
+   "heading": "Power of State Government to issue directions to State Board, etc"
+  },
+  {
+   "number": "40",
+   "heading": "Power to search and seize records, etc"
+  },
+  {
+   "number": "41",
+   "heading": "Protection of action taken in good faith"
+  },
+  {
+   "number": "42",
+   "heading": "Power to make rules"
+  },
+  {
+   "number": "43",
+   "heading": "Power to make regulations"
+  },
+  {
+   "number": "44",
+   "heading": "Laying of rules, regulations and notifications"
+  },
+  {
+   "number": "45",
+   "heading": "Application of other laws not barred"
+  },
+  {
+   "number": "46",
+   "heading": "Power to remove difficulties"
+  }
+ ],
+ "provisions": [
+  {
+   "id": "assisted-reproductive-technology-regulation-2021/preamble",
+   "kind": "preamble",
+   "text": "An Act for the regulation and supervision of the assisted reproductive technology clinics and the assisted reproductive technology banks, prevention of misuse, safe and ethical practice of assisted reproductive technology services for addressing the issues of reproductive health where assisted reproductive technology is required for becoming a parent or for freezing gametes, embryos, embryonic tissues for further use due to infertility, disease or social or medical concerns and for regulation and supervision of research and development and for matters connected therewith or incidental thereto. BE it enacted by Parliament in the Seventy-second Year of the Republic of India as follows: —",
+   "pdf_page": 6
+  },
+  {
+   "id": "assisted-reproductive-technology-regulation-2021/ch1",
+   "kind": "chapter",
+   "number": "I",
+   "heading": "PRELIMINARY",
+   "pdf_page": 6,
+   "children": [
+    {
+     "id": "assisted-reproductive-technology-regulation-2021/s1",
+     "kind": "section",
+     "number": "1",
+     "heading": "Short title, extent and commencement",
+     "pdf_page": 6,
+     "children": [
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s1/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "This Act may be called the Assisted Reproductive Technology (Regulation) Act, 2021.",
+       "pdf_page": 6
+      },
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s1/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "It shall come into force on such date as the Central Government may, by notification in the Official Gazette, appoint.",
+       "pdf_page": 6,
+       "amendment_notes": [
+        "25th January, 2022, vide notification No. S.O. 291(E), dated 20th January, 2022, see Gazette of India, Extraordinary, Part II, sec. 3(ii)."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "assisted-reproductive-technology-regulation-2021/s2",
+     "kind": "section",
+     "number": "2",
+     "heading": "Definitions",
+     "pdf_page": 6,
+     "children": [
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s2/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "In this Act, unless the context otherwise requires, —",
+       "pdf_page": 6,
+       "children": [
+        {
+         "id": "assisted-reproductive-technology-regulation-2021/s2/1/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "“assisted reproductive technology” with its grammatical variations and cognate expressions, means all techniques that attempt to obtain a pregnancy by handling the sperm or the oocyte outside the human body and transferring the gamete or the embryo into the reproductive system of a woman;",
+         "pdf_page": 6
+        },
+        {
+         "id": "assisted-reproductive-technology-regulation-2021/s2/1/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "“assisted reproductive technology bank” means an organisation which shall be responsible for collection of gametes, storage of gametes and embryos and supply of gametes to the assisted reproductive technology clinics or their patients;",
+         "pdf_page": 6
+        },
+        {
+         "id": "assisted-reproductive-technology-regulation-2021/s2/1/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "“assisted reproductive technology clinic” means any premises equipped with requisite facilities and medical practitioners registered with the National Medical Commission for carrying out the procedures related to the assisted reproductive technology;",
+         "pdf_page": 6
+        },
+        {
+         "id": "assisted-reproductive-technology-regulation-2021/s2/1/d",
+         "kind": "clause",
+         "number": "d",
+         "text": "“child” means any individual born through the use of the assisted reproductive technology;",
+         "pdf_page": 6
+        },
+        {
+         "id": "assisted-reproductive-technology-regulation-2021/s2/1/e",
+         "kind": "clause",
+         "number": "e",
+         "text": "“commissioning couple” means an infertile married couple who approach an assisted reproductive technology clinic or assisted reproductive technology bank for obtaining the services authorised of the said clinic or bank;",
+         "pdf_page": 6
+        },
+        {
+         "id": "assisted-reproductive-technology-regulation-2021/s2/1/f",
+         "kind": "clause",
+         "number": "f",
+         "text": "“embryo” means a developing or developed organism after fertilisation till the end of fifty-six days from the day of fertilisation;",
+         "pdf_page": 7
+        },
+        {
+         "id": "assisted-reproductive-technology-regulation-2021/s2/1/g",
+         "kind": "clause",
+         "number": "g",
+         "text": "“gamete” means sperm and oocyte;",
+         "pdf_page": 7
+        },
+        {
+         "id": "assisted-reproductive-technology-regulation-2021/s2/1/h",
+         "kind": "clause",
+         "number": "h",
+         "text": "“gamete donor” means a person who provides sperm or oocyte with the objective of enabling an infertile couple or woman to have a child;",
+         "pdf_page": 7
+        },
+        {
+         "id": "assisted-reproductive-technology-regulation-2021/s2/1/i",
+         "kind": "clause",
+         "number": "i",
+         "text": "“gynaecologist” shall have the same meaning as assigned to it in the Pre-conception and Pre-natal Diagnostic Techniques (Prohibition of Sex Selection) Act, 1994 (57 of 1994);",
+         "pdf_page": 7
+        },
+        {
+         "id": "assisted-reproductive-technology-regulation-2021/s2/1/j",
+         "kind": "clause",
+         "number": "j",
+         "text": "“infertility” means the inability to conceive after one year of unprotected coitus or other proven medical condition preventing a couple from conception;",
+         "pdf_page": 7
+        },
+        {
+         "id": "assisted-reproductive-technology-regulation-2021/s2/1/k",
+         "kind": "clause",
+         "number": "k",
+         "text": "“National Board” means the National Assisted Reproductive Technology and Surrogacy Board to be constituted under sub-section (1) of section 17 of the Surrogacy Act;",
+         "pdf_page": 7
+        },
+        {
+         "id": "assisted-reproductive-technology-regulation-2021/s2/1/l",
+         "kind": "clause",
+         "number": "l",
+         "text": "“National Registry” means the National Assisted Reproductive Technology and Surrogacy Registry established under section 9;",
+         "pdf_page": 7
+        },
+        {
+         "id": "assisted-reproductive-technology-regulation-2021/s2/1/m",
+         "kind": "clause",
+         "number": "m",
+         "text": "“notification” means a notification published in the Official Gazette;",
+         "pdf_page": 7
+        },
+        {
+         "id": "assisted-reproductive-technology-regulation-2021/s2/1/n",
+         "kind": "clause",
+         "number": "n",
+         "text": "“patients” means an individual or couple who comes to any registered assisted reproductive technology clinic for management of infertility;",
+         "pdf_page": 7
+        },
+        {
+         "id": "assisted-reproductive-technology-regulation-2021/s2/1/o",
+         "kind": "clause",
+         "number": "o",
+         "text": "“prescribed” means prescribed by rules made under this Act;",
+         "pdf_page": 7
+        },
+        {
+         "id": "assisted-reproductive-technology-regulation-2021/s2/1/p",
+         "kind": "clause",
+         "number": "p",
+         "text": "“appropriate authority” means the authority appointed under section 12;",
+         "pdf_page": 7
+        },
+        {
+         "id": "assisted-reproductive-technology-regulation-2021/s2/1/q",
+         "kind": "clause",
+         "number": "q",
+         "text": "“regulations” means the regulations made by the National Board under this Act;",
+         "pdf_page": 7
+        },
+        {
+         "id": "assisted-reproductive-technology-regulation-2021/s2/1/r",
+         "kind": "clause",
+         "number": "r",
+         "text": "“sperm” means the mature male gamete;",
+         "pdf_page": 7
+        },
+        {
+         "id": "assisted-reproductive-technology-regulation-2021/s2/1/s",
+         "kind": "clause",
+         "number": "s",
+         "text": "“State Board” means a State Assisted Reproductive Technology and Surrogacy Board to be constituted under section 26 of the Surrogacy Act;",
+         "pdf_page": 7
+        },
+        {
+         "id": "assisted-reproductive-technology-regulation-2021/s2/1/t",
+         "kind": "clause",
+         "number": "t",
+         "text": "“Surrogacy Act” means the Surrogacy (Regulation) Act, 2021; and",
+         "pdf_page": 7
+        },
+        {
+         "id": "assisted-reproductive-technology-regulation-2021/s2/1/u",
+         "kind": "clause",
+         "number": "u",
+         "text": "“woman” means any woman above the age of twenty-one years who approaches an assisted reproductive technology clinic or assisted reproductive technology bank for obtaining the authorised services of the clinic or bank.",
+         "pdf_page": 7
+        }
+       ]
+      },
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s2/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The expressions “clinics” and “banks” occurring in this Act shall be construed as “assisted reproductive technology clinics” and “assisted reproductive technology banks”.",
+       "pdf_page": 7
+      },
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s2/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "Words and expressions used herein and not defined in this Act but defined in the Surrogacy (Regulation) Act shall have the meanings respectively assigned to them in that Act.",
+       "pdf_page": 7
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "assisted-reproductive-technology-regulation-2021/ch2",
+   "kind": "chapter",
+   "number": "II",
+   "heading": "AUTHORITIES TO REGULATE ASSISTED REPRODUCTIVE TECHNOLOGY A. THE NATIONAL ASSISTED REPRODUCTIVE TECHNOLOGY AND SURROGACY BOARD",
+   "pdf_page": 7,
+   "children": [
+    {
+     "id": "assisted-reproductive-technology-regulation-2021/s3",
+     "kind": "section",
+     "number": "3",
+     "heading": "National Assisted Reproductive Technology and Surrogacy Board",
+     "text": "The National Assisted Reproductive Technology and Surrogacy Board to be constituted under sub-section (1) of section 17 of the Surrogacy Act shall be the National Board for the purposes of this Act.",
+     "pdf_page": 7
+    },
+    {
+     "id": "assisted-reproductive-technology-regulation-2021/s4",
+     "kind": "section",
+     "number": "4",
+     "heading": "Application of provisions of Surrogacy Act with respect to National Board",
+     "text": "Subject to the provisions of this Act and the rules made thereunder, the provisions of the Surrogacy Act relating to—",
+     "pdf_page": 8,
+     "children": [
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s4/i",
+       "kind": "subclause",
+       "number": "i",
+       "text": "constitution of the National Assisted Reproductive Technology and Surrogacy Board;",
+       "pdf_page": 8
+      },
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s4/ii",
+       "kind": "subclause",
+       "number": "ii",
+       "text": "term of office of Members of the National Board;",
+       "pdf_page": 8
+      },
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s4/iii",
+       "kind": "subclause",
+       "number": "iii",
+       "text": "meetings of the National Board;",
+       "pdf_page": 8
+      },
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s4/iv",
+       "kind": "subclause",
+       "number": "iv",
+       "text": "vacancies, etc., not to invalidate proceedings of the National Board;",
+       "pdf_page": 8
+      },
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s4/v",
+       "kind": "subclause",
+       "number": "v",
+       "text": "disqualifications for appointment as Member of the National Board;",
+       "pdf_page": 8
+      },
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s4/vi",
+       "kind": "subclause",
+       "number": "vi",
+       "text": "temporary association of persons with the National Board for particular purposes;",
+       "pdf_page": 8
+      },
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s4/vii",
+       "kind": "subclause",
+       "number": "vii",
+       "text": "authentication of orders and other instruments of the National Board; and",
+       "pdf_page": 8
+      },
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s4/viii",
+       "kind": "subclause",
+       "number": "viii",
+       "text": "eligibility of Members of the National Board for re-appointment, shall, mutatis mutandis, apply, so far as may be, in relation to assisted reproductive technology as they apply in relation to surrogacy, as if they are enacted under this Act.",
+       "pdf_page": 8
+      }
+     ]
+    },
+    {
+     "id": "assisted-reproductive-technology-regulation-2021/s5",
+     "kind": "section",
+     "number": "5",
+     "heading": "Powers and functions of National Board",
+     "text": "The National Board shall exercise and discharge the following powers and functions, namely:—",
+     "pdf_page": 8,
+     "children": [
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s5/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "to advise the Central Government on policy matters relating to the assisted reproductive technology;",
+       "pdf_page": 8
+      },
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s5/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "to review and monitor the implementation of the Act, rules and regulations made thereunder and recommend to the Central Government, any suitable changes therein;",
+       "pdf_page": 8
+      },
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s5/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "to lay down code of conduct to be observed by persons working at clinics and banks, to set the minimum standards of physical infrastructure, laboratory and diagnostic equipment and expert manpower to be employed by clinics and banks;",
+       "pdf_page": 8
+      },
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s5/d",
+       "kind": "clause",
+       "number": "d",
+       "text": "to oversee the performance of various bodies constituted under this Act and take appropriate steps to ensure their effective performance;",
+       "pdf_page": 8
+      },
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s5/e",
+       "kind": "clause",
+       "number": "e",
+       "text": "to supervise the functioning of the National Registry and liaison with the State Boards;",
+       "pdf_page": 8
+      },
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s5/f",
+       "kind": "clause",
+       "number": "f",
+       "text": "to pass orders as per the provisions made under this Act; and",
+       "pdf_page": 8
+      },
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s5/g",
+       "kind": "clause",
+       "number": "g",
+       "text": "such other powers and functions as may be prescribed. B. STATE ASSISTED REPRODUCTIVE TECHNOLOGY AND SURROGACY BOARD",
+       "pdf_page": 8
+      }
+     ]
+    },
+    {
+     "id": "assisted-reproductive-technology-regulation-2021/s6",
+     "kind": "section",
+     "number": "6",
+     "heading": "State Assisted Reproductive Technology and Surrogacy Board",
+     "text": "The State Assisted Reproductive Technology and Surrogacy Board to be constituted under section 26 of the Surrogacy Act shall be the State Board for the purposes of this Act.",
+     "pdf_page": 8
+    },
+    {
+     "id": "assisted-reproductive-technology-regulation-2021/s7",
+     "kind": "section",
+     "number": "7",
+     "heading": "Application of provisions of Surrogacy Act with respect to State Board",
+     "text": "Subject to the provisions of this Act and the rules made thereunder, the provisions of the Surrogacy Act relating to—",
+     "pdf_page": 8,
+     "children": [
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s7/i",
+       "kind": "subclause",
+       "number": "i",
+       "text": "constitution of the State Assisted Reproductive Technology and Surrogacy Board;",
+       "pdf_page": 8
+      },
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s7/ii",
+       "kind": "subclause",
+       "number": "ii",
+       "text": "composition of the State Board;",
+       "pdf_page": 8
+      },
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s7/iii",
+       "kind": "subclause",
+       "number": "iii",
+       "text": "term of office of members of the State Board;",
+       "pdf_page": 9
+      },
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s7/iv",
+       "kind": "subclause",
+       "number": "iv",
+       "text": "meetings of the State Board;",
+       "pdf_page": 9
+      },
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s7/v",
+       "kind": "subclause",
+       "number": "v",
+       "text": "vacancies, etc., not to invalidate proceedings of the State Board;",
+       "pdf_page": 9
+      },
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s7/vi",
+       "kind": "subclause",
+       "number": "vi",
+       "text": "disqualifications for appointment as member of the State Board;",
+       "pdf_page": 9
+      },
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s7/vii",
+       "kind": "subclause",
+       "number": "vii",
+       "text": "temporary association of persons with the State Board for particular purposes;",
+       "pdf_page": 9
+      },
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s7/viii",
+       "kind": "subclause",
+       "number": "viii",
+       "text": "authentication of orders and other instruments of the State Board; and",
+       "pdf_page": 9
+      },
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s7/ix",
+       "kind": "subclause",
+       "number": "ix",
+       "text": "eligibility of member of the State Board for re-appointment, shall, mutatis mutandis, apply, so far as may be, in relation to assisted reproductive technology as they apply in relation to surrogacy, as if they are enacted under this Act.",
+       "pdf_page": 9
+      }
+     ]
+    },
+    {
+     "id": "assisted-reproductive-technology-regulation-2021/s8",
+     "kind": "section",
+     "number": "8",
+     "heading": "Powers and functions of State Board",
+     "pdf_page": 9,
+     "children": [
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s8/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "Subject to the provisions of this Act and the rules and regulations made thereunder, the State Board shall have the responsibility to follow the policies and plans laid by the National Board for clinics and banks in the State.",
+       "pdf_page": 9
+      },
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s8/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Without prejudice to the generality of the provisions contained in sub-section (1), the State Board, taking into account the recommendations, policies and regulations of the National Board, shall—",
+       "pdf_page": 9,
+       "children": [
+        {
+         "id": "assisted-reproductive-technology-regulation-2021/s8/2/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "co-ordinate the enforcement and implementation of the policies and guidelines for assisted reproduction; and",
+         "pdf_page": 9
+        },
+        {
+         "id": "assisted-reproductive-technology-regulation-2021/s8/2/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "such other powers and functions as may be prescribed.",
+         "pdf_page": 9
+        }
+       ]
+      },
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s8/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "In the exercise of its functions under this Act, the State Board shall give such directions or pass such orders as directed by the National Board. C. THE NATIONAL ASSISTED REPRODUCTIVE TECHNOLOGY AND SURROGACY REGISTRY AND THE APPROPRIATE ASSISTED REPRODUCTIVE TECHNOLOGY AND SURROGACY AUTHORITY",
+       "pdf_page": 9
+      }
+     ]
+    },
+    {
+     "id": "assisted-reproductive-technology-regulation-2021/s9",
+     "kind": "section",
+     "number": "9",
+     "heading": "Establishment of National Registry of clinics and banks",
+     "text": "The Central Government may, within a period of ninety days from the date of commencement of this Act, by notification, establish for the purposes of this Act and Surrogacy Act, a Registry to be called the National Assisted Reproductive Technology and Surrogacy Registry.",
+     "pdf_page": 9
+    },
+    {
+     "id": "assisted-reproductive-technology-regulation-2021/s10",
+     "kind": "section",
+     "number": "10",
+     "heading": "Composition of National Registry",
+     "text": "The National Registry referred to in section 9 shall consist of such scientific, technical, administrative and supportive staff and the terms and conditions of their service shall be such as may be prescribed.",
+     "pdf_page": 9
+    },
+    {
+     "id": "assisted-reproductive-technology-regulation-2021/s11",
+     "kind": "section",
+     "number": "11",
+     "heading": "Functions of National Registry",
+     "text": "The National Registry shall discharge the following functions, namely:—",
+     "pdf_page": 9,
+     "children": [
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s11/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "it shall act as a central database in the country through which the details of all the clinics and banks of the country including nature and types of services provided by them, outcome of the services and other relevant information shall be obtained on regular basis;",
+       "pdf_page": 9
+      },
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s11/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "it shall assist the National Board in its functioning by providing the data generated from the central database of the Registry;",
+       "pdf_page": 9
+      },
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s11/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "the data generated from the National Registry shall be utilised by the National Board for making policies, guidelines and shall help in identifying new research areas and conducting research in the area of assisted reproduction and other related fields in the country; and",
+       "pdf_page": 10
+      },
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s11/d",
+       "kind": "clause",
+       "number": "d",
+       "text": "such other functions as may be prescribed.",
+       "pdf_page": 10
+      }
+     ]
+    },
+    {
+     "id": "assisted-reproductive-technology-regulation-2021/s12",
+     "kind": "section",
+     "number": "12",
+     "heading": "Appointment of appropriate authority",
+     "pdf_page": 10,
+     "children": [
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s12/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The Central Government shall, within a period of ninety days from the date of commencement of this Act, by notification, appoint one or more appropriate assisted reproductive technology and surrogacy authorities for each of the Union territories for the purposes of this Act and the Surrogacy Act.",
+       "pdf_page": 10
+      },
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s12/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The State Government shall, within a period of ninety days from the date of commencement of this Act, by notification, appoint one or more appropriate assisted reproductive technology and surrogacy authorities for the whole or any part of the State for the purposes of this Act and the Surrogacy Act.",
+       "pdf_page": 10
+      },
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s12/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "The appropriate authority, under sub-section (1) or sub-section (2), shall, —",
+       "pdf_page": 10,
+       "children": [
+        {
+         "id": "assisted-reproductive-technology-regulation-2021/s12/3/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "when appointed for the whole of the State or the Union territory, consist of—",
+         "pdf_page": 10,
+         "children": [
+          {
+           "id": "assisted-reproductive-technology-regulation-2021/s12/3/a/i",
+           "kind": "subclause",
+           "number": "i",
+           "text": "an officer of or above the rank of the Joint Secretary of the Health and Family Welfare Department—Chairperson, ex officio;",
+           "pdf_page": 10
+          },
+          {
+           "id": "assisted-reproductive-technology-regulation-2021/s12/3/a/ii",
+           "kind": "subclause",
+           "number": "ii",
+           "text": "an officer of or above the rank of the Joint Director of the Health and Family Welfare Department — Vice Chairperson, ex officio;",
+           "pdf_page": 10
+          },
+          {
+           "id": "assisted-reproductive-technology-regulation-2021/s12/3/a/iii",
+           "kind": "subclause",
+           "number": "iii",
+           "text": "an eminent woman representing women's organisation—member;",
+           "pdf_page": 10
+          },
+          {
+           "id": "assisted-reproductive-technology-regulation-2021/s12/3/a/iv",
+           "kind": "subclause",
+           "number": "iv",
+           "text": "an officer of Law Department of the State or the Union territory concerned not below the rank of a Deputy Secretary—member, ex officio; and",
+           "pdf_page": 10
+          },
+          {
+           "id": "assisted-reproductive-technology-regulation-2021/s12/3/a/v",
+           "kind": "subclause",
+           "number": "v",
+           "text": "an eminent registered medical practitioner—member:",
+           "pdf_page": 10
+          },
+          {
+           "id": "assisted-reproductive-technology-regulation-2021/s12/3/a/proviso-1",
+           "kind": "proviso",
+           "text": "Provided that any vacancy occurring therein shall be filled within one month of the occurrence of such vacancy;",
+           "pdf_page": 10
+          }
+         ]
+        },
+        {
+         "id": "assisted-reproductive-technology-regulation-2021/s12/3/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "when appointed for any part of the State or the Union territory, the officers of such other rank as the State Government or the Central Government, as the case may be, may deem fit.",
+         "pdf_page": 10
+        }
+       ]
+      },
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s12/4",
+       "kind": "subsection",
+       "number": "4",
+       "text": "The members of appropriate authority, other than ex officio members, shall receive only compensatory travelling expenses for attending the meetings of such Authority.",
+       "pdf_page": 10
+      }
+     ]
+    },
+    {
+     "id": "assisted-reproductive-technology-regulation-2021/s13",
+     "kind": "section",
+     "number": "13",
+     "heading": "Functions of appropriate authority",
+     "text": "The appropriate authority shall discharge the following functions, namely: —",
+     "pdf_page": 10,
+     "children": [
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s13/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "to grant, suspend or cancel registration of a clinic or bank;",
+       "pdf_page": 10
+      },
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s13/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "to enforce the standards to be fulfilled by the clinic or bank;",
+       "pdf_page": 10
+      },
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s13/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "to investigate complaints of breach of the provisions of this Act, rules and regulations made thereunder and take legal action as per provisions of this Act;",
+       "pdf_page": 10
+      },
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s13/d",
+       "kind": "clause",
+       "number": "d",
+       "text": "to take appropriate legal action against the misuse of assisted reproductive technology by any person and also to initiate independent investigations in such matter;",
+       "pdf_page": 10
+      },
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s13/e",
+       "kind": "clause",
+       "number": "e",
+       "text": "to supervise the implementation of the provisions of this Act and the rules and regulations made thereunder;",
+       "pdf_page": 10
+      },
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s13/f",
+       "kind": "clause",
+       "number": "f",
+       "text": "to recommend to the National Board and State Boards about the modifications required in the rules and regulations in accordance with changes in technology or social conditions;",
+       "pdf_page": 11
+      },
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s13/g",
+       "kind": "clause",
+       "number": "g",
+       "text": "to take action after investigation of complaints received by it against the assisted reproductive technology clinics or banks; and",
+       "pdf_page": 11
+      },
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s13/h",
+       "kind": "clause",
+       "number": "h",
+       "text": "such other functions as may be prescribed.",
+       "pdf_page": 11
+      }
+     ]
+    },
+    {
+     "id": "assisted-reproductive-technology-regulation-2021/s14",
+     "kind": "section",
+     "number": "14",
+     "heading": "Powers of appropriate authority",
+     "pdf_page": 11,
+     "children": [
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s14/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The appropriate authority shall exercise the powers in respect of the following matters, namely:—",
+       "pdf_page": 11,
+       "children": [
+        {
+         "id": "assisted-reproductive-technology-regulation-2021/s14/1/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "summoning of any person who is in possession of any information relating to violation of the provisions of this Act and the rules and regulations made thereunder;",
+         "pdf_page": 11
+        },
+        {
+         "id": "assisted-reproductive-technology-regulation-2021/s14/1/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "production of any document or material object relating to clause (a);",
+         "pdf_page": 11
+        },
+        {
+         "id": "assisted-reproductive-technology-regulation-2021/s14/1/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "searching of any place suspected to be violating the provisions of this Act and the rules and regulations made thereunder; and",
+         "pdf_page": 11
+        },
+        {
+         "id": "assisted-reproductive-technology-regulation-2021/s14/1/d",
+         "kind": "clause",
+         "number": "d",
+         "text": "such other powers as may be prescribed.",
+         "pdf_page": 11
+        }
+       ]
+      },
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s14/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The appropriate authority shall maintain the details of registration of assisted reproductive technology clinics and banks, cancellation of registration, renewal of registration, grant of certificates to the commissioning couple and woman or any other matter pertaining to grant of licence and the like of the clinic or bank in such format as may be prescribed and submit the same to the National Board.",
+       "pdf_page": 11
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "assisted-reproductive-technology-regulation-2021/ch3",
+   "kind": "chapter",
+   "number": "III",
+   "heading": "PROCEDURES FOR REGISTRATION",
+   "pdf_page": 11,
+   "children": [
+    {
+     "id": "assisted-reproductive-technology-regulation-2021/s15",
+     "kind": "section",
+     "number": "15",
+     "heading": "Registration of assisted reproductive technology clinic or assisted reproductive technology bank",
+     "pdf_page": 11,
+     "children": [
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s15/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "No person shall establish any clinic or bank for undertaking assisted reproductive technology or to render assisted reproductive technology procedures in any form unless such clinic or bank is duly registered under this Act.",
+       "pdf_page": 11
+      },
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s15/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Every application for registration under sub-section (1) shall be made to the National Registry through the appropriate assisted reproductive technology and surrogacy authority in such form, manner and shall be accompanied by such fees as may be prescribed.",
+       "pdf_page": 11
+      },
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s15/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "Every clinic or bank which is conducting assisted reproductive technology, partly or exclusively shall, within a period of sixty days from the date of establishment of the National Registry, apply for registration:",
+       "pdf_page": 11,
+       "children": [
+        {
+         "id": "assisted-reproductive-technology-regulation-2021/s15/3/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that such clinics and banks shall cease to conduct any such counselling or procedures on the expiry of six months from the date of commencement of this Act, unless such clinics and banks have applied for registration and is so registered separately or till such application is disposed of, whichever is earlier.",
+         "pdf_page": 11
+        }
+       ]
+      },
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s15/4",
+       "kind": "subsection",
+       "number": "4",
+       "text": "No clinics or banks shall be registered under this Act, unless the appropriate authority is satisfied that such clinics and banks are in a position to provide such facilities and maintain such equipment and standards including specialised manpower, physical infrastructure and diagnostic facilities as may be prescribed.",
+       "pdf_page": 11
+      }
+     ]
+    },
+    {
+     "id": "assisted-reproductive-technology-regulation-2021/s16",
+     "kind": "section",
+     "number": "16",
+     "heading": "Grant of registration",
+     "pdf_page": 11,
+     "children": [
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s16/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "On receipt of the application under sub-section (1) of section 15, the appropriate authority shall within a period of thirty days—",
+       "pdf_page": 11,
+       "children": [
+        {
+         "id": "assisted-reproductive-technology-regulation-2021/s16/1/i",
+         "kind": "subclause",
+         "number": "i",
+         "text": "grant registration subject to the provisions of this Act and the rules and regulations made thereunder, and provide a registration number to the applicant; or",
+         "pdf_page": 12
+        },
+        {
+         "id": "assisted-reproductive-technology-regulation-2021/s16/1/ii",
+         "kind": "subclause",
+         "number": "ii",
+         "text": "reject the application for reasons to be recorded in writing, if such application does not conform to the provisions of this Act or the rules or regulations made thereunder:",
+         "pdf_page": 12
+        },
+        {
+         "id": "assisted-reproductive-technology-regulation-2021/s16/1/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that no application shall be rejected unless the applicant has been given an opportunity of being heard in the matter.",
+         "pdf_page": 12
+        }
+       ]
+      },
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s16/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "If the appropriate authority fails to grant the registration or reject the application, as the case may be, as provided under sub-section (1), the appropriate authority shall, within a period of seven days from the expiry of the said period of thirty days specified under sub-section (1), provide a reason for the failure to process the application.",
+       "pdf_page": 12
+      },
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s16/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "The appropriate authority shall, within a period of one month of registration being granted under this section, intimate such registration to the State Board.",
+       "pdf_page": 12
+      },
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s16/4",
+       "kind": "subsection",
+       "number": "4",
+       "text": "The State Board shall maintain a record of all registrations applied for and granted under this section.",
+       "pdf_page": 12
+      },
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s16/5",
+       "kind": "subsection",
+       "number": "5",
+       "text": "No registration shall be granted unless the State Board has inspected the premises of the applicant.",
+       "pdf_page": 12
+      },
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s16/6",
+       "kind": "subsection",
+       "number": "6",
+       "text": "The registration granted under this section shall be valid for a period of five years from the date of registration granted by the appropriate authority.",
+       "pdf_page": 12
+      },
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s16/7",
+       "kind": "subsection",
+       "number": "7",
+       "text": "The certificate of registration shall be displayed by the clinic or bank at a conspicuous place and such certificate shall contain the duration of validity of such registration.",
+       "pdf_page": 12
+      }
+     ]
+    },
+    {
+     "id": "assisted-reproductive-technology-regulation-2021/s17",
+     "kind": "section",
+     "number": "17",
+     "heading": "Renewal of registration",
+     "text": "The registration granted under section 16, may be renewed for a further period of five years by the appropriate authority, on an application made by the applicant, under such conditions, in such form and on payment of such fee as may be prescribed:",
+     "pdf_page": 12,
+     "children": [
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s17/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that no application for renewal of registration shall be rejected without giving an opportunity of being heard to the applicant.",
+       "pdf_page": 12
+      }
+     ]
+    },
+    {
+     "id": "assisted-reproductive-technology-regulation-2021/s18",
+     "kind": "section",
+     "number": "18",
+     "heading": "Suspension or cancellation of registration",
+     "pdf_page": 12,
+     "children": [
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s18/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The appropriate authority may on receipt of a complaint, issue a notice to the clinic or bank to show cause as to why its registration should not be suspended or cancelled for the reasons mentioned in the notice.",
+       "pdf_page": 12
+      },
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s18/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "If after giving a reasonable opportunity of being heard to the clinic or bank, the appropriate authority is satisfied that there has been a breach of the provision of this Act or the rules or regulations made thereunder or if the data obtained from them periodically do not satisfy the provisions of this Act, the rules and regulations made thereunder, it may, without prejudice to any criminal action, suspend its registration for such period as it may deem fit or cancel its registration.",
+       "pdf_page": 12
+      },
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s18/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "On cancellation of registration, a copy of the cancellation letter shall be sent to the respective State Board and accordingly the State Board shall cancel the registration of such clinics and banks.",
+       "pdf_page": 12
+      }
+     ]
+    },
+    {
+     "id": "assisted-reproductive-technology-regulation-2021/s19",
+     "kind": "section",
+     "number": "19",
+     "heading": "Appeal",
+     "text": "The clinic or bank or the commissioning couple or the woman may, within a period of thirty days from the date of receipt of the communication relating to order of rejection of application, suspension or cancellation of registration passed by the appropriate authority under section 16 or section 18, prefer an appeal against such order to—",
+     "pdf_page": 12,
+     "children": [
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s19/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "the State Government, where the appeal is against the order of the appropriate authority of a State;",
+       "pdf_page": 13
+      },
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s19/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "the Central Government, where the appeal is against the order of the appropriated authority of a Union territory, in such manner as may be prescribed.",
+       "pdf_page": 13
+      }
+     ]
+    },
+    {
+     "id": "assisted-reproductive-technology-regulation-2021/s20",
+     "kind": "section",
+     "number": "20",
+     "heading": "Power to inspect premises, etc",
+     "text": "The National Board, the National Registry and the State Board shall have the power to, —",
+     "pdf_page": 13,
+     "children": [
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s20/i",
+       "kind": "subclause",
+       "number": "i",
+       "text": "inspect, any premises relating to assisted reproductive technology; or",
+       "pdf_page": 13
+      },
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s20/ii",
+       "kind": "subclause",
+       "number": "ii",
+       "text": "call for any document or material, in exercise of their powers and discharge of their functions.",
+       "pdf_page": 13
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "assisted-reproductive-technology-regulation-2021/ch4",
+   "kind": "chapter",
+   "number": "IV",
+   "heading": "DUTIES OF ASSISTED REPRODUCTIVE TECHNOLOGY CLINIC AND ASSISTED REPRODUCTIVE TECHNOLOGY BANK",
+   "pdf_page": 13,
+   "children": [
+    {
+     "id": "assisted-reproductive-technology-regulation-2021/s21",
+     "kind": "section",
+     "number": "21",
+     "heading": "General duties of assisted reproductive technology clinics and banks",
+     "text": "The clinics and banks shall perform the following duties, namely:—",
+     "pdf_page": 13,
+     "children": [
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s21/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "the clinics and banks shall ensure that commissioning couple, woman and donors of gametes are eligible to avail the assisted reproductive technology procedures subject to such criteria as may be prescribed;",
+       "pdf_page": 13
+      },
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s21/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "the clinics shall obtain donor gametes from the banks and such banks shall ensure that the donor has been medically tested for such diseases as may be prescribed;",
+       "pdf_page": 13
+      },
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s21/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "the clinics shall—",
+       "pdf_page": 13,
+       "children": [
+        {
+         "id": "assisted-reproductive-technology-regulation-2021/s21/c/i",
+         "kind": "subclause",
+         "number": "i",
+         "text": "provide professional counselling to commissioning couple and woman about all the implications and chances of success of assisted reproductive technology procedures in the clinic;",
+         "pdf_page": 13
+        },
+        {
+         "id": "assisted-reproductive-technology-regulation-2021/s21/c/ii",
+         "kind": "subclause",
+         "number": "ii",
+         "text": "inform the commissioning couple and woman of the advantages, disadvantages and cost of the procedures, their medical side effects, risks including the risk of multiple pregnancy; and",
+         "pdf_page": 13
+        },
+        {
+         "id": "assisted-reproductive-technology-regulation-2021/s21/c/iii",
+         "kind": "subclause",
+         "number": "iii",
+         "text": "help the commissioning couple or woman to arrive at an informed decision on such matters that would most likely be the best for the commissioning couple;",
+         "pdf_page": 13
+        }
+       ]
+      },
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s21/d",
+       "kind": "clause",
+       "number": "d",
+       "text": "the clinics shall make commissioning couple or woman, aware of the rights of a child born through the use of assisted reproductive technology;",
+       "pdf_page": 13
+      },
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s21/e",
+       "kind": "clause",
+       "number": "e",
+       "text": "the clinics and banks shall ensure that information about the commissioning couple, woman and donor shall be kept confidential and the information about treatment shall not be disclosed to anyone except to the database to be maintained by the National Registry, in a medical emergency at the request of the commissioning couple to whom the information relates, or by an order of a court of competent jurisdiction;",
+       "pdf_page": 13
+      },
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s21/f",
+       "kind": "clause",
+       "number": "f",
+       "text": "every clinic and every bank shall maintain a grievance cell in respect of matters relating to such clinics and banks and the manner of making a compliant before such grievance cell shall be such as may be prescribed;",
+       "pdf_page": 13
+      },
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s21/g",
+       "kind": "clause",
+       "number": "g",
+       "text": "the clinics shall apply the assisted reproductive technology services, —",
+       "pdf_page": 14,
+       "children": [
+        {
+         "id": "assisted-reproductive-technology-regulation-2021/s21/g/i",
+         "kind": "subclause",
+         "number": "i",
+         "text": "to a woman above the age of twenty-one years and below the age of fifty years;",
+         "pdf_page": 14
+        },
+        {
+         "id": "assisted-reproductive-technology-regulation-2021/s21/g/ii",
+         "kind": "subclause",
+         "number": "ii",
+         "text": "to a man above the age of twenty-one years and below the age of fifty-five years;",
+         "pdf_page": 14
+        }
+       ]
+      },
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s21/h",
+       "kind": "clause",
+       "number": "h",
+       "text": "the clinics shall issue to the commissioning couple or woman a discharge certificate stating details of the assisted reproductive technology procedure performed on the commissioning couple or woman;",
+       "pdf_page": 14
+      },
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s21/i",
+       "kind": "clause",
+       "number": "i",
+       "text": "all clinics and banks shall co-operate and make available their premises for physical inspection by the National Board, National Registry and State Boards;",
+       "pdf_page": 14
+      },
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s21/j",
+       "kind": "clause",
+       "number": "j",
+       "text": "all clinics and banks shall provide all information related to—",
+       "pdf_page": 14,
+       "children": [
+        {
+         "id": "assisted-reproductive-technology-regulation-2021/s21/j/i",
+         "kind": "subclause",
+         "number": "i",
+         "text": "enrolment of the commissioning couple, woman and gamete donors;",
+         "pdf_page": 14
+        },
+        {
+         "id": "assisted-reproductive-technology-regulation-2021/s21/j/ii",
+         "kind": "subclause",
+         "number": "ii",
+         "text": "the procedure being undertaken; and",
+         "pdf_page": 14
+        },
+        {
+         "id": "assisted-reproductive-technology-regulation-2021/s21/j/iii",
+         "kind": "subclause",
+         "number": "iii",
+         "text": "outcome of the procedure, complications, if any, to the National Registry periodically, in such manner as may be prescribed.",
+         "pdf_page": 14
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "assisted-reproductive-technology-regulation-2021/s22",
+     "kind": "section",
+     "number": "22",
+     "heading": "Written informed consent",
+     "pdf_page": 14,
+     "children": [
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s22/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The clinic shall not perform any treatment or procedure without—",
+       "pdf_page": 14,
+       "children": [
+        {
+         "id": "assisted-reproductive-technology-regulation-2021/s22/1/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "the written informed consent of all the parties seeking assisted reproductive technology;",
+         "pdf_page": 14
+        },
+        {
+         "id": "assisted-reproductive-technology-regulation-2021/s22/1/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "an insurance coverage of such amount as may be prescribed for a period of twelve months in favour of the oocyte donor by the commissioning couple or woman from an insurance company or an agent recognised by the Insurance Regulatory and Development Authority established under the provisions of the Insurance Regulatory and Development Authority Act, 1999 (41 of 1999).",
+         "pdf_page": 14
+        }
+       ]
+      },
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s22/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The clinics and banks shall not cryo-preserve any human embryos or gamete, without specific instructions and consent in writing from all the parties seeking assisted reproductive technology, in case of death or incapacity of any of the parties.",
+       "pdf_page": 14
+      },
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s22/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "The clinic shall not use any human reproductive material, except in accordance with the provisions of this Act to create a human embryo or use an in-vitro human embryo for any purpose without the specific consent in writing of all the concerned persons to whom the assisted reproductive technology relates.",
+       "pdf_page": 14
+      },
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s22/4",
+       "kind": "subsection",
+       "number": "4",
+       "text": "Any of the commissioning couple may withdraw his or her consent under sub-section (1), any time before the human embryos or the gametes are transferred to the concerned woman's uterus.",
+       "pdf_page": 14
+      },
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s22/explanation-1",
+       "kind": "explanation",
+       "text": "For the purposes of this section, the expressions— (i) “cryo-preserve” means the freezing and storing of gametes, zygotes, embryos, ovarian and testicular tissues; (ii) “insurance” means an arrangement by which a company, individual or commissioning couple undertake to provide a guarantee of compensation for specified loss, damage, complication or death of oocyte donor during the process of oocyte retrieval; and (iii) “parties” includes the commissioning couple or woman and the donor.",
+       "pdf_page": 14
+      }
+     ]
+    },
+    {
+     "id": "assisted-reproductive-technology-regulation-2021/s23",
+     "kind": "section",
+     "number": "23",
+     "heading": "Duties of assisted reproductive technology clinics and banks to keep accurate records",
+     "text": "The duties of clinics and banks while keeping the records relating to such clinics and banks are as under:—",
+     "pdf_page": 14,
+     "children": [
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s23/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "all clinics and banks shall maintain detailed records of all donor’s oocytes, sperm or embryos used or unused, the manner and technique of their use in such manner as may be prescribed;",
+       "pdf_page": 15
+      },
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s23/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "all clinics and banks shall, as and when the National Registry is established, submit by online, —",
+       "pdf_page": 15,
+       "children": [
+        {
+         "id": "assisted-reproductive-technology-regulation-2021/s23/b/i",
+         "kind": "subclause",
+         "number": "i",
+         "text": "all information available with them in regard to progress of the commissioning couple or woman; and",
+         "pdf_page": 15
+        },
+        {
+         "id": "assisted-reproductive-technology-regulation-2021/s23/b/ii",
+         "kind": "subclause",
+         "number": "ii",
+         "text": "information about number of donors (sperm and oocyte), screened, maintained and supplied and the like to the National Registry within a period of one month from the date of receipt of such information;",
+         "pdf_page": 15
+        }
+       ]
+      },
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s23/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "the records maintained under clause (a) shall be maintained for at least a period of ten years, upon the expiry of which the clinic and bank shall transfer the records to a central database of the National Registry:",
+       "pdf_page": 15,
+       "children": [
+        {
+         "id": "assisted-reproductive-technology-regulation-2021/s23/c/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that if any criminal or other proceedings are instituted against any clinics or banks, the records and all other documents of such clinics and banks shall be preserved till the final disposal of such proceedings;",
+         "pdf_page": 15
+        }
+       ]
+      },
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s23/d",
+       "kind": "clause",
+       "number": "d",
+       "text": "in the event of the closure of any clinic or bank before the expiry of the period of ten years under clause (c), such clinic or bank shall immediately transfer the records to the central database of the National Registry; and",
+       "pdf_page": 15
+      },
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s23/e",
+       "kind": "clause",
+       "number": "e",
+       "text": "all such records shall, at all reasonable times, be made available for inspection to the National Board or the National Registry or the State Board or to any other person authorised by the National Board in this behalf.",
+       "pdf_page": 15
+      }
+     ]
+    },
+    {
+     "id": "assisted-reproductive-technology-regulation-2021/s24",
+     "kind": "section",
+     "number": "24",
+     "heading": "Duties of assisted reproductive technology clinics using human gametes and embryos",
+     "text": "While using human gametes and embryos, the duties to be performed by the clinics and banks shall be as under:—",
+     "pdf_page": 15,
+     "children": [
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s24/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "the clinics shall retrieve oocytes in such manner as may be specified by regulations;",
+       "pdf_page": 15
+      },
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s24/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "not more than three oocytes or embryos may be placed in the uterus of a woman during the treatment cycle in such manner as may be specified by regulations;",
+       "pdf_page": 15
+      },
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s24/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "a woman shall not be treated with gametes or embryos derived from more than one man or woman during any one treatment cycle;",
+       "pdf_page": 15
+      },
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s24/d",
+       "kind": "clause",
+       "number": "d",
+       "text": "a clinic shall never mix semen from two individuals for the procedures specified under this Act;",
+       "pdf_page": 15
+      },
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s24/e",
+       "kind": "clause",
+       "number": "e",
+       "text": "the embryos shall not be split and used for twinning to increase the number of available embryos;",
+       "pdf_page": 15
+      },
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s24/f",
+       "kind": "clause",
+       "number": "f",
+       "text": "the collection of gametes posthumously shall be done only if prior consent of the commissioning couple is available in such manner as may be prescribed;",
+       "pdf_page": 15
+      },
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s24/g",
+       "kind": "clause",
+       "number": "g",
+       "text": "the clinic shall not use ovum that are derived from a foetus, in any process of in-vitro fertilisation; and",
+       "pdf_page": 15
+      },
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s24/h",
+       "kind": "clause",
+       "number": "h",
+       "text": "such other duties as may be prescribed.",
+       "pdf_page": 15
+      },
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s24/explanation-1",
+       "kind": "explanation",
+       "text": "For the purposes of this section, the expression— (i) “fertilisation” means the penetration of the ovum by the spermatozoon and fusion of genetic materials resulting in the development of a zygote; and (ii) “foetus” means a human organism during the period of its development beginning on the fifty-seventh day following fertilisation and ending at birth or abortion.",
+       "pdf_page": 16
+      }
+     ]
+    },
+    {
+     "id": "assisted-reproductive-technology-regulation-2021/s25",
+     "kind": "section",
+     "number": "25",
+     "heading": "Preimplantation Genetic Diagnosis",
+     "pdf_page": 16,
+     "children": [
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s25/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The Pre-implantation Genetic testing shall be used to screen the human embryo for known, pre-existing, heritable or genetic diseases only.",
+       "pdf_page": 16
+      },
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s25/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The donation of an embryo after Pre-implantation Genetic Diagnosis to an approved research laboratory for research purposes shall be done only—",
+       "pdf_page": 16,
+       "children": [
+        {
+         "id": "assisted-reproductive-technology-regulation-2021/s25/2/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "with the approval of the commissioning couple or woman; and",
+         "pdf_page": 16
+        },
+        {
+         "id": "assisted-reproductive-technology-regulation-2021/s25/2/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "when the embryo suffers from pre-existing, heritable, life-threatening or genetic diseases.",
+         "pdf_page": 16
+        }
+       ]
+      },
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s25/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "The National Board may lay down such other conditions as it deems fit in the interests of the Pre-implantation Genetic testing.",
+       "pdf_page": 16
+      },
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s25/explanation-1",
+       "kind": "explanation",
+       "text": "For the purposes of this section, the expression— (i) “Pre-implantation Genetic Diagnosis” means the genetic diagnosis when one or both genetic parents has a known genetic abnormality and testing is performed on an embryo to determine if it also carries a genetic abnormality; and (ii) “Pre-implantation Genetic testing” means a technique used to identify genetic defects in embryos created through in-vitro fertilisation before pregnancy.",
+       "pdf_page": 16
+      }
+     ]
+    },
+    {
+     "id": "assisted-reproductive-technology-regulation-2021/s26",
+     "kind": "section",
+     "number": "26",
+     "heading": "Sex selection",
+     "pdf_page": 16,
+     "children": [
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s26/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "Subject to the provisions of the Pre-conception and Pre-natal Diagnostic Techniques (Prohibition of Sex Selection) Act, 1994, (57 of 1994) the clinic shall not offer to provide a couple or woman with a child of a pre-determined sex.",
+       "pdf_page": 16
+      },
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s26/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "It is prohibited for anyone to do any act, at any stage, to determine the sex of the child to be born through the process of assisted reproductive technology to separate, or yield fractions enriched in sperm of X or Y variations.",
+       "pdf_page": 16
+      },
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s26/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "A person shall not knowingly provide, prescribe or administer anything that shall ensure or increase the probability that an embryo shall be of a particular sex, or that shall identify the sex of an in-vitro embryo, except to diagnose, prevent or treat a sex-linked disorder or disease.",
+       "pdf_page": 16
+      }
+     ]
+    },
+    {
+     "id": "assisted-reproductive-technology-regulation-2021/s27",
+     "kind": "section",
+     "number": "27",
+     "heading": "Sourcing of gametes by assisted reproductive technology banks",
+     "pdf_page": 16,
+     "children": [
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s27/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The screening of gamete donors, the collection, screening and storage of semen; and provision of oocyte donor, shall be done only by a bank registered as an independent entity under the provisions of this Act.",
+       "pdf_page": 16
+      },
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s27/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The banks shall—",
+       "pdf_page": 16,
+       "children": [
+        {
+         "id": "assisted-reproductive-technology-regulation-2021/s27/2/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "obtain semen from males between twenty-one years of age and fifty-five years of age, both inclusive;",
+         "pdf_page": 16
+        },
+        {
+         "id": "assisted-reproductive-technology-regulation-2021/s27/2/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "obtain oocytes from females between twenty-three years of age and thirty-five years of age; and",
+         "pdf_page": 16
+        },
+        {
+         "id": "assisted-reproductive-technology-regulation-2021/s27/2/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "examine the donors for such diseases, as may be prescribed.",
+         "pdf_page": 16
+        }
+       ]
+      },
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s27/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "A bank shall not supply the sperm or oocyte of a single donor to more than one commissioning couple.",
+       "pdf_page": 16
+      },
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s27/4",
+       "kind": "subsection",
+       "number": "4",
+       "text": "An oocyte donor shall donate oocytes only once in her life and not more than seven oocyte shall be retrieved from the oocyte donor.",
+       "pdf_page": 17
+      },
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s27/5",
+       "kind": "subsection",
+       "number": "5",
+       "text": "All unused oocytes shall be preserved by the banks for use on the same recipient, or given for research to an organisation registered under this Act after seeking written consent from the commissioning couple.",
+       "pdf_page": 17
+      },
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s27/6",
+       "kind": "subsection",
+       "number": "6",
+       "text": "A bank shall obtain all necessary information in respect of a sperm or oocyte donor, including the name, Aadhaar number as defined in clause (a) of section 2 of the Aadhaar (Targeted Delivery of Financial and other Subsidies, Benefits and Services) Act, 2016, address and any other details of such donor, in such manner as may be prescribed, and shall undertake in writing from such donor about the confidentiality of such information.",
+       "pdf_page": 17
+      },
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s27/explanation-1",
+       "kind": "explanation",
+       "text": "For the purposes of this section, the expressions— (i) “retrieval” means a procedure of removing oocytes from the ovaries of a woman; (ii) “screening” means the genetic test performed on embryos produced through in-vitro fertilisation.",
+       "pdf_page": 17
+      }
+     ]
+    },
+    {
+     "id": "assisted-reproductive-technology-regulation-2021/s28",
+     "kind": "section",
+     "number": "28",
+     "heading": "Storage and handling of human gametes and embryos",
+     "pdf_page": 17,
+     "children": [
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s28/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The standards for the storage and handling of gametes, gonadal tissues and human embryos in respect of their security, recording and identification shall be such as may be prescribed.",
+       "pdf_page": 17
+      },
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s28/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The gamete of a donor or embryo shall be stored for a period of not more than ten years and at the end of such period such gamete or embryo shall be allowed to perish or be donated to a research organisation registered under this Act for research purposes with the consent of the commissioning couple or individual, in such manner as may be prescribed.",
+       "pdf_page": 17
+      }
+     ]
+    },
+    {
+     "id": "assisted-reproductive-technology-regulation-2021/s29",
+     "kind": "section",
+     "number": "29",
+     "heading": "Restriction on sale, etc., of human gametes, zygotes and embryos",
+     "text": "The sale, transfer or use of gametes, zygotes and embryos, or any part thereof or information related thereto, directly or indirectly to any party within or outside India shall be prohibited except in the case of transfer of own gametes and embryos for personal use with the permission of the National Board.",
+     "pdf_page": 17,
+     "children": [
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s29/explanation-1",
+       "kind": "explanation",
+       "text": "For the purposes of this section, the expression “zygote” means the fertilised oocyte prior to the first cell division.",
+       "pdf_page": 17
+      }
+     ]
+    },
+    {
+     "id": "assisted-reproductive-technology-regulation-2021/s30",
+     "kind": "section",
+     "number": "30",
+     "heading": "Research on human gametes and embryos",
+     "pdf_page": 17,
+     "children": [
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s30/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The use of any human gametes and embryos or their transfer to any country outside India for research shall be absolutely prohibited.",
+       "pdf_page": 17
+      },
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s30/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The research on human gamete or embryo within India shall be performed in such manner as may be prescribed.",
+       "pdf_page": 17
+      }
+     ]
+    },
+    {
+     "id": "assisted-reproductive-technology-regulation-2021/s31",
+     "kind": "section",
+     "number": "31",
+     "heading": "Rights of child born through assisted reproductive technology",
+     "pdf_page": 17,
+     "children": [
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s31/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The child born through assisted reproductive technology shall be deemed to be a biological child of the commissioning couple and the said child shall be entitled to all the rights and privileges available to a natural child only from the commissioning couple under any law for the time being in force.",
+       "pdf_page": 17
+      },
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s31/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "A donor shall relinquish all parental rights over the child or children which may be born from his or her gamete.",
+       "pdf_page": 17
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "assisted-reproductive-technology-regulation-2021/ch5",
+   "kind": "chapter",
+   "number": "V",
+   "heading": "OFFENCES AND PENALTIES",
+   "pdf_page": 18,
+   "children": [
+    {
+     "id": "assisted-reproductive-technology-regulation-2021/s32",
+     "kind": "section",
+     "number": "32",
+     "heading": "Sex selective assisted reproductive technology",
+     "pdf_page": 18,
+     "children": [
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s32/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The clinic, or bank or agent thereof, shall not issue, publish, distribute, communicate or cause to be issued, published, distributed or communicated any advertisement in any manner including internet, regarding facilities of sex selective assisted reproductive technology.",
+       "pdf_page": 18
+      },
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s32/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Whoever contravenes the provisions of sub-section (1) shall be punishable with imprisonment for a term which shall not be less than five years but may extend to ten years or with fine which shall not be less than ten lakh rupees but may extend to twenty-five lakh rupees or with both.",
+       "pdf_page": 18
+      }
+     ]
+    },
+    {
+     "id": "assisted-reproductive-technology-regulation-2021/s33",
+     "kind": "section",
+     "number": "33",
+     "heading": "Offences and penalties",
+     "pdf_page": 18,
+     "children": [
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s33/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "Any medical geneticist, gynaecologist, registered medical practitioner or any person shall not—",
+       "pdf_page": 18,
+       "children": [
+        {
+         "id": "assisted-reproductive-technology-regulation-2021/s33/1/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "abandon, disown or exploit or cause to be abandoned, disowned or exploited in any form the child or children born through assisted reproductive technology;",
+         "pdf_page": 18
+        },
+        {
+         "id": "assisted-reproductive-technology-regulation-2021/s33/1/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "sell human embryos or gametes, run an agency, a racket or an organisation for selling, purchasing or trading in human embryos or gametes;",
+         "pdf_page": 18
+        },
+        {
+         "id": "assisted-reproductive-technology-regulation-2021/s33/1/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "import or help in getting imported in whatsoever manner, the human embryos or human gametes;",
+         "pdf_page": 18
+        },
+        {
+         "id": "assisted-reproductive-technology-regulation-2021/s33/1/d",
+         "kind": "clause",
+         "number": "d",
+         "text": "exploit the commissioning couple, woman or the gamete donor in any form;",
+         "pdf_page": 18
+        },
+        {
+         "id": "assisted-reproductive-technology-regulation-2021/s33/1/e",
+         "kind": "clause",
+         "number": "e",
+         "text": "transfer human embryo into a male person or an animal;",
+         "pdf_page": 18
+        },
+        {
+         "id": "assisted-reproductive-technology-regulation-2021/s33/1/f",
+         "kind": "clause",
+         "number": "f",
+         "text": "sell any human embryo or gamete for the purpose of research; or",
+         "pdf_page": 18
+        },
+        {
+         "id": "assisted-reproductive-technology-regulation-2021/s33/1/g",
+         "kind": "clause",
+         "number": "g",
+         "text": "use any intermediates to obtain gamete donors or purchase gamete donors.",
+         "pdf_page": 18
+        }
+       ]
+      },
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s33/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Whoever contravenes the provisions of clauses (a) to (g) of sub-section (1), shall be punishable with a fine which shall not be less than five lakh rupees but may extend to ten lakh rupees for the first contravention and for subsequent contravention, shall be punishable with imprisonment for a term which shall not be less than three years but may extend to eight years and with fine which shall not be less than ten lakh rupees but may extend to twenty lakh rupees.",
+       "pdf_page": 18
+      }
+     ]
+    },
+    {
+     "id": "assisted-reproductive-technology-regulation-2021/s34",
+     "kind": "section",
+     "number": "34",
+     "heading": "Punishment for contravention of provisions of Act or rules for which no specific punishment is provided",
+     "text": "Whoever contravenes any of the provisions of this Act or any rules made thereunder, for which no penalty has been provided in this Act shall be punishable as per sub-section (2) of section 33.",
+     "pdf_page": 18
+    },
+    {
+     "id": "assisted-reproductive-technology-regulation-2021/s35",
+     "kind": "section",
+     "number": "35",
+     "heading": "Cognizance of offences",
+     "pdf_page": 18,
+     "children": [
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s35/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "No court shall take cognizance of any offence punishable under this Act, save on a complaint made by the National Board or the State Board or by an officer authorised by it.",
+       "pdf_page": 18
+      },
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s35/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "No court inferior to that of a Metropolitan Magistrate or a Judicial Magistrate of the first class shall try any offence punishable under this Act.",
+       "pdf_page": 18
+      }
+     ]
+    },
+    {
+     "id": "assisted-reproductive-technology-regulation-2021/s36",
+     "kind": "section",
+     "number": "36",
+     "heading": "Offences to be cognizable and bailable",
+     "text": "Notwithstanding anything contained in the Code of Crimincal Procedure, 1973 (2 of 1974), all the offences under this Act shall be cognizable and bailable.",
+     "pdf_page": 18
+    },
+    {
+     "id": "assisted-reproductive-technology-regulation-2021/s37",
+     "kind": "section",
+     "number": "37",
+     "heading": "Offences by clinics or banks",
+     "pdf_page": 19,
+     "children": [
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s37/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "Where an offence under this Act has been committed by any clinic or bank, the executive head of such clinic or bank shall be deemed to be guilty of an offence and shall be liable to be proceeded against and punished accordingly unless he proves that the offence was committed without his knowledge or that he had exercised all due diligence to prevent the commission of such offence.",
+       "pdf_page": 19
+      },
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s37/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Notwithstanding anything contained in sub-section (1), where an offence under this Act has been committed by any clinic or bank and it is proved that the offence has been committed with the consent or connivance of, or is attributable to any neglect on the part of any officer, other than the executive head of the clinic or bank, such officer shall also be deemed to be guilty of that offence and shall be liable to be proceeded against and punished accordingly.",
+       "pdf_page": 19
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "assisted-reproductive-technology-regulation-2021/ch6",
+   "kind": "chapter",
+   "number": "VI",
+   "heading": "MISCELLANEOUS",
+   "pdf_page": 19,
+   "children": [
+    {
+     "id": "assisted-reproductive-technology-regulation-2021/s38",
+     "kind": "section",
+     "number": "38",
+     "heading": "Power of Central Government to issue directions to National Board, National Registry and appropriate authority",
+     "pdf_page": 19,
+     "children": [
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s38/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The Central Government may, from time to time issue to the National Board, the National Registry and the appropriate authority with respect to the Union territory, such directions as it may think necessary in the interest of the sovereignty and integrity of India, security of the State, friendly relation with foreign States, public order, decency or morality.",
+       "pdf_page": 19
+      },
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s38/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Without prejudice to the foregoing provisions of this Act, the National Board, the National Registry and the appropriate authority shall, in exercise of its powers or the performance of its functions under this Act, be bound by such directions on questions of policy as the Central Government or the State Government, as the case may be, may give in writing to it from time to time:",
+       "pdf_page": 19,
+       "children": [
+        {
+         "id": "assisted-reproductive-technology-regulation-2021/s38/2/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that the National Board shall, as far as practicable, be given an opportunity to express its views before any direction is given under sub-section (1).",
+         "pdf_page": 19
+        }
+       ]
+      },
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s38/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "If any dispute arises between the Central Government and the National Board as to whether a question is or is not a question of policy, the decision of the Central Government shall be final.",
+       "pdf_page": 19
+      }
+     ]
+    },
+    {
+     "id": "assisted-reproductive-technology-regulation-2021/s39",
+     "kind": "section",
+     "number": "39",
+     "heading": "Power of State Government to issue directions to State Board, etc",
+     "pdf_page": 19,
+     "children": [
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s39/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The State Government may, from time to time issue to the State Board and to the appropriate authority with respect to the State Government such directions as it may think necessary in the interest of the sovereignty and integrity of India, security of the State, friendly relation with foreign States, public order, decency or morality.",
+       "pdf_page": 19
+      },
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s39/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Without prejudice to the foregoing provisions of this Act, the State Board and the appropriate authority shall, in exercise of its powers or the performance of its functions under this Act, be bound by such directions on questions of policy as the State Government may give in writing to it from time to time:",
+       "pdf_page": 19,
+       "children": [
+        {
+         "id": "assisted-reproductive-technology-regulation-2021/s39/2/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that the State Board and the appropriate authority shall, as far as practicable, be given an opportunity to express its views before any direction is given under sub-section (1).",
+         "pdf_page": 19
+        }
+       ]
+      },
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s39/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "If any dispute arises between the State Government and the State Board as to whether a question is or is not a question of policy, the decision of the State Government shall be final.",
+       "pdf_page": 20
+      }
+     ]
+    },
+    {
+     "id": "assisted-reproductive-technology-regulation-2021/s40",
+     "kind": "section",
+     "number": "40",
+     "heading": "Power to search and seize records, etc",
+     "pdf_page": 20,
+     "children": [
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s40/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "If the National Board, the National Registry or the State Board has reason to believe that an offence under this Act has been or is being committed at any facility using assisted reproductive technology, such Board or any officer authorised in this behalf may, subject to such rules as may be prescribed, enter and search at all reasonable times with such assistance, if any, as such Board or officer considers necessary, such facility using assisted reproductive technology and examine any record, register, document, book, pamphlet, advertisement or any other material object found therein and seize the same, if the said Board has reason to believe that it may furnish evidence of the commission of an offence punishable under this Act.",
+       "pdf_page": 20
+      },
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s40/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The provisions of the Code of Criminal Procedure, 1973 (2 of 1974), relating to searches and seizures shall, so far as may be, apply to every search or seizure made under this Act.",
+       "pdf_page": 20
+      }
+     ]
+    },
+    {
+     "id": "assisted-reproductive-technology-regulation-2021/s41",
+     "kind": "section",
+     "number": "41",
+     "heading": "Protection of action taken in good faith",
+     "text": "No suit, prosecution or other legal proceeding shall lie against the Central Government or the State Government or the National Board or the National Registry or the State Board or the appropriate authority or any other officer authorised by the Central Government or the State Government or the National Board or the National Registry or the State Board or the appropriate authority for anything which is done in good faith or intended to be done in pursuance of the provisions of this Act or the rules or regulations made thereunder.",
+     "pdf_page": 20
+    },
+    {
+     "id": "assisted-reproductive-technology-regulation-2021/s42",
+     "kind": "section",
+     "number": "42",
+     "heading": "Power to make rules",
+     "pdf_page": 20,
+     "children": [
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s42/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The Central Government may by notification make rules for carrying out the provisions of this Act.",
+       "pdf_page": 20
+      },
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s42/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "In particular, and without prejudice to the generality of the foregoing power, such rules may provide for—",
+       "pdf_page": 20,
+       "children": [
+        {
+         "id": "assisted-reproductive-technology-regulation-2021/s42/2/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "the other powers and functions of the National Board under clause (g) of section 5;",
+         "pdf_page": 20
+        },
+        {
+         "id": "assisted-reproductive-technology-regulation-2021/s42/2/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "the other powers and functions of the State Board under clause (b) of sub-section (2) of section 8;",
+         "pdf_page": 20
+        },
+        {
+         "id": "assisted-reproductive-technology-regulation-2021/s42/2/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "the terms of office and other conditions of service of scientific, technical and other employees of the National Registry under section 10;",
+         "pdf_page": 20
+        },
+        {
+         "id": "assisted-reproductive-technology-regulation-2021/s42/2/d",
+         "kind": "clause",
+         "number": "d",
+         "text": "the other functions of the National Registry under clause (d) of section 11;",
+         "pdf_page": 20
+        },
+        {
+         "id": "assisted-reproductive-technology-regulation-2021/s42/2/e",
+         "kind": "clause",
+         "number": "e",
+         "text": "the other functions of the appropriate authority under clause (h) of section 13;",
+         "pdf_page": 20
+        },
+        {
+         "id": "assisted-reproductive-technology-regulation-2021/s42/2/f",
+         "kind": "clause",
+         "number": "f",
+         "text": "the other powers to be exercised by the appropriate authority under clause (d) of sub-section (1) of section 14;",
+         "pdf_page": 20
+        },
+        {
+         "id": "assisted-reproductive-technology-regulation-2021/s42/2/g",
+         "kind": "clause",
+         "number": "g",
+         "text": "the format for granting of licences to the clinic or bank by the appropriate authority under sub-section (2) of section 14;",
+         "pdf_page": 20
+        },
+        {
+         "id": "assisted-reproductive-technology-regulation-2021/s42/2/h",
+         "kind": "clause",
+         "number": "h",
+         "text": "the form and manner in which an application shall be made for registration and fee payable thereof under sub-section (2) of section 15;",
+         "pdf_page": 20
+        },
+        {
+         "id": "assisted-reproductive-technology-regulation-2021/s42/2/i",
+         "kind": "clause",
+         "number": "i",
+         "text": "the facilities and equipments to be provided and maintained by the clinics and banks under sub-section (4) of section 15;",
+         "pdf_page": 20
+        },
+        {
+         "id": "assisted-reproductive-technology-regulation-2021/s42/2/j",
+         "kind": "clause",
+         "number": "j",
+         "text": "the conditions, form and fee for application of renewal of the registration of clinic or bank under section 17;",
+         "pdf_page": 21
+        },
+        {
+         "id": "assisted-reproductive-technology-regulation-2021/s42/2/k",
+         "kind": "clause",
+         "number": "k",
+         "text": "the manner in which an appeal may be preferred to the State Government or the Central Government under section 19;",
+         "pdf_page": 21
+        },
+        {
+         "id": "assisted-reproductive-technology-regulation-2021/s42/2/l",
+         "kind": "clause",
+         "number": "l",
+         "text": "the criteria for availing the assisted reproductive technology procedures under clause (a) of section 21;",
+         "pdf_page": 21
+        },
+        {
+         "id": "assisted-reproductive-technology-regulation-2021/s42/2/m",
+         "kind": "clause",
+         "number": "m",
+         "text": "the medical examination of the diseases with respect to which the donor shall be tested under clause (b) of section 21;",
+         "pdf_page": 21
+        },
+        {
+         "id": "assisted-reproductive-technology-regulation-2021/s42/2/n",
+         "kind": "clause",
+         "number": "n",
+         "text": "the manner of making a complaint before a grievance cell and the mechanism adopted by the clinic under clause (f) of section 21;",
+         "pdf_page": 21
+        },
+        {
+         "id": "assisted-reproductive-technology-regulation-2021/s42/2/o",
+         "kind": "clause",
+         "number": "o",
+         "text": "the manner of providing information by the clinics and banks to the National Registry under clause (j) of section 21;",
+         "pdf_page": 21
+        },
+        {
+         "id": "assisted-reproductive-technology-regulation-2021/s42/2/p",
+         "kind": "clause",
+         "number": "p",
+         "text": "the amount of insurance coverage for oocyte donor under clause (b) of sub-section (1) of section 22;",
+         "pdf_page": 21
+        },
+        {
+         "id": "assisted-reproductive-technology-regulation-2021/s42/2/q",
+         "kind": "clause",
+         "number": "q",
+         "text": "the manner of maintaining the records by the clinics and banks under clause (a) of section 23;",
+         "pdf_page": 21
+        },
+        {
+         "id": "assisted-reproductive-technology-regulation-2021/s42/2/r",
+         "kind": "clause",
+         "number": "r",
+         "text": "the manner of collection of gametes posthumously under clause (f) of section 24;",
+         "pdf_page": 21
+        },
+        {
+         "id": "assisted-reproductive-technology-regulation-2021/s42/2/s",
+         "kind": "clause",
+         "number": "s",
+         "text": "the other duties of clinics under clause (h) of section 24;",
+         "pdf_page": 21
+        },
+        {
+         "id": "assisted-reproductive-technology-regulation-2021/s42/2/t",
+         "kind": "clause",
+         "number": "t",
+         "text": "the examination of the donors by the assisted reproductive technology banks for diseases under clause (c) of sub-section (2) of section 27;",
+         "pdf_page": 21
+        },
+        {
+         "id": "assisted-reproductive-technology-regulation-2021/s42/2/u",
+         "kind": "clause",
+         "number": "u",
+         "text": "the manner of obtaining information in respect of a sperm or oocyte donor by a bank under sub-section (6) of section 27;",
+         "pdf_page": 21
+        },
+        {
+         "id": "assisted-reproductive-technology-regulation-2021/s42/2/v",
+         "kind": "clause",
+         "number": "v",
+         "text": "the standards for the storage and handling of gametes, human embryos in respect of their security, recording and identification under sub-section (1) of section 28;",
+         "pdf_page": 21
+        },
+        {
+         "id": "assisted-reproductive-technology-regulation-2021/s42/2/w",
+         "kind": "clause",
+         "number": "w",
+         "text": "the manner of obtaining the consent of the commissioning couple or individual for perishing or donating the gametes of a donor or embryo under sub-section (2) of section 28;",
+         "pdf_page": 21
+        },
+        {
+         "id": "assisted-reproductive-technology-regulation-2021/s42/2/x",
+         "kind": "clause",
+         "number": "x",
+         "text": "the manner of performing research on human gametes or embryo within India under sub-section (2) of section 30;",
+         "pdf_page": 21
+        },
+        {
+         "id": "assisted-reproductive-technology-regulation-2021/s42/2/y",
+         "kind": "clause",
+         "number": "y",
+         "text": "the manner of entry and search by the National Board, the National Registry or the State Board or any officer authorised by it under sub-section (1) of section 40;",
+         "pdf_page": 21
+        },
+        {
+         "id": "assisted-reproductive-technology-regulation-2021/s42/2/z",
+         "kind": "clause",
+         "number": "z",
+         "text": "any other matter which is to be, or may be prescribed, or in respect of which provision is to be made by rules.",
+         "pdf_page": 21
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "assisted-reproductive-technology-regulation-2021/s43",
+     "kind": "section",
+     "number": "43",
+     "heading": "Power to make regulations",
+     "pdf_page": 21,
+     "children": [
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s43/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The National Board may, with the prior approval of the Central Government, by notification make regulations consistent with this Act and the rules made thereunder to carry out the provisions of the Act;",
+       "pdf_page": 21
+      },
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s43/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "In particular, and without prejudice to the generality of the foregoing power, such regulations may provide for—",
+       "pdf_page": 21,
+       "children": [
+        {
+         "id": "assisted-reproductive-technology-regulation-2021/s43/2/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "the manner of retrieving the oocytes under clause (a) of section 24;",
+         "pdf_page": 21
+        },
+        {
+         "id": "assisted-reproductive-technology-regulation-2021/s43/2/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "the manner of placing the oocytes or embryos in the uterus of a woman under clause (b) of section 24; and",
+         "pdf_page": 22
+        },
+        {
+         "id": "assisted-reproductive-technology-regulation-2021/s43/2/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "any other matter which is required to be, specified by regulations or in respect of which provision is to be made by regulations.",
+         "pdf_page": 22
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "assisted-reproductive-technology-regulation-2021/s44",
+     "kind": "section",
+     "number": "44",
+     "heading": "Laying of rules, regulations and notifications",
+     "text": "Every rule or regulation made and notification issued under this Act shall be laid, as soon as may be after it is made or issued, before each House of Parliament, while it is in session, for a total period of thirty days which may be comprised in one session or in two or more successive sessions, and if, before the expiry of the session immediately following the session or the successive sessions aforesaid, both Houses agree in making any modification in the rules or regulations or notifications, as the case may be or both Houses agree that the rules or regulations or notifications, as the case may be, should not be made or issued, such rules or regulations or notifications, as the case may be, shall thereafter have effect only in such modified form or be of no effect, as the case may be; so, however, that any such modification or annulment shall be without prejudice to the validity of anything previously done under that rule or regulation or notification, as the case may be.",
+     "pdf_page": 22
+    },
+    {
+     "id": "assisted-reproductive-technology-regulation-2021/s45",
+     "kind": "section",
+     "number": "45",
+     "heading": "Application of other laws not barred",
+     "text": "The provisions of this Act shall be in addition to, and not in derogation of, the provisions of the Pre-conception and Pre-natal Diagnostic Techniques (Prohibition of Sex Selection) Act, 1994 (57 of 1994) and the Clinical Establishment (Registration and Regulation) Act, 2010 (23 of 2010) or of any other law for the time being in force.",
+     "pdf_page": 22
+    },
+    {
+     "id": "assisted-reproductive-technology-regulation-2021/s46",
+     "kind": "section",
+     "number": "46",
+     "heading": "Power to remove difficulties",
+     "pdf_page": 22,
+     "children": [
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s46/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "If any difficulty arises in giving effect to the provisions of this Act, the Central Government may, by order published in the Official Gazette, make such provisions not inconsistent with the provisions of this Act as may appear to it to be necessary or expedient for removing the difficulty:",
+       "pdf_page": 22,
+       "children": [
+        {
+         "id": "assisted-reproductive-technology-regulation-2021/s46/1/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that no such order shall be made after the expiry of a period of three years from the date of commencement of this Act.",
+         "pdf_page": 22
+        }
+       ]
+      },
+      {
+       "id": "assisted-reproductive-technology-regulation-2021/s46/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Every order made under this section shall, as soon as may be made, be laid before each House of Parliament.",
+       "pdf_page": 22
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -2586,15 +2586,33 @@
          "pdf_page": 22,
          "amendment_notes": [
           "Ins. by Act 13 of 2021, s. 108 (w.e.f. 1-7-2017)."
+         ],
+         "children": [
+          {
+           "id": "cgst-2017/s7/1/aa/explanation-1",
+           "kind": "explanation",
+           "text": "For the purposes of this clause, it is hereby clarified that, notwithstanding anything contained in any other law for the time being in force or any judgment, decree or order of any Court, tribunal or authority, the person and its members or constituents shall be deemed to be two separate persons and the supply of activities or transactions inter se shall be deemed to take place from one such person to another;",
+           "pdf_page": 22
+          }
          ]
         },
         {
-         "id": "cgst-2017/s7/1/explanation-1",
-         "kind": "explanation",
-         "text": "For the purposes of this clause, it is hereby clarified that, notwithstanding anything contained in any other law for the time being in force or any judgment, decree or order of any Court, tribunal or authority, the person and its members or constituents shall be deemed to be two separate persons and the supply of activities or transactions inter se shall be deemed to take place from one such person to another; (b) import of services for a consideration whether or not in the course or furtherance of business; and (c) the activities specified in Schedule I, made or agreed to be made without a consideration;",
+         "id": "cgst-2017/s7/1/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "import of services for a consideration whether or not in the course or furtherance of business; and",
          "pdf_page": 22,
          "amendment_notes": [
-          "Ins. by Act 31 of 2018, s. 3 (w.e.f. 1-7-2017).",
+          "Ins. by Act 31 of 2018, s. 3 (w.e.f. 1-7-2017)."
+         ]
+        },
+        {
+         "id": "cgst-2017/s7/1/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "the activities specified in Schedule I, made or agreed to be made without a consideration;",
+         "pdf_page": 22,
+         "amendment_notes": [
           "The word “and” omitted by s. 3, ibid. (w.e.f. 1-7-2017).",
           "Cl. (d) omitted by s. 3, ibid. (w.e.f. 1-7-2017)."
          ]
@@ -3639,19 +3657,17 @@
          "pdf_page": 30,
          "amendment_notes": [
           "Ins. by Act 6 of 2022, s. 100 (w.e.f. 1-10-2022)."
-         ],
-         "children": [
-          {
-           "id": "cgst-2017/s16/2/ba/c",
-           "kind": "subclause",
-           "number": "c",
-           "text": "subject to the provisions of section 41 , the tax charged in respect of such supply has been actually paid to the Government, either in cash or through utilisation of input tax credit admissible in respect of the said supply; and",
-           "pdf_page": 30,
-           "amendment_notes": [
-            "Subs. by Act 31 of 2018, s. 8, for “section 41”.",
-            "The words “or section 43A” omitted by Act 6 of 2022, s. 100 (w.e.f. 1-10-2022)."
-           ]
-          }
+         ]
+        },
+        {
+         "id": "cgst-2017/s16/2/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "subject to the provisions of section 41 , the tax charged in respect of such supply has been actually paid to the Government, either in cash or through utilisation of input tax credit admissible in respect of the said supply; and",
+         "pdf_page": 30,
+         "amendment_notes": [
+          "Subs. by Act 31 of 2018, s. 8, for “section 41”.",
+          "The words “or section 43A” omitted by Act 6 of 2022, s. 100 (w.e.f. 1-10-2022)."
          ]
         },
         {
@@ -3910,39 +3926,135 @@
          "kind": "clause",
          "number": "ab",
          "text": "services of general insurance, servicing, repair and maintenance in so far as they relate to motor vehicles, vessels or aircraft referred to in clause (a) or clause (aa):",
-         "pdf_page": 32
+         "pdf_page": 32,
+         "children": [
+          {
+           "id": "cgst-2017/s17/5/ab/proviso-1",
+           "kind": "proviso",
+           "text": "Provided that the input tax credit in respect of such services shall be available— (i) where the motor vehicles, vessels or aircraft referred to in clause (a) or clause (aa) are used for the purposes specified therein; (ii) where received by a taxable person engaged— (I) in the manufacture of such motor vehicles, vessels or aircraft; or (II) in the supply of general insurance services in respect of such motor vehicles, vessels or aircraft insured by him;",
+           "pdf_page": 32
+          }
+         ]
         },
         {
-         "id": "cgst-2017/s17/5/proviso-1",
-         "kind": "proviso",
-         "text": "Provided that the input tax credit in respect of such services shall be available— (i) where the motor vehicles, vessels or aircraft referred to in clause (a) or clause (aa) are used for the purposes specified therein; (ii) where received by a taxable person engaged— (I) in the manufacture of such motor vehicles, vessels or aircraft; or (II) in the supply of general insurance services in respect of such motor vehicles, vessels or aircraft insured by him; (b) the following supply of goods or services or both— (i) food and beverages, outdoor catering, beauty treatment, health services, cosmetic and plastic surgery, leasing, renting or hiring of motor vehicles, vessels or aircraft referred to in clause (a) or clause (aa) except when used for the purposes specified therein, life insurance and health insurance:",
-         "pdf_page": 32
+         "id": "cgst-2017/s17/5/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "the following supply of goods or services or both—",
+         "pdf_page": 33,
+         "children": [
+          {
+           "id": "cgst-2017/s17/5/b/i",
+           "kind": "subclause",
+           "number": "i",
+           "text": "food and beverages, outdoor catering, beauty treatment, health services, cosmetic and plastic surgery, leasing, renting or hiring of motor vehicles, vessels or aircraft referred to in clause (a) or clause (aa) except when used for the purposes specified therein, life insurance and health insurance:",
+           "pdf_page": 33,
+           "children": [
+            {
+             "id": "cgst-2017/s17/5/b/i/proviso-1",
+             "kind": "proviso",
+             "text": "Provided that the input tax credit in respect of such goods or services or both shall be available where an inward supply of such goods or services or both is used by a registered person for making an outward taxable supply of the same category of goods or services or both or as an element of a taxable composite or mixed supply;",
+             "pdf_page": 33
+            }
+           ]
+          },
+          {
+           "id": "cgst-2017/s17/5/b/ii",
+           "kind": "subclause",
+           "number": "ii",
+           "text": "membership of a club, health and fitness centre; and",
+           "pdf_page": 33
+          },
+          {
+           "id": "cgst-2017/s17/5/b/iii",
+           "kind": "subclause",
+           "number": "iii",
+           "text": "travel benefits extended to employees on vacation such as leave or home travel concession:",
+           "pdf_page": 33
+          },
+          {
+           "id": "cgst-2017/s17/5/b/proviso-1",
+           "kind": "proviso",
+           "text": "Provided that the input tax credit in respect of such goods or services or both shall be available, where it is obligatory for an employer to provide the same to its employees under any law for the time being in force.",
+           "pdf_page": 33
+          }
+         ]
         },
         {
-         "id": "cgst-2017/s17/5/proviso-2",
-         "kind": "proviso",
-         "text": "Provided that the input tax credit in respect of such goods or services or both shall be available where an inward supply of such goods or services or both is used by a registered person for making an outward taxable supply of the same category of goods or services or both or as an element of a taxable composite or mixed supply; (ii) membership of a club, health and fitness centre; and (iii) travel benefits extended to employees on vacation such as leave or home travel concession:",
+         "id": "cgst-2017/s17/5/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "works contract services when supplied for construction of an immovable property (other than plant and machinery) except where it is an input service for further supply of works contract service;",
          "pdf_page": 33
         },
         {
-         "id": "cgst-2017/s17/5/proviso-3",
-         "kind": "proviso",
-         "text": "Provided that the input tax credit in respect of such goods or services or both shall be available, where it is obligatory for an employer to provide the same to its employees under any law for the time being in force. (c) works contract services when supplied for construction of an immovable property (other than plant and machinery) except where it is an input service for further supply of works contract service; (d) goods or services or both received by a taxable person for construction of an immovable property (other than plant and machinery) on his own account including when such goods or services or both are used in the course or furtherance of business. Explanation.1––For the purposes of clauses (c) and (d), the expression “construction” includes re-construction, renovation, additions or alterations or repairs, to the extent of capitalisation, to the said immovable property;",
+         "id": "cgst-2017/s17/5/d",
+         "kind": "clause",
+         "number": "d",
+         "text": "goods or services or both received by a taxable person for construction of an immovable property (other than plant and machinery) on his own account including when such goods or services or both are used in the course or furtherance of business. Explanation.1––For the purposes of clauses (c) and (d), the expression “construction” includes re-construction, renovation, additions or alterations or repairs, to the extent of capitalisation, to the said immovable property;",
          "pdf_page": 33,
          "amendment_notes": [
           "Subs. by Act 7 of 2025, s. 124(i), for “plant or machinery” (w.e.f. 01-07-2017).",
           "Explanation numbered as Explanation 1 by s. 124(ii), ibid. (w.e.f. 01-10-2025)."
+         ],
+         "children": [
+          {
+           "id": "cgst-2017/s17/5/d/explanation-2",
+           "kind": "explanation",
+           "number": "2",
+           "text": "For the purposes of clause (d), it is hereby clarified that notwithstanding anything to the contrary contained in any judgment, decree or order of any court, tribunal, or other authority, any reference to “plant or machinery” shall be construed and shall always be deemed to have been construed as a reference to “plant and machinery”;",
+           "pdf_page": 33,
+           "amendment_notes": [
+            "Ins. by s. 124(ii), ibid. (w.e.f. 01-10-2025)."
+           ]
+          }
          ]
         },
         {
-         "id": "cgst-2017/s17/5/explanation-2",
-         "kind": "explanation",
-         "number": "2",
-         "text": "For the purposes of clause (d), it is hereby clarified that notwithstanding anything to the contrary contained in any judgment, decree or order of any court, tribunal, or other authority, any reference to “plant or machinery” shall be construed and shall always be deemed to have been construed as a reference to “plant and machinery”; (e) goods or services or both on which tax has been paid under section 10; (f) goods or services or both received by a non-resident taxable person except on goods imported by him; (fa) goods or services or both received by a taxable person, which are used or intended to be used for activities relating to his obligations under corporate social responsibility referred to in section 135 of the Companies Act, 2013 (18 of 2013); (g) goods or services or both used for personal consumption; (h) goods lost, stolen, destroyed, written off or disposed of by way of gift or free samples; and (i) any tax paid in accordance with the provisions of section 74 in respect of any period up to Financial Year 2023-24.",
+         "id": "cgst-2017/s17/5/e",
+         "kind": "clause",
+         "number": "e",
+         "text": "goods or services or both on which tax has been paid under section 10;",
+         "pdf_page": 33
+        },
+        {
+         "id": "cgst-2017/s17/5/f",
+         "kind": "clause",
+         "number": "f",
+         "text": "goods or services or both received by a non-resident taxable person except on goods imported by him;",
+         "pdf_page": 33
+        },
+        {
+         "id": "cgst-2017/s17/5/fa",
+         "kind": "clause",
+         "number": "fa",
+         "text": "goods or services or both received by a taxable person, which are used or intended to be used for activities relating to his obligations under corporate social responsibility referred to in section 135 of the Companies Act, 2013 (18 of 2013);",
          "pdf_page": 33,
          "amendment_notes": [
-          "Ins. by s. 124(ii), ibid. (w.e.f. 01-10-2025).",
-          "Ins. by Act 8 of 2023, s. 139 (w.e.f. 1-10-2023).",
+          "Ins. by Act 8 of 2023, s. 139 (w.e.f. 1-10-2023)."
+         ]
+        },
+        {
+         "id": "cgst-2017/s17/5/g",
+         "kind": "clause",
+         "number": "g",
+         "text": "goods or services or both used for personal consumption;",
+         "pdf_page": 33
+        },
+        {
+         "id": "cgst-2017/s17/5/h",
+         "kind": "clause",
+         "number": "h",
+         "text": "goods lost, stolen, destroyed, written off or disposed of by way of gift or free samples; and",
+         "pdf_page": 33
+        },
+        {
+         "id": "cgst-2017/s17/5/i",
+         "kind": "clause",
+         "number": "i",
+         "text": "any tax paid in accordance with the provisions of section 74 in respect of any period up to Financial Year 2023-24.",
+         "pdf_page": 34,
+         "amendment_notes": [
           "Subs. by Act 15 of 2024, s. 119, or “sections 74, 129 and 130” (w.e.f. 1-11-2024)."
          ]
         }
@@ -7025,17 +7137,17 @@
          "pdf_page": 60,
          "amendment_notes": [
           "Ins. by Act 6 of 2022, s. 113 (w.e.f. 1-10-2022)."
-         ],
+         ]
+        },
+        {
+         "id": "cgst-2017/s54/2-2/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "in the case of services exported out of India where a refund of tax paid is available in respect of services themselves or, as the case may be, the inputs or input services used in such services, the date of––",
+         "pdf_page": 60,
          "children": [
           {
-           "id": "cgst-2017/s54/2-2/ba/c",
-           "kind": "subclause",
-           "number": "c",
-           "text": "in the case of services exported out of India where a refund of tax paid is available in respect of services themselves or, as the case may be, the inputs or input services used in such services, the date of––",
-           "pdf_page": 60
-          },
-          {
-           "id": "cgst-2017/s54/2-2/ba/i",
+           "id": "cgst-2017/s54/2-2/c/i",
            "kind": "subclause",
            "number": "i",
            "text": "receipt of payment in convertible foreign exchange or in Indian rupees wherever permitted by the Reserve Bank of India, where the supply of services had been completed prior to the receipt of such payment; or",
@@ -7045,7 +7157,7 @@
            ]
           },
           {
-           "id": "cgst-2017/s54/2-2/ba/ii",
+           "id": "cgst-2017/s54/2-2/c/ii",
            "kind": "subclause",
            "number": "ii",
            "text": "issue of invoice, where payment for the services had been received in advance prior to the date of issue of the invoice;",

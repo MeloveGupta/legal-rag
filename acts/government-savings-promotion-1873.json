@@ -1,0 +1,1206 @@
+{
+ "id": "government-savings-promotion-1873",
+ "title": "The Government Savings Promotion Act, 1873",
+ "cite_as": "Government Savings Promotion Act, 1873",
+ "aliases": [
+  "Government Savings Promotion Act"
+ ],
+ "act_number": "5 of 1873",
+ "year": 1873,
+ "status": "in_force",
+ "in_force_from": "1873-01-28",
+ "source": {
+  "url": "https://indiacode.gov.in/server/api/core/bitstreams/fa0593f2-2c5a-4a63-af71-f80eaf760e0a/content",
+  "publisher": "India Code, Legislative Department, Government of India",
+  "sha256": "11914bcdb8ded2abee8bb4399261d9bfc356687ad757a4fd7a8f696487375a6f",
+  "retrieved_on": "2026-12-24"
+ },
+ "printed_contents": [
+  {
+   "number": "1",
+   "heading": "Short title. Local extent"
+  },
+  {
+   "number": "2",
+   "heading": "[Omitted.]"
+  },
+  {
+   "number": "3",
+   "heading": "Definitions"
+  },
+  {
+   "number": "3A",
+   "heading": "Framing of Savings Schemes"
+  },
+  {
+   "number": "3B",
+   "heading": "Deposit by minor. Deposits belonging to the Estates of deceased Persons"
+  },
+  {
+   "number": "4",
+   "heading": "Nomination by depositor"
+  },
+  {
+   "number": "4A",
+   "heading": "Payment on death of depositor"
+  },
+  {
+   "number": "5",
+   "heading": "Payment to be a discharge. Saving of right of executor. Saving of right of creditor"
+  },
+  {
+   "number": "6",
+   "heading": "Security for due administration"
+  },
+  {
+   "number": "7",
+   "heading": "Power to administer oath. Penalty for false statements"
+  },
+  {
+   "number": "7A",
+   "heading": "Power to call for information"
+  },
+  {
+   "number": "8",
+   "heading": "Deposit when excluded in computing court fees"
+  },
+  {
+   "number": "9",
+   "heading": "[Omitted.]"
+  },
+  {
+   "number": "10",
+   "heading": "Payment of deposits to minor or guardian"
+  },
+  {
+   "number": "11",
+   "heading": "[Omitted.]"
+  },
+  {
+   "number": "12",
+   "heading": "Payment of deposits belonging to lunatics"
+  },
+  {
+   "number": "12A",
+   "heading": "Operation of account by differently abled persons. [Omitted.]"
+  },
+  {
+   "number": "13",
+   "heading": "[Omitted.]"
+  },
+  {
+   "number": "14",
+   "heading": "Protection of action taken in good faith"
+  },
+  {
+   "number": "14A",
+   "heading": "Protection against attachment"
+  },
+  {
+   "number": "15",
+   "heading": "Power to make rules"
+  },
+  {
+   "number": "16",
+   "heading": "Repeal and savings"
+  }
+ ],
+ "provisions": [
+  {
+   "id": "government-savings-promotion-1873/preamble",
+   "kind": "preamble",
+   "text": "Preamble.—WHEREAS it is expedient to amend the law relating to the payment of deposits in Government Savings Banks; It is hereby enacted as follows:— Preliminary",
+   "pdf_page": 2
+  },
+  {
+   "id": "government-savings-promotion-1873/s1",
+   "kind": "section",
+   "number": "1",
+   "heading": "Short title",
+   "text": "This Act may be called the Government Savings Promotion Act, 1873. Local extent.—It extends to the whole of India .",
+   "pdf_page": 2,
+   "amendment_notes": [
+    "Subs. by s. 115, ibid., for “Banks” (w.e.f. 1-4-2018).",
+    "Subs. by the A.O.1950, for “all the Provinces of India” which had been subs, by the A. O. 1948, for “the whole of British India”.",
+    "The words “except the State of Jammu and Kashmir” which were subs. by Act 3 of 1951, for “except Part B States” omitted by Act 62 of 1956, s. 2 and Sch.",
+    "The commencement clause rep. by Act 16 of 1874, s. 1 and Sch., Pt. I."
+   ]
+  },
+  {
+   "id": "government-savings-promotion-1873/s2",
+   "kind": "section",
+   "number": "2",
+   "heading": "Act not to apply to deposits in Anchal Savings Bank",
+   "text": "Omitted by the Finance Act, 2018 (13 of 2018), s. 117 (w.e.f. 1-4-2018).",
+   "pdf_page": 2,
+   "status": "omitted"
+  },
+  {
+   "id": "government-savings-promotion-1873/s3",
+   "kind": "section",
+   "number": "3",
+   "heading": "Definitions",
+   "text": "In this Act, unless the context otherwise requires,—",
+   "pdf_page": 2,
+   "amendment_notes": [
+    "Subs. by Act 13 of 2018, s. 118, for section 3 (w.e.f. 1-4-2018)."
+   ],
+   "children": [
+    {
+     "id": "government-savings-promotion-1873/s3/a",
+     "kind": "clause",
+     "number": "a",
+     "text": "“account” means an account opened under any of the Savings Schemes;",
+     "pdf_page": 2
+    },
+    {
+     "id": "government-savings-promotion-1873/s3/b",
+     "kind": "clause",
+     "number": "b",
+     "text": "“administrator” means an administrator as defined in clause (a) of section 2 of the Indian Succession Act, 1925 (39 of 1925);",
+     "pdf_page": 2
+    },
+    {
+     "id": "government-savings-promotion-1873/s3/c",
+     "kind": "clause",
+     "number": "c",
+     "text": "“Authorised Officer” means—",
+     "pdf_page": 2,
+     "children": [
+      {
+       "id": "government-savings-promotion-1873/s3/c/i",
+       "kind": "subclause",
+       "number": "i",
+       "text": "in the case of a Post Office Savings Bank, an officer authorised by the Director General Posts; and",
+       "pdf_page": 2
+      },
+      {
+       "id": "government-savings-promotion-1873/s3/c/ii",
+       "kind": "subclause",
+       "number": "ii",
+       "text": "in the case of State Bank of India or a banking company or any other company or institution, an officer so authorised by State Bank of India or that banking company or that other company or that institution, as the case may be;",
+       "pdf_page": 2
+      }
+     ]
+    },
+    {
+     "id": "government-savings-promotion-1873/s3/d",
+     "kind": "clause",
+     "number": "d",
+     "text": "“banking company” means a banking company as defined in clause (c) of section 5 of the Banking Regulation Act, 1949 (10 of 1949);",
+     "pdf_page": 2
+    },
+    {
+     "id": "government-savings-promotion-1873/s3/e",
+     "kind": "clause",
+     "number": "e",
+     "text": "“depositor” means an individual by whom, or on whose behalf money has been deposited in a Government Savings Bank and “deposit” means the money so deposited;",
+     "pdf_page": 2
+    },
+    {
+     "id": "government-savings-promotion-1873/s3/f",
+     "kind": "clause",
+     "number": "f",
+     "text": "“executor” means an executor as defined in clause (c) of section 2 of the Indian Succession Act, 1925 (39 of 1925);",
+     "pdf_page": 2
+    },
+    {
+     "id": "government-savings-promotion-1873/s3/g",
+     "kind": "clause",
+     "number": "g",
+     "text": "“Government Savings Bank” means—",
+     "pdf_page": 2,
+     "children": [
+      {
+       "id": "government-savings-promotion-1873/s3/g/i",
+       "kind": "subclause",
+       "number": "i",
+       "text": "a Post Office Savings Bank; or",
+       "pdf_page": 2
+      },
+      {
+       "id": "government-savings-promotion-1873/s3/g/ii",
+       "kind": "subclause",
+       "number": "ii",
+       "text": "State Bank of India or a banking company, or any other company or institution, as the Central Government may, by notification in the Official Gazette, specify for the purposes of this Act;",
+       "pdf_page": 3
+      }
+     ]
+    },
+    {
+     "id": "government-savings-promotion-1873/s3/h",
+     "kind": "clause",
+     "number": "h",
+     "text": "“guardian”, in relation to a minor or a person of unsound mind means—",
+     "pdf_page": 3
+    },
+    {
+     "id": "government-savings-promotion-1873/s3/i",
+     "kind": "clause",
+     "number": "i",
+     "text": "either of the parents;",
+     "pdf_page": 3
+    },
+    {
+     "id": "government-savings-promotion-1873/s3/ii",
+     "kind": "clause",
+     "number": "ii",
+     "text": "where neither parent is alive or where neither or the only living parent is incapable of acting as such, a person entitled under the law for the time being in force to have the care of the property of a minor or a person of unsound mind, as the case may be;",
+     "pdf_page": 3
+    },
+    {
+     "id": "government-savings-promotion-1873/s3/iii",
+     "kind": "clause",
+     "number": "iii",
+     "text": "legal guardian appointed by a court;",
+     "pdf_page": 3,
+     "children": [
+      {
+       "id": "government-savings-promotion-1873/s3/iii/i",
+       "kind": "subclause",
+       "number": "i",
+       "text": "“minor” means a person who has not attained the age of majority under the Indian Majority Act, 1875 (9 of 1875);",
+       "pdf_page": 3
+      }
+     ]
+    },
+    {
+     "id": "government-savings-promotion-1873/s3/j",
+     "kind": "clause",
+     "number": "j",
+     "text": "“prescribed” means prescribed by rules made under this Act;",
+     "pdf_page": 3
+    },
+    {
+     "id": "government-savings-promotion-1873/s3/k",
+     "kind": "clause",
+     "number": "k",
+     "text": "“Savings Schemes” means the Government Savings Schemes, including Savings Certificates and Public Provident Fund Scheme, listed in the Schedule;",
+     "pdf_page": 3
+    },
+    {
+     "id": "government-savings-promotion-1873/s3/l",
+     "kind": "clause",
+     "number": "l",
+     "text": "“Schedule” means the Schedule annexed to this Act.",
+     "pdf_page": 3
+    }
+   ]
+  },
+  {
+   "id": "government-savings-promotion-1873/s3a",
+   "kind": "section",
+   "number": "3A",
+   "heading": "Framing of Savings Schemes",
+   "pdf_page": 3,
+   "children": [
+    {
+     "id": "government-savings-promotion-1873/s3a/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "The Central Government may, by notification in the Official Gazette, frame new Savings Schemes or amend or discontinue existing Savings Schemes to promote household savings in the country.",
+     "pdf_page": 3
+    },
+    {
+     "id": "government-savings-promotion-1873/s3a/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "The Central Government may, by notification in the Official Gazette, include or omit or amend Savings Schemes in the Schedule.",
+     "pdf_page": 3
+    },
+    {
+     "id": "government-savings-promotion-1873/s3a/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "The notification referred to in sub-section (1) may include any or all of the following provisions, depending on the design of such Scheme, namely:—",
+     "pdf_page": 3,
+     "children": [
+      {
+       "id": "government-savings-promotion-1873/s3a/3/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "the persons who shall be eligible to make deposit in a Savings Scheme;",
+       "pdf_page": 3
+      },
+      {
+       "id": "government-savings-promotion-1873/s3a/3/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "the terms and conditions subject to which deposit may be made;",
+       "pdf_page": 3
+      },
+      {
+       "id": "government-savings-promotion-1873/s3a/3/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "the manner of calculation, frequency of payment and rate of interest payable on the deposit;",
+       "pdf_page": 3
+      },
+      {
+       "id": "government-savings-promotion-1873/s3a/3/d",
+       "kind": "clause",
+       "number": "d",
+       "text": "the maximum and minimum limits of deposit;",
+       "pdf_page": 3
+      },
+      {
+       "id": "government-savings-promotion-1873/s3a/3/e",
+       "kind": "clause",
+       "number": "e",
+       "text": "premature closure, withdrawal of deposit, grant of loans against deposit and transfer of deposit;",
+       "pdf_page": 3
+      },
+      {
+       "id": "government-savings-promotion-1873/s3a/3/f",
+       "kind": "clause",
+       "number": "f",
+       "text": "any other provision depending on the purpose and design of the Savings Scheme.",
+       "pdf_page": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "government-savings-promotion-1873/s3b",
+   "kind": "section",
+   "number": "3B",
+   "heading": "Deposit by minor",
+   "pdf_page": 3,
+   "children": [
+    {
+     "id": "government-savings-promotion-1873/s3b/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "A minor who has attained the age of ten years may open and operate an account in the Government Savings Bank, if so permitted under a Savings Scheme.",
+     "pdf_page": 3
+    },
+    {
+     "id": "government-savings-promotion-1873/s3b/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "Subject to the provisions of sub-section (1), the guardian of a minor may open and operate an account on behalf of the minor, till he becomes a major. Deposits belonging to the Estates of deceased Persons.",
+     "pdf_page": 3
+    }
+   ]
+  },
+  {
+   "id": "government-savings-promotion-1873/s4",
+   "kind": "section",
+   "number": "4",
+   "heading": "Nomination by depositor",
+   "pdf_page": 3,
+   "amendment_notes": [
+    "Subs. by Act 45 of 1959, s. 3, for the former s. 4."
+   ],
+   "children": [
+    {
+     "id": "government-savings-promotion-1873/s4/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "The depositors shall designate one or more individuals, as nominee or nominees, who shall be entitled, in the event of the death of the depositor of a single account, or all the depositors of a joint account, as the case may be, to receive the sum due, as an owner or a trustee, and to the extent, as may be specified by the depositor at the time of making nomination:",
+     "pdf_page": 3,
+     "amendment_notes": [
+      "Subs. by Act 13 of 2018, s. 119, for sub-section (1) (w.e.f. 1-4-2018)."
+     ],
+     "children": [
+      {
+       "id": "government-savings-promotion-1873/s4/1/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that if the depositor is a minor or a person of unsound mind, the nominee shall be designated by the guardian.",
+       "pdf_page": 3
+      }
+     ]
+    },
+    {
+     "id": "government-savings-promotion-1873/s4/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "Any nomination referred to in sub-section (1) shall become void if the nominee predeceases, or where there are two or more nominees, all the nominees predecease, the depositor.",
+     "pdf_page": 4
+    },
+    {
+     "id": "government-savings-promotion-1873/s4/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "Where the nominee is a minor it shall be lawful for the depositor to appoint in the prescribed manner any person to receive the deposit in the event of his death during the minority of the nominee.",
+     "pdf_page": 4
+    },
+    {
+     "id": "government-savings-promotion-1873/s4/4",
+     "kind": "subsection",
+     "number": "4",
+     "text": "The transfer of deposit, if permitted under a Savings Scheme, shall automatically cancel a nomination previously made.",
+     "pdf_page": 4,
+     "amendment_notes": [
+      "Ins. by Act 13 of 2018, s. 119 (w.e.f. 1-4-2018)."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "government-savings-promotion-1873/s4a",
+   "kind": "section",
+   "number": "4A",
+   "heading": "Payment on death of depositor",
+   "pdf_page": 4,
+   "children": [
+    {
+     "id": "government-savings-promotion-1873/s4a/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "If a depositor dies and there is in force at the time of the death of the depositor a nomination in favour of any person, the deposit shall be paid to the nominee.",
+     "pdf_page": 4
+    },
+    {
+     "id": "government-savings-promotion-1873/s4a/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "Where the nominee is a minor, the deposit shall be paid—",
+     "pdf_page": 4,
+     "children": [
+      {
+       "id": "government-savings-promotion-1873/s4a/2/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "in any case where a person has been appointed to receive it under sub-section (3) of section 4, to that person; and",
+       "pdf_page": 4
+      },
+      {
+       "id": "government-savings-promotion-1873/s4a/2/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "where there is no such person, to the guardian of the minor for the use of the minor.",
+       "pdf_page": 4
+      }
+     ]
+    },
+    {
+     "id": "government-savings-promotion-1873/s4a/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "Where a deposit is payable to two or more nominees and either or any of them is dead, the deposit shall be paid to the surviving nominee or nominees.",
+     "pdf_page": 4
+    },
+    {
+     "id": "government-savings-promotion-1873/s4a/3a",
+     "kind": "subsection",
+     "number": "3A",
+     "text": "Where the deposit belongs to a minor or to a person of unsound mind who dies and there is no nominee immediately before the date of commencement of Part I of Chapter VIII of the Finance Act, 2018 (13 of 2018), the deposit shall be paid to the guardian.",
+     "pdf_page": 4,
+     "amendment_notes": [
+      "Ins. by s. 120, ibid. (w.e.f. 1-4-2018)."
+     ]
+    },
+    {
+     "id": "government-savings-promotion-1873/s4a/4",
+     "kind": "subsection",
+     "number": "4",
+     "text": "If a depositor dies and there is no nomination in force at the time of his death and probate of his will or letters of administration of his estate or a succession certificate granted under the Indian Succession Act, 1925 (39 of 1925), is not within three months of the death of the depositor produced to the Authorised Officer of the Government Savings Bank in which the deposit is, then—",
+     "pdf_page": 4,
+     "amendment_notes": [
+      "Subs. by s. 116, ibid., for “Secretary” (w.e.f. 1-4-2018)."
+     ],
+     "children": [
+      {
+       "id": "government-savings-promotion-1873/s4a/4/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "if the deposit does not exceed such limit as may be prescribed, the Authorised Officer may pay the same to any person appearing to him to be entitled to receive it or to administer the estate of the deceased in accordance with such procedure as may be prescribed.",
+       "pdf_page": 4,
+       "amendment_notes": [
+        "Subs. by Act 56 of 1985, s. 2, for “five thousand rupees”.",
+        "Subs. by s. 116, ibid., for “Secretary” (w.e.f. 1-4-2018).",
+        "Subs. by Act 13 of 2018, s. 120, for “deceased; and” (w.e.f. 1-4-2018).",
+        "Clause (b) omitted by s. 120, ibid. (w.e.f. 1-4-2018).",
+        "Sub-section (5) omitted by s. 120, ibid. (w.e.f. 1-4-2018)."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "government-savings-promotion-1873/s5",
+   "kind": "section",
+   "number": "5",
+   "heading": "Payment to be a discharge",
+   "text": "Any payment made in accordance with the foregoing provisions of this Act shall be a full discharge from all further liability in respect of the money so paid: Saving of right of executor.— Nothing herein contained precludes any executor or administrator, or other representative of the deceased, from recovering from the person receiving the same the amount remaining in his hands after deducting the amount of all debts or other demands lawfully paid or discharged by him in due course of administration. Saving of right of creditor.—Every creditor or claimant against the estate of the deceased may recover his debt or claim out of the money paid under this Act, to any person, and remaining in his hands unadministered, in the same manner and to the same extent as if that person had obtained letters of administration of the estate of the deceased.",
+   "pdf_page": 4,
+   "amendment_notes": [
+    "Subs, by Act 45 of 1959, s. 4 for “Such payment”.",
+    "Subs. by Act 13 of 2018, s. 121, for “But nothing” (w.e.f. 1-4-2018).",
+    "Subs. by Act 13 of 2018, s. 121, for “And any creditor” (w.e.f. 1-4-2018).",
+    "Of the words “or the said Act No. 26 of 1855” the words “the said” were omitted by Act 12 of 1891, s. 2 and Sch. I, Pt. I, and the remaining words by Act 45 of 1959, s. 4.",
+    "Subs. by Act 13 of 2018, s. 121, for “if the latter had obtained” (w.e.f. 1-4-2018)."
+   ]
+  },
+  {
+   "id": "government-savings-promotion-1873/s6",
+   "kind": "section",
+   "number": "6",
+   "heading": "Security for due administration",
+   "text": "The Authorised Officer of a Government Savings Bank may take such security as he thinks necessary from any person to whom he pays any money under sub-section (4) of section 4A for the due administration of the money so paid, and he may assign the said security to any person interested in such administration.",
+   "pdf_page": 5,
+   "amendment_notes": [
+    "Subs. by s. 116, ibid., for “Secretary” (w.e.f. 1-4-2018).",
+    "Subs. by s. 122, ibid., for certain words (w.e.f. 1-4-2018).",
+    "Subs. by Act 45 of 1959, s. 5, for “to whom he pays any money under section 4”."
+   ]
+  },
+  {
+   "id": "government-savings-promotion-1873/s7",
+   "kind": "section",
+   "number": "7",
+   "heading": "Power to administer oath",
+   "text": "For the purpose of ascertaining the right of the person claiming to be entitled as aforesaid, the Authorised Officer of a Government Savings Bank may take evidence on oath or affirmation according to the law for the time being relating to and affirmations. Penalty for false statements.—Any person who, upon such oath or affirmation, makes any statement which is false, and which he either knows or believes to be false or does not believe to be true, shall be deemed guilty of an offence under section 193 of the Indian Penal Code (45 of 1860).",
+   "pdf_page": 5,
+   "amendment_notes": [
+    "Subs. by s. 116, ibid., for “Secretary” (w.e.f. 1-4-2018).",
+    "Subs. by Act 13 of 2018, s. 123, for certain words (w.e.f. 1-4-2018).",
+    "See the Indian Oaths Act, 1873 (10 of 1873)."
+   ]
+  },
+  {
+   "id": "government-savings-promotion-1873/s7a",
+   "kind": "section",
+   "number": "7A",
+   "heading": "Power to call for information",
+   "text": "The Central Government through any designated authority, may call for such information, documents and evidence as it may deem necessary, in relation to any account, for carrying out the purposes of this Act.",
+   "pdf_page": 5,
+   "amendment_notes": [
+    "Ins. by Act 13 of 2018, s. 124 (w.e.f. 1-4-2018)."
+   ]
+  },
+  {
+   "id": "government-savings-promotion-1873/s8",
+   "kind": "section",
+   "number": "8",
+   "heading": "Deposit when excluded in computing court fees",
+   "text": "Where the amount of the deposit belonging to the estate of a deceased depositor does not exceed the prescribed limit, such amount shall be excluded in computing the fee chargeable, under the Court-Fees Act, 1870 (7 of 1870), on the probate, or letters of administration, or certificate (if any), granted in respect of his property:",
+   "pdf_page": 5,
+   "amendment_notes": [
+    "Subs. by s. 125, ibid., for “three thousand rupees” (w.e.f. 1-4-2018). 11.Cf. the Savings Bank Act, 1828 (9 Geo. 4, c. 92), s. 40, now rep. by the Savings Banks Act, 1863 (26 and"
+   ],
+   "children": [
+    {
+     "id": "government-savings-promotion-1873/s8/proviso-1",
+     "kind": "proviso",
+     "text": "Provided that the person claiming such probate or letters or certificate shall exhibit to the Court authorised to grant the same a certificate of the amount of the deposit in any Government Savings Bank belonging to the estate of the deceased. Such certificate shall be signed by the Authorised Officer of such Bank, and the Court shall receive it as evidence of the said amount.",
+     "pdf_page": 5,
+     "amendment_notes": [
+      "Subs. by s. 116, ibid., for “Secretary” (w.e.f. 1-4-2018)."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "government-savings-promotion-1873/s9",
+   "kind": "section",
+   "number": "9",
+   "heading": "Act not to apply to deposits belonging to estates of European soldiers or deserters",
+   "text": "Omitted by the Government Savings Banks (Amendment) Act, 1959 (45 of 1959), s. 7.",
+   "pdf_page": 5,
+   "status": "omitted"
+  },
+  {
+   "id": "government-savings-promotion-1873/heading-1",
+   "kind": "heading",
+   "heading": "Deposits belonging to Minors",
+   "pdf_page": 5,
+   "children": [
+    {
+     "id": "government-savings-promotion-1873/s10",
+     "kind": "section",
+     "number": "10",
+     "heading": "Payment of deposits to minor or guardian",
+     "text": "Any deposit made by, or on behalf of, a minor, may be paid to him personally, if he made the deposit, or to his guardian for the use of such minor, if the deposit was made by any person other than the minor, together with the interest accrued thereon. The receipt of the minor or guardian, for money paid to him under this section, shall be a sufficient discharge therefor.",
+     "pdf_page": 5,
+     "amendment_notes": [
+      "Subs. by Act 13 of 2018, s. 126, for “or on behalf of, any minor” (w.e.f. 1-4-2018).",
+      "Subs. by s. 126, ibid., for “for his use” (w.e.f. 1-4-2018).",
+      "Subs. by Act 13 of 2018, s. 126 for “receipt of any minor” (w.e.f. 1-4-2018)."
+     ]
+    },
+    {
+     "id": "government-savings-promotion-1873/s11",
+     "kind": "section",
+     "number": "11",
+     "heading": "Legalization of like payments heretofore made",
+     "text": "Omitted by the Government Savings Banks (Amendment) Act, 1959 (45 of 1959), s. 7.",
+     "pdf_page": 6,
+     "status": "omitted"
+    }
+   ]
+  },
+  {
+   "id": "government-savings-promotion-1873/heading-2",
+   "kind": "heading",
+   "heading": "Deposits belonging to lunatics",
+   "pdf_page": 6,
+   "children": [
+    {
+     "id": "government-savings-promotion-1873/s12",
+     "kind": "section",
+     "number": "12",
+     "heading": "Payment of deposits belonging to lunatics",
+     "text": "If any depositor becomes insane or otherwise incapable of managing his affairs, and if such insanity or incapacity is proved to the satisfaction of the Authorised Officer of the Government Savings Bank in which his deposit may be, such Authorised Officer may, from time to time, make payments out of the deposit to guardian, and the receipt of such guardian, for money paid under this section, shall be a sufficient discharge therefor. Where a Committee or Manager of the Depositor’s estate has been duly appointed, payments shall be made to such committee or Manager.",
+     "pdf_page": 6,
+     "amendment_notes": [
+      "Subs. by s. 116, ibid., for “Secretary” (w.e.f. 1-4-2018).",
+      "Subs. by s. 127, ibid., for “Bank” (w.e.f. 1-4-2018).",
+      "Subs. by Act 13 of 2018, s. 126 for “receipt of any minor” (w.e.f. 1-4-2018).",
+      "Subs. by s. 127, ibid., for “any proper person” (w.e.f. 1-4-2018).",
+      "Subs. by s. 127, ibid., for “such person” (w.e.f. 1-4-2018).",
+      "Subs. by s. 127, ibid., for “nothing in this section authorises payments to any person other than” (w.e.f. 1-4-2018)."
+     ]
+    },
+    {
+     "id": "government-savings-promotion-1873/s12a",
+     "kind": "section",
+     "number": "12A",
+     "heading": "Operation of account by differently abled persons",
+     "text": "Any depositor who suffers from physical infirmity, including blindness may operate and make a deposit through any literate individual whom he authorises.",
+     "pdf_page": 6,
+     "amendment_notes": [
+      "Ins. by s. 128, ibid. (w.e.f. 1-4-2018).",
+      "The heading “Deposits made by Married Women” omitted by s. 129, ibid. (w.e.f. 1-4-2018)."
+     ]
+    },
+    {
+     "id": "government-savings-promotion-1873/s13",
+     "kind": "section",
+     "number": "13",
+     "heading": "Payment of married women’s deposits",
+     "text": "Omitted by the Finance Act, 2018 (13 of 2018), s. 130 (w.e.f. 1-4-2018).",
+     "pdf_page": 6,
+     "status": "omitted"
+    }
+   ]
+  },
+  {
+   "id": "government-savings-promotion-1873/heading-3",
+   "kind": "heading",
+   "heading": "Miscellaneous",
+   "pdf_page": 6,
+   "children": [
+    {
+     "id": "government-savings-promotion-1873/s14",
+     "kind": "section",
+     "number": "14",
+     "heading": "Protection of action taken in good faith",
+     "text": "No suit or other legal proceeding shall lie against the Authorised Officer or any other officer of the Central Government in respect of anything which is in good faith done or intended to be done under this Act.",
+     "pdf_page": 6,
+     "amendment_notes": [
+      "Subs. by Act 13 of 2018, s. 126 for “receipt of any minor” (w.e.f. 1-4-2018).",
+      "Subs. by Act 13 of 2018, s. 131, for “Government” (w.e.f. 1-4-2018)."
+     ]
+    },
+    {
+     "id": "government-savings-promotion-1873/s14a",
+     "kind": "section",
+     "number": "14A",
+     "heading": "Protection against attachment",
+     "text": "The amount standing to the credit of any depositor in the Public Provident Fund Scheme shall not be liable to attachment under any decree or order of any court in respect of any debt or liability incurred by the depositor.",
+     "pdf_page": 6,
+     "amendment_notes": [
+      "Ins. by s. 132, ibid. (w.e.f. 1-4-2018)."
+     ]
+    },
+    {
+     "id": "government-savings-promotion-1873/s15",
+     "kind": "section",
+     "number": "15",
+     "heading": "Power to make rules",
+     "pdf_page": 6,
+     "children": [
+      {
+       "id": "government-savings-promotion-1873/s15/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The Central Government may, by notification in the Official Gazette, make rules for carrying out the purposes of this Act.",
+       "pdf_page": 6
+      },
+      {
+       "id": "government-savings-promotion-1873/s15/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "In particular, and without prejudice to the generality of the foregoing power, such rules may provide for all or any of the following matters, namely:—",
+       "pdf_page": 6,
+       "amendment_notes": [
+        "Clause (a) omitted by s. 133, ibid. (w.e.f. 1-4-2018)."
+       ],
+       "children": [
+        {
+         "id": "government-savings-promotion-1873/s15/2/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "the conditions as to interest or discount relating to deposits generally, or any class of deposits in particular;",
+         "pdf_page": 6,
+         "amendment_notes": [
+          "Subs. by s. 133, ibid., for clause (b) (w.e.f. 1-4-2018)."
+         ]
+        },
+        {
+         "id": "government-savings-promotion-1873/s15/2/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "the non-accrual of interest on deposits when the maximum limits are exceeded and the recovery of any interest paid in excess in the same manner as an arrear of land revenue or in any other manner;",
+         "pdf_page": 7
+        },
+        {
+         "id": "government-savings-promotion-1873/s15/2/d",
+         "kind": "clause",
+         "number": "d",
+         "text": "the persons to whom and the manner in which deposits may be paid;",
+         "pdf_page": 7
+        },
+        {
+         "id": "government-savings-promotion-1873/s15/2/e",
+         "kind": "clause",
+         "number": "e",
+         "text": "the form of nominations, the manner in which, the persons in whose favour and the conditions and restrictions subject to which, nominations may be made and the registration of nominations;",
+         "pdf_page": 7
+        },
+        {
+         "id": "government-savings-promotion-1873/s15/2/f",
+         "kind": "clause",
+         "number": "f",
+         "text": "the variation or cancellation of nominations;",
+         "pdf_page": 7
+        },
+        {
+         "id": "government-savings-promotion-1873/s15/2/g",
+         "kind": "clause",
+         "number": "g",
+         "text": "the fees that may be levied for discharge of any services under this Act;",
+         "pdf_page": 7,
+         "amendment_notes": [
+          "Subs. by Act 13 of 2018, s. 133, for clause (g) (w.e.f. 1-4-2018)."
+         ]
+        },
+        {
+         "id": "government-savings-promotion-1873/s15/2/h",
+         "kind": "clause",
+         "number": "h",
+         "text": "the manner in which any person may be appointed for the purpose of sub-section (3) of section 4;",
+         "pdf_page": 7
+        },
+        {
+         "id": "government-savings-promotion-1873/s15/2/i",
+         "kind": "clause",
+         "number": "i",
+         "text": "the limit and procedure under clause (a) of sub-section (4) of section 4A;",
+         "pdf_page": 7,
+         "amendment_notes": [
+          "Subs. by s. 133, ibid., for clause (i) (w.e.f. 1-4-2018)."
+         ]
+        },
+        {
+         "id": "government-savings-promotion-1873/s15/2/j",
+         "kind": "clause",
+         "number": "j",
+         "text": "the mode of making deposits, such as physical, electronic or through use of any other tools of communication and information technology;",
+         "pdf_page": 7
+        },
+        {
+         "id": "government-savings-promotion-1873/s15/2/k",
+         "kind": "clause",
+         "number": "k",
+         "text": "benchmark for interest rates on deposits with a view to ensure financial sustainability of Savings Schemes;",
+         "pdf_page": 7
+        },
+        {
+         "id": "government-savings-promotion-1873/s15/2/l",
+         "kind": "clause",
+         "number": "l",
+         "text": "amount to be excluded in computing the court fee chargeable under the Court-Fees Act, 1870 (7 of 1870) for the purpose of section 8 of the Act;",
+         "pdf_page": 7
+        },
+        {
+         "id": "government-savings-promotion-1873/s15/2/m",
+         "kind": "clause",
+         "number": "m",
+         "text": "mechanism for redressal of grievances and settlement of disputes;",
+         "pdf_page": 7
+        },
+        {
+         "id": "government-savings-promotion-1873/s15/2/n",
+         "kind": "clause",
+         "number": "n",
+         "text": "any other matter which is required to be or may be, prescribed.",
+         "pdf_page": 7
+        }
+       ]
+      },
+      {
+       "id": "government-savings-promotion-1873/s15/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "Every rule made under this section shall be laid as soon as may be after it is made before each House of Parliament while it is in session for a total period of thirty days which may be comprised in one session or in two or more successive sessions, and if, before the expiry of the session immediately following the session or the successive sessions aforesaid both Houses agree in making any modification in the rule or both Houses agree that the rule should not be made, the rule shall thereafter have effect only in such modified form or be of no effect, as the case may be; so however that any such modification or annulment shall be without prejudice to the validity of anything previously done under that rule.",
+       "pdf_page": 7,
+       "amendment_notes": [
+        "Subs. by Act 20 of 1983, s. 2 and Sch. (w.e.f. 15-3-1984)."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "government-savings-promotion-1873/s16",
+     "kind": "section",
+     "number": "16",
+     "heading": "Repeal and savings",
+     "pdf_page": 7,
+     "amendment_notes": [
+      "Ins. by Act 13 of 2018, s. 134 (w.e.f. 1-4-2018)."
+     ],
+     "children": [
+      {
+       "id": "government-savings-promotion-1873/s16/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The Government Savings Certificates Act, 1959 (46 of 1959) and the Public Provident Fund Act, 1968 (23 of 1968) are hereby repealed.",
+       "pdf_page": 7
+      },
+      {
+       "id": "government-savings-promotion-1873/s16/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Notwithstanding such repeal and without prejudice to the provisions contained in the General Clauses Act, 1897 (10 of 1897), with respect to repeals—",
+       "pdf_page": 7,
+       "children": [
+        {
+         "id": "government-savings-promotion-1873/s16/2/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "anything done or any action taken or purported to have been done or taken, including any rule, notification, order or notice made or issued or any direction given under the repealed enactments shall be deemed to have been done or taken under the corresponding provisions of this Act;",
+         "pdf_page": 7
+        },
+        {
+         "id": "government-savings-promotion-1873/s16/2/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "subject to the provisions of clause (a), any instrument executed or certificate issued, or anything done under or in pursuance of any repealed enactment shall, if is in force at the commencement of Part I of Chapter VIII of the Finance Act, 2018 (13 of 2018), continue to be in force in so far as it could have been executed, or issued or done under or in pursuance of such Part, shall have effect as if the same has been executed, issued or done under or in pursuance of the provisions contained in the aforesaid Part;",
+         "pdf_page": 7
+        },
+        {
+         "id": "government-savings-promotion-1873/s16/2/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "all deposits made or accounts or certificates held under the repealed enactments shall be deemed to be deposits or holdings in the Savings Scheme made under the corresponding provisions of this Act; and",
+         "pdf_page": 8
+        },
+        {
+         "id": "government-savings-promotion-1873/s16/2/d",
+         "kind": "clause",
+         "number": "d",
+         "text": "any proceeding under the repealed enactments pending immediately before the commencement of Part I of Chapter VIII of the Finance Act, 2018 (13 of 2018) before any court shall, subject to the provisions of this Act, continue to be heard and disposed of by the said court.",
+         "pdf_page": 8
+        }
+       ]
+      },
+      {
+       "id": "government-savings-promotion-1873/s16/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "The repeal shall not prejudicially affect the interest of depositors who, before the commencement of Part I of Chapter VIII of the Finance Act, 2018 (13 of 2018), made deposits or were issued certificates or made contribution to any scheme under the repealed enactments.",
+       "pdf_page": 8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "government-savings-promotion-1873/sch1",
+   "kind": "schedule",
+   "text": "[See section 3A] This Act applies to the following Government Savings Schemes: PART A EXISTING SAVINGS SCHEMES",
+   "pdf_page": 9,
+   "children": [
+    {
+     "id": "government-savings-promotion-1873/sch1/1",
+     "kind": "entry",
+     "number": "1",
+     "text": "Post Office Savings Account",
+     "pdf_page": 9
+    },
+    {
+     "id": "government-savings-promotion-1873/sch1/2",
+     "kind": "entry",
+     "number": "2",
+     "text": "National Savings Monthly Income (Account)",
+     "pdf_page": 9
+    },
+    {
+     "id": "government-savings-promotion-1873/sch1/3",
+     "kind": "entry",
+     "number": "3",
+     "text": "National Savings Recurring Deposit",
+     "pdf_page": 9
+    },
+    {
+     "id": "government-savings-promotion-1873/sch1/4",
+     "kind": "entry",
+     "number": "4",
+     "text": "Sukanya Samridhhi Account",
+     "pdf_page": 9
+    },
+    {
+     "id": "government-savings-promotion-1873/sch1/5",
+     "kind": "entry",
+     "number": "5",
+     "text": "National Savings Time Deposit (1 year, 2 years, 3 years and 5 years)",
+     "pdf_page": 9
+    },
+    {
+     "id": "government-savings-promotion-1873/sch1/6",
+     "kind": "entry",
+     "number": "6",
+     "text": "Senior Citizens' Savings Scheme",
+     "pdf_page": 9
+    },
+    {
+     "id": "government-savings-promotion-1873/sch1/7",
+     "kind": "entry",
+     "number": "7",
+     "text": "Savings Certificates:—",
+     "pdf_page": 9,
+     "children": [
+      {
+       "id": "government-savings-promotion-1873/sch1/7/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "Kisan Vikas Patra (discontinued from 1st December, 2011 and restarted from 23rd September, 2014);",
+       "pdf_page": 9
+      },
+      {
+       "id": "government-savings-promotion-1873/sch1/7/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "National Savings Certificates (VIII Issue).",
+       "pdf_page": 9
+      }
+     ]
+    },
+    {
+     "id": "government-savings-promotion-1873/sch1/8",
+     "kind": "entry",
+     "number": "8",
+     "text": "Public Provident Fund Scheme PART B DISCONTINUED SAVINGS SCHEMES 1. National Savings Scheme, 1987 2. National Savings Scheme, 1992 3. Block Deposit Account 4. Defence Savings Account 5. Gift Coupons 6. Cumulative Time Deposit Accounts:—",
+     "pdf_page": 9,
+     "children": [
+      {
+       "id": "government-savings-promotion-1873/sch1/8/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "5-year account",
+       "pdf_page": 9
+      },
+      {
+       "id": "government-savings-promotion-1873/sch1/8/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "10-year account",
+       "pdf_page": 9
+      },
+      {
+       "id": "government-savings-promotion-1873/sch1/8/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "15-year account 7. 5-year Prize Bonds 8. 5-year Premium Prize Bonds",
+       "pdf_page": 9
+      }
+     ]
+    },
+    {
+     "id": "government-savings-promotion-1873/sch1/9",
+     "kind": "entry",
+     "number": "9",
+     "text": "5-year Compulsory Deposit Account Scheme, 1963",
+     "pdf_page": 9
+    },
+    {
+     "id": "government-savings-promotion-1873/sch1/10",
+     "kind": "entry",
+     "number": "10",
+     "text": "5-year Fixed Deposit Account",
+     "pdf_page": 9
+    },
+    {
+     "id": "government-savings-promotion-1873/sch1/11",
+     "kind": "entry",
+     "number": "11",
+     "text": "5-Year Cash Certificates",
+     "pdf_page": 9
+    },
+    {
+     "id": "government-savings-promotion-1873/sch1/12",
+     "kind": "entry",
+     "number": "12",
+     "text": "10-Year Defence Savings Certificates",
+     "pdf_page": 9
+    },
+    {
+     "id": "government-savings-promotion-1873/sch1/13",
+     "kind": "entry",
+     "number": "13",
+     "text": "12-Year National Savings Certificates",
+     "pdf_page": 9
+    },
+    {
+     "id": "government-savings-promotion-1873/sch1/14",
+     "kind": "entry",
+     "number": "14",
+     "text": "7-Year National Savings Certificates",
+     "pdf_page": 9
+    },
+    {
+     "id": "government-savings-promotion-1873/sch1/15",
+     "kind": "entry",
+     "number": "15",
+     "text": "5-Year National Savings Certificates",
+     "pdf_page": 9
+    },
+    {
+     "id": "government-savings-promotion-1873/sch1/16",
+     "kind": "entry",
+     "number": "16",
+     "text": "10-Year Treasury Savings Deposits Certificates",
+     "pdf_page": 9
+    },
+    {
+     "id": "government-savings-promotion-1873/sch1/17",
+     "kind": "entry",
+     "number": "17",
+     "text": "15-Year Annuity Certificates (I series)",
+     "pdf_page": 9
+    },
+    {
+     "id": "government-savings-promotion-1873/sch1/18",
+     "kind": "entry",
+     "number": "18",
+     "text": "10-Year National Plan Savings Certificates",
+     "pdf_page": 10
+    },
+    {
+     "id": "government-savings-promotion-1873/sch1/19",
+     "kind": "entry",
+     "number": "19",
+     "text": "10-Year Treasury Savings Deposits Certificates",
+     "pdf_page": 10
+    },
+    {
+     "id": "government-savings-promotion-1873/sch1/20",
+     "kind": "entry",
+     "number": "20",
+     "text": "12-Year National Plan Savings Certificates",
+     "pdf_page": 10
+    },
+    {
+     "id": "government-savings-promotion-1873/sch1/21",
+     "kind": "entry",
+     "number": "21",
+     "text": "15-Year Annuity Certificates (II series)",
+     "pdf_page": 10
+    },
+    {
+     "id": "government-savings-promotion-1873/sch1/22",
+     "kind": "entry",
+     "number": "22",
+     "text": "10-Year Defence Deposit Certificates",
+     "pdf_page": 10
+    },
+    {
+     "id": "government-savings-promotion-1873/sch1/23",
+     "kind": "entry",
+     "number": "23",
+     "text": "12-Year National Defence Certificates",
+     "pdf_page": 10
+    },
+    {
+     "id": "government-savings-promotion-1873/sch1/24",
+     "kind": "entry",
+     "number": "24",
+     "text": "10-Year National Savings Certificates (I-Issue)",
+     "pdf_page": 10
+    },
+    {
+     "id": "government-savings-promotion-1873/sch1/25",
+     "kind": "entry",
+     "number": "25",
+     "text": "7-Year National Savings Certificates (II-Issue)",
+     "pdf_page": 10
+    },
+    {
+     "id": "government-savings-promotion-1873/sch1/26",
+     "kind": "entry",
+     "number": "26",
+     "text": "7-Year National Savings Certificates (III-Issue)",
+     "pdf_page": 10
+    },
+    {
+     "id": "government-savings-promotion-1873/sch1/27",
+     "kind": "entry",
+     "number": "27",
+     "text": "7-Year National Savings Certificates (IV-Issue)",
+     "pdf_page": 10
+    },
+    {
+     "id": "government-savings-promotion-1873/sch1/28",
+     "kind": "entry",
+     "number": "28",
+     "text": "7-Year National Savings Certificates (V-Issue)",
+     "pdf_page": 10
+    },
+    {
+     "id": "government-savings-promotion-1873/sch1/29",
+     "kind": "entry",
+     "number": "29",
+     "text": "12-Year National Savings Annuity Certificates",
+     "pdf_page": 10
+    },
+    {
+     "id": "government-savings-promotion-1873/sch1/30",
+     "kind": "entry",
+     "number": "30",
+     "text": "5-Year National Development Bonds",
+     "pdf_page": 10
+    },
+    {
+     "id": "government-savings-promotion-1873/sch1/31",
+     "kind": "entry",
+     "number": "31",
+     "text": "6-Year National Savings Certificates (VI-Issue)",
+     "pdf_page": 10
+    },
+    {
+     "id": "government-savings-promotion-1873/sch1/32",
+     "kind": "entry",
+     "number": "32",
+     "text": "6-Year National Savings Certificates (VII-Issue)",
+     "pdf_page": 10
+    },
+    {
+     "id": "government-savings-promotion-1873/sch1/33",
+     "kind": "entry",
+     "number": "33",
+     "text": "10-Year Social Security Certificates",
+     "pdf_page": 10
+    },
+    {
+     "id": "government-savings-promotion-1873/sch1/34",
+     "kind": "entry",
+     "number": "34",
+     "text": "Indira Vikas Patras",
+     "pdf_page": 10
+    },
+    {
+     "id": "government-savings-promotion-1873/sch1/35",
+     "kind": "entry",
+     "number": "35",
+     "text": "10-Year National Savings Certificates (IX-Issue).",
+     "pdf_page": 10
+    }
+   ]
+  }
+ ]
+}
