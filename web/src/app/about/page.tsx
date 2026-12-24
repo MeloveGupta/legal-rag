@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 import { PageIntro } from "@/components/page-intro";
-import { REPOSITORY } from "@/lib/site";
+import { MAKER, REPOSITORY } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "About",
@@ -39,6 +39,12 @@ export default function AboutPage() {
         <p>
           AI models can invent a convincing legal citation. Pramaan lets a model write the answer,
           but never lets it vouch for its own quotes.
+        </p>
+        <p className="mt-5 font-semibold">
+          Made by{" "}
+          <a className="link" href={MAKER.url}>
+            {MAKER.name}
+          </a>
         </p>
       </PageIntro>
       <section className="field-blue">

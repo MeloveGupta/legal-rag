@@ -3,6 +3,7 @@ import { Host_Grotesk, Newsreader } from "next/font/google";
 import { Suspense } from "react";
 
 import { Footer, Header, SampleNotice } from "@/components/site-chrome";
+import { MAKER } from "@/lib/site";
 
 import "./globals.css";
 
@@ -17,6 +18,8 @@ export const metadata: Metadata = {
   title: { default: "Pramaan: ask about Indian law", template: "%s | Pramaan" },
   description:
     "Ask about Indian law in plain words. Every answer quotes the Act, and code checks each quote before you see it.",
+  authors: [MAKER],
+  creator: MAKER.name,
 };
 
 export const viewport: Viewport = {
