@@ -6,13 +6,28 @@ from pathlib import Path
 
 import numpy as np
 
-from pramaan.embeddings import EMBEDDING_MODELS, Cloudflare, EmbeddingModel
+from pramaan.embeddings import EMBEDDING_MODELS, RERANKER, Cloudflare, EmbeddingModel
 from pramaan.evaluation import DEPTHS, SearchResult, measure_search, score_search
 from pramaan.law import Act, ActStatus
 from pramaan.passages import passages
 from pramaan.questions import EvalQuestion, Split
 from pramaan.search import MeaningSearch
 from pramaan.store import Found, Store
+
+PART = 1000
+
+
+def check_models(cloudflare: Cloudflare) -> list[str]:
+    """Asks every model something small, so that a problem shows before the long run starts."""
+    lines = []
+    for model in EMBEDDING_MODELS:
+        texts = [model.for_query("Can a tenant be evicted?"), "Eviction of tenants.", "Tea duty."]
+        query, near, far = np.array(cloudflare.embed(model, texts))
+        closer = query @ near / np.linalg.norm(near) > query @ far / np.linalg.norm(far)
+        lines.append(f"{model.name}: {len(query)} numbers, {'sensible' if closer else 'WRONG'}")
+    good, bad = cloudflare.rerank("Can a tenant be evicted?", ["Eviction of tenants.", "Tea duty."])
+    lines.append(f"{RERANKER}: {'sensible' if good > bad else 'WRONG'}")
+    return lines
 
 
 def pick_acts(acts: Iterable[Act], questions: Iterable[EvalQuestion], size: int) -> list[Act]:
@@ -38,7 +53,7 @@ class VectorsInMemory:
         self,
         acts: Iterable[Act],
         model: EmbeddingModel,
-        embed: Callable[[str, Sequence[str]], list[list[float]]],
+        embed: Callable[[EmbeddingModel, Sequence[str]], list[list[float]]],
         saved: Path,
     ) -> None:
         self._model = model
@@ -49,16 +64,21 @@ class VectorsInMemory:
         self._queries: dict[str, np.ndarray] = {}
 
     def _load(self, texts: list[str]) -> np.ndarray:
-        """Vectors are saved between runs, because making them uses the free allowance."""
-        key = hashlib.sha256("\0".join([self._model.name, *texts]).encode()).hexdigest()[:24]
-        file = self._saved / f"{key}.npy"
-        if not file.exists():
-            self._saved.mkdir(parents=True, exist_ok=True)
-            np.save(file, self._normalised(texts))
-        return np.asarray(np.load(file))
+        """Vectors are saved a part at a time, because making them uses the free allowance. A
+        run that fails halfway loses little."""
+        self._saved.mkdir(parents=True, exist_ok=True)
+        parts = []
+        for start in range(0, len(texts), PART):
+            part = texts[start : start + PART]
+            key = hashlib.sha256("\0".join([self._model.name, *part]).encode()).hexdigest()[:24]
+            file = self._saved / f"{key}.npy"
+            if not file.exists():
+                np.save(file, self._normalised(part))
+            parts.append(np.load(file))
+        return np.concatenate(parts)
 
     def _normalised(self, texts: Sequence[str]) -> np.ndarray:
-        vectors = np.array(self._embed(self._model.name, texts), dtype=np.float32)
+        vectors = np.array(self._embed(self._model, texts), dtype=np.float32)
         return np.asarray(vectors / np.linalg.norm(vectors, axis=1, keepdims=True))
 
     def __call__(self, query: str, act_ids: Sequence[str], limit: int) -> list[Found]:
@@ -120,8 +140,9 @@ def compare(
     ]
     alone: Store = _MeaningOnly(store)  # type: ignore[assignment]
     for model in EMBEDDING_MODELS:
-        by_meaning: MeaningSearch = VectorsInMemory(acts, model, cloudflare.embed, saved)
         name = model.name.rsplit("/", 1)[-1]
+        print(f"Testing {name}.", flush=True)
+        by_meaning: MeaningSearch = VectorsInMemory(acts, model, cloudflare.embed, saved)
         lines += [
             _row(f"{name} alone", measure_search(alone, tuning, by_meaning)),
             _row(f"Keywords and {name}", measure_search(store, tuning, by_meaning)),

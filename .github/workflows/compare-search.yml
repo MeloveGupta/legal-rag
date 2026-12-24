@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       passages:
-        description: Passages to search through
+        description: Passages to search through (0 only checks that the models answer)
         default: "15000"
 
 permissions:
@@ -39,7 +39,7 @@ jobs:
       - uses: actions/checkout@v7
       - uses: astral-sh/setup-uv@v7
       - run: uv sync --locked
-      - uses: actions/cache@v6
+      - uses: actions/cache/restore@v6
         with:
           path: api/.vectors
           key: vectors-${{ github.run_id }}
@@ -48,3 +48,9 @@ jobs:
           uv run pramaan compare-search evaluation/questions.jsonl ../acts/*.json
           --mappings ../mappings/old-to-new.json --passages "$PASSAGES"
           --report "$GITHUB_STEP_SUMMARY"
+      # Also after a failure, so that the next run carries on from there.
+      - if: always() && hashFiles('api/.vectors/*.npy') != ''
+        uses: actions/cache/save@v6
+        with:
+          path: api/.vectors
+          key: vectors-${{ github.run_id }}-${{ github.run_attempt }}

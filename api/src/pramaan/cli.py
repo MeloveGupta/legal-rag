@@ -59,9 +59,12 @@ def _cloudflare() -> Cloudflare:
 
 def _compare_search(args: argparse.Namespace) -> None:
     # Only the tests need numpy, so the deployed API does without it.
-    from pramaan.comparison import compare, pick_acts
+    from pramaan.comparison import check_models, compare, pick_acts
 
     cloudflare = _cloudflare()
+    print("\n".join(check_models(cloudflare)), flush=True)
+    if args.passages == 0:
+        return
     questions = read_questions(args.questions)
     acts = pick_acts(_read_acts(args.acts), questions, args.passages)
     with _open_pool() as pool:
@@ -131,7 +134,7 @@ def main() -> None:
     comparison.add_argument("questions", type=Path)
     comparison.add_argument("acts", nargs="+", type=Path)
     comparison.add_argument("--mappings", type=Path, required=True)
-    comparison.add_argument("--passages", type=int, default=15_000)
+    comparison.add_argument("--passages", type=int, default=15_000, help="0 checks the models only")
     comparison.add_argument("--saved", type=Path, default=Path(".vectors"))
     comparison.add_argument("--report", type=Path, required=True)
     models = commands.add_parser(
