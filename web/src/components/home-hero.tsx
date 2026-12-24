@@ -10,7 +10,7 @@ import { usePrintStage } from "./use-print-stage";
 function place(width: number, height: number) {
   if (width < 700) {
     const size = width * 1.06;
-    return { x: width * 0.06, y: height * 0.4, width: size, height: size * 1.3 };
+    return { x: width * 0.06, y: height * 0.5, width: size, height: size * 1.3 };
   }
   const size = Math.min(760, width * 0.54);
   const margin = Math.max(24, (width - 1384) / 2 + 22);
@@ -35,12 +35,13 @@ export function HomeHero({ more }: { more: ReactNode }) {
 
   return (
     <section
+      data-home
       className="relative overflow-hidden"
       onPointerMove={(event) => stage.current?.point(event)}
       onPointerLeave={() => stage.current?.point()}
     >
       <canvas ref={canvas} aria-hidden className="absolute inset-0 size-full text-ink" />
-      <div className="wrap relative flex min-h-[54rem] flex-col justify-between gap-10 pt-6 pb-10 sm:pt-14">
+      <div className="wrap relative flex min-h-[50rem] flex-col pt-6 pb-10 sm:pt-12">
         {playing ? (
           <div className="my-auto flex flex-col items-start gap-7">
             <p className="arrive font-semibold text-ink [animation-delay:2.5s]">
@@ -70,27 +71,23 @@ export function HomeHero({ more }: { more: ReactNode }) {
           </div>
         ) : (
           <>
-            <div className="flex flex-col items-start gap-6 max-sm:gap-4">
+            <div className="flex flex-col items-start gap-7 max-sm:gap-5">
               <h1 className="display">
                 Pramaan
                 <br />
-                means
-                <br />
-                proof.
+                means proof.
               </h1>
-              <p className="mt-4 max-w-[24rem] text-[1.3rem] leading-snug max-sm:mt-3 max-sm:max-w-[19rem] max-sm:text-lg">
+              <p className="max-w-[30rem] text-[1.3rem] leading-snug max-sm:text-lg">
                 Ask about Indian law. Every answer shows you the exact line it came from.
               </p>
+              <AskBox label="Type your question" start onEmpty={() => setPlaying(true)} />
               <button
                 type="button"
-                className="link min-h-11 font-semibold text-ink"
+                className="link min-h-11 font-semibold text-ink max-sm:rounded-full max-sm:bg-paper max-sm:px-5"
                 onClick={() => setPlaying(true)}
               >
-                Watch it find one
+                Watch it find an answer
               </button>
-            </div>
-            <div className="max-w-[72rem]">
-              <AskBox onEmpty={() => setPlaying(true)} />
             </div>
           </>
         )}

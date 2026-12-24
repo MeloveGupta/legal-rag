@@ -108,8 +108,8 @@ export function AskResult({ question }: { question: string }) {
         {result && <AnswerView {...result} />}
         {(result || error) && (
           <section className="max-w-[72rem]">
-            <h2 className="subtitle mb-5">Ask something else</h2>
-            <AskBox />
+            <h2 className="sr-only">Ask something else</h2>
+            <AskBox label="Ask something else" />
           </section>
         )}
       </div>
