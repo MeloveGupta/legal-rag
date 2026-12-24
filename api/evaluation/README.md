@@ -3,8 +3,12 @@
 `questions.jsonl` holds one question per line, in the format of `EvalQuestion` in
 `src/pramaan/questions.py`.
 
-> **In progress.** The 100 refusals are drafted from general knowledge and still have to be checked
-> against the loaded Acts. The 300 questions with answers are written once those Acts are in.
+Every answer was compared with the text of the Act it cites. The refusals were checked by searching
+824 central Acts for the section, amount or rule they ask about. Two of them concern the
+money-laundering and foreign exchange Acts, which were not in that set, and still need that check.
+
+> **Still to come:** 16 questions on the Constitution, once it is in the collection. They bring
+> `lookup`, `plain_language` and `several_sections` up to the targets below.
 
 | Kind | Target | What it tests |
 | --- | --- | --- |
@@ -25,7 +29,8 @@
   group only when each one is enough alone.
 - An `old_section` question about today's law needs the new provision. One about what the old law
   said needs the old provision.
-- No more than half the questions with answers come from the ten best-known Acts.
+- About half the questions with answers come from ten well-known Acts. The rest are spread over
+  more than 60 others, some of them obscure.
 - Each kind is split evenly between the halves, and no section serves both halves.
 - Nobody looks at results on the `held_out` half until the pipeline is final.
 - `out_of_scope` questions about judgments must be revisited when judgments are added.
@@ -35,3 +40,5 @@
 ```sh
 uv run pramaan check-questions evaluation/questions.jsonl path/to/acts/*.json
 ```
+
+37 questions need Acts outside the first 50 collected. Leave them out when testing on fewer Acts.
