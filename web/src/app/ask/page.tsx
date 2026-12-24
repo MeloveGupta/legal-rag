@@ -35,11 +35,9 @@ export default function AskPage({ searchParams }: PageProps<"/ask">) {
 function NotAsked() {
   return (
     <>
-      <PageIntro title="What happened?" />
+      <PageIntro title="Ask about Indian law" />
       <div className="wrap">
-        <div className="max-w-[72rem]">
-          <AskBox />
-        </div>
+        <AskBox label="Type your question" start />
         <Suspense>
           <Samples />
         </Suspense>

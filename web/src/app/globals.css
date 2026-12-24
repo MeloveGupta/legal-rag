@@ -52,6 +52,17 @@
     color: #2b0700;
   }
 
+  /* The homepage has the question box itself. */
+  body:has(main > [data-home]:not([style*="display"])) .ask-link {
+    display: none !important;
+  }
+
+  /* On a coloured band the button takes the colour of the text. */
+  body:has(main > [data-band="blue"]:not([style*="display"])) .ask-link {
+    background: #ffffff !important;
+    color: #23149e !important;
+  }
+
   h1,
   h2,
   h3 {
@@ -88,9 +99,9 @@
 }
 
 @utility display {
-  font-size: clamp(3.4rem, 9.2vw, 8.4rem);
-  line-height: 0.88;
-  letter-spacing: -0.06em;
+  font-size: clamp(3rem, 7vw, 6.75rem);
+  line-height: 0.94;
+  letter-spacing: -0.045em;
 }
 
 @utility title {
@@ -161,6 +172,44 @@
 }
 
 /* A search box and its button, in one rounded bar. */
+/* The box a question is typed in. It stays white in the dark, like the search bars. */
+@utility question {
+  border-radius: 1.75rem;
+  background: #ffffff;
+  color: #14121f;
+  color-scheme: light;
+  box-shadow:
+    0 0 0 2.5px #23149e,
+    0 1.8rem 4rem -1.5rem rgb(35 20 158 / 0.55);
+
+  & input,
+  & textarea,
+  & select {
+    background: transparent;
+  }
+
+  & textarea:focus {
+    outline: none;
+  }
+
+  &:has(textarea:focus) {
+    box-shadow:
+      0 0 0 4px #23149e,
+      0 0 0 8px rgb(118 100 255 / 0.4),
+      0 1.8rem 4rem -1.5rem rgb(35 20 158 / 0.55);
+  }
+
+  & .button {
+    background: #23149e;
+    color: #ffffff;
+  }
+
+  & ::placeholder {
+    color: #5b5870;
+    opacity: 1;
+  }
+}
+
 @utility bar {
   display: flex;
   align-items: center;

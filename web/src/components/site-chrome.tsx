@@ -27,12 +27,15 @@ export function Header() {
           <Logo className="h-6" />
           Pramaan
         </Link>
-        <nav aria-label="Main" className="-mx-2 flex flex-wrap">
+        <Link href="/ask" className="ask-link button min-h-11 sm:order-last">
+          Ask
+        </Link>
+        <nav aria-label="Main" className="-mx-1.5 flex flex-wrap max-sm:w-full sm:ml-auto">
           {PAGES.map(([href, name]) => (
             <Link
               key={href}
               href={href}
-              className="flex min-h-11 items-center px-2 text-base font-medium hover:underline sm:px-3.5"
+              className="flex min-h-11 items-center px-1.5 text-base font-medium hover:underline sm:px-3.5"
             >
               {name}
             </Link>

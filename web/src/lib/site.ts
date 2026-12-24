@@ -26,7 +26,7 @@ export const SITUATIONS: Situation[] = [
   },
   {
     title: "I was forced to sign a contract",
-    question: "Is a contract valid if I was forced to sign it?",
+    question: "Can I cancel a contract if my consent was caused by coercion?",
     field: "field-yellow",
     print: { seed: 12, kind: "loop-right", gap: 10 },
   },
@@ -38,7 +38,7 @@ export const SITUATIONS: Situation[] = [
   },
   {
     title: "My employer hasn’t paid me",
-    question: "By when must an employer pay a worker’s wages?",
+    question: "What is the time limit for payment of wages by an employer?",
     field: "field-green",
     print: { seed: 5, kind: "arch", gap: 9 },
   },
