@@ -398,21 +398,23 @@
        "kind": "clause",
        "number": "e",
        "text": "“dam” means any artificial barrier and its appurtenant structure constructed across rivers or tributaries thereof with a view to impound or divert water which also include barrage, weir and similar water impounding structures but does not include—",
-       "pdf_page": 7
-      },
-      {
-       "id": "dam-safety-2021/s4/a-2",
-       "kind": "clause",
-       "number": "a",
-       "text": "canal, aquaduct, navigation channel and similar water conveyance structures;",
-       "pdf_page": 7
-      },
-      {
-       "id": "dam-safety-2021/s4/b-2",
-       "kind": "clause",
-       "number": "b",
-       "text": "flood embankment, dike, guide bund and similar flow regulation structures;",
-       "pdf_page": 7
+       "pdf_page": 7,
+       "children": [
+        {
+         "id": "dam-safety-2021/s4/e/a",
+         "kind": "paragraph",
+         "number": "a",
+         "text": "canal, aquaduct, navigation channel and similar water conveyance structures;",
+         "pdf_page": 7
+        },
+        {
+         "id": "dam-safety-2021/s4/e/b",
+         "kind": "paragraph",
+         "number": "b",
+         "text": "flood embankment, dike, guide bund and similar flow regulation structures;",
+         "pdf_page": 7
+        }
+       ]
       },
       {
        "id": "dam-safety-2021/s4/f",
@@ -691,31 +693,22 @@
        "id": "dam-safety-2021/s4/y",
        "kind": "clause",
        "number": "y",
-       "text": "“State Committee” means the State Committee on Dam Safety constituted under sub-section",
+       "text": "“State Committee” means the State Committee on Dam Safety constituted under sub-section (1) of section 11;",
        "pdf_page": 9
       },
       {
-       "id": "dam-safety-2021/s4/1",
-       "kind": "subsection",
-       "number": "1",
-       "text": "ofsection 11;",
-       "pdf_page": 9,
-       "children": [
-        {
-         "id": "dam-safety-2021/s4/1/z",
-         "kind": "clause",
-         "number": "z",
-         "text": "“State Dam Safety Organisation” means the State Dam Safety Organisation established under section 14; and",
-         "pdf_page": 9
-        },
-        {
-         "id": "dam-safety-2021/s4/1/za",
-         "kind": "clause",
-         "number": "za",
-         "text": "“vulnerability and hazard classification” means the system or systems of classifying dams on the basis of their condition, location, damage or hazard potential.",
-         "pdf_page": 9
-        }
-       ]
+       "id": "dam-safety-2021/s4/z",
+       "kind": "clause",
+       "number": "z",
+       "text": "“State Dam Safety Organisation” means the State Dam Safety Organisation established under section 14; and",
+       "pdf_page": 9
+      },
+      {
+       "id": "dam-safety-2021/s4/za",
+       "kind": "clause",
+       "number": "za",
+       "text": "“vulnerability and hazard classification” means the system or systems of classifying dams on the basis of their condition, location, damage or hazard potential.",
+       "pdf_page": 9
       }
      ]
     }

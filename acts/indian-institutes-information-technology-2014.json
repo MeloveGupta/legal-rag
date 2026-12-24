@@ -278,89 +278,71 @@
        "id": "indian-institutes-information-technology-2014/s3/a",
        "kind": "clause",
        "number": "a",
-       "text": "“Board”, in relation to any Institute, means the Board of Governors referred to in sub-section",
+       "text": "“Board”, in relation to any Institute, means the Board of Governors referred to in sub-section (1) of section 13;",
        "pdf_page": 5
       },
       {
-       "id": "indian-institutes-information-technology-2014/s3/1",
-       "kind": "subsection",
-       "number": "1",
-       "text": "of section 13;",
-       "pdf_page": 5,
-       "children": [
-        {
-         "id": "indian-institutes-information-technology-2014/s3/1/b",
-         "kind": "clause",
-         "number": "b",
-         "text": "“Chairperson” means the Chairperson of the Board of Governors appointed under sub-section",
-         "pdf_page": 5
-        }
-       ]
+       "id": "indian-institutes-information-technology-2014/s3/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "“Chairperson” means the Chairperson of the Board of Governors appointed under sub-section (2) of section 13;",
+       "pdf_page": 5
       },
       {
-       "id": "indian-institutes-information-technology-2014/s3/2",
-       "kind": "subsection",
-       "number": "2",
-       "text": "of section 13;",
-       "pdf_page": 5,
-       "children": [
-        {
-         "id": "indian-institutes-information-technology-2014/s3/2/c",
-         "kind": "clause",
-         "number": "c",
-         "text": "“Council” means the Council established under sub-section (1) of section 40;",
-         "pdf_page": 5
-        },
-        {
-         "id": "indian-institutes-information-technology-2014/s3/2/d",
-         "kind": "clause",
-         "number": "d",
-         "text": "“Director” means the Director of the Institute;",
-         "pdf_page": 5
-        },
-        {
-         "id": "indian-institutes-information-technology-2014/s3/2/e",
-         "kind": "clause",
-         "number": "e",
-         "text": "“existing Institute” means the institute mentioned in column (3) of the Schedule;",
-         "pdf_page": 5
-        },
-        {
-         "id": "indian-institutes-information-technology-2014/s3/2/f",
-         "kind": "clause",
-         "number": "f",
-         "text": "“Institute” means any of the institutions mentioned in column (5) of the Schedule;",
-         "pdf_page": 5
-        },
-        {
-         "id": "indian-institutes-information-technology-2014/s3/2/g",
-         "kind": "clause",
-         "number": "g",
-         "text": "“prescribed” means prescribed by rules made under this Act;",
-         "pdf_page": 5
-        },
-        {
-         "id": "indian-institutes-information-technology-2014/s3/2/h",
-         "kind": "clause",
-         "number": "h",
-         "text": "“Schedule” means the Schedule to this Act;",
-         "pdf_page": 5
-        },
-        {
-         "id": "indian-institutes-information-technology-2014/s3/2/i",
-         "kind": "clause",
-         "number": "i",
-         "text": "“Senate”, in relation to any Institute, means the Senate thereof;",
-         "pdf_page": 5
-        },
-        {
-         "id": "indian-institutes-information-technology-2014/s3/2/j",
-         "kind": "clause",
-         "number": "j",
-         "text": "“Statutes” and “Ordinances”, in relation to any Institute, means the Statutes and Ordinances of the Institute made under this Act.",
-         "pdf_page": 5
-        }
-       ]
+       "id": "indian-institutes-information-technology-2014/s3/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "“Council” means the Council established under sub-section (1) of section 40;",
+       "pdf_page": 5
+      },
+      {
+       "id": "indian-institutes-information-technology-2014/s3/d",
+       "kind": "clause",
+       "number": "d",
+       "text": "“Director” means the Director of the Institute;",
+       "pdf_page": 5
+      },
+      {
+       "id": "indian-institutes-information-technology-2014/s3/e",
+       "kind": "clause",
+       "number": "e",
+       "text": "“existing Institute” means the institute mentioned in column (3) of the Schedule;",
+       "pdf_page": 5
+      },
+      {
+       "id": "indian-institutes-information-technology-2014/s3/f",
+       "kind": "clause",
+       "number": "f",
+       "text": "“Institute” means any of the institutions mentioned in column (5) of the Schedule;",
+       "pdf_page": 5
+      },
+      {
+       "id": "indian-institutes-information-technology-2014/s3/g",
+       "kind": "clause",
+       "number": "g",
+       "text": "“prescribed” means prescribed by rules made under this Act;",
+       "pdf_page": 5
+      },
+      {
+       "id": "indian-institutes-information-technology-2014/s3/h",
+       "kind": "clause",
+       "number": "h",
+       "text": "“Schedule” means the Schedule to this Act;",
+       "pdf_page": 5
+      },
+      {
+       "id": "indian-institutes-information-technology-2014/s3/i",
+       "kind": "clause",
+       "number": "i",
+       "text": "“Senate”, in relation to any Institute, means the Senate thereof;",
+       "pdf_page": 5
+      },
+      {
+       "id": "indian-institutes-information-technology-2014/s3/j",
+       "kind": "clause",
+       "number": "j",
+       "text": "“Statutes” and “Ordinances”, in relation to any Institute, means the Statutes and Ordinances of the Institute made under this Act.",
+       "pdf_page": 5
       }
      ]
     }
@@ -1231,35 +1213,37 @@
          "kind": "clause",
          "number": "i",
          "text": "to make major recommendations to the Board of Governors on—",
-         "pdf_page": 10
-        },
-        {
-         "id": "indian-institutes-information-technology-2014/s17/2/a-2",
-         "kind": "clause",
-         "number": "a",
-         "text": "measures for improvement of standard of teaching, training and research;",
-         "pdf_page": 10
-        },
-        {
-         "id": "indian-institutes-information-technology-2014/s17/2/b-2",
-         "kind": "clause",
-         "number": "b",
-         "text": "institution of chairs, fellowships, scholarships, studentships, free-ships, medals and prizes and other related matters;",
-         "pdf_page": 10
-        },
-        {
-         "id": "indian-institutes-information-technology-2014/s17/2/c-2",
-         "kind": "clause",
-         "number": "c",
-         "text": "establishment or abolition of departments or centres; and",
-         "pdf_page": 10
-        },
-        {
-         "id": "indian-institutes-information-technology-2014/s17/2/d-2",
-         "kind": "clause",
-         "number": "d",
-         "text": "bye-laws covering the academic functioning of the institute, discipline, residence, admissions, examinations, award of fellowships and studentships, free-ships concessions, attendance and other related matters;",
-         "pdf_page": 10
+         "pdf_page": 10,
+         "children": [
+          {
+           "id": "indian-institutes-information-technology-2014/s17/2/i/a",
+           "kind": "paragraph",
+           "number": "a",
+           "text": "measures for improvement of standard of teaching, training and research;",
+           "pdf_page": 10
+          },
+          {
+           "id": "indian-institutes-information-technology-2014/s17/2/i/b",
+           "kind": "paragraph",
+           "number": "b",
+           "text": "institution of chairs, fellowships, scholarships, studentships, free-ships, medals and prizes and other related matters;",
+           "pdf_page": 10
+          },
+          {
+           "id": "indian-institutes-information-technology-2014/s17/2/i/c",
+           "kind": "paragraph",
+           "number": "c",
+           "text": "establishment or abolition of departments or centres; and",
+           "pdf_page": 10
+          },
+          {
+           "id": "indian-institutes-information-technology-2014/s17/2/i/d",
+           "kind": "paragraph",
+           "number": "d",
+           "text": "bye-laws covering the academic functioning of the institute, discipline, residence, admissions, examinations, award of fellowships and studentships, free-ships concessions, attendance and other related matters;",
+           "pdf_page": 10
+          }
+         ]
         },
         {
          "id": "indian-institutes-information-technology-2014/s17/2/j",
@@ -2486,7 +2470,7 @@
        "id": "indian-institutes-information-technology-2014/s40/5",
        "kind": "subsection",
        "number": "5",
-       "text": "ofthe Schedule, a central body to be called the Council.",
+       "text": "of the Schedule, a central body to be called the Council.",
        "pdf_page": 17
       },
       {
@@ -2889,17 +2873,8 @@
          "id": "indian-institutes-information-technology-2014/s48/1/d",
          "kind": "clause",
          "number": "d",
-         "text": "any student who joined classes of the existing Institute on or after the academic year 2007- 2008 or completed the course on or after the academic year 2010-2011 shall for the purpose of clause",
-         "pdf_page": 20,
-         "children": [
-          {
-           "id": "indian-institutes-information-technology-2014/s48/1/d/c",
-           "kind": "subclause",
-           "number": "c",
-           "text": "of sub-section (1) of section 7, be deemed to have pursued a course of study in the existing Institute located at Kancheepuram only if such student has not already been awarded degree or diploma for the same course of study.",
-           "pdf_page": 20
-          }
-         ]
+         "text": "any student who joined classes of the existing Institute on or after the academic year 2007- 2008 or completed the course on or after the academic year 2010-2011 shall for the purpose of clause (c)of sub-section (1) of section 7, be deemed to have pursued a course of study in the existing Institute located at Kancheepuram only if such student has not already been awarded degree or diploma for the same course of study.",
+         "pdf_page": 20
         }
        ]
       },

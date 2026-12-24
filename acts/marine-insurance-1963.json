@@ -2157,11 +2157,20 @@
        "id": "marine-insurance-1963/s63/2",
        "kind": "subsection",
        "number": "2",
-       "text": "Upon the abandonment of a ship, the insurer thereof is entitled to any freight in course of being earned, and which is earned by her subsequent to the casualty causing the loss, less the expenses of earning it incurred after the casualty; and, where the ship is carrying the owner’s goods, the insurer is entitled to a reasonable remuneration for the carriage of them subsequent to the casualty causing the loss. PARTIAL LOSSES (INCLUDING SALVAGE AND GENERAL AVERAGE AND PARTICULAR CHARGES)",
+       "text": "Upon the abandonment of a ship, the insurer thereof is entitled to any freight in course of being earned, and which is earned by her subsequent to the casualty causing the loss, less the expenses of earning it incurred after the casualty; and, where the ship is carrying the owner’s goods, the insurer is entitled to a reasonable remuneration for the carriage of them subsequent to the casualty causing the loss.",
        "pdf_page": 16
       }
      ]
-    },
+    }
+   ]
+  },
+  {
+   "id": "marine-insurance-1963/part1al",
+   "kind": "part",
+   "number": "IAL",
+   "heading": "LOSSES (INCLUDING SALVAGE AND GENERAL AVERAGE AND PARTICULAR CHARGES)",
+   "pdf_page": 16,
+   "children": [
     {
      "id": "marine-insurance-1963/s64",
      "kind": "section",
@@ -2265,605 +2274,605 @@
        "pdf_page": 16
       }
      ]
-    }
-   ]
-  },
-  {
-   "id": "marine-insurance-1963/heading-12",
-   "kind": "heading",
-   "heading": "MEASURE OF INDEMNITY",
-   "pdf_page": 16,
-   "children": [
+    },
     {
-     "id": "marine-insurance-1963/s67",
-     "kind": "section",
-     "number": "67",
-     "heading": "Extent of liability of insurer for loss",
+     "id": "marine-insurance-1963/heading-12",
+     "kind": "heading",
+     "heading": "MEASURE OF INDEMNITY",
      "pdf_page": 16,
      "children": [
       {
-       "id": "marine-insurance-1963/s67/1",
-       "kind": "subsection",
-       "number": "1",
-       "text": "The sum which the assured can recover in respect of a loss on a policy by which he is insured, in the case of an unvalued policy to the full extent of the insurable value, or, in the case of a valued policy to the full extent of the value fixed by the policy, is called the measure of indemnity.",
-       "pdf_page": 16
-      },
-      {
-       "id": "marine-insurance-1963/s67/2",
-       "kind": "subsection",
-       "number": "2",
-       "text": "Where there is a loss recoverable under the policy, the insurer, or each insurer if there be more than one, is liable for such proportion of the measure of indemnity as the amount of his subscription bears to the value fixed by the policy in the case of a valued policy, or to the insurable value in the case of an unvalued policy.",
-       "pdf_page": 16
-      }
-     ]
-    },
-    {
-     "id": "marine-insurance-1963/s68",
-     "kind": "section",
-     "number": "68",
-     "heading": "Total loss",
-     "text": "Subject to the provisions of this Act, and to any express provision in the policy, where there is a total loss of the subject-matter insured—",
-     "pdf_page": 17,
-     "children": [
-      {
-       "id": "marine-insurance-1963/s68/1",
-       "kind": "subsection",
-       "number": "1",
-       "text": "if the policy be a valued policy, the measure of indemnity is the sum fixed by the policy;",
-       "pdf_page": 17
-      },
-      {
-       "id": "marine-insurance-1963/s68/2",
-       "kind": "subsection",
-       "number": "2",
-       "text": "if the policy be an unvalued policy, the measure of indemnity is the insurable value of the subject-matter insured.",
-       "pdf_page": 17
-      }
-     ]
-    },
-    {
-     "id": "marine-insurance-1963/s69",
-     "kind": "section",
-     "number": "69",
-     "heading": "Partial loss of ship",
-     "text": "Where a ship is damaged, but is not totally lost, the measure of indemnity subject to any express provision in the policy, is as follows—",
-     "pdf_page": 17,
-     "children": [
-      {
-       "id": "marine-insurance-1963/s69/1",
-       "kind": "subsection",
-       "number": "1",
-       "text": "where the ship has been repaired, the assured is entitled to the reasonable cost of the repairs, less the customary deductions, but not exceeding the sum insured in respect of any one casualty;",
-       "pdf_page": 17
-      },
-      {
-       "id": "marine-insurance-1963/s69/2",
-       "kind": "subsection",
-       "number": "2",
-       "text": "where the ship has been only partially repaired, the assured is entitled to the reasonable cost of such repairs, computed as above, and also to be indemnified for the reasonable depreciation, if any, arising from the unrepaired damage, provided that the aggregate amount shall not exceed the cost of repairing the whole damage, computed as above;",
-       "pdf_page": 17
-      },
-      {
-       "id": "marine-insurance-1963/s69/3",
-       "kind": "subsection",
-       "number": "3",
-       "text": "where the ship has not been repaired, and has not been sold in her damaged state during the risk, the assured is entitled to be indemnified for the reasonable depreciation arising from the unrepaired damage, but not exceeding the reasonable cost of repairing such damage, computed as above;",
-       "pdf_page": 17
-      },
-      {
-       "id": "marine-insurance-1963/s69/4",
-       "kind": "subsection",
-       "number": "4",
-       "text": "where the ship has not been repaired, and has been sold in her damaged state during the risk, the assured is entitled to be indemnified for the reasonable cost of repairing the damage, computed as above, but not exceeding the depreciation in value as ascertained by the sale.",
-       "pdf_page": 17
-      }
-     ]
-    },
-    {
-     "id": "marine-insurance-1963/s70",
-     "kind": "section",
-     "number": "70",
-     "heading": "Partial loss of freight",
-     "text": "Subject to any express provision in the policy, where there is a partial loss of freight, the measure of indemnity is such proportion of the sum fixed by the policy in the case of a valued policy or of the insurable value in the case of an unvalued policy, as the proportion of freight lost by the assured bears to the whole freight at the risk of the assured under the policy.",
-     "pdf_page": 17
-    },
-    {
-     "id": "marine-insurance-1963/s71",
-     "kind": "section",
-     "number": "71",
-     "heading": "Partial loss of goods, merchandise, etc",
-     "text": "Where there is a partial loss of goods, merchandise, or other movable, the measure of indemnity, subject to any express provision in the policy, is as follows:—",
-     "pdf_page": 17,
-     "children": [
-      {
-       "id": "marine-insurance-1963/s71/1",
-       "kind": "subsection",
-       "number": "1",
-       "text": "where part of the goods, merchandise or other movable insured by a valued policy is totally lost, the measure of indemnity is such proportion of the sum fixed by the policy as the insurable value of the part lost bears to the insurable value of the whole, ascertained as in the case of an unvalued policy;",
-       "pdf_page": 17
-      },
-      {
-       "id": "marine-insurance-1963/s71/2",
-       "kind": "subsection",
-       "number": "2",
-       "text": "where part of the goods, merchandise or other movable insured by an unvalued policy is totally lost, the measure of indemnity is the insurable value of the part lost, ascertained as in case of total loss;",
-       "pdf_page": 17
-      },
-      {
-       "id": "marine-insurance-1963/s71/3",
-       "kind": "subsection",
-       "number": "3",
-       "text": "where the whole or any part of the goods or merchandise insured has been delivered damaged at its destination, the measure of idemnity is such proportion of the sum fixed by the policy in the case of a valued policy, or of the insurable value in the case of an unvalued policy, as the difference between the gross sound and damaged values at the place of arrival bears to the gross sound value;",
-       "pdf_page": 17
-      },
-      {
-       "id": "marine-insurance-1963/s71/4",
-       "kind": "subsection",
-       "number": "4",
-       "text": "“Gross value” means the wholesale price, or, if there be no such price, the estimated value, with, in either case, freight, landing charges, and duty paid beforehand; provided that, in the case of goods or merchandise customarily sold in bond, the bonded price is deemed to be the gross value. “Gross proceeds” means the actual price obtained at a sale where all charges on sale are paid by the sellers.",
-       "pdf_page": 17
-      }
-     ]
-    },
-    {
-     "id": "marine-insurance-1963/s72",
-     "kind": "section",
-     "number": "72",
-     "heading": "Apportionment of valuation",
-     "pdf_page": 17,
-     "children": [
-      {
-       "id": "marine-insurance-1963/s72/1",
-       "kind": "subsection",
-       "number": "1",
-       "text": "Where different species of property are insured under a single valuation, the valuation must be apportioned over the different species in proportion to their respective insurable values, as in the case of an unvalued policy. The insured value of any part of a species is such proportion of the total insured value of the same as the insurable value of the part bears to the insurable value of the whole, ascertained in both cases as provided by this Act.",
-       "pdf_page": 17
-      },
-      {
-       "id": "marine-insurance-1963/s72/2",
-       "kind": "subsection",
-       "number": "2",
-       "text": "Where a valuation has to be apportioned, and particulars of the prime cost of each separate species, quality, or description of goods cannot be ascertained, the division of the valuation may be made over the net arrived sound values of the different species, qualities, or descriptions of goods.",
-       "pdf_page": 18
-      }
-     ]
-    },
-    {
-     "id": "marine-insurance-1963/s73",
-     "kind": "section",
-     "number": "73",
-     "heading": "General average contributions and salvage charges",
-     "pdf_page": 18,
-     "children": [
-      {
-       "id": "marine-insurance-1963/s73/1",
-       "kind": "subsection",
-       "number": "1",
-       "text": "Subject to any express provision in the policy, where the assured has paid, or is liable for, any general average contribution, the measure of indemnity is the full amount of such contribution if the subject-matter liable to contribution is insured for its full contributory value; but, if such subject-matter be not insured for its full contributory value, or if only part of it be insured, the indemnity payable by the insurer must be reduced in proportion to the under-insurance, and where there has been a particular average loss which constitutes a deduction from the contributory value, and for which the insurer is liable, that amount must be deducted from the insured value in order to ascertain what the insurer is liable to contribute.",
-       "pdf_page": 18
-      },
-      {
-       "id": "marine-insurance-1963/s73/2",
-       "kind": "subsection",
-       "number": "2",
-       "text": "Where the insurer is liable for salvage charges the extent of his liabilities must be determined on the like principle.",
-       "pdf_page": 18
-      }
-     ]
-    },
-    {
-     "id": "marine-insurance-1963/s74",
-     "kind": "section",
-     "number": "74",
-     "heading": "Liabilities to third parties",
-     "text": "Where the assured has effected an insurance in express terms against any liability to a third party, the measure of indemnity, subject to any express provision in the policy, is the amount paid or payable by him to such third party in respect of such liability.",
-     "pdf_page": 18
-    },
-    {
-     "id": "marine-insurance-1963/s75",
-     "kind": "section",
-     "number": "75",
-     "heading": "General provisions as to measure of indemnity",
-     "pdf_page": 18,
-     "children": [
-      {
-       "id": "marine-insurance-1963/s75/1",
-       "kind": "subsection",
-       "number": "1",
-       "text": "Where there has been a loss in respect of any subject-matter not expressly provided for in the foregoing provisions of this Act, the measure of indemnity shall be ascertained as nearly as may be, in accordance with those provisions, in so far as applicable to the particular case.",
-       "pdf_page": 18
-      },
-      {
-       "id": "marine-insurance-1963/s75/2",
-       "kind": "subsection",
-       "number": "2",
-       "text": "Nothing in the provisions of this Act relating to the measure of indemnity shall affect the rules relating to double insurance, or prohibit the insurer from disproving interest wholly or in part, or from showing that at the time of the loss the whole or any part of the subject-matter insured was not at risk under the policy.",
-       "pdf_page": 18
-      }
-     ]
-    },
-    {
-     "id": "marine-insurance-1963/s76",
-     "kind": "section",
-     "number": "76",
-     "heading": "Particular average warranties",
-     "pdf_page": 18,
-     "children": [
-      {
-       "id": "marine-insurance-1963/s76/1",
-       "kind": "subsection",
-       "number": "1",
-       "text": "Where the subject-matter insured is warranted free from particular average, the assured cannot recover for a loss of part, other than a loss incurred by a general average sacrifice, unless the contract contained in the policy be apportionable; but, if the contract be apportionable, the assured may recover for a total loss of any apportionable part.",
-       "pdf_page": 18
-      },
-      {
-       "id": "marine-insurance-1963/s76/2",
-       "kind": "subsection",
-       "number": "2",
-       "text": "Where the subject-matter insured is warranted free from particular average, either wholly or under a certain percentage, the insurer is nevertheless liable for salvage charges, and for particular charges and other expenses properly incurred pursuant to the provisions of the suing and labouring clause in order to avert a loss insured against.",
-       "pdf_page": 18
-      },
-      {
-       "id": "marine-insurance-1963/s76/3",
-       "kind": "subsection",
-       "number": "3",
-       "text": "Unless the policy otherwise provides, where the subject-matter insured is warranted free from particular average under a specified percentage, a general average loss cannot be added to a particular average loss to make up the specified percentage.",
-       "pdf_page": 18
-      },
-      {
-       "id": "marine-insurance-1963/s76/4",
-       "kind": "subsection",
-       "number": "4",
-       "text": "For the purpose of ascertaining whether the specified percentage has been reached, regard shall be had only to the actual loss suffered by the subject-matter insured. Particular charges and the expenses of and incidental to ascertaining and proving the loss must be excluded.",
-       "pdf_page": 18
-      }
-     ]
-    },
-    {
-     "id": "marine-insurance-1963/s77",
-     "kind": "section",
-     "number": "77",
-     "heading": "Successive losses",
-     "pdf_page": 18,
-     "children": [
-      {
-       "id": "marine-insurance-1963/s77/1",
-       "kind": "subsection",
-       "number": "1",
-       "text": "Unless the policy otherwise provides, and subject to the provisions of this Act, the insurer is liable for successive losses, even though the total amount of such losses may exceed the sum insured.",
-       "pdf_page": 18
-      },
-      {
-       "id": "marine-insurance-1963/s77/2",
-       "kind": "subsection",
-       "number": "2",
-       "text": "Where, under the same policy, a partial loss, which has not been repaired or otherwise made good, is followed by a total loss, the assured can only recover in respect of the total loss:",
-       "pdf_page": 18,
+       "id": "marine-insurance-1963/s67",
+       "kind": "section",
+       "number": "67",
+       "heading": "Extent of liability of insurer for loss",
+       "pdf_page": 16,
        "children": [
         {
-         "id": "marine-insurance-1963/s77/2/proviso-1",
-         "kind": "proviso",
-         "text": "Provided that nothing in this section shall affect the liability of the insurer under the suing and labouring clause.",
+         "id": "marine-insurance-1963/s67/1",
+         "kind": "subsection",
+         "number": "1",
+         "text": "The sum which the assured can recover in respect of a loss on a policy by which he is insured, in the case of an unvalued policy to the full extent of the insurable value, or, in the case of a valued policy to the full extent of the value fixed by the policy, is called the measure of indemnity.",
+         "pdf_page": 16
+        },
+        {
+         "id": "marine-insurance-1963/s67/2",
+         "kind": "subsection",
+         "number": "2",
+         "text": "Where there is a loss recoverable under the policy, the insurer, or each insurer if there be more than one, is liable for such proportion of the measure of indemnity as the amount of his subscription bears to the value fixed by the policy in the case of a valued policy, or to the insurable value in the case of an unvalued policy.",
+         "pdf_page": 16
+        }
+       ]
+      },
+      {
+       "id": "marine-insurance-1963/s68",
+       "kind": "section",
+       "number": "68",
+       "heading": "Total loss",
+       "text": "Subject to the provisions of this Act, and to any express provision in the policy, where there is a total loss of the subject-matter insured—",
+       "pdf_page": 17,
+       "children": [
+        {
+         "id": "marine-insurance-1963/s68/1",
+         "kind": "subsection",
+         "number": "1",
+         "text": "if the policy be a valued policy, the measure of indemnity is the sum fixed by the policy;",
+         "pdf_page": 17
+        },
+        {
+         "id": "marine-insurance-1963/s68/2",
+         "kind": "subsection",
+         "number": "2",
+         "text": "if the policy be an unvalued policy, the measure of indemnity is the insurable value of the subject-matter insured.",
+         "pdf_page": 17
+        }
+       ]
+      },
+      {
+       "id": "marine-insurance-1963/s69",
+       "kind": "section",
+       "number": "69",
+       "heading": "Partial loss of ship",
+       "text": "Where a ship is damaged, but is not totally lost, the measure of indemnity subject to any express provision in the policy, is as follows—",
+       "pdf_page": 17,
+       "children": [
+        {
+         "id": "marine-insurance-1963/s69/1",
+         "kind": "subsection",
+         "number": "1",
+         "text": "where the ship has been repaired, the assured is entitled to the reasonable cost of the repairs, less the customary deductions, but not exceeding the sum insured in respect of any one casualty;",
+         "pdf_page": 17
+        },
+        {
+         "id": "marine-insurance-1963/s69/2",
+         "kind": "subsection",
+         "number": "2",
+         "text": "where the ship has been only partially repaired, the assured is entitled to the reasonable cost of such repairs, computed as above, and also to be indemnified for the reasonable depreciation, if any, arising from the unrepaired damage, provided that the aggregate amount shall not exceed the cost of repairing the whole damage, computed as above;",
+         "pdf_page": 17
+        },
+        {
+         "id": "marine-insurance-1963/s69/3",
+         "kind": "subsection",
+         "number": "3",
+         "text": "where the ship has not been repaired, and has not been sold in her damaged state during the risk, the assured is entitled to be indemnified for the reasonable depreciation arising from the unrepaired damage, but not exceeding the reasonable cost of repairing such damage, computed as above;",
+         "pdf_page": 17
+        },
+        {
+         "id": "marine-insurance-1963/s69/4",
+         "kind": "subsection",
+         "number": "4",
+         "text": "where the ship has not been repaired, and has been sold in her damaged state during the risk, the assured is entitled to be indemnified for the reasonable cost of repairing the damage, computed as above, but not exceeding the depreciation in value as ascertained by the sale.",
+         "pdf_page": 17
+        }
+       ]
+      },
+      {
+       "id": "marine-insurance-1963/s70",
+       "kind": "section",
+       "number": "70",
+       "heading": "Partial loss of freight",
+       "text": "Subject to any express provision in the policy, where there is a partial loss of freight, the measure of indemnity is such proportion of the sum fixed by the policy in the case of a valued policy or of the insurable value in the case of an unvalued policy, as the proportion of freight lost by the assured bears to the whole freight at the risk of the assured under the policy.",
+       "pdf_page": 17
+      },
+      {
+       "id": "marine-insurance-1963/s71",
+       "kind": "section",
+       "number": "71",
+       "heading": "Partial loss of goods, merchandise, etc",
+       "text": "Where there is a partial loss of goods, merchandise, or other movable, the measure of indemnity, subject to any express provision in the policy, is as follows:—",
+       "pdf_page": 17,
+       "children": [
+        {
+         "id": "marine-insurance-1963/s71/1",
+         "kind": "subsection",
+         "number": "1",
+         "text": "where part of the goods, merchandise or other movable insured by a valued policy is totally lost, the measure of indemnity is such proportion of the sum fixed by the policy as the insurable value of the part lost bears to the insurable value of the whole, ascertained as in the case of an unvalued policy;",
+         "pdf_page": 17
+        },
+        {
+         "id": "marine-insurance-1963/s71/2",
+         "kind": "subsection",
+         "number": "2",
+         "text": "where part of the goods, merchandise or other movable insured by an unvalued policy is totally lost, the measure of indemnity is the insurable value of the part lost, ascertained as in case of total loss;",
+         "pdf_page": 17
+        },
+        {
+         "id": "marine-insurance-1963/s71/3",
+         "kind": "subsection",
+         "number": "3",
+         "text": "where the whole or any part of the goods or merchandise insured has been delivered damaged at its destination, the measure of idemnity is such proportion of the sum fixed by the policy in the case of a valued policy, or of the insurable value in the case of an unvalued policy, as the difference between the gross sound and damaged values at the place of arrival bears to the gross sound value;",
+         "pdf_page": 17
+        },
+        {
+         "id": "marine-insurance-1963/s71/4",
+         "kind": "subsection",
+         "number": "4",
+         "text": "“Gross value” means the wholesale price, or, if there be no such price, the estimated value, with, in either case, freight, landing charges, and duty paid beforehand; provided that, in the case of goods or merchandise customarily sold in bond, the bonded price is deemed to be the gross value. “Gross proceeds” means the actual price obtained at a sale where all charges on sale are paid by the sellers.",
+         "pdf_page": 17
+        }
+       ]
+      },
+      {
+       "id": "marine-insurance-1963/s72",
+       "kind": "section",
+       "number": "72",
+       "heading": "Apportionment of valuation",
+       "pdf_page": 17,
+       "children": [
+        {
+         "id": "marine-insurance-1963/s72/1",
+         "kind": "subsection",
+         "number": "1",
+         "text": "Where different species of property are insured under a single valuation, the valuation must be apportioned over the different species in proportion to their respective insurable values, as in the case of an unvalued policy. The insured value of any part of a species is such proportion of the total insured value of the same as the insurable value of the part bears to the insurable value of the whole, ascertained in both cases as provided by this Act.",
+         "pdf_page": 17
+        },
+        {
+         "id": "marine-insurance-1963/s72/2",
+         "kind": "subsection",
+         "number": "2",
+         "text": "Where a valuation has to be apportioned, and particulars of the prime cost of each separate species, quality, or description of goods cannot be ascertained, the division of the valuation may be made over the net arrived sound values of the different species, qualities, or descriptions of goods.",
          "pdf_page": 18
         }
        ]
-      }
-     ]
-    },
-    {
-     "id": "marine-insurance-1963/s78",
-     "kind": "section",
-     "number": "78",
-     "heading": "Suing and labouring clause",
-     "pdf_page": 18,
-     "children": [
+      },
       {
-       "id": "marine-insurance-1963/s78/1",
-       "kind": "subsection",
-       "number": "1",
-       "text": "Where the policy contains a suing and labouring clause, the engagement thereby entered into is deemed to be supplementary to the contract of insurance, and the assured may recover from the insurer any expenses properly incurred pursuant to the clause, notwithstanding that the insurer may have paid for a total loss, or that the subject-matter may have been warranted free from particular average, either wholly or under a certain percentage.",
+       "id": "marine-insurance-1963/s73",
+       "kind": "section",
+       "number": "73",
+       "heading": "General average contributions and salvage charges",
+       "pdf_page": 18,
+       "children": [
+        {
+         "id": "marine-insurance-1963/s73/1",
+         "kind": "subsection",
+         "number": "1",
+         "text": "Subject to any express provision in the policy, where the assured has paid, or is liable for, any general average contribution, the measure of indemnity is the full amount of such contribution if the subject-matter liable to contribution is insured for its full contributory value; but, if such subject-matter be not insured for its full contributory value, or if only part of it be insured, the indemnity payable by the insurer must be reduced in proportion to the under-insurance, and where there has been a particular average loss which constitutes a deduction from the contributory value, and for which the insurer is liable, that amount must be deducted from the insured value in order to ascertain what the insurer is liable to contribute.",
+         "pdf_page": 18
+        },
+        {
+         "id": "marine-insurance-1963/s73/2",
+         "kind": "subsection",
+         "number": "2",
+         "text": "Where the insurer is liable for salvage charges the extent of his liabilities must be determined on the like principle.",
+         "pdf_page": 18
+        }
+       ]
+      },
+      {
+       "id": "marine-insurance-1963/s74",
+       "kind": "section",
+       "number": "74",
+       "heading": "Liabilities to third parties",
+       "text": "Where the assured has effected an insurance in express terms against any liability to a third party, the measure of indemnity, subject to any express provision in the policy, is the amount paid or payable by him to such third party in respect of such liability.",
        "pdf_page": 18
       },
       {
-       "id": "marine-insurance-1963/s78/2",
-       "kind": "subsection",
-       "number": "2",
-       "text": "General average losses and contributions and salvage charges, as defined by this Act, are not recoverable under the suing and labouring clause.",
-       "pdf_page": 19
-      },
-      {
-       "id": "marine-insurance-1963/s78/3",
-       "kind": "subsection",
-       "number": "3",
-       "text": "Expenses incurred for the purpose of averting or diminishing any loss not covered by the policy are not recoverable under the suing and labouring clause.",
-       "pdf_page": 19
-      },
-      {
-       "id": "marine-insurance-1963/s78/4",
-       "kind": "subsection",
-       "number": "4",
-       "text": "It is the duty of the assured and his agents, in all cases, to take such measures as may be reasonable for the purpose of averting or minimising a loss.",
-       "pdf_page": 19
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "marine-insurance-1963/heading-13",
-   "kind": "heading",
-   "heading": "RIGHTS OF INSURER ON PAYMENTS",
-   "pdf_page": 19,
-   "children": [
-    {
-     "id": "marine-insurance-1963/s79",
-     "kind": "section",
-     "number": "79",
-     "heading": "Right of subrogation",
-     "pdf_page": 19,
-     "children": [
-      {
-       "id": "marine-insurance-1963/s79/1",
-       "kind": "subsection",
-       "number": "1",
-       "text": "Where the insurer pays for a total loss, either of the whole, or in the case of goods of any apportionable part, of the subject-matter insured, he thereupon becomes entitled to take over the interest of the assured in whatever may remain of the subject-matter so paid for, and he is thereby subrogated to all the rights and remedies of the assured in and in respect of that subject-matter as from the time of the casualty causing the loss.",
-       "pdf_page": 19
-      },
-      {
-       "id": "marine-insurance-1963/s79/2",
-       "kind": "subsection",
-       "number": "2",
-       "text": "Subject to the foregoing provisions, where the insurer pays for a partial loss, he acquires no title to the subject-matter insured, or such part of it as may remain, but he is thereupon subrogated to all rights and remedies of the assured in and in respect of the subject-matter insured as from the time of the casualty causing the loss, in so far as the assured has been indemnified, according to this Act, by such payment for the loss.",
-       "pdf_page": 19
-      }
-     ]
-    },
-    {
-     "id": "marine-insurance-1963/s80",
-     "kind": "section",
-     "number": "80",
-     "heading": "Right of contribution",
-     "pdf_page": 19,
-     "children": [
-      {
-       "id": "marine-insurance-1963/s80/1",
-       "kind": "subsection",
-       "number": "1",
-       "text": "Where the assured is over-insured by double insurance, each insurer is bound, as between himself and the other insurers, to contribute rateably to the loss in proportion to the amount for which he is liable under his contract.",
-       "pdf_page": 19
-      },
-      {
-       "id": "marine-insurance-1963/s80/2",
-       "kind": "subsection",
-       "number": "2",
-       "text": "If any insurer pays more than his proportion of the loss, he is entitled to maintain a suit for contribution against the other insurers, and is entitled to the like remedies as a surety who has paid more than his proportion of the debt.",
-       "pdf_page": 19
-      }
-     ]
-    },
-    {
-     "id": "marine-insurance-1963/s81",
-     "kind": "section",
-     "number": "81",
-     "heading": "Effect of under-insurance",
-     "text": "Where the assured is insured for an amount less than the insurable value, or, in the case of a valued policy, for an amount less than the policy valuation, he is deemed to be his own insurer in respect of the uninsured balance.",
-     "pdf_page": 19
-    }
-   ]
-  },
-  {
-   "id": "marine-insurance-1963/heading-14",
-   "kind": "heading",
-   "heading": "RETURN OF PREMIUM",
-   "pdf_page": 19,
-   "children": [
-    {
-     "id": "marine-insurance-1963/s82",
-     "kind": "section",
-     "number": "82",
-     "heading": "Enforcement of return",
-     "text": "Where the premium, or a proportionate part thereof, is, by this Act, declared to be returnable—",
-     "pdf_page": 19,
-     "children": [
-      {
-       "id": "marine-insurance-1963/s82/a",
-       "kind": "clause",
-       "number": "a",
-       "text": "if already paid, it may be recovered by the assured from the insurer, and,",
-       "pdf_page": 19
-      },
-      {
-       "id": "marine-insurance-1963/s82/b",
-       "kind": "clause",
-       "number": "b",
-       "text": "if unpaid, it may be retained by the assured or his agent.",
-       "pdf_page": 19
-      }
-     ]
-    },
-    {
-     "id": "marine-insurance-1963/s83",
-     "kind": "section",
-     "number": "83",
-     "heading": "Return by agreement",
-     "text": "Where the policy contains a stipulation for the return of the premium, or a proportionate part thereof, on the happening of a certain event, and that event happens, the premium, or, as the case may be, the proportionate part thereof, is thereupon returnable to the assured.",
-     "pdf_page": 19
-    },
-    {
-     "id": "marine-insurance-1963/s84",
-     "kind": "section",
-     "number": "84",
-     "heading": "Return for failure of consideration",
-     "pdf_page": 19,
-     "children": [
-      {
-       "id": "marine-insurance-1963/s84/1",
-       "kind": "subsection",
-       "number": "1",
-       "text": "Where the consideration for the payment of the premium totally fails, and there has been no fraud or illegality on the part of the assured or his agents, the premium is thereupon returnable to the assured.",
-       "pdf_page": 19
-      },
-      {
-       "id": "marine-insurance-1963/s84/2",
-       "kind": "subsection",
-       "number": "2",
-       "text": "Where the consideration for the payment of the premium is apportionable and there is a total failure of any apportionable part of the consideration, a proportionate part of the premium is, under the like conditions, thereupon returnable to the assured.",
-       "pdf_page": 19
-      },
-      {
-       "id": "marine-insurance-1963/s84/3",
-       "kind": "subsection",
-       "number": "3",
-       "text": "In particular:—",
-       "pdf_page": 19,
+       "id": "marine-insurance-1963/s75",
+       "kind": "section",
+       "number": "75",
+       "heading": "General provisions as to measure of indemnity",
+       "pdf_page": 18,
        "children": [
         {
-         "id": "marine-insurance-1963/s84/3/a",
-         "kind": "clause",
-         "number": "a",
-         "text": "where the policy is void, or is avoided by the insurer as from the commencement of the risk, the premium is returnable, provided there has been no fraud or illegality on the part of the assured; but if the risk is not apportionable, and has once attached, the premium is not returnable;",
+         "id": "marine-insurance-1963/s75/1",
+         "kind": "subsection",
+         "number": "1",
+         "text": "Where there has been a loss in respect of any subject-matter not expressly provided for in the foregoing provisions of this Act, the measure of indemnity shall be ascertained as nearly as may be, in accordance with those provisions, in so far as applicable to the particular case.",
+         "pdf_page": 18
+        },
+        {
+         "id": "marine-insurance-1963/s75/2",
+         "kind": "subsection",
+         "number": "2",
+         "text": "Nothing in the provisions of this Act relating to the measure of indemnity shall affect the rules relating to double insurance, or prohibit the insurer from disproving interest wholly or in part, or from showing that at the time of the loss the whole or any part of the subject-matter insured was not at risk under the policy.",
+         "pdf_page": 18
+        }
+       ]
+      },
+      {
+       "id": "marine-insurance-1963/s76",
+       "kind": "section",
+       "number": "76",
+       "heading": "Particular average warranties",
+       "pdf_page": 18,
+       "children": [
+        {
+         "id": "marine-insurance-1963/s76/1",
+         "kind": "subsection",
+         "number": "1",
+         "text": "Where the subject-matter insured is warranted free from particular average, the assured cannot recover for a loss of part, other than a loss incurred by a general average sacrifice, unless the contract contained in the policy be apportionable; but, if the contract be apportionable, the assured may recover for a total loss of any apportionable part.",
+         "pdf_page": 18
+        },
+        {
+         "id": "marine-insurance-1963/s76/2",
+         "kind": "subsection",
+         "number": "2",
+         "text": "Where the subject-matter insured is warranted free from particular average, either wholly or under a certain percentage, the insurer is nevertheless liable for salvage charges, and for particular charges and other expenses properly incurred pursuant to the provisions of the suing and labouring clause in order to avert a loss insured against.",
+         "pdf_page": 18
+        },
+        {
+         "id": "marine-insurance-1963/s76/3",
+         "kind": "subsection",
+         "number": "3",
+         "text": "Unless the policy otherwise provides, where the subject-matter insured is warranted free from particular average under a specified percentage, a general average loss cannot be added to a particular average loss to make up the specified percentage.",
+         "pdf_page": 18
+        },
+        {
+         "id": "marine-insurance-1963/s76/4",
+         "kind": "subsection",
+         "number": "4",
+         "text": "For the purpose of ascertaining whether the specified percentage has been reached, regard shall be had only to the actual loss suffered by the subject-matter insured. Particular charges and the expenses of and incidental to ascertaining and proving the loss must be excluded.",
+         "pdf_page": 18
+        }
+       ]
+      },
+      {
+       "id": "marine-insurance-1963/s77",
+       "kind": "section",
+       "number": "77",
+       "heading": "Successive losses",
+       "pdf_page": 18,
+       "children": [
+        {
+         "id": "marine-insurance-1963/s77/1",
+         "kind": "subsection",
+         "number": "1",
+         "text": "Unless the policy otherwise provides, and subject to the provisions of this Act, the insurer is liable for successive losses, even though the total amount of such losses may exceed the sum insured.",
+         "pdf_page": 18
+        },
+        {
+         "id": "marine-insurance-1963/s77/2",
+         "kind": "subsection",
+         "number": "2",
+         "text": "Where, under the same policy, a partial loss, which has not been repaired or otherwise made good, is followed by a total loss, the assured can only recover in respect of the total loss:",
+         "pdf_page": 18,
+         "children": [
+          {
+           "id": "marine-insurance-1963/s77/2/proviso-1",
+           "kind": "proviso",
+           "text": "Provided that nothing in this section shall affect the liability of the insurer under the suing and labouring clause.",
+           "pdf_page": 18
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "marine-insurance-1963/s78",
+       "kind": "section",
+       "number": "78",
+       "heading": "Suing and labouring clause",
+       "pdf_page": 18,
+       "children": [
+        {
+         "id": "marine-insurance-1963/s78/1",
+         "kind": "subsection",
+         "number": "1",
+         "text": "Where the policy contains a suing and labouring clause, the engagement thereby entered into is deemed to be supplementary to the contract of insurance, and the assured may recover from the insurer any expenses properly incurred pursuant to the clause, notwithstanding that the insurer may have paid for a total loss, or that the subject-matter may have been warranted free from particular average, either wholly or under a certain percentage.",
+         "pdf_page": 18
+        },
+        {
+         "id": "marine-insurance-1963/s78/2",
+         "kind": "subsection",
+         "number": "2",
+         "text": "General average losses and contributions and salvage charges, as defined by this Act, are not recoverable under the suing and labouring clause.",
          "pdf_page": 19
         },
         {
-         "id": "marine-insurance-1963/s84/3/b",
-         "kind": "clause",
-         "number": "b",
-         "text": "where the subject-matter insured, or part thereof, has never been inperilled the premium, or, as the case may be, a proportionate part thereof, is returnable:",
-         "pdf_page": 20,
-         "children": [
-          {
-           "id": "marine-insurance-1963/s84/3/b/proviso-1",
-           "kind": "proviso",
-           "text": "Provided that where the subject-matter has been insured “lost or not lost”, and has arrived in safety at the time when the contract is concluded, the premium is not returnable unless, at such time, the insurer knew of the safe arrival;",
-           "pdf_page": 20
-          }
-         ]
+         "id": "marine-insurance-1963/s78/3",
+         "kind": "subsection",
+         "number": "3",
+         "text": "Expenses incurred for the purpose of averting or diminishing any loss not covered by the policy are not recoverable under the suing and labouring clause.",
+         "pdf_page": 19
         },
         {
-         "id": "marine-insurance-1963/s84/3/c",
-         "kind": "clause",
-         "number": "c",
-         "text": "where the assured has no insurable interest throughout the currency of the risk the premium is returnable, provided that the rule does not apply to a policy effected by way of wagering;",
-         "pdf_page": 20
-        },
-        {
-         "id": "marine-insurance-1963/s84/3/d",
-         "kind": "clause",
-         "number": "d",
-         "text": "where the assured has a defeasible interest which is terminated during the currency of the risk, the premium is not returnable;",
-         "pdf_page": 20
-        },
-        {
-         "id": "marine-insurance-1963/s84/3/e",
-         "kind": "clause",
-         "number": "e",
-         "text": "where the assured has over-insured under an unvalued policy, a proportionate part of the premium is returnable;",
-         "pdf_page": 20
-        },
-        {
-         "id": "marine-insurance-1963/s84/3/f",
-         "kind": "clause",
-         "number": "f",
-         "text": "subject to the foregoing provisions, where the assured has over-insured by double insurance, a proportionate part of the several premiums is returnable:",
-         "pdf_page": 20
-        },
-        {
-         "id": "marine-insurance-1963/s84/3/proviso-1",
-         "kind": "proviso",
-         "text": "Provided that, if the policies are effected at different times, and any earlier policy has at any time borne the entire risk, or if a claim has been paid on the policy in respect of the full sum insured thereby, no premium is returnable in respect of that policy, and when the double insurance is effected knowingly by the assured no premium is returnable.",
-         "pdf_page": 20
+         "id": "marine-insurance-1963/s78/4",
+         "kind": "subsection",
+         "number": "4",
+         "text": "It is the duty of the assured and his agents, in all cases, to take such measures as may be reasonable for the purpose of averting or minimising a loss.",
+         "pdf_page": 19
         }
        ]
       }
      ]
-    }
-   ]
-  },
-  {
-   "id": "marine-insurance-1963/heading-15",
-   "kind": "heading",
-   "heading": "SUPPLEMENTAL",
-   "pdf_page": 20,
-   "children": [
-    {
-     "id": "marine-insurance-1963/s85",
-     "kind": "section",
-     "number": "85",
-     "heading": "Ratification by assured",
-     "text": "Where a contract of marine insurance is in good faith effected by one person on behalf of another, the person on whose behalf it is effected may ratify the contract even after he is aware of a loss.",
-     "pdf_page": 20
     },
     {
-     "id": "marine-insurance-1963/s86",
-     "kind": "section",
-     "number": "86",
-     "heading": "Implied obligation varied by agreement or usage",
-     "pdf_page": 20,
+     "id": "marine-insurance-1963/heading-13",
+     "kind": "heading",
+     "heading": "RIGHTS OF INSURER ON PAYMENTS",
+     "pdf_page": 19,
      "children": [
       {
-       "id": "marine-insurance-1963/s86/1",
-       "kind": "subsection",
-       "number": "1",
-       "text": "Where any right, duty, or liability would arise under a contract of marine insurance by implication of law, it may be negatived or varied by express agreement, or by usage, if the usage be such as to bind both parties to the contract.",
-       "pdf_page": 20
+       "id": "marine-insurance-1963/s79",
+       "kind": "section",
+       "number": "79",
+       "heading": "Right of subrogation",
+       "pdf_page": 19,
+       "children": [
+        {
+         "id": "marine-insurance-1963/s79/1",
+         "kind": "subsection",
+         "number": "1",
+         "text": "Where the insurer pays for a total loss, either of the whole, or in the case of goods of any apportionable part, of the subject-matter insured, he thereupon becomes entitled to take over the interest of the assured in whatever may remain of the subject-matter so paid for, and he is thereby subrogated to all the rights and remedies of the assured in and in respect of that subject-matter as from the time of the casualty causing the loss.",
+         "pdf_page": 19
+        },
+        {
+         "id": "marine-insurance-1963/s79/2",
+         "kind": "subsection",
+         "number": "2",
+         "text": "Subject to the foregoing provisions, where the insurer pays for a partial loss, he acquires no title to the subject-matter insured, or such part of it as may remain, but he is thereupon subrogated to all rights and remedies of the assured in and in respect of the subject-matter insured as from the time of the casualty causing the loss, in so far as the assured has been indemnified, according to this Act, by such payment for the loss.",
+         "pdf_page": 19
+        }
+       ]
       },
       {
-       "id": "marine-insurance-1963/s86/2",
-       "kind": "subsection",
-       "number": "2",
-       "text": "The provisions of this section extend to any right, duty, or liability declared by this Act which may be lawfully modified by agreement.",
-       "pdf_page": 20
+       "id": "marine-insurance-1963/s80",
+       "kind": "section",
+       "number": "80",
+       "heading": "Right of contribution",
+       "pdf_page": 19,
+       "children": [
+        {
+         "id": "marine-insurance-1963/s80/1",
+         "kind": "subsection",
+         "number": "1",
+         "text": "Where the assured is over-insured by double insurance, each insurer is bound, as between himself and the other insurers, to contribute rateably to the loss in proportion to the amount for which he is liable under his contract.",
+         "pdf_page": 19
+        },
+        {
+         "id": "marine-insurance-1963/s80/2",
+         "kind": "subsection",
+         "number": "2",
+         "text": "If any insurer pays more than his proportion of the loss, he is entitled to maintain a suit for contribution against the other insurers, and is entitled to the like remedies as a surety who has paid more than his proportion of the debt.",
+         "pdf_page": 19
+        }
+       ]
+      },
+      {
+       "id": "marine-insurance-1963/s81",
+       "kind": "section",
+       "number": "81",
+       "heading": "Effect of under-insurance",
+       "text": "Where the assured is insured for an amount less than the insurable value, or, in the case of a valued policy, for an amount less than the policy valuation, he is deemed to be his own insurer in respect of the uninsured balance.",
+       "pdf_page": 19
       }
      ]
     },
     {
-     "id": "marine-insurance-1963/s87",
-     "kind": "section",
-     "number": "87",
-     "heading": "Reasonable time, etc., a question of fact",
-     "text": "Where by this Act any reference is made to reasonable time, reasonable premium, or reasonable diligence, the question what is reasonable is a question of fact.",
-     "pdf_page": 20
+     "id": "marine-insurance-1963/heading-14",
+     "kind": "heading",
+     "heading": "RETURN OF PREMIUM",
+     "pdf_page": 19,
+     "children": [
+      {
+       "id": "marine-insurance-1963/s82",
+       "kind": "section",
+       "number": "82",
+       "heading": "Enforcement of return",
+       "text": "Where the premium, or a proportionate part thereof, is, by this Act, declared to be returnable—",
+       "pdf_page": 19,
+       "children": [
+        {
+         "id": "marine-insurance-1963/s82/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "if already paid, it may be recovered by the assured from the insurer, and,",
+         "pdf_page": 19
+        },
+        {
+         "id": "marine-insurance-1963/s82/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "if unpaid, it may be retained by the assured or his agent.",
+         "pdf_page": 19
+        }
+       ]
+      },
+      {
+       "id": "marine-insurance-1963/s83",
+       "kind": "section",
+       "number": "83",
+       "heading": "Return by agreement",
+       "text": "Where the policy contains a stipulation for the return of the premium, or a proportionate part thereof, on the happening of a certain event, and that event happens, the premium, or, as the case may be, the proportionate part thereof, is thereupon returnable to the assured.",
+       "pdf_page": 19
+      },
+      {
+       "id": "marine-insurance-1963/s84",
+       "kind": "section",
+       "number": "84",
+       "heading": "Return for failure of consideration",
+       "pdf_page": 19,
+       "children": [
+        {
+         "id": "marine-insurance-1963/s84/1",
+         "kind": "subsection",
+         "number": "1",
+         "text": "Where the consideration for the payment of the premium totally fails, and there has been no fraud or illegality on the part of the assured or his agents, the premium is thereupon returnable to the assured.",
+         "pdf_page": 19
+        },
+        {
+         "id": "marine-insurance-1963/s84/2",
+         "kind": "subsection",
+         "number": "2",
+         "text": "Where the consideration for the payment of the premium is apportionable and there is a total failure of any apportionable part of the consideration, a proportionate part of the premium is, under the like conditions, thereupon returnable to the assured.",
+         "pdf_page": 19
+        },
+        {
+         "id": "marine-insurance-1963/s84/3",
+         "kind": "subsection",
+         "number": "3",
+         "text": "In particular:—",
+         "pdf_page": 19,
+         "children": [
+          {
+           "id": "marine-insurance-1963/s84/3/a",
+           "kind": "clause",
+           "number": "a",
+           "text": "where the policy is void, or is avoided by the insurer as from the commencement of the risk, the premium is returnable, provided there has been no fraud or illegality on the part of the assured; but if the risk is not apportionable, and has once attached, the premium is not returnable;",
+           "pdf_page": 19
+          },
+          {
+           "id": "marine-insurance-1963/s84/3/b",
+           "kind": "clause",
+           "number": "b",
+           "text": "where the subject-matter insured, or part thereof, has never been inperilled the premium, or, as the case may be, a proportionate part thereof, is returnable:",
+           "pdf_page": 20,
+           "children": [
+            {
+             "id": "marine-insurance-1963/s84/3/b/proviso-1",
+             "kind": "proviso",
+             "text": "Provided that where the subject-matter has been insured “lost or not lost”, and has arrived in safety at the time when the contract is concluded, the premium is not returnable unless, at such time, the insurer knew of the safe arrival;",
+             "pdf_page": 20
+            }
+           ]
+          },
+          {
+           "id": "marine-insurance-1963/s84/3/c",
+           "kind": "clause",
+           "number": "c",
+           "text": "where the assured has no insurable interest throughout the currency of the risk the premium is returnable, provided that the rule does not apply to a policy effected by way of wagering;",
+           "pdf_page": 20
+          },
+          {
+           "id": "marine-insurance-1963/s84/3/d",
+           "kind": "clause",
+           "number": "d",
+           "text": "where the assured has a defeasible interest which is terminated during the currency of the risk, the premium is not returnable;",
+           "pdf_page": 20
+          },
+          {
+           "id": "marine-insurance-1963/s84/3/e",
+           "kind": "clause",
+           "number": "e",
+           "text": "where the assured has over-insured under an unvalued policy, a proportionate part of the premium is returnable;",
+           "pdf_page": 20
+          },
+          {
+           "id": "marine-insurance-1963/s84/3/f",
+           "kind": "clause",
+           "number": "f",
+           "text": "subject to the foregoing provisions, where the assured has over-insured by double insurance, a proportionate part of the several premiums is returnable:",
+           "pdf_page": 20
+          },
+          {
+           "id": "marine-insurance-1963/s84/3/proviso-1",
+           "kind": "proviso",
+           "text": "Provided that, if the policies are effected at different times, and any earlier policy has at any time borne the entire risk, or if a claim has been paid on the policy in respect of the full sum insured thereby, no premium is returnable in respect of that policy, and when the double insurance is effected knowingly by the assured no premium is returnable.",
+           "pdf_page": 20
+          }
+         ]
+        }
+       ]
+      }
+     ]
     },
     {
-     "id": "marine-insurance-1963/s88",
-     "kind": "section",
-     "number": "88",
-     "heading": "Covering note as evidence",
-     "text": "Where there is a duly stamped policy, reference may be made, as heretofore, to the slip or covering note, in any legal proceeding.",
-     "pdf_page": 20
-    },
-    {
-     "id": "marine-insurance-1963/s89",
-     "kind": "section",
-     "number": "89",
-     "heading": "Power to apply Act with modifications, etc., in certain cases",
-     "text": "The Central Government may, by notification in the Official Gazette, direct that the provisions of this Act shall, in their application to contracts of marine insurance relating to any class of ships exclusively used in inland navigation, be subject to such conditions, exceptions and modifications as it may specify in the notification.",
-     "pdf_page": 20
-    },
-    {
-     "id": "marine-insurance-1963/s90",
-     "kind": "section",
-     "number": "90",
-     "heading": "Certain provisions to override Transfer of Property Act, 1882",
-     "text": "Nothing in clause (e) of section 6 of the Transfer of Property Act, 1882 (4 of 1882), shall affect the provisions of sections 17, 52, 53 and 79.",
-     "pdf_page": 20
-    },
-    {
-     "id": "marine-insurance-1963/s91",
-     "kind": "section",
-     "number": "91",
-     "heading": "Savings",
-     "text": "The rules of law, including the law merchant, which applied to contracts of marine insurance immediately before the commencement of this Act, save in so far as they are inconsistent with the express provisions of this Act, shall continue to apply to contracts of marine insurance.",
-     "pdf_page": 20
-    },
-    {
-     "id": "marine-insurance-1963/s92",
-     "kind": "section",
-     "number": "92",
-     "heading": "Repeals",
-     "text": "Rep. by the Repealing and Amending Act, 1974 (56 of 1974), s. 2 and Sch. I (w.e.f. 20-12-1974).",
+     "id": "marine-insurance-1963/heading-15",
+     "kind": "heading",
+     "heading": "SUPPLEMENTAL",
      "pdf_page": 20,
-     "status": "repealed"
+     "children": [
+      {
+       "id": "marine-insurance-1963/s85",
+       "kind": "section",
+       "number": "85",
+       "heading": "Ratification by assured",
+       "text": "Where a contract of marine insurance is in good faith effected by one person on behalf of another, the person on whose behalf it is effected may ratify the contract even after he is aware of a loss.",
+       "pdf_page": 20
+      },
+      {
+       "id": "marine-insurance-1963/s86",
+       "kind": "section",
+       "number": "86",
+       "heading": "Implied obligation varied by agreement or usage",
+       "pdf_page": 20,
+       "children": [
+        {
+         "id": "marine-insurance-1963/s86/1",
+         "kind": "subsection",
+         "number": "1",
+         "text": "Where any right, duty, or liability would arise under a contract of marine insurance by implication of law, it may be negatived or varied by express agreement, or by usage, if the usage be such as to bind both parties to the contract.",
+         "pdf_page": 20
+        },
+        {
+         "id": "marine-insurance-1963/s86/2",
+         "kind": "subsection",
+         "number": "2",
+         "text": "The provisions of this section extend to any right, duty, or liability declared by this Act which may be lawfully modified by agreement.",
+         "pdf_page": 20
+        }
+       ]
+      },
+      {
+       "id": "marine-insurance-1963/s87",
+       "kind": "section",
+       "number": "87",
+       "heading": "Reasonable time, etc., a question of fact",
+       "text": "Where by this Act any reference is made to reasonable time, reasonable premium, or reasonable diligence, the question what is reasonable is a question of fact.",
+       "pdf_page": 20
+      },
+      {
+       "id": "marine-insurance-1963/s88",
+       "kind": "section",
+       "number": "88",
+       "heading": "Covering note as evidence",
+       "text": "Where there is a duly stamped policy, reference may be made, as heretofore, to the slip or covering note, in any legal proceeding.",
+       "pdf_page": 20
+      },
+      {
+       "id": "marine-insurance-1963/s89",
+       "kind": "section",
+       "number": "89",
+       "heading": "Power to apply Act with modifications, etc., in certain cases",
+       "text": "The Central Government may, by notification in the Official Gazette, direct that the provisions of this Act shall, in their application to contracts of marine insurance relating to any class of ships exclusively used in inland navigation, be subject to such conditions, exceptions and modifications as it may specify in the notification.",
+       "pdf_page": 20
+      },
+      {
+       "id": "marine-insurance-1963/s90",
+       "kind": "section",
+       "number": "90",
+       "heading": "Certain provisions to override Transfer of Property Act, 1882",
+       "text": "Nothing in clause (e) of section 6 of the Transfer of Property Act, 1882 (4 of 1882), shall affect the provisions of sections 17, 52, 53 and 79.",
+       "pdf_page": 20
+      },
+      {
+       "id": "marine-insurance-1963/s91",
+       "kind": "section",
+       "number": "91",
+       "heading": "Savings",
+       "text": "The rules of law, including the law merchant, which applied to contracts of marine insurance immediately before the commencement of this Act, save in so far as they are inconsistent with the express provisions of this Act, shall continue to apply to contracts of marine insurance.",
+       "pdf_page": 20
+      },
+      {
+       "id": "marine-insurance-1963/s92",
+       "kind": "section",
+       "number": "92",
+       "heading": "Repeals",
+       "text": "Rep. by the Repealing and Amending Act, 1974 (56 of 1974), s. 2 and Sch. I (w.e.f. 20-12-1974).",
+       "pdf_page": 20,
+       "status": "repealed"
+      }
+     ]
     }
    ]
   },

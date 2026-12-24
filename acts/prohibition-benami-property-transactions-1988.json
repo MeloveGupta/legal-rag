@@ -90,7 +90,7 @@
   },
   {
    "number": "19",
-   "heading": "Powers ofauthorities"
+   "heading": "Powers of authorities"
   },
   {
    "number": "20",
@@ -114,7 +114,7 @@
   },
   {
    "number": "25",
-   "heading": "Manner of service ofnotice"
+   "heading": "Manner of service of notice"
   },
   {
    "number": "26",
@@ -202,7 +202,7 @@
   },
   {
    "number": "47",
-   "heading": "Rectification ofmistakes"
+   "heading": "Rectification of mistakes"
   },
   {
    "number": "48",
@@ -392,7 +392,7 @@
        "id": "prohibition-benami-property-transactions-1988/s2/2",
        "kind": "subsection",
        "number": "2",
-       "text": "“Administrator” means an Income-tax Officer as defined in clause (25) of section 2 of the Income-tax Act, 1961 (43 of1961);",
+       "text": "“Administrator” means an Income-tax Officer as defined in clause (25) of section 2 of the Income-tax Act, 1961 (43 of 1961);",
        "pdf_page": 6
       },
       {
@@ -406,7 +406,7 @@
        "id": "prohibition-benami-property-transactions-1988/s2/4",
        "kind": "subsection",
        "number": "4",
-       "text": "“Approving Authority” means an Additional Commissioner or a Joint Commissioner as defined in clauses (1C) and (28C) respectively of section 2 of the Income-tax Act, 1961 (43 of1961);",
+       "text": "“Approving Authority” means an Additional Commissioner or a Joint Commissioner as defined in clauses (1C) and (28C) respectively of section 2 of the Income-tax Act, 1961 (43 of 1961);",
        "pdf_page": 6
       },
       {
@@ -449,353 +449,89 @@
          "kind": "paragraph",
          "number": "A",
          "text": "a transaction or an arrangement—",
-         "pdf_page": 6
-        },
-        {
-         "id": "prohibition-benami-property-transactions-1988/s2/9/a-2",
-         "kind": "clause",
-         "number": "a",
-         "text": "where a property is transferred to, or is held by, a person, and the consideration for such property has been provided, or paid by, another person; and",
-         "pdf_page": 6
-        },
-        {
-         "id": "prohibition-benami-property-transactions-1988/s2/9/b",
-         "kind": "clause",
-         "number": "b",
-         "text": "the property is held for the immediate or future benefit, direct or indirect, of the person who has provided the consideration, except when the property is held by—",
          "pdf_page": 6,
          "children": [
           {
-           "id": "prohibition-benami-property-transactions-1988/s2/9/b/i",
-           "kind": "subclause",
-           "number": "i",
-           "text": "a Karta, or a member of a Hindu undivided family, as the case may be, and the property is held for his benefit or benefit of other members in the family and the consideration for such property has been provided or paid out of the known sources of the Hindu undividedfamily;",
+           "id": "prohibition-benami-property-transactions-1988/s2/9/a/a",
+           "kind": "paragraph",
+           "number": "a",
+           "text": "where a property is transferred to, or is held by, a person, and the consideration for such property has been provided, or paid by, another person; and",
            "pdf_page": 6
           },
           {
-           "id": "prohibition-benami-property-transactions-1988/s2/9/b/ii",
-           "kind": "subclause",
-           "number": "ii",
-           "text": "a person standing in a fiduciary capacity for the benefit of another person towards whom he stands in such capacity and includes a trustee, executor, partner, director of a company, a depository or a participant as an agent of a depository under the Depositories Act, 1996 (22 of 1996) and any other person as may be notified by the Central Government for this purpose;",
-           "pdf_page": 7
-          },
-          {
-           "id": "prohibition-benami-property-transactions-1988/s2/9/b/iii",
-           "kind": "subclause",
-           "number": "iii",
-           "text": "any person being an individual in the name of his spouse or in the name of any child of such individual and the consideration for such property has been provided or paid out of the known sources of the individual;",
-           "pdf_page": 7
-          },
-          {
-           "id": "prohibition-benami-property-transactions-1988/s2/9/b/iv",
-           "kind": "subclause",
-           "number": "iv",
-           "text": "any person in the name of his brother or sister or lineal ascendant or descendant, where the names of brother or sister or lineal ascendant or descendant and the individual appear as joint-owners in any document, and the consideration for such property has been provided or paid out of the known sources of the individual; or",
-           "pdf_page": 7,
+           "id": "prohibition-benami-property-transactions-1988/s2/9/a/b",
+           "kind": "paragraph",
+           "number": "b",
+           "text": "the property is held for the immediate or future benefit, direct or indirect, of the person who has provided the consideration, except when the property is held by—",
+           "pdf_page": 6,
            "children": [
             {
-             "id": "prohibition-benami-property-transactions-1988/s2/9/b/iv/b",
+             "id": "prohibition-benami-property-transactions-1988/s2/9/a/b/i",
              "kind": "paragraph",
-             "number": "B",
-             "text": "a transaction or an arrangement in respect of a property carried out or made in a fictitious name; or",
+             "number": "i",
+             "text": "a Karta, or a member of a Hindu undivided family, as the case may be, and the property is held for his benefit or benefit of other members in the family and the consideration for such property has been provided or paid out of the known sources of the Hindu undividedfamily;",
+             "pdf_page": 6
+            },
+            {
+             "id": "prohibition-benami-property-transactions-1988/s2/9/a/b/ii",
+             "kind": "paragraph",
+             "number": "ii",
+             "text": "a person standing in a fiduciary capacity for the benefit of another person towards whom he stands in such capacity and includes a trustee, executor, partner, director of a company, a depository or a participant as an agent of a depository under the Depositories Act, 1996 (22 of 1996) and any other person as may be notified by the Central Government for this purpose;",
              "pdf_page": 7
             },
             {
-             "id": "prohibition-benami-property-transactions-1988/s2/9/b/iv/c",
+             "id": "prohibition-benami-property-transactions-1988/s2/9/a/b/iii",
              "kind": "paragraph",
-             "number": "C",
-             "text": "a transaction or an arrangement in respect of a property where the owner of the property is not aware of, or, denies knowledge of, such ownership;",
+             "number": "iii",
+             "text": "any person being an individual in the name of his spouse or in the name of any child of such individual and the consideration for such property has been provided or paid out of the known sources of the individual;",
              "pdf_page": 7
             },
             {
-             "id": "prohibition-benami-property-transactions-1988/s2/9/b/iv/d",
+             "id": "prohibition-benami-property-transactions-1988/s2/9/a/b/iv",
              "kind": "paragraph",
-             "number": "D",
-             "text": "a transaction or an arrangement in respect of a property where the person providing the consideration is not traceable or is fictitious;",
-             "pdf_page": 7,
-             "children": [
-              {
-               "id": "prohibition-benami-property-transactions-1988/s2/9/b/iv/d/explanation-1",
-               "kind": "explanation",
-               "text": "For the removal of doubts, it is hereby declared that benami transaction shall not include any transaction involving the allowing of possession of any property to be taken or retained in part performance of a contract referred to in section 53A of the Transfer of Property Act, 1882 (4 of 1882), if, under any law for the time being inforce,— (i) consideration for such property has been provided by the person to whom possession of property has been allowed but the person who has granted possession thereof continues to hold ownership of such property; (ii) stamp duty on such transaction or arrangement has been paid; and (iii) the contract has been registered.",
-               "pdf_page": 7
-              }
-             ]
+             "number": "iv",
+             "text": "any person in the name of his brother or sister or lineal ascendant or descendant, where the names of brother or sister or lineal ascendant or descendant and the individual appear as joint-owners in any document, and the consideration for such property has been provided or paid out of the known sources of the individual; or",
+             "pdf_page": 7
             }
+           ]
+          }
+         ]
+        },
+        {
+         "id": "prohibition-benami-property-transactions-1988/s2/9/b",
+         "kind": "paragraph",
+         "number": "B",
+         "text": "a transaction or an arrangement in respect of a property carried out or made in a fictitious name; or",
+         "pdf_page": 7
+        },
+        {
+         "id": "prohibition-benami-property-transactions-1988/s2/9/c",
+         "kind": "paragraph",
+         "number": "C",
+         "text": "a transaction or an arrangement in respect of a property where the owner of the property is not aware of, or, denies knowledge of, such ownership;",
+         "pdf_page": 7
+        },
+        {
+         "id": "prohibition-benami-property-transactions-1988/s2/9/d",
+         "kind": "paragraph",
+         "number": "D",
+         "text": "a transaction or an arrangement in respect of a property where the person providing the consideration is not traceable or is fictitious;",
+         "pdf_page": 7,
+         "children": [
+          {
+           "id": "prohibition-benami-property-transactions-1988/s2/9/d/explanation-1",
+           "kind": "explanation",
+           "text": "For the removal of doubts, it is hereby declared that benami transaction shall not include any transaction involving the allowing of possession of any property to be taken or retained in part performance of a contract referred to in section 53A of the Transfer of Property Act, 1882 (4 of 1882), if, under any law for the time being inforce,— (i) consideration for such property has been provided by the person to whom possession of property has been allowed but the person who has granted possession thereof continues to hold ownership of such property; (ii) stamp duty on such transaction or arrangement has been paid; and (iii) the contract has been registered. (10) “benamidar” means a person or a fictitious person, as the case may be, in whose name the benami property is transferred or held and includes a person who lends his name; (11) “Bench” means a Bench of the Adjudicating Authority or the Appellate Tribunal, as the case may be; (12) “beneficial owner” means a person, whether his identity is known or not, for whose benefit the benami property is held by a benamidar; (13) “Board” means the Central Board of Direct Taxes constituted under the Central Boards of Revenue Act, 1963 (54 of 1963); (14) “director” shall have the same meaning as assigned to it in clause (34) of section 2 of the Companies Act, 2013 (18 of 2013); (15) “executor” shall have the same meaning as assigned to it in clause (c) of section 2 of the Indian Succession Act, 1925 (39 of 1925); (16) “fair market value”, in relation to a property, means— (i) the price that the property would ordinarily fetch on sale in the open market on the date of the transaction; and (ii) where the price referred to in sub-clause (i) is not ascertainable, such price as may be determined in accordance with such manner as may be prescribed; (17) “firm” shall have the same meaning as assigned to it in section 4 of the Indian Partnership Act, 1932 (9 of 1932) and shall include a limited liability partnership as defined in the Limited Liability Partnership Act, 2008 (6 of 2009); (18) “High Court” means— (i) the High Court within the jurisdiction of which the aggrieved party ordinarily resides or carries on business or personally works for gain; (ii) where the Government is the aggrieved party, the High Court within the jurisdiction of which the respondent, or in a case where there are more than one respondent, any of the respondents, ordinarily resides or carries on business or personally works for gain; and (iii) the High Court within the jurisdiction of which the office of the Initiating Officer is located,— (a) where the aggrieved party does not ordinarily reside or carry on business or personally work for gain in the jurisdiction of any High Court; (b) where the Government is the aggrieved party and any of the respondents do not ordinarily reside or carry on business or personally work for gain in the jurisdiction of any High Court; (19) “Initiating Officer” means an Assistant Commissioner or a Deputy Commissioner as defined in clauses (9A) and (19A) respectively of section 2 of the Income-tax Act, 1961 (43 of 1961); (20) “Member” means the Chairperson or the Member of the Adjudicating Authority or the Appellate Tribunal, as the case may be; (21) “notification” means a notification published in the Official Gazette and the expression “notified” shall be construed accordingly; (22) “partner” shall have the same meaning as assigned to it in section 4 of the Indian Partnership Act, 1932 (9 of 1932), and shall include,— (a) any person who, being a minor, has been admitted to the benefits of partnership; and (b) a partner of a limited liability partnership formed and registered under the Limited Liability Partnership Act, 2008 (6 of 2009); (23) “partnership” shall have the same meaning as assigned to it in section 4 of the Indian Partnership Act, 1932 (9 of 1932), and shall include a limited liability partnership formed and registered under the Limited Liability Partnership Act, 2008 (6 of 2009); (24) “person” shall include— (i) an individual; (ii) a Hindu undivided family; (iii) a company; (iv) a firm; (v) an association of persons or a body of individuals, whether incorporated or not; (vi) every artificial juridical person, not falling under sub-clauses (i) to(v); (25) “prescribed” means prescribed by rules made under this Act; (26) “property” means assets of any kind, whether movable or immovable, tangible or intangible, corporeal or incorporeal and includes any right or interest or legal documents or instruments evidencing title to or interest in the property and where the property is capable of conversion into some other form, then the property in the converted form and also includes the proceeds from the property; (27) “public financial institution” shall have the same meaning as assigned to it in clause (72) of section 2 of the Companies Act, 2013 (18 of 2013); (28) “Special Court” means a Court of Session designated as Special Court under sub-section (1) of section 50; (29) “transfer” includes sale, purchase or any other form of transfer of right, title, possession or lien; (30) “trustee” means the trustee as defined in the section 3 of the Indian Trusts Act, 1882 (2 of 1882);",
+           "pdf_page": 7,
+           "amendment_notes": [
+            "The word “and” omitted by Act 8 of 2023, s. 171 (w.e.f. 1-4-2023).",
+            "Ins. by s. 171, ibid. (w.e.f. 1-4-2023).",
+            "Ins. by s. 171, ibid. (w.e.f. 1-4-2023)."
            ]
           }
          ]
         }
        ]
-      },
-      {
-       "id": "prohibition-benami-property-transactions-1988/s2/10",
-       "kind": "subsection",
-       "number": "10",
-       "text": "“benamidar” means a person or a fictitious person, as the case may be, in whose name the benami property is transferred or held and includes a person who lends his name;",
-       "pdf_page": 7
-      },
-      {
-       "id": "prohibition-benami-property-transactions-1988/s2/11",
-       "kind": "subsection",
-       "number": "11",
-       "text": "“Bench” means a Bench of the Adjudicating Authority or the Appellate Tribunal, as the case may be;",
-       "pdf_page": 7
-      },
-      {
-       "id": "prohibition-benami-property-transactions-1988/s2/12",
-       "kind": "subsection",
-       "number": "12",
-       "text": "“beneficial owner” means a person, whether his identity is known or not, for whose benefit the benami property is held by a benamidar;",
-       "pdf_page": 7
-      },
-      {
-       "id": "prohibition-benami-property-transactions-1988/s2/13",
-       "kind": "subsection",
-       "number": "13",
-       "text": "“Board” means the Central Board of Direct Taxes constituted under the Central Boards of Revenue Act, 1963 (54 of1963);",
-       "pdf_page": 7
-      },
-      {
-       "id": "prohibition-benami-property-transactions-1988/s2/14",
-       "kind": "subsection",
-       "number": "14",
-       "text": "“director” shall have the same meaning as assigned to it in clause (34) of section 2 of the Companies Act, 2013 (18 of2013);",
-       "pdf_page": 7
-      },
-      {
-       "id": "prohibition-benami-property-transactions-1988/s2/15",
-       "kind": "subsection",
-       "number": "15",
-       "text": "“executor” shall have the same meaning as assigned to it in clause (c) of section 2 of the Indian Succession Act, 1925 (39 of1925);",
-       "pdf_page": 7
-      },
-      {
-       "id": "prohibition-benami-property-transactions-1988/s2/16",
-       "kind": "subsection",
-       "number": "16",
-       "text": "“fair market value”, in relation to a property, means—",
-       "pdf_page": 7,
-       "children": [
-        {
-         "id": "prohibition-benami-property-transactions-1988/s2/16/i",
-         "kind": "subclause",
-         "number": "i",
-         "text": "the price that the property would ordinarily fetch on sale in the open market on the date of the transaction; and",
-         "pdf_page": 7
-        },
-        {
-         "id": "prohibition-benami-property-transactions-1988/s2/16/ii",
-         "kind": "subclause",
-         "number": "ii",
-         "text": "where the price referred to in sub-clause (i) is not ascertainable, such price as may be determined in accordance with such manner as may be prescribed;",
-         "pdf_page": 7
-        }
-       ]
-      },
-      {
-       "id": "prohibition-benami-property-transactions-1988/s2/17",
-       "kind": "subsection",
-       "number": "17",
-       "text": "“firm” shall have the same meaning as assigned to it in section 4 of the Indian Partnership Act, 1932 (9 of 1932) and shall include a limited liability partnership as defined in the Limited Liability Partnership Act, 2008 (6 of2009);",
-       "pdf_page": 7
-      },
-      {
-       "id": "prohibition-benami-property-transactions-1988/s2/18",
-       "kind": "subsection",
-       "number": "18",
-       "text": "“High Court” means—",
-       "pdf_page": 8,
-       "children": [
-        {
-         "id": "prohibition-benami-property-transactions-1988/s2/18/i",
-         "kind": "subclause",
-         "number": "i",
-         "text": "the High Court within the jurisdiction of which the aggrieved party ordinarily resides or carries on business or personally works for gain;",
-         "pdf_page": 8,
-         "amendment_notes": [
-          "The word “and” omitted by Act 8 of 2023, s. 171 (w.e.f. 1-4-2023)."
-         ]
-        },
-        {
-         "id": "prohibition-benami-property-transactions-1988/s2/18/ii",
-         "kind": "subclause",
-         "number": "ii",
-         "text": "where the Government is the aggrieved party, the High Court within the jurisdiction of which the respondent, or in a case where there are more than one respondent, any of the respondents, ordinarily resides or carries on business or personally works for gain; and",
-         "pdf_page": 8,
-         "amendment_notes": [
-          "Ins. by s. 171, ibid. (w.e.f. 1-4-2023)."
-         ]
-        },
-        {
-         "id": "prohibition-benami-property-transactions-1988/s2/18/iii",
-         "kind": "subclause",
-         "number": "iii",
-         "text": "the High Court within the jurisdiction of which the office of the Initiating Officer is located,—",
-         "pdf_page": 8,
-         "amendment_notes": [
-          "Ins. by s. 171, ibid. (w.e.f. 1-4-2023)."
-         ]
-        },
-        {
-         "id": "prohibition-benami-property-transactions-1988/s2/18/a",
-         "kind": "clause",
-         "number": "a",
-         "text": "where the aggrieved party does not ordinarily reside or carry on business or personally work for gain in the jurisdiction of any High Court;",
-         "pdf_page": 8
-        },
-        {
-         "id": "prohibition-benami-property-transactions-1988/s2/18/b",
-         "kind": "clause",
-         "number": "b",
-         "text": "where the Government is the aggrieved party and any of the respondents do not ordinarily reside or carry on business or personally work for gain in the jurisdiction of any High Court;",
-         "pdf_page": 8
-        }
-       ]
-      },
-      {
-       "id": "prohibition-benami-property-transactions-1988/s2/19",
-       "kind": "subsection",
-       "number": "19",
-       "text": "“Initiating Officer” means an Assistant Commissioner or a Deputy Commissioner as defined in clauses (9A) and (19A) respectively of section 2 of the Income-tax Act, 1961 (43 of1961);",
-       "pdf_page": 8
-      },
-      {
-       "id": "prohibition-benami-property-transactions-1988/s2/20",
-       "kind": "subsection",
-       "number": "20",
-       "text": "“Member” means the Chairperson or the Member of the Adjudicating Authority or the Appellate Tribunal, as the case may be;",
-       "pdf_page": 8
-      },
-      {
-       "id": "prohibition-benami-property-transactions-1988/s2/21",
-       "kind": "subsection",
-       "number": "21",
-       "text": "“notification” means a notification published in the Official Gazette and the expression “notified” shall be construed accordingly;",
-       "pdf_page": 8
-      },
-      {
-       "id": "prohibition-benami-property-transactions-1988/s2/22",
-       "kind": "subsection",
-       "number": "22",
-       "text": "“partner” shall have the same meaning as assigned to it in section 4 of the Indian Partnership Act, 1932 (9 of 1932), and shall include,—",
-       "pdf_page": 8,
-       "children": [
-        {
-         "id": "prohibition-benami-property-transactions-1988/s2/22/a",
-         "kind": "clause",
-         "number": "a",
-         "text": "any person who, being a minor, has been admitted to the benefits of partnership; and",
-         "pdf_page": 8
-        },
-        {
-         "id": "prohibition-benami-property-transactions-1988/s2/22/b",
-         "kind": "clause",
-         "number": "b",
-         "text": "a partner of a limited liability partnership formed and registered under the Limited Liability Partnership Act, 2008 (6 of2009);",
-         "pdf_page": 8
-        }
-       ]
-      },
-      {
-       "id": "prohibition-benami-property-transactions-1988/s2/23",
-       "kind": "subsection",
-       "number": "23",
-       "text": "“partnership” shall have the same meaning as assigned to it in section 4 of the Indian Partnership Act, 1932 (9 of 1932), and shall include a limited liability partnership formed and registered under the Limited Liability Partnership Act, 2008 (6 of2009);",
-       "pdf_page": 8
-      },
-      {
-       "id": "prohibition-benami-property-transactions-1988/s2/24",
-       "kind": "subsection",
-       "number": "24",
-       "text": "“person” shall include—",
-       "pdf_page": 8,
-       "children": [
-        {
-         "id": "prohibition-benami-property-transactions-1988/s2/24/i",
-         "kind": "subclause",
-         "number": "i",
-         "text": "an individual;",
-         "pdf_page": 8
-        },
-        {
-         "id": "prohibition-benami-property-transactions-1988/s2/24/ii",
-         "kind": "subclause",
-         "number": "ii",
-         "text": "a Hindu undivided family;",
-         "pdf_page": 8
-        },
-        {
-         "id": "prohibition-benami-property-transactions-1988/s2/24/iii",
-         "kind": "subclause",
-         "number": "iii",
-         "text": "a company;",
-         "pdf_page": 8
-        },
-        {
-         "id": "prohibition-benami-property-transactions-1988/s2/24/iv",
-         "kind": "subclause",
-         "number": "iv",
-         "text": "a firm;",
-         "pdf_page": 8
-        },
-        {
-         "id": "prohibition-benami-property-transactions-1988/s2/24/v",
-         "kind": "subclause",
-         "number": "v",
-         "text": "an association of persons or a body of individuals, whether incorporated or not;",
-         "pdf_page": 8
-        },
-        {
-         "id": "prohibition-benami-property-transactions-1988/s2/24/vi",
-         "kind": "subclause",
-         "number": "vi",
-         "text": "every artificial juridical person, not falling under sub-clauses (i) to(v);",
-         "pdf_page": 8
-        }
-       ]
-      },
-      {
-       "id": "prohibition-benami-property-transactions-1988/s2/25",
-       "kind": "subsection",
-       "number": "25",
-       "text": "“prescribed” means prescribed by rules made under this Act;",
-       "pdf_page": 8
-      },
-      {
-       "id": "prohibition-benami-property-transactions-1988/s2/26",
-       "kind": "subsection",
-       "number": "26",
-       "text": "“property” means assets of any kind, whether movable or immovable, tangible or intangible, corporeal or incorporeal and includes any right or interest or legal documents or instruments evidencing title to or interest in the property and where the property is capable of conversion into some other form, then the property in the converted form and also includes the proceeds from the property;",
-       "pdf_page": 8
-      },
-      {
-       "id": "prohibition-benami-property-transactions-1988/s2/27",
-       "kind": "subsection",
-       "number": "27",
-       "text": "“public financial institution” shall have the same meaning as assigned to it in clause (72) of section 2 of the Companies Act, 2013 (18 of2013);",
-       "pdf_page": 8
-      },
-      {
-       "id": "prohibition-benami-property-transactions-1988/s2/28",
-       "kind": "subsection",
-       "number": "28",
-       "text": "“Special Court” means a Court of Session designated as Special Court under sub-section (1) of section 50;",
-       "pdf_page": 8
-      },
-      {
-       "id": "prohibition-benami-property-transactions-1988/s2/29",
-       "kind": "subsection",
-       "number": "29",
-       "text": "“transfer” includes sale, purchase or any other form of transfer of right, title, possession or lien;",
-       "pdf_page": 8
-      },
-      {
-       "id": "prohibition-benami-property-transactions-1988/s2/30",
-       "kind": "subsection",
-       "number": "30",
-       "text": "“trustee” means the trustee as defined in the section 3 of the Indian Trusts Act, 1882 (2 of 1882);",
-       "pdf_page": 8
       },
       {
        "id": "prohibition-benami-property-transactions-1988/s2/31",
@@ -917,7 +653,7 @@
        "id": "prohibition-benami-property-transactions-1988/s6/3",
        "kind": "subsection",
        "number": "3",
-       "text": "The provisions of sub-sections (1) and (2) shall not apply to a transfer made in accordance with the provisions of section 190 of the Finance Act, 2016 (28 of2016).",
+       "text": "The provisions of sub-sections (1) and (2) shall not apply to a transfer made in accordance with the provisions of section 190 of the Finance Act, 2016 (28 of 2016).",
        "pdf_page": 9
       }
      ]
@@ -947,7 +683,7 @@
      "kind": "section",
      "number": "8",
      "heading": "Composition of Authority",
-     "text": "Omitted by Act 13 of2021, s. 156 (w.e.f. 01-07-2021).",
+     "text": "Omitted by Act 13 of 2021, s. 156 (w.e.f. 01-07-2021).",
      "pdf_page": 9,
      "status": "omitted"
     },
@@ -956,7 +692,7 @@
      "kind": "section",
      "number": "9",
      "heading": "Qualifications for appointment of Chairperson and Members",
-     "text": "Omitted by Act 13 of2021, s. 156 (w.e.f. 01-07-2021).",
+     "text": "Omitted by Act 13 of 2021, s. 156 (w.e.f. 01-07-2021).",
      "pdf_page": 10,
      "status": "omitted"
     },
@@ -1110,7 +846,7 @@
          "id": "prohibition-benami-property-transactions-1988/s19/1/b",
          "kind": "clause",
          "number": "b",
-         "text": "enforcing the attendance of any person, including any official of a banking company or a public financial institution or any other intermediary or reporting entity, and examining him onoath;",
+         "text": "enforcing the attendance of any person, including any official of a banking company or a public financial institution or any other intermediary or reporting entity, and examining him on oath;",
          "pdf_page": 10
         },
         {
@@ -1154,7 +890,7 @@
        "id": "prohibition-benami-property-transactions-1988/s19/3",
        "kind": "subsection",
        "number": "3",
-       "text": "Every proceeding under sub-section (1) or sub-section (2) shall be deemed to be a judicial proceeding within the meaning of section 193 and section 228 of the Indian Penal Code (45 of1860).",
+       "text": "Every proceeding under sub-section (1) or sub-section (2) shall be deemed to be a judicial proceeding within the meaning of section 193 and section 228 of the Indian Penal Code (45 of 1860).",
        "pdf_page": 10
       },
       {
@@ -1174,7 +910,7 @@
         {
          "id": "prohibition-benami-property-transactions-1988/s19/5/explanation-1",
          "kind": "explanation",
-         "text": "For the purposes of sub-section (5), “intermediary” shall have the same meaning as assigned to it in clause (n) of sub-section (1) of section 2 of the Prevention of Money-Laundering Act, 2002 (15 of2003).",
+         "text": "For the purposes of sub-section (5), “intermediary” shall have the same meaning as assigned to it in clause (n) of sub-section (1) of section 2 of the Prevention of Money-Laundering Act, 2002 (15 of 2003).",
          "pdf_page": 11
         }
        ]
@@ -1193,7 +929,7 @@
        "id": "prohibition-benami-property-transactions-1988/s20/a",
        "kind": "clause",
        "number": "a",
-       "text": "income-tax authorities appointed under sub-section (1) of section 117 of the Income-tax Act, 1961 (43 of1961);",
+       "text": "income-tax authorities appointed under sub-section (1) of section 117 of the Income-tax Act, 1961 (43 of 1961);",
        "pdf_page": 11
       },
       {
@@ -1207,21 +943,21 @@
        "id": "prohibition-benami-property-transactions-1988/s20/c",
        "kind": "clause",
        "number": "c",
-       "text": "officers appointed under sub-section (1) of section 5 of the Narcotic Drugs and Psychotropic Substances Act, 1985 (61 of1985);",
+       "text": "officers appointed under sub-section (1) of section 5 of the Narcotic Drugs and Psychotropic Substances Act, 1985 (61 of 1985);",
        "pdf_page": 11
       },
       {
        "id": "prohibition-benami-property-transactions-1988/s20/d",
        "kind": "clause",
        "number": "d",
-       "text": "officers of the stock exchange recognised under section 4 of the Securities Contracts (Regulation) Act, 1956 (42 of1956);",
+       "text": "officers of the stock exchange recognised under section 4 of the Securities Contracts (Regulation) Act, 1956 (42 of 1956);",
        "pdf_page": 11
       },
       {
        "id": "prohibition-benami-property-transactions-1988/s20/e",
        "kind": "clause",
        "number": "e",
-       "text": "officers of the Reserve Bank of India constituted under sub-section (1) of section 3 of the Reserve Bank of India Act, 1934 (2 of1934);",
+       "text": "officers of the Reserve Bank of India constituted under sub-section (1) of section 3 of the Reserve Bank of India Act, 1934 (2 of 1934);",
        "pdf_page": 11
       },
       {
@@ -1235,14 +971,14 @@
        "id": "prohibition-benami-property-transactions-1988/s20/g",
        "kind": "clause",
        "number": "g",
-       "text": "officers of enforcement appointed under sub-section (1) of section 36 of the Foreign Exchange Management Act, 1999 (40 of1999);",
+       "text": "officers of enforcement appointed under sub-section (1) of section 36 of the Foreign Exchange Management Act, 1999 (40 of 1999);",
        "pdf_page": 11
       },
       {
        "id": "prohibition-benami-property-transactions-1988/s20/h",
        "kind": "clause",
        "number": "h",
-       "text": "officers of the Securities and Exchange Board of India established under section 3 of the Securities and Exchange Board of India Act, 1992 (15 of1992);",
+       "text": "officers of the Securities and Exchange Board of India established under section 3 of the Securities and Exchange Board of India Act, 1992 (15 of 1992);",
        "pdf_page": 11
       },
       {
@@ -1509,7 +1245,7 @@
        "id": "prohibition-benami-property-transactions-1988/s25/1",
        "kind": "subsection",
        "number": "1",
-       "text": "A notice under sub-section (1) of section 24 may be served on the person named therein either by post or as if it were a summons issued by a Court under the Code of Civil Procedure, 1908 (5 of1908).",
+       "text": "A notice under sub-section (1) of section 24 may be served on the person named therein either by post or as if it were a summons issued by a Court under the Code of Civil Procedure, 1908 (5 of 1908).",
        "pdf_page": 13
       },
       {
@@ -1829,7 +1565,7 @@
        "id": "prohibition-benami-property-transactions-1988/s28/2",
        "kind": "subsection",
        "number": "2",
-       "text": "The Central Government may, by order published in the Official Gazette, notify as many of its officers as it thinks fit, to perform the functions ofAdministrators.",
+       "text": "The Central Government may, by order published in the Official Gazette, notify as many of its officers as it thinks fit, to perform the functions of Administrators.",
        "pdf_page": 15
       },
       {
@@ -1894,7 +1630,7 @@
      "kind": "section",
      "number": "30",
      "heading": "Establishment of Appellate Tribunal",
-     "text": "The Central Government shall, by notification, establish an Appellate Tribunal to hear appeals against the orders of any authority under thisAct.",
+     "text": "The Central Government shall, by notification, establish an Appellate Tribunal to hear appeals against the orders of any authority under this Act.",
      "pdf_page": 15,
      "amendment_notes": [
       "Subs. by Act 23 of 2019, s. 176, for “the Adjudicating Authority” (w.e.f. 1-9-2019)."
@@ -1971,7 +1707,7 @@
        "id": "prohibition-benami-property-transactions-1988/s32/1",
        "kind": "subsection",
        "number": "1",
-       "text": "A person shall not be qualified for appointment as Chairperson of the Appellate Tribunal unless he is a sitting or retired Judge of a High Court, who has completed not less than five years’ ofservice.",
+       "text": "A person shall not be qualified for appointment as Chairperson of the Appellate Tribunal unless he is a sitting or retired Judge of a High Court, who has completed not less than five years’ of service.",
        "pdf_page": 16
       },
       {
@@ -2159,7 +1895,7 @@
        "id": "prohibition-benami-property-transactions-1988/s36/c",
        "kind": "clause",
        "number": "c",
-       "text": "any irregularity in the procedure of the Tribunal not affecting the merits of thecase.",
+       "text": "any irregularity in the procedure of the Tribunal not affecting the merits of the case.",
        "pdf_page": 17
       }
      ]
@@ -2258,14 +1994,14 @@
          "id": "prohibition-benami-property-transactions-1988/s40/2/a",
          "kind": "clause",
          "number": "a",
-         "text": "summoning and enforcing the attendance of any person and examining him onoath;",
+         "text": "summoning and enforcing the attendance of any person and examining him on oath;",
          "pdf_page": 17
         },
         {
          "id": "prohibition-benami-property-transactions-1988/s40/2/b",
          "kind": "clause",
          "number": "b",
-         "text": "requiring the discovery and production ofdocuments;",
+         "text": "requiring the discovery and production of documents;",
          "pdf_page": 17
         },
         {
@@ -2307,7 +2043,7 @@
          "id": "prohibition-benami-property-transactions-1988/s40/2/h",
          "kind": "clause",
          "number": "h",
-         "text": "setting aside any order of dismissal ofany representation for default or any order passed by it ex parte; and",
+         "text": "setting aside any order of dismissal of any representation for default or any order passed by it ex parte; and",
          "pdf_page": 18
         },
         {
@@ -2337,7 +2073,7 @@
        "id": "prohibition-benami-property-transactions-1988/s40/5",
        "kind": "subsection",
        "number": "5",
-       "text": "All proceedings before the Appellate Tribunal shall be deemed to be judicial proceedings within the meaning of sections 193 and 228 of the Indian Penal Code (45 of 1860) and the Appellate Tribunal shall be deemed to be a civil court for the purposes of sections 345 and 346 of the Code of Criminal Procedure, 1973 (2 of1974).",
+       "text": "All proceedings before the Appellate Tribunal shall be deemed to be judicial proceedings within the meaning of sections 193 and 228 of the Indian Penal Code (45 of 1860) and the Appellate Tribunal shall be deemed to be a civil court for the purposes of sections 345 and 346 of the Code of Criminal Procedure, 1973 (2 of 1974).",
        "pdf_page": 18
       }
      ]
@@ -2363,7 +2099,7 @@
      "kind": "section",
      "number": "43",
      "heading": "Decision to be by majority",
-     "text": "If the Members of a Bench consisting of two Members differ in opinion on any point, they shall state the point or points on which they differ, and make a reference to the Chairperson of the Appellate Tribunal who shall either hear the point or points himself or refer the case for hearing on the point or points by one or more of the other Members and the point or points shall be decided according to the opinion of the majority of the Members of the Appellate Tribunal who have heard the case, including those who first heardit.",
+     "text": "If the Members of a Bench consisting of two Members differ in opinion on any point, they shall state the point or points on which they differ, and make a reference to the Chairperson of the Appellate Tribunal who shall either hear the point or points himself or refer the case for hearing on the point or points by one or more of the other Members and the point or points shall be decided according to the opinion of the majority of the Members of the Appellate Tribunal who have heard the case, including those who first heard it.",
      "pdf_page": 18
     },
     {
@@ -2371,7 +2107,7 @@
      "kind": "section",
      "number": "44",
      "heading": "Members, etc., to be public servants",
-     "text": "The Chairperson, Members and other officers and employees of the Appellate Tribunal, the Adjudicating Authority, Approving Authority, Initiating Officer, Administrator and the officers subordinate to all of them shall be deemed to be public servants within the meaning of section 21 of the Indian Penal Code (45 of1860).",
+     "text": "The Chairperson, Members and other officers and employees of the Appellate Tribunal, the Adjudicating Authority, Approving Authority, Initiating Officer, Administrator and the officers subordinate to all of them shall be deemed to be public servants within the meaning of section 21 of the Indian Penal Code (45 of 1860).",
      "pdf_page": 18
     },
     {
@@ -2414,7 +2150,7 @@
        "id": "prohibition-benami-property-transactions-1988/s46/2",
        "kind": "subsection",
        "number": "2",
-       "text": "The Appellate Tribunal may entertain any appeal after the said period of forty-five days, if it is satisfied that the appellant was prevented, by sufficient cause, from filing the appeal intime.",
+       "text": "The Appellate Tribunal may entertain any appeal after the said period of forty-five days, if it is satisfied that the appellant was prevented, by sufficient cause, from filing the appeal in time.",
        "pdf_page": 18
       },
       {
@@ -2868,7 +2604,7 @@
       {
        "id": "prohibition-benami-property-transactions-1988/s55/explanation-1",
        "kind": "explanation",
-       "text": "For the purposes of this section, “competent authority” means a Commissioner, a Director, a Principal Commissioner of Income-tax or a Principal Director of Income-tax as defined in clause (16), clause (21), clause (34B) and clause (34C), respectively, ofsection 2 of the Income-tax Act, 1961 (43 of 1961).",
+       "text": "For the purposes of this section, “competent authority” means a Commissioner, a Director, a Principal Commissioner of Income-tax or a Principal Director of Income-tax as defined in clause (16), clause (21), clause (34B) and clause (34C), respectively, of section 2 of the Income-tax Act, 1961 (43 of 1961).",
        "pdf_page": 21,
        "amendment_notes": [
         "Ins. by s. 180, ibid. (w.e.f. 1-9-2019)."
@@ -3011,7 +2747,7 @@
          "id": "prohibition-benami-property-transactions-1988/s59/2/b",
          "kind": "clause",
          "number": "b",
-         "text": "classes ofpersons;",
+         "text": "classes of persons;",
          "pdf_page": 23
         },
         {
@@ -3048,7 +2784,7 @@
          "id": "prohibition-benami-property-transactions-1988/s59/3/b",
          "kind": "clause",
          "number": "b",
-         "text": "interfere with the discretion of the Adjudicating Authority in the discharge of itsfunctions.",
+         "text": "interfere with the discretion of the Adjudicating Authority in the discharge of its functions.",
          "pdf_page": 23
         }
        ]
@@ -3134,7 +2870,7 @@
        "id": "prohibition-benami-property-transactions-1988/s65/1",
        "kind": "subsection",
        "number": "1",
-       "text": "Every suit or proceeding in respect of a benami transaction pending in any Court (other than a High Court) or Tribunal or before any forum on the date of the commencement of this Act shall stand transferred to the Adjudicating Authority or the Appellate Tribunal, as the case may be, having jurisdiction in thematter.",
+       "text": "Every suit or proceeding in respect of a benami transaction pending in any Court (other than a High Court) or Tribunal or before any forum on the date of the commencement of this Act shall stand transferred to the Adjudicating Authority or the Appellate Tribunal, as the case may be, having jurisdiction in the matter.",
        "pdf_page": 23
       },
       {
@@ -3173,7 +2909,7 @@
        "id": "prohibition-benami-property-transactions-1988/s66/1",
        "kind": "subsection",
        "number": "1",
-       "text": "Where a person dies during the course of any proceeding under this Act, any proceeding taken against the deceased before his death shall be deemed to have been taken against the legal representative and may be continued against the legal representative from the stage at which it stood on the date of the death of thedeceased.",
+       "text": "Where a person dies during the course of any proceeding under this Act, any proceeding taken against the deceased before his death shall be deemed to have been taken against the legal representative and may be continued against the legal representative from the stage at which it stood on the date of the death of the deceased.",
        "pdf_page": 24
       },
       {
@@ -3345,7 +3081,7 @@
        "id": "prohibition-benami-property-transactions-1988/s70/1",
        "kind": "subsection",
        "number": "1",
-       "text": "If any difficulty arises in giving effect to the provisions of this Act, the Central Government may, by order, published in the Official Gazette, make such provisions not inconsistent with the provisions of this Act as may appear to be necessary for removing thedifficulty.",
+       "text": "If any difficulty arises in giving effect to the provisions of this Act, the Central Government may, by order, published in the Official Gazette, make such provisions not inconsistent with the provisions of this Act as may appear to be necessary for removing the difficulty.",
        "pdf_page": 25
       },
       {
@@ -3359,7 +3095,7 @@
        "id": "prohibition-benami-property-transactions-1988/s70/3",
        "kind": "subsection",
        "number": "3",
-       "text": "Every order made under this section shall be laid, as soon as may be after it is made, before each House ofParliament.",
+       "text": "Every order made under this section shall be laid, as soon as may be after it is made, before each House of Parliament.",
        "pdf_page": 25
       }
      ]

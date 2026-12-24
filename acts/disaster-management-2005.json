@@ -625,42 +625,44 @@
        "kind": "clause",
        "number": "gc",
        "text": "“hazard” means a process or phenomenon relating to a disaster that may cause—",
-       "pdf_page": 7
-      },
-      {
-       "id": "disaster-management-2005/s2/a-2",
-       "kind": "clause",
-       "number": "a",
-       "text": "loss of life;",
-       "pdf_page": 7
-      },
-      {
-       "id": "disaster-management-2005/s2/b-2",
-       "kind": "clause",
-       "number": "b",
-       "text": "injury or other health impacts;",
-       "pdf_page": 7
-      },
-      {
-       "id": "disaster-management-2005/s2/c-2",
-       "kind": "clause",
-       "number": "c",
-       "text": "damage to property, buildings and infrastructure;",
-       "pdf_page": 7
-      },
-      {
-       "id": "disaster-management-2005/s2/d-2",
-       "kind": "clause",
-       "number": "d",
-       "text": "social and economic disruption; or",
-       "pdf_page": 7
-      },
-      {
-       "id": "disaster-management-2005/s2/e-2",
-       "kind": "clause",
-       "number": "e",
-       "text": "environmental degradation;",
-       "pdf_page": 7
+       "pdf_page": 7,
+       "children": [
+        {
+         "id": "disaster-management-2005/s2/gc/a",
+         "kind": "paragraph",
+         "number": "a",
+         "text": "loss of life;",
+         "pdf_page": 7
+        },
+        {
+         "id": "disaster-management-2005/s2/gc/b",
+         "kind": "paragraph",
+         "number": "b",
+         "text": "injury or other health impacts;",
+         "pdf_page": 7
+        },
+        {
+         "id": "disaster-management-2005/s2/gc/c",
+         "kind": "paragraph",
+         "number": "c",
+         "text": "damage to property, buildings and infrastructure;",
+         "pdf_page": 7
+        },
+        {
+         "id": "disaster-management-2005/s2/gc/d",
+         "kind": "paragraph",
+         "number": "d",
+         "text": "social and economic disruption; or",
+         "pdf_page": 7
+        },
+        {
+         "id": "disaster-management-2005/s2/gc/e",
+         "kind": "paragraph",
+         "number": "e",
+         "text": "environmental degradation;",
+         "pdf_page": 7
+        }
+       ]
       },
       {
        "id": "disaster-management-2005/s2/gd",
@@ -728,28 +730,30 @@
        "pdf_page": 8,
        "amendment_notes": [
         "Ins. by Act 10 of 2025, s. 2 (w.e.f. 9-4-2025)."
+       ],
+       "children": [
+        {
+         "id": "disaster-management-2005/s2/la/a",
+         "kind": "paragraph",
+         "number": "a",
+         "text": "national objectives of reducing disaster risk and loss;",
+         "pdf_page": 8
+        },
+        {
+         "id": "disaster-management-2005/s2/la/b",
+         "kind": "paragraph",
+         "number": "b",
+         "text": "improving preparedness; and",
+         "pdf_page": 8
+        },
+        {
+         "id": "disaster-management-2005/s2/la/c",
+         "kind": "paragraph",
+         "number": "c",
+         "text": "ensuring resilient recovery from disaster;",
+         "pdf_page": 8
+        }
        ]
-      },
-      {
-       "id": "disaster-management-2005/s2/a-3",
-       "kind": "clause",
-       "number": "a",
-       "text": "national objectives of reducing disaster risk and loss;",
-       "pdf_page": 8
-      },
-      {
-       "id": "disaster-management-2005/s2/b-3",
-       "kind": "clause",
-       "number": "b",
-       "text": "improving preparedness; and",
-       "pdf_page": 8
-      },
-      {
-       "id": "disaster-management-2005/s2/c-3",
-       "kind": "clause",
-       "number": "c",
-       "text": "ensuring resilient recovery from disaster;",
-       "pdf_page": 8
       },
       {
        "id": "disaster-management-2005/s2/m",
@@ -1670,8 +1674,8 @@
      "id": "disaster-management-2005/s12",
      "kind": "section",
      "number": "12",
-     "heading": "Guidelinesfor minimum standards of relief",
-     "text": "Omitted by the Disaster Management (Amendment) Act, 2025 (10 of2025), s. 9 (w.e.f. 9-4-2025).",
+     "heading": "Guidelines for minimum standards of relief",
+     "text": "Omitted by the Disaster Management (Amendment) Act, 2025 (10 of 2025), s. 9 (w.e.f. 9-4-2025).",
      "pdf_page": 13,
      "status": "omitted"
     },
@@ -1680,7 +1684,7 @@
      "kind": "section",
      "number": "13",
      "heading": "Relief in loan repayment, etc",
-     "text": "Omitted by the Disaster Management (Amendment) Act, 2025 (10 of2025), s. 9 (w.e.f. 9-4-2025).",
+     "text": "Omitted by the Disaster Management (Amendment) Act, 2025 (10 of 2025), s. 9 (w.e.f. 9-4-2025).",
      "pdf_page": 14,
      "status": "omitted"
     }
@@ -2008,7 +2012,7 @@
      "kind": "section",
      "number": "19",
      "heading": "Guidelines for minimum standard of relief by State Authority",
-     "text": "Omitted by the Disaster Management (Amendment) Act, 2025 (10 of2025), s. 11 (w.e.f. 9-4-2025).",
+     "text": "Omitted by the Disaster Management (Amendment) Act, 2025 (10 of 2025), s. 11 (w.e.f. 9-4-2025).",
      "pdf_page": 15,
      "status": "omitted"
     },
@@ -2188,16 +2192,14 @@
          "pdf_page": 17,
          "amendment_notes": [
           "Ins. by Act 10 of 2025, s. 13 (w.e.f. 9-4-2025). 2.Cl. (k) omitted by s. 13, ibid. (w.e.f. 9-4-2025)."
-         ],
-         "children": [
-          {
-           "id": "disaster-management-2005/s22/2/j/l",
-           "kind": "subclause",
-           "number": "l",
-           "text": "advise the State Government regarding all financial matters in relation to disaster management;",
-           "pdf_page": 17
-          }
          ]
+        },
+        {
+         "id": "disaster-management-2005/s22/2/l",
+         "kind": "clause",
+         "number": "l",
+         "text": "advise the State Government regarding all financial matters in relation to disaster management;",
+         "pdf_page": 17
         },
         {
          "id": "disaster-management-2005/s22/2/m",
@@ -3191,18 +3193,16 @@
          "amendment_notes": [
           "Subs. by Act 10 of 2025, s. 18, for “coordination of actions” (w.e.f. 9-4-2025).",
           "Cls. (b) and (d) omitted by s. 18, ibid. (w.e.f. 9-4-2025)."
-         ],
-         "children": [
-          {
-           "id": "disaster-management-2005/s35/2/a/c",
-           "kind": "subclause",
-           "number": "c",
-           "text": "ensure appropriate allocation of funds for prevention of disaster, mitigation, capacity-building and preparedness by the Ministries or Departments of the Government of India;",
-           "pdf_page": 23,
-           "amendment_notes": [
-            "Cls. (b) and (d) omitted by s. 18, ibid. (w.e.f. 9-4-2025)."
-           ]
-          }
+         ]
+        },
+        {
+         "id": "disaster-management-2005/s35/2/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "ensure appropriate allocation of funds for prevention of disaster, mitigation, capacity-building and preparedness by the Ministries or Departments of the Government of India;",
+         "pdf_page": 23,
+         "amendment_notes": [
+          "Cls. (b) and (d) omitted by s. 18, ibid. (w.e.f. 9-4-2025)."
          ]
         },
         {
@@ -3266,7 +3266,7 @@
      "kind": "section",
      "number": "36",
      "heading": "Responsibilities of Ministries or Departments of Government of India",
-     "text": "It shall be the responsibility of every Ministry or Department ofthe Government of India to—",
+     "text": "It shall be the responsibility of every Ministry or Department of the Government of India to—",
      "pdf_page": 23,
      "children": [
       {
@@ -3402,7 +3402,7 @@
        "id": "disaster-management-2005/s37/1",
        "kind": "subsection",
        "number": "1",
-       "text": "Every Ministry or Department ofthe Government of India shall—",
+       "text": "Every Ministry or Department of the Government of India shall—",
        "pdf_page": 24,
        "children": [
         {
@@ -3476,7 +3476,7 @@
        "id": "disaster-management-2005/s37/2",
        "kind": "subsection",
        "number": "2",
-       "text": "Every Ministry or Department ofthe Government of India shall—",
+       "text": "Every Ministry or Department of the Government of India shall—",
        "pdf_page": 24,
        "children": [
         {
@@ -3729,58 +3729,58 @@
        "pdf_page": 26,
        "amendment_notes": [
         "Ins. by s. 21, ibid. (w.e.f. 9-4-2025)."
+       ],
+       "children": [
+        {
+         "id": "disaster-management-2005/s39/h/i",
+         "kind": "subclause",
+         "number": "i",
+         "text": "providing emergency communication with a vulnerable or affected area;",
+         "pdf_page": 26
+        },
+        {
+         "id": "disaster-management-2005/s39/h/ii",
+         "kind": "subclause",
+         "number": "ii",
+         "text": "transporting personnel and relief goods to and from the affected area;",
+         "pdf_page": 26
+        },
+        {
+         "id": "disaster-management-2005/s39/h/iii",
+         "kind": "subclause",
+         "number": "iii",
+         "text": "providing evacuation, rescue, temporary shelter or other immediate relief;",
+         "pdf_page": 26
+        },
+        {
+         "id": "disaster-management-2005/s39/h/iv",
+         "kind": "subclause",
+         "number": "iv",
+         "text": "carrying out evacuation of persons or live-stock from an area of any threatening disaster situation or disaster;",
+         "pdf_page": 26
+        },
+        {
+         "id": "disaster-management-2005/s39/h/v",
+         "kind": "subclause",
+         "number": "v",
+         "text": "setting up temporary bridges, jetties and landing places;",
+         "pdf_page": 26
+        },
+        {
+         "id": "disaster-management-2005/s39/h/vi",
+         "kind": "subclause",
+         "number": "vi",
+         "text": "providing drinking water, essential provisions, healthcare and services in an affected area;",
+         "pdf_page": 26
+        }
        ]
       },
       {
        "id": "disaster-management-2005/s39/i",
        "kind": "clause",
        "number": "i",
-       "text": "providing emergency communication with a vulnerable or affected area;",
+       "text": "such other actions as may be necessary for disaster management.",
        "pdf_page": 26
-      },
-      {
-       "id": "disaster-management-2005/s39/ii",
-       "kind": "clause",
-       "number": "ii",
-       "text": "transporting personnel and relief goods to and from the affected area;",
-       "pdf_page": 26
-      },
-      {
-       "id": "disaster-management-2005/s39/iii",
-       "kind": "clause",
-       "number": "iii",
-       "text": "providing evacuation, rescue, temporary shelter or other immediate relief;",
-       "pdf_page": 26
-      },
-      {
-       "id": "disaster-management-2005/s39/iv",
-       "kind": "clause",
-       "number": "iv",
-       "text": "carrying out evacuation of persons or live-stock from an area of any threatening disaster situation or disaster;",
-       "pdf_page": 26
-      },
-      {
-       "id": "disaster-management-2005/s39/v",
-       "kind": "clause",
-       "number": "v",
-       "text": "setting up temporary bridges, jetties and landing places;",
-       "pdf_page": 26
-      },
-      {
-       "id": "disaster-management-2005/s39/vi",
-       "kind": "clause",
-       "number": "vi",
-       "text": "providing drinking water, essential provisions, healthcare and services in an affected area;",
-       "pdf_page": 26,
-       "children": [
-        {
-         "id": "disaster-management-2005/s39/vi/i",
-         "kind": "subclause",
-         "number": "i",
-         "text": "such other actions as may be necessary for disaster management.",
-         "pdf_page": 26
-        }
-       ]
       }
      ]
     },
@@ -5130,20 +5130,11 @@
          "id": "disaster-management-2005/s75/2/e",
          "kind": "clause",
          "number": "e",
-         "text": "the number of members of the National Institute of Disaster Management under sub-section",
+         "text": "the number of members of the National Institute of Disaster Management under sub-section (2), the term of the office and vacancies among members and the manner of filling such vacancies under sub-section (3) and the manner of constituting the Governing Body of the National Institute of Disaster Management under sub-section (4) of section 42;",
          "pdf_page": 36
-        }
-       ]
-      },
-      {
-       "id": "disaster-management-2005/s75/2-2",
-       "kind": "subsection",
-       "number": "2",
-       "text": ", the term of the office and vacancies among members and the manner of filling such vacancies under sub-section (3) and the manner of constituting the Governing Body of the National Institute of Disaster Management under sub-section (4) of section 42;",
-       "pdf_page": 36,
-       "children": [
+        },
         {
-         "id": "disaster-management-2005/s75/2-2/ea",
+         "id": "disaster-management-2005/s75/2/ea",
          "kind": "clause",
          "number": "ea",
          "text": "the salaries, allowances and the other terms and conditions of service of officers and other employees of the National Institute under sub-section (3) of section 43;",
@@ -5153,28 +5144,28 @@
          ]
         },
         {
-         "id": "disaster-management-2005/s75/2-2/f",
+         "id": "disaster-management-2005/s75/2/f",
          "kind": "clause",
          "number": "f",
          "text": "the manner of constitution of the Force, the conditions of service of the members of the Force, including disciplinary provisions under sub-section (2) of section 44;",
          "pdf_page": 36
         },
         {
-         "id": "disaster-management-2005/s75/2-2/g",
+         "id": "disaster-management-2005/s75/2/g",
          "kind": "clause",
          "number": "g",
          "text": "the manner in which notice of the offence and of the intention to make a complaint to the National Authority, the State Authority, the Central Government, the State Government or the other authority or officer under clause (b) of section 60;",
          "pdf_page": 36
         },
         {
-         "id": "disaster-management-2005/s75/2-2/h",
+         "id": "disaster-management-2005/s75/2/h",
          "kind": "clause",
          "number": "h",
          "text": "the form in which and the time within which annual report is to be prepared under section 70;",
          "pdf_page": 36
         },
         {
-         "id": "disaster-management-2005/s75/2-2/i",
+         "id": "disaster-management-2005/s75/2/i",
          "kind": "clause",
          "number": "i",
          "text": "any other matter which is to be, or may be, prescribed, or in respect of which provision is to be made by rules.",

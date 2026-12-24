@@ -67,7 +67,7 @@
    "kind": "section",
    "number": "2",
    "heading": "Amendment of section 3 of Act 2 of 1914",
-   "text": "Rep. by the Repealing and Amending Act, 2001 (30 of2001), s. 2 and Sch. (w.e.f. 3-9-2001).",
+   "text": "Rep. by the Repealing and Amending Act, 2001 (30 of 2001), s. 2 and Sch. (w.e.f. 3-9-2001).",
    "pdf_page": 4,
    "status": "repealed"
   },
@@ -97,35 +97,37 @@
        "kind": "subclause",
        "number": "ii",
        "text": "any fees levied or collected or purported to have been levied or collected for making an application for a permit to import, or for making inspection, fumigation, disinfection, disinfestation or supervision of, any article or class of articles or any insect or class of insects under the principal Act or the said notification, shall, for all purposes, be deemed to be and to have always been validly issued or, as the case may be, levied or collected in accordance with the provisions of section 3 of the principal Act as amended by this Act, and accordingly––",
-       "pdf_page": 4
-      },
-      {
-       "id": "destructive-insects-pests-amendment-validation-1992/s3/1/a",
-       "kind": "clause",
-       "number": "a",
-       "text": "no suit or other proceeding shall be maintained or continued in any court for the refund of any fees so collected;",
-       "pdf_page": 4
-      },
-      {
-       "id": "destructive-insects-pests-amendment-validation-1992/s3/1/b",
-       "kind": "clause",
-       "number": "b",
-       "text": "no court or other authority shall enforce any decree or order directing the refund of any fees so collected;",
-       "pdf_page": 4
-      },
-      {
-       "id": "destructive-insects-pests-amendment-validation-1992/s3/1/c",
-       "kind": "clause",
-       "number": "c",
-       "text": "any fees levied or purported to have been levied but not collected, may be recovered under the principal Act as amended by this Act; and",
-       "pdf_page": 4
-      },
-      {
-       "id": "destructive-insects-pests-amendment-validation-1992/s3/1/d",
-       "kind": "clause",
-       "number": "d",
-       "text": "anything done or any action taken or purported to have been done or taken under or for the purposes of the principal Act shall be deemed to have been validly done or taken in accordance with law as if the provisions of section 3 of the principal Act, as amended by this Act, had been in force at all material times.",
-       "pdf_page": 4
+       "pdf_page": 4,
+       "children": [
+        {
+         "id": "destructive-insects-pests-amendment-validation-1992/s3/1/ii/a",
+         "kind": "paragraph",
+         "number": "a",
+         "text": "no suit or other proceeding shall be maintained or continued in any court for the refund of any fees so collected;",
+         "pdf_page": 4
+        },
+        {
+         "id": "destructive-insects-pests-amendment-validation-1992/s3/1/ii/b",
+         "kind": "paragraph",
+         "number": "b",
+         "text": "no court or other authority shall enforce any decree or order directing the refund of any fees so collected;",
+         "pdf_page": 4
+        },
+        {
+         "id": "destructive-insects-pests-amendment-validation-1992/s3/1/ii/c",
+         "kind": "paragraph",
+         "number": "c",
+         "text": "any fees levied or purported to have been levied but not collected, may be recovered under the principal Act as amended by this Act; and",
+         "pdf_page": 4
+        },
+        {
+         "id": "destructive-insects-pests-amendment-validation-1992/s3/1/ii/d",
+         "kind": "paragraph",
+         "number": "d",
+         "text": "anything done or any action taken or purported to have been done or taken under or for the purposes of the principal Act shall be deemed to have been validly done or taken in accordance with law as if the provisions of section 3 of the principal Act, as amended by this Act, had been in force at all material times.",
+         "pdf_page": 4
+        }
+       ]
       }
      ]
     },

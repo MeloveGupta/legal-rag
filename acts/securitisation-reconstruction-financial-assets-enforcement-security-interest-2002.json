@@ -380,21 +380,19 @@
            "number": "iv",
            "text": "a subsidiary bank; or",
            "pdf_page": 6
-          }
-         ]
-        },
-        {
-         "id": "securitisation-reconstruction-financial-assets-enforcement-security-interest-2002/s2/1/iva",
-         "kind": "clause",
-         "number": "iva",
-         "text": "a multi-State co-operative bank; or",
-         "pdf_page": 6,
-         "amendment_notes": [
-          "Ins. by Act 1 of 2013, s. 2 (w.e.f. 15-1-2013)."
-         ],
-         "children": [
+          },
           {
-           "id": "securitisation-reconstruction-financial-assets-enforcement-security-interest-2002/s2/1/iva/v",
+           "id": "securitisation-reconstruction-financial-assets-enforcement-security-interest-2002/s2/1/c/iva",
+           "kind": "subclause",
+           "number": "iva",
+           "text": "a multi-State co-operative bank; or",
+           "pdf_page": 6,
+           "amendment_notes": [
+            "Ins. by Act 1 of 2013, s. 2 (w.e.f. 15-1-2013)."
+           ]
+          },
+          {
+           "id": "securitisation-reconstruction-financial-assets-enforcement-security-interest-2002/s2/1/c/v",
            "kind": "subclause",
            "number": "v",
            "text": "such other bank which the Central Government may, by notification, specify for the purposes of this Act;",
@@ -461,30 +459,30 @@
          "pdf_page": 7,
          "amendment_notes": [
           "Subs. by s. 4, ibid., for clause (ha) (w.e.f. 1-9-2016)."
+         ],
+         "children": [
+          {
+           "id": "securitisation-reconstruction-financial-assets-enforcement-security-interest-2002/s2/1/ha/i",
+           "kind": "subclause",
+           "number": "i",
+           "text": "unpaid portion of the purchase price of any tangible asset given on hire or financial lease or conditional sale or under any other contract;",
+           "pdf_page": 7
+          },
+          {
+           "id": "securitisation-reconstruction-financial-assets-enforcement-security-interest-2002/s2/1/ha/ii",
+           "kind": "subclause",
+           "number": "ii",
+           "text": "any right, title or interest on any intangible asset or licence or assignment of such intangible asset, which secures the obligation to pay any unpaid portion of the purchase price of such intangible asset or an obligation incurred or credit otherwise extended to enable any borrower to acquire the intangible asset or obtain licence of such asset;",
+           "pdf_page": 7
+          }
          ]
         },
         {
          "id": "securitisation-reconstruction-financial-assets-enforcement-security-interest-2002/s2/1/i",
          "kind": "clause",
          "number": "i",
-         "text": "unpaid portion of the purchase price of any tangible asset given on hire or financial lease or conditional sale or under any other contract;",
+         "text": "“Debts Recovery Tribunal” means the Tribunal established under sub-section (1) of section 3 of the Recovery of Debts due to Banks and Financial Institutions Act, 1993 (51 of 1993);",
          "pdf_page": 7
-        },
-        {
-         "id": "securitisation-reconstruction-financial-assets-enforcement-security-interest-2002/s2/1/ii",
-         "kind": "clause",
-         "number": "ii",
-         "text": "any right, title or interest on any intangible asset or licence or assignment of such intangible asset, which secures the obligation to pay any unpaid portion of the purchase price of such intangible asset or an obligation incurred or credit otherwise extended to enable any borrower to acquire the intangible asset or obtain licence of such asset;",
-         "pdf_page": 7,
-         "children": [
-          {
-           "id": "securitisation-reconstruction-financial-assets-enforcement-security-interest-2002/s2/1/ii/i",
-           "kind": "subclause",
-           "number": "i",
-           "text": "“Debts Recovery Tribunal” means the Tribunal established under sub-section (1) of section 3 of the Recovery of Debts due to Banks and Financial Institutions Act, 1993 (51 of 1993);",
-           "pdf_page": 7
-          }
-         ]
         },
         {
          "id": "securitisation-reconstruction-financial-assets-enforcement-security-interest-2002/s2/1/ia",
@@ -573,17 +571,17 @@
            "number": "v",
            "text": "any beneficial interest in property, whether movable or immovable, or in such debt, receivables, whether such interest is existing, future, accruing, conditional or contingent; or",
            "pdf_page": 8
+          },
+          {
+           "id": "securitisation-reconstruction-financial-assets-enforcement-security-interest-2002/s2/1/l/va",
+           "kind": "subclause",
+           "number": "va",
+           "text": "any beneficial right, title or interest in any tangible asset given on hire or financial lease or conditional sale or under any other contract which secures the obligation to pay any unpaid portion of the purchase price of such asset or an obligation incurred or credit otherwise provided to enable the borrower to acquire such tangible asset; or",
+           "pdf_page": 8,
+           "amendment_notes": [
+            "Ins. by Act 44 of 2016, s. 4 (w.e.f. 1-9-2016)."
+           ]
           }
-         ]
-        },
-        {
-         "id": "securitisation-reconstruction-financial-assets-enforcement-security-interest-2002/s2/1/va",
-         "kind": "clause",
-         "number": "va",
-         "text": "any beneficial right, title or interest in any tangible asset given on hire or financial lease or conditional sale or under any other contract which secures the obligation to pay any unpaid portion of the purchase price of such asset or an obligation incurred or credit otherwise provided to enable the borrower to acquire such tangible asset; or",
-         "pdf_page": 8,
-         "amendment_notes": [
-          "Ins. by Act 44 of 2016, s. 4 (w.e.f. 1-9-2016)."
          ]
         },
         {
@@ -629,17 +627,17 @@
            "number": "iii",
            "text": "the International Finance Corporation established under the International Finance Corporation (Status, Immunities and Privileges) Act, 1958 (42 of 1958);",
            "pdf_page": 8
+          },
+          {
+           "id": "securitisation-reconstruction-financial-assets-enforcement-security-interest-2002/s2/1/m/iiia",
+           "kind": "subclause",
+           "number": "iiia",
+           "text": "a debenture trustee registered with the Board and appointed for secured debt securities;",
+           "pdf_page": 8,
+           "amendment_notes": [
+            "Ins. by Act 44 of 2016, s. 4 (w.e.f. 1-9-2016)."
+           ]
           }
-         ]
-        },
-        {
-         "id": "securitisation-reconstruction-financial-assets-enforcement-security-interest-2002/s2/1/iiia",
-         "kind": "clause",
-         "number": "iiia",
-         "text": "a debenture trustee registered with the Board and appointed for secured debt securities;",
-         "pdf_page": 8,
-         "amendment_notes": [
-          "Ins. by Act 44 of 2016, s. 4 (w.e.f. 1-9-2016)."
          ]
         },
         {
@@ -693,21 +691,23 @@
          "pdf_page": 9,
          "amendment_notes": [
           "Subs. by Act 30 of 2004, s. 2, for certain words (w.e.f. 11-11-2004)."
+         ],
+         "children": [
+          {
+           "id": "securitisation-reconstruction-financial-assets-enforcement-security-interest-2002/s2/1/o/a",
+           "kind": "paragraph",
+           "number": "a",
+           "text": "in case such bank or financial institution is administered or regulated by any authority or body established, constituted or appointed by any law for the time being in force, in accordance with the directions or guidelines relating to assets classifications issued by such authority or body;",
+           "pdf_page": 9
+          },
+          {
+           "id": "securitisation-reconstruction-financial-assets-enforcement-security-interest-2002/s2/1/o/b",
+           "kind": "paragraph",
+           "number": "b",
+           "text": "in any other case, in accordance with the directions or guidelines relating to assets classifications issued by the Reserve Bank;",
+           "pdf_page": 9
+          }
          ]
-        },
-        {
-         "id": "securitisation-reconstruction-financial-assets-enforcement-security-interest-2002/s2/1/a-2",
-         "kind": "clause",
-         "number": "a",
-         "text": "in case such bank or financial institution is administered or regulated by any authority or body established, constituted or appointed by any law for the time being in force, in accordance with the directions or guidelines relating to assets classifications issued by such authority or body;",
-         "pdf_page": 9
-        },
-        {
-         "id": "securitisation-reconstruction-financial-assets-enforcement-security-interest-2002/s2/1/b-2",
-         "kind": "clause",
-         "number": "b",
-         "text": "in any other case, in accordance with the directions or guidelines relating to assets classifications issued by the Reserve Bank;",
-         "pdf_page": 9
         },
         {
          "id": "securitisation-reconstruction-financial-assets-enforcement-security-interest-2002/s2/1/p",
@@ -779,7 +779,7 @@
            "id": "securitisation-reconstruction-financial-assets-enforcement-security-interest-2002/s2/1/t/v",
            "kind": "subclause",
            "number": "v",
-           "text": "intangible assets, being know-how, patent, copyright, trade mark, licence, franchise or any other business or commercial right of similar natureas may be prescribed by the Central Government in consultation with Reserve Bank;",
+           "text": "intangible assets, being know-how, patent, copyright, trade mark, licence, franchise or any other business or commercial right of similar nature as may be prescribed by the Central Government in consultation with Reserve Bank;",
            "pdf_page": 9,
            "amendment_notes": [
             "Ins. by Act 44 of 2016, s. 4 (w.e.f. 1-9-2016)."
@@ -1243,48 +1243,39 @@
          "id": "securitisation-reconstruction-financial-assets-enforcement-security-interest-2002/s4/1/d",
          "kind": "clause",
          "number": "d",
-         "text": "at any time fails to fulfil any of the conditions referred to in clauses (a) to (g) of sub-section",
+         "text": "at any time fails to fulfil any of the conditions referred to in clauses (a) to (g) of sub-section (3) of section 3; or",
          "pdf_page": 13
-        }
-       ]
-      },
-      {
-       "id": "securitisation-reconstruction-financial-assets-enforcement-security-interest-2002/s4/3",
-       "kind": "subsection",
-       "number": "3",
-       "text": "of section 3; or",
-       "pdf_page": 13,
-       "children": [
+        },
         {
-         "id": "securitisation-reconstruction-financial-assets-enforcement-security-interest-2002/s4/3/e",
+         "id": "securitisation-reconstruction-financial-assets-enforcement-security-interest-2002/s4/1/e",
          "kind": "clause",
          "number": "e",
          "text": "fails to—",
          "pdf_page": 13,
          "children": [
           {
-           "id": "securitisation-reconstruction-financial-assets-enforcement-security-interest-2002/s4/3/e/i",
+           "id": "securitisation-reconstruction-financial-assets-enforcement-security-interest-2002/s4/1/e/i",
            "kind": "subclause",
            "number": "i",
            "text": "comply with any direction issued by the Reserve Bank under the provisions of this Act; or",
            "pdf_page": 13
           },
           {
-           "id": "securitisation-reconstruction-financial-assets-enforcement-security-interest-2002/s4/3/e/ii",
+           "id": "securitisation-reconstruction-financial-assets-enforcement-security-interest-2002/s4/1/e/ii",
            "kind": "subclause",
            "number": "ii",
            "text": "maintain accounts in accordance with the requirements of any law or any direction or order issued by the Reserve Bank under the provisions of this Act; or",
            "pdf_page": 13
           },
           {
-           "id": "securitisation-reconstruction-financial-assets-enforcement-security-interest-2002/s4/3/e/iii",
+           "id": "securitisation-reconstruction-financial-assets-enforcement-security-interest-2002/s4/1/e/iii",
            "kind": "subclause",
            "number": "iii",
            "text": "submit or offer for inspection its books of account or other relevant documents when so demanded by the Reserve Bank; or",
            "pdf_page": 13
           },
           {
-           "id": "securitisation-reconstruction-financial-assets-enforcement-security-interest-2002/s4/3/e/iv",
+           "id": "securitisation-reconstruction-financial-assets-enforcement-security-interest-2002/s4/1/e/iv",
            "kind": "subclause",
            "number": "iv",
            "text": "obtain prior approval of the Reserve Bank required under sub-section (6) of section 3:",
@@ -1293,7 +1284,7 @@
          ]
         },
         {
-         "id": "securitisation-reconstruction-financial-assets-enforcement-security-interest-2002/s4/3/proviso-1",
+         "id": "securitisation-reconstruction-financial-assets-enforcement-security-interest-2002/s4/1/proviso-1",
          "kind": "proviso",
          "text": "Provided that before cancelling a certificate of registration on the ground that the asset reconstruction company has failed to comply with the provisions of clause (c) or has failed to fulfil any of the conditions referred to in clause (d) or sub-clause (iv) of clause (e), the Reserve Bank, unless it is of the opinion that the delay in cancelling the certificate of registration granted under sub-section (4) of section 3 shall be prejudicial to the public interest or the interests of the investors or the asset reconstruction company, shall give an opportunity to such company on such terms as the Reserve Bank may specify for taking necessary steps to comply with such provisions or fulfilment of such conditions.",
          "pdf_page": 13,
@@ -1325,7 +1316,7 @@
        ]
       },
       {
-       "id": "securitisation-reconstruction-financial-assets-enforcement-security-interest-2002/s4/3-2",
+       "id": "securitisation-reconstruction-financial-assets-enforcement-security-interest-2002/s4/3",
        "kind": "subsection",
        "number": "3",
        "text": "A asset reconstruction company, which is holding investments of qualified buyers and whose application for grant of certificate of registration has been rejected or certificate of registration has been cancelled shall, notwithstanding such rejection or cancellation be deemed to be a asset reconstruction company until it repays the entire investments held by it (together with interest, if any) within such period as the Reserve Bank may direct.",
@@ -2293,7 +2284,7 @@
         {
          "id": "securitisation-reconstruction-financial-assets-enforcement-security-interest-2002/s14/1/proviso-2",
          "kind": "proviso",
-         "text": "Provided further that on receipt of the affidavit from the Authorised Officer, the District Magistrate or the Chief Metropolitan Magistrate, as the case may be, shall after satisfying the contents of the affidavit pass suitable orders for the purpose of taking possession of the secured assetswithin a period of thirty days from the date of application:",
+         "text": "Provided further that on receipt of the affidavit from the Authorised Officer, the District Magistrate or the Chief Metropolitan Magistrate, as the case may be, shall after satisfying the contents of the affidavit pass suitable orders for the purpose of taking possession of the secured assets within a period of thirty days from the date of application:",
          "pdf_page": 23,
          "amendment_notes": [
           "Ins. by Act 44 of 2016, s. 12 (w.e.f. 1-9-2016)."
@@ -2372,7 +2363,7 @@
        "id": "securitisation-reconstruction-financial-assets-enforcement-security-interest-2002/s15/1",
        "kind": "subsection",
        "number": "1",
-       "text": "When the management of business of a borrower istaken over by a asset reconstruction company under clause (a) of section 9 or, as the case may be, by a secured creditor under clause (b) of sub-section (4) of section 13, the secured creditor may, by publishing a notice in a newspaper published in English language and in a newspaper published in an Indian language in circulation in the place where the principal office of the borrower is situated, appoint as many persons as it thinks fit—",
+       "text": "When the management of business of a borrower is taken over by a asset reconstruction company under clause (a) of section 9 or, as the case may be, by a secured creditor under clause (b) of sub-section (4) of section 13, the secured creditor may, by publishing a notice in a newspaper published in English language and in a newspaper published in an Indian language in circulation in the place where the principal office of the borrower is situated, appoint as many persons as it thinks fit—",
        "pdf_page": 23,
        "amendment_notes": [
         "Subs. by Act 30 of 2004, s. 9, for “When the management of business of a borrower is taken over by a secured creditor” (w.e.f. 11-11-2004).",
@@ -2420,7 +2411,7 @@
          "id": "securitisation-reconstruction-financial-assets-enforcement-security-interest-2002/s15/2/c",
          "kind": "clause",
          "number": "c",
-         "text": "the directors or the administrators appointed under this section shall take such steps as may be necessary to take into their custody or under their control all the property, effects and actionable claims to which the business of the borrower is, or appears to be, entitled and all the property and effects of the business of the borrower shall be deemed to be in the custody of the directors or administrators, as the case may be, as from the date ofthe publication of the notice;",
+         "text": "the directors or the administrators appointed under this section shall take such steps as may be necessary to take into their custody or under their control all the property, effects and actionable claims to which the business of the borrower is, or appears to be, entitled and all the property and effects of the business of the borrower shall be deemed to be in the custody of the directors or administrators, as the case may be, as from the date of the publication of the notice;",
          "pdf_page": 24
         },
         {
@@ -2643,44 +2634,44 @@
          "kind": "subclause",
          "number": "i",
          "text": "any person, in an application under sub-section (1), claims any tenancy or leasehold rights upon the secured asset, the Debt Recovery Tribunal, after examining the facts of the case and evidence produced by the parties in relation to such claims shall, for the purposes of enforcement of security interest, have the jurisdiction to examine whether lease or tenancy,—",
-         "pdf_page": 26
-        },
-        {
-         "id": "securitisation-reconstruction-financial-assets-enforcement-security-interest-2002/s17/4a/a",
-         "kind": "clause",
-         "number": "a",
-         "text": "has expired or stood determined; or",
-         "pdf_page": 26
-        },
-        {
-         "id": "securitisation-reconstruction-financial-assets-enforcement-security-interest-2002/s17/4a/b",
-         "kind": "clause",
-         "number": "b",
-         "text": "is contrary to section 65A of the Transfer of Property Act, 1882 (4 of 1882); or",
-         "pdf_page": 26
-        },
-        {
-         "id": "securitisation-reconstruction-financial-assets-enforcement-security-interest-2002/s17/4a/c",
-         "kind": "clause",
-         "number": "c",
-         "text": "is contrary to terms of mortgage; or",
-         "pdf_page": 26
-        },
-        {
-         "id": "securitisation-reconstruction-financial-assets-enforcement-security-interest-2002/s17/4a/d",
-         "kind": "clause",
-         "number": "d",
-         "text": "is created after the issuance of notice of default and demand by the Bank under sub-section (2) of section 13 of the Act; and",
          "pdf_page": 26,
          "children": [
           {
-           "id": "securitisation-reconstruction-financial-assets-enforcement-security-interest-2002/s17/4a/d/ii",
-           "kind": "subclause",
-           "number": "ii",
-           "text": "the Debt Recovery Tribunal is satisfied that tenancy right or leasehold rights claimed in secured asset falls under the sub-clause (a) or sub-clause (b) or sub-clause (c) or sub-clause (d) of clause (i), then notwithstanding anything to the contrary contained in any other law for the time being in force, the Debt Recovery Tribunal may pass such order as it deems fit in accordance with the provisions of this Act.",
+           "id": "securitisation-reconstruction-financial-assets-enforcement-security-interest-2002/s17/4a/i/a",
+           "kind": "paragraph",
+           "number": "a",
+           "text": "has expired or stood determined; or",
+           "pdf_page": 26
+          },
+          {
+           "id": "securitisation-reconstruction-financial-assets-enforcement-security-interest-2002/s17/4a/i/b",
+           "kind": "paragraph",
+           "number": "b",
+           "text": "is contrary to section 65A of the Transfer of Property Act, 1882 (4 of 1882); or",
+           "pdf_page": 26
+          },
+          {
+           "id": "securitisation-reconstruction-financial-assets-enforcement-security-interest-2002/s17/4a/i/c",
+           "kind": "paragraph",
+           "number": "c",
+           "text": "is contrary to terms of mortgage; or",
+           "pdf_page": 26
+          },
+          {
+           "id": "securitisation-reconstruction-financial-assets-enforcement-security-interest-2002/s17/4a/i/d",
+           "kind": "paragraph",
+           "number": "d",
+           "text": "is created after the issuance of notice of default and demand by the Bank under sub-section (2) of section 13 of the Act; and",
            "pdf_page": 26
           }
          ]
+        },
+        {
+         "id": "securitisation-reconstruction-financial-assets-enforcement-security-interest-2002/s17/4a/ii",
+         "kind": "subclause",
+         "number": "ii",
+         "text": "the Debt Recovery Tribunal is satisfied that tenancy right or leasehold rights claimed in secured asset falls under the sub-clause (a) or sub-clause (b) or sub-clause (c) or sub-clause (d) of clause (i), then notwithstanding anything to the contrary contained in any other law for the time being in force, the Debt Recovery Tribunal may pass such order as it deems fit in accordance with the provisions of this Act.",
+         "pdf_page": 26
         }
        ]
       },
@@ -2735,7 +2726,7 @@
        "id": "securitisation-reconstruction-financial-assets-enforcement-security-interest-2002/s18/1",
        "kind": "subsection",
        "number": "1",
-       "text": "Any person aggrieved, by any order made by the Debts Recovery Tribunalunder section 17, may prefer an appeal along with such fee, as may be prescribed to the Appellate Tribunal within thirty days from the date of receipt of the order of Debts Recovery Tribunal.",
+       "text": "Any person aggrieved, by any order made by the Debts Recovery Tribunal under section 17, may prefer an appeal along with such fee, as may be prescribed to the Appellate Tribunal within thirty days from the date of receipt of the order of Debts Recovery Tribunal.",
        "pdf_page": 27,
        "amendment_notes": [
         "Subs. by Act 30 of 2004, s. 12, for “under section 17, may prefer an appeal” (w.e.f. 21-6-2002)."
@@ -3895,7 +3886,7 @@
      "kind": "section",
      "number": "37",
      "heading": "Application of other laws not barred",
-     "text": "The provisions of this Act or the rules made thereunder shall be in addition to, and not in derogation of, the Companies Act, 1956 (1 of 1956), the SecuritiesContracts (Regulation) Act, 1956 (42 of 1956), the Securities and Exchange Board of India Act, 1992 (15 of 1992), the Recovery of Debts Due to Banks and Financial Institutions Act, 1993 (51 of 1993) or any other law for the time being in force.",
+     "text": "The provisions of this Act or the rules made thereunder shall be in addition to, and not in derogation of, the Companies Act, 1956 (1 of 1956), the Securities Contracts (Regulation) Act, 1956 (42 of 1956), the Securities and Exchange Board of India Act, 1992 (15 of 1992), the Recovery of Debts Due to Banks and Financial Institutions Act, 1993 (51 of 1993) or any other law for the time being in force.",
      "pdf_page": 38
     },
     {
@@ -3985,16 +3976,14 @@
          "kind": "clause",
          "number": "bcb",
          "text": "the terms and conditions of delegation of powers by the Central Government to the Reserve Bank under section 20B;",
-         "pdf_page": 38,
-         "children": [
-          {
-           "id": "securitisation-reconstruction-financial-assets-enforcement-security-interest-2002/s38/2/bcb/c",
-           "kind": "subclause",
-           "number": "c",
-           "text": "the safeguards subject to which the records may be kept under sub-section (2) of section 22;",
-           "pdf_page": 38
-          }
-         ]
+         "pdf_page": 38
+        },
+        {
+         "id": "securitisation-reconstruction-financial-assets-enforcement-security-interest-2002/s38/2/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "the safeguards subject to which the records may be kept under sub-section (2) of section 22;",
+         "pdf_page": 38
         },
         {
          "id": "securitisation-reconstruction-financial-assets-enforcement-security-interest-2002/s38/2/d",

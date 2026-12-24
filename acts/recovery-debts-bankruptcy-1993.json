@@ -391,23 +391,25 @@
        "kind": "clause",
        "number": "h",
        "text": "“financial institution” means—",
-       "pdf_page": 6
-      },
-      {
-       "id": "recovery-debts-bankruptcy-1993/s2/i",
-       "kind": "clause",
-       "number": "i",
-       "text": "a public financial institution within the meaning of section 4A of the Companies Act, 1956 (1 of 1956);",
-       "pdf_page": 6
-      },
-      {
-       "id": "recovery-debts-bankruptcy-1993/s2/ia",
-       "kind": "clause",
-       "number": "ia",
-       "text": "the securitisation company or reconstruction company which has obtained a certificate of registration under sub-section (4) of section 3 of the Securitisation and Reconstruction of Financial Assets and Enforcement of Security Interest Act, 2002 (54 of 2002);",
        "pdf_page": 6,
-       "amendment_notes": [
-        "Ins. by Act 30 of 2004, s. 19 (w.e.f. 11-11-2004)."
+       "children": [
+        {
+         "id": "recovery-debts-bankruptcy-1993/s2/h/i",
+         "kind": "subclause",
+         "number": "i",
+         "text": "a public financial institution within the meaning of section 4A of the Companies Act, 1956 (1 of 1956);",
+         "pdf_page": 6
+        },
+        {
+         "id": "recovery-debts-bankruptcy-1993/s2/h/ia",
+         "kind": "subclause",
+         "number": "ia",
+         "text": "the securitisation company or reconstruction company which has obtained a certificate of registration under sub-section (4) of section 3 of the Securitisation and Reconstruction of Financial Assets and Enforcement of Security Interest Act, 2002 (54 of 2002);",
+         "pdf_page": 6,
+         "amendment_notes": [
+          "Ins. by Act 30 of 2004, s. 19 (w.e.f. 11-11-2004)."
+         ]
+        }
        ]
       },
       {
@@ -440,7 +442,7 @@
        ]
       },
       {
-       "id": "recovery-debts-bankruptcy-1993/s2/i-2",
+       "id": "recovery-debts-bankruptcy-1993/s2/i",
        "kind": "clause",
        "number": "i",
        "text": "“notification” means a notification published in the Official Gazette;",
@@ -471,42 +473,44 @@
        "pdf_page": 6,
        "amendment_notes": [
         "Ins. by Act 44 of 2016, s. 26 (w.e.f. 1-9-2016)."
+       ],
+       "children": [
+        {
+         "id": "recovery-debts-bankruptcy-1993/s2/jb/a",
+         "kind": "paragraph",
+         "number": "a",
+         "text": "immovable property;",
+         "pdf_page": 6
+        },
+        {
+         "id": "recovery-debts-bankruptcy-1993/s2/jb/b",
+         "kind": "paragraph",
+         "number": "b",
+         "text": "movable property;",
+         "pdf_page": 6
+        },
+        {
+         "id": "recovery-debts-bankruptcy-1993/s2/jb/c",
+         "kind": "paragraph",
+         "number": "c",
+         "text": "any debt or any right to receive payment of money, whether secured or unsecured;",
+         "pdf_page": 6
+        },
+        {
+         "id": "recovery-debts-bankruptcy-1993/s2/jb/d",
+         "kind": "paragraph",
+         "number": "d",
+         "text": "receivables, whether existing or future;",
+         "pdf_page": 6
+        },
+        {
+         "id": "recovery-debts-bankruptcy-1993/s2/jb/e",
+         "kind": "paragraph",
+         "number": "e",
+         "text": "intangible assets, being know-how, patent, copyright, trade mark, licence, franchise or any other business or commercial right of similar nature, as may be prescribed by the Central Government in consultation with Reserve Bank;",
+         "pdf_page": 6
+        }
        ]
-      },
-      {
-       "id": "recovery-debts-bankruptcy-1993/s2/a-2",
-       "kind": "clause",
-       "number": "a",
-       "text": "immovable property;",
-       "pdf_page": 6
-      },
-      {
-       "id": "recovery-debts-bankruptcy-1993/s2/b-2",
-       "kind": "clause",
-       "number": "b",
-       "text": "movable property;",
-       "pdf_page": 6
-      },
-      {
-       "id": "recovery-debts-bankruptcy-1993/s2/c-2",
-       "kind": "clause",
-       "number": "c",
-       "text": "any debt or any right to receive payment of money, whether secured or unsecured;",
-       "pdf_page": 6
-      },
-      {
-       "id": "recovery-debts-bankruptcy-1993/s2/d-2",
-       "kind": "clause",
-       "number": "d",
-       "text": "receivables, whether existing or future;",
-       "pdf_page": 6
-      },
-      {
-       "id": "recovery-debts-bankruptcy-1993/s2/e-2",
-       "kind": "clause",
-       "number": "e",
-       "text": "intangible assets, being know-how, patent, copyright, trade mark, licence, franchise or any other business or commercial right of similar nature, as may be prescribed by the Central Government in consultation with Reserve Bank;",
-       "pdf_page": 6
       },
       {
        "id": "recovery-debts-bankruptcy-1993/s2/k",
@@ -537,21 +541,23 @@
        "kind": "clause",
        "number": "lb",
        "text": "“security interest” means mortgage, charge, hypothecation, assignment or any other right, title or interest of any kind whatsoever upon property, created in favour of any bank or financial institution and includes—",
-       "pdf_page": 7
-      },
-      {
-       "id": "recovery-debts-bankruptcy-1993/s2/a-3",
-       "kind": "clause",
-       "number": "a",
-       "text": "such right, title or interest upon tangible asset, retained by the bank or financial institution as owner of the property, given on hire or financial lease or conditional sale which secures the obligation to pay any unpaid portion of the purchase price of the asset or an obligation incurred or any credit provided to enable the borrower to acquire the tangible asset; or",
-       "pdf_page": 7
-      },
-      {
-       "id": "recovery-debts-bankruptcy-1993/s2/b-3",
-       "kind": "clause",
-       "number": "b",
-       "text": "such right, title or interest in any intangible asset or licence of any intangible asset, which secures the obligation to pay any unpaid portion of the purchase price of the intangible asset or the obligation incurred or any credit extended to enable the borrower to acquire the intangible asset or licence of intangible asset;",
-       "pdf_page": 7
+       "pdf_page": 7,
+       "children": [
+        {
+         "id": "recovery-debts-bankruptcy-1993/s2/lb/a",
+         "kind": "paragraph",
+         "number": "a",
+         "text": "such right, title or interest upon tangible asset, retained by the bank or financial institution as owner of the property, given on hire or financial lease or conditional sale which secures the obligation to pay any unpaid portion of the purchase price of the asset or an obligation incurred or any credit provided to enable the borrower to acquire the tangible asset; or",
+         "pdf_page": 7
+        },
+        {
+         "id": "recovery-debts-bankruptcy-1993/s2/lb/b",
+         "kind": "paragraph",
+         "number": "b",
+         "text": "such right, title or interest in any intangible asset or licence of any intangible asset, which secures the obligation to pay any unpaid portion of the purchase price of the intangible asset or the obligation incurred or any credit extended to enable the borrower to acquire the intangible asset or licence of intangible asset;",
+         "pdf_page": 7
+        }
+       ]
       },
       {
        "id": "recovery-debts-bankruptcy-1993/s2/m",
@@ -1555,39 +1561,39 @@
          "pdf_page": 14,
          "amendment_notes": [
           "Subs. by s. 32, ibid., for “the Tribunal is satisfied, by affidavit or otherwise” (w.e.f. 4-11-2016)."
+         ],
+         "children": [
+          {
+           "id": "recovery-debts-bankruptcy-1993/s19/13/a/i",
+           "kind": "paragraph",
+           "number": "i",
+           "text": "is about to dispose of the whole or any part of his property; or",
+           "pdf_page": 14
+          },
+          {
+           "id": "recovery-debts-bankruptcy-1993/s19/13/a/ii",
+           "kind": "paragraph",
+           "number": "ii",
+           "text": "is about to remove the whole or any part of his property from the local limits of the jurisdiction of the Tribunal; or",
+           "pdf_page": 14
+          },
+          {
+           "id": "recovery-debts-bankruptcy-1993/s19/13/a/iii",
+           "kind": "paragraph",
+           "number": "iii",
+           "text": "is likely to cause any damage or mischief to the property or affect its value by misuse or creating third party interest, the Tribunal may direct the defendant, within a time to be fixed by it, either to furnish security, in such sum as may be specified in the order, to produce and place at the disposal of the Tribunal, when required, the said property or the value of the same, or such portion thereof as may be sufficient to satisfy the certificate for the recovery of the debt, or to appear and show cause why he should not furnish security.",
+           "pdf_page": 14
+          }
          ]
         },
         {
-         "id": "recovery-debts-bankruptcy-1993/s19/13/i",
-         "kind": "subclause",
-         "number": "i",
-         "text": "is about to dispose of the whole or any part of his property; or",
-         "pdf_page": 14
-        },
-        {
-         "id": "recovery-debts-bankruptcy-1993/s19/13/ii",
-         "kind": "subclause",
-         "number": "ii",
-         "text": "is about to remove the whole or any part of his property from the local limits of the jurisdiction of the Tribunal; or",
-         "pdf_page": 14
-        },
-        {
-         "id": "recovery-debts-bankruptcy-1993/s19/13/iii",
-         "kind": "subclause",
-         "number": "iii",
-         "text": "is likely to cause any damage or mischief to the property or affect its value by misuse or creating third party interest, the Tribunal may direct the defendant, within a time to be fixed by it, either to furnish security, in such sum as may be specified in the order, to produce and place at the disposal of the Tribunal, when required, the said property or the value of the same, or such portion thereof as may be sufficient to satisfy the certificate for the recovery of the debt, or to appear and show cause why he should not furnish security.",
+         "id": "recovery-debts-bankruptcy-1993/s19/13/b",
+         "kind": "paragraph",
+         "number": "B",
+         "text": "Where the defendant fails to show cause why he should not furnish security, or fails to furnish the security required, within the time fixed by the Tribunal, the Tribunal may order the attachment of the whole or such portion of the properties claimed by the applicant as the properties secured in his favour or otherwise owned by the defendant as appears sufficient to satisfy any certificate for the recovery of debt.",
          "pdf_page": 14,
-         "children": [
-          {
-           "id": "recovery-debts-bankruptcy-1993/s19/13/iii/b",
-           "kind": "paragraph",
-           "number": "B",
-           "text": "Where the defendant fails to show cause why he should not furnish security, or fails to furnish the security required, within the time fixed by the Tribunal, the Tribunal may order the attachment of the whole or such portion of the properties claimed by the applicant as the properties secured in his favour or otherwise owned by the defendant as appears sufficient to satisfy any certificate for the recovery of debt.",
-           "pdf_page": 14,
-           "amendment_notes": [
-            "Omitted by s. 32, ibid. (w.e.f. 4-11-2016)."
-           ]
-          }
+         "amendment_notes": [
+          "Omitted by s. 32, ibid. (w.e.f. 4-11-2016)."
          ]
         }
        ]
@@ -1613,53 +1619,46 @@
        "id": "recovery-debts-bankruptcy-1993/s19/17",
        "kind": "subsection",
        "number": "17",
-       "text": "In the case of disobedience of an order made by the Tribunal under sub-sections (12), (13) and",
+       "text": "In the case of disobedience of an order made by the Tribunal under sub-sections (12), (13) and (18) or breach of any of the terms on which the order was made, the Tribunal may order the properties of the person guilty of such disobedience or breach to be attached and may also order such person to be detained in the civil prison for a term not exceeding three months, unless in the meantime the Tribunal directs his release.",
        "pdf_page": 14
       },
       {
        "id": "recovery-debts-bankruptcy-1993/s19/18",
        "kind": "subsection",
        "number": "18",
-       "text": "or breach of any of the terms on which the order was made, the Tribunal may order the properties of the person guilty of such disobedience or breach to be attached and may also order such person to be detained in the civil prison for a term not exceeding three months, unless in the meantime the Tribunal directs his release.",
-       "pdf_page": 14
-      },
-      {
-       "id": "recovery-debts-bankruptcy-1993/s19/18-2",
-       "kind": "subsection",
-       "number": "18",
        "text": "Where it appears to the Tribunal to be just and convenient, the Tribunal may, by order—",
        "pdf_page": 14,
        "children": [
         {
-         "id": "recovery-debts-bankruptcy-1993/s19/18-2/a",
+         "id": "recovery-debts-bankruptcy-1993/s19/18/a",
          "kind": "clause",
          "number": "a",
          "text": "appoint a receiver of any property, whether before or after grant of certificate for recovery of debt;",
          "pdf_page": 14
         },
         {
-         "id": "recovery-debts-bankruptcy-1993/s19/18-2/b",
+         "id": "recovery-debts-bankruptcy-1993/s19/18/b",
          "kind": "clause",
          "number": "b",
          "text": "remove any person from the possession or custody of the property;",
          "pdf_page": 14
         },
         {
-         "id": "recovery-debts-bankruptcy-1993/s19/18-2/c",
+         "id": "recovery-debts-bankruptcy-1993/s19/18/c",
          "kind": "clause",
          "number": "c",
          "text": "commit the same to the possession, custody or management of the receiver;",
          "pdf_page": 14
         },
         {
-         "id": "recovery-debts-bankruptcy-1993/s19/18-2/d",
+         "id": "recovery-debts-bankruptcy-1993/s19/18/d",
          "kind": "clause",
          "number": "d",
          "text": "confer upon the receiver all such powers, as to bringing and defending suits in the courts or filing and defending applications before the Tribunal and for the realisation, management, protection, preservation and improvement of the property, the collection of the rents and profits thereof, the application and disposal of such rents and profits, and the execution of documents as the owner himself has, or such of those powers as the Tribunal thinks fit; and",
          "pdf_page": 15
         },
         {
-         "id": "recovery-debts-bankruptcy-1993/s19/18-2/e",
+         "id": "recovery-debts-bankruptcy-1993/s19/18/e",
          "kind": "clause",
          "number": "e",
          "text": "appoint a Commissioner for preparation of an inventory of the properties of the defendant or for the sale thereof.",
@@ -2713,19 +2712,17 @@
          "pdf_page": 22,
          "amendment_notes": [
           "Ins. by Act 44 of 2016, s. 42 (w.e.f. 1-9-2016)."
-         ],
-         "children": [
-          {
-           "id": "recovery-debts-bankruptcy-1993/s36/2/ca/cc",
-           "kind": "subclause",
-           "number": "cc",
-           "text": "the rate of fee to be refunded to the applicant under sub-section (3B) of section 19 of the Act;",
-           "pdf_page": 22,
-           "amendment_notes": [
-            "Ins. by Act 1 of 2013, s. 17 (w.e.f. 15-1-2013).",
-            "Subs. by Act 44 of 2016, s. 42, for “(3A)” (w.e.f. 1-9-2016)."
-           ]
-          }
+         ]
+        },
+        {
+         "id": "recovery-debts-bankruptcy-1993/s36/2/cc",
+         "kind": "clause",
+         "number": "cc",
+         "text": "the rate of fee to be refunded to the applicant under sub-section (3B) of section 19 of the Act;",
+         "pdf_page": 22,
+         "amendment_notes": [
+          "Ins. by Act 1 of 2013, s. 17 (w.e.f. 15-1-2013).",
+          "Subs. by Act 44 of 2016, s. 42, for “(3A)” (w.e.f. 1-9-2016)."
          ]
         },
         {
@@ -2743,16 +2740,14 @@
          "kind": "clause",
          "number": "ccb",
          "text": "the fee for obtaining copy of the order of the Tribunal under sub-section (21) of section 19;",
-         "pdf_page": 22,
-         "children": [
-          {
-           "id": "recovery-debts-bankruptcy-1993/s36/2/ccb/ccc",
-           "kind": "subclause",
-           "number": "ccc",
-           "text": "the form and manner of authenticating digital signature under clause (a), and the manner of authenticating service or delivery of pleadings and documents under clause (b), of sub-section (1) of section 19A;",
-           "pdf_page": 22
-          }
-         ]
+         "pdf_page": 22
+        },
+        {
+         "id": "recovery-debts-bankruptcy-1993/s36/2/ccc",
+         "kind": "clause",
+         "number": "ccc",
+         "text": "the form and manner of authenticating digital signature under clause (a), and the manner of authenticating service or delivery of pleadings and documents under clause (b), of sub-section (1) of section 19A;",
+         "pdf_page": 22
         },
         {
          "id": "recovery-debts-bankruptcy-1993/s36/2/ccd",

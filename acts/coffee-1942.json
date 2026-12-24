@@ -413,63 +413,63 @@
      "pdf_page": 4,
      "amendment_notes": [
       "Subs. by Act 48 of 1961, s. 2, for cl. (i) (w.e.f. 19-4-1962)."
+     ],
+     "children": [
+      {
+       "id": "coffee-1942/s3/i/1",
+       "kind": "paragraph",
+       "number": "1",
+       "text": "any agent of the owner, and",
+       "pdf_page": 4
+      },
+      {
+       "id": "coffee-1942/s3/i/2",
+       "kind": "paragraph",
+       "number": "2",
+       "text": "a mortgagee, lessee or other person in actual possession of the land;",
+       "pdf_page": 4
+      }
      ]
     },
     {
-     "id": "coffee-1942/s3/1",
-     "kind": "subsection",
-     "number": "1",
-     "text": "any agent of the owner, and",
+     "id": "coffee-1942/s3/j",
+     "kind": "clause",
+     "number": "j",
+     "text": "“prescribed” means prescribed by rules made under this Act;",
      "pdf_page": 4
     },
     {
-     "id": "coffee-1942/s3/2",
-     "kind": "subsection",
-     "number": "2",
-     "text": "a mortgagee, lessee or other person in actual possession of the land;",
+     "id": "coffee-1942/s3/k",
+     "kind": "clause",
+     "number": "k",
+     "text": "“registered estate” means an estate in respect of which an owner is registered under sub-section (1) of section 14, and includes also any estate in respect of which an owner is required to be registered under the provisions of that sub-section;",
+     "pdf_page": 4
+    },
+    {
+     "id": "coffee-1942/s3/l",
+     "kind": "clause",
+     "number": "l",
+     "text": "“registered owner” means an owner of a registered estate who has been or is required to be registered under sub-section (1) of section 14;",
      "pdf_page": 4,
-     "children": [
-      {
-       "id": "coffee-1942/s3/2/j",
-       "kind": "clause",
-       "number": "j",
-       "text": "“prescribed” means prescribed by rules made under this Act;",
-       "pdf_page": 4
-      },
-      {
-       "id": "coffee-1942/s3/2/k",
-       "kind": "clause",
-       "number": "k",
-       "text": "“registered estate” means an estate in respect of which an owner is registered under sub-section (1) of section 14, and includes also any estate in respect of which an owner is required to be registered under the provisions of that sub-section;",
-       "pdf_page": 4
-      },
-      {
-       "id": "coffee-1942/s3/2/l",
-       "kind": "clause",
-       "number": "l",
-       "text": "“registered owner” means an owner of a registered estate who has been or is required to be registered under sub-section (1) of section 14;",
-       "pdf_page": 4,
-       "amendment_notes": [
-        "Cl. (ll) Omitted by Act 3 of 1951, s. 3 and the Schedule which was ins. by the A.O. 1950."
-       ]
-      },
-      {
-       "id": "coffee-1942/s3/2/m",
-       "kind": "clause",
-       "number": "m",
-       "text": "“surplus pool” means the stock of coffee accumulated by the Board out of the amounts delivered to the Board under section 25;",
-       "pdf_page": 4
-      },
-      {
-       "id": "coffee-1942/s3/2/n",
-       "kind": "clause",
-       "number": "n",
-       "text": "“year” means the period of twelve months beginning with the first day of July and ending with the thirtieth day of June next following.",
-       "pdf_page": 4,
-       "amendment_notes": [
-        "Subs. by Act 48 of 1961, s. 2, for cl. (n) (w.e.f. 19-4-1962)."
-       ]
-      }
+     "amendment_notes": [
+      "Cl. (ll) Omitted by Act 3 of 1951, s. 3 and the Schedule which was ins. by the A.O. 1950."
+     ]
+    },
+    {
+     "id": "coffee-1942/s3/m",
+     "kind": "clause",
+     "number": "m",
+     "text": "“surplus pool” means the stock of coffee accumulated by the Board out of the amounts delivered to the Board under section 25;",
+     "pdf_page": 4
+    },
+    {
+     "id": "coffee-1942/s3/n",
+     "kind": "clause",
+     "number": "n",
+     "text": "“year” means the period of twelve months beginning with the first day of July and ending with the thirtieth day of June next following.",
+     "pdf_page": 4,
+     "amendment_notes": [
+      "Subs. by Act 48 of 1961, s. 2, for cl. (n) (w.e.f. 19-4-1962)."
      ]
     }
    ]
@@ -728,429 +728,445 @@
    "kind": "section",
    "number": "10",
    "heading": "Dissolution of the Board",
-   "text": "When the Board is dissolved by reason of this Act having ceased to be in force, the unexpended balance of all money received by the Board under the Coffee Market Expansion Ordinance, 1940 (13 of 1940), or under this Act except money in the pool fund, shall be disposed of in such manner as the Central Government may direct. The Central Government shall disburse the money in the pool fund in the same manner as the Board would have done had it continued to exist. Duties of Customs and of Excise",
+   "text": "When the Board is dissolved by reason of this Act having ceased to be in force, the unexpended balance of all money received by the Board under the Coffee Market Expansion Ordinance, 1940 (13 of 1940), or under this Act except money in the pool fund, shall be disposed of in such manner as the Central Government may direct. The Central Government shall disburse the money in the pool fund in the same manner as the Board would have done had it continued to exist.",
    "pdf_page": 6
   },
   {
-   "id": "coffee-1942/s11",
-   "kind": "section",
-   "number": "11",
-   "heading": "Duty of customs",
-   "text": "Rep. by the Cess Laws (Repealing and Amending) Act, 2006 (24 of 2006), s. 2 and the First Schedule (w.e.f. 1-6-2006).",
+   "id": "coffee-1942/heading-1",
+   "kind": "heading",
+   "heading": "Duties of Customs and of Excise",
    "pdf_page": 6,
-   "status": "repealed"
+   "children": [
+    {
+     "id": "coffee-1942/s11",
+     "kind": "section",
+     "number": "11",
+     "heading": "Duty of customs",
+     "text": "Rep. by the Cess Laws (Repealing and Amending) Act, 2006 (24 of 2006), s. 2 and the First Schedule (w.e.f. 1-6-2006).",
+     "pdf_page": 6,
+     "status": "repealed"
+    },
+    {
+     "id": "coffee-1942/s12",
+     "kind": "section",
+     "number": "12",
+     "heading": "Duty of excise",
+     "text": "Omitted by the Coffee (Amendment) Act, 1994 s. 3 (w.e.f. 14-1-1994).",
+     "pdf_page": 6,
+     "status": "omitted"
+    },
+    {
+     "id": "coffee-1942/s13",
+     "kind": "section",
+     "number": "13",
+     "heading": "Payment of proceeds of duty to the Board",
+     "text": "Rep. by the Cess Laws (Repealing and Amending) Act, 2006 (24 of 2006) s. 2 and First Schedule (w.e.f. 1-6-2006).",
+     "pdf_page": 6,
+     "status": "repealed"
+    }
+   ]
   },
   {
-   "id": "coffee-1942/s12",
-   "kind": "section",
-   "number": "12",
-   "heading": "Duty of excise",
-   "text": "Omitted by the Coffee (Amendment) Act, 1994 s. 3 (w.e.f. 14-1-1994).",
-   "pdf_page": 6,
-   "status": "omitted"
-  },
-  {
-   "id": "coffee-1942/s13",
-   "kind": "section",
-   "number": "13",
-   "heading": "Payment of proceeds of duty to the Board",
-   "text": "Rep. by the Cess Laws (Repealing and Amending) Act, 2006 (24 of2006) s. 2 and First Schedule (w.e.f. 1-6-2006). Registration",
-   "pdf_page": 6,
-   "status": "repealed"
-  },
-  {
-   "id": "coffee-1942/s14",
-   "kind": "section",
-   "number": "14",
-   "heading": "Registration of owners of coffee estates",
+   "id": "coffee-1942/heading-2",
+   "kind": "heading",
+   "heading": "Registration",
    "pdf_page": 7,
    "children": [
     {
-     "id": "coffee-1942/s14/1",
-     "kind": "subsection",
-     "number": "1",
-     "text": "Every owner of land planted with coffee plants, whether such land is comprised in one estate or in more than one estate and whether it is situated wholly or only partly in India, shall, before the expiration of one month from the date on which he first became owner of such estate or estates, apply to the registering officer appointed in this behalf by the State Government to be registered as an owner in respect of each estate owned by him, and any registration made before the commencement of the Coffee (Amendment) Act, 1961 (48 of 1961) shall be deemed to have been made under this sub-section.",
+     "id": "coffee-1942/s14",
+     "kind": "section",
+     "number": "14",
+     "heading": "Registration of owners of coffee estates",
      "pdf_page": 7,
-     "amendment_notes": [
-      "Subs. by Act 48 of 1961, s. 6, for sub-section (1) (w.e.f. 19-4-1962).",
-      "Sub-section (2) omitted by s. 6, ibid. (w.e.f. 19-4-1962)."
+     "children": [
+      {
+       "id": "coffee-1942/s14/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "Every owner of land planted with coffee plants, whether such land is comprised in one estate or in more than one estate and whether it is situated wholly or only partly in India, shall, before the expiration of one month from the date on which he first became owner of such estate or estates, apply to the registering officer appointed in this behalf by the State Government to be registered as an owner in respect of each estate owned by him, and any registration made before the commencement of the Coffee (Amendment) Act, 1961 (48 of 1961) shall be deemed to have been made under this sub-section.",
+       "pdf_page": 7,
+       "amendment_notes": [
+        "Subs. by Act 48 of 1961, s. 6, for sub-section (1) (w.e.f. 19-4-1962).",
+        "Sub-section (2) omitted by s. 6, ibid. (w.e.f. 19-4-1962)."
+       ]
+      },
+      {
+       "id": "coffee-1942/s14/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "A registration once made shall continue in force until it is cancelled by the registering officer.",
+       "pdf_page": 7,
+       "amendment_notes": [
+        "Sub-section (4) omitted by s. 6, ibid. (w.e.f. 19-4-1962)."
+       ]
+      }
      ]
     },
     {
-     "id": "coffee-1942/s14/3",
-     "kind": "subsection",
-     "number": "3",
-     "text": "A registration once made shall continue in force until it is cancelled by the registering officer.",
+     "id": "coffee-1942/s15",
+     "kind": "section",
+     "number": "15",
+     "heading": "Power of State Government to make rules",
      "pdf_page": 7,
-     "amendment_notes": [
-      "Sub-section (4) omitted by s. 6, ibid. (w.e.f. 19-4-1962)."
-     ]
-    }
-   ]
-  },
-  {
-   "id": "coffee-1942/s15",
-   "kind": "section",
-   "number": "15",
-   "heading": "Power of State Government to make rules",
-   "pdf_page": 7,
-   "children": [
-    {
-     "id": "coffee-1942/s15/1",
-     "kind": "subsection",
-     "number": "1",
-     "text": "The State Government may, by notification in the Official Gazette, make rules to carry into effect the provisions of section 14.",
-     "pdf_page": 7
-    },
-    {
-     "id": "coffee-1942/s15/2",
-     "kind": "subsection",
-     "number": "2",
-     "text": "Without prejudice to the generality of the foregoing power, such rules may prescribe the form of the application for registration and for cancellation of registration, the fee payable on such applications, the particulars to be included in such applications, the procedure to be followed in granting and cancelling registration, the registers to be kept by registering officers, and the supply by registering officers of information to the Board. - Control of Sale, Export and Re-import of Coffee",
-     "pdf_page": 7
-    }
-   ]
-  },
-  {
-   "id": "coffee-1942/s16",
-   "kind": "section",
-   "number": "16",
-   "heading": "Fixation of prices for sale of coffee",
-   "pdf_page": 7,
-   "amendment_notes": [
-    "Subs. by Act 7 of 1943, s. 5, for s. 16."
-   ],
-   "children": [
-    {
-     "id": "coffee-1942/s16/1",
-     "kind": "subsection",
-     "number": "1",
-     "text": "The Central Government may by notification in the Official Gazette fix the price or prices at which coffee may be sold wholesale or retail in the Indian market.",
-     "pdf_page": 7,
-     "amendment_notes": [
-      "The words “after consultation with the Board” omitted by Act 50 of 1954, s. 15 (w.e.f. 1-8-1955)."
+     "children": [
+      {
+       "id": "coffee-1942/s15/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The State Government may, by notification in the Official Gazette, make rules to carry into effect the provisions of section 14.",
+       "pdf_page": 7
+      },
+      {
+       "id": "coffee-1942/s15/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Without prejudice to the generality of the foregoing power, such rules may prescribe the form of the application for registration and for cancellation of registration, the fee payable on such applications, the particulars to be included in such applications, the procedure to be followed in granting and cancelling registration, the registers to be kept by registering officers, and the supply by registering officers of information to the Board. - Control of Sale, Export and Re-import of Coffee",
+       "pdf_page": 7
+      }
      ]
     },
     {
-     "id": "coffee-1942/s16/2",
-     "kind": "subsection",
-     "number": "2",
-     "text": "No registered owner or licensed curer or dealer shall sell coffee wholesale or retail in the Indian market at a price or prices higher than the price or prices fixed under this section.",
-     "pdf_page": 7
-    }
-   ]
-  },
-  {
-   "id": "coffee-1942/s17",
-   "kind": "section",
-   "number": "17",
-   "heading": "Sale of coffee in excess of free sale quotas",
-   "text": "No registered owner shall sell or contract to sell coffee from any registered estate if by such sale the free sale quota allotted to that estate is exceeded nor shall a registered owner sell or contract to sell any coffee produced on his estate in any year for which no free sale quota is allotted to the estate.",
-   "pdf_page": 7,
-   "amendment_notes": [
-    "Subs. by Act 23 of 1994, s. 5, for s. 17 (w.e.f. 14-1-1994)."
-   ]
-  },
-  {
-   "id": "coffee-1942/s18",
-   "kind": "section",
-   "number": "18",
-   "heading": "Sale of coffee, how made",
-   "text": "No registered owner shall sell coffee unless either—",
-   "pdf_page": 7,
-   "children": [
-    {
-     "id": "coffee-1942/s18/a",
-     "kind": "clause",
-     "number": "a",
-     "text": "it has been cured at or is delivered to the buyer through a curing establishment licensed under section 28, or",
-     "pdf_page": 7
+     "id": "coffee-1942/s16",
+     "kind": "section",
+     "number": "16",
+     "heading": "Fixation of prices for sale of coffee",
+     "pdf_page": 7,
+     "amendment_notes": [
+      "Subs. by Act 7 of 1943, s. 5, for s. 16."
+     ],
+     "children": [
+      {
+       "id": "coffee-1942/s16/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The Central Government may by notification in the Official Gazette fix the price or prices at which coffee may be sold wholesale or retail in the Indian market.",
+       "pdf_page": 7,
+       "amendment_notes": [
+        "The words “after consultation with the Board” omitted by Act 50 of 1954, s. 15 (w.e.f. 1-8-1955)."
+       ]
+      },
+      {
+       "id": "coffee-1942/s16/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "No registered owner or licensed curer or dealer shall sell coffee wholesale or retail in the Indian market at a price or prices higher than the price or prices fixed under this section.",
+       "pdf_page": 7
+      }
+     ]
     },
     {
-     "id": "coffee-1942/s18/b",
-     "kind": "clause",
-     "number": "b",
-     "text": "it is sold under and in accordance with the provisions of a licence procured from the Board under section 24.",
-     "pdf_page": 7
-    }
-   ]
-  },
-  {
-   "id": "coffee-1942/s19",
-   "kind": "section",
-   "number": "19",
-   "heading": "Storage or sale of coffee on or from unregistered estate",
-   "text": "Rep. by the Coffee (Amendment) Act, 1961 (48 of 1961), s. 8 (w.e.f. 19-4-1962).",
-   "pdf_page": 8,
-   "status": "repealed"
-  },
-  {
-   "id": "coffee-1942/s20",
-   "kind": "section",
-   "number": "20",
-   "heading": "Export of coffee",
-   "text": "No coffee shall be exported from India otherwise than by the Board or under an authorisation granted by the Board in the prescribed manner and in the pre-scribed cases, and the provisions of the Customs Act, 1962 (52 of 1962), shall have effect as if the provision made by this section had been made by notification issued under section 11 of that Act:",
-   "pdf_page": 8,
-   "amendment_notes": [
-    "Subs. by Act 3 of 1951, s. 3 and Sch., for “the States”.",
-    "Subs. by Act 23 of 1994. s. 6, for certain words (w.e.f. 14-1-1994)."
-   ],
-   "children": [
+     "id": "coffee-1942/s17",
+     "kind": "section",
+     "number": "17",
+     "heading": "Sale of coffee in excess of free sale quotas",
+     "text": "No registered owner shall sell or contract to sell coffee from any registered estate if by such sale the free sale quota allotted to that estate is exceeded nor shall a registered owner sell or contract to sell any coffee produced on his estate in any year for which no free sale quota is allotted to the estate.",
+     "pdf_page": 7,
+     "amendment_notes": [
+      "Subs. by Act 23 of 1994, s. 5, for s. 17 (w.e.f. 14-1-1994)."
+     ]
+    },
     {
-     "id": "coffee-1942/s20/proviso-1",
-     "kind": "proviso",
-     "text": "Provided that nothing herein contained shall apply to coffee— (i) shipped as stores on board any vessel or aircraft in such quantity as the Commissioner considers reasonable, having regard to the number of the crew and passengers and the length of the voyage or journey, as the case may be, on which the vessel or aircraft is about to proceed, or (ii) carried as personal baggage of a passenger, not exceeding such quantities as the Central Government may, by notification in the Official Gazette, specify, or (iii) exported for such purposes and in such quantities as the Central Government may specify in the like manner :",
+     "id": "coffee-1942/s18",
+     "kind": "section",
+     "number": "18",
+     "heading": "Sale of coffee, how made",
+     "text": "No registered owner shall sell coffee unless either—",
+     "pdf_page": 7,
+     "children": [
+      {
+       "id": "coffee-1942/s18/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "it has been cured at or is delivered to the buyer through a curing establishment licensed under section 28, or",
+       "pdf_page": 7
+      },
+      {
+       "id": "coffee-1942/s18/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "it is sold under and in accordance with the provisions of a licence procured from the Board under section 24.",
+       "pdf_page": 7
+      }
+     ]
+    },
+    {
+     "id": "coffee-1942/s19",
+     "kind": "section",
+     "number": "19",
+     "heading": "Storage or sale of coffee on or from unregistered estate",
+     "text": "Rep. by the Coffee (Amendment) Act, 1961 (48 of 1961), s. 8 (w.e.f. 19-4-1962).",
      "pdf_page": 8,
-     "amendment_notes": [
-      "Subs. by Act 50 of 1954, s. 16, for the first proviso (w.e.f. 1-8-1955).",
-      "Subs. by Act 22 of 1995, s. 85, for “Collector”.",
-      "Subs. by Act 48 of 1961, s. 9, for cls. (ii), (iii) and (iv) (w.e.f. 19-4-1962)."
-     ]
+     "status": "repealed"
     },
     {
-     "id": "coffee-1942/s20/proviso-2",
-     "kind": "proviso",
-     "text": "Provided further that the Central Government may, by order in writing, specify the quan-quantity of coffee which shall be permitted for export during any year and where any such order is made, no coffee shall be exported from India in excess of the said quantity :",
-     "pdf_page": 8,
-     "amendment_notes": [
-      "The Proviso ins. by Act 50 of 1954, s.16 (w.e.f. 1-8-1955)."
-     ]
-    },
-    {
-     "id": "coffee-1942/s20/proviso-3",
-     "kind": "proviso",
-     "text": "Provided further that the Central Government may exempt from the operation of this section, either absolutely or subject to conditions, the export of coffee from India to the State of Jammu and Kashmir* or to any foreign settlement bounded by India.",
+     "id": "coffee-1942/s20",
+     "kind": "section",
+     "number": "20",
+     "heading": "Export of coffee",
+     "text": "No coffee shall be exported from India otherwise than by the Board or under an authorisation granted by the Board in the prescribed manner and in the pre-scribed cases, and the provisions of the Customs Act, 1962 (52 of 1962), shall have effect as if the provision made by this section had been made by notification issued under section 11 of that Act:",
      "pdf_page": 8,
      "amendment_notes": [
       "Subs. by Act 3 of 1951, s. 3 and Sch., for “the States”.",
-      "Subs. by s. 3 and Sch., ibid., for “to a Part B State”."
-     ]
-    }
-   ]
-  },
-  {
-   "id": "coffee-1942/s21",
-   "kind": "section",
-   "number": "21",
-   "heading": "Re-import of coffee exported from India",
-   "pdf_page": 8,
-   "children": [
-    {
-     "id": "coffee-1942/s21/1",
-     "kind": "subsection",
-     "number": "1",
-     "text": "No coffee which has been exported from India shall be re-imported into India except under and in accordance with permit granted by the Board.",
-     "pdf_page": 8,
-     "amendment_notes": [
-      "Subs. by Act 3 of 1951, s. 3 and Sch., for “the States”."
+      "Subs. by Act 23 of 1994. s. 6, for certain words (w.e.f. 14-1-1994)."
+     ],
+     "children": [
+      {
+       "id": "coffee-1942/s20/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that nothing herein contained shall apply to coffee— (i) shipped as stores on board any vessel or aircraft in such quantity as the Commissioner considers reasonable, having regard to the number of the crew and passengers and the length of the voyage or journey, as the case may be, on which the vessel or aircraft is about to proceed, or (ii) carried as personal baggage of a passenger, not exceeding such quantities as the Central Government may, by notification in the Official Gazette, specify, or (iii) exported for such purposes and in such quantities as the Central Government may specify in the like manner :",
+       "pdf_page": 8,
+       "amendment_notes": [
+        "Subs. by Act 50 of 1954, s. 16, for the first proviso (w.e.f. 1-8-1955).",
+        "Subs. by Act 22 of 1995, s. 85, for “Collector”.",
+        "Subs. by Act 48 of 1961, s. 9, for cls. (ii), (iii) and (iv) (w.e.f. 19-4-1962)."
+       ]
+      },
+      {
+       "id": "coffee-1942/s20/proviso-2",
+       "kind": "proviso",
+       "text": "Provided further that the Central Government may, by order in writing, specify the quan-quantity of coffee which shall be permitted for export during any year and where any such order is made, no coffee shall be exported from India in excess of the said quantity :",
+       "pdf_page": 8,
+       "amendment_notes": [
+        "The Proviso ins. by Act 50 of 1954, s.16 (w.e.f. 1-8-1955)."
+       ]
+      },
+      {
+       "id": "coffee-1942/s20/proviso-3",
+       "kind": "proviso",
+       "text": "Provided further that the Central Government may exempt from the operation of this section, either absolutely or subject to conditions, the export of coffee from India to the State of Jammu and Kashmir* or to any foreign settlement bounded by India.",
+       "pdf_page": 8,
+       "amendment_notes": [
+        "Subs. by Act 3 of 1951, s. 3 and Sch., for “the States”.",
+        "Subs. by s. 3 and Sch., ibid., for “to a Part B State”."
+       ]
+      }
      ]
     },
     {
-     "id": "coffee-1942/s21/2",
-     "kind": "subsection",
-     "number": "2",
-     "text": "The Board may in any fit case grant such a permit and no charge shall be made therefor.",
-     "pdf_page": 8
-    }
-   ]
-  },
-  {
-   "id": "coffee-1942/s22",
-   "kind": "section",
-   "number": "22",
-   "heading": "Free sale quota",
-   "pdf_page": 8,
-   "amendment_notes": [
-    "Subs. by Act 23 of 1994, s. 7, for s. 22 (w.e.f. 14-1-1994)."
-   ],
-   "children": [
-    {
-     "id": "coffee-1942/s22/1",
-     "kind": "subsection",
-     "number": "1",
-     "text": "Unless with the previous sanction of the Central Government the Board decides that no free sale quotas shall be allotted, the Board shall, as soon as may be, allot to each registered estate a free sale quota for the year.",
-     "pdf_page": 8
-    },
-    {
-     "id": "coffee-1942/s22/2",
-     "kind": "subsection",
-     "number": "2",
-     "text": "The free sale quota shall be a fixed percentage, common to all registered estates, not exceeding fifty per cent. of the probable total production of the estate in the year as estimated by the Board :",
+     "id": "coffee-1942/s21",
+     "kind": "section",
+     "number": "21",
+     "heading": "Re-import of coffee exported from India",
      "pdf_page": 8,
      "children": [
       {
-       "id": "coffee-1942/s22/2/proviso-1",
-       "kind": "proviso",
-       "text": "Provided that the Board may, with the previous sanction of the Central Government, allot such quota at a percentage higher than fifty per cent. of the said probable total production.",
+       "id": "coffee-1942/s21/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "No coffee which has been exported from India shall be re-imported into India except under and in accordance with permit granted by the Board.",
+       "pdf_page": 8,
+       "amendment_notes": [
+        "Subs. by Act 3 of 1951, s. 3 and Sch., for “the States”."
+       ]
+      },
+      {
+       "id": "coffee-1942/s21/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The Board may in any fit case grant such a permit and no charge shall be made therefor.",
        "pdf_page": 8
       }
      ]
     },
     {
-     "id": "coffee-1942/s22/3",
-     "kind": "subsection",
-     "number": "3",
-     "text": "The Board may at any time vary the free sale quota by varying the fixed percentage common to all registered estates, or may express the whole or any part of the free sale quota of an estate in terms of bulk instead of in terms of weight.",
-     "pdf_page": 9
-    }
-   ]
-  },
-  {
-   "id": "coffee-1942/s23",
-   "kind": "section",
-   "number": "23",
-   "heading": "Returns to be made by registered owners",
-   "pdf_page": 9,
-   "children": [
-    {
-     "id": "coffee-1942/s23/1",
-     "kind": "subsection",
-     "number": "1",
-     "text": "A registered owner shall furnish to the Board at the prescribed times and in the prescribed manner such returns as may be prescribed.",
-     "pdf_page": 9
-    },
-    {
-     "id": "coffee-1942/s23/2",
-     "kind": "subsection",
-     "number": "2",
-     "text": "If any registered owner fails to furnish the returns required under sub-section (1) in res-pect of any estate, the Board may without prejudice to any penalty to which the said owner is liable under section 37A refuse to allot a free sale quota to that estate, or, where a free sale sale quota has already been allotted, may cancel it.",
-     "pdf_page": 9,
+     "id": "coffee-1942/s22",
+     "kind": "section",
+     "number": "22",
+     "heading": "Free sale quota",
+     "pdf_page": 8,
      "amendment_notes": [
-      "Ins. by Act 7 of 1943, s. 8.",
-      "Subs. by Act 23 of 1994, s. 8, for “an internal sale quota” (w.e.f. 14-1-1994).",
-      "Subs. by Act 23 of 1994, s. 8, for “an internal sale quota” (w.e.f. 14-1-1994)."
-     ]
-    },
-    {
-     "id": "coffee-1942/s23/3",
-     "kind": "subsection",
-     "number": "3",
-     "text": "The Board may authorise an officer to visit any estate at any time to verify the accuracy of any return made under this section or to ascertain the productive capacity of the estate.",
-     "pdf_page": 9
-    }
-   ]
-  },
-  {
-   "id": "coffee-1942/s24",
-   "kind": "section",
-   "number": "24",
-   "heading": "Licences for sale of uncured coffee",
-   "text": "The registered owner of any estate may, subject to the prescribed conditions and so long as the free sale quota allotted to that estate will not be exceeded by the proposed sale, obtain from the Board a licence for the sale from that estate of uncured coffee.",
-   "pdf_page": 9,
-   "amendment_notes": [
-    "Subs. by s. 9, ibid., for “internal sale quota” (w.e.f. 14-1-1994)."
-   ]
-  },
-  {
-   "id": "coffee-1942/s25",
-   "kind": "section",
-   "number": "25",
-   "heading": "Surplus coffee and surplus pool",
-   "pdf_page": 9,
-   "children": [
-    {
-     "id": "coffee-1942/s25/1",
-     "kind": "subsection",
-     "number": "1",
-     "text": "All coffee produced by a registered estate in excess of the amount specified in the free sale quota allotted to that estate or when no free sale quota have been allotted to estates, all coffee produced by the estate, shall be delivered to the Board for inclusion in the surplus pool by the owner of the estate or by the curing establishment receiving the coffee from the estate:",
-     "pdf_page": 9,
-     "amendment_notes": [
-      "Subs by s. 10, ibid., “for internal sale quota” (14-1-1994).",
-      "Ins. by Act 7 of 1943, s. 10.",
-      "Subs. by s. 10, ibid., for “internal sale quota” (w.e.f. 14-1-1994)."
+      "Subs. by Act 23 of 1994, s. 7, for s. 22 (w.e.f. 14-1-1994)."
      ],
      "children": [
       {
-       "id": "coffee-1942/s25/1/proviso-1",
-       "kind": "proviso",
-       "text": "Provided that where no free sale quotas have been allotted to estates, the Chairman may allow the owner of any estate to retain with himself for purposes of consumption by his family and for purposes of seed, such quantity of coffee as the Chairman may think reasonable :",
-       "pdf_page": 9,
-       "amendment_notes": [
-        "Added by Act 50 of 1954, s. 17 (w.e.f. 1-8-1955).",
-        "Subs. by s. 10, ibid., for “internal sale quota” (w.e.f. 14-1-1994)."
+       "id": "coffee-1942/s22/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "Unless with the previous sanction of the Central Government the Board decides that no free sale quotas shall be allotted, the Board shall, as soon as may be, allot to each registered estate a free sale quota for the year.",
+       "pdf_page": 8
+      },
+      {
+       "id": "coffee-1942/s22/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The free sale quota shall be a fixed percentage, common to all registered estates, not exceeding fifty per cent. of the probable total production of the estate in the year as estimated by the Board :",
+       "pdf_page": 8,
+       "children": [
+        {
+         "id": "coffee-1942/s22/2/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that the Board may, with the previous sanction of the Central Government, allot such quota at a percentage higher than fifty per cent. of the said probable total production.",
+         "pdf_page": 8
+        }
        ]
       },
       {
-       "id": "coffee-1942/s25/1/proviso-2",
-       "kind": "proviso",
-       "text": "Provided further that where the Central Government is satisfied that it is not practicable for any class of owners producing coffee in any specified area to comply with the provisions of this sub-section on account of the small quantity of coffee produced by them or on account of their estates being situated in a remote locality, the Central Government may, by notification in the Official Gazette, exempt such class of owners from the provisions of this sub-section.",
+       "id": "coffee-1942/s22/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "The Board may at any time vary the free sale quota by varying the fixed percentage common to all registered estates, or may express the whole or any part of the free sale quota of an estate in terms of bulk instead of in terms of weight.",
        "pdf_page": 9
       }
      ]
     },
     {
-     "id": "coffee-1942/s25/2",
-     "kind": "subsection",
-     "number": "2",
-     "text": "Delivery shall be made to the Board in such places, at such times and in such manner as the Board may direct, and such directions may provide for partial delivery to the surplus pool at any time whether or not at that time the free sale quota has been exceeded; and the coffee delivered shall be such as to represent fairly in kind and quality the produce of the estate. The Board may reject any consignment offered for delivery which does not satisfy this requirement, but shall not reject any consignment merely for a defect in curing.",
+     "id": "coffee-1942/s23",
+     "kind": "section",
+     "number": "23",
+     "heading": "Returns to be made by registered owners",
+     "pdf_page": 9,
+     "children": [
+      {
+       "id": "coffee-1942/s23/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "A registered owner shall furnish to the Board at the prescribed times and in the prescribed manner such returns as may be prescribed.",
+       "pdf_page": 9
+      },
+      {
+       "id": "coffee-1942/s23/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "If any registered owner fails to furnish the returns required under sub-section (1) in res-pect of any estate, the Board may without prejudice to any penalty to which the said owner is liable under section 37A refuse to allot a free sale quota to that estate, or, where a free sale sale quota has already been allotted, may cancel it.",
+       "pdf_page": 9,
+       "amendment_notes": [
+        "Ins. by Act 7 of 1943, s. 8.",
+        "Subs. by Act 23 of 1994, s. 8, for “an internal sale quota” (w.e.f. 14-1-1994).",
+        "Subs. by Act 23 of 1994, s. 8, for “an internal sale quota” (w.e.f. 14-1-1994)."
+       ]
+      },
+      {
+       "id": "coffee-1942/s23/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "The Board may authorise an officer to visit any estate at any time to verify the accuracy of any return made under this section or to ascertain the productive capacity of the estate.",
+       "pdf_page": 9
+      }
+     ]
+    },
+    {
+     "id": "coffee-1942/s24",
+     "kind": "section",
+     "number": "24",
+     "heading": "Licences for sale of uncured coffee",
+     "text": "The registered owner of any estate may, subject to the prescribed conditions and so long as the free sale quota allotted to that estate will not be exceeded by the proposed sale, obtain from the Board a licence for the sale from that estate of uncured coffee.",
      "pdf_page": 9,
      "amendment_notes": [
-      "Ins. by Act 7 of 1943, s. 10.",
-      "Subs by s. 10, ibid., “for internal sale quota” (14-1-1994)."
+      "Subs. by s. 9, ibid., for “internal sale quota” (w.e.f. 14-1-1994)."
      ]
     },
     {
-     "id": "coffee-1942/s25/3",
-     "kind": "subsection",
-     "number": "3",
-     "text": "Coffee delivered for inclusion in the surplus pool shall upon delivery to the Board remain under the control of the Board which shall be responsible for storage, curing where necessary, and marketing of the coffee.",
-     "pdf_page": 9
+     "id": "coffee-1942/s25",
+     "kind": "section",
+     "number": "25",
+     "heading": "Surplus coffee and surplus pool",
+     "pdf_page": 9,
+     "children": [
+      {
+       "id": "coffee-1942/s25/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "All coffee produced by a registered estate in excess of the amount specified in the free sale quota allotted to that estate or when no free sale quota have been allotted to estates, all coffee produced by the estate, shall be delivered to the Board for inclusion in the surplus pool by the owner of the estate or by the curing establishment receiving the coffee from the estate:",
+       "pdf_page": 9,
+       "amendment_notes": [
+        "Subs by s. 10, ibid., “for internal sale quota” (14-1-1994).",
+        "Ins. by Act 7 of 1943, s. 10.",
+        "Subs. by s. 10, ibid., for “internal sale quota” (w.e.f. 14-1-1994)."
+       ],
+       "children": [
+        {
+         "id": "coffee-1942/s25/1/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that where no free sale quotas have been allotted to estates, the Chairman may allow the owner of any estate to retain with himself for purposes of consumption by his family and for purposes of seed, such quantity of coffee as the Chairman may think reasonable :",
+         "pdf_page": 9,
+         "amendment_notes": [
+          "Added by Act 50 of 1954, s. 17 (w.e.f. 1-8-1955).",
+          "Subs. by s. 10, ibid., for “internal sale quota” (w.e.f. 14-1-1994)."
+         ]
+        },
+        {
+         "id": "coffee-1942/s25/1/proviso-2",
+         "kind": "proviso",
+         "text": "Provided further that where the Central Government is satisfied that it is not practicable for any class of owners producing coffee in any specified area to comply with the provisions of this sub-section on account of the small quantity of coffee produced by them or on account of their estates being situated in a remote locality, the Central Government may, by notification in the Official Gazette, exempt such class of owners from the provisions of this sub-section.",
+         "pdf_page": 9
+        }
+       ]
+      },
+      {
+       "id": "coffee-1942/s25/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Delivery shall be made to the Board in such places, at such times and in such manner as the Board may direct, and such directions may provide for partial delivery to the surplus pool at any time whether or not at that time the free sale quota has been exceeded; and the coffee delivered shall be such as to represent fairly in kind and quality the produce of the estate. The Board may reject any consignment offered for delivery which does not satisfy this requirement, but shall not reject any consignment merely for a defect in curing.",
+       "pdf_page": 9,
+       "amendment_notes": [
+        "Ins. by Act 7 of 1943, s. 10.",
+        "Subs by s. 10, ibid., “for internal sale quota” (14-1-1994)."
+       ]
+      },
+      {
+       "id": "coffee-1942/s25/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "Coffee delivered for inclusion in the surplus pool shall upon delivery to the Board remain under the control of the Board which shall be responsible for storage, curing where necessary, and marketing of the coffee.",
+       "pdf_page": 9
+      },
+      {
+       "id": "coffee-1942/s25/4",
+       "kind": "subsection",
+       "number": "4",
+       "text": "The Board shall from time to time prepare a differential scale for the valua-tion of coffee, and shall in accordance with that scale classify the coffee in each consignment delivered for inclusion in the surplus pool according to its kind and quality, and shall make an assessment of its value based on its quantity, kind and quality.",
+       "pdf_page": 10,
+       "amendment_notes": [
+        "The words “with the concurrence of the Chief Coffee Marketing Officer” omitted by Act 50 of 1954, s. 17 (w.e.f. 1-8-1955).",
+        "Ins. by Act 7 of 1943, s. 10."
+       ]
+      },
+      {
+       "id": "coffee-1942/s25/5",
+       "kind": "subsection",
+       "number": "5",
+       "text": "The Board may with the consent of a registered owner, treat as having been delivered for inclusion in the surplus pool any coffee from such estate which the registered owner may agree to have so treated.",
+       "pdf_page": 10,
+       "amendment_notes": [
+        "The words “before an internal sale quota has been allotted to an estate” omitted by Act 7 of 1943, s. 10."
+       ]
+      },
+      {
+       "id": "coffee-1942/s25/6",
+       "kind": "subsection",
+       "number": "6",
+       "text": "When coffee has been delivered or is treated as having been delivered for inclusion in the surplus pool, the registered owner whose coffee has been so delivered or is treated as having been so delivered shall retain no rights in respect of such coffee except his right to receive the payments referred to in section 34.",
+       "pdf_page": 10
+      }
+     ]
     },
     {
-     "id": "coffee-1942/s25/4",
-     "kind": "subsection",
-     "number": "4",
-     "text": "The Board shall from time to time prepare a differential scale for the valua-tion of coffee, and shall in accordance with that scale classify the coffee in each consignment delivered for inclusion in the surplus pool according to its kind and quality, and shall make an assessment of its value based on its quantity, kind and quality.",
+     "id": "coffee-1942/s26",
+     "kind": "section",
+     "number": "26",
+     "heading": "Sales of coffee by the Board",
      "pdf_page": 10,
-     "amendment_notes": [
-      "The words “with the concurrence of the Chief Coffee Marketing Officer” omitted by Act 50 of 1954, s. 17 (w.e.f. 1-8-1955).",
-      "Ins. by Act 7 of 1943, s. 10."
+     "children": [
+      {
+       "id": "coffee-1942/s26/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The Board shall take all practical measures to market the coffee included in the surplus pool, and all sales thereof shall be conducted by or through the Board.",
+       "pdf_page": 10
+      },
+      {
+       "id": "coffee-1942/s26/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The Board may purchase for inclusion in the surplus pool coffee not delivered for inclu-sion in it.",
+       "pdf_page": 10
+      }
      ]
-    },
-    {
-     "id": "coffee-1942/s25/5",
-     "kind": "subsection",
-     "number": "5",
-     "text": "The Board may with the consent of a registered owner, treat as having been delivered for inclusion in the surplus pool any coffee from such estate which the registered owner may agree to have so treated.",
-     "pdf_page": 10,
-     "amendment_notes": [
-      "The words “before an internal sale quota has been allotted to an estate” omitted by Act 7 of 1943, s. 10."
-     ]
-    },
-    {
-     "id": "coffee-1942/s25/6",
-     "kind": "subsection",
-     "number": "6",
-     "text": "When coffee has been delivered or is treated as having been delivered for inclusion in the surplus pool, the registered owner whose coffee has been so delivered or is treated as having been so delivered shall retain no rights in respect of such coffee except his right to receive the payments referred to in section 34.",
-     "pdf_page": 10
     }
    ]
   },
   {
-   "id": "coffee-1942/s26",
-   "kind": "section",
-   "number": "26",
-   "heading": "Sales of coffee by the Board",
-   "pdf_page": 10,
-   "children": [
-    {
-     "id": "coffee-1942/s26/1",
-     "kind": "subsection",
-     "number": "1",
-     "text": "The Board shall take all practical measures to market the coffee included in the surplus pool, and all sales thereof shall be conducted by or through the Board.",
-     "pdf_page": 10
-    },
-    {
-     "id": "coffee-1942/s26/2",
-     "kind": "subsection",
-     "number": "2",
-     "text": "The Board may purchase for inclusion in the surplus pool coffee not delivered for inclu-sion in it.",
-     "pdf_page": 10
-    }
-   ]
-  },
-  {
-   "id": "coffee-1942/heading-1",
+   "id": "coffee-1942/heading-3",
    "kind": "heading",
    "heading": "Curing of Coffee",
    "pdf_page": 10,
@@ -1210,11 +1226,19 @@
        "id": "coffee-1942/s29/4",
        "kind": "subsection",
        "number": "4",
-       "text": "Every curing establishment shall maintain accounts in such forms as may be required by the Board and such accounts shall be open to inspection at any time by the Board or by an officer authorised in this behalf by the Board. Finance",
+       "text": "Every curing establishment shall maintain accounts in such forms as may be required by the Board and such accounts shall be open to inspection at any time by the Board or by an officer authorised in this behalf by the Board.",
        "pdf_page": 11
       }
      ]
-    },
+    }
+   ]
+  },
+  {
+   "id": "coffee-1942/heading-4",
+   "kind": "heading",
+   "heading": "Finance",
+   "pdf_page": 11,
+   "children": [
     {
      "id": "coffee-1942/s30",
      "kind": "section",
@@ -1416,7 +1440,7 @@
         {
          "id": "coffee-1942/s34/2/proviso-1",
          "kind": "proviso",
-         "text": "Provided that in calculating the sum of all payments made under sub-section (1) and the value of the coffee delivered to the surplus pool out of the year’s crop, respectively, any payment accepted by a registered owner as final payment in immediate settlement for coffee delivered by him for inclusion in the surplus pool and the value of any such coffee shall be excluded. Penalties and Procedure",
+         "text": "Provided that in calculating the sum of all payments made under sub-section (1) and the value of the coffee delivered to the surplus pool out of the year’s crop, respectively, any payment accepted by a registered owner as final payment in immediate settlement for coffee delivered by him for inclusion in the surplus pool and the value of any such coffee shall be excluded.",
          "pdf_page": 12,
          "amendment_notes": [
           "Added by Act 7 of 1943, s. 12."
@@ -1425,7 +1449,15 @@
        ]
       }
      ]
-    },
+    }
+   ]
+  },
+  {
+   "id": "coffee-1942/heading-5",
+   "kind": "heading",
+   "heading": "Penalties and Procedure",
+   "pdf_page": 12,
+   "children": [
     {
      "id": "coffee-1942/s35",
      "kind": "section",
@@ -1585,7 +1617,7 @@
         {
          "id": "coffee-1942/s40/2/proviso-1",
          "kind": "proviso",
-         "text": "Provided that the Central Government may, by notification in the Official Gazette, direct that the previous sanction of the Central Government shall not be necessary for complaints in such cases or classes of cases as may be specified in the notification. General",
+         "text": "Provided that the Central Government may, by notification in the Official Gazette, direct that the previous sanction of the Central Government shall not be necessary for complaints in such cases or classes of cases as may be specified in the notification.",
          "pdf_page": 14,
          "amendment_notes": [
           "Added by Act 7 of 1943, s. 15."
@@ -1594,7 +1626,15 @@
        ]
       }
      ]
-    },
+    }
+   ]
+  },
+  {
+   "id": "coffee-1942/heading-6",
+   "kind": "heading",
+   "heading": "General",
+   "pdf_page": 14,
+   "children": [
     {
      "id": "coffee-1942/s41",
      "kind": "section",

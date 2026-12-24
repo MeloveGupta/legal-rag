@@ -86,7 +86,7 @@
   },
   {
    "number": "14",
-   "heading": "Special provisions for pension in respect of Judges who are members ofservice"
+   "heading": "Special provisions for pension in respect of Judges who are members of service"
   },
   {
    "number": "15",
@@ -114,7 +114,7 @@
   },
   {
    "number": "19",
-   "heading": "Commutation ofpension"
+   "heading": "Commutation of pension"
   },
   {
    "number": "20",
@@ -201,7 +201,7 @@
        "id": "supreme-court-judges-salaries-conditions-service-1958/s2/a",
        "kind": "clause",
        "number": "a",
-       "text": "“acting Chief Justice” means a Judge appointed under article 126 of the Constitution to perform the duties of the Chief Justice ofIndia;",
+       "text": "“acting Chief Justice” means a Judge appointed under article 126 of the Constitution to perform the duties of the Chief Justice of India;",
        "pdf_page": 5
       },
       {
@@ -245,7 +245,7 @@
        "id": "supreme-court-judges-salaries-conditions-service-1958/s2/e",
        "kind": "clause",
        "number": "e",
-       "text": "“Judge” means a Judge of the Supreme Court and includes the Chief Justice and an acting ChiefJustice;",
+       "text": "“Judge” means a Judge of the Supreme Court and includes the Chief Justice and an acting Chief Justice;",
        "pdf_page": 5
       },
       {
@@ -270,38 +270,40 @@
        "kind": "clause",
        "number": "h",
        "text": "“service for pension” includes—",
-       "pdf_page": 5
-      },
-      {
-       "id": "supreme-court-judges-salaries-conditions-service-1958/s2/i",
-       "kind": "clause",
-       "number": "i",
-       "text": "actual service;",
-       "pdf_page": 5
-      },
-      {
-       "id": "supreme-court-judges-salaries-conditions-service-1958/s2/ii",
-       "kind": "clause",
-       "number": "ii",
-       "text": "time spent by a Judge of a High Court in attending the sittings of the Supreme Court as an ad hoc Judge under article 127 of the Constitution, if he is subsequently appointed as a Judge:",
-       "pdf_page": 5
-      },
-      {
-       "id": "supreme-court-judges-salaries-conditions-service-1958/s2/iii",
-       "kind": "clause",
-       "number": "iii",
-       "text": "the amount, actually taken, of each period of leave on full allowances at a rate equal to the monthly rate of the salary;",
        "pdf_page": 5,
-       "amendment_notes": [
-        "Subs. by Act 57 of 1980, s. 7, for sub-clause (iii) (w.e.f.10-12-1980)."
+       "children": [
+        {
+         "id": "supreme-court-judges-salaries-conditions-service-1958/s2/h/i",
+         "kind": "subclause",
+         "number": "i",
+         "text": "actual service;",
+         "pdf_page": 5
+        },
+        {
+         "id": "supreme-court-judges-salaries-conditions-service-1958/s2/h/ii",
+         "kind": "subclause",
+         "number": "ii",
+         "text": "time spent by a Judge of a High Court in attending the sittings of the Supreme Court as an ad hoc Judge under article 127 of the Constitution, if he is subsequently appointed as a Judge:",
+         "pdf_page": 5
+        },
+        {
+         "id": "supreme-court-judges-salaries-conditions-service-1958/s2/h/iii",
+         "kind": "subclause",
+         "number": "iii",
+         "text": "the amount, actually taken, of each period of leave on full allowances at a rate equal to the monthly rate of the salary;",
+         "pdf_page": 5,
+         "amendment_notes": [
+          "Subs. by Act 57 of 1980, s. 7, for sub-clause (iii) (w.e.f.10-12-1980)."
+         ]
+        },
+        {
+         "id": "supreme-court-judges-salaries-conditions-service-1958/s2/h/iv",
+         "kind": "subclause",
+         "number": "iv",
+         "text": "“vacation” means such period or periods during a year as may be fixed as vacation by or under the rules of the Supreme Court made with the prior approval of the President.",
+         "pdf_page": 5
+        }
        ]
-      },
-      {
-       "id": "supreme-court-judges-salaries-conditions-service-1958/s2/iv",
-       "kind": "clause",
-       "number": "iv",
-       "text": "“vacation” means such period or periods during a year as may be fixed as vacation by or under the rules of the Supreme Court made with the prior approval of the President.",
-       "pdf_page": 5
       }
      ]
     }
@@ -343,7 +345,7 @@
        "id": "supreme-court-judges-salaries-conditions-service-1958/s3/c",
        "kind": "clause",
        "number": "c",
-       "text": "leave partly on full allowances and partly on halfallowances.",
+       "text": "leave partly on full allowances and partly on half allowances.",
        "pdf_page": 6
       },
       {
@@ -376,7 +378,7 @@
        "id": "supreme-court-judges-salaries-conditions-service-1958/s4/1",
        "kind": "subsection",
        "number": "1",
-       "text": "A leave account shall be kept for each Judge showing therein the amount of leave due to him in terms of leave on halfallowances.",
+       "text": "A leave account shall be kept for each Judge showing therein the amount of leave due to him in terms of leave on half allowances.",
        "pdf_page": 6
       },
       {
@@ -464,19 +466,10 @@
        "id": "supreme-court-judges-salaries-conditions-service-1958/s5/1",
        "kind": "subsection",
        "number": "1",
-       "text": "The aggregate amount of leave which may be granted to a Judge during the whole period of his service as such shall not exceed in terms of leave on half allowances three years including the period credited to his leave account under sub-section (2) (a)",
+       "text": "The aggregate amount of leave which may be granted to a Judge during the whole period of his service as such shall not exceed in terms of leave on half allowances three years including the period credited to his leave account under sub-section (2) (a) (iii) of section 4 as leave earned by him as a Judge of a High Court together with the aggregate of the periods, if any, credited to his leave account under sub-section (2) (a) (ii) of section 4 as compensation for vacation not enjoyed.",
        "pdf_page": 6,
        "amendment_notes": [
         "Ins. by Act 77 of 1971, s. 4 (w.e.f. 17-10-1958)."
-       ],
-       "children": [
-        {
-         "id": "supreme-court-judges-salaries-conditions-service-1958/s5/1/iii",
-         "kind": "subclause",
-         "number": "iii",
-         "text": "of section 4 as leave earned by him as a Judge of a High Court together with the aggregate of the periods, if any, credited to his leave account under sub-section (2) (a) (ii) of section 4 as compensation for vacation not enjoyed.",
-         "pdf_page": 7
-        }
        ]
       },
       {
@@ -548,7 +541,7 @@
      "kind": "section",
      "number": "6",
      "heading": "Grant of leave not due",
-     "text": "Subject to the maximum limit specified in sub-section (1) of section 5, leave on half allowances may be granted to a Judge in excess of the amount at hiscredit―",
+     "text": "Subject to the maximum limit specified in sub-section (1) of section 5, leave on half allowances may be granted to a Judge in excess of the amount at his credit―",
      "pdf_page": 7,
      "children": [
       {
@@ -586,7 +579,7 @@
      "kind": "section",
      "number": "8",
      "heading": "Extraordinary leave",
-     "text": "Extraordinary leave may be granted to a Judge for a period not exceeding six months, or for two or more periods not exceeding in the aggregate six months, during the whole period of his service as a Judge in excess of any leave permissible under the foregoing provisions of this Chapter, but no salary or allowances shall be payable in respect of suchleave.",
+     "text": "Extraordinary leave may be granted to a Judge for a period not exceeding six months, or for two or more periods not exceeding in the aggregate six months, during the whole period of his service as a Judge in excess of any leave permissible under the foregoing provisions of this Chapter, but no salary or allowances shall be payable in respect of such leave.",
      "pdf_page": 7
     },
     {
@@ -666,7 +659,7 @@
      "kind": "section",
      "number": "12",
      "heading": "Authority competent to grant leave",
-     "text": "The authority competent to grant or refuse leave to a Judge or to revoke or curtail the leave already granted to a Judge shall be the President who shall exercise the power after consultation with the ChiefJustice.",
+     "text": "The authority competent to grant or refuse leave to a Judge or to revoke or curtail the leave already granted to a Judge shall be the President who shall exercise the power after consultation with the Chief Justice.",
      "pdf_page": 8
     }
    ]
@@ -753,7 +746,7 @@
      "kind": "section",
      "number": "13A",
      "heading": "Benefit of added years of service",
-     "text": "Subject to the provisions of this Act, a period of ten years shall be added to the service of a Judge for the purposes of his pension, who qualified for appointment as such judge under sub-clause (b) of clause (3) of article 124 of theConstitution.",
+     "text": "Subject to the provisions of this Act, a period of ten years shall be added to the service of a Judge for the purposes of his pension, who qualified for appointment as such judge under sub-clause (b) of clause (3) of article 124 of the Constitution.",
      "pdf_page": 9,
      "amendment_notes": [
       "Ins. by Act 46 of 2005, s. 7 (w.e.f. 1-4-2004)."
@@ -816,7 +809,7 @@
        "id": "supreme-court-judges-salaries-conditions-service-1958/s15/b",
        "kind": "clause",
        "number": "b",
-       "text": "in the case of any other Judge, as service as any otherJudge.",
+       "text": "in the case of any other Judge, as service as any other Judge.",
        "pdf_page": 9
       }
      ]
@@ -1169,7 +1162,7 @@
        "id": "supreme-court-judges-salaries-conditions-service-1958/s23d/a",
        "kind": "clause",
        "number": "a",
-       "text": "the value of rent-free official residence provided to a Judge under sub-section (1) of section 23 or the allowance paid to him under sub-section (1A) of thatsection;",
+       "text": "the value of rent-free official residence provided to a Judge under sub-section (1) of section 23 or the allowance paid to him under sub-section (1A) of that section;",
        "pdf_page": 13,
        "amendment_notes": [
         "Ins. by Act 72 of 1993, s. 3 (w.e.f. 9-5-1986)."
@@ -1264,7 +1257,7 @@
          "id": "supreme-court-judges-salaries-conditions-service-1958/s24/2/e",
          "kind": "clause",
          "number": "e",
-         "text": "facilities for medical treatment and other conditions of service ofJudge;",
+         "text": "facilities for medical treatment and other conditions of service of Judge;",
          "pdf_page": 14
         },
         {
@@ -1339,7 +1332,7 @@
        "pdf_page": 15,
        "amendment_notes": [
         "Subs. by Act 23 of 2009, s. 13, for “Rs. 6,030” (w.e.f.1-1-2006).",
-        "Subs. by Act 10 of2018, s. 9, for „Rs. 12,180” (w.e.f. 1-1-2016).",
+        "Subs. by Act 10 of 2018, s. 9, for „Rs. 12,180” (w.e.f. 1-1-2016).",
         "Subs. by Act 23 of 2009, s. 13, for “Rs. 1,82,820” (w.e.f. 1-1-2006).",
         "Subs. by Act 10 of 2018, s. 9, for “Rs. 3,69,300” (w.e.f. 1-1-2016).",
         "Subs. by Act 23 of 2009, s. 13, for “Rs. 15,360” (w.e.f. 1-1-2006).",
@@ -1385,7 +1378,7 @@
      "id": "supreme-court-judges-salaries-conditions-service-1958/sch1/4",
      "kind": "entry",
      "number": "4",
-     "text": "If Judge of the Supreme Court who has served as an acting Chief Justice thereof is subsequently appointed Chief Justice, his service as acting Chief Justice shall, for the purposes of paragraph 2 of this Part, be treated as service as ChiefJustice. PART III 1. The provisions of this Part apply to a Judge who has held any pensionable post under the Union or a State (but is not a member of the Indian Civil Service) and who has not elected to receive the pension payable under Part 1. 2. The pension payable to such a Judge shall be―",
+     "text": "If Judge of the Supreme Court who has served as an acting Chief Justice thereof is subsequently appointed Chief Justice, his service as acting Chief Justice shall, for the purposes of paragraph 2 of this Part, be treated as service as Chief Justice. PART III 1. The provisions of this Part apply to a Judge who has held any pensionable post under the Union or a State (but is not a member of the Indian Civil Service) and who has not elected to receive the pension payable under Part 1. 2. The pension payable to such a Judge shall be―",
      "pdf_page": 15,
      "amendment_notes": [
       "Paragraph 5 omitted by Act 46 of 2005, s. 11 (w.e.f. 1-4-2004).",

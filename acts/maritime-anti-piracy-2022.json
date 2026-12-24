@@ -193,96 +193,98 @@
        "kind": "clause",
        "number": "h",
        "text": "“piracy” means—",
-       "pdf_page": 4
+       "pdf_page": 4,
+       "children": [
+        {
+         "id": "maritime-anti-piracy-2022/s2/1/h/i",
+         "kind": "subclause",
+         "number": "i",
+         "text": "any illegal act of violence or detention or any act of depredation committed for private ends by any person or by the crew or any passenger of a private ship and directed on the high seas against another ship or any person or property on board such ship;",
+         "pdf_page": 4
+        },
+        {
+         "id": "maritime-anti-piracy-2022/s2/1/h/ii",
+         "kind": "subclause",
+         "number": "ii",
+         "text": "any act of voluntary participation in the operation of a ship with knowledge of facts, making it a pirate ship;",
+         "pdf_page": 4
+        },
+        {
+         "id": "maritime-anti-piracy-2022/s2/1/h/iii",
+         "kind": "subclause",
+         "number": "iii",
+         "text": "any act of inciting or of intentionally facilitating an act described in sub-clause (i) or sub-clause (ii); or",
+         "pdf_page": 4
+        },
+        {
+         "id": "maritime-anti-piracy-2022/s2/1/h/iv",
+         "kind": "subclause",
+         "number": "iv",
+         "text": "any act which is deemed piratical under the international law including customary international law;",
+         "pdf_page": 5
+        }
+       ]
       },
       {
        "id": "maritime-anti-piracy-2022/s2/1/i",
        "kind": "clause",
        "number": "i",
-       "text": "any illegal act of violence or detention or any act of depredation committed for private ends by any person or by the crew or any passenger of a private ship and directed on the high seas against another ship or any person or property on board such ship;",
-       "pdf_page": 4
-      },
-      {
-       "id": "maritime-anti-piracy-2022/s2/1/ii",
-       "kind": "clause",
-       "number": "ii",
-       "text": "any act of voluntary participation in the operation of a ship with knowledge of facts, making it a pirate ship;",
-       "pdf_page": 4
-      },
-      {
-       "id": "maritime-anti-piracy-2022/s2/1/iii",
-       "kind": "clause",
-       "number": "iii",
-       "text": "any act of inciting or of intentionally facilitating an act described in sub-clause (i) or sub-clause (ii); or",
-       "pdf_page": 4
-      },
-      {
-       "id": "maritime-anti-piracy-2022/s2/1/iv",
-       "kind": "clause",
-       "number": "iv",
-       "text": "any act which is deemed piratical under the international law including customary international law;",
+       "text": "“pirate ship” means a ship which—",
        "pdf_page": 5,
        "children": [
         {
-         "id": "maritime-anti-piracy-2022/s2/1/iv/i",
-         "kind": "subclause",
-         "number": "i",
-         "text": "“pirate ship” means a ship which—",
-         "pdf_page": 5
-        },
-        {
-         "id": "maritime-anti-piracy-2022/s2/1/iv/i-2",
+         "id": "maritime-anti-piracy-2022/s2/1/i/i",
          "kind": "subclause",
          "number": "i",
          "text": "is intended by the person in dominant control to be used for the purposes of committing any of the acts referred to in sub-clauses (i) to (iv) of clause (h); or",
          "pdf_page": 5
         },
         {
-         "id": "maritime-anti-piracy-2022/s2/1/iv/ii",
+         "id": "maritime-anti-piracy-2022/s2/1/i/ii",
          "kind": "subclause",
          "number": "ii",
-         "text": "has been used to commit any such act, referred to in sub-clause (i) ofthis clause, so long as it remains under the control of the person guilty of that act;",
-         "pdf_page": 5
-        }
-       ]
-      },
-      {
-       "id": "maritime-anti-piracy-2022/s2/1/j",
-       "kind": "clause",
-       "number": "j",
-       "text": "“ship” means—",
-       "pdf_page": 5,
-       "children": [
-        {
-         "id": "maritime-anti-piracy-2022/s2/1/j/i",
-         "kind": "subclause",
-         "number": "i",
-         "text": "vessel or water craft of every description, including non-displacement craft;",
+         "text": "has been used to commit any such act, referred to in sub-clause (i) of this clause, so long as it remains under the control of the person guilty of that act;",
          "pdf_page": 5
         },
         {
-         "id": "maritime-anti-piracy-2022/s2/1/j/ii",
+         "id": "maritime-anti-piracy-2022/s2/1/i/j",
          "kind": "subclause",
-         "number": "ii",
-         "text": "sea planes and other aircraft, used or capable of being used as means of transportation on water or engaged in any operations at sea.",
+         "number": "j",
+         "text": "“ship” means—",
          "pdf_page": 5,
          "children": [
           {
-           "id": "maritime-anti-piracy-2022/s2/1/j/ii/explanation-1",
-           "kind": "explanation",
-           "text": "For the purposes of this clause, “aircraft” shall have the same meaning as assigned to it in clause (1) of section 2 of the Aircraft Act, 1934 (22 of 1934);",
+           "id": "maritime-anti-piracy-2022/s2/1/i/j/i",
+           "kind": "paragraph",
+           "number": "i",
+           "text": "vessel or water craft of every description, including non-displacement craft;",
            "pdf_page": 5
+          },
+          {
+           "id": "maritime-anti-piracy-2022/s2/1/i/j/ii",
+           "kind": "paragraph",
+           "number": "ii",
+           "text": "sea planes and other aircraft, used or capable of being used as means of transportation on water or engaged in any operations at sea.",
+           "pdf_page": 5,
+           "children": [
+            {
+             "id": "maritime-anti-piracy-2022/s2/1/i/j/ii/explanation-1",
+             "kind": "explanation",
+             "text": "For the purposes of this clause, “aircraft” shall have the same meaning as assigned to it in clause (1) of section 2 of the Aircraft Act, 1934 (22 of 1934);",
+             "pdf_page": 5
+            }
+           ]
           }
          ]
+        },
+        {
+         "id": "maritime-anti-piracy-2022/s2/1/i/k",
+         "kind": "subclause",
+         "number": "k",
+         "text": "“stateless person” means a person who is not considered as a national by any country by virtue of its laws.",
+         "pdf_page": 5
         }
        ]
-      },
-      {
-       "id": "maritime-anti-piracy-2022/s2/1/k",
-       "kind": "clause",
-       "number": "k",
-       "text": "“stateless person” means a person who is not considered as a national by any country by virtue of its laws.",
-       "pdf_page": 5
       }
      ]
     },
@@ -611,7 +613,7 @@
      "id": "maritime-anti-piracy-2022/s15/1",
      "kind": "subsection",
      "number": "1",
-     "text": "No suit, prosecution or other legal proceedings shall lie against an authorized personnel for anything which is in good faith done or intended to be done in pursuance ofthe provisions of this Act.",
+     "text": "No suit, prosecution or other legal proceedings shall lie against an authorized personnel for anything which is in good faith done or intended to be done in pursuance of the provisions of this Act.",
      "pdf_page": 7
     },
     {

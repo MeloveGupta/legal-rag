@@ -50,11 +50,11 @@
   },
   {
    "number": "9",
-   "heading": "Hearing ofobjection"
+   "heading": "Hearing of objection"
   },
   {
    "number": "10",
-   "heading": "Declaration ofacquisition"
+   "heading": "Declaration of acquisition"
   },
   {
    "number": "11",
@@ -70,7 +70,7 @@
   },
   {
    "number": "14",
-   "heading": "Deposit and payment ofamount"
+   "heading": "Deposit and payment of amount"
   },
   {
    "number": "15",
@@ -138,11 +138,11 @@
   },
   {
    "number": "27",
-   "heading": "Appointment and duties ofcommissioner"
+   "heading": "Appointment and duties of commissioner"
   },
   {
    "number": "28",
-   "heading": "Powers ofcommissioners"
+   "heading": "Powers of commissioners"
   },
   {
    "number": "29",
@@ -162,7 +162,7 @@
   },
   {
    "number": "33",
-   "heading": "Prohibition ofobstruction"
+   "heading": "Prohibition of obstruction"
   },
   {
    "number": "34",
@@ -178,7 +178,7 @@
   },
   {
    "number": "37",
-   "heading": "General provision for punishment ofoffences"
+   "heading": "General provision for punishment of offences"
   },
   {
    "number": "38",
@@ -186,7 +186,7 @@
   },
   {
    "number": "39",
-   "heading": "Bar ofjurisdiction"
+   "heading": "Bar of jurisdiction"
   },
   {
    "number": "40",
@@ -357,28 +357,30 @@
          "kind": "clause",
          "number": "i",
          "text": "“metro railway” means a metro railway or any portion thereof for the public carriage of passengers, animals or goods and includes,—",
-         "pdf_page": 6
-        },
-        {
-         "id": "metro-railways-construction-works-1978/s2/1/a-2",
-         "kind": "clause",
-         "number": "a",
-         "text": "all land within the boundary marks indicating the limits of the land appurtenant to a metro railway,",
-         "pdf_page": 6
-        },
-        {
-         "id": "metro-railways-construction-works-1978/s2/1/b-2",
-         "kind": "clause",
-         "number": "b",
-         "text": "all lines of rails, sidings, yards or branches worked over for the purposes of, or in connection with, a metro railway,",
-         "pdf_page": 6
-        },
-        {
-         "id": "metro-railways-construction-works-1978/s2/1/c-2",
-         "kind": "clause",
-         "number": "c",
-         "text": "all stations, offices, ventilation shafts and ducts, warehouses, workshops, manufactories, fixed plants and machineries, sheds, depots and other works constructed for the purpose of, or in connection with, a metro railway;",
-         "pdf_page": 6
+         "pdf_page": 6,
+         "children": [
+          {
+           "id": "metro-railways-construction-works-1978/s2/1/i/a",
+           "kind": "paragraph",
+           "number": "a",
+           "text": "all land within the boundary marks indicating the limits of the land appurtenant to a metro railway,",
+           "pdf_page": 6
+          },
+          {
+           "id": "metro-railways-construction-works-1978/s2/1/i/b",
+           "kind": "paragraph",
+           "number": "b",
+           "text": "all lines of rails, sidings, yards or branches worked over for the purposes of, or in connection with, a metro railway,",
+           "pdf_page": 6
+          },
+          {
+           "id": "metro-railways-construction-works-1978/s2/1/i/c",
+           "kind": "paragraph",
+           "number": "c",
+           "text": "all stations, offices, ventilation shafts and ducts, warehouses, workshops, manufactories, fixed plants and machineries, sheds, depots and other works constructed for the purpose of, or in connection with, a metro railway;",
+           "pdf_page": 6
+          }
+         ]
         },
         {
          "id": "metro-railways-construction-works-1978/s2/1/j",
@@ -405,21 +407,21 @@
          "id": "metro-railways-construction-works-1978/s2/1/m",
          "kind": "clause",
          "number": "m",
-         "text": "“metropolitan city of Calcutta” means the area described under the heading “l. Calcutta Metropolitan District” in the Schedule to the Calcutta Metropolitan Planning Area (Use and Development of Land) Control Act, 1965 (West Bengal Act XIV of1965);",
+         "text": "“metropolitan city of Calcutta” means the area described under the heading “l. Calcutta Metropolitan District” in the Schedule to the Calcutta Metropolitan Planning Area (Use and Development of Land) Control Act, 1965 (West Bengal Act XIV of 1965);",
          "pdf_page": 6
         },
         {
          "id": "metro-railways-construction-works-1978/s2/1/n",
          "kind": "clause",
          "number": "n",
-         "text": "“metropolitan city of Delhi” means the entire area of the Union territory ofDelhi;",
+         "text": "“metropolitan city of Delhi” means the entire area of the Union territory of Delhi;",
          "pdf_page": 6
         },
         {
          "id": "metro-railways-construction-works-1978/s2/1/o",
          "kind": "clause",
          "number": "o",
-         "text": "“metropolitan city of Madras” means the area covered by the City of Madras as defined in the Madras City Municipal Act, 1919 (Madras Act IV of1919);",
+         "text": "“metropolitan city of Madras” means the area covered by the City of Madras as defined in the Madras City Municipal Act, 1919 (Madras Act IV of 1919);",
          "pdf_page": 6
         },
         {
@@ -844,7 +846,7 @@
        "id": "metro-railways-construction-works-1978/s10/4",
        "kind": "subsection",
        "number": "4",
-       "text": "A declaration made by the Central Government under sub-section (1) shall not be called in question in any court or by any otherauthority.",
+       "text": "A declaration made by the Central Government under sub-section (1) shall not be called in question in any court or by any other authority.",
        "pdf_page": 9
       }
      ]
@@ -877,7 +879,7 @@
          "id": "metro-railways-construction-works-1978/s11/2/a",
          "kind": "clause",
          "number": "a",
-         "text": "in the case of any land, building, street, road or passage situated in any area falling within the Presidency-town of Bombay, Calcutta or Madras, to the Commissioner ofPolice;",
+         "text": "in the case of any land, building, street, road or passage situated in any area falling within the Presidency-town of Bombay, Calcutta or Madras, to the Commissioner of Police;",
          "pdf_page": 9
         },
         {
@@ -971,7 +973,7 @@
          "id": "metro-railways-construction-works-1978/s13/4/b",
          "kind": "clause",
          "number": "b",
-         "text": "the damage, if any, sustained by the person interested at the time of taking possession of the land, by reason of the severing of such land from otherland;",
+         "text": "the damage, if any, sustained by the person interested at the time of taking possession of the land, by reason of the severing of such land from other land;",
          "pdf_page": 10
         },
         {
@@ -1020,7 +1022,7 @@
         {
          "id": "metro-railways-construction-works-1978/s14/2/proviso-1",
          "kind": "proviso",
-         "text": "Provided that where an appeal has been or is likely to be preferred under section 13 against the order by which such amount was determined and the competent authority is satisfied for reasons to be recorded in writing that it is necessary or expedient so to do, he may by order inwriting— (a) require the person claiming payment of such amount to furnish as a condition of receiving such payment such security as may be specified in the order; or (b) if such person fails to furnish such security, withhold the payment of the whole or any part of such amount for such period as may be specified in the order.",
+         "text": "Provided that where an appeal has been or is likely to be preferred under section 13 against the order by which such amount was determined and the competent authority is satisfied for reasons to be recorded in writing that it is necessary or expedient so to do, he may by order in writing— (a) require the person claiming payment of such amount to furnish as a condition of receiving such payment such security as may be specified in the order; or (b) if such person fails to furnish such security, withhold the payment of the whole or any part of such amount for such period as may be specified in the order.",
          "pdf_page": 10,
          "amendment_notes": [
           "Proviso added by s. 7, ibid. (w.e.f. 15-5-1983)."
@@ -1032,7 +1034,7 @@
        "id": "metro-railways-construction-works-1978/s14/3",
        "kind": "subsection",
        "number": "3",
-       "text": "Where several persons claim to be interested in the amount deposited under sub-section (1), the competent authority shall determine the persons who in its opinion are entitled to receive the amount payable to each ofthem.",
+       "text": "Where several persons claim to be interested in the amount deposited under sub-section (1), the competent authority shall determine the persons who in its opinion are entitled to receive the amount payable to each of them.",
        "pdf_page": 10
       },
       {
@@ -1057,7 +1059,7 @@
        "id": "metro-railways-construction-works-1978/s14/6",
        "kind": "subsection",
        "number": "6",
-       "text": "Where the amount determined by the appellate authority is in excess of the amount determined by the competent authority, the excess amount together with interest, if any, awarded under sub-section (5) shall be deposited by the Central Government in such manner as may be prescribed with the competent authority and the provisions of sub-sections (2) to (4) shall apply to suchdeposit.",
+       "text": "Where the amount determined by the appellate authority is in excess of the amount determined by the competent authority, the excess amount together with interest, if any, awarded under sub-section (5) shall be deposited by the Central Government in such manner as may be prescribed with the competent authority and the provisions of sub-sections (2) to (4) shall apply to such deposit.",
        "pdf_page": 11,
        "amendment_notes": [
         "Subs. by Act 41 of 1982, s. 2, for “arbitrator” (w.e.f. 15-5-1983)."
@@ -1105,7 +1107,7 @@
        "id": "metro-railways-construction-works-1978/s15/e",
        "kind": "clause",
        "number": "e",
-       "text": "issuing commission for examination ofwitnesses.",
+       "text": "issuing commission for examination of witnesses.",
        "pdf_page": 11
       }
      ]
@@ -1824,7 +1826,7 @@
          "id": "metro-railways-construction-works-1978/s25/3/i",
          "kind": "subclause",
          "number": "i",
-         "text": "the removal of trees or standing crops, ifany;",
+         "text": "the removal of trees or standing crops, if any;",
          "pdf_page": 16
         },
         {
@@ -1860,7 +1862,7 @@
      "kind": "section",
      "number": "26",
      "heading": "Right to claim for damages",
-     "text": "No claim in respect of any damage, loss or injury alleged to have been caused as a consequence of construction of any metro railway or any other work connected therewith under this Act shall lie against the metro railway administration unless such claim is made within a period of twelve months from the date of completion of the construction of such metro railway or other work in the area in which such damage, loss or injury iscaused.",
+     "text": "No claim in respect of any damage, loss or injury alleged to have been caused as a consequence of construction of any metro railway or any other work connected therewith under this Act shall lie against the metro railway administration unless such claim is made within a period of twelve months from the date of completion of the construction of such metro railway or other work in the area in which such damage, loss or injury is caused.",
      "pdf_page": 17
     }
    ]
@@ -1911,7 +1913,7 @@
          "id": "metro-railways-construction-works-1978/s27/2/c",
          "kind": "clause",
          "number": "c",
-         "text": "perform such other duties as may be imposed on him by or under this Act or any other enactment for the time being in force relating to railways or required by the CentralGovernment.",
+         "text": "perform such other duties as may be imposed on him by or under this Act or any other enactment for the time being in force relating to railways or required by the Central Government.",
          "pdf_page": 17
         }
        ]
@@ -2050,14 +2052,14 @@
          "id": "metro-railways-construction-works-1978/s31/2-2/d",
          "kind": "clause",
          "number": "d",
-         "text": "requisitioning any public record from any court oroffice;",
+         "text": "requisitioning any public record from any court or office;",
          "pdf_page": 18
         },
         {
          "id": "metro-railways-construction-works-1978/s31/2-2/e",
          "kind": "clause",
          "number": "e",
-         "text": "issuing commission for examination ofwitnesses.",
+         "text": "issuing commission for examination of witnesses.",
          "pdf_page": 18
         }
        ]
@@ -2252,7 +2254,7 @@
      "kind": "section",
      "number": "42",
      "heading": "Power to remove difficulties",
-     "text": "If any difficulty arises in giving effect to the provisions of this Act, the Central Government may, by order, do anything not inconsistent with such provisions, which appears to it to be necessary or expedient for the purpose of removing thedifficulty:",
+     "text": "If any difficulty arises in giving effect to the provisions of this Act, the Central Government may, by order, do anything not inconsistent with such provisions, which appears to it to be necessary or expedient for the purpose of removing the difficulty:",
      "pdf_page": 20,
      "children": [
       {
@@ -2375,7 +2377,7 @@
        "id": "metro-railways-construction-works-1978/s44/3",
        "kind": "subsection",
        "number": "3",
-       "text": "Every rule made under this section shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session for a total period of thirty days which may be comprised in one session or in two or more successive sessions, and if, before the expiry of the session immediately following the session or the successive sessions aforesaid, both Houses agree in making any modification in the rule or both Houses agree that the rule should not be made, the rule shall thereafter have effect only in such modified form or be of no effect, as the case may be; so, however, that any such modification or annulment shall be without prejudice to the validity of anything previously done under thatrule.",
+       "text": "Every rule made under this section shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session for a total period of thirty days which may be comprised in one session or in two or more successive sessions, and if, before the expiry of the session immediately following the session or the successive sessions aforesaid, both Houses agree in making any modification in the rule or both Houses agree that the rule should not be made, the rule shall thereafter have effect only in such modified form or be of no effect, as the case may be; so, however, that any such modification or annulment shall be without prejudice to the validity of anything previously done under that rule.",
        "pdf_page": 20
       }
      ]
@@ -2385,7 +2387,7 @@
      "kind": "section",
      "number": "45",
      "heading": "Saving",
-     "text": "Notwithstanding anything contained in this Act any proceeding, for the acquisition of any land, under the Land Acquisition Act, 1894 (1 of 1894), for the purpose of any metro railway, pending immediately before the commencement of this Act before any court or other authority shall be continued and be disposed of under that Act as if this Act had not come intoforce.",
+     "text": "Notwithstanding anything contained in this Act any proceeding, for the acquisition of any land, under the Land Acquisition Act, 1894 (1 of 1894), for the purpose of any metro railway, pending immediately before the commencement of this Act before any court or other authority shall be continued and be disposed of under that Act as if this Act had not come into force.",
      "pdf_page": 20
     }
    ]

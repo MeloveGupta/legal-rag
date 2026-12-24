@@ -255,18 +255,16 @@
          "pdf_page": 5,
          "amendment_notes": [
           "Cl. (b) omitted by Act 27 of 1973, s. 3 (w.e.f. 1-12-1974)."
-         ],
-         "children": [
-          {
-           "id": "apprentices-1961/s1/4/a/c",
-           "kind": "subclause",
-           "number": "c",
-           "text": "any such special apprenticeship scheme for imparting training to apprentices as may be notified by the Central Government in the Official Gazette.",
-           "pdf_page": 5,
-           "amendment_notes": [
-            "Subs. by s. 3, ibid., for clause (c) (w.e.f. 1-12-1974)."
-           ]
-          }
+         ]
+        },
+        {
+         "id": "apprentices-1961/s1/4/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "any such special apprenticeship scheme for imparting training to apprentices as may be notified by the Central Government in the Official Gazette.",
+         "pdf_page": 5,
+         "amendment_notes": [
+          "Subs. by s. 3, ibid., for clause (c) (w.e.f. 1-12-1974)."
          ]
         }
        ]
@@ -316,7 +314,7 @@
        "id": "apprentices-1961/s2/aaaa",
        "kind": "clause",
        "number": "aaaa",
-       "text": "“advisory” means a written notice issued directing the employer or establishment or any other person to comply with the provisions ofthis Act or the rules made thereunder within a specified period, without imposing any penalty in such format as may be prescribed;",
+       "text": "“advisory” means a written notice issued directing the employer or establishment or any other person to comply with the provisions of this Act or the rules made thereunder within a specified period, without imposing any penalty in such format as may be prescribed;",
        "pdf_page": 5,
        "amendment_notes": [
         "Ins.by Act 8 of 2026, s. 2 and Sch. (w.e.f. 22-6-2026)."
@@ -341,85 +339,87 @@
        "kind": "clause",
        "number": "d",
        "text": "“appropriate Government” means,—",
-       "pdf_page": 6
-      },
-      {
-       "id": "apprentices-1961/s2/1",
-       "kind": "subsection",
-       "number": "1",
-       "text": "in relation to—",
        "pdf_page": 6,
        "children": [
         {
-         "id": "apprentices-1961/s2/1/a",
-         "kind": "clause",
-         "number": "a",
-         "text": "the Central Apprenticeship Council, or",
-         "pdf_page": 6
-        },
-        {
-         "id": "apprentices-1961/s2/1/aa",
-         "kind": "clause",
-         "number": "aa",
-         "text": "the Regional Boards, or",
-         "pdf_page": 6,
-         "amendment_notes": [
-          "Subs. by Act 41 of 1986, s. 2, for item (aa) (w.e.f. 16-12-1987)."
-         ]
-        },
-        {
-         "id": "apprentices-1961/s2/1/aaa",
-         "kind": "clause",
-         "number": "aaa",
-         "text": "the practical training of graduate or technician apprentices or technician (vocational) apprentices, or",
-         "pdf_page": 6
-        },
-        {
-         "id": "apprentices-1961/s2/1/b",
-         "kind": "clause",
-         "number": "b",
-         "text": "any establishment of any railway, major port, mine or oilfield, or",
-         "pdf_page": 6
-        },
-        {
-         "id": "apprentices-1961/s2/1/bb",
-         "kind": "clause",
-         "number": "bb",
-         "text": "any establishment which is operating business or trade from different locations situated in four or more States, or",
-         "pdf_page": 6,
-         "amendment_notes": [
-          "Ins. by Act 29 of 2014, s. 2 (w.e.f. 22-12-2014)."
-         ]
-        },
-        {
-         "id": "apprentices-1961/s2/1/c",
-         "kind": "clause",
-         "number": "c",
-         "text": "any establishment owned, controlled or managed by—",
+         "id": "apprentices-1961/s2/d/1",
+         "kind": "paragraph",
+         "number": "1",
+         "text": "in relation to—",
          "pdf_page": 6,
          "children": [
           {
-           "id": "apprentices-1961/s2/1/c/i",
-           "kind": "subclause",
-           "number": "i",
-           "text": "the Central Government or a department of the Central Government,",
+           "id": "apprentices-1961/s2/d/1/a",
+           "kind": "paragraph",
+           "number": "a",
+           "text": "the Central Apprenticeship Council, or",
            "pdf_page": 6
           },
           {
-           "id": "apprentices-1961/s2/1/c/ii",
-           "kind": "subclause",
-           "number": "ii",
-           "text": "a company in which not less than fifty-one per cent. of the share capital is held by the Central Government or partly by that Government and partly by one or more State Governments,",
-           "pdf_page": 6
+           "id": "apprentices-1961/s2/d/1/aa",
+           "kind": "paragraph",
+           "number": "aa",
+           "text": "the Regional Boards, or",
+           "pdf_page": 6,
+           "amendment_notes": [
+            "Subs. by Act 41 of 1986, s. 2, for item (aa) (w.e.f. 16-12-1987)."
+           ]
           },
           {
-           "id": "apprentices-1961/s2/1/c/iii",
-           "kind": "subclause",
-           "number": "iii",
-           "text": "a corporation (including a co-operative society) established by or under a Central Act which is owned, controlled or managed by the Central Government, the Central Government;",
+           "id": "apprentices-1961/s2/d/1/aaa",
+           "kind": "paragraph",
+           "number": "aaa",
+           "text": "the practical training of graduate or technician apprentices or technician (vocational) apprentices, or",
            "pdf_page": 6
           }
          ]
+        }
+       ]
+      },
+      {
+       "id": "apprentices-1961/s2/b-2",
+       "kind": "clause",
+       "number": "b",
+       "text": "any establishment of any railway, major port, mine or oilfield, or",
+       "pdf_page": 6
+      },
+      {
+       "id": "apprentices-1961/s2/bb",
+       "kind": "clause",
+       "number": "bb",
+       "text": "any establishment which is operating business or trade from different locations situated in four or more States, or",
+       "pdf_page": 6,
+       "amendment_notes": [
+        "Ins. by Act 29 of 2014, s. 2 (w.e.f. 22-12-2014)."
+       ]
+      },
+      {
+       "id": "apprentices-1961/s2/c-2",
+       "kind": "clause",
+       "number": "c",
+       "text": "any establishment owned, controlled or managed by—",
+       "pdf_page": 6,
+       "children": [
+        {
+         "id": "apprentices-1961/s2/c-2/i",
+         "kind": "subclause",
+         "number": "i",
+         "text": "the Central Government or a department of the Central Government,",
+         "pdf_page": 6
+        },
+        {
+         "id": "apprentices-1961/s2/c-2/ii",
+         "kind": "subclause",
+         "number": "ii",
+         "text": "a company in which not less than fifty-one per cent. of the share capital is held by the Central Government or partly by that Government and partly by one or more State Governments,",
+         "pdf_page": 6
+        },
+        {
+         "id": "apprentices-1961/s2/c-2/iii",
+         "kind": "subclause",
+         "number": "iii",
+         "text": "a corporation (including a co-operative society) established by or under a Central Act which is owned, controlled or managed by the Central Government, the Central Government;",
+         "pdf_page": 6
         }
        ]
       },
@@ -458,7 +458,7 @@
          "id": "apprentices-1961/s2/2/e",
          "kind": "clause",
          "number": "e",
-         "text": "“designated trade” means any trade or occupation or any subject field in engineering or non-engineering or technology or any vocational coursewhich the Central Government, after consultation with the Central Apprenticeship Council, may, by notification in the Official Gazette, specify as a designated trade for the purposes of this Act;",
+         "text": "“designated trade” means any trade or occupation or any subject field in engineering or non-engineering or technology or any vocational course which the Central Government, after consultation with the Central Apprenticeship Council, may, by notification in the Official Gazette, specify as a designated trade for the purposes of this Act;",
          "pdf_page": 6,
          "amendment_notes": [
           "Subs. by Act 29 of 2014, s. 2, for clause (e) (w.e.f. 22-12-2014)."
@@ -493,40 +493,40 @@
          "kind": "clause",
          "number": "i",
          "text": "“establishment in public sector” means an establishment owned, controlled or managed by—",
-         "pdf_page": 6
-        }
-       ]
-      },
-      {
-       "id": "apprentices-1961/s2/1-2",
-       "kind": "subsection",
-       "number": "1",
-       "text": "the Government or a department of the Government;",
-       "pdf_page": 6
-      },
-      {
-       "id": "apprentices-1961/s2/2-2",
-       "kind": "subsection",
-       "number": "2",
-       "text": "a Government company as defined in section 617 of the Companies Act, 1956 (1 of 1956);",
-       "pdf_page": 7
-      },
-      {
-       "id": "apprentices-1961/s2/3",
-       "kind": "subsection",
-       "number": "3",
-       "text": "a corporation (including a co-operative society) established by or under a Central, Provincial or State Act, which is owned, controlled or managed by the Government;",
-       "pdf_page": 7
-      },
-      {
-       "id": "apprentices-1961/s2/4",
-       "kind": "subsection",
-       "number": "4",
-       "text": "a local authority;",
-       "pdf_page": 7,
-       "children": [
+         "pdf_page": 6,
+         "children": [
+          {
+           "id": "apprentices-1961/s2/2/i/1",
+           "kind": "paragraph",
+           "number": "1",
+           "text": "the Government or a department of the Government;",
+           "pdf_page": 6
+          },
+          {
+           "id": "apprentices-1961/s2/2/i/2",
+           "kind": "paragraph",
+           "number": "2",
+           "text": "a Government company as defined in section 617 of the Companies Act, 1956 (1 of 1956);",
+           "pdf_page": 7
+          },
+          {
+           "id": "apprentices-1961/s2/2/i/3",
+           "kind": "paragraph",
+           "number": "3",
+           "text": "a corporation (including a co-operative society) established by or under a Central, Provincial or State Act, which is owned, controlled or managed by the Government;",
+           "pdf_page": 7
+          },
+          {
+           "id": "apprentices-1961/s2/2/i/4",
+           "kind": "paragraph",
+           "number": "4",
+           "text": "a local authority;",
+           "pdf_page": 7
+          }
+         ]
+        },
         {
-         "id": "apprentices-1961/s2/4/j",
+         "id": "apprentices-1961/s2/2/j",
          "kind": "clause",
          "number": "j",
          "text": "“graduate or technician apprentice” means an apprentice who holds, or is undergoing training in order that he may hold a degree or diploma in engineering or non-engineering or technology or equivalent qualification granted by any institution recognised by the Government and undergoes apprenticeship training in any designated trade;",
@@ -536,14 +536,14 @@
          ]
         },
         {
-         "id": "apprentices-1961/s2/4/k",
+         "id": "apprentices-1961/s2/2/k",
          "kind": "clause",
          "number": "k",
          "text": "“industry” means any industry or business in which any trade, occupation or subject field in engineering or non-engineering or technology or any vocational course may be specified as a designated trade or optional trade or both;",
          "pdf_page": 7
         },
         {
-         "id": "apprentices-1961/s2/4/l",
+         "id": "apprentices-1961/s2/2/l",
          "kind": "clause",
          "number": "l",
          "text": "“National Council” means the National Council for Training in Vocational Trades established by the resolution of the Government of India in the Ministry of Labour (Directorate General of Resettlement and Employment) No. TR/E.P.24/56, dated the 21st August, 1956; and re-named as the National Council for Vocational Training by the resolution of the Government of India in the Ministry of Labour (Directorate-General of Employment and Training) No. DGET/12/21/80-TC, dated the 30th September, 1981;",
@@ -553,7 +553,7 @@
          ]
         },
         {
-         "id": "apprentices-1961/s2/4/ll",
+         "id": "apprentices-1961/s2/2/ll",
          "kind": "clause",
          "number": "ll",
          "text": "“optional trade” means any trade or occupation or any subject field in engineering or non-engineering or technology or any vocational course as may be determined by the employer for the purposes of this Act;",
@@ -563,21 +563,21 @@
          ]
         },
         {
-         "id": "apprentices-1961/s2/4/lll",
+         "id": "apprentices-1961/s2/2/lll",
          "kind": "clause",
          "number": "lll",
          "text": "“portal-site” means a website of the Central Government for exchange of information under this Act;",
          "pdf_page": 7
         },
         {
-         "id": "apprentices-1961/s2/4/m",
+         "id": "apprentices-1961/s2/2/m",
          "kind": "clause",
          "number": "m",
          "text": "“prescribed” means prescribed by rules made under this Act;",
          "pdf_page": 7
         },
         {
-         "id": "apprentices-1961/s2/4/mm",
+         "id": "apprentices-1961/s2/2/mm",
          "kind": "clause",
          "number": "mm",
          "text": "“Regional Board” means any Board of Apprenticeship Training registered under the Societies Registration Act, 1860 (21 of 1860) at Bombay, Calcutta, Madras or Kanpur;",
@@ -587,28 +587,28 @@
          ]
         },
         {
-         "id": "apprentices-1961/s2/4/n",
+         "id": "apprentices-1961/s2/2/n",
          "kind": "clause",
          "number": "n",
          "text": "“State” includes a Union territory;",
          "pdf_page": 7
         },
         {
-         "id": "apprentices-1961/s2/4/o",
+         "id": "apprentices-1961/s2/2/o",
          "kind": "clause",
          "number": "o",
          "text": "“State Council” means a State Council for Training in Vocational Trades established by the State Government;",
          "pdf_page": 7
         },
         {
-         "id": "apprentices-1961/s2/4/p",
+         "id": "apprentices-1961/s2/2/p",
          "kind": "clause",
          "number": "p",
          "text": "“State Government” in relation to a Union territory means the Administrator thereof;",
          "pdf_page": 7
         },
         {
-         "id": "apprentices-1961/s2/4/pp",
+         "id": "apprentices-1961/s2/2/pp",
          "kind": "clause",
          "number": "pp",
          "text": "“technician (vocational) apprentice” means an apprentice who holds or is undergoing training in order that he may hold a certificate in vocational course involving two years of study after the completion of the secondary stage of school education recognised by the All-India Council and undergoes apprenticeship training in any designated trade;",
@@ -619,7 +619,7 @@
          ]
         },
         {
-         "id": "apprentices-1961/s2/4/q",
+         "id": "apprentices-1961/s2/2/q",
          "kind": "clause",
          "number": "q",
          "text": "“trade apprentice” means an apprentice who undergoes apprenticeship training in any designated trade;",
@@ -629,7 +629,7 @@
          ]
         },
         {
-         "id": "apprentices-1961/s2/4/qa",
+         "id": "apprentices-1961/s2/2/qa",
          "kind": "clause",
          "number": "qa",
          "text": "“warning” means a written notice issued cautioning the employer or establishment or any other person that continued or repeated non-compliance with the provisions of this Act or the rules made thereunder in such manner and format as may be prescribed;",
@@ -639,7 +639,7 @@
          ]
         },
         {
-         "id": "apprentices-1961/s2/4/r",
+         "id": "apprentices-1961/s2/2/r",
          "kind": "clause",
          "number": "r",
          "text": "“worker” means any person working in the premises of the employer, who is employed for wages in any kind of work either directly or through any agency including a contractor and who gets his wages directly or indirectly from the employer but shall not include an apprentice referred to in clause (aa).",
@@ -750,14 +750,7 @@
        "id": "apprentices-1961/s3b/2",
        "kind": "subsection",
        "number": "2",
-       "text": "The number of training places to be reserved for the Other Backward Classes under sub-section",
-       "pdf_page": 8
-      },
-      {
-       "id": "apprentices-1961/s3b/1-2",
-       "kind": "subsection",
-       "number": "1",
-       "text": "shall be such as may be prescribed, having regard to the population of the Other Backward Classes in the State concerned.",
+       "text": "The number of training places to be reserved for the Other Backward Classes under sub-section (1) shall be such as may be prescribed, having regard to the population of the Other Backward Classes in the State concerned.",
        "pdf_page": 8
       }
      ]
@@ -1212,7 +1205,7 @@
        "id": "apprentices-1961/s11/b",
        "kind": "clause",
        "number": "b",
-       "text": "if the employer is not himself qualified in the trade, to ensure that a personwho possesses the prescribed qualifications is placed in charge of the training of the apprentice;",
+       "text": "if the employer is not himself qualified in the trade, to ensure that a person who possesses the prescribed qualifications is placed in charge of the training of the apprentice;",
        "pdf_page": 15,
        "amendment_notes": [
         "Subs. by Act 27 of 1973, s. 12, for “duly qualified” (w.e.f. 1-12-1974).",
@@ -2173,7 +2166,7 @@
        "id": "apprentices-1961/s31a/3",
        "kind": "subsection",
        "number": "3",
-       "text": "An appeal may be admitted after the expiry ofthe period of thirty days if the appellant satisfies the appellate authority that he had sufficient cause for not preferring the appeal within that period.",
+       "text": "An appeal may be admitted after the expiry of the period of thirty days if the appellant satisfies the appellate authority that he had sufficient cause for not preferring the appeal within that period.",
        "pdf_page": 22
       },
       {

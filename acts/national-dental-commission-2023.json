@@ -791,35 +791,37 @@
          "kind": "subclause",
          "number": "iv",
          "text": "the President and Members of Autonomous Boards referred to in section 16, on the recommendation of a Search-cum-Selection Committee consisting of—",
-         "pdf_page": 9
-        },
-        {
-         "id": "national-dental-commission-2023/s5/1/a",
-         "kind": "clause",
-         "number": "a",
-         "text": "the Cabinet Secretary—Chairperson;",
-         "pdf_page": 9
-        },
-        {
-         "id": "national-dental-commission-2023/s5/1/b",
-         "kind": "clause",
-         "number": "b",
-         "text": "three experts, possessing outstanding qualifications and experience of not less than twenty-five years in the field of dental education, public health education and health research, to be nominated by the Central Government, in such manner as may be prescribed—Members;",
-         "pdf_page": 9
-        },
-        {
-         "id": "national-dental-commission-2023/s5/1/c",
-         "kind": "clause",
-         "number": "c",
-         "text": "one person, possessing outstanding qualifications and experience of not less than twenty-five years in the field of management or law or economics or science and technology, to be nominated by the Central Government, in such manner as may be prescribed—Member;",
-         "pdf_page": 10
-        },
-        {
-         "id": "national-dental-commission-2023/s5/1/d",
-         "kind": "clause",
-         "number": "d",
-         "text": "the Secretary to the Government of India in charge of the Ministry of Health and Family Welfare, to be the Convener—Member.",
-         "pdf_page": 10
+         "pdf_page": 9,
+         "children": [
+          {
+           "id": "national-dental-commission-2023/s5/1/iv/a",
+           "kind": "paragraph",
+           "number": "a",
+           "text": "the Cabinet Secretary—Chairperson;",
+           "pdf_page": 9
+          },
+          {
+           "id": "national-dental-commission-2023/s5/1/iv/b",
+           "kind": "paragraph",
+           "number": "b",
+           "text": "three experts, possessing outstanding qualifications and experience of not less than twenty-five years in the field of dental education, public health education and health research, to be nominated by the Central Government, in such manner as may be prescribed—Members;",
+           "pdf_page": 9
+          },
+          {
+           "id": "national-dental-commission-2023/s5/1/iv/c",
+           "kind": "paragraph",
+           "number": "c",
+           "text": "one person, possessing outstanding qualifications and experience of not less than twenty-five years in the field of management or law or economics or science and technology, to be nominated by the Central Government, in such manner as may be prescribed—Member;",
+           "pdf_page": 10
+          },
+          {
+           "id": "national-dental-commission-2023/s5/1/iv/d",
+           "kind": "paragraph",
+           "number": "d",
+           "text": "the Secretary to the Government of India in charge of the Ministry of Health and Family Welfare, to be the Convener—Member.",
+           "pdf_page": 10
+          }
+         ]
         }
        ]
       },

@@ -159,58 +159,60 @@
        "kind": "subclause",
        "number": "i",
        "text": "in relation to any person subject to the Army Act, 1950 (45 of 1950), moneys due as military debts, namely, sums due in respect of or of any advance in respect of—",
-       "pdf_page": 4
-      },
-      {
-       "id": "army-air-force-disposal-private-property-1950/s2/3/a",
-       "kind": "clause",
-       "number": "a",
-       "text": "quarters;",
-       "pdf_page": 4
-      },
-      {
-       "id": "army-air-force-disposal-private-property-1950/s2/3/b",
-       "kind": "clause",
-       "number": "b",
-       "text": "mess, band and other regimental accounts;",
-       "pdf_page": 4
-      },
-      {
-       "id": "army-air-force-disposal-private-property-1950/s2/3/c",
-       "kind": "clause",
-       "number": "c",
-       "text": "military clothing, appointments and equipments, not exceeding a sum equal to three months’ pay of the deceased and having become due within eighteen months before the date of his death; and",
        "pdf_page": 4,
        "children": [
         {
-         "id": "army-air-force-disposal-private-property-1950/s2/3/c/ii",
-         "kind": "subclause",
-         "number": "ii",
-         "text": "in relation to any person subject to the Air Force Act, 1950 (45 of 1950), moneys due as air force debts, namely, sums due in respect of or of any advance in respect of—",
+         "id": "army-air-force-disposal-private-property-1950/s2/3/i/a",
+         "kind": "paragraph",
+         "number": "a",
+         "text": "quarters;",
+         "pdf_page": 4
+        },
+        {
+         "id": "army-air-force-disposal-private-property-1950/s2/3/i/b",
+         "kind": "paragraph",
+         "number": "b",
+         "text": "mess, band and other regimental accounts;",
+         "pdf_page": 4
+        },
+        {
+         "id": "army-air-force-disposal-private-property-1950/s2/3/i/c",
+         "kind": "paragraph",
+         "number": "c",
+         "text": "military clothing, appointments and equipments, not exceeding a sum equal to three months’ pay of the deceased and having become due within eighteen months before the date of his death; and",
          "pdf_page": 4
         }
        ]
       },
       {
-       "id": "army-air-force-disposal-private-property-1950/s2/3/a-2",
-       "kind": "clause",
-       "number": "a",
-       "text": "quarters;",
-       "pdf_page": 4
-      },
-      {
-       "id": "army-air-force-disposal-private-property-1950/s2/3/b-2",
-       "kind": "clause",
-       "number": "b",
-       "text": "mess, band and other service accounts;",
-       "pdf_page": 4
-      },
-      {
-       "id": "army-air-force-disposal-private-property-1950/s2/3/c-2",
-       "kind": "clause",
-       "number": "c",
-       "text": "air force clothing, appointments and equipments, not exceeding a sum equal to three months’ pay of the deceased and having become due within eighteen months before the date of his death;",
-       "pdf_page": 4
+       "id": "army-air-force-disposal-private-property-1950/s2/3/ii",
+       "kind": "subclause",
+       "number": "ii",
+       "text": "in relation to any person subject to the Air Force Act, 1950 (45 of 1950), moneys due as air force debts, namely, sums due in respect of or of any advance in respect of—",
+       "pdf_page": 4,
+       "children": [
+        {
+         "id": "army-air-force-disposal-private-property-1950/s2/3/ii/a",
+         "kind": "paragraph",
+         "number": "a",
+         "text": "quarters;",
+         "pdf_page": 4
+        },
+        {
+         "id": "army-air-force-disposal-private-property-1950/s2/3/ii/b",
+         "kind": "paragraph",
+         "number": "b",
+         "text": "mess, band and other service accounts;",
+         "pdf_page": 4
+        },
+        {
+         "id": "army-air-force-disposal-private-property-1950/s2/3/ii/c",
+         "kind": "paragraph",
+         "number": "c",
+         "text": "air force clothing, appointments and equipments, not exceeding a sum equal to three months’ pay of the deceased and having become due within eighteen months before the date of his death;",
+         "pdf_page": 4
+        }
+       ]
       }
      ]
     },

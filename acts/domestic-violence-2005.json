@@ -446,60 +446,62 @@
          "kind": "subclause",
          "number": "iii",
          "text": "“verbal and emotional abuse” includes—",
-         "pdf_page": 6
-        }
-       ]
-      },
-      {
-       "id": "domestic-violence-2005/s3/a-2",
-       "kind": "clause",
-       "number": "a",
-       "text": "insults, ridicule, humiliation, name calling and insults or ridicule specially with regard to not having a child or a male child; and",
-       "pdf_page": 6
-      },
-      {
-       "id": "domestic-violence-2005/s3/b-2",
-       "kind": "clause",
-       "number": "b",
-       "text": "repeated threats to cause physical pain to any person in whom the aggrieved person is interested;",
-       "pdf_page": 6,
-       "children": [
+         "pdf_page": 6,
+         "children": [
+          {
+           "id": "domestic-violence-2005/s3/d/iii/a",
+           "kind": "paragraph",
+           "number": "a",
+           "text": "insults, ridicule, humiliation, name calling and insults or ridicule specially with regard to not having a child or a male child; and",
+           "pdf_page": 6
+          },
+          {
+           "id": "domestic-violence-2005/s3/d/iii/b",
+           "kind": "paragraph",
+           "number": "b",
+           "text": "repeated threats to cause physical pain to any person in whom the aggrieved person is interested;",
+           "pdf_page": 6
+          }
+         ]
+        },
         {
-         "id": "domestic-violence-2005/s3/b-2/iv",
+         "id": "domestic-violence-2005/s3/d/iv",
          "kind": "subclause",
          "number": "iv",
          "text": "“economic abuse” includes—",
-         "pdf_page": 6
-        }
-       ]
-      },
-      {
-       "id": "domestic-violence-2005/s3/a-3",
-       "kind": "clause",
-       "number": "a",
-       "text": "deprivation of all or any economic or financial resources to which the aggrieved person is entitled under any law or custom whether payable under an order of a court or otherwise or which the aggrieved person requires out of necessity including, but not limited to, household necessities for the aggrieved person and her children, if any, stridhan, property, jointly or separately owned by the aggrieved person, payment of rental related to the shared house hold and maintenance;",
-       "pdf_page": 6
-      },
-      {
-       "id": "domestic-violence-2005/s3/b-3",
-       "kind": "clause",
-       "number": "b",
-       "text": "disposal of household effects, any alienation of assets whether movable or immovable, valuables, shares, securities, bonds and the like or other property in which the aggrieved person has an interest or is entitled to use by virtue of the domestic relationship or which may be reasonably required by the aggrieved person or her children or her stridhan or any other property jointly or separately held by the aggrieved person; and",
-       "pdf_page": 7
-      },
-      {
-       "id": "domestic-violence-2005/s3/c-2",
-       "kind": "clause",
-       "number": "c",
-       "text": "prohibition or restriction to continued access to resources or facilities which the aggrieved person is entitled to use or enjoy by virtue of the domestic relationship including access to the shared household.",
-       "pdf_page": 7,
-       "children": [
-        {
-         "id": "domestic-violence-2005/s3/c-2/explanation-ii",
-         "kind": "explanation",
-         "number": "II",
-         "text": "For the purpose of determining whether any act, omission, commission or conduct of the respondent constitutes “domestic violence” under this section, the overall facts and circumstances of the case shall be taken into consideration.",
-         "pdf_page": 7
+         "pdf_page": 6,
+         "children": [
+          {
+           "id": "domestic-violence-2005/s3/d/iv/a",
+           "kind": "paragraph",
+           "number": "a",
+           "text": "deprivation of all or any economic or financial resources to which the aggrieved person is entitled under any law or custom whether payable under an order of a court or otherwise or which the aggrieved person requires out of necessity including, but not limited to, household necessities for the aggrieved person and her children, if any, stridhan, property, jointly or separately owned by the aggrieved person, payment of rental related to the shared house hold and maintenance;",
+           "pdf_page": 6
+          },
+          {
+           "id": "domestic-violence-2005/s3/d/iv/b",
+           "kind": "paragraph",
+           "number": "b",
+           "text": "disposal of household effects, any alienation of assets whether movable or immovable, valuables, shares, securities, bonds and the like or other property in which the aggrieved person has an interest or is entitled to use by virtue of the domestic relationship or which may be reasonably required by the aggrieved person or her children or her stridhan or any other property jointly or separately held by the aggrieved person; and",
+           "pdf_page": 7
+          },
+          {
+           "id": "domestic-violence-2005/s3/d/iv/c",
+           "kind": "paragraph",
+           "number": "c",
+           "text": "prohibition or restriction to continued access to resources or facilities which the aggrieved person is entitled to use or enjoy by virtue of the domestic relationship including access to the shared household.",
+           "pdf_page": 7,
+           "children": [
+            {
+             "id": "domestic-violence-2005/s3/d/iv/c/explanation-ii",
+             "kind": "explanation",
+             "number": "II",
+             "text": "For the purpose of determining whether any act, omission, commission or conduct of the respondent constitutes “domestic violence” under this section, the overall facts and circumstances of the case shall be taken into consideration.",
+             "pdf_page": 7
+            }
+           ]
+          }
+         ]
         }
        ]
       }
@@ -701,7 +703,7 @@
          "id": "domestic-violence-2005/s9/1/h",
          "kind": "clause",
          "number": "h",
-         "text": "to ensure that the order for monetary relief under section 20 is complied with and executed, in accordance with the procedure prescribed under the Code of Criminal Procedure, 1973 (2 of1974);",
+         "text": "to ensure that the order for monetary relief under section 20 is complied with and executed, in accordance with the procedure prescribed under the Code of Criminal Procedure, 1973 (2 of 1974);",
          "pdf_page": 8
         },
         {
@@ -770,7 +772,7 @@
        "id": "domestic-violence-2005/s10/3",
        "kind": "subsection",
        "number": "3",
-       "text": "No suit, prosecution or other legal proceeding shall lie against any service provider or any member of the service provider who is, or who is deemed to be, acting or purporting to act under this Act, for anything which is in good faith done or intended to be done in the exercise of powers or discharge of functions under this Act towards the prevention of the commission ofdomestic violence.",
+       "text": "No suit, prosecution or other legal proceeding shall lie against any service provider or any member of the service provider who is, or who is deemed to be, acting or purporting to act under this Act, for anything which is in good faith done or intended to be done in the exercise of powers or discharge of functions under this Act towards the prevention of the commission of domestic violence.",
        "pdf_page": 8
       }
      ]
@@ -1527,7 +1529,7 @@
        "id": "domestic-violence-2005/s37/2",
        "kind": "subsection",
        "number": "2",
-       "text": "In particular, and without prejudice to the generality of the foregoing power, such rules may provide for all or any ofthe following matters, namely:—",
+       "text": "In particular, and without prejudice to the generality of the foregoing power, such rules may provide for all or any of the following matters, namely:—",
        "pdf_page": 13,
        "children": [
         {
@@ -1562,7 +1564,7 @@
          "id": "domestic-violence-2005/s37/2/e",
          "kind": "clause",
          "number": "e",
-         "text": "the form in which a complaint is to be filed under clause (d) ofsub-section (1) of section 9;",
+         "text": "the form in which a complaint is to be filed under clause (d) of sub-section (1) of section 9;",
          "pdf_page": 14
         },
         {

@@ -227,21 +227,23 @@
      "kind": "clause",
      "number": "c",
      "text": "“District Magistrate”, in relation to any area for which a Commissioner of Police has been appointed, means the Commissioner of Police thereof and includes—",
-     "pdf_page": 2
-    },
-    {
-     "id": "explosives-1884/s4/a-2",
-     "kind": "clause",
-     "number": "a",
-     "text": "any such Deputy Commissioner of Police, exercising jurisdiction over the whole or any part of such area, as may be specified by the State Government in this behalf in relation to such area or part; and",
-     "pdf_page": 2
-    },
-    {
-     "id": "explosives-1884/s4/b-2",
-     "kind": "clause",
-     "number": "b",
-     "text": "an Additional District Magistrate;",
-     "pdf_page": 2
+     "pdf_page": 2,
+     "children": [
+      {
+       "id": "explosives-1884/s4/c/a",
+       "kind": "paragraph",
+       "number": "a",
+       "text": "any such Deputy Commissioner of Police, exercising jurisdiction over the whole or any part of such area, as may be specified by the State Government in this behalf in relation to such area or part; and",
+       "pdf_page": 2
+      },
+      {
+       "id": "explosives-1884/s4/c/b",
+       "kind": "paragraph",
+       "number": "b",
+       "text": "an Additional District Magistrate;",
+       "pdf_page": 2
+      }
+     ]
     },
     {
      "id": "explosives-1884/s4/d",
@@ -269,58 +271,60 @@
      "kind": "clause",
      "number": "g",
      "text": "“master”,—",
-     "pdf_page": 3
-    },
-    {
-     "id": "explosives-1884/s4/a-3",
-     "kind": "clause",
-     "number": "a",
-     "text": "in relation to any vessel or aircraft means any person, other than a pilot, harbour master, assistant harbour master or berthing master, having for the time being the charge or control of such vessel or aircraft, as the ease may be; and",
-     "pdf_page": 3
-    },
-    {
-     "id": "explosives-1884/s4/b-3",
-     "kind": "clause",
-     "number": "b",
-     "text": "in relation to any boat belonging to a ship, means the master of that ship;",
-     "pdf_page": 3
+     "pdf_page": 3,
+     "children": [
+      {
+       "id": "explosives-1884/s4/g/a",
+       "kind": "paragraph",
+       "number": "a",
+       "text": "in relation to any vessel or aircraft means any person, other than a pilot, harbour master, assistant harbour master or berthing master, having for the time being the charge or control of such vessel or aircraft, as the ease may be; and",
+       "pdf_page": 3
+      },
+      {
+       "id": "explosives-1884/s4/g/b",
+       "kind": "paragraph",
+       "number": "b",
+       "text": "in relation to any boat belonging to a ship, means the master of that ship;",
+       "pdf_page": 3
+      }
+     ]
     },
     {
      "id": "explosives-1884/s4/h",
      "kind": "clause",
      "number": "h",
      "text": "“manufacture” in relation to an explosive includes the process of—",
-     "pdf_page": 3
-    },
-    {
-     "id": "explosives-1884/s4/1",
-     "kind": "subsection",
-     "number": "1",
-     "text": "dividing the explosive into its component parts or otherwise breaking up or unmaking the explosive, or making fit for use any damaged explosive; and",
-     "pdf_page": 3
-    },
-    {
-     "id": "explosives-1884/s4/2",
-     "kind": "subsection",
-     "number": "2",
-     "text": "re-making, altering or repairing the explosive;",
      "pdf_page": 3,
      "children": [
       {
-       "id": "explosives-1884/s4/2/i",
-       "kind": "subclause",
-       "number": "i",
-       "text": "“prescribed- means prescribed by rules made under this Act;",
+       "id": "explosives-1884/s4/h/1",
+       "kind": "paragraph",
+       "number": "1",
+       "text": "dividing the explosive into its component parts or otherwise breaking up or unmaking the explosive, or making fit for use any damaged explosive; and",
        "pdf_page": 3
       },
       {
-       "id": "explosives-1884/s4/2/j",
-       "kind": "clause",
-       "number": "j",
-       "text": "“vessel” includes any ship, boat, sailing vessel, or other description of vessel used in navigation whether propelled by oars or otherwise and anything made for the conveyance, mainly by water, of human beings or of goods and a caisson.",
+       "id": "explosives-1884/s4/h/2",
+       "kind": "paragraph",
+       "number": "2",
+       "text": "re-making, altering or repairing the explosive;",
        "pdf_page": 3
       }
      ]
+    },
+    {
+     "id": "explosives-1884/s4/i",
+     "kind": "clause",
+     "number": "i",
+     "text": "“prescribed- means prescribed by rules made under this Act;",
+     "pdf_page": 3
+    },
+    {
+     "id": "explosives-1884/s4/j",
+     "kind": "clause",
+     "number": "j",
+     "text": "“vessel” includes any ship, boat, sailing vessel, or other description of vessel used in navigation whether propelled by oars or otherwise and anything made for the conveyance, mainly by water, of human beings or of goods and a caisson.",
+     "pdf_page": 3
     }
    ]
   },
@@ -335,7 +339,7 @@
      "id": "explosives-1884/s5/1",
      "kind": "subsection",
      "number": "1",
-     "text": "The Central Government may for any part of India, make rules consistent with this Act to regulate or prohibit, except under and in accordance with the conditions of a licence granted as provided by those rules, the manufacture, possession, use, sale, transport, import and export of explosives, or any specified class of explosives.",
+     "text": "The Central Government may for any part of India, make rules consistent with this Act to regulate or prohibit, except under and in accordance with the conditions of a licence granted as provided by those rules, the manuf acture, possession, use, sale, transport, import and export of explosives, or any specified class of explosives.",
      "pdf_page": 3,
      "amendment_notes": [
       "Subs. by Act 3 of 1951, s. 3 and Schedule, for “Part A States and Part C States” (w.e.f. 1-4-1951).",
@@ -536,46 +540,46 @@
        "kind": "subclause",
        "number": "iv",
        "text": "whose licence under this Act has been cancelled, whether before Or after the commencement of the Indian Explosives (Amendment) Act, 1978 (32 of 1978), for contravention of the provisions of this Act or of the rules made thereunder, at any time during a period of five years from the date of cancellation of such licence, shall,—",
-       "pdf_page": 5
+       "pdf_page": 5,
+       "children": [
+        {
+         "id": "explosives-1884/s6a/a/iv/1",
+         "kind": "paragraph",
+         "number": "1",
+         "text": "manufacture, sell, transport, import or export any explosive, or",
+         "pdf_page": 5
+        },
+        {
+         "id": "explosives-1884/s6a/a/iv/2",
+         "kind": "paragraph",
+         "number": "2",
+         "text": "possess any such explosive as the Central Government may, having regard to the nature thereof, by notification in the Official Gazette, specify;",
+         "pdf_page": 5
+        }
+       ]
       }
      ]
     },
     {
-     "id": "explosives-1884/s6a/1",
-     "kind": "subsection",
-     "number": "1",
-     "text": "manufacture, sell, transport, import or export any explosive, or",
-     "pdf_page": 5
-    },
-    {
-     "id": "explosives-1884/s6a/2",
-     "kind": "subsection",
-     "number": "2",
-     "text": "possess any such explosive as the Central Government may, having regard to the nature thereof, by notification in the Official Gazette, specify;",
+     "id": "explosives-1884/s6a/b",
+     "kind": "clause",
+     "number": "b",
+     "text": "no person shall sell, deliver or despatch any explosive to a person whom he knows or has reason to believe at the time of such sale, delivery or despatch,—",
      "pdf_page": 5,
      "children": [
       {
-       "id": "explosives-1884/s6a/2/b",
-       "kind": "clause",
-       "number": "b",
-       "text": "no person shall sell, deliver or despatch any explosive to a person whom he knows or has reason to believe at the time of such sale, delivery or despatch,—",
-       "pdf_page": 5,
-       "children": [
-        {
-         "id": "explosives-1884/s6a/2/b/i",
-         "kind": "subclause",
-         "number": "i",
-         "text": "to be prohibited under clause (a) to manufacture, sell, transport, import, export or possess such explosive, or",
-         "pdf_page": 5
-        },
-        {
-         "id": "explosives-1884/s6a/2/b/ii",
-         "kind": "subclause",
-         "number": "ii",
-         "text": "to be of unsound mind.",
-         "pdf_page": 5
-        }
-       ]
+       "id": "explosives-1884/s6a/b/i",
+       "kind": "subclause",
+       "number": "i",
+       "text": "to be prohibited under clause (a) to manufacture, sell, transport, import, export or possess such explosive, or",
+       "pdf_page": 5
+      },
+      {
+       "id": "explosives-1884/s6a/b/ii",
+       "kind": "subclause",
+       "number": "ii",
+       "text": "to be of unsound mind.",
+       "pdf_page": 5
       }
      ]
     }
@@ -724,7 +728,7 @@
      "id": "explosives-1884/s6e/1",
      "kind": "subsection",
      "number": "1",
-     "text": "The licensing authority may vary the conditions subject to which a licence has been granted except such of them as have been prescribed and may for that purpose require the holder of licence by notice in writing to deliver-up the licence to it within such time asmay be specified in the notice.",
+     "text": "The licensing authority may vary the conditions subject to which a licence has been granted except such of them as have been prescribed and may for that purpose require the holder of licence by notice in writing to deliver-up the licence to it within such time as may be specified in the notice.",
      "pdf_page": 6
     },
     {
@@ -811,7 +815,7 @@
      "id": "explosives-1884/s6e/7",
      "kind": "subsection",
      "number": "7",
-     "text": "An order of suspension or revocation under sub-section (6) mayalso be made by an appellate court or by the High Court when exercising its powers of revision.",
+     "text": "An order of suspension or revocation under sub-section (6) may also be made by an appellate court or by the High Court when exercising its powers of revision.",
      "pdf_page": 6
     },
     {
@@ -1266,7 +1270,7 @@
     {
      "id": "explosives-1884/s9c/explanation-1",
      "kind": "explanation",
-     "text": "Forthe purposes of this section,— (a) “company”means any bodycorporate, and includes a firm or other association of individuals; and (b) “director”, in relation to a firm, Means a partner in the firm.",
+     "text": "For the purposes of this section,— (a) “company”means any bodycorporate, and includes a firm or other association of individuals; and (b) “director”, in relation to a firm, Means a partner in the firm.",
      "pdf_page": 10
     }
    ]

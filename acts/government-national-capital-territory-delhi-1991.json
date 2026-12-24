@@ -1902,21 +1902,23 @@
        "kind": "clause",
        "number": "i",
        "text": "“Group ‘A’ officers” means the officers serving in the affairs of the Government of National Capital Territory of Delhi—",
-       "pdf_page": 18
-      },
-      {
-       "id": "government-national-capital-territory-delhi-1991/s45a/a-2",
-       "kind": "clause",
-       "number": "a",
-       "text": "belonging to All India Services, except the officers of the Indian Police Service;",
-       "pdf_page": 18
-      },
-      {
-       "id": "government-national-capital-territory-delhi-1991/s45a/b-2",
-       "kind": "clause",
-       "number": "b",
-       "text": "who are classified as Group ‘A’ officers, under rule 4 of the Central Civil Services (Classification, Control and Appeal) Rules, 1965, but shall not include the officers who are serving in connection with any subject matter, whether fully or in part connected with Entries 1, 2 and 18 of List II of the Seventh Schedule to the Constitution, and Entries 64, 65 and 66 of List II of the Seventh Schedule to the Constitution insofar as they relate to Entries 1, 2 and 18 or any other subject matter which is connected therewith or incidental thereto;",
-       "pdf_page": 18
+       "pdf_page": 18,
+       "children": [
+        {
+         "id": "government-national-capital-territory-delhi-1991/s45a/i/a",
+         "kind": "paragraph",
+         "number": "a",
+         "text": "belonging to All India Services, except the officers of the Indian Police Service;",
+         "pdf_page": 18
+        },
+        {
+         "id": "government-national-capital-territory-delhi-1991/s45a/i/b",
+         "kind": "paragraph",
+         "number": "b",
+         "text": "who are classified as Group ‘A’ officers, under rule 4 of the Central Civil Services (Classification, Control and Appeal) Rules, 1965, but shall not include the officers who are serving in connection with any subject matter, whether fully or in part connected with Entries 1, 2 and 18 of List II of the Seventh Schedule to the Constitution, and Entries 64, 65 and 66 of List II of the Seventh Schedule to the Constitution insofar as they relate to Entries 1, 2 and 18 or any other subject matter which is connected therewith or incidental thereto;",
+         "pdf_page": 18
+        }
+       ]
       },
       {
        "id": "government-national-capital-territory-delhi-1991/s45a/j",
@@ -2797,8 +2799,8 @@
      "id": "government-national-capital-territory-delhi-1991/s55",
      "kind": "section",
      "number": "55",
-     "heading": "Amendment of section 27A ofAct 43 of 1950",
-     "text": "Rep. by the Repealing and Amending Act, 2001 (30 of2001), s. 2 and the Sch. I (w.e.f. 3-9-2001).",
+     "heading": "Amendment of section 27A of Act 43 of 1950",
+     "text": "Rep. by the Repealing and Amending Act, 2001 (30 of 2001), s. 2 and the Sch. I (w.e.f. 3-9-2001).",
      "pdf_page": 25,
      "status": "repealed"
     },
@@ -2815,7 +2817,7 @@
   {
    "id": "government-national-capital-territory-delhi-1991/sch1",
    "kind": "schedule",
-   "text": "(See Sections 4, 12 and 43) FORMS OF OATHS OR AFFIRMATIONS I Form of oath or affirmation to be made by a candidate for election to the Legislative Assembly:— ”I, A. B., having been nominated as a candidate to fill seat in the Legislative Assembly swear in the name ofGod do that I will bear true faith and allegiance to the Constitution of India solemnly affirm as by law established and that I will uphold the sovereignty and integrity of India.” II Form of oath or affirmation to be made by a member of the Legislative Assembly:— ”I, A. B., having been elected a member of the Legislative Assembly do swear in the name ofGod that I will bear true faith and allegiance to the Constitution of India as solemnly affirm by law established, that I will uphold the sovereignty and integrity of India and that I will faithfully discharge the duty upon which I am about to enter.” III Form of oath of office for a member of the Council of Ministers:— swear in the name ofGod ”I, A. B., do that I will bear true faith and allegiance to the solemnly affirm Constitution of India as by law established, that I will uphold the sovereignty and integrity of India, that I will faithfully and conscientiously discharge my duties as a Minister, and that I will do right to all manner of people in accordance with the Constitution and the law without fear or favour, affection or ill-will”. IV Form of oath of secrecy for a member of the Council of Ministers:— swear in the name ofGod ”I, A. B., do that I will not directly or indirectly communicate or solemnly affirm reveal to any person or persons any matter which shall be brought under my consideration or shall become known to me as a Minister except as may be required for the due discharge of my duties as such Minister”.",
+   "text": "(See Sections 4, 12 and 43) FORMS OF OATHS OR AFFIRMATIONS I Form of oath or affirmation to be made by a candidate for election to the Legislative Assembly:— ”I, A. B., having been nominated as a candidate to fill seat in the Legislative Assembly swear in the name of God do that I will bear true faith and allegiance to the Constitution of India solemnly affirm as by law established and that I will uphold the sovereignty and integrity of India.” II Form of oath or affirmation to be made by a member of the Legislative Assembly:— ”I, A. B., having been elected a member of the Legislative Assembly do swear in the name of God that I will bear true faith and allegiance to the Constitution of India as solemnly affirm by law established, that I will uphold the sovereignty and integrity of India and that I will faithfully discharge the duty upon which I am about to enter.” III Form of oath of office for a member of the Council of Ministers:— swear in the name of God ”I, A. B., do that I will bear true faith and allegiance to the solemnly affirm Constitution of India as by law established, that I will uphold the sovereignty and integrity of India, that I will faithfully and conscientiously discharge my duties as a Minister, and that I will do right to all manner of people in accordance with the Constitution and the law without fear or favour, affection or ill-will”. IV Form of oath of secrecy for a member of the Council of Ministers:— swear in the name of God ”I, A. B., do that I will not directly or indirectly communicate or solemnly affirm reveal to any person or persons any matter which shall be brought under my consideration or shall become known to me as a Minister except as may be required for the due discharge of my duties as such Minister”.",
    "pdf_page": 26
   }
  ]

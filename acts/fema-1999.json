@@ -318,18 +318,16 @@
        "kind": "clause",
        "number": "c",
        "text": "“authorised person” means an authorised dealer, money changer, off-shore banking unit or any other person for the time being authorised under sub-section (1) of section 10 to deal in foreign exchange or foreign securities;",
+       "pdf_page": 5
+      },
+      {
+       "id": "fema-1999/s2/cc",
+       "kind": "clause",
+       "number": "cc",
+       "text": "“Authorised Officer” means an officer of the Directorate of Enforcement authorised by the Central Government under section 37A;",
        "pdf_page": 5,
-       "children": [
-        {
-         "id": "fema-1999/s2/c/cc",
-         "kind": "subclause",
-         "number": "cc",
-         "text": "“Authorised Officer” means an officer of the Directorate of Enforcement authorised by the Central Government under section 37A;",
-         "pdf_page": 5,
-         "amendment_notes": [
-          "Ins. by Act 20 of 2015, s. 138 (w.e.f. 9-9-2015)."
-         ]
-        }
+       "amendment_notes": [
+        "Ins. by Act 20 of 2015, s. 138 (w.e.f. 9-9-2015)."
        ]
       },
       {
@@ -607,79 +605,79 @@
            "kind": "paragraph",
            "number": "A",
            "text": "a person who has gone out of India or who stays outside India, in either case—",
-           "pdf_page": 7
+           "pdf_page": 7,
+           "children": [
+            {
+             "id": "fema-1999/s2/v/i/a/a",
+             "kind": "paragraph",
+             "number": "a",
+             "text": "for or on taking up employment outside India, or",
+             "pdf_page": 7
+            },
+            {
+             "id": "fema-1999/s2/v/i/a/b",
+             "kind": "paragraph",
+             "number": "b",
+             "text": "for carrying on outside India a business or vocation outside India, or",
+             "pdf_page": 7
+            },
+            {
+             "id": "fema-1999/s2/v/i/a/c",
+             "kind": "paragraph",
+             "number": "c",
+             "text": "for any other purpose, in such circumstances as would indicate his intention to stay outside India for an uncertain period;",
+             "pdf_page": 7
+            }
+           ]
+          },
+          {
+           "id": "fema-1999/s2/v/i/b",
+           "kind": "paragraph",
+           "number": "B",
+           "text": "a person who has come to or stays in India, in either case, otherwise than—",
+           "pdf_page": 7,
+           "children": [
+            {
+             "id": "fema-1999/s2/v/i/b/a",
+             "kind": "paragraph",
+             "number": "a",
+             "text": "for or on taking up employment in India, or",
+             "pdf_page": 7
+            },
+            {
+             "id": "fema-1999/s2/v/i/b/b",
+             "kind": "paragraph",
+             "number": "b",
+             "text": "for carrying on in India a business or vocation in India, or",
+             "pdf_page": 7
+            },
+            {
+             "id": "fema-1999/s2/v/i/b/c",
+             "kind": "paragraph",
+             "number": "c",
+             "text": "for any other purpose, in such circumstances as would indicate his intention to stay in India for an uncertain period;",
+             "pdf_page": 7
+            }
+           ]
           }
          ]
-        }
-       ]
-      },
-      {
-       "id": "fema-1999/s2/a-2",
-       "kind": "clause",
-       "number": "a",
-       "text": "for or on taking up employment outside India, or",
-       "pdf_page": 7
-      },
-      {
-       "id": "fema-1999/s2/b-2",
-       "kind": "clause",
-       "number": "b",
-       "text": "for carrying on outside India a business or vocation outside India, or",
-       "pdf_page": 7
-      },
-      {
-       "id": "fema-1999/s2/c-2",
-       "kind": "clause",
-       "number": "c",
-       "text": "for any other purpose, in such circumstances as would indicate his intention to stay outside India for an uncertain period;",
-       "pdf_page": 7,
-       "children": [
+        },
         {
-         "id": "fema-1999/s2/c-2/b",
-         "kind": "paragraph",
-         "number": "B",
-         "text": "a person who has come to or stays in India, in either case, otherwise than—",
-         "pdf_page": 7
-        }
-       ]
-      },
-      {
-       "id": "fema-1999/s2/a-3",
-       "kind": "clause",
-       "number": "a",
-       "text": "for or on taking up employment in India, or",
-       "pdf_page": 7
-      },
-      {
-       "id": "fema-1999/s2/b-3",
-       "kind": "clause",
-       "number": "b",
-       "text": "for carrying on in India a business or vocation in India, or",
-       "pdf_page": 7
-      },
-      {
-       "id": "fema-1999/s2/c-3",
-       "kind": "clause",
-       "number": "c",
-       "text": "for any other purpose, in such circumstances as would indicate his intention to stay in India for an uncertain period;",
-       "pdf_page": 7,
-       "children": [
-        {
-         "id": "fema-1999/s2/c-3/ii",
+         "id": "fema-1999/s2/v/ii",
          "kind": "subclause",
          "number": "ii",
          "text": "any person or body corporate registered or incorporated in India,",
          "pdf_page": 7
         },
         {
-         "id": "fema-1999/s2/c-3/iii",
+         "id": "fema-1999/s2/v/iii",
          "kind": "subclause",
          "number": "iii",
          "text": "an office, branch or agency in India owned or controlled by a person resident outside India,",
          "pdf_page": 7
         },
         {
-         "id": "fema-1999/s2/c-3/iv",
+         "id": "fema-1999/s2/v/iv",
          "kind": "subclause",
          "number": "iv",
          "text": "an office, branch or agency outside India owned or controlled by a person resident in India;",
@@ -1813,7 +1811,7 @@
      "kind": "section",
      "number": "22",
      "heading": "Term of office",
-     "text": "Omitted by the Finance Act, 2017 (7 of2017), s. 165 (w.e.f. 26-5-2017).",
+     "text": "Omitted by the Finance Act, 2017 (7 of 2017), s. 165 (w.e.f. 26-5-2017).",
      "pdf_page": 16,
      "status": "omitted"
     },
@@ -1833,7 +1831,7 @@
      "kind": "section",
      "number": "24",
      "heading": "Vacancies",
-     "text": "Omitted by the Finance Act, 2017 (7 of2017), s. 165 (w.e.f. 26-5-2017).",
+     "text": "Omitted by the Finance Act, 2017 (7 of 2017), s. 165 (w.e.f. 26-5-2017).",
      "pdf_page": 16,
      "status": "omitted"
     },
@@ -2294,28 +2292,30 @@
        "kind": "subclause",
        "number": "ii",
        "text": "has been received from any place outside India (duly authenticated by such authority or person and in such manner as may be prescribed) in the course of investigation of any contravention under this Act alleged to have been committed by any person, and such document is tendered in any proceeding under this Act in evidence against him, or against him and any other person who is proceeded against jointly with him, the court or the Adjudicating Authority, as the case may be, shall—",
-       "pdf_page": 19
-      },
-      {
-       "id": "fema-1999/s39/a",
-       "kind": "clause",
-       "number": "a",
-       "text": "presume, unless the contrary is proved, that the signature and every other part of such document which purports to be in the handwriting of any particular person or which the court may reasonably assume to have been signed by, or to be in the handwriting of, any particular person, is in that person’s handwriting, and in the case of a document executed or attested, that it was executed or attested by the person by whom it purports to have been so executed or attested;",
-       "pdf_page": 19
-      },
-      {
-       "id": "fema-1999/s39/b",
-       "kind": "clause",
-       "number": "b",
-       "text": "admit the document in evidence notwithstanding that it is not duly stamped, if such document is otherwise admissible in evidence;",
-       "pdf_page": 19
-      },
-      {
-       "id": "fema-1999/s39/c",
-       "kind": "clause",
-       "number": "c",
-       "text": "in a case falling under clause (i), also presume, unless the contrary is proved, the truth of the contents of such document.",
-       "pdf_page": 19
+       "pdf_page": 19,
+       "children": [
+        {
+         "id": "fema-1999/s39/ii/a",
+         "kind": "paragraph",
+         "number": "a",
+         "text": "presume, unless the contrary is proved, that the signature and every other part of such document which purports to be in the handwriting of any particular person or which the court may reasonably assume to have been signed by, or to be in the handwriting of, any particular person, is in that person’s handwriting, and in the case of a document executed or attested, that it was executed or attested by the person by whom it purports to have been so executed or attested;",
+         "pdf_page": 19
+        },
+        {
+         "id": "fema-1999/s39/ii/b",
+         "kind": "paragraph",
+         "number": "b",
+         "text": "admit the document in evidence notwithstanding that it is not duly stamped, if such document is otherwise admissible in evidence;",
+         "pdf_page": 19
+        },
+        {
+         "id": "fema-1999/s39/ii/c",
+         "kind": "paragraph",
+         "number": "c",
+         "text": "in a case falling under clause (i), also presume, unless the contrary is proved, the truth of the contents of such document.",
+         "pdf_page": 19
+        }
+       ]
       }
      ]
     },

@@ -907,47 +907,47 @@
          "kind": "subclause",
          "number": "iii",
          "text": "any development authority or any other public body in respect of allottees of—",
-         "pdf_page": 10
-        }
-       ]
-      },
-      {
-       "id": "rera-2016/s2/a-2",
-       "kind": "clause",
-       "number": "a",
-       "text": "buildings or apartments, as the case may be, constructed by such authority or body on lands owned by them or placed at their disposal by the Government; or",
-       "pdf_page": 10
-      },
-      {
-       "id": "rera-2016/s2/b-2",
-       "kind": "clause",
-       "number": "b",
-       "text": "plots owned by such authority or body or placed at their disposal by the Government, for the purpose of selling all or some of the apartments or plots; or",
-       "pdf_page": 10,
-       "children": [
+         "pdf_page": 10,
+         "children": [
+          {
+           "id": "rera-2016/s2/zk/iii/a",
+           "kind": "paragraph",
+           "number": "a",
+           "text": "buildings or apartments, as the case may be, constructed by such authority or body on lands owned by them or placed at their disposal by the Government; or",
+           "pdf_page": 10
+          },
+          {
+           "id": "rera-2016/s2/zk/iii/b",
+           "kind": "paragraph",
+           "number": "b",
+           "text": "plots owned by such authority or body or placed at their disposal by the Government, for the purpose of selling all or some of the apartments or plots; or",
+           "pdf_page": 10
+          }
+         ]
+        },
         {
-         "id": "rera-2016/s2/b-2/iv",
+         "id": "rera-2016/s2/zk/iv",
          "kind": "subclause",
          "number": "iv",
          "text": "an apex State level co-operative housing finance society and a primary co-operative housing society which constructs apartments or buildings for its Members or in respect of the allottees of such apartments or buildings; or",
          "pdf_page": 10
         },
         {
-         "id": "rera-2016/s2/b-2/v",
+         "id": "rera-2016/s2/zk/v",
          "kind": "subclause",
          "number": "v",
          "text": "any other person who acts himself as a builder, coloniser, contractor, developer, estate developer or by any other name or claims to be acting as the holder of a power of attorney from the owner of the land on which the building or apartment is constructed or plot is developed for sale; or",
          "pdf_page": 10
         },
         {
-         "id": "rera-2016/s2/b-2/vi",
+         "id": "rera-2016/s2/zk/vi",
          "kind": "subclause",
          "number": "vi",
          "text": "such other person who constructs any building or apartment for sale to the general public.",
          "pdf_page": 10,
          "children": [
           {
-           "id": "rera-2016/s2/b-2/vi/explanation-1",
+           "id": "rera-2016/s2/zk/vi/explanation-1",
            "kind": "explanation",
            "text": "For the purposes of this clause, where the person who constructs or converts a building into apartments or develops a plot for sale and the person who sells apartments or plots are different person, both of them shall be deemed to be the promoters and shall be jointly liable as such for the functions and responsibilities specified under this Act or the rules and regulations made thereunder;",
            "pdf_page": 10
@@ -1460,17 +1460,8 @@
          "id": "rera-2016/s7/4/c",
          "kind": "clause",
          "number": "c",
-         "text": "shall direct the bank holding the project bank account, specified under sub-clause(D) of clause",
-         "pdf_page": 14,
-         "children": [
-          {
-           "id": "rera-2016/s7/4/c/l",
-           "kind": "subclause",
-           "number": "l",
-           "text": "of sub-section (2) of section 4, to freeze the account, and thereafter take such further necessary actions, including consequent de-freezing of the said account, towards facilitating the remaining development works in accordance with the provisions of section 8;",
-           "pdf_page": 14
-          }
-         ]
+         "text": "shall direct the bank holding the project bank account, specified under sub-clause(D) of clause (l) of sub-section (2) of section 4, to freeze the account, and thereafter take such further necessary actions, including consequent de-freezing of the said account, towards facilitating the remaining development works in accordance with the provisions of section 8;",
+         "pdf_page": 14
         },
         {
          "id": "rera-2016/s7/4/d",
@@ -3758,38 +3749,8 @@
       {
        "id": "rera-2016/s56/explanation-1",
        "kind": "explanation",
-       "text": "For the purposes of this section,— (a) “chartered accountant” means a chartered accountant as defined in clause (b) of sub-section",
+       "text": "For the purposes of this section,— (a) “chartered accountant” means a chartered accountant as defined in clause (b) of sub-section (1) of section 2 of the Chartered Accountants Act, 1949 (38 of 1949) or any other law for the time being in force and who has obtained a certificate of practice under sub-section (1) of section 6 of that Act; (b) “company secretary” means a company secretary as defined in clause (c) of sub-section (1) of section 2 of the Company Secretaries Act, 1980 (56 of 1980) or any other law for the time being in force and who has obtained a certificate of practice under sub-section (1) of section 6 of that Act; (c) “cost accountant” means a cost accountant as defined in clause (b) of sub-section (1) of section 2 of the Cost and Works Accountants Act, 1959 (23 of 1959) or any other law for the time being in force and who has obtained a certificate of practice under sub-section (1) of section 6 of that Act; (d) “legal practitioner” means an advocate, vakil or an attorney of any High Court, and includes a pleader in practice.",
        "pdf_page": 30
-      },
-      {
-       "id": "rera-2016/s56/1",
-       "kind": "subsection",
-       "number": "1",
-       "text": "of section 2 of the Chartered Accountants Act, 1949 (38 of 1949) or any other law for the time being in force and who has obtained a certificate of practice under sub-section (1) of section 6 of that Act;",
-       "pdf_page": 30,
-       "children": [
-        {
-         "id": "rera-2016/s56/1/b",
-         "kind": "clause",
-         "number": "b",
-         "text": "“company secretary” means a company secretary as defined in clause (c) of sub-section (1) of section 2 of the Company Secretaries Act, 1980 (56 of 1980) or any other law for the time being in force and who has obtained a certificate of practice under sub-section (1) of section 6 of that Act;",
-         "pdf_page": 30
-        },
-        {
-         "id": "rera-2016/s56/1/c",
-         "kind": "clause",
-         "number": "c",
-         "text": "“cost accountant” means a cost accountant as defined in clause (b) of sub-section (1) of section 2 of the Cost and Works Accountants Act, 1959 (23 of 1959) or any other law for the time being in force and who has obtained a certificate of practice under sub-section (1) of section 6 of that Act;",
-         "pdf_page": 30
-        },
-        {
-         "id": "rera-2016/s56/1/d",
-         "kind": "clause",
-         "number": "d",
-         "text": "“legal practitioner” means an advocate, vakil or an attorney of any High Court, and includes a pleader in practice.",
-         "pdf_page": 31
-        }
-       ]
       }
      ]
     },

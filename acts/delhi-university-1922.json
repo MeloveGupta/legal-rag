@@ -1009,29 +1009,27 @@
       },
       {
        "id": "delhi-university-1922/s17/iiia",
-       "kind": "clause",
+       "kind": "subclause",
        "number": "iiia",
        "text": "the Finance Committee,",
        "pdf_page": 8,
        "amendment_notes": [
         "Ins. by Act 5 of 1952, s. 12."
-       ],
-       "children": [
-        {
-         "id": "delhi-university-1922/s17/iiia/iv",
-         "kind": "subclause",
-         "number": "iv",
-         "text": "the Faculties, and",
-         "pdf_page": 8
-        },
-        {
-         "id": "delhi-university-1922/s17/iiia/v",
-         "kind": "subclause",
-         "number": "v",
-         "text": "such other authorities as may be declared by the Statutes to be authorities of the University.",
-         "pdf_page": 8
-        }
        ]
+      },
+      {
+       "id": "delhi-university-1922/s17/iv",
+       "kind": "subclause",
+       "number": "iv",
+       "text": "the Faculties, and",
+       "pdf_page": 8
+      },
+      {
+       "id": "delhi-university-1922/s17/v",
+       "kind": "subclause",
+       "number": "v",
+       "text": "such other authorities as may be declared by the Statutes to be authorities of the University.",
+       "pdf_page": 8
       }
      ]
     },
@@ -1231,15 +1229,15 @@
          "number": "i",
          "text": "the institution of fellowships, scholarships, studentships, exhibitions, medals and prizes; and",
          "pdf_page": 9
+        },
+        {
+         "id": "delhi-university-1922/s28/hhh/j",
+         "kind": "subclause",
+         "number": "j",
+         "text": "all other matters which by this Act are or may be provided for by the Statutes.",
+         "pdf_page": 9
         }
        ]
-      },
-      {
-       "id": "delhi-university-1922/s28/j",
-       "kind": "clause",
-       "number": "j",
-       "text": "all other matters which by this Act are or may be provided for by the Statutes.",
-       "pdf_page": 9
       }
      ]
     },

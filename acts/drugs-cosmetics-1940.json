@@ -664,34 +664,34 @@
        "amendment_notes": [
         "Subs. by Act 68 of 1982, s. 3, for cl. (h) (w.e.f. 1-2-1983).",
         "Cls. (c), (d) and (e) re-lettered as cls. (g), (h) and (i) respectively by Act 35 of 1960, s. 2 (w.e.f. 16-3-1961)."
+       ],
+       "children": [
+        {
+         "id": "drugs-cosmetics-1940/s3/h/i",
+         "kind": "subclause",
+         "number": "i",
+         "text": "in relation to Ayurvedic, Siddha or Unani Tibb systems of medicine all formulations containing only such ingredients mentioned in the formulae described in the authoritative books of Ayurvedic, Siddha or Unani Tibb systems of medicine specified in the First Schedule, but does not include a medicine which is administered by parenteral route and also a formulation included in the authoritative books as specified in clause (a);",
+         "pdf_page": 8
+        },
+        {
+         "id": "drugs-cosmetics-1940/s3/h/ii",
+         "kind": "subclause",
+         "number": "ii",
+         "text": "in relation to any other systems of medicine, a drug which is a remedy or prescription presented in a form ready for internal or external administration of human beings or animals and which is not included in the edition of the Indian Pharmacopoeia for the time being or any other Pharmacopoeia authorised in this behalf by the Central Government after consultation with the Drugs Technical Adivisory Board constituted under section 5;",
+         "pdf_page": 8
+        }
        ]
       },
       {
        "id": "drugs-cosmetics-1940/s3/i",
        "kind": "clause",
        "number": "i",
-       "text": "in relation to Ayurvedic, Siddha or Unani Tibb systems of medicine all formulations containing only such ingredients mentioned in the formulae described in the authoritative books of Ayurvedic, Siddha or Unani Tibb systems of medicine specified in the First Schedule, but does not include a medicine which is administered by parenteral route and also a formulation included in the authoritative books as specified in clause (a);",
-       "pdf_page": 8
-      },
-      {
-       "id": "drugs-cosmetics-1940/s3/ii",
-       "kind": "clause",
-       "number": "ii",
-       "text": "in relation to any other systems of medicine, a drug which is a remedy or prescription presented in a form ready for internal or external administration of human beings or animals and which is not included in the edition of the Indian Pharmacopoeia for the time being or any other Pharmacopoeia authorised in this behalf by the Central Government after consultation with the Drugs Technical Adivisory Board constituted under section 5;",
+       "text": "“prescribed” means prescribed by rules made under this Act.",
        "pdf_page": 8,
-       "children": [
-        {
-         "id": "drugs-cosmetics-1940/s3/ii/i",
-         "kind": "subclause",
-         "number": "i",
-         "text": "“prescribed” means prescribed by rules made under this Act.",
-         "pdf_page": 8,
-         "amendment_notes": [
-          "Subs. by Act 11 of 1955, s. 2, for original cl. (e).",
-          "Cls. (c), (d) and (e) re-lettered as cls. (g), (h) and (i) respectively by Act 35 of 1960, s. 2 (w.e.f. 16-3-1961).",
-          "Cl. (f) omitted by Act 3 of 1951, s. 3 and Sch."
-         ]
-        }
+       "amendment_notes": [
+        "Subs. by Act 11 of 1955, s. 2, for original cl. (e).",
+        "Cls. (c), (d) and (e) re-lettered as cls. (g), (h) and (i) respectively by Act 35 of 1960, s. 2 (w.e.f. 16-3-1961).",
+        "Cl. (f) omitted by Act 3 of 1951, s. 3 and Sch."
        ]
       }
      ]
@@ -1507,19 +1507,17 @@
          "kind": "clause",
          "number": "c",
          "text": "prescribe, in respect of biological and organometallic compounds, the units or methods of standardisation;",
+         "pdf_page": 14
+        },
+        {
+         "id": "drugs-cosmetics-1940/s12/2/cc",
+         "kind": "clause",
+         "number": "cc",
+         "text": "prescribe under clause (d) of section 9A the colour or colours which a drug may bear or contain for purposes of colouring;",
          "pdf_page": 14,
-         "children": [
-          {
-           "id": "drugs-cosmetics-1940/s12/2/c/cc",
-           "kind": "subclause",
-           "number": "cc",
-           "text": "prescribe under clause (d) of section 9A the colour or colours which a drug may bear or contain for purposes of colouring;",
-           "pdf_page": 14,
-           "amendment_notes": [
-            "Ins. by Act 13 of 1964, s. 10 (w.e.f. 15-9-1964).",
-            "Subs. by Act 68 of 1982, s. 9, for “section 9B” (w.e.f. 1-2-1983)."
-           ]
-          }
+         "amendment_notes": [
+          "Ins. by Act 13 of 1964, s. 10 (w.e.f. 15-9-1964).",
+          "Subs. by Act 68 of 1982, s. 9, for “section 9B” (w.e.f. 1-2-1983)."
          ]
         },
         {
@@ -2460,18 +2458,18 @@
            "number": "iii",
            "text": "stop and search any vehicle, vessel or other conveyance which, he has reason to believe, is being used for carrying any drug or cosmetic in respect of which an offence under this Chapter has been, or is being, committed, and order in writing the person in possession of the drug or cosmetic in respect of which the offence has been, or is being, committed, not to dispose of any stock of such drug or cosmetic for a specified period not exceeding twenty days, or, unless the alleged offence is such that the defect may be removed by the possessor of the drug or cosmetic, seize the stock of such drug or cosmetic and any substance or article by means of which the offence has been, or is being, committed or which may be employed for the commission of such offence;",
            "pdf_page": 21
-          },
-          {
-           "id": "drugs-cosmetics-1940/s22/1/c/cc",
-           "kind": "subclause",
-           "number": "cc",
-           "text": "examine any record, register, document or any other material object found with any person, or in any place, vehicle, vessel or other conveyance referred to in clause (c), and seize the same if he has reason to believe that it may furnish evidence of the commission of an offence punishable under this Act or the rules made thereunder;",
-           "pdf_page": 21,
-           "amendment_notes": [
-            "Ins. by Act 35 of 1960, s. 5 (w.e.f. 16-3-1961).",
-            "Subs. by Act 68 of 1982, s. 19, for certain words (w.e.f. 1-2-1983)."
-           ]
           }
+         ]
+        },
+        {
+         "id": "drugs-cosmetics-1940/s22/1/cc",
+         "kind": "clause",
+         "number": "cc",
+         "text": "examine any record, register, document or any other material object found with any person, or in any place, vehicle, vessel or other conveyance referred to in clause (c), and seize the same if he has reason to believe that it may furnish evidence of the commission of an offence punishable under this Act or the rules made thereunder;",
+         "pdf_page": 21,
+         "amendment_notes": [
+          "Ins. by Act 35 of 1960, s. 5 (w.e.f. 16-3-1961).",
+          "Subs. by Act 68 of 1982, s. 19, for certain words (w.e.f. 1-2-1983)."
          ]
         },
         {
@@ -2830,7 +2828,7 @@
         {
          "id": "drugs-cosmetics-1940/s27/a/explanation-1",
          "kind": "explanation",
-         "text": "For the purposes of the second proviso, the expression “relative” means— (i) spouse of the deceased person; or (ii) a minor legitimate son, and unmarried legitimate daughter and a widowed mother; or (iii) parent of the minor victim; or (iv) if wholly dependent on the earnings of the deceased person at the time of his death, a son or a daughter who has attained the age of eighteen years; or (v) any person, if wholly or in part, dependent on the earnings of the deceased person at the time of his death,— (a) the parent; or",
+         "text": "For the purposes of the second proviso, the expression “relative” means— (i) spouse of the deceased person; or (ii) a minor legitimate son, and unmarried legitimate daughter and a widowed mother; or (iii) parent of the minor victim; or (iv) if wholly dependent on the earnings of the deceased person at the time of his death, a son or a daughter who has attained the age of eighteen years; or (v) any person, if wholly or in part, dependent on the earnings of the deceased person at the time of his death,— (a) the parent; or (b) a minor brother or an unmarried sister; or (c) a widowed daughter-in-law; or (d) a widowed sister; or (e) a minor child of a pre-deceased son; or (f) a minor child of a pre-deceased daughter where no parent of the child is alive; or (g) the paternal grandparent if no parent of the member is alive;",
          "pdf_page": 24
         }
        ]
@@ -2839,70 +2837,21 @@
        "id": "drugs-cosmetics-1940/s27/b",
        "kind": "clause",
        "number": "b",
-       "text": "a minor brother or an unmarried sister; or",
-       "pdf_page": 25
-      },
-      {
-       "id": "drugs-cosmetics-1940/s27/c",
-       "kind": "clause",
-       "number": "c",
-       "text": "a widowed daughter-in-law; or",
-       "pdf_page": 25
-      },
-      {
-       "id": "drugs-cosmetics-1940/s27/d",
-       "kind": "clause",
-       "number": "d",
-       "text": "a widowed sister; or",
-       "pdf_page": 25
-      },
-      {
-       "id": "drugs-cosmetics-1940/s27/e",
-       "kind": "clause",
-       "number": "e",
-       "text": "a minor child of a pre-deceased son; or",
-       "pdf_page": 25
-      },
-      {
-       "id": "drugs-cosmetics-1940/s27/f",
-       "kind": "clause",
-       "number": "f",
-       "text": "a minor child of a pre-deceased daughter where no parent of the child is alive; or",
-       "pdf_page": 25
-      },
-      {
-       "id": "drugs-cosmetics-1940/s27/g",
-       "kind": "clause",
-       "number": "g",
-       "text": "the paternal grandparent if no parent of the member is alive;",
-       "pdf_page": 25
-      },
-      {
-       "id": "drugs-cosmetics-1940/s27/b-2",
-       "kind": "clause",
-       "number": "b",
        "text": "any drug—",
        "pdf_page": 25,
        "children": [
         {
-         "id": "drugs-cosmetics-1940/s27/b-2/i",
+         "id": "drugs-cosmetics-1940/s27/b/i",
          "kind": "subclause",
          "number": "i",
-         "text": "deemed to be adulterated under section 17A but not being a drug referred to in clause (a), or",
-         "pdf_page": 25
-        },
-        {
-         "id": "drugs-cosmetics-1940/s27/b-2/ii",
-         "kind": "subclause",
-         "number": "ii",
-         "text": "without a valid licence as required under clause (c) of section 18, shall be punishable with imprisonment for a term which shall not be less than three years but which may extend to five years and with fine which shall not be less than one lakh rupees or three times the value of the drugs confiscated, whichever is more:",
+         "text": "deemed to be adulterated under section 17A but not being a drug referred to in clause (a), or (ii) without a valid licence as required under clause (c) of section 18, shall be punishable with imprisonment for a term which shall not be less than three years but which may extend to five years and with fine which shall not be less than one lakh rupees or three times the value of the drugs confiscated, whichever is more:",
          "pdf_page": 25,
          "amendment_notes": [
           "Subs. by Act 26 of 2008, s. 6, for “not be less than one year but which may extend to three years and with fine which shall not be less than five thousand rupees” (w.e.f. 10-8-2009)."
          ]
         },
         {
-         "id": "drugs-cosmetics-1940/s27/b-2/proviso-1",
+         "id": "drugs-cosmetics-1940/s27/b/proviso-1",
          "kind": "proviso",
          "text": "Provided that the Court may, for any adequate and special reasons to be recorded in the judgment, impose a sentence of imprisonment for a term of less than three years and of fine of less than one lakh rupees;",
          "pdf_page": 25,
@@ -2913,7 +2862,7 @@
        ]
       },
       {
-       "id": "drugs-cosmetics-1940/s27/c-2",
+       "id": "drugs-cosmetics-1940/s27/c",
        "kind": "clause",
        "number": "c",
        "text": "any drug deemed to be spurious under section 17B, but not being a drug referred to in clause (a) shall be punishable with imprisonment for a term which shall not less than seven years but which may extend to imprisonment for life and with fine which shall not be three lakh rupees or three times the value of the drugs confiscated, whichever is more:",
@@ -2923,7 +2872,7 @@
        ],
        "children": [
         {
-         "id": "drugs-cosmetics-1940/s27/c-2/proviso-1",
+         "id": "drugs-cosmetics-1940/s27/c/proviso-1",
          "kind": "proviso",
          "text": "Provided that the Court may, for any adequate and special reasons to be recorded in the judgment, impose a sentence of imprisonment for a term of less than seven years but not less than three years and of fine of less than one lakh rupees;",
          "pdf_page": 25,
@@ -2934,7 +2883,7 @@
        ]
       },
       {
-       "id": "drugs-cosmetics-1940/s27/d-2",
+       "id": "drugs-cosmetics-1940/s27/d",
        "kind": "clause",
        "number": "d",
        "text": "any drug, other than a drug referred to in clause (a) or clause (b) or clause (c), in contravention of any other provision of this Chapter or any rule made thereunder, shall be punishable with imprisonment for a term which shall not be less than one year but which may extend to two years and with fine which shall not be less than twenty thousand rupees:",
@@ -4680,43 +4629,25 @@
          "id": "drugs-cosmetics-1940/s36ac/1/a",
          "kind": "clause",
          "number": "a",
-         "text": "every offence, relating to adulterated or spurious drug and punishable under clauses (a) and",
-         "pdf_page": 40,
-         "children": [
-          {
-           "id": "drugs-cosmetics-1940/s36ac/1/a/c",
-           "kind": "subclause",
-           "number": "c",
-           "text": "of sub-section (1) of section 13, clause (a) of sub-section (2) of section 13, sub-section (3) of section 22, clauses (a) and (c) of section 27, section 28, section 28A, section 28B and sub-sections",
-           "pdf_page": 40
-          }
-         ]
-        }
-       ]
-      },
-      {
-       "id": "drugs-cosmetics-1940/s36ac/1-2",
-       "kind": "subsection",
-       "number": "1",
-       "text": "and (2) of section 30 and other offences relating to adulterated drugs or spurious drugs, shall be cognizable.",
-       "pdf_page": 40,
-       "children": [
+         "text": "every offence, relating to adulterated or spurious drug and punishable under clauses (a) and (c) of sub-section (1) of section 13, clause (a) of sub-section (2) of section 13, sub-section (3) of section 22, clauses (a) and (c) of section 27, section 28, section 28A, section 28B and sub-sections (1) and (2) of section 30 and other offences relating to adulterated drugs or spurious drugs, shall be cognizable.",
+         "pdf_page": 40
+        },
         {
-         "id": "drugs-cosmetics-1940/s36ac/1-2/b",
+         "id": "drugs-cosmetics-1940/s36ac/1/b",
          "kind": "clause",
          "number": "b",
          "text": "no person accused, of an offence punishable under clauses (a) and (c) of sub-section (1) of section 13, clause (a) of sub-section (2) of section 13, sub-section (3) of section 22, clauses (a) and c) of section 27, section 28, section 28A, section 28B and sub-sections (1) and (2) of section 30 and other offences relating to adulterated drugs or spurious drugs, shall be released on bail or on his own bond unless—",
          "pdf_page": 40,
          "children": [
           {
-           "id": "drugs-cosmetics-1940/s36ac/1-2/b/i",
+           "id": "drugs-cosmetics-1940/s36ac/1/b/i",
            "kind": "subclause",
            "number": "i",
            "text": "the Public Prosecutor has been given an opportunity to oppose the application for such release; and",
            "pdf_page": 40
           },
           {
-           "id": "drugs-cosmetics-1940/s36ac/1-2/b/ii",
+           "id": "drugs-cosmetics-1940/s36ac/1/b/ii",
            "kind": "subclause",
            "number": "ii",
            "text": "where the Public Prosecutor opposes the application, the court is satisfied that there are reasonable grounds for believing that he is not guilty of such offence and that he is not likely to commit any offence while on bail:",
@@ -4725,7 +4656,7 @@
          ]
         },
         {
-         "id": "drugs-cosmetics-1940/s36ac/1-2/proviso-1",
+         "id": "drugs-cosmetics-1940/s36ac/1/proviso-1",
          "kind": "proviso",
          "text": "Provided that a person, who, is under the age of sixteen years, or is a woman or is sick or infirm, may be released on bail, if the Special Court so directs.",
          "pdf_page": 40
@@ -4759,7 +4690,7 @@
        "id": "drugs-cosmetics-1940/s36ad/1",
        "kind": "subsection",
        "number": "1",
-       "text": "Save as otherwise provided in this Act, the provisions of the Code ofCriminal Procedure, 1973 (2 of 1974) (including the provisions as to bails or bonds), shall apply to the proceedings before a Special Court and for the purposes of the said provisions, the Special Court shall be deemed to be a Court of Session and the person conducting the prosecution before the Special Court, shall be deemed to be a Public Prosecutor:",
+       "text": "Save as otherwise provided in this Act, the provisions of the Code of Criminal Procedure, 1973 (2 of 1974) (including the provisions as to bails or bonds), shall apply to the proceedings before a Special Court and for the purposes of the said provisions, the Special Court shall be deemed to be a Court of Session and the person conducting the prosecution before the Special Court, shall be deemed to be a Public Prosecutor:",
        "pdf_page": 40,
        "children": [
         {

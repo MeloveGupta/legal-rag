@@ -797,41 +797,32 @@
          "id": "it-2000/s2/1/q",
          "kind": "clause",
          "number": "q",
-         "text": "“Digital Signature Certificate” means a Digital Signature Certificate issued under sub-section",
+         "text": "“Digital Signature Certificate” means a Digital Signature Certificate issued under sub-section (4) of section 35;",
          "pdf_page": 9
-        }
-       ]
-      },
-      {
-       "id": "it-2000/s2/4",
-       "kind": "subsection",
-       "number": "4",
-       "text": "of section 35;",
-       "pdf_page": 9,
-       "children": [
+        },
         {
-         "id": "it-2000/s2/4/r",
+         "id": "it-2000/s2/1/r",
          "kind": "clause",
          "number": "r",
          "text": "“electronic form” with reference to information, means any information generated, sent, received or stored in media, magnetic, optical, computer memory, micro film, computer generated micro fiche or similar device;",
          "pdf_page": 9
         },
         {
-         "id": "it-2000/s2/4/s",
+         "id": "it-2000/s2/1/s",
          "kind": "clause",
          "number": "s",
          "text": "“Electronic Gazette” means the Official Gazette published in the electronic form;",
          "pdf_page": 9
         },
         {
-         "id": "it-2000/s2/4/t",
+         "id": "it-2000/s2/1/t",
          "kind": "clause",
          "number": "t",
          "text": "“electronic record” means data, record or data generated, image or sound stored, received or sent in an electronic form or micro film or computer generated micro fiche;",
          "pdf_page": 9
         },
         {
-         "id": "it-2000/s2/4/ta",
+         "id": "it-2000/s2/1/ta",
          "kind": "clause",
          "number": "ta",
          "text": "“electronic signature” means authentication of any electronic record by a subscriber by means of the electronic technique specified in the Second Schedule and includes digital signature;",
@@ -841,21 +832,21 @@
          ]
         },
         {
-         "id": "it-2000/s2/4/tb",
+         "id": "it-2000/s2/1/tb",
          "kind": "clause",
          "number": "tb",
          "text": "“Electronic Signature Certificate” means an Electronic Signature Certificate issued under section 35 and includes Digital Signature Certificate;",
          "pdf_page": 9
         },
         {
-         "id": "it-2000/s2/4/u",
+         "id": "it-2000/s2/1/u",
          "kind": "clause",
          "number": "u",
          "text": "“function”, in relation to a computer, includes logic, control, arithmetical process, deletion, storage and retrieval and communication or telecommunication from or within a computer;",
          "pdf_page": 9
         },
         {
-         "id": "it-2000/s2/4/ua",
+         "id": "it-2000/s2/1/ua",
          "kind": "clause",
          "number": "ua",
          "text": "Indian Computer Emergency Response Team” means an agency established under sub-section (1) of Section 70B;",
@@ -865,7 +856,7 @@
          ]
         },
         {
-         "id": "it-2000/s2/4/v",
+         "id": "it-2000/s2/1/v",
          "kind": "clause",
          "number": "v",
          "text": "“information” includes data, message, text, images, sound, voice, codes, computer programmes, software and data bases or micro film or computer generated micro fiche;",
@@ -875,7 +866,7 @@
          ]
         },
         {
-         "id": "it-2000/s2/4/w",
+         "id": "it-2000/s2/1/w",
          "kind": "clause",
          "number": "w",
          "text": "“intermediary”, with respect to any particular electronic records, means any person who on behalf of another person receives, stores or transmits that record or provides any service with respect to that record and includes telecom service providers, network service providers, internet service providers, web-hosting service providers, search engines, online payment sites, online-auction sites, online-market places and cyber cafes;",
@@ -885,98 +876,100 @@
          ]
         },
         {
-         "id": "it-2000/s2/4/x",
+         "id": "it-2000/s2/1/x",
          "kind": "clause",
          "number": "x",
          "text": "“key pair”, in an asymmetric crypto system, means a private key and its mathematically related public key, which are so related that the public key can verify a digital signature created by the private key;",
          "pdf_page": 9
         },
         {
-         "id": "it-2000/s2/4/y",
+         "id": "it-2000/s2/1/y",
          "kind": "clause",
          "number": "y",
          "text": "“law” includes any Act of Parliament or of a State Legislature, Ordinances promulgated by the President or a Governor, as the case may be, Regulations made by the President under article 240, Bills enacted as President's Act under sub-clause (a) of clause (1) of article 357 of the Constitution and includes rules, regulations, bye-laws and orders issued or made thereunder;",
          "pdf_page": 9
         },
         {
-         "id": "it-2000/s2/4/z",
+         "id": "it-2000/s2/1/z",
          "kind": "clause",
          "number": "z",
          "text": "“licence” means a licence granted to a Certifying Authority under section 24;",
          "pdf_page": 9
         },
         {
-         "id": "it-2000/s2/4/za",
+         "id": "it-2000/s2/1/za",
          "kind": "clause",
          "number": "za",
          "text": "“originator” means a person who sends, generates, stores or transmits any electronic message or causes any electronic message to be sent, generated, stored or transmitted to any other person but does not include an intermediary;",
          "pdf_page": 9
         },
         {
-         "id": "it-2000/s2/4/zb",
+         "id": "it-2000/s2/1/zb",
          "kind": "clause",
          "number": "zb",
          "text": "“prescribed” means prescribed by rules made under this Act;",
          "pdf_page": 9
         },
         {
-         "id": "it-2000/s2/4/zc",
+         "id": "it-2000/s2/1/zc",
          "kind": "clause",
          "number": "zc",
          "text": "“private key” means the key of a key pair used to create a digital signature;",
          "pdf_page": 9
         },
         {
-         "id": "it-2000/s2/4/zd",
+         "id": "it-2000/s2/1/zd",
          "kind": "clause",
          "number": "zd",
          "text": "“public key” means the key of a key pair used to verify a digital signature and listed in the Digital Signature Certificate;",
          "pdf_page": 10
         },
         {
-         "id": "it-2000/s2/4/ze",
+         "id": "it-2000/s2/1/ze",
          "kind": "clause",
          "number": "ze",
          "text": "“secure system” means computer hardware, software, and procedure that–",
-         "pdf_page": 10
+         "pdf_page": 10,
+         "children": [
+          {
+           "id": "it-2000/s2/1/ze/a",
+           "kind": "paragraph",
+           "number": "a",
+           "text": "are reasonably secure from unauthorised access and misuse;",
+           "pdf_page": 10
+          },
+          {
+           "id": "it-2000/s2/1/ze/b",
+           "kind": "paragraph",
+           "number": "b",
+           "text": "provide a reasonable level of reliability and correct operation;",
+           "pdf_page": 10
+          },
+          {
+           "id": "it-2000/s2/1/ze/c",
+           "kind": "paragraph",
+           "number": "c",
+           "text": "are reasonably suited to performing the intended functions; and",
+           "pdf_page": 10
+          },
+          {
+           "id": "it-2000/s2/1/ze/d",
+           "kind": "paragraph",
+           "number": "d",
+           "text": "adhere to generally accepted security procedures;",
+           "pdf_page": 10
+          }
+         ]
         },
         {
-         "id": "it-2000/s2/4/a",
-         "kind": "clause",
-         "number": "a",
-         "text": "are reasonably secure from unauthorised access and misuse;",
-         "pdf_page": 10
-        },
-        {
-         "id": "it-2000/s2/4/b",
-         "kind": "clause",
-         "number": "b",
-         "text": "provide a reasonable level of reliability and correct operation;",
-         "pdf_page": 10
-        },
-        {
-         "id": "it-2000/s2/4/c",
-         "kind": "clause",
-         "number": "c",
-         "text": "are reasonably suited to performing the intended functions; and",
-         "pdf_page": 10
-        },
-        {
-         "id": "it-2000/s2/4/d",
-         "kind": "clause",
-         "number": "d",
-         "text": "adhere to generally accepted security procedures;",
-         "pdf_page": 10
-        },
-        {
-         "id": "it-2000/s2/4/zf",
+         "id": "it-2000/s2/1/zf",
          "kind": "clause",
          "number": "zf",
          "text": "“security procedure” means the security procedure prescribed under section 16 by the Central Government;",
          "pdf_page": 10
         },
         {
-         "id": "it-2000/s2/4/zg",
+         "id": "it-2000/s2/1/zg",
          "kind": "clause",
          "number": "zg",
          "text": "“subscriber” means a person in whose name the electronic signature Certificate is issued;",
@@ -986,25 +979,27 @@
          ]
         },
         {
-         "id": "it-2000/s2/4/zh",
+         "id": "it-2000/s2/1/zh",
          "kind": "clause",
          "number": "zh",
          "text": "“verify”, in relation to a digital signature, electronic record or public key, with its grammatical variations and cognate expressions, means to determine whether–",
-         "pdf_page": 10
-        },
-        {
-         "id": "it-2000/s2/4/a-2",
-         "kind": "clause",
-         "number": "a",
-         "text": "the initial electronic record was affixed with the digital signature by the use of private key corresponding to the public key of the subscriber;",
-         "pdf_page": 10
-        },
-        {
-         "id": "it-2000/s2/4/b-2",
-         "kind": "clause",
-         "number": "b",
-         "text": "the initial electronic record is retained intact or has been altered since such electronic record was so affixed with the digital signature.",
-         "pdf_page": 10
+         "pdf_page": 10,
+         "children": [
+          {
+           "id": "it-2000/s2/1/zh/a",
+           "kind": "paragraph",
+           "number": "a",
+           "text": "the initial electronic record was affixed with the digital signature by the use of private key corresponding to the public key of the subscriber;",
+           "pdf_page": 10
+          },
+          {
+           "id": "it-2000/s2/1/zh/b",
+           "kind": "paragraph",
+           "number": "b",
+           "text": "the initial electronic record is retained intact or has been altered since such electronic record was so affixed with the digital signature.",
+           "pdf_page": 10
+          }
+         ]
         }
        ]
       },
@@ -1193,7 +1188,7 @@
      "kind": "section",
      "number": "4",
      "heading": "Legal recognition of electronic records",
-     "text": "Where any law provides that information or any other matter shall be in writing or in the typewritten or printed form, then, notwithstanding anything contained in such law, such requirement shall be deemed to have been satisfied ifsuch information or matter is–",
+     "text": "Where any law provides that information or any other matter shall be in writing or in the typewritten or printed form, then, notwithstanding anything contained in such law, such requirement shall be deemed to have been satisfied if such information or matter is–",
      "pdf_page": 11,
      "children": [
       {
@@ -1443,7 +1438,7 @@
      "kind": "section",
      "number": "10",
      "heading": "Power to make rules by Central Government in respect of electronic signature",
-     "text": "The Central Government may, for the purposes ofthis Act, by rules, prescribe–",
+     "text": "The Central Government may, for the purposes of this Act, by rules, prescribe–",
      "pdf_page": 13,
      "amendment_notes": [
       "Subs. by Act 10 of 2009, s. 2, for “digital signature” (w.e.f. 27-10-2009)."
@@ -1981,7 +1976,7 @@
      "kind": "section",
      "number": "20",
      "heading": "Controller to act as repository",
-     "text": "Omitted by the Information Technology (Amendment) Act, 2008 (10 of2009), s. 13 (w.e.f. 27-10-2009).",
+     "text": "Omitted by the Information Technology (Amendment) Act, 2008 (10 of 2009), s. 13 (w.e.f. 27-10-2009).",
      "pdf_page": 16,
      "status": "omitted"
     },
@@ -2487,13 +2482,22 @@
          "id": "it-2000/s34/2/b",
          "kind": "clause",
          "number": "b",
-         "text": "act in accordance with the procedure specified in its certification practice statement to deal with such event or situation. CHAPTERVII 2[ELECTRONIC SIGNATURE] CERTIFICATES",
+         "text": "act in accordance with the procedure specified in its certification practice statement to deal with such event or situation.",
          "pdf_page": 18
         }
        ]
       }
      ]
-    },
+    }
+   ]
+  },
+  {
+   "id": "it-2000/ch7",
+   "kind": "chapter",
+   "number": "VII",
+   "heading": "2[ELECTRONIC SIGNATURE] CERTIFICATES",
+   "pdf_page": 18,
+   "children": [
     {
      "id": "it-2000/s35",
      "kind": "section",
@@ -3306,7 +3310,7 @@
      "kind": "section",
      "number": "49",
      "heading": "Composition of Cyber Appellate Tribunal",
-     "text": "Omitted by the Finance Act, 2017 (7 of2017), s. 169 (w.e.f. 26-5-2017).",
+     "text": "Omitted by the Finance Act, 2017 (7 of 2017), s. 169 (w.e.f. 26-5-2017).",
      "pdf_page": 23,
      "status": "omitted"
     },
@@ -3380,7 +3384,7 @@
      "kind": "section",
      "number": "53",
      "heading": "Filling up of vacancies",
-     "text": "Omitted by the Finance Act, 2017 (7 of2017), s. 169 (w.e.f. 26-5- 2017).",
+     "text": "Omitted by the Finance Act, 2017 (7 of 2017), s. 169 (w.e.f. 26-5- 2017).",
      "pdf_page": 24,
      "status": "omitted"
     },
@@ -3412,7 +3416,7 @@
      "kind": "section",
      "number": "56",
      "heading": "Staff of the Cyber Appellate Tribunal",
-     "text": "Omitted by the Finance Act, 2017 (7 of2017), s. 169 (w.e.f. 26-5-2017).",
+     "text": "Omitted by the Finance Act, 2017 (7 of 2017), s. 169 (w.e.f. 26-5-2017).",
      "pdf_page": 24,
      "status": "omitted"
     },
@@ -3521,7 +3525,7 @@
        "id": "it-2000/s58/2",
        "kind": "subsection",
        "number": "2",
-       "text": "The Appellate Tribunal shall have, for the purposes of discharging its functions under this Act, the same powers as are vested in a civil court under the Code of Civil Procedure, 1908 (5 of 1908), while trying a suit, in respect ofthe following matters, namely:–",
+       "text": "The Appellate Tribunal shall have, for the purposes of discharging its functions under this Act, the same powers as are vested in a civil court under the Code of Civil Procedure, 1908 (5 of 1908), while trying a suit, in respect of the following matters, namely:–",
        "pdf_page": 24,
        "amendment_notes": [
         "Subs. by 7 of 2017, s, 169, for “Cyber Appellate Tribunal” (w.e.f. 26-5-2017)."
@@ -3755,7 +3759,7 @@
      "kind": "section",
      "number": "66A",
      "heading": "Punishment for sending offensive messages through communication service, etc",
-     "text": "Omitted by the Jan Vishwas (Amendment of Provisions) Act, 2023 (18 of2023), s. 2 and Schedule (w.e.f. 30-11-2023).",
+     "text": "Omitted by the Jan Vishwas (Amendment of Provisions) Act, 2023 (18 of 2023), s. 2 and Schedule (w.e.f. 30-11-2023).",
      "pdf_page": 26,
      "status": "omitted",
      "amendment_notes": [
@@ -3821,37 +3825,37 @@
          "kind": "paragraph",
          "number": "A",
          "text": "with intent to threaten the unity, integrity, security or sovereignty of India or to strike terror in the people or any section of the people by–",
-         "pdf_page": 27
-        },
-        {
-         "id": "it-2000/s66f/1/i",
-         "kind": "subclause",
-         "number": "i",
-         "text": "denying or cause the denial of access to any person authorised to access computer resource; or",
-         "pdf_page": 27
-        },
-        {
-         "id": "it-2000/s66f/1/ii",
-         "kind": "subclause",
-         "number": "ii",
-         "text": "attempting to penetrate or access a computer resource without authorisation or exceeding authorised access; or",
-         "pdf_page": 27
-        },
-        {
-         "id": "it-2000/s66f/1/iii",
-         "kind": "subclause",
-         "number": "iii",
-         "text": "introducing or causing to introduce any computer contaminant, and by means of such conduct causes or is likely to cause death or injuries to persons or damage to or destruction of property or disrupts or knowing that it is likely to cause damage or disruption of supplies or services essential to the life of the community or adversely affect the critical information infrastructure specified under section 70; or",
          "pdf_page": 27,
          "children": [
           {
-           "id": "it-2000/s66f/1/iii/b",
+           "id": "it-2000/s66f/1/a/i",
            "kind": "paragraph",
-           "number": "B",
-           "text": "knowingly or intentionally penetrates or accesses a computer resource without authorisation or exceeding authorised access, and by means of such conduct obtains access to information, data or computer data base that is restricted for reasons ofthe security of the State or foreign relations; or any restricted information, data or computer data base, with reasons to believe that such information, data or computer data base so obtained may be used to cause or likely to cause injury to the interests of the sovereignty and integrity of India, the security of the State, friendly relations with foreign States, public order, decency or morality, or in relation to contempt of court, defamation or incitement to an offence, or to the advantage of any foreign nation, group of individuals or otherwise, commits the offence of cyber terrorism.",
+           "number": "i",
+           "text": "denying or cause the denial of access to any person authorised to access computer resource; or",
+           "pdf_page": 27
+          },
+          {
+           "id": "it-2000/s66f/1/a/ii",
+           "kind": "paragraph",
+           "number": "ii",
+           "text": "attempting to penetrate or access a computer resource without authorisation or exceeding authorised access; or",
+           "pdf_page": 27
+          },
+          {
+           "id": "it-2000/s66f/1/a/iii",
+           "kind": "paragraph",
+           "number": "iii",
+           "text": "introducing or causing to introduce any computer contaminant, and by means of such conduct causes or is likely to cause death or injuries to persons or damage to or destruction of property or disrupts or knowing that it is likely to cause damage or disruption of supplies or services essential to the life of the community or adversely affect the critical information infrastructure specified under section 70; or",
            "pdf_page": 27
           }
          ]
+        },
+        {
+         "id": "it-2000/s66f/1/b",
+         "kind": "paragraph",
+         "number": "B",
+         "text": "knowingly or intentionally penetrates or accesses a computer resource without authorisation or exceeding authorised access, and by means of such conduct obtains access to information, data or computer data base that is restricted for reasons of the security of the State or foreign relations; or any restricted information, data or computer data base, with reasons to believe that such information, data or computer data base so obtained may be used to cause or likely to cause injury to the interests of the sovereignty and integrity of India, the security of the State, friendly relations with foreign States, public order, decency or morality, or in relation to contempt of court, defamation or incitement to an offence, or to the advantage of any foreign nation, group of individuals or otherwise, commits the offence of cyber terrorism.",
+         "pdf_page": 27
         }
        ]
       },
@@ -4498,7 +4502,7 @@
        "id": "it-2000/s77a/2",
        "kind": "subsection",
        "number": "2",
-       "text": "The person accused of an offence under this Act may file an application for compounding in the court in which offence is pending for trial and the provisions ofsections 265B and 265C of the Code of Criminal Procedure, 1973 (2 of 1974) shall apply.",
+       "text": "The person accused of an offence under this Act may file an application for compounding in the court in which offence is pending for trial and the provisions of sections 265B and 265C of the Code of Criminal Procedure, 1973 (2 of 1974) shall apply.",
        "pdf_page": 32
       }
      ]
@@ -4715,7 +4719,7 @@
       {
        "id": "it-2000/s81/proviso-1",
        "kind": "proviso",
-       "text": "Provided that nothing contained in this Act shall restrict any person from exercising any right conferred under the Copyright Act, 1957 (14 of1957) or the Patents Act, 1970 (39 of 1970).",
+       "text": "Provided that nothing contained in this Act shall restrict any person from exercising any right conferred under the Copyright Act, 1957 (14 of 1957) or the Patents Act, 1970 (39 of 1970).",
        "pdf_page": 33,
        "amendment_notes": [
         "Ins. by s. 42, ibid. (w.e.f. 27-10-2009)."
@@ -4908,7 +4912,7 @@
        "id": "it-2000/s87/2",
        "kind": "subsection",
        "number": "2",
-       "text": "In particular, and without prejudice to the generality of the foregoing power, such rules may provide for all or any ofthe following matters, namely:–",
+       "text": "In particular, and without prejudice to the generality of the foregoing power, such rules may provide for all or any of the following matters, namely:–",
        "pdf_page": 35,
        "children": [
         {
@@ -4939,27 +4943,18 @@
          "id": "it-2000/s87/2/b",
          "kind": "clause",
          "number": "b",
-         "text": "the electronic form in which filing, issue, grant or payment shall be effected under sub-section",
+         "text": "the electronic form in which filing, issue, grant or payment shall be effected under sub-section (1) of section 6;",
          "pdf_page": 35
-        }
-       ]
-      },
-      {
-       "id": "it-2000/s87/1-2",
-       "kind": "subsection",
-       "number": "1",
-       "text": "of section 6;",
-       "pdf_page": 35,
-       "children": [
+        },
         {
-         "id": "it-2000/s87/1-2/c",
+         "id": "it-2000/s87/2/c",
          "kind": "clause",
          "number": "c",
          "text": "the manner and format in which electronic records shall be filed, or issued and the method of payment under sub-section (2) of section 6;",
          "pdf_page": 35
         },
         {
-         "id": "it-2000/s87/1-2/ca",
+         "id": "it-2000/s87/2/ca",
          "kind": "clause",
          "number": "ca",
          "text": "the manner in which the authorised service provider may collect, retain and appropriate service charges under sub-section (2) of section 6A;",
@@ -4969,7 +4964,7 @@
          ]
         },
         {
-         "id": "it-2000/s87/1-2/d",
+         "id": "it-2000/s87/2/d",
          "kind": "clause",
          "number": "d",
          "text": "the matters relating to the type of electronic signature, manner and format in which it may be affixed under section 10;",
@@ -4979,7 +4974,7 @@
          ]
         },
         {
-         "id": "it-2000/s87/1-2/e",
+         "id": "it-2000/s87/2/e",
          "kind": "clause",
          "number": "e",
          "text": "the manner of storing and affixing electronic signature creation data under section 15;",
@@ -4989,14 +4984,14 @@
          ]
         },
         {
-         "id": "it-2000/s87/1-2/ea",
+         "id": "it-2000/s87/2/ea",
          "kind": "clause",
          "number": "ea",
          "text": "the security procedures and practices under section 16;",
          "pdf_page": 35
         },
         {
-         "id": "it-2000/s87/1-2/f",
+         "id": "it-2000/s87/2/f",
          "kind": "clause",
          "number": "f",
          "text": "the qualifications, experience and terms and conditions of service of Controller, Deputy Controllers , Assistant Controllers, other officers and employees under section 17;",
@@ -5007,49 +5002,49 @@
          ]
         },
         {
-         "id": "it-2000/s87/1-2/h",
+         "id": "it-2000/s87/2/h",
          "kind": "clause",
          "number": "h",
          "text": "the requirements which an applicant must fulfil under sub-section (2) of section 21;",
          "pdf_page": 35
         },
         {
-         "id": "it-2000/s87/1-2/i",
+         "id": "it-2000/s87/2/i",
          "kind": "clause",
          "number": "i",
          "text": "the period of validity of licence granted under clause (a) of sub-section (3) of section 21;",
          "pdf_page": 35
         },
         {
-         "id": "it-2000/s87/1-2/j",
+         "id": "it-2000/s87/2/j",
          "kind": "clause",
          "number": "j",
          "text": "the form in which an application for licence may be made under sub-section (1) of section 22;",
          "pdf_page": 35
         },
         {
-         "id": "it-2000/s87/1-2/k",
+         "id": "it-2000/s87/2/k",
          "kind": "clause",
          "number": "k",
          "text": "the amount of fees payable under clause (c) of sub-section (2) of section 22;",
          "pdf_page": 35
         },
         {
-         "id": "it-2000/s87/1-2/l",
+         "id": "it-2000/s87/2/l",
          "kind": "clause",
          "number": "l",
          "text": "such other documents which shall accompany an application for licence under clause (d) of sub-section (2) of section 22;",
          "pdf_page": 35
         },
         {
-         "id": "it-2000/s87/1-2/m",
+         "id": "it-2000/s87/2/m",
          "kind": "clause",
          "number": "m",
          "text": "the form and the fee for renewal of a licence and the fee payable thereof under section 23;",
          "pdf_page": 35
         },
         {
-         "id": "it-2000/s87/1-2/ma",
+         "id": "it-2000/s87/2/ma",
          "kind": "clause",
          "number": "ma",
          "text": "the form of application and fee for issue of Electronic Signature Certificate under section 35;",
@@ -5059,7 +5054,7 @@
          ]
         },
         {
-         "id": "it-2000/s87/1-2/n",
+         "id": "it-2000/s87/2/n",
          "kind": "clause",
          "number": "n",
          "text": "the form in which application for issue of a electronic signature Certificate may be made under sub-section (1) of section 35;",
@@ -5069,7 +5064,7 @@
          ]
         },
         {
-         "id": "it-2000/s87/1-2/o",
+         "id": "it-2000/s87/2/o",
          "kind": "clause",
          "number": "o",
          "text": "the fee to be paid to the Certifying Authority for issue of a electronic signature Certificate under sub-section (2) of section 35;",
@@ -5079,7 +5074,7 @@
          ]
         },
         {
-         "id": "it-2000/s87/1-2/oa",
+         "id": "it-2000/s87/2/oa",
          "kind": "clause",
          "number": "oa",
          "text": "the duties of subscribers under section 40A;",
@@ -5089,54 +5084,45 @@
          ]
         },
         {
-         "id": "it-2000/s87/1-2/ob",
+         "id": "it-2000/s87/2/ob",
          "kind": "clause",
          "number": "ob",
          "text": "the reasonable security practices and procedures and sensitive personal data or information under section 43A;",
          "pdf_page": 35
         },
         {
-         "id": "it-2000/s87/1-2/p",
+         "id": "it-2000/s87/2/p",
          "kind": "clause",
          "number": "p",
          "text": "the manner in which the adjudicating officer shall hold inquiry under sub-section (1) of section 46;",
          "pdf_page": 35
         },
         {
-         "id": "it-2000/s87/1-2/q",
+         "id": "it-2000/s87/2/q",
          "kind": "clause",
          "number": "q",
-         "text": "the qualification and experience which the adjudicating officer shall possess under sub-section",
-         "pdf_page": 35
-        }
-       ]
-      },
-      {
-       "id": "it-2000/s87/3",
-       "kind": "subsection",
-       "number": "3",
-       "text": "of section 46;",
-       "pdf_page": 35,
-       "amendment_notes": [
-        "Clauses (r), (s) and (t) omitted by Act 7 of 2017, s. 169 (w.e.f. 26-5-2017)."
-       ],
-       "children": [
+         "text": "the qualification and experience which the adjudicating officer shall possess under sub-section (3) of section 46;",
+         "pdf_page": 35,
+         "amendment_notes": [
+          "Clauses (r), (s) and (t) omitted by Act 7 of 2017, s. 169 (w.e.f. 26-5-2017)."
+         ]
+        },
         {
-         "id": "it-2000/s87/3/u",
+         "id": "it-2000/s87/2/u",
          "kind": "clause",
          "number": "u",
          "text": "the form in which appeal may be filed and the fee thereof under sub-section (3) of section 57;",
          "pdf_page": 36
         },
         {
-         "id": "it-2000/s87/3/v",
+         "id": "it-2000/s87/2/v",
          "kind": "clause",
          "number": "v",
          "text": "any other power of a civil court required to be prescribed under clause (g) of sub-section (2) of section 58; and",
          "pdf_page": 36
         },
         {
-         "id": "it-2000/s87/3/w",
+         "id": "it-2000/s87/2/w",
          "kind": "clause",
          "number": "w",
          "text": "the powers and functions of the Chairperson of the Appellate Tribunal under section 52A;",
@@ -5147,86 +5133,77 @@
          ]
         },
         {
-         "id": "it-2000/s87/3/x",
+         "id": "it-2000/s87/2/x",
          "kind": "clause",
          "number": "x",
          "text": "the information, duration, manner and form of such information to be retained and preserved under section 67C;",
          "pdf_page": 36
         },
         {
-         "id": "it-2000/s87/3/y",
+         "id": "it-2000/s87/2/y",
          "kind": "clause",
          "number": "y",
          "text": "the procedures and safeguards for interception, monitoring or decryption under sub-section (2) of section 69A;",
          "pdf_page": 36
         },
         {
-         "id": "it-2000/s87/3/z",
+         "id": "it-2000/s87/2/z",
          "kind": "clause",
          "number": "z",
          "text": "the procedures and safeguards for blocking for access by the public under sub-section (3) of section 69 B;",
          "pdf_page": 36
         },
         {
-         "id": "it-2000/s87/3/za",
+         "id": "it-2000/s87/2/za",
          "kind": "clause",
          "number": "za",
          "text": "the procedure and safeguards for monitoring and collecting traffic data or information under sub-section (3) of section 69B;",
          "pdf_page": 36
         },
         {
-         "id": "it-2000/s87/3/zb",
+         "id": "it-2000/s87/2/zb",
          "kind": "clause",
          "number": "zb",
          "text": "the information security practices and procedures for protected system under section 70;",
          "pdf_page": 36
         },
         {
-         "id": "it-2000/s87/3/zc",
+         "id": "it-2000/s87/2/zc",
          "kind": "clause",
          "number": "zc",
          "text": "manner of performing functions and duties of the agency under sub-section (3) of section 70 A;",
          "pdf_page": 36
         },
         {
-         "id": "it-2000/s87/3/zd",
+         "id": "it-2000/s87/2/zd",
          "kind": "clause",
          "number": "zd",
          "text": "the officers and employees under sub-section (2) of section 70B;",
          "pdf_page": 36
         },
         {
-         "id": "it-2000/s87/3/ze",
+         "id": "it-2000/s87/2/ze",
          "kind": "clause",
          "number": "ze",
          "text": "salaries and allowances and terms and conditions of service of the Director General and other officers and employees under sub-section (3) of section 70B;",
          "pdf_page": 36
         },
         {
-         "id": "it-2000/s87/3/zf",
+         "id": "it-2000/s87/2/zf",
          "kind": "clause",
          "number": "zf",
-         "text": "the manner in which the functions and duties of agency shall be performed under sub-section",
+         "text": "the manner in which the functions and duties of agency shall be performed under sub-section (5) of section 70B;",
          "pdf_page": 36
-        }
-       ]
-      },
-      {
-       "id": "it-2000/s87/5",
-       "kind": "subsection",
-       "number": "5",
-       "text": "of section 70B;",
-       "pdf_page": 36,
-       "children": [
+        },
         {
-         "id": "it-2000/s87/5/zg",
+         "id": "it-2000/s87/2/zg",
          "kind": "clause",
          "number": "zg",
          "text": "the guidelines to be observed by the intermediaries under sub-section (2) of section 79;",
          "pdf_page": 36
         },
         {
-         "id": "it-2000/s87/5/zh",
+         "id": "it-2000/s87/2/zh",
          "kind": "clause",
          "number": "zh",
          "text": "the modes or methods for encryption under section 84 A.",
@@ -5235,7 +5212,7 @@
        ]
       },
       {
-       "id": "it-2000/s87/3-2",
+       "id": "it-2000/s87/3",
        "kind": "subsection",
        "number": "3",
        "text": "Every notification made by the Central Government under sub-section (1) of section 70A and every rule made by it shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty days which may be comprised in one session or in two or more successive sessions, and if, before the expiry of the session immediately following the session or the successive sessions aforesaid, both Houses agree in making any modification in the rule or both Houses agree that the rule should not be made, the rule shall thereafter have effect only in such modified form or be of no effect, as the case may be; so, however, that any such modification or annulment shall be without prejudice to the validity of anything previously done under that notification or rule.",
@@ -5320,7 +5297,7 @@
        "id": "it-2000/s89/2",
        "kind": "subsection",
        "number": "2",
-       "text": "In particular, and without prejudice to the generality of the foregoing power, such regulations may provide for all or any ofthe following matters, namely:–",
+       "text": "In particular, and without prejudice to the generality of the foregoing power, such regulations may provide for all or any of the following matters, namely:–",
        "pdf_page": 37,
        "children": [
         {
@@ -5404,7 +5381,7 @@
        "id": "it-2000/s90/2",
        "kind": "subsection",
        "number": "2",
-       "text": "In particular, and without prejudice to the generality of the foregoing power, such rules may provide for all or any ofthe following matters, namely:–",
+       "text": "In particular, and without prejudice to the generality of the foregoing power, such rules may provide for all or any of the following matters, namely:–",
        "pdf_page": 37,
        "children": [
         {
@@ -5439,7 +5416,7 @@
      "id": "it-2000/s91",
      "kind": "section",
      "number": "91",
-     "heading": "Amendment of Act 45 of1860",
+     "heading": "Amendment of Act 45 of 1860",
      "text": "Omitted by the Information Technology (Amendment) Act, 2008 (10 of 2009), s. 48 (w.e.f. 27-10-2009).",
      "pdf_page": 37,
      "status": "omitted"
@@ -5457,7 +5434,7 @@
      "id": "it-2000/s93",
      "kind": "section",
      "number": "93",
-     "heading": "Amendment of Act 18 of1891",
+     "heading": "Amendment of Act 18 of 1891",
      "text": "Omitted by s. 48, ibid. (w.e.f. 27-10-2009).",
      "pdf_page": 37,
      "status": "omitted"
@@ -5466,7 +5443,7 @@
      "id": "it-2000/s94",
      "kind": "section",
      "number": "94",
-     "heading": "Amendment of Act 2 of1934",
+     "heading": "Amendment of Act 2 of 1934",
      "text": "Omitted by s. 48, ibid. (w.e.f. 27-10-2009).",
      "pdf_page": 37,
      "status": "omitted"

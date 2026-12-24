@@ -694,28 +694,30 @@
            "kind": "subclause",
            "number": "v",
            "text": "a person who has been removed or dismissed from the service of the Union or a State, and shall not hold any office of trust or profit (other than his office as the Chairperson or a Member) or be affiliated with any political party or carry on any business or practise any profession and, accordingly, before he enters upon his office, a person appointed as the Chairperson or a Member, as the case may be, shall, if—",
-           "pdf_page": 8
-          },
-          {
-           "id": "lokpal-lokayuktas-2013/s3/4/a",
-           "kind": "clause",
-           "number": "a",
-           "text": "he holds any office of trust or profit, resign from such office; or",
-           "pdf_page": 8
-          },
-          {
-           "id": "lokpal-lokayuktas-2013/s3/4/b",
-           "kind": "clause",
-           "number": "b",
-           "text": "he is carrying on any business, sever his connection with the conduct and management of such business; or",
-           "pdf_page": 8
-          },
-          {
-           "id": "lokpal-lokayuktas-2013/s3/4/c",
-           "kind": "clause",
-           "number": "c",
-           "text": "he is practising any profession, cease to practise such profession.",
-           "pdf_page": 8
+           "pdf_page": 8,
+           "children": [
+            {
+             "id": "lokpal-lokayuktas-2013/s3/4/v/a",
+             "kind": "paragraph",
+             "number": "a",
+             "text": "he holds any office of trust or profit, resign from such office; or",
+             "pdf_page": 8
+            },
+            {
+             "id": "lokpal-lokayuktas-2013/s3/4/v/b",
+             "kind": "paragraph",
+             "number": "b",
+             "text": "he is carrying on any business, sever his connection with the conduct and management of such business; or",
+             "pdf_page": 8
+            },
+            {
+             "id": "lokpal-lokayuktas-2013/s3/4/v/c",
+             "kind": "paragraph",
+             "number": "c",
+             "text": "he is practising any profession, cease to practise such profession.",
+             "pdf_page": 8
+            }
+           ]
           }
          ]
         }
@@ -2918,37 +2920,37 @@
        "kind": "subclause",
        "number": "i",
        "text": "for sub-section (1), the following sub-section shall be substituted, namely:— “(1) The Central Government shall appoint the Director on the recommendation of the Committee consisting of—",
-       "pdf_page": 25
-      },
-      {
-       "id": "lokpal-lokayuktas-2013/sch1/1/a",
-       "kind": "clause",
-       "number": "a",
-       "text": "the Prime Minister—Chairperson;",
-       "pdf_page": 25
-      },
-      {
-       "id": "lokpal-lokayuktas-2013/sch1/1/b",
-       "kind": "clause",
-       "number": "b",
-       "text": "the Leader of Opposition in the House of the People—Member;",
-       "pdf_page": 25
-      },
-      {
-       "id": "lokpal-lokayuktas-2013/sch1/1/c",
-       "kind": "clause",
-       "number": "c",
-       "text": "the Chief Justice of India or Judge of the Supreme Court nominated by him— Member.”;",
        "pdf_page": 25,
        "children": [
         {
-         "id": "lokpal-lokayuktas-2013/sch1/1/c/ii",
-         "kind": "subclause",
-         "number": "ii",
-         "text": "sub-section (2) shall be omitted.",
+         "id": "lokpal-lokayuktas-2013/sch1/1/i/a",
+         "kind": "paragraph",
+         "number": "a",
+         "text": "the Prime Minister—Chairperson;",
+         "pdf_page": 25
+        },
+        {
+         "id": "lokpal-lokayuktas-2013/sch1/1/i/b",
+         "kind": "paragraph",
+         "number": "b",
+         "text": "the Leader of Opposition in the House of the People—Member;",
+         "pdf_page": 25
+        },
+        {
+         "id": "lokpal-lokayuktas-2013/sch1/1/i/c",
+         "kind": "paragraph",
+         "number": "c",
+         "text": "the Chief Justice of India or Judge of the Supreme Court nominated by him— Member.”;",
          "pdf_page": 25
         }
        ]
+      },
+      {
+       "id": "lokpal-lokayuktas-2013/sch1/1/ii",
+       "kind": "subclause",
+       "number": "ii",
+       "text": "sub-section (2) shall be omitted.",
+       "pdf_page": 25
       }
      ]
     },

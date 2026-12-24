@@ -1332,143 +1332,155 @@
      "kind": "clause",
      "number": "b",
      "text": "Arrears in relation to contributions to be made by the companies to the provident fund, Employees’ State Insurance Fund, Life Insurance Corporation premium and any other arrear under any law for the time being in force. Post-take-over management period Category II— Principal amount of loans advanced by—",
-     "pdf_page": 17
-    },
-    {
-     "id": "inchek-tyres-limited-national-rubber-manufacturers-limited-nationalisation-1984/sch2/a-2",
-     "kind": "clause",
-     "number": "a",
-     "text": "the Central Government;",
-     "pdf_page": 17
-    },
-    {
-     "id": "inchek-tyres-limited-national-rubber-manufacturers-limited-nationalisation-1984/sch2/b-2",
-     "kind": "clause",
-     "number": "b",
-     "text": "a State Government;",
-     "pdf_page": 17
+     "pdf_page": 17,
+     "children": [
+      {
+       "id": "inchek-tyres-limited-national-rubber-manufacturers-limited-nationalisation-1984/sch2/b/a",
+       "kind": "paragraph",
+       "number": "a",
+       "text": "the Central Government;",
+       "pdf_page": 17
+      },
+      {
+       "id": "inchek-tyres-limited-national-rubber-manufacturers-limited-nationalisation-1984/sch2/b/b",
+       "kind": "paragraph",
+       "number": "b",
+       "text": "a State Government;",
+       "pdf_page": 17
+      },
+      {
+       "id": "inchek-tyres-limited-national-rubber-manufacturers-limited-nationalisation-1984/sch2/b/c",
+       "kind": "paragraph",
+       "number": "c",
+       "text": "banks and public financial institutions;",
+       "pdf_page": 17
+      },
+      {
+       "id": "inchek-tyres-limited-national-rubber-manufacturers-limited-nationalisation-1984/sch2/b/d",
+       "kind": "paragraph",
+       "number": "d",
+       "text": "any other sources. Category III—",
+       "pdf_page": 17,
+       "children": [
+        {
+         "id": "inchek-tyres-limited-national-rubber-manufacturers-limited-nationalisation-1984/sch2/b/d/a",
+         "kind": "paragraph",
+         "number": "a",
+         "text": "Any credits availed of by the companies for the purpose of carrying on any trading or manufacturing operations, other than the liabilities specified in sub-section (2) of section 5.",
+         "pdf_page": 17
+        },
+        {
+         "id": "inchek-tyres-limited-national-rubber-manufacturers-limited-nationalisation-1984/sch2/b/d/b",
+         "kind": "paragraph",
+         "number": "b",
+         "text": "Any dues of State Electricity Boards or other Government and semi-Government institutions against supply of goods or services, other than the liabilities specified in sub-section (2) of section 5.",
+         "pdf_page": 17
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "inchek-tyres-limited-national-rubber-manufacturers-limited-nationalisation-1984/sch2/c",
      "kind": "clause",
      "number": "c",
-     "text": "banks and public financial institutions;",
-     "pdf_page": 17
+     "text": "Arrears of interest on loans and advances. Category IV—",
+     "pdf_page": 17,
+     "children": [
+      {
+       "id": "inchek-tyres-limited-national-rubber-manufacturers-limited-nationalisation-1984/sch2/c/a",
+       "kind": "paragraph",
+       "number": "a",
+       "text": "Revenue, taxes, cesses, rates or other dues to Central Government, a State Government or any local authority.",
+       "pdf_page": 17
+      },
+      {
+       "id": "inchek-tyres-limited-national-rubber-manufacturers-limited-nationalisation-1984/sch2/c/b",
+       "kind": "paragraph",
+       "number": "b",
+       "text": "Any other dues. Pre-take-over-management period Category V— Principal amount of unsecured loans advanced by—",
+       "pdf_page": 17,
+       "children": [
+        {
+         "id": "inchek-tyres-limited-national-rubber-manufacturers-limited-nationalisation-1984/sch2/c/b/a",
+         "kind": "paragraph",
+         "number": "a",
+         "text": "the Central Government;",
+         "pdf_page": 17
+        },
+        {
+         "id": "inchek-tyres-limited-national-rubber-manufacturers-limited-nationalisation-1984/sch2/c/b/b",
+         "kind": "paragraph",
+         "number": "b",
+         "text": "a State Government;",
+         "pdf_page": 17
+        },
+        {
+         "id": "inchek-tyres-limited-national-rubber-manufacturers-limited-nationalisation-1984/sch2/c/b/c",
+         "kind": "paragraph",
+         "number": "c",
+         "text": "banks and public financial institutions. Category VI— Principal amount of secured loans advanced by—",
+         "pdf_page": 17,
+         "children": [
+          {
+           "id": "inchek-tyres-limited-national-rubber-manufacturers-limited-nationalisation-1984/sch2/c/b/c/a",
+           "kind": "paragraph",
+           "number": "a",
+           "text": "the Central Government;",
+           "pdf_page": 17
+          },
+          {
+           "id": "inchek-tyres-limited-national-rubber-manufacturers-limited-nationalisation-1984/sch2/c/b/c/b",
+           "kind": "paragraph",
+           "number": "b",
+           "text": "a State Government;",
+           "pdf_page": 17
+          },
+          {
+           "id": "inchek-tyres-limited-national-rubber-manufacturers-limited-nationalisation-1984/sch2/c/b/c/c",
+           "kind": "paragraph",
+           "number": "c",
+           "text": "banks and public financial institutions;",
+           "pdf_page": 17
+          },
+          {
+           "id": "inchek-tyres-limited-national-rubber-manufacturers-limited-nationalisation-1984/sch2/c/b/c/d",
+           "kind": "paragraph",
+           "number": "d",
+           "text": "any other sources. Category VII—",
+           "pdf_page": 17,
+           "children": [
+            {
+             "id": "inchek-tyres-limited-national-rubber-manufacturers-limited-nationalisation-1984/sch2/c/b/c/d/a",
+             "kind": "paragraph",
+             "number": "a",
+             "text": "Any credits availed of by the companies for the purpose of carrying on any trading or manufacturing operations.",
+             "pdf_page": 18
+            },
+            {
+             "id": "inchek-tyres-limited-national-rubber-manufacturers-limited-nationalisation-1984/sch2/c/b/c/d/b",
+             "kind": "paragraph",
+             "number": "b",
+             "text": "Any dues of State Electricity Boards or other Government and semi-Government institutions against supply of goods or services.",
+             "pdf_page": 18
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "inchek-tyres-limited-national-rubber-manufacturers-limited-nationalisation-1984/sch2/c/c",
+       "kind": "paragraph",
+       "number": "c",
+       "text": "Arrears of interest on loans and advances.",
+       "pdf_page": 18
+      }
+     ]
     },
     {
      "id": "inchek-tyres-limited-national-rubber-manufacturers-limited-nationalisation-1984/sch2/d",
-     "kind": "clause",
-     "number": "d",
-     "text": "any other sources. Category III—",
-     "pdf_page": 17
-    },
-    {
-     "id": "inchek-tyres-limited-national-rubber-manufacturers-limited-nationalisation-1984/sch2/a-3",
-     "kind": "clause",
-     "number": "a",
-     "text": "Any credits availed of by the companies for the purpose of carrying on any trading or manufacturing operations, other than the liabilities specified in sub-section (2) of section 5.",
-     "pdf_page": 17
-    },
-    {
-     "id": "inchek-tyres-limited-national-rubber-manufacturers-limited-nationalisation-1984/sch2/b-3",
-     "kind": "clause",
-     "number": "b",
-     "text": "Any dues of State Electricity Boards or other Government and semi-Government institutions against supply of goods or services, other than the liabilities specified in sub-section (2) of section 5.",
-     "pdf_page": 17
-    },
-    {
-     "id": "inchek-tyres-limited-national-rubber-manufacturers-limited-nationalisation-1984/sch2/c-2",
-     "kind": "clause",
-     "number": "c",
-     "text": "Arrears of interest on loans and advances. Category IV—",
-     "pdf_page": 17
-    },
-    {
-     "id": "inchek-tyres-limited-national-rubber-manufacturers-limited-nationalisation-1984/sch2/a-4",
-     "kind": "clause",
-     "number": "a",
-     "text": "Revenue, taxes, cesses, rates or other dues to Central Government, a State Government or any local authority.",
-     "pdf_page": 17
-    },
-    {
-     "id": "inchek-tyres-limited-national-rubber-manufacturers-limited-nationalisation-1984/sch2/b-4",
-     "kind": "clause",
-     "number": "b",
-     "text": "Any other dues. Pre-take-over-management period Category V— Principal amount of unsecured loans advanced by—",
-     "pdf_page": 17
-    },
-    {
-     "id": "inchek-tyres-limited-national-rubber-manufacturers-limited-nationalisation-1984/sch2/a-5",
-     "kind": "clause",
-     "number": "a",
-     "text": "the Central Government;",
-     "pdf_page": 17
-    },
-    {
-     "id": "inchek-tyres-limited-national-rubber-manufacturers-limited-nationalisation-1984/sch2/b-5",
-     "kind": "clause",
-     "number": "b",
-     "text": "a State Government;",
-     "pdf_page": 17
-    },
-    {
-     "id": "inchek-tyres-limited-national-rubber-manufacturers-limited-nationalisation-1984/sch2/c-3",
-     "kind": "clause",
-     "number": "c",
-     "text": "banks and public financial institutions. Category VI— Principal amount of secured loans advanced by—",
-     "pdf_page": 17
-    },
-    {
-     "id": "inchek-tyres-limited-national-rubber-manufacturers-limited-nationalisation-1984/sch2/a-6",
-     "kind": "clause",
-     "number": "a",
-     "text": "the Central Government;",
-     "pdf_page": 17
-    },
-    {
-     "id": "inchek-tyres-limited-national-rubber-manufacturers-limited-nationalisation-1984/sch2/b-6",
-     "kind": "clause",
-     "number": "b",
-     "text": "a State Government;",
-     "pdf_page": 17
-    },
-    {
-     "id": "inchek-tyres-limited-national-rubber-manufacturers-limited-nationalisation-1984/sch2/c-4",
-     "kind": "clause",
-     "number": "c",
-     "text": "banks and public financial institutions;",
-     "pdf_page": 17
-    },
-    {
-     "id": "inchek-tyres-limited-national-rubber-manufacturers-limited-nationalisation-1984/sch2/d-2",
-     "kind": "clause",
-     "number": "d",
-     "text": "any other sources. Category VII—",
-     "pdf_page": 17
-    },
-    {
-     "id": "inchek-tyres-limited-national-rubber-manufacturers-limited-nationalisation-1984/sch2/a-7",
-     "kind": "clause",
-     "number": "a",
-     "text": "Any credits availed of by the companies for the purpose of carrying on any trading or manufacturing operations.",
-     "pdf_page": 18
-    },
-    {
-     "id": "inchek-tyres-limited-national-rubber-manufacturers-limited-nationalisation-1984/sch2/b-7",
-     "kind": "clause",
-     "number": "b",
-     "text": "Any dues of State Electricity Boards or other Government and semi-Government institutions against supply of goods or services.",
-     "pdf_page": 18
-    },
-    {
-     "id": "inchek-tyres-limited-national-rubber-manufacturers-limited-nationalisation-1984/sch2/c-5",
-     "kind": "clause",
-     "number": "c",
-     "text": "Arrears of interest on loans and advances.",
-     "pdf_page": 18
-    },
-    {
-     "id": "inchek-tyres-limited-national-rubber-manufacturers-limited-nationalisation-1984/sch2/d-3",
      "kind": "clause",
      "number": "d",
      "text": "Revenue, taxes, cesses, rates or other dues to Central Government, a State Government or any local authority.",

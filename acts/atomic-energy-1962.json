@@ -348,7 +348,7 @@
        "id": "atomic-energy-1962/s3/bb/i",
        "kind": "subclause",
        "number": "i",
-       "text": "to buy or otherwise acquire, store and transport any prescribed or radioactive substance and any articles which in its opinion are, or are likely to be, required for, or in connection with, the production, development or use ofatomic energy; and",
+       "text": "to buy or otherwise acquire, store and transport any prescribed or radioactive substance and any articles which in its opinion are, or are likely to be, required for, or in connection with, the production, development or use of atomic energy; and",
        "pdf_page": 5
       },
       {
@@ -562,7 +562,7 @@
      "id": "atomic-energy-1962/s6/2",
      "kind": "subsection",
      "number": "2",
-     "text": "The Central Government may serve notice on any person who has produced any mineral, concentrate or other material referred to in sub-section (1) that the Central Government proposes to compulsorily acquire it and upon the service of the notice, the mineral, concentrate or other material shall become the property ofthe Central Government and shall be delivered to the Central Government or as it may direct:",
+     "text": "The Central Government may serve notice on any person who has produced any mineral, concentrate or other material referred to in sub-section (1) that the Central Government proposes to compulsorily acquire it and upon the service of the notice, the mineral, concentrate or other material shall become the property of the Central Government and shall be delivered to the Central Government or as it may direct:",
      "pdf_page": 6,
      "amendment_notes": [
       "Subs. by Act 59 of 1986, s. 2, for certain words (w.e.f. 21-9-1962),",
@@ -637,7 +637,7 @@
        "id": "atomic-energy-1962/s8/1/a",
        "kind": "clause",
        "number": "a",
-       "text": "where he has reason to believe that work is being carried out for the purpose of or in connection with production and processing of any prescribed substances or substances from which a prescribed substance can be obtained or production, development or use ofatomic energy or research into matters connected therewith, or",
+       "text": "where he has reason to believe that work is being carried out for the purpose of or in connection with production and processing of any prescribed substances or substances from which a prescribed substance can be obtained or production, development or use of atomic energy or research into matters connected therewith, or",
        "pdf_page": 7
       },
       {
@@ -986,35 +986,37 @@
        "kind": "subclause",
        "number": "ii",
        "text": "the acquisition, production, possession, use, disposal, export or import—",
-       "pdf_page": 10
-      },
-      {
-       "id": "atomic-energy-1962/s14/1/a",
-       "kind": "clause",
-       "number": "a",
-       "text": "of any of the prescribed substances; or",
-       "pdf_page": 10
-      },
-      {
-       "id": "atomic-energy-1962/s14/1/b",
-       "kind": "clause",
-       "number": "b",
-       "text": "of any minerals or other substances specified in the rules, from which in the opinion of the Central Government any of the prescribed substances can be obtained; or",
-       "pdf_page": 10
-      },
-      {
-       "id": "atomic-energy-1962/s14/1/c",
-       "kind": "clause",
-       "number": "c",
-       "text": "of any plant designed or adopted or manufactured for the production, development and use of atomic energy or for research into matters connected therewith; or",
-       "pdf_page": 10
-      },
-      {
-       "id": "atomic-energy-1962/s14/1/d",
-       "kind": "clause",
-       "number": "d",
-       "text": "of any prescribed equipment.",
-       "pdf_page": 10
+       "pdf_page": 10,
+       "children": [
+        {
+         "id": "atomic-energy-1962/s14/1/ii/a",
+         "kind": "paragraph",
+         "number": "a",
+         "text": "of any of the prescribed substances; or",
+         "pdf_page": 10
+        },
+        {
+         "id": "atomic-energy-1962/s14/1/ii/b",
+         "kind": "paragraph",
+         "number": "b",
+         "text": "of any minerals or other substances specified in the rules, from which in the opinion of the Central Government any of the prescribed substances can be obtained; or",
+         "pdf_page": 10
+        },
+        {
+         "id": "atomic-energy-1962/s14/1/ii/c",
+         "kind": "paragraph",
+         "number": "c",
+         "text": "of any plant designed or adopted or manufactured for the production, development and use of atomic energy or for research into matters connected therewith; or",
+         "pdf_page": 10
+        },
+        {
+         "id": "atomic-energy-1962/s14/1/ii/d",
+         "kind": "paragraph",
+         "number": "d",
+         "text": "of any prescribed equipment.",
+         "pdf_page": 10
+        }
+       ]
       }
      ]
     },
@@ -1263,14 +1265,7 @@
        "id": "atomic-energy-1962/s18/2/a",
        "kind": "clause",
        "number": "a",
-       "text": "disclose, or obtain or attempt to obtain any information restricted under sub-section (1), or",
-       "pdf_page": 12
-      },
-      {
-       "id": "atomic-energy-1962/s18/2/b",
-       "kind": "clause",
-       "number": "b",
-       "text": "disclose, without the authority of the Central Government, any information obtained in the discharge of any functions under this Act or in the performance of his official duties.",
+       "text": "disclose, or obtain or attempt to obtain any information restricted under sub-section (1), or (b) disclose, without the authority of the Central Government, any information obtained in the discharge of any functions under this Act or in the performance of his official duties.",
        "pdf_page": 12
       }
      ]
@@ -1928,8 +1923,8 @@
    "id": "atomic-energy-1962/s32",
    "kind": "section",
    "number": "32",
-   "heading": "Repeal of Act 29 of1948",
-   "text": "Rep. by Repealing and Amending Act, 1974 (56 of1974), s. 2 and Sch. I(w.e.f. 20-12-1974).",
+   "heading": "Repeal of Act 29 of 1948",
+   "text": "Rep. by Repealing and Amending Act, 1974 (56 of 1974), s. 2 and Sch. I(w.e.f. 20-12-1974).",
    "pdf_page": 17,
    "status": "repealed"
   }

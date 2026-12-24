@@ -273,7 +273,7 @@
   {
    "id": "ancient-monuments-archaeological-sites-remains-1958/preamble",
    "kind": "preamble",
-   "text": "An Act to provide for the preservation of ancient and historical monuments and archaeological sites and remains of national importance, for the regulation of archaeological excavations and for the protection of sculptures, carvings and other like objects. BE it enacted by Parliament in the Ninth Year of the Republic ofIndia as follows:― PRELIMINARY",
+   "text": "An Act to provide for the preservation of ancient and historical monuments and archaeological sites and remains of national importance, for the regulation of archaeological excavations and for the protection of sculptures, carvings and other like objects. BE it enacted by Parliament in the Ninth Year of the Republic of India as follows:― PRELIMINARY",
    "pdf_page": 6
   },
   {
@@ -562,7 +562,7 @@
    "kind": "section",
    "number": "2A",
    "heading": "Construction of references to any law not in force in the State of Jammu and Kashmir*",
-   "text": "Omitted by the Jammu and Kashmir Reorganization (Adaptation of Central Laws) Order, 2020, vide notifn. No. S.O. 1123(E) dated (18-3-2020) and vide Union Territory of Ladakh Reorganisation (Adaptation of Central Laws) Order, 2020, notifn. No. S.O. 3774(E), dated (23-10-2020). ANCIENT MONUMENTS AND ARCHAEOLOGICAL SITES AND REMAINS OF NATIONAL IMPORTANCE",
+   "text": "Omitted by the Jammu and Kashmir Reorganization (Adaptation of Central Laws) Order, 2020, vide notifn. No. S.O. 1123(E) dated (18-3-2020) and vide Union Territory of Ladakh Reorganisation (Adaptation of Central Laws) Order, 2020, notifn. No. S.O. 3774(E), dated (23-10-2020).",
    "pdf_page": 8,
    "status": "omitted",
    "amendment_notes": [
@@ -570,78 +570,86 @@
    ]
   },
   {
-   "id": "ancient-monuments-archaeological-sites-remains-1958/s3",
-   "kind": "section",
-   "number": "3",
-   "heading": "Certain ancient monuments, etc., deemed to be of national importance",
-   "text": "All ancient and historical monuments and all archaeological sites and remains which have been declared by the Ancient and Historical Monuments and Archaeological Sites and Remains (Declaration of National Importance) Act, 1951 (71 of 1951), or by section 126 of the States Reorganisation Act, 1956 (37 of 1956), to be of national importance shall be deemed to be ancient and historical monuments or archaeological sites and remains declared to be of national importance for the purposes of this Act.",
-   "pdf_page": 8
-  },
-  {
-   "id": "ancient-monuments-archaeological-sites-remains-1958/s4",
-   "kind": "section",
-   "number": "4",
-   "heading": "Power of Central Government to declare ancient monuments, etc., to be of national importance",
+   "id": "ancient-monuments-archaeological-sites-remains-1958/heading-1",
+   "kind": "heading",
+   "heading": "ANCIENT MONUMENTS AND ARCHAEOLOGICAL SITES AND REMAINS OF NATIONAL IMPORTANCE",
    "pdf_page": 8,
    "children": [
     {
-     "id": "ancient-monuments-archaeological-sites-remains-1958/s4/1",
-     "kind": "subsection",
-     "number": "1",
-     "text": "Where the Central Government is of opinion that any ancient monument or archaeological site and remains not included in section 3 is of national importance, it may, by notification in the Official Gazette, give two months’ notice of its intention to declare such ancient monument or archaeological site and remains to be of national importance; and a copy of every such notification shall be affixed in a conspicuous place near the monument or site and remains, as the case may be.",
-     "pdf_page": 8
-    },
-    {
-     "id": "ancient-monuments-archaeological-sites-remains-1958/s4/2",
-     "kind": "subsection",
-     "number": "2",
-     "text": "Any person interested in any such ancient monument or archaeological site and remains may, within two months after the issue of the notification, object to the declaration of the monument, or the archaeological site and remains, to be of national importance.",
-     "pdf_page": 8
-    },
-    {
-     "id": "ancient-monuments-archaeological-sites-remains-1958/s4/3",
-     "kind": "subsection",
+     "id": "ancient-monuments-archaeological-sites-remains-1958/s3",
+     "kind": "section",
      "number": "3",
-     "text": "On the expiry of the said period of two months, the Central Government may, after considering the objections, if any, received by it, declare by notification in the Official Gazette, the ancient monument or the archaeological site and remains, as the case may be, to be of national importance.",
+     "heading": "Certain ancient monuments, etc., deemed to be of national importance",
+     "text": "All ancient and historical monuments and all archaeological sites and remains which have been declared by the Ancient and Historical Monuments and Archaeological Sites and Remains (Declaration of National Importance) Act, 1951 (71 of 1951), or by section 126 of the States Reorganisation Act, 1956 (37 of 1956), to be of national importance shall be deemed to be ancient and historical monuments or archaeological sites and remains declared to be of national importance for the purposes of this Act.",
      "pdf_page": 8
     },
     {
-     "id": "ancient-monuments-archaeological-sites-remains-1958/s4/4",
-     "kind": "subsection",
+     "id": "ancient-monuments-archaeological-sites-remains-1958/s4",
+     "kind": "section",
      "number": "4",
-     "text": "A notification published under sub-section (3) shall, unless and until it is withdrawn, be conclusive evidence of the fact that the ancient monument or the archaeological site and remains to which it relates is of national importance for the purposes of this Act.",
-     "pdf_page": 8
-    }
-   ]
-  },
-  {
-   "id": "ancient-monuments-archaeological-sites-remains-1958/s4a",
-   "kind": "section",
-   "number": "4A",
-   "heading": "Categorisation and classification in respect of ancient monuments or archaeological sites and remains declared as of national importance under sections 3 and 4",
-   "pdf_page": 9,
-   "amendment_notes": [
-    "Ins. by Act 10 of 2010, s. 3 (w.e.f. 16-6-1992)."
-   ],
-   "children": [
-    {
-     "id": "ancient-monuments-archaeological-sites-remains-1958/s4a/1",
-     "kind": "subsection",
-     "number": "1",
-     "text": "The Central Government shall, on the recommendation of the Authority, prescribe categories in respect of ancient monuments or archaeological sites and remains declared as of national importance under sections 3 and 4, and while prescribing such categories it shall have regard to the historical, archaeological and architectural value and such other factors as may be relevant for the purpose of such categorisation.",
-     "pdf_page": 9
+     "heading": "Power of Central Government to declare ancient monuments, etc., to be of national importance",
+     "pdf_page": 8,
+     "children": [
+      {
+       "id": "ancient-monuments-archaeological-sites-remains-1958/s4/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "Where the Central Government is of opinion that any ancient monument or archaeological site and remains not included in section 3 is of national importance, it may, by notification in the Official Gazette, give two months’ notice of its intention to declare such ancient monument or archaeological site and remains to be of national importance; and a copy of every such notification shall be affixed in a conspicuous place near the monument or site and remains, as the case may be.",
+       "pdf_page": 8
+      },
+      {
+       "id": "ancient-monuments-archaeological-sites-remains-1958/s4/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Any person interested in any such ancient monument or archaeological site and remains may, within two months after the issue of the notification, object to the declaration of the monument, or the archaeological site and remains, to be of national importance.",
+       "pdf_page": 8
+      },
+      {
+       "id": "ancient-monuments-archaeological-sites-remains-1958/s4/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "On the expiry of the said period of two months, the Central Government may, after considering the objections, if any, received by it, declare by notification in the Official Gazette, the ancient monument or the archaeological site and remains, as the case may be, to be of national importance.",
+       "pdf_page": 8
+      },
+      {
+       "id": "ancient-monuments-archaeological-sites-remains-1958/s4/4",
+       "kind": "subsection",
+       "number": "4",
+       "text": "A notification published under sub-section (3) shall, unless and until it is withdrawn, be conclusive evidence of the fact that the ancient monument or the archaeological site and remains to which it relates is of national importance for the purposes of this Act.",
+       "pdf_page": 8
+      }
+     ]
     },
     {
-     "id": "ancient-monuments-archaeological-sites-remains-1958/s4a/2",
-     "kind": "subsection",
-     "number": "2",
-     "text": "The Central Government shall, on the recommendation of the Authority, classify all the ancient monuments or archaeological sites and remains declared as of national importance under sections 3 and 4, in accordance with the categories prescribed under sub-section (1) and thereafter make the same available to the public and exhibit the same on its website and also in such other manner as it may deem fit.",
-     "pdf_page": 9
+     "id": "ancient-monuments-archaeological-sites-remains-1958/s4a",
+     "kind": "section",
+     "number": "4A",
+     "heading": "Categorisation and classification in respect of ancient monuments or archaeological sites and remains declared as of national importance under sections 3 and 4",
+     "pdf_page": 9,
+     "amendment_notes": [
+      "Ins. by Act 10 of 2010, s. 3 (w.e.f. 16-6-1992)."
+     ],
+     "children": [
+      {
+       "id": "ancient-monuments-archaeological-sites-remains-1958/s4a/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The Central Government shall, on the recommendation of the Authority, prescribe categories in respect of ancient monuments or archaeological sites and remains declared as of national importance under sections 3 and 4, and while prescribing such categories it shall have regard to the historical, archaeological and architectural value and such other factors as may be relevant for the purpose of such categorisation.",
+       "pdf_page": 9
+      },
+      {
+       "id": "ancient-monuments-archaeological-sites-remains-1958/s4a/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The Central Government shall, on the recommendation of the Authority, classify all the ancient monuments or archaeological sites and remains declared as of national importance under sections 3 and 4, in accordance with the categories prescribed under sub-section (1) and thereafter make the same available to the public and exhibit the same on its website and also in such other manner as it may deem fit.",
+       "pdf_page": 9
+      }
+     ]
     }
    ]
   },
   {
-   "id": "ancient-monuments-archaeological-sites-remains-1958/heading-1",
+   "id": "ancient-monuments-archaeological-sites-remains-1958/heading-2",
    "kind": "heading",
    "heading": "PROTECTED MONUMENTS",
    "pdf_page": 9,
@@ -1103,7 +1111,7 @@
    ]
   },
   {
-   "id": "ancient-monuments-archaeological-sites-remains-1958/heading-2",
+   "id": "ancient-monuments-archaeological-sites-remains-1958/heading-3",
    "kind": "heading",
    "heading": "PROTECTED AREAS",
    "pdf_page": 13,
@@ -1269,7 +1277,7 @@
    ]
   },
   {
-   "id": "ancient-monuments-archaeological-sites-remains-1958/heading-3",
+   "id": "ancient-monuments-archaeological-sites-remains-1958/heading-4",
    "kind": "heading",
    "heading": "GRANT OF PERMISSION BY COMPETENT AUTHORITY",
    "pdf_page": 15,
@@ -1416,7 +1424,7 @@
    ]
   },
   {
-   "id": "ancient-monuments-archaeological-sites-remains-1958/heading-4",
+   "id": "ancient-monuments-archaeological-sites-remains-1958/heading-5",
    "kind": "heading",
    "heading": "NATIONAL MONUMENTS AUTHORITY",
    "pdf_page": 16,
@@ -1927,7 +1935,7 @@
    ]
   },
   {
-   "id": "ancient-monuments-archaeological-sites-remains-1958/heading-5",
+   "id": "ancient-monuments-archaeological-sites-remains-1958/heading-6",
    "kind": "heading",
    "heading": "ARCHAEOLOGICAL EXCAVATIONS",
    "pdf_page": 20,
@@ -2021,7 +2029,7 @@
    ]
   },
   {
-   "id": "ancient-monuments-archaeological-sites-remains-1958/heading-6",
+   "id": "ancient-monuments-archaeological-sites-remains-1958/heading-7",
    "kind": "heading",
    "heading": "PROTECTION OF ANTIQUITIES",
    "pdf_page": 21,
@@ -2099,7 +2107,7 @@
    ]
   },
   {
-   "id": "ancient-monuments-archaeological-sites-remains-1958/heading-7",
+   "id": "ancient-monuments-archaeological-sites-remains-1958/heading-8",
    "kind": "heading",
    "heading": "PRINCIPLES OF COMPENSATION",
    "pdf_page": 22,
@@ -2149,7 +2157,7 @@
    ]
   },
   {
-   "id": "ancient-monuments-archaeological-sites-remains-1958/heading-8",
+   "id": "ancient-monuments-archaeological-sites-remains-1958/heading-9",
    "kind": "heading",
    "heading": "MISCELLANEOUS",
    "pdf_page": 22,
@@ -2427,16 +2435,14 @@
          "kind": "clause",
          "number": "cb",
          "text": "the manner of making application for grant of permission under sub-section (1) of section 20D;",
-         "pdf_page": 25,
-         "children": [
-          {
-           "id": "ancient-monuments-archaeological-sites-remains-1958/s38/2/cb/cc",
-           "kind": "subclause",
-           "number": "cc",
-           "text": "the category of applications in respect of which the permission may be granted and applications which shall be referred to the Authority for its recommendation, under sub-section (2) of section 20D;",
-           "pdf_page": 25
-          }
-         ]
+         "pdf_page": 25
+        },
+        {
+         "id": "ancient-monuments-archaeological-sites-remains-1958/s38/2/cc",
+         "kind": "clause",
+         "number": "cc",
+         "text": "the category of applications in respect of which the permission may be granted and applications which shall be referred to the Authority for its recommendation, under sub-section (2) of section 20D;",
+         "pdf_page": 25
         },
         {
          "id": "ancient-monuments-archaeological-sites-remains-1958/s38/2/cd",

@@ -509,31 +509,33 @@
            "kind": "subclause",
            "number": "iii",
            "text": "a company incorporated outside India, but does not include—",
-           "pdf_page": 7
-          },
-          {
-           "id": "llp-2008/s2/1/d/i-2",
-           "kind": "subclause",
-           "number": "i",
-           "text": "a corporation sole;",
-           "pdf_page": 7
-          },
-          {
-           "id": "llp-2008/s2/1/d/ii-2",
-           "kind": "subclause",
-           "number": "ii",
-           "text": "a co-operative society registered under any law for the time being in force; and",
-           "pdf_page": 7
-          },
-          {
-           "id": "llp-2008/s2/1/d/iii-2",
-           "kind": "subclause",
-           "number": "iii",
-           "text": "any other body corporate (not being a company as defined in clause (20) of section 2 of the Companies Act, 2013 (18 of 2013) or a limited liability partnership as defined in this Act), which the Central Government may, by notification in the Official Gazette, specify in this behalf;",
            "pdf_page": 7,
-           "amendment_notes": [
-            "Subs. by s. 3, ibid., for “section 3” (w.e.f. 1-4-2022).",
-            "Subs. by s. 2, ibid., for “the Companies Act, 1956 (1 of 1956)” (w.e.f. 1-4-2022)."
+           "children": [
+            {
+             "id": "llp-2008/s2/1/d/iii/i",
+             "kind": "paragraph",
+             "number": "i",
+             "text": "a corporation sole;",
+             "pdf_page": 7
+            },
+            {
+             "id": "llp-2008/s2/1/d/iii/ii",
+             "kind": "paragraph",
+             "number": "ii",
+             "text": "a co-operative society registered under any law for the time being in force; and",
+             "pdf_page": 7
+            },
+            {
+             "id": "llp-2008/s2/1/d/iii/iii",
+             "kind": "paragraph",
+             "number": "iii",
+             "text": "any other body corporate (not being a company as defined in clause (20) of section 2 of the Companies Act, 2013 (18 of 2013) or a limited liability partnership as defined in this Act), which the Central Government may, by notification in the Official Gazette, specify in this behalf;",
+             "pdf_page": 7,
+             "amendment_notes": [
+              "Subs. by s. 3, ibid., for “section 3” (w.e.f. 1-4-2022).",
+              "Subs. by s. 2, ibid., for “the Companies Act, 1956 (1 of 1956)” (w.e.f. 1-4-2022)."
+             ]
+            }
            ]
           }
          ]
@@ -877,30 +879,30 @@
          "kind": "subclause",
          "number": "i",
          "text": "if the incorporation document—",
-         "pdf_page": 10
-        },
-        {
-         "id": "llp-2008/s7/2/a",
-         "kind": "clause",
-         "number": "a",
-         "text": "specifies who are to be designated partners, such persons shall be designated partners on incorporation; or",
-         "pdf_page": 10
-        },
-        {
-         "id": "llp-2008/s7/2/b",
-         "kind": "clause",
-         "number": "b",
-         "text": "states that each of the partners from time to time of limited liability partnership is to be designated partner, every such partner shall be a designated partner;",
          "pdf_page": 10,
          "children": [
           {
-           "id": "llp-2008/s7/2/b/ii",
-           "kind": "subclause",
-           "number": "ii",
-           "text": "any partner may become a designated partner by and in accordance with the limited liability partnership agreement and a partner may cease to be a designated partner in accordance with limited liability partnership agreement.",
+           "id": "llp-2008/s7/2/i/a",
+           "kind": "paragraph",
+           "number": "a",
+           "text": "specifies who are to be designated partners, such persons shall be designated partners on incorporation; or",
+           "pdf_page": 10
+          },
+          {
+           "id": "llp-2008/s7/2/i/b",
+           "kind": "paragraph",
+           "number": "b",
+           "text": "states that each of the partners from time to time of limited liability partnership is to be designated partner, every such partner shall be a designated partner;",
            "pdf_page": 10
           }
          ]
+        },
+        {
+         "id": "llp-2008/s7/2/ii",
+         "kind": "subclause",
+         "number": "ii",
+         "text": "any partner may become a designated partner by and in accordance with the limited liability partnership agreement and a partner may cease to be a designated partner in accordance with limited liability partnership agreement.",
+         "pdf_page": 10
         }
        ]
       },
@@ -1426,7 +1428,7 @@
      "kind": "section",
      "number": "18",
      "heading": "Application for direction to change name in certain circumstances",
-     "text": "Omitted by the Limited liability Partnership (Amendment) Act, 2021 (31 of2021), s. 9 (w.e.f. 1-4-2022).",
+     "text": "Omitted by the Limited liability Partnership (Amendment) Act, 2021 (31 of 2021), s. 9 (w.e.f. 1-4-2022).",
      "pdf_page": 13,
      "status": "omitted"
     },

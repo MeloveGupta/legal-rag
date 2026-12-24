@@ -319,45 +319,66 @@
         {
          "id": "forward-contracts-regulation-1952/s2/i/proviso-1",
          "kind": "proviso",
-         "text": "Provided that where any such contract is performed either wholly, or in part,—",
+         "text": "Provided that where any such contract is performed either wholly, or in part,— (1) by tendering of the documents of title to the goods covered by the contract by any party thereto (not being a commission agent or a bank) who has acquired ownership of the said documents by purchase, exchange or otherwise, to any other person (including a commission agent but not including a bank); or (2) by the realisation of any sum of money, being the difference between the contract rate and the settlement rate or clearing rate or the rate of any offsetting contract; or (3) by any other means whatsoever, and as a result of which the actual tendering of the goods covered by the contract or the payment of the full price therefor is dispensed with, then, such contract shall not be deemed to be a ready delivery contract.",
          "pdf_page": 6,
          "amendment_notes": [
           "Added by Act 53 of 1971, s. 2 (w.e.f. 11-10-1971)."
          ]
+        },
+        {
+         "id": "forward-contracts-regulation-1952/s2/i/explanation-1",
+         "kind": "explanation",
+         "text": "For the purpose of this clause,— (i) “bank” includes any banking company as defined in the Banking Regulation Act, 1949 (10 of 1949), a co-operative bank as defined in the Reserve Bank of India Act, 1934 (2 of 1934), the State Bank of India and any of its subsidiaries and any corresponding new bank constituted under section 3 of the Banking Companies (Acquisition and Transfer of Undertakings) Act, 1970 (5 of 1970); (ii) “commission agent” means a person who, in the ordinary course of business, makes contract for the sale or purchase of goods for others for a remuneration (whether known as commission or otherwise) which is determined in the contract itself or determinable from the terms of the contract, in either case, only with reference to the quantity of goods or to the price therefor as stipulated in the contract.",
+         "pdf_page": 6
         }
        ]
       },
       {
-       "id": "forward-contracts-regulation-1952/s2/1",
-       "kind": "subsection",
-       "number": "1",
-       "text": "by tendering of the documents of title to the goods covered by the contract by any party thereto (not being a commission agent or a bank) who has acquired ownership of the said documents by purchase, exchange or otherwise, to any other person (including a commission agent but not including a bank); or",
-       "pdf_page": 6
-      },
-      {
-       "id": "forward-contracts-regulation-1952/s2/2",
-       "kind": "subsection",
-       "number": "2",
-       "text": "by the realisation of any sum of money, being the difference between the contract rate and the settlement rate or clearing rate or the rate of any offsetting contract; or",
-       "pdf_page": 6
-      },
-      {
-       "id": "forward-contracts-regulation-1952/s2/3",
-       "kind": "subsection",
-       "number": "3",
-       "text": "by any other means whatsoever, and as a result of which the actual tendering of the goods covered by the contract or the payment of the full price therefor is dispensed with, then, such contract shall not be deemed to be a ready delivery contract.",
+       "id": "forward-contracts-regulation-1952/s2/j",
+       "kind": "clause",
+       "number": "j",
+       "text": "“recognised association” means an association to which recognition for the time being has been granted by the Central Government under section 6 in respect of goods or classes of goods specified in such recognition;",
        "pdf_page": 6,
-       "children": [
-        {
-         "id": "forward-contracts-regulation-1952/s2/3/explanation-1",
-         "kind": "explanation",
-         "text": "For the purpose of this clause,— (i) “bank” includes any banking company as defined in the Banking Regulation Act, 1949 (10 of 1949), a co-operative bank as defined in the Reserve Bank of India Act, 1934 (2 of 1934), the State Bank of India and any of its subsidiaries and any corresponding new bank constituted under section 3 of the Banking Companies (Acquisition and Transfer of Undertakings) Act, 1970 (5 of 1970); (ii) “commission agent” means a person who, in the ordinary course of business, makes contract for the sale or purchase of goods for others for a remuneration (whether known as commission or otherwise) which is determined in the contract itself or determinable from the terms of the contract, in either case, only with reference to the quantity of goods or to the price therefor as stipulated in the contract. (j) “recognised association” means an association to which recognition for the time being has been granted by the Central Government under section 6 in respect of goods or classes of goods specified in such recognition; (jj) “registered association” means an association to which for the time being a certificate of registration has been granted by the Commission under section 14B; (k) “rules”, with reference to the rules relating in general to the constitution and management of an association, includes in the case of an incorporated association its memorandum and articles of association; (l) “securities” includes shares, scrips, stocks, bonds, debentures, debenture-stocks or other marketable securities of a like nature in or of any incorporated company or other body corporate and also Government securities; (m) “specific delivery contract” means a forward contract which provides for the actual delivery of specific qualities or types of goods during a specified future period at a price fixed thereby or to be fixed in the manner thereby agreed and in which the names of both the buyer and the seller are mentioned; (n) “transferable specific delivery contract” means a specific delivery contract which is not a non-transferable specific delivery contract, and which is subject to such conditions relating to its transferability as the Central Government may, by notification in the Official Gazette, specify in this behalf.",
-         "pdf_page": 6,
-         "amendment_notes": [
-          "Subs. by Act 62 of 1960, s. 3, for Cl. (j) (w.e.f. 28-12-1960).",
-          "Added by s. 3, ibid. (w.e.f. 28-12-1960)."
-         ]
-        }
+       "amendment_notes": [
+        "Subs. by Act 62 of 1960, s. 3, for Cl. (j) (w.e.f. 28-12-1960)."
+       ]
+      },
+      {
+       "id": "forward-contracts-regulation-1952/s2/jj",
+       "kind": "clause",
+       "number": "jj",
+       "text": "“registered association” means an association to which for the time being a certificate of registration has been granted by the Commission under section 14B;",
+       "pdf_page": 6
+      },
+      {
+       "id": "forward-contracts-regulation-1952/s2/k",
+       "kind": "clause",
+       "number": "k",
+       "text": "“rules”, with reference to the rules relating in general to the constitution and management of an association, includes in the case of an incorporated association its memorandum and articles of association;",
+       "pdf_page": 6
+      },
+      {
+       "id": "forward-contracts-regulation-1952/s2/l",
+       "kind": "clause",
+       "number": "l",
+       "text": "“securities” includes shares, scrips, stocks, bonds, debentures, debenture-stocks or other marketable securities of a like nature in or of any incorporated company or other body corporate and also Government securities;",
+       "pdf_page": 6
+      },
+      {
+       "id": "forward-contracts-regulation-1952/s2/m",
+       "kind": "clause",
+       "number": "m",
+       "text": "“specific delivery contract” means a forward contract which provides for the actual delivery of specific qualities or types of goods during a specified future period at a price fixed thereby or to be fixed in the manner thereby agreed and in which the names of both the buyer and the seller are mentioned;",
+       "pdf_page": 6
+      },
+      {
+       "id": "forward-contracts-regulation-1952/s2/n",
+       "kind": "clause",
+       "number": "n",
+       "text": "“transferable specific delivery contract” means a specific delivery contract which is not a non-transferable specific delivery contract, and which is subject to such conditions relating to its transferability as the Central Government may, by notification in the Official Gazette, specify in this behalf.",
+       "pdf_page": 6,
+       "amendment_notes": [
+        "Added by s. 3, ibid. (w.e.f. 28-12-1960)."
        ]
       }
      ]
@@ -861,7 +882,7 @@
          "id": "forward-contracts-regulation-1952/s9a/1/b",
          "kind": "clause",
          "number": "b",
-         "text": "the grouping of the members of the association according to functional or local interests, the reservation of seats on its governing body for members belonging to each group and appointment ofmembers to such reserved seats—",
+         "text": "the grouping of the members of the association according to functional or local interests, the reservation of seats on its governing body for members belonging to each group and appointment of members to such reserved seats—",
          "pdf_page": 10,
          "amendment_notes": [
           "Cls. (a), (b), (c), (d) and (e) re-lettered as cls. (b), (c), (d), (e) and (g) by s. 9, ibid. (w.e.f. 28-12-1960)."
@@ -957,19 +978,10 @@
        "id": "forward-contracts-regulation-1952/s9a/3",
        "kind": "subsection",
        "number": "3",
-       "text": "Where, before the commencement of the Forward Contracts (Regulation) Amendment Act, 1957 (32 of 1957), any rules have been made or amended in relation to any matter referred to in clauses (b) to",
+       "text": "Where, before the commencement of the Forward Contracts (Regulation) Amendment Act, 1957 (32 of 1957), any rules have been made or amended in relation to any matter referred to in clauses (b) to (e) and (g) of sub-section (1), the rules so made or amended shall not be deemed to be invalid or ever to have been invalid merely by reason of the fact that the rules so made or amended are repugnant to any of the provisions of the Companies Act, 1956 (1 of 1956).]",
        "pdf_page": 11,
        "amendment_notes": [
         "Subs. by Act 62 of 1960, s. 9, for “clauses (a) to (e)” (w.e.f. 28-12-1960)."
-       ],
-       "children": [
-        {
-         "id": "forward-contracts-regulation-1952/s9a/3/e",
-         "kind": "clause",
-         "number": "e",
-         "text": "and (g) of sub-section (1), the rules so made or amended shall not be deemed to be invalid or ever to have been invalid merely by reason of the fact that the rules so made or amended are repugnant to any of the provisions of the Companies Act, 1956 (1 of 1956).]",
-         "pdf_page": 11
-        }
        ]
       }
      ]
@@ -1018,7 +1030,7 @@
        "id": "forward-contracts-regulation-1952/s11/1",
        "kind": "subsection",
        "number": "1",
-       "text": "Anyrecognised association may, subject to the previous approval of the Central Government, make bye-laws for the regulation and control of forward contracts.",
+       "text": "Any recognised association may, subject to the previous approval of the Central Government, make bye-laws for the regulation and control of forward contracts.",
        "pdf_page": 11
       },
       {
@@ -1875,7 +1887,7 @@
        "id": "forward-contracts-regulation-1952/s21/g",
        "kind": "clause",
        "number": "g",
-       "text": "makes, publishes or circulates any statement or information which is false and which he either knows or believes to be false, affecting or tending to affect the course of business in forward contractsin respect of goods to which the provisions of section 15 have been made applicable,or",
+       "text": "makes, publishes or circulates any statement or information which is false and which he either knows or believes to be false, affecting or tending to affect the course of business in forward contracts in respect of goods to which the provisions of section 15 have been made applicable,or",
        "pdf_page": 18,
        "amendment_notes": [
         "Ins. by Act 62 of 1960, s. 18 (w.e.f. 28-12-1960)."
@@ -1890,21 +1902,23 @@
        "amendment_notes": [
         "Ins. by Act 62 of 1960, s. 18 (w.e.f. 28-12-1960).",
         "Subs. by s. 18, ibid., for certain words (w.e.f. 28-12-1960)."
+       ],
+       "children": [
+        {
+         "id": "forward-contracts-regulation-1952/s21/h/i",
+         "kind": "subclause",
+         "number": "i",
+         "text": "for a first offence, with imprisonment which may extend to two years, or with fine of not less than one thousand rupees, or with both;",
+         "pdf_page": 18
+        },
+        {
+         "id": "forward-contracts-regulation-1952/s21/h/ii",
+         "kind": "subclause",
+         "number": "ii",
+         "text": "for a second or subsequent offence, with imprisonment which may extend to two years and also with fine: provided that in the absence of special and adequate reasons to the contrary to be mentioned in the judgment of the court, the imprisonment shall not be less than one month and the fine shall not be less than one thousand rupees.",
+         "pdf_page": 18
+        }
        ]
-      },
-      {
-       "id": "forward-contracts-regulation-1952/s21/i",
-       "kind": "clause",
-       "number": "i",
-       "text": "for a first offence, with imprisonment which may extend to two years, or with fine of not less than one thousand rupees, or with both;",
-       "pdf_page": 18
-      },
-      {
-       "id": "forward-contracts-regulation-1952/s21/ii",
-       "kind": "clause",
-       "number": "ii",
-       "text": "for a second or subsequent offence, with imprisonment which may extend to two years and also with fine: provided that in the absence of special and adequate reasons to the contrary to be mentioned in the judgment of the court, the imprisonment shall not be less than one month and the fine shall not be less than one thousand rupees.",
-       "pdf_page": 18
       }
      ]
     },
@@ -2116,14 +2130,7 @@
        "id": "forward-contracts-regulation-1952/s27a/2",
        "kind": "subsection",
        "number": "2",
-       "text": "No suit or other legal proceeding shall lie in any court against the governing body or any member, office-bearer or servant of any recognised association or against any person appointed under sub-section",
-       "pdf_page": 20
-      },
-      {
-       "id": "forward-contracts-regulation-1952/s27a/1-2",
-       "kind": "subsection",
-       "number": "1",
-       "text": "of section 13 for anything which is in good faith done or intended to be done with the approval, or at the instance, of the Commission and in pursuance of this Act, or ofany rule or bye-law made thereunder.",
+       "text": "No suit or other legal proceeding shall lie in any court against the governing body or any member, office-bearer or servant of any recognised association or against any person appointed under sub-section (1) of section 13 for anything which is in good faith done or intended to be done with the approval, or at the instance, of the Commission and in pursuance of this Act, or of any rule or bye-law made thereunder.",
        "pdf_page": 20
       }
      ]
@@ -2168,18 +2175,16 @@
          "kind": "clause",
          "number": "c",
          "text": "the manner in which any inquiry for the purpose of recognising any association may be made and the form in which recognition shall be granted;",
+         "pdf_page": 20
+        },
+        {
+         "id": "forward-contracts-regulation-1952/s28/2/cc",
+         "kind": "clause",
+         "number": "cc",
+         "text": "the manner in which applications for certificates of registration may be made under section 14A and the levy of fees in respect of such applications;",
          "pdf_page": 20,
-         "children": [
-          {
-           "id": "forward-contracts-regulation-1952/s28/2/c/cc",
-           "kind": "subclause",
-           "number": "cc",
-           "text": "the manner in which applications for certificates of registration may be made under section 14A and the levy of fees in respect of such applications;",
-           "pdf_page": 20,
-           "amendment_notes": [
-            "Ins. by s. 23, ibid. (w.e.f. 28-12-1960)."
-           ]
-          }
+         "amendment_notes": [
+          "Ins. by s. 23, ibid. (w.e.f. 28-12-1960)."
          ]
         },
         {

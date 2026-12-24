@@ -353,7 +353,7 @@
    "kind": "section",
    "number": "5",
    "heading": "Classes and ranks among members of the Force",
-   "text": "Omitted by the Railway Protection Force (Amendment) Act, 1985 (60 of1985), s. 6 (w.e.f. 20-9-1985).",
+   "text": "Omitted by the Railway Protection Force (Amendment) Act, 1985 (60 of 1985), s. 6 (w.e.f. 20-9-1985).",
    "pdf_page": 5,
    "status": "omitted"
   },
@@ -387,7 +387,7 @@
      "id": "railway-protection-force-1957/s7/1",
      "kind": "subsection",
      "number": "1",
-     "text": "Every member of the Force shall receive on his appointment a certificate in the form specified in the Schedule, under the seal of the Inspector-General, Additional Inspector-General or Deputy Inspector-General or such other superior officer as the a Inspector-General, Additional Inspector-General or Deputy Inspector-General may specify in this behalf by virtue of which the person holding such certificate shall be vested with the powers of a member ofthe Force.",
+     "text": "Every member of the Force shall receive on his appointment a certificate in the form specified in the Schedule, under the seal of the Inspector-General, Additional Inspector-General or Deputy Inspector-General or such other superior officer as the a Inspector-General, Additional Inspector-General or Deputy Inspector-General may specify in this behalf by virtue of which the person holding such certificate shall be vested with the powers of a member of the Force.",
      "pdf_page": 5,
      "amendment_notes": [
       "Subs. by s. 8, ibid., for “Chief Security Officer” (w.e.f. 20-9-1985).",
@@ -464,28 +464,30 @@
        "pdf_page": 6,
        "amendment_notes": [
         "Subs. by s. 10, ibid., for “member” (w.e.f. 20-9-1985)."
+       ],
+       "children": [
+        {
+         "id": "railway-protection-force-1957/s9/1/ii/a",
+         "kind": "paragraph",
+         "number": "a",
+         "text": "fine to any amount not exceeding seven days’ pay or reduction in pay scale;",
+         "pdf_page": 6
+        },
+        {
+         "id": "railway-protection-force-1957/s9/1/ii/b",
+         "kind": "paragraph",
+         "number": "b",
+         "text": "confinement to quarters for a period not exceeding fourteen days with or without punishment, drill, extra guard, fatigue or other duty;",
+         "pdf_page": 6
+        },
+        {
+         "id": "railway-protection-force-1957/s9/1/ii/c",
+         "kind": "paragraph",
+         "number": "c",
+         "text": "removal from any office of distinction or deprivation of any special emolument.",
+         "pdf_page": 6
+        }
        ]
-      },
-      {
-       "id": "railway-protection-force-1957/s9/1/a",
-       "kind": "clause",
-       "number": "a",
-       "text": "fine to any amount not exceeding seven days’ pay or reduction in pay scale;",
-       "pdf_page": 6
-      },
-      {
-       "id": "railway-protection-force-1957/s9/1/b",
-       "kind": "clause",
-       "number": "b",
-       "text": "confinement to quarters for a period not exceeding fourteen days with or without punishment, drill, extra guard, fatigue or other duty;",
-       "pdf_page": 6
-      },
-      {
-       "id": "railway-protection-force-1957/s9/1/c",
-       "kind": "clause",
-       "number": "c",
-       "text": "removal from any office of distinction or deprivation of any special emolument.",
-       "pdf_page": 6
       }
      ]
     },

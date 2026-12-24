@@ -271,17 +271,17 @@
          "number": "i",
          "text": "in relation to the society known as the Indian Institute of Technology, Bombay, the Indian Institute of Technology, Bombay;",
          "pdf_page": 5
+        },
+        {
+         "id": "institutes-technology-1961/s3/c/ia",
+         "kind": "subclause",
+         "number": "ia",
+         "text": "in relation to the society known as the College of Engineering and Technology, Delhi, the Indian Institute of Technology, Delhi;",
+         "pdf_page": 5,
+         "amendment_notes": [
+          "Ins. by Act 29 of 1963, s. 3 (w.e.f. 13-9-1963)."
+         ]
         }
-       ]
-      },
-      {
-       "id": "institutes-technology-1961/s3/ia",
-       "kind": "clause",
-       "number": "ia",
-       "text": "in relation to the society known as the College of Engineering and Technology, Delhi, the Indian Institute of Technology, Delhi;",
-       "pdf_page": 5,
-       "amendment_notes": [
-        "Ins. by Act 29 of 1963, s. 3 (w.e.f. 13-9-1963)."
        ]
       },
       {
@@ -516,17 +516,17 @@
          "number": "i",
          "text": "the Indian Institute of Technology, Bombay;",
          "pdf_page": 7
+        },
+        {
+         "id": "institutes-technology-1961/s3/j/ia",
+         "kind": "subclause",
+         "number": "ia",
+         "text": "the College of Engineering and Technology, Delhi;",
+         "pdf_page": 7,
+         "amendment_notes": [
+          "Ins. by Act 29 of 1963, s. 3 (w.e.f. 13-9-1963)."
+         ]
         }
-       ]
-      },
-      {
-       "id": "institutes-technology-1961/s3/ia-2",
-       "kind": "clause",
-       "number": "ia",
-       "text": "the College of Engineering and Technology, Delhi;",
-       "pdf_page": 7,
-       "amendment_notes": [
-        "Ins. by Act 29 of 1963, s. 3 (w.e.f. 13-9-1963)."
        ]
       },
       {
@@ -1752,7 +1752,7 @@
        "id": "institutes-technology-1961/s25/a",
        "kind": "clause",
        "number": "a",
-       "text": "the Board, ifthe appointment is made on the academic staff in the post of Lecturer or above or if the appointment is made on the non-academic staff in any cadre the maximum of the pay-scale for which exceeds six hundred rupees per month;",
+       "text": "the Board, if the appointment is made on the academic staff in the post of Lecturer or above or if the appointment is made on the non-academic staff in any cadre the maximum of the pay-scale for which exceeds six hundred rupees per month;",
        "pdf_page": 15
       },
       {
@@ -2745,7 +2745,7 @@
   {
    "id": "institutes-technology-1961/sch1",
    "kind": "schedule",
-   "text": "(See section 39) Provisions of the Indian Institute of Technology (Kharagpur) Act, 1956, continued in force 2. Declaration of the Indian Institute of Technology (Kharagpur) as an institution of national importance.—Whereas the objects of the institution known as the Indian Institute of Technology at Kharagpur in the district of Midnapore in the State ofWest Bengal are such as to make the institution one of national importance, it is hereby declared that the institution known as the Indian Institute of Technology, Kharagpur, is an institution of national importance. 3. Definitions.—In this Act, unless the context otherwise requires,—",
+   "text": "(See section 39) Provisions of the Indian Institute of Technology (Kharagpur) Act, 1956, continued in force 2. Declaration of the Indian Institute of Technology (Kharagpur) as an institution of national importance.—Whereas the objects of the institution known as the Indian Institute of Technology at Kharagpur in the district of Midnapore in the State of West Bengal are such as to make the institution one of national importance, it is hereby declared that the institution known as the Indian Institute of Technology, Kharagpur, is an institution of national importance. 3. Definitions.—In this Act, unless the context otherwise requires,—",
    "pdf_page": 23,
    "children": [
     {
@@ -2781,21 +2781,23 @@
      "kind": "subsection",
      "number": "2",
      "text": "The Institute shall have perpetual succession and a common seal, and shall sue and be sued by the said name. 5. Transfer of service of existing employees of the Indian Institute of Technology at Kharagpur.—",
-     "pdf_page": 23
-    },
-    {
-     "id": "institutes-technology-1961/sch1/1",
-     "kind": "subsection",
-     "number": "1",
-     "text": "Subject to the provisions of this Act, every person who is permanently employed in the Indian Institute of Technology at Kharagpur immediately before the commencement of this Act shall, on and from such commencement, become an employee of the Institute and shall hold his office or service therein by the same tenure, at the same remuneration and upon the same terms and conditions and with the same rights and privileges as to pension, leave, gratuity, provident fund and other matters as he would have held the same on the date of commencement of this Act if this Act had not been passed.",
-     "pdf_page": 23
-    },
-    {
-     "id": "institutes-technology-1961/sch1/2-2",
-     "kind": "subsection",
-     "number": "2",
-     "text": "Notwithstanding anything contained in sub-section (1), the Institute may, with the prior approval of the Visitor, alter the terms and conditions of any employee specified in sub-section (1), and if the alteration is not acceptable to such employee, his employment may be terminated by the Institute in accordance with the terms of the contract with the employee or, if no provision is made therein in this behalf, on payment to him by the Institute of compensation equivalent to three months’ remuneration.",
-     "pdf_page": 23
+     "pdf_page": 23,
+     "children": [
+      {
+       "id": "institutes-technology-1961/sch1/2/1",
+       "kind": "paragraph",
+       "number": "1",
+       "text": "Subject to the provisions of this Act, every person who is permanently employed in the Indian Institute of Technology at Kharagpur immediately before the commencement of this Act shall, on and from such commencement, become an employee of the Institute and shall hold his office or service therein by the same tenure, at the same remuneration and upon the same terms and conditions and with the same rights and privileges as to pension, leave, gratuity, provident fund and other matters as he would have held the same on the date of commencement of this Act if this Act had not been passed.",
+       "pdf_page": 23
+      },
+      {
+       "id": "institutes-technology-1961/sch1/2/2",
+       "kind": "paragraph",
+       "number": "2",
+       "text": "Notwithstanding anything contained in sub-section (1), the Institute may, with the prior approval of the Visitor, alter the terms and conditions of any employee specified in sub-section (1), and if the alteration is not acceptable to such employee, his employment may be terminated by the Institute in accordance with the terms of the contract with the employee or, if no provision is made therein in this behalf, on payment to him by the Institute of compensation equivalent to three months’ remuneration.",
+       "pdf_page": 23
+      }
+     ]
     },
     {
      "id": "institutes-technology-1961/sch1/3",

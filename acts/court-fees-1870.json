@@ -334,77 +334,79 @@
        "pdf_page": 9,
        "amendment_notes": [
         "The words “and the provisions of the Code of Civil Procedure, section thirty-one, shall apply as if, for the word ‘claim’, the words ‘relief sought’, were substituted” omitted by Act 12 of 1891, s. 3 and the First Schedule."
-       ]
-      },
-      {
-       "id": "court-fees-1870/s7/a",
-       "kind": "clause",
-       "number": "a",
-       "text": "where the land forms an entire estate, or a definite share of an estate, paying annual revenue to Government, or forms part of such an estate and is recorded in the Collector’s register as separately assessed with such revenue, and such revenue is permanently settled— ten times the revenue so payable:",
-       "pdf_page": 10
-      },
-      {
-       "id": "court-fees-1870/s7/b",
-       "kind": "clause",
-       "number": "b",
-       "text": "where the land forms an entire estate, or a definite share of an estate, paying annual revenue to Government, or forms part of such estate and is recorded as aforesaid; and such revenue is settled, but not permanently— five times the revenue so payable:",
-       "pdf_page": 10
-      },
-      {
-       "id": "court-fees-1870/s7/c",
-       "kind": "clause",
-       "number": "c",
-       "text": "where the land pays no such revenue, or has been partially exempted from such payment, or is charged with any fixed payment in lieu of such revenue, and nett profits have arisen from the land during the year next before the date of presenting the plaint— fifteen times such nett profits: but where no such nett profits have arisen therefrom— the amount at which the Court shall estimate the land with reference to the value of similar land in the neighbourhood:",
-       "pdf_page": 10
-      },
-      {
-       "id": "court-fees-1870/s7/d",
-       "kind": "clause",
-       "number": "d",
-       "text": "where the land forms part of an estate paying revenue to Government, but is not a definite share of such estate and is not separately assessed as above-mentioned—the market-value of the land: Proviso as to Bombay Presidency.—Provided that, in the territories subject to the Governor of Bombay in Council, the value of the land shall be deemed to be—",
-       "pdf_page": 10,
-       "amendment_notes": [
-        "See para.8 of the A.O. 1937. In view of this provision the expression “Governor of Bombay in Council” has been left unmodified."
-       ]
-      },
-      {
-       "id": "court-fees-1870/s7/1",
-       "kind": "subsection",
-       "number": "1",
-       "text": "where the land is held on settlement for a period not exceeding thirty years and pays the full assessment to Government—a sum equal to five times the survey-assessment;",
-       "pdf_page": 10
-      },
-      {
-       "id": "court-fees-1870/s7/2",
-       "kind": "subsection",
-       "number": "2",
-       "text": "where the land is held on a permanent settlement, or on a settlement for any period exceeding thirty years, and pays the full assessment to Government—a sum equal to ten times the survey-assessment; and",
-       "pdf_page": 10
-      },
-      {
-       "id": "court-fees-1870/s7/3",
-       "kind": "subsection",
-       "number": "3",
-       "text": "where the whole or any part of the annual survey-assessment is remitted—a sum computed under paragraph (1) or paragraph (2) of this proviso, as the case may be, in addition to ten times the assessment, or the portion of assessment, so remitted.",
-       "pdf_page": 10,
+       ],
        "children": [
         {
-         "id": "court-fees-1870/s7/3/explanation-1",
-         "kind": "explanation",
-         "text": "The word “estate”, as used in this paragraph, means any land subject to the payment of revenue, for which the proprietor or a farmer or raiyat shall have executed a separate engagement to Government, or which, in the absence of such engagement, shall have been separately assessed with revenue: for houses and gardens.—(e) Where the subject-matter is a house or garden-according to the market-value of the house or garden: to enforce a right of pre-emption.—(vi) In suits to enforce a right of pre-emption—according to the value (computed in accordance with paragraph (v) of this section) of the land, house or garden in respect of which the right is claimed: for interest of assignee of land-revenue.—(vii) In suits for the interest of an assignee of land revenue—fifteen times his nett profits as such for the year next before the date of presenting the plaint: to set aside an attachment.—(viii) In suits to set aside an attachment of land or of an interest in land or revenue—according to the amount for which the land or interest was attached:",
+         "id": "court-fees-1870/s7/iv/a",
+         "kind": "paragraph",
+         "number": "a",
+         "text": "where the land forms an entire estate, or a definite share of an estate, paying annual revenue to Government, or forms part of such an estate and is recorded in the Collector’s register as separately assessed with such revenue, and such revenue is permanently settled— ten times the revenue so payable:",
          "pdf_page": 10
         },
         {
-         "id": "court-fees-1870/s7/3/proviso-1",
-         "kind": "proviso",
-         "text": "Provided that, where such amount exceeds the value of the land or interest, the amount of fee shall be computed as if the suit were for the possession of such land or interest. to redeem.—(ix) In suits against a mortgagee for the recovery of the property mortgaged, to foreclose.—and in suits by a mortgagee to foreclose the mortgage, or, where the mortgage is made by conditional sale, to have the sale declared absolute— according to the principal money expressed to be secured by the instrument of mortgage : for specific performance.—(x) In suits for specific performance— (a) of a contract of sale—according to the amount of the consideration : (b) of a contract of mortgage—according to the amount agreed to be secured : (c) of a contract of lease—according to the aggregate amount of the fine or premium (if any) and of the rent agreed to be paid during the first year of the term : (d) of an award—according to the amount or value of the property in dispute : between landlord and tenant.— (xi) In the following suits between landlord and tenant:— (a) for the delivery by a tenant of the counterpart of a lease, (b) to enhance the rent of a tenant having a right of occupancy, (c) for the delivery by a landlord of a lease, (cc) for the recovery of immovable property from a tenant, including a tenant holding over after the determination of a tenancy, (d) to contest a notice of ejectment, (e) to recover the occupancy of immovable property from which a tenant has been illegally ejected by the landlord, and (f) for abatement of rent— according to the amount of the rent of the immovable property to which the suit refers, payable for the year next before the date of presenting the plaint.",
-         "pdf_page": 11,
+         "id": "court-fees-1870/s7/iv/b",
+         "kind": "paragraph",
+         "number": "b",
+         "text": "where the land forms an entire estate, or a definite share of an estate, paying annual revenue to Government, or forms part of such estate and is recorded as aforesaid; and such revenue is settled, but not permanently— five times the revenue so payable:",
+         "pdf_page": 10
+        },
+        {
+         "id": "court-fees-1870/s7/iv/c",
+         "kind": "paragraph",
+         "number": "c",
+         "text": "where the land pays no such revenue, or has been partially exempted from such payment, or is charged with any fixed payment in lieu of such revenue, and nett profits have arisen from the land during the year next before the date of presenting the plaint— fifteen times such nett profits: but where no such nett profits have arisen therefrom— the amount at which the Court shall estimate the land with reference to the value of similar land in the neighbourhood:",
+         "pdf_page": 10
+        },
+        {
+         "id": "court-fees-1870/s7/iv/d",
+         "kind": "paragraph",
+         "number": "d",
+         "text": "where the land forms part of an estate paying revenue to Government, but is not a definite share of such estate and is not separately assessed as above-mentioned—the market-value of the land: Proviso as to Bombay Presidency.—Provided that, in the territories subject to the Governor of Bombay in Council, the value of the land shall be deemed to be—",
+         "pdf_page": 10,
          "amendment_notes": [
-          "Ins. by Act 6 of 1905, s. 2 (1).",
-          "Subs. by s. 2 (2), ibid., for “land”.",
-          "Subs. by s. 2 (2), ibid., for “land”."
+          "See para.8 of the A.O. 1937. In view of this provision the expression “Governor of Bombay in Council” has been left unmodified."
+         ],
+         "children": [
+          {
+           "id": "court-fees-1870/s7/iv/d/1",
+           "kind": "paragraph",
+           "number": "1",
+           "text": "where the land is held on settlement for a period not exceeding thirty years and pays the full assessment to Government—a sum equal to five times the survey-assessment;",
+           "pdf_page": 10
+          },
+          {
+           "id": "court-fees-1870/s7/iv/d/2",
+           "kind": "paragraph",
+           "number": "2",
+           "text": "where the land is held on a permanent settlement, or on a settlement for any period exceeding thirty years, and pays the full assessment to Government—a sum equal to ten times the survey-assessment; and",
+           "pdf_page": 10
+          },
+          {
+           "id": "court-fees-1870/s7/iv/d/3",
+           "kind": "paragraph",
+           "number": "3",
+           "text": "where the whole or any part of the annual survey-assessment is remitted—a sum computed under paragraph (1) or paragraph (2) of this proviso, as the case may be, in addition to ten times the assessment, or the portion of assessment, so remitted.",
+           "pdf_page": 10
+          }
          ]
         }
+       ]
+      },
+      {
+       "id": "court-fees-1870/s7/explanation-1",
+       "kind": "explanation",
+       "text": "The word “estate”, as used in this paragraph, means any land subject to the payment of revenue, for which the proprietor or a farmer or raiyat shall have executed a separate engagement to Government, or which, in the absence of such engagement, shall have been separately assessed with revenue: for houses and gardens.—(e) Where the subject-matter is a house or garden-according to the market-value of the house or garden: to enforce a right of pre-emption.—(vi) In suits to enforce a right of pre-emption—according to the value (computed in accordance with paragraph (v) of this section) of the land, house or garden in respect of which the right is claimed: for interest of assignee of land-revenue.—(vii) In suits for the interest of an assignee of land revenue—fifteen times his nett profits as such for the year next before the date of presenting the plaint: to set aside an attachment.—(viii) In suits to set aside an attachment of land or of an interest in land or revenue—according to the amount for which the land or interest was attached:",
+       "pdf_page": 10
+      },
+      {
+       "id": "court-fees-1870/s7/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that, where such amount exceeds the value of the land or interest, the amount of fee shall be computed as if the suit were for the possession of such land or interest. to redeem.—(ix) In suits against a mortgagee for the recovery of the property mortgaged, to foreclose.—and in suits by a mortgagee to foreclose the mortgage, or, where the mortgage is made by conditional sale, to have the sale declared absolute— according to the principal money expressed to be secured by the instrument of mortgage : for specific performance.—(x) In suits for specific performance— (a) of a contract of sale—according to the amount of the consideration : (b) of a contract of mortgage—according to the amount agreed to be secured : (c) of a contract of lease—according to the aggregate amount of the fine or premium (if any) and of the rent agreed to be paid during the first year of the term : (d) of an award—according to the amount or value of the property in dispute : between landlord and tenant.— (xi) In the following suits between landlord and tenant:— (a) for the delivery by a tenant of the counterpart of a lease, (b) to enhance the rent of a tenant having a right of occupancy, (c) for the delivery by a landlord of a lease, (cc) for the recovery of immovable property from a tenant, including a tenant holding over after the determination of a tenancy, (d) to contest a notice of ejectment, (e) to recover the occupancy of immovable property from which a tenant has been illegally ejected by the landlord, and (f) for abatement of rent— according to the amount of the rent of the immovable property to which the suit refers, payable for the year next before the date of presenting the plaint.",
+       "pdf_page": 11,
+       "amendment_notes": [
+        "Ins. by Act 6 of 1905, s. 2 (1).",
+        "Subs. by s. 2 (2), ibid., for “land”.",
+        "Subs. by s. 2 (2), ibid., for “land”."
        ]
       }
      ]
@@ -439,7 +441,7 @@
        "id": "court-fees-1870/s10/i",
        "kind": "subclause",
        "number": "i",
-       "text": "If in the result of any such investigation the Court finds that the nett profits or market-value have or has been wrongly estimated, the Court, if the estimation has been excessive, may in its discretion refund the excess paid as such fee: but, if the estimation has been insufficient, the Court shall require the plaintiff to pay so much additional fee as would have been payable had the said market-value or nett profits been rightly estimated.",
+       "text": "If in the result of any such investigation the Court finds that the nett profits or market-value have or has been wrongly estimated, the Court, if the estimation has been excessive, may in its discretion ref und the excess paid as such fee: but, if the estimation has been insufficient, the Court shall require the plaintiff to pay so much additional fee as would have been payable had the said market-value or nett profits been rightly estimated.",
        "pdf_page": 14
       },
       {
@@ -592,7 +594,7 @@
       },
       {
        "id": "court-fees-1870/s19/v",
-       "kind": "clause",
+       "kind": "subclause",
        "number": "v",
        "text": "Plaints in suits tried by village Munsifs in the Presidency of Fort St. George.",
        "pdf_page": 18,
@@ -602,21 +604,21 @@
       },
       {
        "id": "court-fees-1870/s19/vi",
-       "kind": "clause",
+       "kind": "subclause",
        "number": "vi",
        "text": "Plaints and processes in suits before District Panchayats in the same residency.",
        "pdf_page": 18
       },
       {
        "id": "court-fees-1870/s19/vii",
-       "kind": "clause",
+       "kind": "subclause",
        "number": "vii",
        "text": "Plaints in suits before Collectors under Madras Regulation 12 of 1816.",
        "pdf_page": 18
       },
       {
        "id": "court-fees-1870/s19/viii",
-       "kind": "clause",
+       "kind": "subclause",
        "number": "viii",
        "text": "Probate of a will, letters of administration, and, save as regards debts and securities a certificate under Bombay Regulation 8 of 1827, where the amount or value of the property in respect of which the probate or letters or certificate shall be granted does not exceed one thousand rupees.",
        "pdf_page": 18,
@@ -626,56 +628,56 @@
       },
       {
        "id": "court-fees-1870/s19/ix",
-       "kind": "clause",
+       "kind": "subclause",
        "number": "ix",
        "text": "Application or petition to a Collector or other officer making a settlement of land-revenue, or to a Board of Revenue, or a Commissioner of Revenue, relating to matters connected with the assessment of land or the ascertainment of rights thereto or interests therein, if presented previous to the final confirmation of such settlement.",
        "pdf_page": 18
       },
       {
        "id": "court-fees-1870/s19/x",
-       "kind": "clause",
+       "kind": "subclause",
        "number": "x",
        "text": "Application relating to a supply for irrigation of water belonging to Government.",
        "pdf_page": 19
       },
       {
        "id": "court-fees-1870/s19/xi",
-       "kind": "clause",
+       "kind": "subclause",
        "number": "xi",
        "text": "Application for leave to extend cultivation, or to relinquish land, when presented to an officer of land-revenue by a person holding, under direct engagement with Government, land of which the revenue is settled, but not permanently.",
        "pdf_page": 19
       },
       {
        "id": "court-fees-1870/s19/xii",
-       "kind": "clause",
+       "kind": "subclause",
        "number": "xii",
        "text": "Application for service of notice of relinquishment of land or of enhancement of rent.",
        "pdf_page": 19
       },
       {
        "id": "court-fees-1870/s19/xiii",
-       "kind": "clause",
+       "kind": "subclause",
        "number": "xiii",
        "text": "Written authority to an agent to distrain.",
        "pdf_page": 19
       },
       {
        "id": "court-fees-1870/s19/xiv",
-       "kind": "clause",
+       "kind": "subclause",
        "number": "xiv",
        "text": "First application (other than a petition containing a criminal charge or information) for the summons of a witness or other person to attend either to give evidence or to produce a document or in respect of the production or filing of an exhibit not being an affidavit made for the immediate purpose of being produced in Court.",
        "pdf_page": 19
       },
       {
        "id": "court-fees-1870/s19/xv",
-       "kind": "clause",
+       "kind": "subclause",
        "number": "xv",
        "text": "Bail-bonds in criminal cases, recognizances to prosecute or give evidence, and recognizances for personal appearance or otherwise.",
        "pdf_page": 19
       },
       {
        "id": "court-fees-1870/s19/xvi",
-       "kind": "clause",
+       "kind": "subclause",
        "number": "xvi",
        "text": "Petition, application, charge or information respecting any offence when presented, made or laid to or before a police-officer, or to or before the Heads of Villages or the Village Police in the territories respectively subject to the Governors in Council of Madras and Bombay.",
        "pdf_page": 19,
@@ -686,35 +688,35 @@
       },
       {
        "id": "court-fees-1870/s19/xvii",
-       "kind": "clause",
+       "kind": "subclause",
        "number": "xvii",
        "text": "Petition by a prisoner, or other person in duress or under restraint of any Court or its officers.",
        "pdf_page": 19
       },
       {
        "id": "court-fees-1870/s19/xviii",
-       "kind": "clause",
+       "kind": "subclause",
        "number": "xviii",
        "text": "Complaint of a public servant [as defined in the Indian Penal Code (45 of 1860)], a municipal officer, or an officer or servant of a Railway Company.",
        "pdf_page": 19
       },
       {
        "id": "court-fees-1870/s19/xix",
-       "kind": "clause",
+       "kind": "subclause",
        "number": "xix",
        "text": "Application for permission to cut timber in Government forests, or otherwise relating to such forests.",
        "pdf_page": 19
       },
       {
        "id": "court-fees-1870/s19/xx",
-       "kind": "clause",
+       "kind": "subclause",
        "number": "xx",
        "text": "Application for the payment of money due by Government to the applicant.",
        "pdf_page": 19
       },
       {
        "id": "court-fees-1870/s19/xxi",
-       "kind": "clause",
+       "kind": "subclause",
        "number": "xxi",
        "text": "Petition of appeal against the chaukidari assessment under Act No. 20 of 1856, or against any municipal tax.",
        "pdf_page": 19,
@@ -724,7 +726,7 @@
       },
       {
        "id": "court-fees-1870/s19/xxii",
-       "kind": "clause",
+       "kind": "subclause",
        "number": "xxii",
        "text": "Applications for compensation under any law for the time being in force relating to the acquisition of property for public purposes.",
        "pdf_page": 19,
@@ -734,7 +736,7 @@
       },
       {
        "id": "court-fees-1870/s19/xxiii",
-       "kind": "clause",
+       "kind": "subclause",
        "number": "xxiii",
        "text": "Petitions presented to the Special Commissioner appointed under Bengal Act No. 2 of 1869 (to ascertain, regulate and record certain tenures in Chota Nagpur).",
        "pdf_page": 19,
@@ -744,7 +746,7 @@
       },
       {
        "id": "court-fees-1870/s19/xxiv",
-       "kind": "clause",
+       "kind": "subclause",
        "number": "xxiv",
        "text": "(Petitions under the Indian Christian Marriage Act, 1872 (15 of 1872), sections 45 and 48.",
        "pdf_page": 19,
@@ -821,7 +823,7 @@
      "kind": "section",
      "number": "19D",
      "heading": "Probates declared valid as to trust-property though not covered by court-fee",
-     "text": "The probate of the will or the letters of administration of the effects of any person deceased heretofore or hereafter granted shall be deemed valid and available by his executors or administrators for recovering, transferring or assigning any movable or immovable property whereof or whereto the deceased was possessed or entitled, either wholly or partially as a trustee, notwithstanding the amount or value of such property is not included in the amount or value of the estate in respect of which a court-fee was paid on such probate or letters of administration.",
+     "text": "The probate of the will or the letters of administration of the effects of any person deceased heretofore or hereafter granted shall be deemed valid and available by his executors or administrators for recovering, transferring or assigning any movable or immovable property whereof or where to the deceased was possessed or entitled, either wholly or partially as a trustee, notwithstanding the amount or value of such property is not included in the amount or value of the estate in respect of which a court-fee was paid on such probate or letters of administration.",
      "pdf_page": 20
     },
     {
@@ -1062,7 +1064,7 @@
      "kind": "section",
      "number": "22",
      "heading": "Number of peons in district and subordinate Courts",
-     "text": "Subject to rules to be made by the High Court and approved by the State Government , every District Judge and every Magistrate of a district shall fix, and may from time to time alter, the number of peons necessary to be employed for the service and execution of processes issued out of his Court and each of the Courts subordinate thereto, Number of peons in Mufassal Small Cause Courts.—and for the purposes of this section, every Court of Small Causes established under Act No. 11 of 1865 (to consolidate and amend the law relating to Courts of Small Causes beyond the local limits of the ordinary original civil jurisdiction ofthe High Courts of Judicature) shall be deemed to be subordinate to the Court of the District Judge.",
+     "text": "Subject to rules to be made by the High Court and approved by the State Government , every District Judge and every Magistrate of a district shall fix, and may from time to time alter, the number of peons necessary to be employed for the service and execution of processes issued out of his Court and each of the Courts subordinate thereto, Number of peons in Mufassal Small Cause Courts.—and for the purposes of this section, every Court of Small Causes established under Act No. 11 of 1865 (to consolidate and amend the law relating to Courts of Small Causes beyond the local limits of the ordinary original civil jurisdiction of the High Courts of Judicature) shall be deemed to be subordinate to the Court of the District Judge.",
      "pdf_page": 23,
      "amendment_notes": [
       "The words “and the Governor General of India in Council” Rep. by Act 38 of 1920, s. 2 and Sch. I.",
@@ -1203,7 +1205,7 @@
      "kind": "section",
      "number": "31",
      "heading": "Repayment of fees paid on applications to Criminal Courts",
-     "text": "Rep. by the Code of Criminal Procedure (Amendment) Act, 1923 (18 of1923), s. 163.",
+     "text": "Rep. by the Code of Criminal Procedure (Amendment) Act, 1923 (18 of 1923), s. 163.",
      "pdf_page": 27,
      "status": "repealed"
     },
@@ -1211,8 +1213,8 @@
      "id": "court-fees-1870/s32",
      "kind": "section",
      "number": "32",
-     "heading": "Amendment of Act 8 of 1859 and Act 9 of1869",
-     "text": "Rep. by the Repealing and Amending Act, 1891 (12 of1891).",
+     "heading": "Amendment of Act 8 of 1859 and Act 9 of 1869",
+     "text": "Rep. by the Repealing and Amending Act, 1891 (12 of 1891).",
      "pdf_page": 27,
      "status": "repealed"
     },
@@ -1530,7 +1532,7 @@
      "id": "court-fees-1870/sch1/10",
      "kind": "entry",
      "number": "10",
-     "text": "[Rep. by the Guardians and Wards .. Act, 1890 (8 of1890).] When the amount or value of the property in respect of which Two per centum on the grant of probate or letters is made exceeds one thousand such amount or rupees, but does not exceed ten thousand rupees. value. When such amount or value exceeds ten thousand rupees, but Two and one-half does not exceed fifty thousand rupees. per centum on such amount or value. Two per centum on the 12. Certificate under the In any case. amount or value of any Succession Certificate Act, 1889 (7 debt or security specified in the certificate under of 1889). section 8 of the Act, and three per centum on the amount or value of any debt or security to which the certificate is extended under section 10 of the Act. NOTE.—(1) The amount of a debt is its amount, inclu-ding interest, on the day on which the inclusion of the debt in the certificate is applied for, so far as such amount can be asc-ertained.",
+     "text": "[Rep. by the Guardians and Wards .. Act, 1890 (8 of 1890).] When the amount or value of the property in respect of which Two per centum on the grant of probate or letters is made exceeds one thousand such amount or rupees, but does not exceed ten thousand rupees. value. When such amount or value exceeds ten thousand rupees, but Two and one-half does not exceed fifty thousand rupees. per centum on such amount or value. Two per centum on the 12. Certificate under the In any case. amount or value of any Succession Certificate Act, 1889 (7 debt or security specified in the certificate under of 1889). section 8 of the Act, and three per centum on the amount or value of any debt or security to which the certificate is extended under section 10 of the Act. NOTE.—(1) The amount of a debt is its amount, inclu-ding interest, on the day on which the inclusion of the debt in the certificate is applied for, so far as such amount can be asc-ertained.",
      "pdf_page": 31,
      "amendment_notes": [
       "These items were subs. by Act 7 of 1910, s. 2(i).",
@@ -1608,93 +1610,90 @@
        "kind": "subclause",
        "number": "iii",
        "text": "to obtain a declaration that an Fifty rupees. rupees, for every ten thousand rupees, or alleged adoption is invalid or never in part thereof in excess of ten thousand fact took place or to obtain a declaration rupees, up to fifty thousand rupees. that an adoption is valid. When such value exceeds fifty thousand rupees, for every fifty thousand rupees, One hundred rupees.” or part thereof, in excess of fifty thousand rupees. [Vide Orissa Act 5 of 1939, s. 17] Amendment of Article 6 of Schedule I of Act VII of 1870.—In the third column of Article 6 of Schedule I of the principal Act—",
-       "pdf_page": 63
-      },
-      {
-       "id": "court-fees-1870/scha/1/a",
-       "kind": "clause",
-       "number": "a",
-       "text": "for the words “four annas” the words “six annas” shall be substituted;",
-       "pdf_page": 63
-      },
-      {
-       "id": "court-fees-1870/scha/1/b",
-       "kind": "clause",
-       "number": "b",
-       "text": "for the words “eight annas” the words “twelve annas” shall be substituted;",
-       "pdf_page": 63
-      },
-      {
-       "id": "court-fees-1870/scha/1/c",
-       "kind": "clause",
-       "number": "c",
-       "text": "for the words “one rupee” the words “one rupee eight annas” shall be substituted. [Vide Orissa Act 5 of 1939, s. 18] Amendment of Article 7 of Schedule I of Act VII of 1870. —For Article 7 of Schedule I of the principal Act the following Article shall be substituted:— “copy of decree or order When such decree or order is made by a having the fore of a decree. Munsif’s Court or a Court of Small Causes, or a Revenue Court—",
-       "pdf_page": 63
-      },
-      {
-       "id": "court-fees-1870/scha/1/a-2",
-       "kind": "clause",
-       "number": "a",
-       "text": "If the amount or value of the Eight annas. subject-matter of the suit wherein such decree or order is made does not exceed one hundred rupees;",
-       "pdf_page": 63
-      },
-      {
-       "id": "court-fees-1870/scha/1/b-2",
-       "kind": "clause",
-       "number": "b",
-       "text": "If such amount or value exceeds One rupee. one hundred rupees but does not exceed one thousand ;",
-       "pdf_page": 64
-      },
-      {
-       "id": "court-fees-1870/scha/1/c-2",
-       "kind": "clause",
-       "number": "c",
-       "text": "If such amount or value exceeds One rupee one thousand rupees. eight annas. When such decree or order is made by the Court of a District Judge or of a Subordinate Judge. When such decree or order is made by a Three rupees, if the amount High Court. or value of the subject matter of the suit wherein such decree or order is made does not exceed one thousand rupees; six rupees, if such amount or value exceeds one thousand rupees.” [Vide Orissa Act 5 of 1939, s. 19] Amendment of Article 9 of Schedule I of Act VII of 1870.—In the third column of Article 9 of Schedule I of the principal Act, for the words, “eight annas” the words “twelve annas” shall be substituted. [Vide Orissa Act 5 of 1939, s. 20] Amendment of table of rates and insertion of new tables in Schedule I of Act VII of 1870.--For the table of rates of advalorem fees annexed to Schedule I of the principal Act, the table set forth in Schedule B to this Act shall be substituted. [Vide Orissa Act 5 of 1939, s. 21] Amendment of Schedule I .—In Schedule I to the Court Fees Act, 1870 (7 of 1870) as amended in its application to the State of Orissa (hereinafter referred as the principal Act),—",
-       "pdf_page": 64
-      },
-      {
-       "id": "court-fees-1870/scha/1/a-3",
-       "kind": "clause",
-       "number": "a",
-       "text": "in article 1, for the words “Thirty-seven rupees fifty naye paise” occurring as the last entry under the heading “ proper fee” the words “ One hundred rupees” shall be substituted;",
-       "pdf_page": 64
-      },
-      {
-       "id": "court-fees-1870/scha/1/b-3",
-       "kind": "clause",
-       "number": "b",
-       "text": "in the foot note to the Table of rates of advalorem fees appearing under heading “(a) Table of rates of advalorem fees leviable on plaints, etc., mentioned in Article 1 of Schedule 1”, for the words “thirty-seven rupees fifty naye paise”, the words “ one hundred rupees” shall be substituted. [Vide Orissa Act 34 of 1992, s. 2] Haryana Amendment of Schedule I to the Central Act 7 of 1870 .— In schedule I to the Court Fees Act, 1870, for \"Table of rates of ad-valorem fees leviable on the institution of suits,\" the following Table shall be substituted, namely : -- “Table of rates of ad-valorem fees leviable on the institution of suits When the amount or But does not Proper fee value exceed of the subject matter exceeds 1 2 3 Rupees Rupees Rupees 1 15,000 2.5% 15,000 27,000 375+3.5% of the amount exceeding Rs. 15,000 27,000 39, 000 795+4.5% of the amount exceeding Rs. 27,000 39,000 51, 000 1335+5.5% of the amount exceeding Rs. 39,000 51, 000 63, 000 1995+6.5% of the amount exceeding Rs. 51,000 63, 000 75,000 2775+7.5% of the amount exceeding Rs. 63,000 75, 000 5,00,000 3675+6.5% of the amount exceeding Rs. 75,000 5,00,000 10,00,000 31300+5.5% of the amount exceeding Rs. 5,00,000 10,00,000 20,00,000 58800+4.5% of the amount exceeding Rs. 10,00,000 20,00,000 30,00,000 103800+3.5% of the amount exceeding Rs. 20,00,000 30,00,000 45,00,000 138000+2.5% of the amount exceeding Rs. 30,00,000 45,00,000 60,00,000 176300+1.5% of the amount exceeding Rs. 45,00,000 60,00,000 75,00,000 198800+0.5% of the amount exceeding Rs. 60,00,000 And when the amount or value of the subject matter exceeds seventy-five lakh rupees, the proper fee leviable shall be two lakh six thousand three hundred rupees plus twenty five rupees for each five hundred rupees or part thereofin excess of seventy-five lakh rupees.\". [Vide Haryana Act 16 of 2009, s. 2] Bihar Amendment in Schedule-I and II of the Court-Fees Act, 1870. - Any fee payable under Schedule-I and Schedule-II of the Court-Fees Act, 1870 calculated in paise shall be rounded off in rupee. [Vide Bihar Act 13 of 2010, s. 2] Substitution of Schedule I and II appended to Act VII, 1870. - In the Court Fees Act, 1870 (Act VII of 1870) for Schedule I and II the following shall be substituted, namely-Ad valorem Fees No. Subject Description Rates 1 Plaint, written When the amount statement, pleading of or value of the an adjustment or subject matter in counter claim or dispute-memorandum of",
-       "pdf_page": 64,
+       "pdf_page": 63,
        "children": [
         {
-         "id": "court-fees-1870/scha/1/b-3/i",
-         "kind": "subclause",
-         "number": "i",
-         "text": "up to Rs. 15% of the amount or value appeal or a cross 30,000/- (Rupees objection, or plaint or thirty thousand) memorandum of (ii) exceed Rs. Rs. 4,500/- (Rupees four appeal to set aside an 30,000/- (Rupees thousand five hundred) + award not otherwise thirty thousand) 10% of amount or value provided in this Act, but does not exceeding Rs. 30,000/- presented to any Civil exceed Rs. (Rupees thirty thousand). or Revenue Court 5,00,000/- except those (Rupees five lac). mentioned in Section-",
-         "pdf_page": 65
+         "id": "court-fees-1870/scha/1/iii/a",
+         "kind": "paragraph",
+         "number": "a",
+         "text": "for the words “four annas” the words “six annas” shall be substituted;",
+         "pdf_page": 63
         },
         {
-         "id": "court-fees-1870/scha/1/b-3/iii",
-         "kind": "subclause",
-         "number": "iii",
-         "text": "exceeds Rs. Rs. 51,500 (fifty one 3. 5,00,000/- (five thousand five hundred) + lac) but does not 5% of amount or value exceed Rs. exceeding Rs. 5,00,000/- 20,00,000/- (five lac). (twenty lac).",
-         "pdf_page": 66
+         "id": "court-fees-1870/scha/1/iii/b",
+         "kind": "paragraph",
+         "number": "b",
+         "text": "for the words “eight annas” the words “twelve annas” shall be substituted;",
+         "pdf_page": 63
         },
         {
-         "id": "court-fees-1870/scha/1/b-3/iv",
-         "kind": "subclause",
-         "number": "iv",
-         "text": "exceeds Rs. Rs. 1,26,500 (Rupees one 20,00,000/- lac twenty six thousand five (Rupees twenty hundred) + 1% of the lac), Rs. 1 (one) amount or value exceeding crore. Rs. 20,00,000/- (Rupees twenty lac).",
-         "pdf_page": 66
-        },
-        {
-         "id": "court-fees-1870/scha/1/b-3/v",
-         "kind": "subclause",
-         "number": "v",
-         "text": "exceeds Rs. 1 Rs. 2,06,500/- (Rupees two",
-         "pdf_page": 66
+         "id": "court-fees-1870/scha/1/iii/c",
+         "kind": "paragraph",
+         "number": "c",
+         "text": "for the words “one rupee” the words “one rupee eight annas” shall be substituted. [Vide Orissa Act 5 of 1939, s. 18] Amendment of Article 7 of Schedule I of Act VII of 1870. —For Article 7 of Schedule I of the principal Act the following Article shall be substituted:— “copy of decree or order When such decree or order is made by a having the fore of a decree. Munsif’s Court or a Court of Small Causes, or a Revenue Court—",
+         "pdf_page": 63,
+         "children": [
+          {
+           "id": "court-fees-1870/scha/1/iii/c/a",
+           "kind": "paragraph",
+           "number": "a",
+           "text": "If the amount or value of the Eight annas. subject-matter of the suit wherein such decree or order is made does not exceed one hundred rupees;",
+           "pdf_page": 63
+          },
+          {
+           "id": "court-fees-1870/scha/1/iii/c/b",
+           "kind": "paragraph",
+           "number": "b",
+           "text": "If such amount or value exceeds One rupee. one hundred rupees but does not exceed one thousand ;",
+           "pdf_page": 64
+          },
+          {
+           "id": "court-fees-1870/scha/1/iii/c/c",
+           "kind": "paragraph",
+           "number": "c",
+           "text": "If such amount or value exceeds One rupee one thousand rupees. eight annas. When such decree or order is made by the Court of a District Judge or of a Subordinate Judge. When such decree or order is made by a Three rupees, if the amount High Court. or value of the subject matter of the suit wherein such decree or order is made does not exceed one thousand rupees; six rupees, if such amount or value exceeds one thousand rupees.” [Vide Orissa Act 5 of 1939, s. 19] Amendment of Article 9 of Schedule I of Act VII of 1870.—In the third column of Article 9 of Schedule I of the principal Act, for the words, “eight annas” the words “twelve annas” shall be substituted. [Vide Orissa Act 5 of 1939, s. 20] Amendment of table of rates and insertion of new tables in Schedule I of Act VII of 1870.--For the table of rates of advalorem fees annexed to Schedule I of the principal Act, the table set forth in Schedule B to this Act shall be substituted. [Vide Orissa Act 5 of 1939, s. 21] Amendment of Schedule I .—In Schedule I to the Court Fees Act, 1870 (7 of 1870) as amended in its application to the State of Orissa (hereinafter referred as the principal Act),—",
+           "pdf_page": 64,
+           "children": [
+            {
+             "id": "court-fees-1870/scha/1/iii/c/c/a",
+             "kind": "paragraph",
+             "number": "a",
+             "text": "in article 1, for the words “Thirty-seven rupees fifty naye paise” occurring as the last entry under the heading “ proper fee” the words “ One hundred rupees” shall be substituted;",
+             "pdf_page": 64
+            },
+            {
+             "id": "court-fees-1870/scha/1/iii/c/c/b",
+             "kind": "paragraph",
+             "number": "b",
+             "text": "in the foot note to the Table of rates of advalorem fees appearing under heading “(a) Table of rates of advalorem fees leviable on plaints, etc., mentioned in Article 1 of Schedule 1”, for the words “thirty-seven rupees fifty naye paise”, the words “ one hundred rupees” shall be substituted. [Vide Orissa Act 34 of 1992, s. 2] Haryana Amendment of Schedule I to the Central Act 7 of 1870 .— In schedule I to the Court Fees Act, 1870, for \"Table of rates of ad-valorem fees leviable on the institution of suits,\" the following Table shall be substituted, namely : -- “Table of rates of ad-valorem fees leviable on the institution of suits When the amount or But does not Proper fee value exceed of the subject matter exceeds 1 2 3 Rupees Rupees Rupees 1 15,000 2.5% 15,000 27,000 375+3.5% of the amount exceeding Rs. 15,000 27,000 39, 000 795+4.5% of the amount exceeding Rs. 27,000 39,000 51, 000 1335+5.5% of the amount exceeding Rs. 39,000 51, 000 63, 000 1995+6.5% of the amount exceeding Rs. 51,000 63, 000 75,000 2775+7.5% of the amount exceeding Rs. 63,000 75, 000 5,00,000 3675+6.5% of the amount exceeding Rs. 75,000 5,00,000 10,00,000 31300+5.5% of the amount exceeding Rs. 5,00,000 10,00,000 20,00,000 58800+4.5% of the amount exceeding Rs. 10,00,000 20,00,000 30,00,000 103800+3.5% of the amount exceeding Rs. 20,00,000 30,00,000 45,00,000 138000+2.5% of the amount exceeding Rs. 30,00,000 45,00,000 60,00,000 176300+1.5% of the amount exceeding Rs. 45,00,000 60,00,000 75,00,000 198800+0.5% of the amount exceeding Rs. 60,00,000 And when the amount or value of the subject matter exceeds seventy-five lakh rupees, the proper fee leviable shall be two lakh six thousand three hundred rupees plus twenty five rupees for each five hundred rupees or part thereof in excess of seventy-five lakh rupees.\". [Vide Haryana Act 16 of 2009, s. 2] Bihar Amendment in Schedule-I and II of the Court-Fees Act, 1870. - Any fee payable under Schedule-I and Schedule-II of the Court-Fees Act, 1870 calculated in paise shall be rounded off in rupee. [Vide Bihar Act 13 of 2010, s. 2] Substitution of Schedule I and II appended to Act VII, 1870. - In the Court Fees Act, 1870 (Act VII of 1870) for Schedule I and II the following shall be substituted, namely-Ad valorem Fees No. Subject Description Rates 1 Plaint, written When the amount statement, pleading of or value of the an adjustment or subject matter in counter claim or dispute-memorandum of (i) up to Rs. 15% of the amount or value appeal or a cross 30,000/- (Rupees objection, or plaint or thirty thousand) memorandum of (ii) exceed Rs. Rs. 4,500/- (Rupees four appeal to set aside an 30,000/- (Rupees thousand five hundred) + award not otherwise thirty thousand) 10% of amount or value provided in this Act, but does not exceeding Rs. 30,000/- presented to any Civil exceed Rs. (Rupees thirty thousand). or Revenue Court 5,00,000/- except those (Rupees five lac). mentioned in Section-",
+             "pdf_page": 64
+            }
+           ]
+          }
+         ]
         }
        ]
+      },
+      {
+       "id": "court-fees-1870/scha/1/iii-2",
+       "kind": "subclause",
+       "number": "iii",
+       "text": "exceeds Rs. Rs. 51,500 (fifty one 3. 5,00,000/- (five thousand five hundred) + lac) but does not 5% of amount or value exceed Rs. exceeding Rs. 5,00,000/- 20,00,000/- (five lac). (twenty lac).",
+       "pdf_page": 66
+      },
+      {
+       "id": "court-fees-1870/scha/1/iv",
+       "kind": "subclause",
+       "number": "iv",
+       "text": "exceeds Rs. Rs. 1,26,500 (Rupees one 20,00,000/- lac twenty six thousand five (Rupees twenty hundred) + 1% of the lac), Rs. 1 (one) amount or value exceeding crore. Rs. 20,00,000/- (Rupees twenty lac).",
+       "pdf_page": 66
+      },
+      {
+       "id": "court-fees-1870/scha/1/v",
+       "kind": "subclause",
+       "number": "v",
+       "text": "exceeds Rs. 1 Rs. 2,06,500/- (Rupees two",
+       "pdf_page": 66
       },
       {
        "id": "court-fees-1870/scha/1/one",
@@ -1975,23 +1974,25 @@
        "kind": "subclause",
        "number": "ii",
        "text": "against serial number 8, under columns 3 and 4, for the existing entries, the following entries shall be substituted, namely :— 3 4 “for every Page Two rupees.\". Bihar Amendment of item 2, 3 and 4 of Schedule I appended to Act VII, 1870 (as amended by Bihar Amendment Act, 1996).—In the Court fees act, 1870 (as amended by Bihar Amendment Act, 1995) for the items 2, 3 and 4 of Schedule I the following shall be substituted, namely:-",
-       "pdf_page": 75
+       "pdf_page": 75,
+       "children": [
+        {
+         "id": "court-fees-1870/sch2/2-4/ii/1",
+         "kind": "paragraph",
+         "number": "1",
+         "text": "Plaint in a suit for possession under A fee of half of the prescribed fee in the foregoing Specific Relief Act, 1963, Section 6. Scale in item I.",
+         "pdf_page": 75
+        },
+        {
+         "id": "court-fees-1870/sch2/2-4/ii/2",
+         "kind": "paragraph",
+         "number": "2",
+         "text": "Application for review of judgement if The fee leviable on the plaint or memorandum of presented on or after the ninetieth day from the appeal as item 1. date of the decree.",
+         "pdf_page": 75
+        }
+       ]
       }
      ]
-    },
-    {
-     "id": "court-fees-1870/sch2/1",
-     "kind": "subsection",
-     "number": "1",
-     "text": "Plaint in a suit for possession under A fee of half of the prescribed fee in the foregoing Specific Relief Act, 1963, Section 6. Scale in item I.",
-     "pdf_page": 75
-    },
-    {
-     "id": "court-fees-1870/sch2/2-5",
-     "kind": "subsection",
-     "number": "2",
-     "text": "Application for review of judgement if The fee leviable on the plaint or memorandum of presented on or after the ninetieth day from the appeal as item 1. date of the decree.",
-     "pdf_page": 75
     },
     {
      "id": "court-fees-1870/sch2/3-3",
@@ -2021,160 +2022,166 @@
      "kind": "subclause",
      "number": "ii",
      "text": "against serial number 8, under columns 3 and 4, for the existing entries, the following entries shall be substituted, namely:-- 3 4 “For every age Two rupees.”. [Vide Haryana Act 3 of 1990, s. 3] Haryana Amendment of Schedule II to Central Act 1 of 1870.— In Schedule II to the principal Act,—",
-     "pdf_page": 101
-    },
-    {
-     "id": "court-fees-1870/sch100/i-2",
-     "kind": "subclause",
-     "number": "i",
-     "text": "against serial number I, under columns 3 and 4,—",
-     "pdf_page": 101
-    },
-    {
-     "id": "court-fees-1870/sch100/a",
-     "kind": "clause",
-     "number": "a",
-     "text": "against entry (b), for the words \"Two rupees\", the words \"Ten rupees\" shall be substituted ;",
-     "pdf_page": 101
-    },
-    {
-     "id": "court-fees-1870/sch100/b",
-     "kind": "clause",
-     "number": "b",
-     "text": "against entry (c), for the words \"Three rupees\", the words \"Fifteen rupees\" shall be substituted ;",
      "pdf_page": 101,
      "children": [
       {
-       "id": "court-fees-1870/sch100/b/ii",
-       "kind": "subclause",
+       "id": "court-fees-1870/sch100/ii/i",
+       "kind": "paragraph",
+       "number": "i",
+       "text": "against serial number I, under columns 3 and 4,—",
+       "pdf_page": 101,
+       "children": [
+        {
+         "id": "court-fees-1870/sch100/ii/i/a",
+         "kind": "paragraph",
+         "number": "a",
+         "text": "against entry (b), for the words \"Two rupees\", the words \"Ten rupees\" shall be substituted ;",
+         "pdf_page": 101
+        },
+        {
+         "id": "court-fees-1870/sch100/ii/i/b",
+         "kind": "paragraph",
+         "number": "b",
+         "text": "against entry (c), for the words \"Three rupees\", the words \"Fifteen rupees\" shall be substituted ;",
+         "pdf_page": 101
+        }
+       ]
+      },
+      {
+       "id": "court-fees-1870/sch100/ii/ii",
+       "kind": "paragraph",
        "number": "ii",
        "text": "against serial number 3, under column 4, for the words \"Two rupees\", the words \"Five rupees\" shall be substituted ;",
        "pdf_page": 101
       },
       {
-       "id": "court-fees-1870/sch100/b/iii",
-       "kind": "subclause",
+       "id": "court-fees-1870/sch100/ii/iii",
+       "kind": "paragraph",
        "number": "iii",
        "text": "against serial number 4, under column 4, for the words \"Two rupees\", the words \"Ten rupees\" shall be substituted ;",
        "pdf_page": 101
       },
       {
-       "id": "court-fees-1870/sch100/b/iv",
-       "kind": "subclause",
+       "id": "court-fees-1870/sch100/ii/iv",
+       "kind": "paragraph",
        "number": "iv",
        "text": "against serial number 5, under column 4, for the words \"One rupee\", the words \"Five rupees\" shall be substituted ;",
        "pdf_page": 101
       },
       {
-       "id": "court-fees-1870/sch100/b/v",
-       "kind": "subclause",
+       "id": "court-fees-1870/sch100/ii/v",
+       "kind": "paragraph",
        "number": "v",
        "text": "against serial number 6, under column 4, for the words \"Two rupees\", the words \"Ten rupees\" shall be substituted ;",
        "pdf_page": 101
       },
       {
-       "id": "court-fees-1870/sch100/b/vi",
-       "kind": "subclause",
+       "id": "court-fees-1870/sch100/ii/vi",
+       "kind": "paragraph",
        "number": "vi",
        "text": "against serial number 8, under columns 3 and 4,—",
-       "pdf_page": 101
-      }
-     ]
-    },
-    {
-     "id": "court-fees-1870/sch100/a-2",
-     "kind": "clause",
-     "number": "a",
-     "text": "against entry (a), for the words \"Ten rupees\", the words “Fifteen rupees\" shall be substituted ;",
-     "pdf_page": 101
-    },
-    {
-     "id": "court-fees-1870/sch100/b-2",
-     "kind": "clause",
-     "number": "b",
-     "text": "against entry (b), for the words “Fifteen rupees\", the words \"Twenty rupees\" shall be substituted. [Vide Haryana Act 3 of 1990, s. 4] Haryana Amendment of Schedule II to Act 7 of 1870.—In Schedule II to the principal Act,—",
-     "pdf_page": 101
-    },
-    {
-     "id": "court-fees-1870/sch100/a-3",
-     "kind": "clause",
-     "number": "a",
-     "text": "against serial number 1, entry (d) shall be omitted ;",
-     "pdf_page": 102
-    },
-    {
-     "id": "court-fees-1870/sch100/b-3",
-     "kind": "clause",
-     "number": "b",
-     "text": "against serial number 4, in entry (b), the words \"or the High Court\" shall be omitted;",
-     "pdf_page": 102
-    },
-    {
-     "id": "court-fees-1870/sch100/c",
-     "kind": "clause",
-     "number": "c",
-     "text": "against serial number 7,—",
-     "pdf_page": 102,
-     "children": [
-      {
-       "id": "court-fees-1870/sch100/c/i",
-       "kind": "subclause",
-       "number": "i",
-       "text": "in item (a), the words \"other than the High Court\" shall be omitted ;",
-       "pdf_page": 102
-      },
-      {
-       "id": "court-fees-1870/sch100/c/ii",
-       "kind": "subclause",
-       "number": "ii",
-       "text": "in item (c), for the words \"High Court, Chief Commissioner\", the words \"Chief Commissioner\" shall be substituted ;",
-       "pdf_page": 102
-      }
-     ]
-    },
-    {
-     "id": "court-fees-1870/sch100/d",
-     "kind": "clause",
-     "number": "d",
-     "text": "against serial number 8,—",
-     "pdf_page": 102,
-     "children": [
-      {
-       "id": "court-fees-1870/sch100/d/i",
-       "kind": "subclause",
-       "number": "i",
-       "text": "in entry (a), the words \"other than the High Court\" occurring twice, shall be omitted ;",
-       "pdf_page": 102
-      },
-      {
-       "id": "court-fees-1870/sch100/d/ii",
-       "kind": "subclause",
-       "number": "ii",
-       "text": "in entry (b), the words \"High Court or\" shall in omitted ; and",
-       "pdf_page": 102,
+       "pdf_page": 101,
        "children": [
         {
-         "id": "court-fees-1870/sch100/d/ii/e",
+         "id": "court-fees-1870/sch100/ii/vi/a",
          "kind": "paragraph",
-         "number": "E",
-         "text": "against serial number 15, for the words \"one hundred rupees\", the words \"Thirty rupees\" shall be substituted. [Vide Haryana Act 22 of 1974, s. 5] Uttar Pradesh Amendment of Schedule IX of Act no. VII of 1870.—In Schedule II to the Court Fees Act, 1870, as amended in its application to Uttar Pradesh, in Article I (“Application or petition”)—",
-         "pdf_page": 102
+         "number": "a",
+         "text": "against entry (a), for the words \"Ten rupees\", the words “Fifteen rupees\" shall be substituted ;",
+         "pdf_page": 101
+        },
+        {
+         "id": "court-fees-1870/sch100/ii/vi/b",
+         "kind": "paragraph",
+         "number": "b",
+         "text": "against entry (b), for the words “Fifteen rupees\", the words \"Twenty rupees\" shall be substituted. [Vide Haryana Act 3 of 1990, s. 4] Haryana Amendment of Schedule II to Act 7 of 1870.—In Schedule II to the principal Act,—",
+         "pdf_page": 101,
+         "children": [
+          {
+           "id": "court-fees-1870/sch100/ii/vi/b/a",
+           "kind": "paragraph",
+           "number": "a",
+           "text": "against serial number 1, entry (d) shall be omitted ;",
+           "pdf_page": 102
+          },
+          {
+           "id": "court-fees-1870/sch100/ii/vi/b/b",
+           "kind": "paragraph",
+           "number": "b",
+           "text": "against serial number 4, in entry (b), the words \"or the High Court\" shall be omitted;",
+           "pdf_page": 102
+          },
+          {
+           "id": "court-fees-1870/sch100/ii/vi/b/c",
+           "kind": "paragraph",
+           "number": "c",
+           "text": "against serial number 7,—",
+           "pdf_page": 102,
+           "children": [
+            {
+             "id": "court-fees-1870/sch100/ii/vi/b/c/i",
+             "kind": "paragraph",
+             "number": "i",
+             "text": "in item (a), the words \"other than the High Court\" shall be omitted ;",
+             "pdf_page": 102
+            },
+            {
+             "id": "court-fees-1870/sch100/ii/vi/b/c/ii",
+             "kind": "paragraph",
+             "number": "ii",
+             "text": "in item (c), for the words \"High Court, Chief Commissioner\", the words \"Chief Commissioner\" shall be substituted ;",
+             "pdf_page": 102
+            }
+           ]
+          },
+          {
+           "id": "court-fees-1870/sch100/ii/vi/b/d",
+           "kind": "paragraph",
+           "number": "d",
+           "text": "against serial number 8,—",
+           "pdf_page": 102,
+           "children": [
+            {
+             "id": "court-fees-1870/sch100/ii/vi/b/d/i",
+             "kind": "paragraph",
+             "number": "i",
+             "text": "in entry (a), the words \"other than the High Court\" occurring twice, shall be omitted ;",
+             "pdf_page": 102
+            },
+            {
+             "id": "court-fees-1870/sch100/ii/vi/b/d/ii",
+             "kind": "paragraph",
+             "number": "ii",
+             "text": "in entry (b), the words \"High Court or\" shall in omitted ; and",
+             "pdf_page": 102
+            }
+           ]
+          }
+         ]
         }
        ]
       },
       {
-       "id": "court-fees-1870/sch100/d/i-2",
-       "kind": "subclause",
-       "number": "i",
-       "text": "in clause (c), in the second column, for sub-clause (2) and the entry relating to it in the third column, the following sub-clause and entry shall be substituted, namely:- Col. 2 Col. 3 “(2) Under article 226 or article 227 of One hundred rupees. the Constitution, or by way of special appeal against a judgement or order including a judgment or order passed on a petition filed before the commencement of the Court Fees (Uttar Pradesh Amendment( act, 1970 passed by a single Judge of the High Court thereon.”",
-       "pdf_page": 102
-      },
-      {
-       "id": "court-fees-1870/sch100/d/ii-2",
-       "kind": "subclause",
-       "number": "ii",
-       "text": "at the end, the following proviso thereto shall be inserted, namely:--",
-       "pdf_page": 102
+       "id": "court-fees-1870/sch100/ii/e",
+       "kind": "paragraph",
+       "number": "E",
+       "text": "against serial number 15, for the words \"one hundred rupees\", the words \"Thirty rupees\" shall be substituted. [Vide Haryana Act 22 of 1974, s. 5] Uttar Pradesh Amendment of Schedule IX of Act no. VII of 1870.—In Schedule II to the Court Fees Act, 1870, as amended in its application to Uttar Pradesh, in Article I (“Application or petition”)—",
+       "pdf_page": 102,
+       "children": [
+        {
+         "id": "court-fees-1870/sch100/ii/e/i",
+         "kind": "paragraph",
+         "number": "i",
+         "text": "in clause (c), in the second column, for sub-clause (2) and the entry relating to it in the third column, the following sub-clause and entry shall be substituted, namely:- Col. 2 Col. 3 “(2) Under article 226 or article 227 of One hundred rupees. the Constitution, or by way of special appeal against a judgement or order including a judgment or order passed on a petition filed before the commencement of the Court Fees (Uttar Pradesh Amendment( act, 1970 passed by a single Judge of the High Court thereon.”",
+         "pdf_page": 102
+        },
+        {
+         "id": "court-fees-1870/sch100/ii/e/ii",
+         "kind": "paragraph",
+         "number": "ii",
+         "text": "at the end, the following proviso thereto shall be inserted, namely:--",
+         "pdf_page": 102
+        }
+       ]
       }
      ]
     },

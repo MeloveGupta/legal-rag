@@ -600,28 +600,30 @@
          "kind": "subclause",
          "number": "iv",
          "text": "have in his possession, custody or control,—",
-         "pdf_page": 7
-        },
-        {
-         "id": "coinage-2011/s12/1/a",
-         "kind": "clause",
-         "number": "a",
-         "text": "any melted coin, whether in the molten state or in a solid state, or",
-         "pdf_page": 7
-        },
-        {
-         "id": "coinage-2011/s12/1/b",
-         "kind": "clause",
-         "number": "b",
-         "text": "any coin in a destroyed or mutilated state, or",
-         "pdf_page": 7
-        },
-        {
-         "id": "coinage-2011/s12/1/c",
-         "kind": "clause",
-         "number": "c",
-         "text": "coins substantially in excess of his reasonable requirements for the purpose of selling such coins for value other than their face value or for melting or for destroying or for disposing these coins other than as a medium of exchange.",
-         "pdf_page": 8
+         "pdf_page": 7,
+         "children": [
+          {
+           "id": "coinage-2011/s12/1/iv/a",
+           "kind": "paragraph",
+           "number": "a",
+           "text": "any melted coin, whether in the molten state or in a solid state, or",
+           "pdf_page": 7
+          },
+          {
+           "id": "coinage-2011/s12/1/iv/b",
+           "kind": "paragraph",
+           "number": "b",
+           "text": "any coin in a destroyed or mutilated state, or",
+           "pdf_page": 7
+          },
+          {
+           "id": "coinage-2011/s12/1/iv/c",
+           "kind": "paragraph",
+           "number": "c",
+           "text": "coins substantially in excess of his reasonable requirements for the purpose of selling such coins for value other than their face value or for melting or for destroying or for disposing these coins other than as a medium of exchange.",
+           "pdf_page": 8
+          }
+         ]
         },
         {
          "id": "coinage-2011/s12/1/explanation-1",

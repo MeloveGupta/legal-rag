@@ -259,18 +259,16 @@
      "kind": "clause",
      "number": "c",
      "text": "“estate” means any area administered as one unit which contains land planted with rubber plants;",
+     "pdf_page": 2
+    },
+    {
+     "id": "rubber-1947/s3/cc",
+     "kind": "clause",
+     "number": "cc",
+     "text": "“Executive Director” means the Executive Director appointed under this Act;",
      "pdf_page": 2,
-     "children": [
-      {
-       "id": "rubber-1947/s3/c/cc",
-       "kind": "subclause",
-       "number": "cc",
-       "text": "“Executive Director” means the Executive Director appointed under this Act;",
-       "pdf_page": 2,
-       "amendment_notes": [
-        "Ins. by Act 54 of 1982, s. 2 (date to be notified)."
-       ]
-      }
+     "amendment_notes": [
+      "Ins. by Act 54 of 1982, s. 2 (date to be notified)."
      ]
     },
     {
@@ -329,66 +327,68 @@
      "kind": "clause",
      "number": "h",
      "text": "“rubber” means—",
-     "pdf_page": 2
+     "pdf_page": 2,
+     "children": [
+      {
+       "id": "rubber-1947/s3/h/i",
+       "kind": "subclause",
+       "number": "i",
+       "text": "crude rubber, that is to say, rubber prepared from the leaves, bark or latex of any rubber plant;",
+       "pdf_page": 2
+      },
+      {
+       "id": "rubber-1947/s3/h/ii",
+       "kind": "subclause",
+       "number": "ii",
+       "text": "the latex of any rubber plant whether fluid or coagulated, in any stage of the treatment to which it is subjected during the process of conversion into rubber;",
+       "pdf_page": 3
+      },
+      {
+       "id": "rubber-1947/s3/h/iii",
+       "kind": "subclause",
+       "number": "iii",
+       "text": "latex (dry rubber content) in any state of concentration, and includes scrap rubber, sheet rubber, rubber in powder and all forms and varieties of crepe rubber, but does not include rubber contained in any manufactured article;",
+       "pdf_page": 3
+      }
+     ]
     },
     {
      "id": "rubber-1947/s3/i",
      "kind": "clause",
      "number": "i",
-     "text": "crude rubber, that is to say, rubber prepared from the leaves, bark or latex of any rubber plant;",
-     "pdf_page": 2
-    },
-    {
-     "id": "rubber-1947/s3/ii",
-     "kind": "clause",
-     "number": "ii",
-     "text": "the latex of any rubber plant whether fluid or coagulated, in any stage of the treatment to which it is subjected during the process of conversion into rubber;",
-     "pdf_page": 3
-    },
-    {
-     "id": "rubber-1947/s3/iii",
-     "kind": "clause",
-     "number": "iii",
-     "text": "latex (dry rubber content) in any state of concentration, and includes scrap rubber, sheet rubber, rubber in powder and all forms and varieties of crepe rubber, but does not include rubber contained in any manufactured article;",
+     "text": "“rubber plant” includes plants, trees, shrubs or vines of any of the following:—",
      "pdf_page": 3,
      "children": [
       {
-       "id": "rubber-1947/s3/iii/i",
-       "kind": "subclause",
-       "number": "i",
-       "text": "“rubber plant” includes plants, trees, shrubs or vines of any of the following:—",
-       "pdf_page": 3
-      },
-      {
-       "id": "rubber-1947/s3/iii/i-2",
+       "id": "rubber-1947/s3/i/i",
        "kind": "subclause",
        "number": "i",
        "text": "Hevea Braziliensis (Para Rubber),",
        "pdf_page": 3
       },
       {
-       "id": "rubber-1947/s3/iii/ii",
+       "id": "rubber-1947/s3/i/ii",
        "kind": "subclause",
        "number": "ii",
        "text": "Manihot Glaziovii (Ceara Rubber),",
        "pdf_page": 3
       },
       {
-       "id": "rubber-1947/s3/iii/iii",
+       "id": "rubber-1947/s3/i/iii",
        "kind": "subclause",
        "number": "iii",
        "text": "Castillio elastica,",
        "pdf_page": 3
       },
       {
-       "id": "rubber-1947/s3/iii/iv",
+       "id": "rubber-1947/s3/i/iv",
        "kind": "subclause",
        "number": "iv",
        "text": "Ficus elastica (Rambong), and",
        "pdf_page": 3
       },
       {
-       "id": "rubber-1947/s3/iii/v",
+       "id": "rubber-1947/s3/i/v",
        "kind": "subclause",
        "number": "v",
        "text": "any other plant which the Board may, by notification in the Gazette of India, declare to be a rubber plant for the purposes of this Act;",
@@ -1722,7 +1722,7 @@
       },
       {
        "id": "rubber-1947/s25/2/xxa",
-       "kind": "clause",
+       "kind": "subclause",
        "number": "xxa",
        "text": "the cases and circumstances in which the duty of excise under section 12 shall be payable by the owner and the manufacturers respectively, the manner in which the duty may be assessed, paid or collected, the regulation of the production, manufacture, transport or sale of rubber in so far as such regulation is necessary for the proper levy, payment or collection of the duty;",
        "pdf_page": 12,
@@ -1994,7 +1994,7 @@
    "kind": "section",
    "number": "29",
    "heading": "Temporary powers of the Central Government",
-   "text": "Omitted by the Rubber (Production and Marketing Amendment) Act, 1954 (54 of1954), s. 21 (w.e.f. 1-8-1955).",
+   "text": "Omitted by the Rubber (Production and Marketing Amendment) Act, 1954 (54 of 1954), s. 21 (w.e.f. 1-8-1955).",
    "pdf_page": 14,
    "status": "omitted"
   }

@@ -227,18 +227,16 @@
        "kind": "clause",
        "number": "c",
        "text": "“Commission” means the Khadi and Village Industries Commission established under section 4;",
+       "pdf_page": 5
+      },
+      {
+       "id": "khadi-village-industries-commission-1956/s2/cc",
+       "kind": "clause",
+       "number": "cc",
+       "text": "“fixed capital investment” includes investment in plant and machinery and land and building of an industry;",
        "pdf_page": 5,
-       "children": [
-        {
-         "id": "khadi-village-industries-commission-1956/s2/c/cc",
-         "kind": "subclause",
-         "number": "cc",
-         "text": "“fixed capital investment” includes investment in plant and machinery and land and building of an industry;",
-         "pdf_page": 5,
-         "amendment_notes": [
-          "Ins. by Act 12 of 1987, s. 2 (w.e.f. 24-7-1987)."
-         ]
-        }
+       "amendment_notes": [
+        "Ins. by Act 12 of 1987, s. 2 (w.e.f. 24-7-1987)."
        ]
       },
       {
@@ -287,41 +285,43 @@
        "pdf_page": 5,
        "amendment_notes": [
         "Subs. by s. 2, ibid., for clause (h) (w.e.f. 24-7-1987)."
-       ]
-      },
-      {
-       "id": "khadi-village-industries-commission-1956/s2/i",
-       "kind": "clause",
-       "number": "i",
-       "text": "any industry located in a rural area which produces any goods or renders any service with or without the use of power and in which the fixed capital investment per head of an artisan or a worker does not exceed one lakh rupees or such other sum as may, by notification in the Official Gazette, be specified from time to time by the Central Government:",
-       "pdf_page": 5,
-       "amendment_notes": [
-        "Subs. by Act 10 of 2006, s. 2, for “fifteen thousand rupees” (w.e.f. 15-5-2006)."
        ],
        "children": [
         {
-         "id": "khadi-village-industries-commission-1956/s2/i/proviso-1",
-         "kind": "proviso",
-         "text": "Provided that any industry specified in the schedule and located in an area other than a rural area and recognised as a village industry at any time before the commencement of the Khadi and Village Industries Commission (Amendment) Act, 1987 (12 of 1987), shall, notwithstanding anything contained in this sub-clause, continue to be a village industry under this Act:",
-         "pdf_page": 6
+         "id": "khadi-village-industries-commission-1956/s2/h/i",
+         "kind": "subclause",
+         "number": "i",
+         "text": "any industry located in a rural area which produces any goods or renders any service with or without the use of power and in which the fixed capital investment per head of an artisan or a worker does not exceed one lakh rupees or such other sum as may, by notification in the Official Gazette, be specified from time to time by the Central Government:",
+         "pdf_page": 5,
+         "amendment_notes": [
+          "Subs. by Act 10 of 2006, s. 2, for “fifteen thousand rupees” (w.e.f. 15-5-2006)."
+         ],
+         "children": [
+          {
+           "id": "khadi-village-industries-commission-1956/s2/h/i/proviso-1",
+           "kind": "proviso",
+           "text": "Provided that any industry specified in the schedule and located in an area other than a rural area and recognised as a village industry at any time before the commencement of the Khadi and Village Industries Commission (Amendment) Act, 1987 (12 of 1987), shall, notwithstanding anything contained in this sub-clause, continue to be a village industry under this Act:",
+           "pdf_page": 6
+          },
+          {
+           "id": "khadi-village-industries-commission-1956/s2/h/i/proviso-2",
+           "kind": "proviso",
+           "text": "Provided further that in the case of any industry located in a hilly area, the provisions of this sub-clause shall have effect as if for the words “one lakh rupees”, the words “one lakh and fifty thousand rupees” had been substituted.",
+           "pdf_page": 6,
+           "amendment_notes": [
+            "The proviso ins. by Act 10 of 2006, s. 2 (w.e.f. 15-5-2006)."
+           ]
+          }
+         ]
         },
         {
-         "id": "khadi-village-industries-commission-1956/s2/i/proviso-2",
-         "kind": "proviso",
-         "text": "Provided further that in the case of any industry located in a hilly area, the provisions of this sub-clause shall have effect as if for the words “one lakh rupees”, the words “one lakh and fifty thousand rupees” had been substituted.",
-         "pdf_page": 6,
-         "amendment_notes": [
-          "The proviso ins. by Act 10 of 2006, s. 2 (w.e.f. 15-5-2006)."
-         ]
+         "id": "khadi-village-industries-commission-1956/s2/h/ii",
+         "kind": "subclause",
+         "number": "ii",
+         "text": "any other non-manufacturing unit established for the sole purpose of promoting, maintaining, assisting, servicing (including mother units) or managing any village industry.",
+         "pdf_page": 6
         }
        ]
-      },
-      {
-       "id": "khadi-village-industries-commission-1956/s2/ii",
-       "kind": "clause",
-       "number": "ii",
-       "text": "any other non-manufacturing unit established for the sole purpose of promoting, maintaining, assisting, servicing (including mother units) or managing any village industry.",
-       "pdf_page": 6
       }
      ]
     },
@@ -672,10 +672,10 @@
        "id": "khadi-village-industries-commission-1956/s10/1",
        "kind": "subsection",
        "number": "1",
-       "text": "For the purpose of assisting the Commission in the discharge of its functions under this Act, the Central Government may, by notification in the Official Gazette, constitute a Board to be called the National Khadi and Village Industries Board consisting of a chairman and such number of other members as the Central Government may think fit, chosen from among persons who, in the opinion of the Central Government, are qualified as having had experience, and shown capacity, in matters relating to the development ofkhadi and village industries.",
+       "text": "For the purpose of assisting the Commission in the discharge of its functions under this Act, the Central Government may, by notification in the Official Gazette, constitute a Board to be called the National Khadi and Village Industries Board consisting of a chairman and such number of other members as the Central Government may think fit, chosen from among persons who, in the opinion of the Central Government, are qualified as having had experience, and shown capacity, in matters relating to the development of khadi and village industries.",
        "pdf_page": 8,
        "amendment_notes": [
-        "S. 10 renumbered as sub-section (1) thereofby Act 10 of 2006, s. 6 (w.e.f. 1-10-1984).",
+        "S. 10 renumbered as sub-section (1) thereof by Act 10 of 2006, s. 6 (w.e.f. 1-10-1984).",
         "Subs. by s. 6, ibid., for “Khadi and Village Industries Board” (w.e.f. 15-5-2006)."
        ]
       },

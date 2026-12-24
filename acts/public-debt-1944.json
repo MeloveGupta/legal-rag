@@ -371,23 +371,25 @@
        "pdf_page": 3,
        "amendment_notes": [
         "Ins. by s. 3, ibid. (w.e.f. 1-9-1972)."
-       ]
-      },
-      {
-       "id": "public-debt-1944/s3/1/a",
-       "kind": "clause",
-       "number": "a",
-       "text": "it does not purport to convey the full title to the security, or",
-       "pdf_page": 3
-      },
-      {
-       "id": "public-debt-1944/s3/1/b",
-       "kind": "clause",
-       "number": "b",
-       "text": "it is of such a nature as to affect the manner in which the security was expressed by the Government to be held.",
-       "pdf_page": 3,
-       "amendment_notes": [
-        "Subs. by Act 6 of 1949, s. 6, for “the Central Government” (w.e.f. 1-4-1949)."
+       ],
+       "children": [
+        {
+         "id": "public-debt-1944/s3/1/v/a",
+         "kind": "paragraph",
+         "number": "a",
+         "text": "it does not purport to convey the full title to the security, or",
+         "pdf_page": 3
+        },
+        {
+         "id": "public-debt-1944/s3/1/v/b",
+         "kind": "paragraph",
+         "number": "b",
+         "text": "it is of such a nature as to affect the manner in which the security was expressed by the Government to be held.",
+         "pdf_page": 3,
+         "amendment_notes": [
+          "Subs. by Act 6 of 1949, s. 6, for “the Central Government” (w.e.f. 1-4-1949)."
+         ]
+        }
        ]
       }
      ]

@@ -113,7 +113,7 @@
   {
    "id": "transgender-persons-protection-rights-2019/preamble",
    "kind": "preamble",
-   "text": "An Act to provide for protection of rights of transgender persons and their welfare and for matters connectedtherewithandincidentalthereto. BE it enacted by Parliament in the Seventieth Year of the Republic of India as follows:—",
+   "text": "An Act to provide for protection of rights of transgender persons and their welfare and for matters connected therewith and incidental thereto. BE it enacted by Parliament in the Seventieth Year of the Republic of India as follows:—",
    "pdf_page": 5
   },
   {
@@ -297,54 +297,54 @@
          "kind": "subclause",
          "number": "i",
          "text": "a person having such socio-cultural identities as kinner, hijra, aravani and jogta, or eunuch, or a person with intersex variations specified below or a person who, at birth, has a congenital variation in one or more of the following sex characteristics as compared to male or female development:—",
-         "pdf_page": 6
-        }
-       ]
-      },
-      {
-       "id": "transgender-persons-protection-rights-2019/s2/a-2",
-       "kind": "clause",
-       "number": "a",
-       "text": "primary sexual characteristics;",
-       "pdf_page": 6
-      },
-      {
-       "id": "transgender-persons-protection-rights-2019/s2/b-2",
-       "kind": "clause",
-       "number": "b",
-       "text": "external genitalia;",
-       "pdf_page": 6
-      },
-      {
-       "id": "transgender-persons-protection-rights-2019/s2/c-2",
-       "kind": "clause",
-       "number": "c",
-       "text": "chromosomal patterns;",
-       "pdf_page": 6
-      },
-      {
-       "id": "transgender-persons-protection-rights-2019/s2/d-2",
-       "kind": "clause",
-       "number": "d",
-       "text": "gonadal development;",
-       "pdf_page": 6
-      },
-      {
-       "id": "transgender-persons-protection-rights-2019/s2/e-2",
-       "kind": "clause",
-       "number": "e",
-       "text": "endogenous hormone production or response, or such other medical conditions; or",
-       "pdf_page": 6,
-       "children": [
+         "pdf_page": 6,
+         "children": [
+          {
+           "id": "transgender-persons-protection-rights-2019/s2/k/i/a",
+           "kind": "paragraph",
+           "number": "a",
+           "text": "primary sexual characteristics;",
+           "pdf_page": 6
+          },
+          {
+           "id": "transgender-persons-protection-rights-2019/s2/k/i/b",
+           "kind": "paragraph",
+           "number": "b",
+           "text": "external genitalia;",
+           "pdf_page": 6
+          },
+          {
+           "id": "transgender-persons-protection-rights-2019/s2/k/i/c",
+           "kind": "paragraph",
+           "number": "c",
+           "text": "chromosomal patterns;",
+           "pdf_page": 6
+          },
+          {
+           "id": "transgender-persons-protection-rights-2019/s2/k/i/d",
+           "kind": "paragraph",
+           "number": "d",
+           "text": "gonadal development;",
+           "pdf_page": 6
+          },
+          {
+           "id": "transgender-persons-protection-rights-2019/s2/k/i/e",
+           "kind": "paragraph",
+           "number": "e",
+           "text": "endogenous hormone production or response, or such other medical conditions; or",
+           "pdf_page": 6
+          }
+         ]
+        },
         {
-         "id": "transgender-persons-protection-rights-2019/s2/e-2/ii",
+         "id": "transgender-persons-protection-rights-2019/s2/k/ii",
          "kind": "subclause",
          "number": "ii",
          "text": "any person or child who has been, by force, allurement, inducement, deceit or undue influence, either with or without consent, compelled to assume, adopt, or outwardly present a transgender identity, by mutilation, emasculation, castration, amputation, or any surgical, chemical, or hormonal procedure or otherwise:",
          "pdf_page": 6,
          "children": [
           {
-           "id": "transgender-persons-protection-rights-2019/s2/e-2/ii/proviso-1",
+           "id": "transgender-persons-protection-rights-2019/s2/k/ii/proviso-1",
            "kind": "proviso",
            "text": "Provided that it shall not include, nor shall ever have been so included, persons with different sexual orientations and self-perceived sexual identities.",
            "pdf_page": 6
@@ -1061,21 +1061,23 @@
        "kind": "clause",
        "number": "h",
        "text": "by force, threat, coercion, allurement, deception, inducement, undue influence or otherwise—",
-       "pdf_page": 11
-      },
-      {
-       "id": "transgender-persons-protection-rights-2019/s18/i",
-       "kind": "clause",
-       "number": "i",
-       "text": "compels any child, whether or not such child is a transgender person, to dress, present, or conduct themselves outwardly as a transgender person; and",
-       "pdf_page": 11
-      },
-      {
-       "id": "transgender-persons-protection-rights-2019/s18/ii",
-       "kind": "clause",
-       "number": "ii",
-       "text": "employs, uses, or causes such child to engage in begging, solicitation, servitude, or any other form of forced or bonded labour while so presenting, shall be punishable with rigorous imprisonment for a term which shall not be less than ten years but which may extend to fourteen years, and shall also be liable to fine which shall not be less than three lakh rupees.",
-       "pdf_page": 11
+       "pdf_page": 11,
+       "children": [
+        {
+         "id": "transgender-persons-protection-rights-2019/s18/h/i",
+         "kind": "subclause",
+         "number": "i",
+         "text": "compels any child, whether or not such child is a transgender person, to dress, present, or conduct themselves outwardly as a transgender person; and",
+         "pdf_page": 11
+        },
+        {
+         "id": "transgender-persons-protection-rights-2019/s18/h/ii",
+         "kind": "subclause",
+         "number": "ii",
+         "text": "employs, uses, or causes such child to engage in begging, solicitation, servitude, or any other form of forced or bonded labour while so presenting, shall be punishable with rigorous imprisonment for a term which shall not be less than ten years but which may extend to fourteen years, and shall also be liable to fine which shall not be less than three lakh rupees.",
+         "pdf_page": 11
+        }
+       ]
       }
      ]
     }

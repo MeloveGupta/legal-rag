@@ -1204,37 +1204,39 @@
            "kind": "subclause",
            "number": "ii",
            "text": "such activity is carried on with a motive to make any gain or profit, but does not include—",
-           "pdf_page": 13
+           "pdf_page": 13,
+           "children": [
+            {
+             "id": "occupational-safety-health-working-conditions-code-2020/s2/1/zd/ii/a",
+             "kind": "paragraph",
+             "number": "a",
+             "text": "institutions owned or managed by organisations wholly or substantially engaged in any charitable, social or philanthropic services; or",
+             "pdf_page": 13
+            },
+            {
+             "id": "occupational-safety-health-working-conditions-code-2020/s2/1/zd/ii/b",
+             "kind": "paragraph",
+             "number": "b",
+             "text": "any activity of the appropriate Government relatable to the sovereign functions of the appropriate Government including all the activities carried on by the Departments of the Central Government dealing with defence research, atomic energy and space; or",
+             "pdf_page": 13
+            },
+            {
+             "id": "occupational-safety-health-working-conditions-code-2020/s2/1/zd/ii/c",
+             "kind": "paragraph",
+             "number": "c",
+             "text": "any domestic service; or",
+             "pdf_page": 13
+            },
+            {
+             "id": "occupational-safety-health-working-conditions-code-2020/s2/1/zd/ii/d",
+             "kind": "paragraph",
+             "number": "d",
+             "text": "any other activity as may be notified by the Central Government;",
+             "pdf_page": 13
+            }
+           ]
           }
          ]
-        },
-        {
-         "id": "occupational-safety-health-working-conditions-code-2020/s2/1/a-2",
-         "kind": "clause",
-         "number": "a",
-         "text": "institutions owned or managed by organisations wholly or substantially engaged in any charitable, social or philanthropic services; or",
-         "pdf_page": 13
-        },
-        {
-         "id": "occupational-safety-health-working-conditions-code-2020/s2/1/b-2",
-         "kind": "clause",
-         "number": "b",
-         "text": "any activity of the appropriate Government relatable to the sovereign functions of the appropriate Government including all the activities carried on by the Departments of the Central Government dealing with defence research, atomic energy and space; or",
-         "pdf_page": 13
-        },
-        {
-         "id": "occupational-safety-health-working-conditions-code-2020/s2/1/c-2",
-         "kind": "clause",
-         "number": "c",
-         "text": "any domestic service; or",
-         "pdf_page": 13
-        },
-        {
-         "id": "occupational-safety-health-working-conditions-code-2020/s2/1/d-2",
-         "kind": "clause",
-         "number": "d",
-         "text": "any other activity as may be notified by the Central Government;",
-         "pdf_page": 13
         },
         {
          "id": "occupational-safety-health-working-conditions-code-2020/s2/1/ze",
@@ -1521,40 +1523,17 @@
              "id": "occupational-safety-health-working-conditions-code-2020/s2/1/zq/iii/explanation-1",
              "kind": "explanation",
              "number": "1",
-             "text": "For the purposes of sub-clause (i) two or more establishments shall be deemed to be under common control where— (a) (i) the newspaper establishments are owned by a common individual or individuals; (ii) the newspaper establishments are owned by firms, if such firms have a substantial number of common partners; (iii) the newspaper establishments are owned by bodies corporate, if one body corporate is a subsidiary of the other body corporate, or both are subsidiaries of a common holding company or a substantial number of their equity shares are owned by the same person or group of persons, whether incorporated or not;",
+             "text": "For the purposes of sub-clause (i) two or more establishments shall be deemed to be under common control where— (a) (i) the newspaper establishments are owned by a common individual or individuals; (ii) the newspaper establishments are owned by firms, if such firms have a substantial number of common partners; (iii) the newspaper establishments are owned by bodies corporate, if one body corporate is a subsidiary of the other body corporate, or both are subsidiaries of a common holding company or a substantial number of their equity shares are owned by the same person or group of persons, whether incorporated or not; (iv) one establishment is owned by a body corporate and the other is owned by a firm, if a substantial number of partners of the firm together hold a substantial number of equity shares of the body corporate; (v) one is owned by a body corporate and the other is owned by a firm having bodies corporate as its partners if a substantial number of equity shares of such bodies corporate are owned, directly or indirectly, by the same person or group of persons, whether incorporated or not, or (b) there is functional integrality between concerned newspaper establishments.",
              "pdf_page": 15
+            },
+            {
+             "id": "occupational-safety-health-working-conditions-code-2020/s2/1/zq/iii/explanation-2",
+             "kind": "explanation",
+             "number": "2",
+             "text": "For the purposes of this clause,— (i) different departments, branches and centres of newspaper establishments shall be treated as parts thereof; (ii) a printing press shall be deemed to be a newspaper establishment if the principal business thereof is to print newspaper;",
+             "pdf_page": 16
             }
            ]
-          },
-          {
-           "id": "occupational-safety-health-working-conditions-code-2020/s2/1/zq/iv",
-           "kind": "subclause",
-           "number": "iv",
-           "text": "one establishment is owned by a body corporate and the other is owned by a firm, if a substantial number of partners of the firm together hold a substantial number of equity shares of the body corporate;",
-           "pdf_page": 15
-          },
-          {
-           "id": "occupational-safety-health-working-conditions-code-2020/s2/1/zq/v",
-           "kind": "subclause",
-           "number": "v",
-           "text": "one is owned by a body corporate and the other is owned by a firm having bodies corporate as its partners if a substantial number of equity shares of such bodies corporate are owned, directly or indirectly, by the same person or group of persons, whether incorporated or not, or",
-           "pdf_page": 16
-          }
-         ]
-        },
-        {
-         "id": "occupational-safety-health-working-conditions-code-2020/s2/1/b-3",
-         "kind": "clause",
-         "number": "b",
-         "text": "there is functional integrality between concerned newspaper establishments.",
-         "pdf_page": 16,
-         "children": [
-          {
-           "id": "occupational-safety-health-working-conditions-code-2020/s2/1/b-3/explanation-2",
-           "kind": "explanation",
-           "number": "2",
-           "text": "For the purposes of this clause,— (i) different departments, branches and centres of newspaper establishments shall be treated as parts thereof; (ii) a printing press shall be deemed to be a newspaper establishment if the principal business thereof is to print newspaper;",
-           "pdf_page": 16
           }
          ]
         },
@@ -1619,60 +1598,62 @@
          "kind": "clause",
          "number": "zx",
          "text": "“plantation” means—",
-         "pdf_page": 17
-        },
-        {
-         "id": "occupational-safety-health-working-conditions-code-2020/s2/1/a-3",
-         "kind": "clause",
-         "number": "a",
-         "text": "any land used or intended to be used for—",
          "pdf_page": 17,
          "children": [
           {
-           "id": "occupational-safety-health-working-conditions-code-2020/s2/1/a-3/i",
-           "kind": "subclause",
-           "number": "i",
-           "text": "growing tea, coffee, rubber, cinchona or cardamom which admeasures five hectares or more;",
-           "pdf_page": 17
-          },
-          {
-           "id": "occupational-safety-health-working-conditions-code-2020/s2/1/a-3/ii",
-           "kind": "subclause",
-           "number": "ii",
-           "text": "growing any other plant, which admeasures five hectares or more and in which persons are employed or were employed on any day of the preceding twelve months, if, after obtaining the approval of the Central Government, the State Government, by notification, so directs.",
+           "id": "occupational-safety-health-working-conditions-code-2020/s2/1/zx/a",
+           "kind": "paragraph",
+           "number": "a",
+           "text": "any land used or intended to be used for—",
            "pdf_page": 17,
            "children": [
             {
-             "id": "occupational-safety-health-working-conditions-code-2020/s2/1/a-3/ii/explanation-1",
-             "kind": "explanation",
-             "text": "Where any piece of land used for growing any plant referred to in this sub-clause admeasures less than five hectares and is contiguous to any other piece of land not being so used, but capable of being so used, and both such pieces of land are under the management of the same employer, then, for the purposes of this sub-clause, the former piece of land shall be deemed to be a plantation, if the total area of both such pieces of land admeasures five hectares or more; and",
+             "id": "occupational-safety-health-working-conditions-code-2020/s2/1/zx/a/i",
+             "kind": "paragraph",
+             "number": "i",
+             "text": "growing tea, coffee, rubber, cinchona or cardamom which admeasures five hectares or more;",
+             "pdf_page": 17
+            },
+            {
+             "id": "occupational-safety-health-working-conditions-code-2020/s2/1/zx/a/ii",
+             "kind": "paragraph",
+             "number": "ii",
+             "text": "growing any other plant, which admeasures five hectares or more and in which persons are employed or were employed on any day of the preceding twelve months, if, after obtaining the approval of the Central Government, the State Government, by notification, so directs.",
+             "pdf_page": 17,
+             "children": [
+              {
+               "id": "occupational-safety-health-working-conditions-code-2020/s2/1/zx/a/ii/explanation-1",
+               "kind": "explanation",
+               "text": "Where any piece of land used for growing any plant referred to in this sub-clause admeasures less than five hectares and is contiguous to any other piece of land not being so used, but capable of being so used, and both such pieces of land are under the management of the same employer, then, for the purposes of this sub-clause, the former piece of land shall be deemed to be a plantation, if the total area of both such pieces of land admeasures five hectares or more; and",
+               "pdf_page": 17
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "id": "occupational-safety-health-working-conditions-code-2020/s2/1/zx/b",
+           "kind": "paragraph",
+           "number": "b",
+           "text": "any land which the State Government may, by notification, declare and which is used or intended to be used for growing any plant referred to in sub-clause (a), notwithstanding that it admeasures less than five hectares:",
+           "pdf_page": 17,
+           "children": [
+            {
+             "id": "occupational-safety-health-working-conditions-code-2020/s2/1/zx/b/proviso-1",
+             "kind": "proviso",
+             "text": "Provided that no such declaration shall be made in respect of such land which admeasures less than five hectares immediately before the commencement of this Code; and",
              "pdf_page": 17
             }
            ]
-          }
-         ]
-        },
-        {
-         "id": "occupational-safety-health-working-conditions-code-2020/s2/1/b-4",
-         "kind": "clause",
-         "number": "b",
-         "text": "any land which the State Government may, by notification, declare and which is used or intended to be used for growing any plant referred to in sub-clause (a), notwithstanding that it admeasures less than five hectares:",
-         "pdf_page": 17,
-         "children": [
+          },
           {
-           "id": "occupational-safety-health-working-conditions-code-2020/s2/1/b-4/proviso-1",
-           "kind": "proviso",
-           "text": "Provided that no such declaration shall be made in respect of such land which admeasures less than five hectares immediately before the commencement of this Code; and",
+           "id": "occupational-safety-health-working-conditions-code-2020/s2/1/zx/c",
+           "kind": "paragraph",
+           "number": "c",
+           "text": "offices, hospitals, dispensaries, schools and any other premises used for any purpose connected with any plantation within the meaning of sub-clause (a) and sub-clause (b); but does not include factory on the premises;",
            "pdf_page": 17
           }
          ]
-        },
-        {
-         "id": "occupational-safety-health-working-conditions-code-2020/s2/1/c-3",
-         "kind": "clause",
-         "number": "c",
-         "text": "offices, hospitals, dispensaries, schools and any other premises used for any purpose connected with any plantation within the meaning of sub-clause (a) and sub-clause (b); but does not include factory on the premises;",
-         "pdf_page": 17
         },
         {
          "id": "occupational-safety-health-working-conditions-code-2020/s2/1/zy",
@@ -1831,104 +1812,106 @@
            "kind": "subclause",
            "number": "iii",
            "text": "retaining allowance, if any, but does not include—",
-           "pdf_page": 18
-          }
-         ]
-        },
-        {
-         "id": "occupational-safety-health-working-conditions-code-2020/s2/1/a-4",
-         "kind": "clause",
-         "number": "a",
-         "text": "any bonus payable under any law for the time being in force, which does not form part of the remuneration payable under the terms of employment;",
-         "pdf_page": 18
-        },
-        {
-         "id": "occupational-safety-health-working-conditions-code-2020/s2/1/b-5",
-         "kind": "clause",
-         "number": "b",
-         "text": "the value of any house-accommodation, or of the supply of light, water, medical attendance or other amenity or of any service excluded from the computation of wages by a general or special order of the appropriate Government;",
-         "pdf_page": 18
-        },
-        {
-         "id": "occupational-safety-health-working-conditions-code-2020/s2/1/c-4",
-         "kind": "clause",
-         "number": "c",
-         "text": "any contribution paid by the employer to any pension or provident fund, and the interest which may have accrued thereon;",
-         "pdf_page": 18
-        },
-        {
-         "id": "occupational-safety-health-working-conditions-code-2020/s2/1/d-3",
-         "kind": "clause",
-         "number": "d",
-         "text": "any conveyance allowance or the value of any travelling concession;",
-         "pdf_page": 18
-        },
-        {
-         "id": "occupational-safety-health-working-conditions-code-2020/s2/1/e-2",
-         "kind": "clause",
-         "number": "e",
-         "text": "any sum paid to the employed person to defray special expenses entailed on him by the nature of his employment;",
-         "pdf_page": 18
-        },
-        {
-         "id": "occupational-safety-health-working-conditions-code-2020/s2/1/f-2",
-         "kind": "clause",
-         "number": "f",
-         "text": "house rent allowance;",
-         "pdf_page": 18
-        },
-        {
-         "id": "occupational-safety-health-working-conditions-code-2020/s2/1/g-2",
-         "kind": "clause",
-         "number": "g",
-         "text": "remuneration payable under any award or settlement between the parties or order of a court or Tribunal;",
-         "pdf_page": 18
-        },
-        {
-         "id": "occupational-safety-health-working-conditions-code-2020/s2/1/h-2",
-         "kind": "clause",
-         "number": "h",
-         "text": "any overtime allowance;",
-         "pdf_page": 18
-        },
-        {
-         "id": "occupational-safety-health-working-conditions-code-2020/s2/1/i-2",
-         "kind": "clause",
-         "number": "i",
-         "text": "any commission payable to the employee;",
-         "pdf_page": 18
-        },
-        {
-         "id": "occupational-safety-health-working-conditions-code-2020/s2/1/j-2",
-         "kind": "clause",
-         "number": "j",
-         "text": "any gratuity payable on the termination of employment;",
-         "pdf_page": 18
-        },
-        {
-         "id": "occupational-safety-health-working-conditions-code-2020/s2/1/k-2",
-         "kind": "clause",
-         "number": "k",
-         "text": "any retrenchment compensation or other retirement benefit payable to the employee or any ex gratia payment made to him on the termination of employment:",
-         "pdf_page": 18,
-         "children": [
-          {
-           "id": "occupational-safety-health-working-conditions-code-2020/s2/1/k-2/proviso-1",
-           "kind": "proviso",
-           "text": "Provided that, for calculating the wages under this clause, if payments made by the employer to the employee under sub-clauses (a) to (i) exceeds one-half, or such other per cent. as may be notified by the Central Government, of the all remuneration calculated under this clause, the amount which exceeds such one-half, or the per cent. so notified, shall be deemed as remuneration and shall be accordingly added in wages under this clause:",
-           "pdf_page": 18
-          },
-          {
-           "id": "occupational-safety-health-working-conditions-code-2020/s2/1/k-2/proviso-2",
-           "kind": "proviso",
-           "text": "Provided further that for the purpose of equal wages to all genders and for the purpose of payment of wages, the emoluments specified in sub-clauses (d), (f), (g) and (h) shall be taken for computation of wages.",
-           "pdf_page": 19
-          },
-          {
-           "id": "occupational-safety-health-working-conditions-code-2020/s2/1/k-2/explanation-1",
-           "kind": "explanation",
-           "text": "Where an employee is given in lieu of the whole or part of the wages payable to him, any remuneration in kind by his employer, the value of such remuneration in kind which does not exceed fifteen per cent. of the total wages payable to him, shall be deemed to form part of the wages of such employee;",
-           "pdf_page": 19
+           "pdf_page": 18,
+           "children": [
+            {
+             "id": "occupational-safety-health-working-conditions-code-2020/s2/1/zzj/iii/a",
+             "kind": "paragraph",
+             "number": "a",
+             "text": "any bonus payable under any law for the time being in force, which does not form part of the remuneration payable under the terms of employment;",
+             "pdf_page": 18
+            },
+            {
+             "id": "occupational-safety-health-working-conditions-code-2020/s2/1/zzj/iii/b",
+             "kind": "paragraph",
+             "number": "b",
+             "text": "the value of any house-accommodation, or of the supply of light, water, medical attendance or other amenity or of any service excluded from the computation of wages by a general or special order of the appropriate Government;",
+             "pdf_page": 18
+            },
+            {
+             "id": "occupational-safety-health-working-conditions-code-2020/s2/1/zzj/iii/c",
+             "kind": "paragraph",
+             "number": "c",
+             "text": "any contribution paid by the employer to any pension or provident fund, and the interest which may have accrued thereon;",
+             "pdf_page": 18
+            },
+            {
+             "id": "occupational-safety-health-working-conditions-code-2020/s2/1/zzj/iii/d",
+             "kind": "paragraph",
+             "number": "d",
+             "text": "any conveyance allowance or the value of any travelling concession;",
+             "pdf_page": 18
+            },
+            {
+             "id": "occupational-safety-health-working-conditions-code-2020/s2/1/zzj/iii/e",
+             "kind": "paragraph",
+             "number": "e",
+             "text": "any sum paid to the employed person to defray special expenses entailed on him by the nature of his employment;",
+             "pdf_page": 18
+            },
+            {
+             "id": "occupational-safety-health-working-conditions-code-2020/s2/1/zzj/iii/f",
+             "kind": "paragraph",
+             "number": "f",
+             "text": "house rent allowance;",
+             "pdf_page": 18
+            },
+            {
+             "id": "occupational-safety-health-working-conditions-code-2020/s2/1/zzj/iii/g",
+             "kind": "paragraph",
+             "number": "g",
+             "text": "remuneration payable under any award or settlement between the parties or order of a court or Tribunal;",
+             "pdf_page": 18
+            },
+            {
+             "id": "occupational-safety-health-working-conditions-code-2020/s2/1/zzj/iii/h",
+             "kind": "paragraph",
+             "number": "h",
+             "text": "any overtime allowance;",
+             "pdf_page": 18
+            },
+            {
+             "id": "occupational-safety-health-working-conditions-code-2020/s2/1/zzj/iii/i",
+             "kind": "paragraph",
+             "number": "i",
+             "text": "any commission payable to the employee;",
+             "pdf_page": 18
+            },
+            {
+             "id": "occupational-safety-health-working-conditions-code-2020/s2/1/zzj/iii/j",
+             "kind": "paragraph",
+             "number": "j",
+             "text": "any gratuity payable on the termination of employment;",
+             "pdf_page": 18
+            },
+            {
+             "id": "occupational-safety-health-working-conditions-code-2020/s2/1/zzj/iii/k",
+             "kind": "paragraph",
+             "number": "k",
+             "text": "any retrenchment compensation or other retirement benefit payable to the employee or any ex gratia payment made to him on the termination of employment:",
+             "pdf_page": 18,
+             "children": [
+              {
+               "id": "occupational-safety-health-working-conditions-code-2020/s2/1/zzj/iii/k/proviso-1",
+               "kind": "proviso",
+               "text": "Provided that, for calculating the wages under this clause, if payments made by the employer to the employee under sub-clauses (a) to (i) exceeds one-half, or such other per cent. as may be notified by the Central Government, of the all remuneration calculated under this clause, the amount which exceeds such one-half, or the per cent. so notified, shall be deemed as remuneration and shall be accordingly added in wages under this clause:",
+               "pdf_page": 18
+              },
+              {
+               "id": "occupational-safety-health-working-conditions-code-2020/s2/1/zzj/iii/k/proviso-2",
+               "kind": "proviso",
+               "text": "Provided further that for the purpose of equal wages to all genders and for the purpose of payment of wages, the emoluments specified in sub-clauses (d), (f), (g) and (h) shall be taken for computation of wages.",
+               "pdf_page": 19
+              },
+              {
+               "id": "occupational-safety-health-working-conditions-code-2020/s2/1/zzj/iii/k/explanation-1",
+               "kind": "explanation",
+               "text": "Where an employee is given in lieu of the whole or part of the wages payable to him, any remuneration in kind by his employer, the value of such remuneration in kind which does not exceed fifteen per cent. of the total wages payable to him, shall be deemed to form part of the wages of such employee;",
+               "pdf_page": 19
+              }
+             ]
+            }
+           ]
           }
          ]
         },
@@ -3702,67 +3685,67 @@
          "kind": "subclause",
          "number": "i",
          "text": "in addition to such holidays, casual leave or other kinds of leave as may be prescribed by the Central Government, shall be granted, if requested for—",
-         "pdf_page": 31
-        },
-        {
-         "id": "occupational-safety-health-working-conditions-code-2020/s25/3/a",
-         "kind": "clause",
-         "number": "a",
-         "text": "earned leave on full wages for not less than one-eleventh of the period spent on duty;",
-         "pdf_page": 31
-        },
-        {
-         "id": "occupational-safety-health-working-conditions-code-2020/s25/3/b",
-         "kind": "clause",
-         "number": "b",
-         "text": "leave on medical certificate on one-half of the wages for not less than one-eighteenth of the period of service;",
          "pdf_page": 31,
          "children": [
           {
-           "id": "occupational-safety-health-working-conditions-code-2020/s25/3/b/ii",
-           "kind": "subclause",
-           "number": "ii",
-           "text": "may accumulate earned leave up to such maximum limit as may be prescribed by the Central Government;",
+           "id": "occupational-safety-health-working-conditions-code-2020/s25/3/i/a",
+           "kind": "paragraph",
+           "number": "a",
+           "text": "earned leave on full wages for not less than one-eleventh of the period spent on duty;",
            "pdf_page": 31
           },
           {
-           "id": "occupational-safety-health-working-conditions-code-2020/s25/3/b/iii",
-           "kind": "subclause",
-           "number": "iii",
-           "text": "shall be entitled for the limit up to which the earned leave may be either encashed or availed of at a time by him and the reasons for which such limit may be exceeded shall be such as may be prescribed by the Central Government;",
-           "pdf_page": 31
-          },
-          {
-           "id": "occupational-safety-health-working-conditions-code-2020/s25/3/b/iv",
-           "kind": "subclause",
-           "number": "iv",
-           "text": "shall,—",
+           "id": "occupational-safety-health-working-conditions-code-2020/s25/3/i/b",
+           "kind": "paragraph",
+           "number": "b",
+           "text": "leave on medical certificate on one-half of the wages for not less than one-eighteenth of the period of service;",
            "pdf_page": 31
           }
          ]
         },
         {
-         "id": "occupational-safety-health-working-conditions-code-2020/s25/3/a-2",
-         "kind": "clause",
-         "number": "a",
-         "text": "when he voluntarily relinquishes his post or retires from service; or",
+         "id": "occupational-safety-health-working-conditions-code-2020/s25/3/ii",
+         "kind": "subclause",
+         "number": "ii",
+         "text": "may accumulate earned leave up to such maximum limit as may be prescribed by the Central Government;",
          "pdf_page": 31
         },
         {
-         "id": "occupational-safety-health-working-conditions-code-2020/s25/3/b-2",
-         "kind": "clause",
-         "number": "b",
-         "text": "when his services are terminated for any reason whatsoever (not being termination as punishment), be entitled to cash compensation, subject to such conditions and restrictions as may be prescribed by the Central Government (including conditions by way of specifying the maximum period for which such cash compensation shall be payable), in respect of the earned leave earned by him and not availed of;",
+         "id": "occupational-safety-health-working-conditions-code-2020/s25/3/iii",
+         "kind": "subclause",
+         "number": "iii",
+         "text": "shall be entitled for the limit up to which the earned leave may be either encashed or availed of at a time by him and the reasons for which such limit may be exceeded shall be such as may be prescribed by the Central Government;",
+         "pdf_page": 31
+        },
+        {
+         "id": "occupational-safety-health-working-conditions-code-2020/s25/3/iv",
+         "kind": "subclause",
+         "number": "iv",
+         "text": "shall,—",
          "pdf_page": 31,
          "children": [
           {
-           "id": "occupational-safety-health-working-conditions-code-2020/s25/3/b-2/v",
-           "kind": "subclause",
-           "number": "v",
-           "text": "who dies while in service, his heirs shall be entitled to cash compensation for the earned leave earned by him and not availed of his heirs shall be paid the cash compensation in respect of any period of earned leave for which he or his heirs, is or are entitled to cash compensation under clause (iv) or clause (v), which shall be an amount equal to the wages due to him for such period.",
+           "id": "occupational-safety-health-working-conditions-code-2020/s25/3/iv/a",
+           "kind": "paragraph",
+           "number": "a",
+           "text": "when he voluntarily relinquishes his post or retires from service; or",
+           "pdf_page": 31
+          },
+          {
+           "id": "occupational-safety-health-working-conditions-code-2020/s25/3/iv/b",
+           "kind": "paragraph",
+           "number": "b",
+           "text": "when his services are terminated for any reason whatsoever (not being termination as punishment), be entitled to cash compensation, subject to such conditions and restrictions as may be prescribed by the Central Government (including conditions by way of specifying the maximum period for which such cash compensation shall be payable), in respect of the earned leave earned by him and not availed of;",
            "pdf_page": 31
           }
          ]
+        },
+        {
+         "id": "occupational-safety-health-working-conditions-code-2020/s25/3/v",
+         "kind": "subclause",
+         "number": "v",
+         "text": "who dies while in service, his heirs shall be entitled to cash compensation for the earned leave earned by him and not availed of his heirs shall be paid the cash compensation in respect of any period of earned leave for which he or his heirs, is or are entitled to cash compensation under clause (iv) or clause (v), which shall be an amount equal to the wages due to him for such period.",
+         "pdf_page": 31
         }
        ]
       },
@@ -3982,60 +3965,60 @@
          "kind": "subclause",
          "number": "vi",
          "text": "in case such worker is discharged or dismissed from service or quits employment or is superannuated or dies while in service, during the course of the calendar year, such worker or his heir or nominee, shall be entitled to wages in lieu of the quantum of leave to which such worker was entitled immediately before his discharge, dismissal, quitting of employment, superannuation or death, calculated as specified in preceding clauses, even if such worker has not worked for the required period under this sub-section making such worker eligible to avail such leave, and such payment shall be made—",
-         "pdf_page": 33
-        },
-        {
-         "id": "occupational-safety-health-working-conditions-code-2020/s32/1/a",
-         "kind": "clause",
-         "number": "a",
-         "text": "where such worker is discharged or dismissed or quits employment before the expiry of the second working day from the date of such discharge, dismissal or quitting; and",
-         "pdf_page": 33
-        },
-        {
-         "id": "occupational-safety-health-working-conditions-code-2020/s32/1/b",
-         "kind": "clause",
-         "number": "b",
-         "text": "where such worker is superannuated or dies while in service, before the expiry of two months from the date of such superannuation or death;",
          "pdf_page": 33,
          "children": [
           {
-           "id": "occupational-safety-health-working-conditions-code-2020/s32/1/b/vii",
-           "kind": "subclause",
-           "number": "vii",
-           "text": "if such worker does not in any one calendar year take the whole of the leave allowed to him under this sub-section and the rules made thereunder, then, any leave not taken by him shall be added to the leave to be allowed to him in the succeeding calendar year so that—",
-           "pdf_page": 33
-          }
-         ]
-        },
-        {
-         "id": "occupational-safety-health-working-conditions-code-2020/s32/1/a-2",
-         "kind": "clause",
-         "number": "a",
-         "text": "the total number of days of leave that may be carried forward to a succeeding year shall not exceed thirty days; and",
-         "pdf_page": 33
-        },
-        {
-         "id": "occupational-safety-health-working-conditions-code-2020/s32/1/b-2",
-         "kind": "clause",
-         "number": "b",
-         "text": "such worker, who has applied for leave with wages but has not been given such leave in accordance with this sub-section and the rules made thereunder shall be entitled to carry forward the leave refused without any limit;",
-         "pdf_page": 33,
-         "children": [
-          {
-           "id": "occupational-safety-health-working-conditions-code-2020/s32/1/b-2/viii",
-           "kind": "subclause",
-           "number": "viii",
-           "text": "without prejudice to clause (vi) such worker shall be entitled on his demand for encashment of leave at the end of calendar year;",
+           "id": "occupational-safety-health-working-conditions-code-2020/s32/1/vi/a",
+           "kind": "paragraph",
+           "number": "a",
+           "text": "where such worker is discharged or dismissed or quits employment before the expiry of the second working day from the date of such discharge, dismissal or quitting; and",
            "pdf_page": 33
           },
           {
-           "id": "occupational-safety-health-working-conditions-code-2020/s32/1/b-2/ix",
-           "kind": "subclause",
-           "number": "ix",
-           "text": "such worker shall be entitled, where his total number of leave exceeds thirty days under sub-clause (a) of clause (vii), to encash such exceeded leave.",
+           "id": "occupational-safety-health-working-conditions-code-2020/s32/1/vi/b",
+           "kind": "paragraph",
+           "number": "b",
+           "text": "where such worker is superannuated or dies while in service, before the expiry of two months from the date of such superannuation or death;",
            "pdf_page": 33
           }
          ]
+        },
+        {
+         "id": "occupational-safety-health-working-conditions-code-2020/s32/1/vii",
+         "kind": "subclause",
+         "number": "vii",
+         "text": "if such worker does not in any one calendar year take the whole of the leave allowed to him under this sub-section and the rules made thereunder, then, any leave not taken by him shall be added to the leave to be allowed to him in the succeeding calendar year so that—",
+         "pdf_page": 33,
+         "children": [
+          {
+           "id": "occupational-safety-health-working-conditions-code-2020/s32/1/vii/a",
+           "kind": "paragraph",
+           "number": "a",
+           "text": "the total number of days of leave that may be carried forward to a succeeding year shall not exceed thirty days; and",
+           "pdf_page": 33
+          },
+          {
+           "id": "occupational-safety-health-working-conditions-code-2020/s32/1/vii/b",
+           "kind": "paragraph",
+           "number": "b",
+           "text": "such worker, who has applied for leave with wages but has not been given such leave in accordance with this sub-section and the rules made thereunder shall be entitled to carry forward the leave refused without any limit;",
+           "pdf_page": 33
+          }
+         ]
+        },
+        {
+         "id": "occupational-safety-health-working-conditions-code-2020/s32/1/viii",
+         "kind": "subclause",
+         "number": "viii",
+         "text": "without prejudice to clause (vi) such worker shall be entitled on his demand for encashment of leave at the end of calendar year;",
+         "pdf_page": 33
+        },
+        {
+         "id": "occupational-safety-health-working-conditions-code-2020/s32/1/ix",
+         "kind": "subclause",
+         "number": "ix",
+         "text": "such worker shall be entitled, where his total number of leave exceeds thirty days under sub-clause (a) of clause (vii), to encash such exceeded leave.",
+         "pdf_page": 33
         }
        ]
       },
@@ -4520,233 +4503,219 @@
          "kind": "paragraph",
          "number": "A",
          "text": "shall have the following special powers in respect of a factory, namely:—",
-         "pdf_page": 37
-        },
-        {
-         "id": "occupational-safety-health-working-conditions-code-2020/s38/1/a-2",
-         "kind": "clause",
-         "number": "a",
-         "text": "where it appears to the Inspector-cum-Facilitator that conditions in a factory or part thereof are such that they may cause serious hazard or imminent danger by way of injury or death to the persons employed therein or to the general public in the vicinity, he may, by order in writing to the occupier of the factory, state the particulars in respect of which he considers the factory or part thereof to be the cause of such serious hazard or imminent danger and prohibit such occupier from employing any person in the factory or any part thereof other than the minimum number of persons necessary to attend to the minimum tasks till the hazard or danger is removed;",
-         "pdf_page": 37
-        },
-        {
-         "id": "occupational-safety-health-working-conditions-code-2020/s38/1/b",
-         "kind": "clause",
-         "number": "b",
-         "text": "any order issued by the Inspector-cum-Facilitator under sub-clause (a) shall have effect for a period of three days until extended by the Chief Inspector-cum-Facilitator by a subsequent order;",
-         "pdf_page": 37
-        },
-        {
-         "id": "occupational-safety-health-working-conditions-code-2020/s38/1/c",
-         "kind": "clause",
-         "number": "c",
-         "text": "any person aggrieved by an order of the Inspector-cum-Facilitator under sub-clause (a), and the Chief Inspector-cum-Facilitator under sub-clause (b), shall have the right to appeal to the High Court;",
-         "pdf_page": 37
-        },
-        {
-         "id": "occupational-safety-health-working-conditions-code-2020/s38/1/d",
-         "kind": "clause",
-         "number": "d",
-         "text": "any person whose employment has been affected by an order issued under sub-clause (a), shall, without prejudice to the rights of the parties under the Industrial Disputes Act, 1947 (14 of 1947), be entitled to wages and other benefits and it shall be the duty of the occupier to provide alternative employment to him wherever possible in such manner as may be prescribed by the appropriate Government;",
          "pdf_page": 37,
          "children": [
           {
-           "id": "occupational-safety-health-working-conditions-code-2020/s38/1/d/b",
+           "id": "occupational-safety-health-working-conditions-code-2020/s38/1/a/a",
            "kind": "paragraph",
-           "number": "B",
-           "text": "shall have the following special powers in respect of mines, namely:—",
+           "number": "a",
+           "text": "where it appears to the Inspector-cum-Facilitator that conditions in a factory or part thereof are such that they may cause serious hazard or imminent danger by way of injury or death to the persons employed therein or to the general public in the vicinity, he may, by order in writing to the occupier of the factory, state the particulars in respect of which he considers the factory or part thereof to be the cause of such serious hazard or imminent danger and prohibit such occupier from employing any person in the factory or any part thereof other than the minimum number of persons necessary to attend to the minimum tasks till the hazard or danger is removed;",
+           "pdf_page": 37
+          },
+          {
+           "id": "occupational-safety-health-working-conditions-code-2020/s38/1/a/b",
+           "kind": "paragraph",
+           "number": "b",
+           "text": "any order issued by the Inspector-cum-Facilitator under sub-clause (a) shall have effect for a period of three days until extended by the Chief Inspector-cum-Facilitator by a subsequent order;",
+           "pdf_page": 37
+          },
+          {
+           "id": "occupational-safety-health-working-conditions-code-2020/s38/1/a/c",
+           "kind": "paragraph",
+           "number": "c",
+           "text": "any person aggrieved by an order of the Inspector-cum-Facilitator under sub-clause (a), and the Chief Inspector-cum-Facilitator under sub-clause (b), shall have the right to appeal to the High Court;",
+           "pdf_page": 37
+          },
+          {
+           "id": "occupational-safety-health-working-conditions-code-2020/s38/1/a/d",
+           "kind": "paragraph",
+           "number": "d",
+           "text": "any person whose employment has been affected by an order issued under sub-clause (a), shall, without prejudice to the rights of the parties under the Industrial Disputes Act, 1947 (14 of 1947), be entitled to wages and other benefits and it shall be the duty of the occupier to provide alternative employment to him wherever possible in such manner as may be prescribed by the appropriate Government;",
            "pdf_page": 37
           }
          ]
         },
         {
-         "id": "occupational-safety-health-working-conditions-code-2020/s38/1/a-3",
-         "kind": "clause",
-         "number": "a",
-         "text": "if, in respect of any matter for which no express provision is made by or under this Code, it appears to the Chief Inspector-cum-Facilitator or an Inspector-cum-Facilitator that any mine or part thereof or any matter, thing or practice in or connected with the mine, or with the control, supervision, management or direction thereof, is dangerous to human life or safety or is defective so as to threaten or tend to cause, the bodily injury of any person, he may give notice in writing thereof to the employer of the mine stating therein the particulars in respect of which he considers the mine or part thereof or the matter, thing or practice to be dangerous or defective and require the same to be remedied within such time and in such manner as he may specify in the notice;",
-         "pdf_page": 37
-        },
-        {
-         "id": "occupational-safety-health-working-conditions-code-2020/s38/1/b-2",
-         "kind": "clause",
-         "number": "b",
-         "text": "where the employer of a mine fails to comply with the terms of a notice given under sub-clause (a) within the period specified therein, the Chief Inspector-cum-Facilitator or the Inspector-cum-Facilitator may, by order in writing, prohibit the employment in or about the mine or any part thereof of any person whose employment is not in his opinion reasonably necessary for securing compliance with the terms of the notice;",
-         "pdf_page": 38
-        },
-        {
-         "id": "occupational-safety-health-working-conditions-code-2020/s38/1/c-2",
-         "kind": "clause",
-         "number": "c",
-         "text": "without prejudice to the provisions contained in sub-clause (a), the Chief Inspector-cum-Facilitator or the Inspector-cum-Facilitator may, by order in writing addressed to the employer of a mine, prohibit the extraction or reduction of pillars or blocks of minerals in the mine or part thereof, if, in his opinion, such operation is likely to cause the crushing of pillars or blocks of minerals or the premature collapse of any part of the workings or otherwise endanger the mine or the life or safety of persons employed therein or if, in his opinion, adequate provision against the outbreak of fire or flooding has not been made by providing for the sealing off and isolation of the part of the mine in which such operation is contemplated and for restricting the area that might be affected by fire or flooding;",
-         "pdf_page": 38
-        },
-        {
-         "id": "occupational-safety-health-working-conditions-code-2020/s38/1/d-2",
-         "kind": "clause",
-         "number": "d",
-         "text": "if the Chief Inspector-cum-Facilitator or an Inspector-cum-Facilitator authorised, by general or special order in writing by the Chief Inspector-cum-Facilitator, is of opinion that there is urgent and immediate danger to the life or safety of any person employed in any mine or part thereof, he may, by order in writing containing a statement of the grounds of his opinion, prohibit until he is satisfied that the danger is removed, the employment in or about the mine or any part thereof of any person whose employment is not in his opinion reasonably necessary for the purpose of removing the danger;",
-         "pdf_page": 38
-        },
-        {
-         "id": "occupational-safety-health-working-conditions-code-2020/s38/1/e",
-         "kind": "clause",
-         "number": "e",
-         "text": "every person whose employment is prohibited under sub-clause (b) or sub-clause (d) shall be entitled to payment of full wages for the period for which he would have been, but for the prohibition, in employment and the employer shall be liable for payment of such full wages of that person:",
-         "pdf_page": 38,
+         "id": "occupational-safety-health-working-conditions-code-2020/s38/1/b",
+         "kind": "paragraph",
+         "number": "B",
+         "text": "shall have the following special powers in respect of mines, namely:—",
+         "pdf_page": 37,
          "children": [
           {
-           "id": "occupational-safety-health-working-conditions-code-2020/s38/1/e/proviso-1",
-           "kind": "proviso",
-           "text": "Provided that the employer may instead of paying such full wages provide such person with an alternative employment at the same wages which such person was receiving in the employment which was prohibited;",
-           "pdf_page": 38
-          }
-         ]
-        },
-        {
-         "id": "occupational-safety-health-working-conditions-code-2020/s38/1/f",
-         "kind": "clause",
-         "number": "f",
-         "text": "where a notice has been given under sub-clause (a) or an order is made under sub-clause (b) or sub-clause (c) or sub-clause (d) by an Inspector-cumFacilitator, the employer of the mine may, within ten days after the receipt of the notice or order, as the case may be, appeal against the same to the Chief Inspector-cum-Facilitator who may confirm, modify or cancel the notice or order;",
-         "pdf_page": 38
-        },
-        {
-         "id": "occupational-safety-health-working-conditions-code-2020/s38/1/g",
-         "kind": "clause",
-         "number": "g",
-         "text": "the Chief Inspector-cum-Facilitator or the Inspector-cum-Facilitator sending a notice under sub-clause (a) or making an order under sub-clause (b) or sub-clause (c) or sub-clause",
-         "pdf_page": 38
-        },
-        {
-         "id": "occupational-safety-health-working-conditions-code-2020/s38/1/d-3",
-         "kind": "clause",
-         "number": "d",
-         "text": "and the Chief Inspector-cum-Facilitator making an order (other than an order of cancellation in appeal) under sub-clause (f) shall forthwith report the same to the Central Government;",
-         "pdf_page": 38
-        },
-        {
-         "id": "occupational-safety-health-working-conditions-code-2020/s38/1/h",
-         "kind": "clause",
-         "number": "h",
-         "text": "if the employer of the mine objects to a notice sent under sub-clause (a) by the Chief Inspector-cum-Facilitator or the Inspector-cumFacilitator or to an order made by the Chief Inspector-cum-Facilitator or the Inspector-cum-Facilitator under sub-clause (b) or sub-clause",
-         "pdf_page": 38,
-         "children": [
-          {
-           "id": "occupational-safety-health-working-conditions-code-2020/s38/1/h/c",
-           "kind": "subclause",
-           "number": "c",
-           "text": "or sub-clause (d) or sub-clause (f), as the case may be, he may, within twenty days after the receipt of the notice containing the requisition or of the order or after the date of the decision on appeal, as the case may be, send his objection in writing stating the grounds thereof to the Central Government which shall, ordinarily within a period of one month from the date of receipt of the objection, decide the matter;",
-           "pdf_page": 38
-          }
-         ]
-        },
-        {
-         "id": "occupational-safety-health-working-conditions-code-2020/s38/1/i",
-         "kind": "clause",
-         "number": "i",
-         "text": "every notice under sub-clause (a), or order under sub-clause (b) or sub-clause (c) or sub-clause (d) or sub-clause (f), to which objection is made under sub-clause (h), shall be complied with, pending the objection with the concerned Chief Inspector-cum-Facilitator or Inspector-cum-Facilitator of the mine, for the decision of the Central Government:",
-         "pdf_page": 38,
-         "children": [
-          {
-           "id": "occupational-safety-health-working-conditions-code-2020/s38/1/i/proviso-1",
-           "kind": "proviso",
-           "text": "Provided that the Central Government may, on the application of the employer, suspend the operation of a notice under sub-clause (a), pending its decision on the objection;",
-           "pdf_page": 39
-          }
-         ]
-        },
-        {
-         "id": "occupational-safety-health-working-conditions-code-2020/s38/1/j",
-         "kind": "clause",
-         "number": "j",
-         "text": "nothing in this section shall affect the powers of a magistrate under section 144 of the Code of Criminal Procedure, 1973 (2 of 1974.);",
-         "pdf_page": 39
-        },
-        {
-         "id": "occupational-safety-health-working-conditions-code-2020/s38/1/k",
-         "kind": "clause",
-         "number": "k",
-         "text": "where in respect of any matter relating to safety of mine for which express provision is made by or under this Code, the employer of a mine fails to comply with such provisions, the Chief Inspector-cum-Facilitator may give notice in writing requiring the same to be complied with within such time as he may specify in the notice or within such extended period of time as he may, from time to time, specify thereafter;",
-         "pdf_page": 39
-        },
-        {
-         "id": "occupational-safety-health-working-conditions-code-2020/s38/1/l",
-         "kind": "clause",
-         "number": "l",
-         "text": "where the employer fails to comply with the terms of a notice given under sub-clause (k) within the period specified in such notice or within the extended period of time specified under that sub-clause, the Chief Inspector-cum-Facilitator may, by order in writing, prohibit the employment, in or about the mine or any part thereof, of any person whose employment is not, in his opinion, reasonably necessary for securing compliance with the terms of the notice;",
-         "pdf_page": 39
-        },
-        {
-         "id": "occupational-safety-health-working-conditions-code-2020/s38/1/m",
-         "kind": "clause",
-         "number": "m",
-         "text": "every person whose employment is prohibited under sub-clause (l), shall be entitled to payment of full wages for the period for which he would have been, but for the prohibition, in employment, and the owner, agent or manager referred to in section 67 shall be liable for payment of such full wages of that person:",
-         "pdf_page": 39,
-         "children": [
-          {
-           "id": "occupational-safety-health-working-conditions-code-2020/s38/1/m/proviso-1",
-           "kind": "proviso",
-           "text": "Provided that the employer may, instead of paying such full wages, provide such person with an alternative employment at the same wages which such person was receiving in the employment which was prohibited under sub-clause (l);",
-           "pdf_page": 39
-          }
-         ]
-        },
-        {
-         "id": "occupational-safety-health-working-conditions-code-2020/s38/1/n",
-         "kind": "clause",
-         "number": "n",
-         "text": "the provisions of sub-clauses (g), (h) and (i) shall apply in relation to a notice issued under sub-clause (k) or an order made under sub-clause (l) as they apply in relation to a notice or an order under sub-clause (b);",
-         "pdf_page": 39
-        },
-        {
-         "id": "occupational-safety-health-working-conditions-code-2020/s38/1/o",
-         "kind": "clause",
-         "number": "o",
-         "text": "the Chief Inspector-cum-Facilitator may, for reasons to be recorded in writing, reverse or modify any order passed by him under this Code or under any regulation, rule or bye-law made thereunder in relation to mine;",
-         "pdf_page": 39
-        },
-        {
-         "id": "occupational-safety-health-working-conditions-code-2020/s38/1/p",
-         "kind": "clause",
-         "number": "p",
-         "text": "no order prejudicial to the owner, agent or manager of a mine shall be made under this section unless such owner, agent or manager has been given a reasonable opportunity of making representation;",
-         "pdf_page": 39
-        },
-        {
-         "id": "occupational-safety-health-working-conditions-code-2020/s38/1/q",
-         "kind": "clause",
-         "number": "q",
-         "text": "the Central Government may reverse or modify any order passed by Chief Inspector-cum-Facilitator under this Code or under any regulation, rule or bye-laws thereunder in relation to mine;",
-         "pdf_page": 39,
-         "children": [
-          {
-           "id": "occupational-safety-health-working-conditions-code-2020/s38/1/q/c",
+           "id": "occupational-safety-health-working-conditions-code-2020/s38/1/b/a",
            "kind": "paragraph",
-           "number": "C",
-           "text": "shall have the following special powers in respect of dock work namely:—",
+           "number": "a",
+           "text": "if, in respect of any matter for which no express provision is made by or under this Code, it appears to the Chief Inspector-cum-Facilitator or an Inspector-cum-Facilitator that any mine or part thereof or any matter, thing or practice in or connected with the mine, or with the control, supervision, management or direction thereof, is dangerous to human life or safety or is defective so as to threaten or tend to cause, the bodily injury of any person, he may give notice in writing thereof to the employer of the mine stating therein the particulars in respect of which he considers the mine or part thereof or the matter, thing or practice to be dangerous or defective and require the same to be remedied within such time and in such manner as he may specify in the notice;",
+           "pdf_page": 37
+          },
+          {
+           "id": "occupational-safety-health-working-conditions-code-2020/s38/1/b/b",
+           "kind": "paragraph",
+           "number": "b",
+           "text": "where the employer of a mine fails to comply with the terms of a notice given under sub-clause (a) within the period specified therein, the Chief Inspector-cum-Facilitator or the Inspector-cum-Facilitator may, by order in writing, prohibit the employment in or about the mine or any part thereof of any person whose employment is not in his opinion reasonably necessary for securing compliance with the terms of the notice;",
+           "pdf_page": 38
+          },
+          {
+           "id": "occupational-safety-health-working-conditions-code-2020/s38/1/b/c",
+           "kind": "paragraph",
+           "number": "c",
+           "text": "without prejudice to the provisions contained in sub-clause (a), the Chief Inspector-cum-Facilitator or the Inspector-cum-Facilitator may, by order in writing addressed to the employer of a mine, prohibit the extraction or reduction of pillars or blocks of minerals in the mine or part thereof, if, in his opinion, such operation is likely to cause the crushing of pillars or blocks of minerals or the premature collapse of any part of the workings or otherwise endanger the mine or the life or safety of persons employed therein or if, in his opinion, adequate provision against the outbreak of fire or flooding has not been made by providing for the sealing off and isolation of the part of the mine in which such operation is contemplated and for restricting the area that might be affected by fire or flooding;",
+           "pdf_page": 38
+          },
+          {
+           "id": "occupational-safety-health-working-conditions-code-2020/s38/1/b/d",
+           "kind": "paragraph",
+           "number": "d",
+           "text": "if the Chief Inspector-cum-Facilitator or an Inspector-cum-Facilitator authorised, by general or special order in writing by the Chief Inspector-cum-Facilitator, is of opinion that there is urgent and immediate danger to the life or safety of any person employed in any mine or part thereof, he may, by order in writing containing a statement of the grounds of his opinion, prohibit until he is satisfied that the danger is removed, the employment in or about the mine or any part thereof of any person whose employment is not in his opinion reasonably necessary for the purpose of removing the danger;",
+           "pdf_page": 38
+          },
+          {
+           "id": "occupational-safety-health-working-conditions-code-2020/s38/1/b/e",
+           "kind": "paragraph",
+           "number": "e",
+           "text": "every person whose employment is prohibited under sub-clause (b) or sub-clause (d) shall be entitled to payment of full wages for the period for which he would have been, but for the prohibition, in employment and the employer shall be liable for payment of such full wages of that person:",
+           "pdf_page": 38,
+           "children": [
+            {
+             "id": "occupational-safety-health-working-conditions-code-2020/s38/1/b/e/proviso-1",
+             "kind": "proviso",
+             "text": "Provided that the employer may instead of paying such full wages provide such person with an alternative employment at the same wages which such person was receiving in the employment which was prohibited;",
+             "pdf_page": 38
+            }
+           ]
+          },
+          {
+           "id": "occupational-safety-health-working-conditions-code-2020/s38/1/b/f",
+           "kind": "paragraph",
+           "number": "f",
+           "text": "where a notice has been given under sub-clause (a) or an order is made under sub-clause (b) or sub-clause (c) or sub-clause (d) by an Inspector-cum Facilitator, the employer of the mine may, within ten days after the receipt of the notice or order, as the case may be, appeal against the same to the Chief Inspector-cum-Facilitator who may confirm, modify or cancel the notice or order;",
+           "pdf_page": 38
+          },
+          {
+           "id": "occupational-safety-health-working-conditions-code-2020/s38/1/b/g",
+           "kind": "paragraph",
+           "number": "g",
+           "text": "the Chief Inspector-cum-Facilitator or the Inspector-cum-Facilitator sending a notice under sub-clause (a) or making an order under sub-clause (b) or sub-clause (c) or sub-clause (d) and the Chief Inspector-cum-Facilitator making an order (other than an order of cancellation in appeal) under sub-clause (f) shall forthwith report the same to the Central Government;",
+           "pdf_page": 38
+          },
+          {
+           "id": "occupational-safety-health-working-conditions-code-2020/s38/1/b/h",
+           "kind": "paragraph",
+           "number": "h",
+           "text": "if the employer of the mine objects to a notice sent under sub-clause (a) by the Chief Inspector-cum-Facilitator or the Inspector-cum Facilitator or to an order made by the Chief Inspector-cum-Facilitator or the Inspector-cum-Facilitator under sub-clause (b) or sub-clause (c) or sub-clause (d) or sub-clause (f), as the case may be, he may, within twenty days after the receipt of the notice containing the requisition or of the order or after the date of the decision on appeal, as the case may be, send his objection in writing stating the grounds thereof to the Central Government which shall, ordinarily within a period of one month from the date of receipt of the objection, decide the matter;",
+           "pdf_page": 38
+          },
+          {
+           "id": "occupational-safety-health-working-conditions-code-2020/s38/1/b/i",
+           "kind": "paragraph",
+           "number": "i",
+           "text": "every notice under sub-clause (a), or order under sub-clause (b) or sub-clause (c) or sub-clause (d) or sub-clause (f), to which objection is made under sub-clause (h), shall be complied with, pending the objection with the concerned Chief Inspector-cum-Facilitator or Inspector-cum-Facilitator of the mine, for the decision of the Central Government:",
+           "pdf_page": 38,
+           "children": [
+            {
+             "id": "occupational-safety-health-working-conditions-code-2020/s38/1/b/i/proviso-1",
+             "kind": "proviso",
+             "text": "Provided that the Central Government may, on the application of the employer, suspend the operation of a notice under sub-clause (a), pending its decision on the objection;",
+             "pdf_page": 39
+            }
+           ]
+          },
+          {
+           "id": "occupational-safety-health-working-conditions-code-2020/s38/1/b/j",
+           "kind": "paragraph",
+           "number": "j",
+           "text": "nothing in this section shall affect the powers of a magistrate under section 144 of the Code of Criminal Procedure, 1973 (2 of 1974.);",
+           "pdf_page": 39
+          },
+          {
+           "id": "occupational-safety-health-working-conditions-code-2020/s38/1/b/k",
+           "kind": "paragraph",
+           "number": "k",
+           "text": "where in respect of any matter relating to safety of mine for which express provision is made by or under this Code, the employer of a mine fails to comply with such provisions, the Chief Inspector-cum-Facilitator may give notice in writing requiring the same to be complied with within such time as he may specify in the notice or within such extended period of time as he may, from time to time, specify thereafter;",
+           "pdf_page": 39
+          },
+          {
+           "id": "occupational-safety-health-working-conditions-code-2020/s38/1/b/l",
+           "kind": "paragraph",
+           "number": "l",
+           "text": "where the employer fails to comply with the terms of a notice given under sub-clause (k) within the period specified in such notice or within the extended period of time specified under that sub-clause, the Chief Inspector-cum-Facilitator may, by order in writing, prohibit the employment, in or about the mine or any part thereof, of any person whose employment is not, in his opinion, reasonably necessary for securing compliance with the terms of the notice;",
+           "pdf_page": 39
+          },
+          {
+           "id": "occupational-safety-health-working-conditions-code-2020/s38/1/b/m",
+           "kind": "paragraph",
+           "number": "m",
+           "text": "every person whose employment is prohibited under sub-clause (l), shall be entitled to payment of full wages for the period for which he would have been, but for the prohibition, in employment, and the owner, agent or manager referred to in section 67 shall be liable for payment of such full wages of that person:",
+           "pdf_page": 39,
+           "children": [
+            {
+             "id": "occupational-safety-health-working-conditions-code-2020/s38/1/b/m/proviso-1",
+             "kind": "proviso",
+             "text": "Provided that the employer may, instead of paying such full wages, provide such person with an alternative employment at the same wages which such person was receiving in the employment which was prohibited under sub-clause (l);",
+             "pdf_page": 39
+            }
+           ]
+          },
+          {
+           "id": "occupational-safety-health-working-conditions-code-2020/s38/1/b/n",
+           "kind": "paragraph",
+           "number": "n",
+           "text": "the provisions of sub-clauses (g), (h) and (i) shall apply in relation to a notice issued under sub-clause (k) or an order made under sub-clause (l) as they apply in relation to a notice or an order under sub-clause (b);",
+           "pdf_page": 39
+          },
+          {
+           "id": "occupational-safety-health-working-conditions-code-2020/s38/1/b/o",
+           "kind": "paragraph",
+           "number": "o",
+           "text": "the Chief Inspector-cum-Facilitator may, for reasons to be recorded in writing, reverse or modify any order passed by him under this Code or under any regulation, rule or bye-law made thereunder in relation to mine;",
+           "pdf_page": 39
+          },
+          {
+           "id": "occupational-safety-health-working-conditions-code-2020/s38/1/b/p",
+           "kind": "paragraph",
+           "number": "p",
+           "text": "no order prejudicial to the owner, agent or manager of a mine shall be made under this section unless such owner, agent or manager has been given a reasonable opportunity of making representation;",
+           "pdf_page": 39
+          },
+          {
+           "id": "occupational-safety-health-working-conditions-code-2020/s38/1/b/q",
+           "kind": "paragraph",
+           "number": "q",
+           "text": "the Central Government may reverse or modify any order passed by Chief Inspector-cum-Facilitator under this Code or under any regulation, rule or bye-laws thereunder in relation to mine;",
            "pdf_page": 39
           }
          ]
         },
         {
-         "id": "occupational-safety-health-working-conditions-code-2020/s38/1/a-4",
-         "kind": "clause",
-         "number": "a",
-         "text": "if it appears to an Inspector-cum-Facilitator that any place where any dock work is being carried on is in such a condition that it is dangerous to life, safety or health, of workers employed in dock work, he may, in writing, serve on the employer, an order prohibiting any dock work, in such place, until measures have been taken to remove the cause of the danger to his satisfaction;",
-         "pdf_page": 39
-        },
-        {
-         "id": "occupational-safety-health-working-conditions-code-2020/s38/1/b-3",
-         "kind": "clause",
-         "number": "b",
-         "text": "an Inspector-cum-Facilitator after serving an order under clause (a) shall endorse a copy thereof to the Chief Inspector-cum-Facilitator who may modify or cancel the order without waiting for an appeal;",
-         "pdf_page": 39
-        },
-        {
-         "id": "occupational-safety-health-working-conditions-code-2020/s38/1/c-3",
-         "kind": "clause",
-         "number": "c",
-         "text": "any person aggrieved by an order under clause (a) or clause (b) may, within fifteen days from the date on which the order is communicated to him, prefer an appeal to the Chief Inspector-cum-Facilitator or where such order is by the Chief Inspector-cum-Facilitator, to the Central Government and the Chief Inspector-cum-Facilitator or the Central Government shall, after giving the appellant an opportunity of being heard, dispose of the appeal within sixty days:",
-         "pdf_page": 39
+         "id": "occupational-safety-health-working-conditions-code-2020/s38/1/c",
+         "kind": "paragraph",
+         "number": "C",
+         "text": "shall have the following special powers in respect of dock work namely:—",
+         "pdf_page": 39,
+         "children": [
+          {
+           "id": "occupational-safety-health-working-conditions-code-2020/s38/1/c/a",
+           "kind": "paragraph",
+           "number": "a",
+           "text": "if it appears to an Inspector-cum-Facilitator that any place where any dock work is being carried on is in such a condition that it is dangerous to life, safety or health, of workers employed in dock work, he may, in writing, serve on the employer, an order prohibiting any dock work, in such place, until measures have been taken to remove the cause of the danger to his satisfaction;",
+           "pdf_page": 39
+          },
+          {
+           "id": "occupational-safety-health-working-conditions-code-2020/s38/1/c/b",
+           "kind": "paragraph",
+           "number": "b",
+           "text": "an Inspector-cum-Facilitator after serving an order under clause (a) shall endorse a copy thereof to the Chief Inspector-cum-Facilitator who may modify or cancel the order without waiting for an appeal;",
+           "pdf_page": 39
+          },
+          {
+           "id": "occupational-safety-health-working-conditions-code-2020/s38/1/c/c",
+           "kind": "paragraph",
+           "number": "c",
+           "text": "any person aggrieved by an order under clause (a) or clause (b) may, within fifteen days from the date on which the order is communicated to him, prefer an appeal to the Chief Inspector-cum-Facilitator or where such order is by the Chief Inspector-cum-Facilitator, to the Central Government and the Chief Inspector-cum-Facilitator or the Central Government shall, after giving the appellant an opportunity of being heard, dispose of the appeal within sixty days:",
+           "pdf_page": 39
+          }
+         ]
         },
         {
          "id": "occupational-safety-health-working-conditions-code-2020/s38/1/proviso-1",
@@ -7280,7 +7249,7 @@
        "id": "occupational-safety-health-working-conditions-code-2020/s114/1",
        "kind": "subsection",
        "number": "1",
-       "text": "Notwithstanding anything contained in the Code of Criminal Procedure, 1973 (2 of 1974), any penalty under sub-section (3) ofsection 12 or section 94 or section 96 or sub-section (1) ofsection 97 or section 99 or section 106 or sub-section (3) or any offence under sub-section (2) ofsection 97 or sub-section (1) ofsection 100 or section 101 or clause (b) of sub-section (1) ofsection 103 or section 105 or sub-section (2) ofsection 113 may either before or after the holding the enquiry or, as the case may be, of institution of prosecution may be compounded by such officer of the appropriate Government as may be notified by that Government in the manner as may be prescribed by it—",
+       "text": "Notwithstanding anything contained in the Code of Criminal Procedure, 1973 (2 of 1974), any penalty under sub-section (3) of section 12 or section 94 or section 96 or sub-section (1) of section 97 or section 99 or section 106 or sub-section (3) or any offence under sub-section (2) of section 97 or sub-section (1) of section 100 or section 101 or clause (b) of sub-section (1) of section 103 or section 105 or sub-section (2) of section 113 may either before or after the holding the enquiry or, as the case may be, of institution of prosecution may be compounded by such officer of the appropriate Government as may be notified by that Government in the manner as may be prescribed by it—",
        "pdf_page": 59,
        "children": [
         {
@@ -7385,7 +7354,7 @@
       {
        "id": "occupational-safety-health-working-conditions-code-2020/s115/explanation-1",
        "kind": "explanation",
-       "text": "For the purpose of this section the expression “unorganised worker” shall have the same meaning as is assigned to it under clause (m) ofsection 2 of the Unorganised Workers Social Security Act, 2008 (33 of 2008).",
+       "text": "For the purpose of this section the expression “unorganised worker” shall have the same meaning as is assigned to it under clause (m) of section 2 of the Unorganised Workers Social Security Act, 2008 (33 of 2008).",
        "pdf_page": 60
       }
      ]
@@ -7743,7 +7712,7 @@
      "kind": "section",
      "number": "130",
      "heading": "Persons required to give notice, etc., legally bound to do so",
-     "text": "Every person required to give any notice or to furnish any information to any authority in relation to the provisions of this Code shall be legally bound to do so within the meaning ofsection 176 of the Indian Penal Code (45 of 1860).",
+     "text": "Every person required to give any notice or to furnish any information to any authority in relation to the provisions of this Code shall be legally bound to do so within the meaning of section 176 of the Indian Penal Code (45 of 1860).",
      "pdf_page": 63
     },
     {

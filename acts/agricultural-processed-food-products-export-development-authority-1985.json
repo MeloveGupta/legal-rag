@@ -531,38 +531,40 @@
          "kind": "clause",
          "number": "h",
          "text": "twelve members to be appointed by the Central Government to represent,—",
-         "pdf_page": 7
-        },
-        {
-         "id": "agricultural-processed-food-products-export-development-authority-1985/s4/4/i",
-         "kind": "clause",
-         "number": "i",
-         "text": "fruit and vegetable products industries;",
-         "pdf_page": 7
-        },
-        {
-         "id": "agricultural-processed-food-products-export-development-authority-1985/s4/4/ii",
-         "kind": "clause",
-         "number": "ii",
-         "text": "meat, poultry and dairy products industries;",
-         "pdf_page": 7
-        },
-        {
-         "id": "agricultural-processed-food-products-export-development-authority-1985/s4/4/iii",
-         "kind": "clause",
-         "number": "iii",
-         "text": "other Scheduled products or Special products industries;",
          "pdf_page": 7,
-         "amendment_notes": [
-          "Subs. by Act 20 of 2009, s. 4, for sub-clause (iii) (w.e.f. 13-10-2008)."
+         "children": [
+          {
+           "id": "agricultural-processed-food-products-export-development-authority-1985/s4/4/h/i",
+           "kind": "subclause",
+           "number": "i",
+           "text": "fruit and vegetable products industries;",
+           "pdf_page": 7
+          },
+          {
+           "id": "agricultural-processed-food-products-export-development-authority-1985/s4/4/h/ii",
+           "kind": "subclause",
+           "number": "ii",
+           "text": "meat, poultry and dairy products industries;",
+           "pdf_page": 7
+          },
+          {
+           "id": "agricultural-processed-food-products-export-development-authority-1985/s4/4/h/iii",
+           "kind": "subclause",
+           "number": "iii",
+           "text": "other Scheduled products or Special products industries;",
+           "pdf_page": 7,
+           "amendment_notes": [
+            "Subs. by Act 20 of 2009, s. 4, for sub-clause (iii) (w.e.f. 13-10-2008)."
+           ]
+          },
+          {
+           "id": "agricultural-processed-food-products-export-development-authority-1985/s4/4/h/iv",
+           "kind": "subclause",
+           "number": "iv",
+           "text": "packaging industry:",
+           "pdf_page": 7
+          }
          ]
-        },
-        {
-         "id": "agricultural-processed-food-products-export-development-authority-1985/s4/4/iv",
-         "kind": "clause",
-         "number": "iv",
-         "text": "packaging industry:",
-         "pdf_page": 7
         },
         {
          "id": "agricultural-processed-food-products-export-development-authority-1985/s4/4/proviso-1",
@@ -1322,30 +1324,30 @@
        "kind": "subclause",
        "number": "i",
        "text": "fails to furnish any return shall be liable––",
-       "pdf_page": 12
-      },
-      {
-       "id": "agricultural-processed-food-products-export-development-authority-1985/s22/a",
-       "kind": "clause",
-       "number": "a",
-       "text": "for the first contravention with a warning;",
-       "pdf_page": 12
-      },
-      {
-       "id": "agricultural-processed-food-products-export-development-authority-1985/s22/b",
-       "kind": "clause",
-       "number": "b",
-       "text": "for any subsequent contravention, to penalty of not less than ten thousand rupees but which may extend to fifty thousand rupees;",
        "pdf_page": 12,
        "children": [
         {
-         "id": "agricultural-processed-food-products-export-development-authority-1985/s22/b/ii",
-         "kind": "subclause",
-         "number": "ii",
-         "text": "furnishes a return containing any particular which is false and which he knows to be false or does not believe to be true, shall be liable to penalty of not less than ten thousand rupees but which may extend to one lakh rupees.",
+         "id": "agricultural-processed-food-products-export-development-authority-1985/s22/i/a",
+         "kind": "paragraph",
+         "number": "a",
+         "text": "for the first contravention with a warning;",
+         "pdf_page": 12
+        },
+        {
+         "id": "agricultural-processed-food-products-export-development-authority-1985/s22/i/b",
+         "kind": "paragraph",
+         "number": "b",
+         "text": "for any subsequent contravention, to penalty of not less than ten thousand rupees but which may extend to fifty thousand rupees;",
          "pdf_page": 12
         }
        ]
+      },
+      {
+       "id": "agricultural-processed-food-products-export-development-authority-1985/s22/ii",
+       "kind": "subclause",
+       "number": "ii",
+       "text": "furnishes a return containing any particular which is false and which he knows to be false or does not believe to be true, shall be liable to penalty of not less than ten thousand rupees but which may extend to one lakh rupees.",
+       "pdf_page": 12
       }
      ]
     },

@@ -647,7 +647,7 @@
        "id": "rights-persons-with-disabilities-2016/s2/w",
        "kind": "clause",
        "number": "w",
-       "text": "“public building” means a Government or private building, used or accessed by the public at large, including a building used for educational or vocational purposes, workplace, commercial activities, public utilities, religious, cultural, leisure or recreational activities, medical or health services, law enforcement agencies, reformatories or judicial foras, railway stations or platforms, roadways bus stands or terminus, airports or waterways;",
+       "text": "“public building” means a Government or private building, used or accessed by the public at large, including a building used for educational or vocational purposes, workplace, commercial activities, public utilities, religious, cultural, leisure or recreational activities, medical or health services, law enforcement agencies, reformatories or judicial for as, railway stations or platforms, roadways bus stands or terminus, airports or waterways;",
        "pdf_page": 9
       },
       {
@@ -1187,7 +1187,7 @@
        "id": "rights-persons-with-disabilities-2016/s13/2",
        "kind": "subsection",
        "number": "2",
-       "text": "The appropriate Government shall ensure that the persons with disabilities enjoy legal capacity on an equal basis with others in all aspects of life and have the right to equal recognition everywhere as any other person before the law.",
+       "text": "The appropriate Government shall ensure that the persons with disabilities enjoy legal capacity on an equal basis with others in all aspects of life and have the right to equal recognition every where as any other person before the law.",
        "pdf_page": 12
       },
       {
@@ -5264,74 +5264,78 @@
        "kind": "clause",
        "number": "e",
        "text": "“acid attack victims” means a person disfigured due to violent assaults by throwing of acid or similar corrosive substance. B. Visual impairment—",
-       "pdf_page": 38
-      },
-      {
-       "id": "rights-persons-with-disabilities-2016/sch1/1/a-2",
-       "kind": "clause",
-       "number": "a",
-       "text": "“blindness” means a condition where a person has any of the following conditions, after best correction—",
        "pdf_page": 38,
        "children": [
         {
-         "id": "rights-persons-with-disabilities-2016/sch1/1/a-2/i",
-         "kind": "subclause",
-         "number": "i",
-         "text": "total absence of sight; or",
-         "pdf_page": 38
+         "id": "rights-persons-with-disabilities-2016/sch1/1/e/a",
+         "kind": "paragraph",
+         "number": "a",
+         "text": "“blindness” means a condition where a person has any of the following conditions, after best correction—",
+         "pdf_page": 38,
+         "children": [
+          {
+           "id": "rights-persons-with-disabilities-2016/sch1/1/e/a/i",
+           "kind": "paragraph",
+           "number": "i",
+           "text": "total absence of sight; or",
+           "pdf_page": 38
+          },
+          {
+           "id": "rights-persons-with-disabilities-2016/sch1/1/e/a/ii",
+           "kind": "paragraph",
+           "number": "ii",
+           "text": "visual acuity less than 3/60 or less than 10/200 (Snellen) in the better eye with best possible correction; or",
+           "pdf_page": 38
+          },
+          {
+           "id": "rights-persons-with-disabilities-2016/sch1/1/e/a/iii",
+           "kind": "paragraph",
+           "number": "iii",
+           "text": "limitation of the field of vision subtending an angle of less than 10 degree.",
+           "pdf_page": 38
+          }
+         ]
         },
         {
-         "id": "rights-persons-with-disabilities-2016/sch1/1/a-2/ii",
-         "kind": "subclause",
-         "number": "ii",
-         "text": "visual acuity less than 3/60 or less than 10/200 (Snellen) in the better eye with best possible correction; or",
-         "pdf_page": 38
-        },
-        {
-         "id": "rights-persons-with-disabilities-2016/sch1/1/a-2/iii",
-         "kind": "subclause",
-         "number": "iii",
-         "text": "limitation of the field of vision subtending an angle of less than 10 degree.",
-         "pdf_page": 38
+         "id": "rights-persons-with-disabilities-2016/sch1/1/e/b",
+         "kind": "paragraph",
+         "number": "b",
+         "text": "“low-vision” means a condition where a person has any of the following conditons, namely:—",
+         "pdf_page": 38,
+         "children": [
+          {
+           "id": "rights-persons-with-disabilities-2016/sch1/1/e/b/i",
+           "kind": "paragraph",
+           "number": "i",
+           "text": "visual acuity not exceeding 6/18 or less than 20/60 upto 3/60 or upto 10/200 (Snellen) in the better eye with best possible corrections; or",
+           "pdf_page": 38
+          },
+          {
+           "id": "rights-persons-with-disabilities-2016/sch1/1/e/b/ii",
+           "kind": "paragraph",
+           "number": "ii",
+           "text": "limitation of the field of vision subtending an angle of less than 40 degree up to 10 degree. C. Hearing impairment—",
+           "pdf_page": 38,
+           "children": [
+            {
+             "id": "rights-persons-with-disabilities-2016/sch1/1/e/b/ii/a",
+             "kind": "paragraph",
+             "number": "a",
+             "text": "“deaf” means persons having 70 DB hearing loss in speech frequencies in both ears;",
+             "pdf_page": 38
+            },
+            {
+             "id": "rights-persons-with-disabilities-2016/sch1/1/e/b/ii/b",
+             "kind": "paragraph",
+             "number": "b",
+             "text": "“hard of hearing” means person having 60 DB to 70 DB hearing loss in speech frequencies in both ears; D. “speech and language disability” means a permanent disability arising out of conditions such as laryngectomy or aphasia affecting one or more components of speech and language due to organic or neurological causes.",
+             "pdf_page": 39
+            }
+           ]
+          }
+         ]
         }
        ]
-      },
-      {
-       "id": "rights-persons-with-disabilities-2016/sch1/1/b-2",
-       "kind": "clause",
-       "number": "b",
-       "text": "“low-vision” means a condition where a person has any of the following conditons, namely:—",
-       "pdf_page": 38,
-       "children": [
-        {
-         "id": "rights-persons-with-disabilities-2016/sch1/1/b-2/i",
-         "kind": "subclause",
-         "number": "i",
-         "text": "visual acuity not exceeding 6/18 or less than 20/60 upto 3/60 or upto 10/200 (Snellen) in the better eye with best possible corrections; or",
-         "pdf_page": 38
-        },
-        {
-         "id": "rights-persons-with-disabilities-2016/sch1/1/b-2/ii",
-         "kind": "subclause",
-         "number": "ii",
-         "text": "limitation of the field of vision subtending an angle of less than 40 degree up to 10 degree. C. Hearing impairment—",
-         "pdf_page": 38
-        }
-       ]
-      },
-      {
-       "id": "rights-persons-with-disabilities-2016/sch1/1/a-3",
-       "kind": "clause",
-       "number": "a",
-       "text": "“deaf” means persons having 70 DB hearing loss in speech frequencies in both ears;",
-       "pdf_page": 38
-      },
-      {
-       "id": "rights-persons-with-disabilities-2016/sch1/1/b-3",
-       "kind": "clause",
-       "number": "b",
-       "text": "“hard of hearing” means person having 60 DB to 70 DB hearing loss in speech frequencies in both ears; D. “speech and language disability” means a permanent disability arising out of conditions such as laryngectomy or aphasia affecting one or more components of speech and language due to organic or neurological causes.",
-       "pdf_page": 39
       }
      ]
     },

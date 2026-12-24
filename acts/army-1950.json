@@ -943,191 +943,193 @@
        "kind": "subclause",
        "number": "i",
        "text": "“active service”, as applied to a person subject to this Act, means the time during which such person—",
-       "pdf_page": 10
-      },
-      {
-       "id": "army-1950/s3/a",
-       "kind": "clause",
-       "number": "a",
-       "text": "is attached to, or forms part of, a force which is engaged in operations against an enemy, or",
-       "pdf_page": 10
-      },
-      {
-       "id": "army-1950/s3/b",
-       "kind": "clause",
-       "number": "b",
-       "text": "is engaged in military operations in, or is on the line of march to, a country or place wholly or partly occupied by an enemy, or",
-       "pdf_page": 11
-      },
-      {
-       "id": "army-1950/s3/c",
-       "kind": "clause",
-       "number": "c",
-       "text": "is attached to or forms part of a force which is in military occupation of a foreign country;",
-       "pdf_page": 11,
+       "pdf_page": 10,
        "children": [
         {
-         "id": "army-1950/s3/c/ii",
-         "kind": "subclause",
-         "number": "ii",
-         "text": "“civil offence” means an offence which is triable by a Criminal Court;",
+         "id": "army-1950/s3/i/a",
+         "kind": "paragraph",
+         "number": "a",
+         "text": "is attached to, or forms part of, a force which is engaged in operations against an enemy, or",
+         "pdf_page": 10
+        },
+        {
+         "id": "army-1950/s3/i/b",
+         "kind": "paragraph",
+         "number": "b",
+         "text": "is engaged in military operations in, or is on the line of march to, a country or place wholly or partly occupied by an enemy, or",
          "pdf_page": 11
         },
         {
-         "id": "army-1950/s3/c/iii",
-         "kind": "subclause",
-         "number": "iii",
-         "text": "“civil prison” means any jail or place used for the detention of any criminal prisoner under the Prisons Act, 1894 (9 of 1894), or under any other law for the time being in force;",
-         "pdf_page": 11
-        },
-        {
-         "id": "army-1950/s3/c/iv",
-         "kind": "subclause",
-         "number": "iv",
-         "text": "“Chief of the Army Staff,” means the officer commanding the regular Army;",
-         "pdf_page": 11,
-         "amendment_notes": [
-          "Subs. by Act 19 of 1955, s. 2 and the Sch., for cl. (iv)."
-         ]
-        },
-        {
-         "id": "army-1950/s3/c/v",
-         "kind": "subclause",
-         "number": "v",
-         "text": "“commanding officer”, when used in any provision of this Act, with reference to any separate portion of the regular Army or to any department thereof, means the officer whose duty it is under the regulations of the regular Army, or in the absence of any such regulations, by the custom of the service, to discharge with respect to that portion of the regular Army or that department, as the case may be, the functions of a commanding officer in regard to matters of the description referred to in that provision;",
-         "pdf_page": 11
-        },
-        {
-         "id": "army-1950/s3/c/vi",
-         "kind": "subclause",
-         "number": "vi",
-         "text": "“corps” means any separate body of persons subject to this Act, which is prescribed as a corps for the purposes of all or any of the provisions of this Act;",
-         "pdf_page": 11
-        },
-        {
-         "id": "army-1950/s3/c/vii",
-         "kind": "subclause",
-         "number": "vii",
-         "text": "“court-martial” means a court-martial held under this Act;",
-         "pdf_page": 11
-        },
-        {
-         "id": "army-1950/s3/c/viii",
-         "kind": "subclause",
-         "number": "viii",
-         "text": "“Criminal Court” means a Court of ordinary criminal justice in any part of India ;",
-         "pdf_page": 11,
-         "amendment_notes": [
-          "The words “other than the State of Jammu and Kashmir” omitted by Act 13 of 1975, s. 3 (w.e.f. 25-1-1975)."
-         ]
-        },
-        {
-         "id": "army-1950/s3/c/ix",
-         "kind": "subclause",
-         "number": "ix",
-         "text": "“department” includes any division or branch of a department;",
-         "pdf_page": 11
-        },
-        {
-         "id": "army-1950/s3/c/x",
-         "kind": "subclause",
-         "number": "x",
-         "text": "“enemy” includes all armed mutineers, armed rebels, armed rioters, pirates and any person in arms against whom it is the duty of any person subject to military law to act;",
-         "pdf_page": 11
-        },
-        {
-         "id": "army-1950/s3/c/xi",
-         "kind": "subclause",
-         "number": "xi",
-         "text": "“the Forces” means the regular Army, Navy and Air Force or any part of any one or more of them;",
-         "pdf_page": 11
-        },
-        {
-         "id": "army-1950/s3/c/xii",
-         "kind": "subclause",
-         "number": "xii",
-         "text": "“junior commissioned officer” means a person commissioned, gazetted or in pay as a junior commissioned officer in the regular Army or the Indian Reserve Forces, and includes a person holding a junior commission in the Indian Supplementary Reserve Forces, or the Territorial Army who is for the time being subject to this Act;",
-         "pdf_page": 11,
-         "amendment_notes": [
-          "The words and letter “or a junior or equivalent commission in the land forces of a Part B State,” omitted by the Adaptation of Laws (No. 3) Order, 1956."
-         ]
-        },
-        {
-         "id": "army-1950/s3/c/xiii",
-         "kind": "subclause",
-         "number": "xiii",
-         "text": "“military custody” means the arrest or confinement of a person according to the usages of the service and includes naval or air force custody;",
-         "pdf_page": 11
-        },
-        {
-         "id": "army-1950/s3/c/xiv",
-         "kind": "subclause",
-         "number": "xiv",
-         "text": "“military reward” includes any gratuity or annuity for long service or good conduct, good service pay or pension, and any other military pecuniary reward;",
-         "pdf_page": 11
-        },
-        {
-         "id": "army-1950/s3/c/xv",
-         "kind": "subclause",
-         "number": "xv",
-         "text": "“non-commissioned officer” means a person holding a non-commissioned rank or an acting non-commissioned rank in the regular Army or the Indian Reserve Forces, and includes a non-commissioned officer or acting non-commissioned officer of the Indian Supplementary Reserve Forces or the Territorial Army , who is for the time being subject to this Act;",
-         "pdf_page": 11,
-         "amendment_notes": [
-          "The words and letter “or the land forces of a Part B State” omitted, ibid."
-         ]
-        },
-        {
-         "id": "army-1950/s3/c/xvi",
-         "kind": "subclause",
-         "number": "xvi",
-         "text": "“notification” means a notification published in the Official Gazette;",
-         "pdf_page": 11
-        },
-        {
-         "id": "army-1950/s3/c/xvii",
-         "kind": "subclause",
-         "number": "xvii",
-         "text": "“offence” means any act or omission punishable under this Act and includes a civil offence as hereinbefore defined;",
-         "pdf_page": 11
-        },
-        {
-         "id": "army-1950/s3/c/xviii",
-         "kind": "subclause",
-         "number": "xviii",
-         "text": "“officer” means a person commissioned, gazetted or in pay as an officer in the regular Army, and includes—",
+         "id": "army-1950/s3/i/c",
+         "kind": "paragraph",
+         "number": "c",
+         "text": "is attached to or forms part of a force which is in military occupation of a foreign country;",
          "pdf_page": 11
         }
        ]
       },
       {
-       "id": "army-1950/s3/a-2",
-       "kind": "clause",
-       "number": "a",
-       "text": "an officer of the Indian Reserve Forces;",
+       "id": "army-1950/s3/ii",
+       "kind": "subclause",
+       "number": "ii",
+       "text": "“civil offence” means an offence which is triable by a Criminal Court;",
        "pdf_page": 11
       },
       {
-       "id": "army-1950/s3/b-2",
-       "kind": "clause",
-       "number": "b",
-       "text": "an officer holding a commission in the Territorial Army granted by the President with designation of rank corresponding to that of an officer of the regular Army who is for the time being subject to this Act;",
-       "pdf_page": 12
+       "id": "army-1950/s3/iii",
+       "kind": "subclause",
+       "number": "iii",
+       "text": "“civil prison” means any jail or place used for the detention of any criminal prisoner under the Prisons Act, 1894 (9 of 1894), or under any other law for the time being in force;",
+       "pdf_page": 11
       },
       {
-       "id": "army-1950/s3/c-2",
-       "kind": "clause",
-       "number": "c",
-       "text": "an officer of the Army in India Reserve of Officers who is for the time being subject to this Act;",
-       "pdf_page": 12
-      },
-      {
-       "id": "army-1950/s3/d",
-       "kind": "clause",
-       "number": "d",
-       "text": "an officer of the Indian Regular Reserve of Officers who is for the time being subject to this Act;",
-       "pdf_page": 12,
+       "id": "army-1950/s3/iv",
+       "kind": "subclause",
+       "number": "iv",
+       "text": "“Chief of the Army Staff,” means the officer commanding the regular Army;",
+       "pdf_page": 11,
        "amendment_notes": [
-        "Omitted by the Adaptation of Laws (No. 3) Order, 1956."
+        "Subs. by Act 19 of 1955, s. 2 and the Sch., for cl. (iv)."
+       ]
+      },
+      {
+       "id": "army-1950/s3/v",
+       "kind": "subclause",
+       "number": "v",
+       "text": "“commanding officer”, when used in any provision of this Act, with reference to any separate portion of the regular Army or to any department thereof, means the officer whose duty it is under the regulations of the regular Army, or in the absence of any such regulations, by the custom of the service, to discharge with respect to that portion of the regular Army or that department, as the case may be, the functions of a commanding officer in regard to matters of the description referred to in that provision;",
+       "pdf_page": 11
+      },
+      {
+       "id": "army-1950/s3/vi",
+       "kind": "subclause",
+       "number": "vi",
+       "text": "“corps” means any separate body of persons subject to this Act, which is prescribed as a corps for the purposes of all or any of the provisions of this Act;",
+       "pdf_page": 11
+      },
+      {
+       "id": "army-1950/s3/vii",
+       "kind": "subclause",
+       "number": "vii",
+       "text": "“court-martial” means a court-martial held under this Act;",
+       "pdf_page": 11
+      },
+      {
+       "id": "army-1950/s3/viii",
+       "kind": "subclause",
+       "number": "viii",
+       "text": "“Criminal Court” means a Court of ordinary criminal justice in any part of India ;",
+       "pdf_page": 11,
+       "amendment_notes": [
+        "The words “other than the State of Jammu and Kashmir” omitted by Act 13 of 1975, s. 3 (w.e.f. 25-1-1975)."
+       ]
+      },
+      {
+       "id": "army-1950/s3/ix",
+       "kind": "subclause",
+       "number": "ix",
+       "text": "“department” includes any division or branch of a department;",
+       "pdf_page": 11
+      },
+      {
+       "id": "army-1950/s3/x",
+       "kind": "subclause",
+       "number": "x",
+       "text": "“enemy” includes all armed mutineers, armed rebels, armed rioters, pirates and any person in arms against whom it is the duty of any person subject to military law to act;",
+       "pdf_page": 11
+      },
+      {
+       "id": "army-1950/s3/xi",
+       "kind": "subclause",
+       "number": "xi",
+       "text": "“the Forces” means the regular Army, Navy and Air Force or any part of any one or more of them;",
+       "pdf_page": 11
+      },
+      {
+       "id": "army-1950/s3/xii",
+       "kind": "subclause",
+       "number": "xii",
+       "text": "“junior commissioned officer” means a person commissioned, gazetted or in pay as a junior commissioned officer in the regular Army or the Indian Reserve Forces, and includes a person holding a junior commission in the Indian Supplementary Reserve Forces, or the Territorial Army who is for the time being subject to this Act;",
+       "pdf_page": 11,
+       "amendment_notes": [
+        "The words and letter “or a junior or equivalent commission in the land forces of a Part B State,” omitted by the Adaptation of Laws (No. 3) Order, 1956."
+       ]
+      },
+      {
+       "id": "army-1950/s3/xiii",
+       "kind": "subclause",
+       "number": "xiii",
+       "text": "“military custody” means the arrest or confinement of a person according to the usages of the service and includes naval or air force custody;",
+       "pdf_page": 11
+      },
+      {
+       "id": "army-1950/s3/xiv",
+       "kind": "subclause",
+       "number": "xiv",
+       "text": "“military reward” includes any gratuity or annuity for long service or good conduct, good service pay or pension, and any other military pecuniary reward;",
+       "pdf_page": 11
+      },
+      {
+       "id": "army-1950/s3/xv",
+       "kind": "subclause",
+       "number": "xv",
+       "text": "“non-commissioned officer” means a person holding a non-commissioned rank or an acting non-commissioned rank in the regular Army or the Indian Reserve Forces, and includes a non-commissioned officer or acting non-commissioned officer of the Indian Supplementary Reserve Forces or the Territorial Army , who is for the time being subject to this Act;",
+       "pdf_page": 11,
+       "amendment_notes": [
+        "The words and letter “or the land forces of a Part B State” omitted, ibid."
+       ]
+      },
+      {
+       "id": "army-1950/s3/xvi",
+       "kind": "subclause",
+       "number": "xvi",
+       "text": "“notification” means a notification published in the Official Gazette;",
+       "pdf_page": 11
+      },
+      {
+       "id": "army-1950/s3/xvii",
+       "kind": "subclause",
+       "number": "xvii",
+       "text": "“offence” means any act or omission punishable under this Act and includes a civil offence as hereinbefore defined;",
+       "pdf_page": 11
+      },
+      {
+       "id": "army-1950/s3/xviii",
+       "kind": "subclause",
+       "number": "xviii",
+       "text": "“officer” means a person commissioned, gazetted or in pay as an officer in the regular Army, and includes—",
+       "pdf_page": 11,
+       "children": [
+        {
+         "id": "army-1950/s3/xviii/a",
+         "kind": "paragraph",
+         "number": "a",
+         "text": "an officer of the Indian Reserve Forces;",
+         "pdf_page": 11
+        },
+        {
+         "id": "army-1950/s3/xviii/b",
+         "kind": "paragraph",
+         "number": "b",
+         "text": "an officer holding a commission in the Territorial Army granted by the President with designation of rank corresponding to that of an officer of the regular Army who is for the time being subject to this Act;",
+         "pdf_page": 12
+        },
+        {
+         "id": "army-1950/s3/xviii/c",
+         "kind": "paragraph",
+         "number": "c",
+         "text": "an officer of the Army in India Reserve of Officers who is for the time being subject to this Act;",
+         "pdf_page": 12
+        },
+        {
+         "id": "army-1950/s3/xviii/d",
+         "kind": "paragraph",
+         "number": "d",
+         "text": "an officer of the Indian Regular Reserve of Officers who is for the time being subject to this Act;",
+         "pdf_page": 12,
+         "amendment_notes": [
+          "Omitted by the Adaptation of Laws (No. 3) Order, 1956."
+         ]
+        }
        ]
       },
       {
@@ -3100,7 +3102,7 @@
      "kind": "section",
      "number": "76",
      "heading": "Position of Field punishment in scale of punishments",
-     "text": "Omitted by the Army (Amendment) Act, 1992 (37 of1992), s. 2 (w.e.f. 6-9-1992).",
+     "text": "Omitted by the Army (Amendment) Act, 1992 (37 of 1992), s. 2 (w.e.f. 6-9-1992).",
      "pdf_page": 27,
      "status": "omitted"
     },
@@ -4318,7 +4320,7 @@
      "kind": "section",
      "number": "127",
      "heading": "Successive trials by a criminal court and court-martial",
-     "text": "Omitted by the Army (Amendment) Act, 1992 (37 of1992), s. 11 (w.e.f. 6-9-1992)",
+     "text": "Omitted by the Army (Amendment) Act, 1992 (37 of 1992), s. 11 (w.e.f. 6-9-1992)",
      "pdf_page": 36,
      "status": "omitted"
     }
@@ -4672,17 +4674,8 @@
        "id": "army-1950/s139/5",
        "kind": "subsection",
        "number": "5",
-       "text": "A person charged before a court-martial with any one of the offences specified in clauses (a), (b),",
-       "pdf_page": 38,
-       "children": [
-        {
-         "id": "army-1950/s139/5/c",
-         "kind": "clause",
-         "number": "c",
-         "text": "and (d) of section 52 may be found guilty of any other of these offences with which he might have been charged.",
-         "pdf_page": 38
-        }
-       ]
+       "text": "A person charged before a court-martial with any one of the offences specified in clauses (a), (b), (c) and (d) of section 52 may be found guilty of any other of these offences with which he might have been charged.",
+       "pdf_page": 38
       },
       {
        "id": "army-1950/s139/6",
@@ -5292,14 +5285,7 @@
        "id": "army-1950/s169/1",
        "kind": "subsection",
        "number": "1",
-       "text": "Whenever any sentence of imprisonment is passed under this Act by a court-martial or whenever any sentence of death or transportation is commuted to imprisonment, the confirming officer or in case of a summary court-martial the officer holding the Court or such other officer as may be prescribed, shall, save as otherwise provided in sub-sections (3) and",
-       "pdf_page": 44
-      },
-      {
-       "id": "army-1950/s169/4",
-       "kind": "subsection",
-       "number": "4",
-       "text": ", direct either that the sentence shall be carried out by confinement in a military prison or that it shall be carried out by confinement in a civil prison.",
+       "text": "Whenever any sentence of imprisonment is passed under this Act by a court-martial or whenever any sentence of death or transportation is commuted to imprisonment, the confirming officer or in case of a summary court-martial the officer holding the Court or such other officer as may be prescribed, shall, save as otherwise provided in sub-sections (3) and (4), direct either that the sentence shall be carried out by confinement in a military prison or that it shall be carried out by confinement in a civil prison.",
        "pdf_page": 44
       },
       {
@@ -5317,7 +5303,7 @@
        "pdf_page": 44
       },
       {
-       "id": "army-1950/s169/4-2",
+       "id": "army-1950/s169/4",
        "kind": "subsection",
        "number": "4",
        "text": "On active service, a sentence of imprisonment may be carried out by confinement in such place as the officer commanding the forces in the field may from time to time appoint.",
@@ -5879,7 +5865,7 @@
      "kind": "section",
      "number": "194",
      "heading": "Repeals",
-     "text": "Rep. by the Repealing and Amending Act, 1957 (36 of 1957), s. 2 and the First Schedule. 195-196. [Chapter XVI.] Omitted by the Army (Amendment) Act, 1992 (37 of 1992), s. 19 (w.e.f. 6-9-1992). THE SCHEDULE.—Rep. by the Repealing and Amending Act, 1957 (36 of1957), s. 2 and the First Schedule.",
+     "text": "Rep. by the Repealing and Amending Act, 1957 (36 of 1957), s. 2 and the First Schedule. 195-196. [Chapter XVI.] Omitted by the Army (Amendment) Act, 1992 (37 of 1992), s. 19 (w.e.f. 6-9-1992). THE SCHEDULE.—Rep. by the Repealing and Amending Act, 1957 (36 of 1957), s. 2 and the First Schedule.",
      "pdf_page": 48,
      "status": "repealed"
     }

@@ -344,22 +344,20 @@
       },
       {
        "id": "interest-tax-1974/s2/5b/va",
-       "kind": "clause",
+       "kind": "subclause",
        "number": "va",
        "text": "a residuary non-banking company [other than a financial company referred to in sub-clause (i), (ii), (iii), (iv) or (v)] that is to say, a company which receives any deposit under any scheme or arrangement, by whatever name called, in one lumpsum or in instalments by way of contributions or subscriptions or by sale of units or certificates or other instruments or in any other manner; or",
        "pdf_page": 3,
        "amendment_notes": [
         "Ins. by s. 103, ibid. (w.e.f. 1-4-1993)."
-       ],
-       "children": [
-        {
-         "id": "interest-tax-1974/s2/5b/va/vi",
-         "kind": "subclause",
-         "number": "vi",
-         "text": "a miscellaneous finance company, that is to say, a company which carries on exclusively, or almost exclusively, two or more classes of business referred to in the preceding sub-clauses;",
-         "pdf_page": 3
-        }
        ]
+      },
+      {
+       "id": "interest-tax-1974/s2/5b/vi",
+       "kind": "subclause",
+       "number": "vi",
+       "text": "a miscellaneous finance company, that is to say, a company which carries on exclusively, or almost exclusively, two or more classes of business referred to in the preceding sub-clauses;",
+       "pdf_page": 3
       }
      ]
     },

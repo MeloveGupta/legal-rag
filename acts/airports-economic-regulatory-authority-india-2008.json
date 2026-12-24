@@ -289,7 +289,7 @@
          "id": "airports-economic-regulatory-authority-india-2008/s1/3/a",
          "kind": "clause",
          "number": "a",
-         "text": "all airports whereat air transport services are operated or are intended to be operated, other than airports and airfields belonging to or subject to the control of the Armed Forces or paramilitary Forces of the Union;",
+         "text": "all airports where at air transport services are operated or are intended to be operated, other than airports and airfields belonging to or subject to the control of the Armed Forces or paramilitary Forces of the Union;",
          "pdf_page": 6
         },
         {
@@ -1323,35 +1323,19 @@
          "kind": "subclause",
          "number": "ii",
          "text": "between a service provider and a group of consumer:",
-         "pdf_page": 12,
-         "children": [
-          {
-           "id": "airports-economic-regulatory-authority-india-2008/s17/a/ii/proviso-1",
-           "kind": "proviso",
-           "text": "Provided that the Appellate Tribunal may, if considers appropriate, obtain the opinion of the Authority on any matter relating to such dispute:",
-           "pdf_page": 12
-          },
-          {
-           "id": "airports-economic-regulatory-authority-india-2008/s17/a/ii/proviso-2",
-           "kind": "proviso",
-           "text": "Provided further that nothing in this clause shall apply in respect of matters— (i) relating to the monopolistic trade practice, restrictive trade practice and unfair trade practice which are subject to the jurisdiction of the Monopolies and Restrictive Trade Practices Commission established under sub-section (1) of section 5 of the Monopolies and Restrictive Trade Practices Act, 1969 (54 of 1969); (ii) relating to the complaint of an individual consumer maintainable before a Consumer Disputes Redressal Forum or a Consumer Disputes Redressal Commission or the National Consumer Redressal Commission established under section 9 of the Consumer Protection Act, 1986 (68 of 1986);",
-           "pdf_page": 12
-          }
-         ]
+         "pdf_page": 12
         },
         {
-         "id": "airports-economic-regulatory-authority-india-2008/s17/a/iii",
-         "kind": "subclause",
-         "number": "iii",
-         "text": "which are within the purview of the Competition Act, 2002 (12 of 2003);",
-         "pdf_page": 13
+         "id": "airports-economic-regulatory-authority-india-2008/s17/a/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that the Appellate Tribunal may, if considers appropriate, obtain the opinion of the Authority on any matter relating to such dispute:",
+         "pdf_page": 12
         },
         {
-         "id": "airports-economic-regulatory-authority-india-2008/s17/a/iv",
-         "kind": "subclause",
-         "number": "iv",
-         "text": "relating to an order of eviction which is appealable under section 28K of the Airports Authority of India Act, 1994 (55 of 1994);",
-         "pdf_page": 13
+         "id": "airports-economic-regulatory-authority-india-2008/s17/a/proviso-2",
+         "kind": "proviso",
+         "text": "Provided further that nothing in this clause shall apply in respect of matters— (i) relating to the monopolistic trade practice, restrictive trade practice and unfair trade practice which are subject to the jurisdiction of the Monopolies and Restrictive Trade Practices Commission established under sub-section (1) of section 5 of the Monopolies and Restrictive Trade Practices Act, 1969 (54 of 1969); (ii) relating to the complaint of an individual consumer maintainable before a Consumer Disputes Redressal Forum or a Consumer Disputes Redressal Commission or the National Consumer Redressal Commission established under section 9 of the Consumer Protection Act, 1986 (68 of 1986); (iii) which are within the purview of the Competition Act, 2002 (12 of 2003); (iv) relating to an order of eviction which is appealable under section 28K of the Airports Authority of India Act, 1994 (55 of 1994);",
+         "pdf_page": 12
         }
        ]
       },
@@ -2176,16 +2160,14 @@
          "pdf_page": 18,
          "amendment_notes": [
           "Cls. (i), (j) and (k) omitted by Act 7 of 2017, s. 170 (w.e.f. 26-5-2017)."
-         ],
-         "children": [
-          {
-           "id": "airports-economic-regulatory-authority-india-2008/s51/2/h/l",
-           "kind": "subclause",
-           "number": "l",
-           "text": "the form in which the Authority shall prepare, and at such time in each financial year, its budget and the time at which such budget shall be prepared under section 33;",
-           "pdf_page": 19
-          }
          ]
+        },
+        {
+         "id": "airports-economic-regulatory-authority-india-2008/s51/2/l",
+         "kind": "clause",
+         "number": "l",
+         "text": "the form in which the Authority shall prepare, and at such time in each financial year, its budget and the time at which such budget shall be prepared under section 33;",
+         "pdf_page": 19
         },
         {
          "id": "airports-economic-regulatory-authority-india-2008/s51/2/m",

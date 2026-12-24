@@ -1823,31 +1823,31 @@
        "kind": "clause",
        "number": "c",
        "text": "after clause (7), insert the following:— ‘(7A) “Indian insurance company” means any insurer being a company—",
-       "pdf_page": 16
-      },
-      {
-       "id": "insurance-regulatory-development-authority-1999/sch1/3/a-2",
-       "kind": "clause",
-       "number": "a",
-       "text": "which is formed and registered under the Companies Act, 1956 (1 of 1956);",
-       "pdf_page": 16
-      },
-      {
-       "id": "insurance-regulatory-development-authority-1999/sch1/3/b-2",
-       "kind": "clause",
-       "number": "b",
-       "text": "in which the aggregate holdings of equity shares by a foreign company, either by itself or through its subsidiary companies or its nominees, do not exceed twenty-six per cent. paid-up equity capital of such Indian insurance company;",
-       "pdf_page": 16
-      },
-      {
-       "id": "insurance-regulatory-development-authority-1999/sch1/3/c-2",
-       "kind": "clause",
-       "number": "c",
-       "text": "whose sole purpose is to carry on life insurance business or general insurance business or re-insurance business.",
        "pdf_page": 16,
        "children": [
         {
-         "id": "insurance-regulatory-development-authority-1999/sch1/3/c-2/explanation-1",
+         "id": "insurance-regulatory-development-authority-1999/sch1/3/c/a",
+         "kind": "paragraph",
+         "number": "a",
+         "text": "which is formed and registered under the Companies Act, 1956 (1 of 1956);",
+         "pdf_page": 16
+        },
+        {
+         "id": "insurance-regulatory-development-authority-1999/sch1/3/c/b",
+         "kind": "paragraph",
+         "number": "b",
+         "text": "in which the aggregate holdings of equity shares by a foreign company, either by itself or through its subsidiary companies or its nominees, do not exceed twenty-six per cent. paid-up equity capital of such Indian insurance company;",
+         "pdf_page": 16
+        },
+        {
+         "id": "insurance-regulatory-development-authority-1999/sch1/3/c/c",
+         "kind": "paragraph",
+         "number": "c",
+         "text": "whose sole purpose is to carry on life insurance business or general insurance business or re-insurance business.",
+         "pdf_page": 16
+        },
+        {
+         "id": "insurance-regulatory-development-authority-1999/sch1/3/c/explanation-1",
          "kind": "explanation",
          "text": "For the purposes of this clause, the expression “foreign company” shall have the meaning assigned to it under clause (23A) of section 2 of the Income-tax Act, 1961 (43 of 1961);’;",
          "pdf_page": 16
@@ -1948,16 +1948,14 @@
        "kind": "clause",
        "number": "h",
        "text": "such other documents as may be specified by the regulations made by the Authority;”;",
-       "pdf_page": 17,
-       "children": [
-        {
-         "id": "insurance-regulatory-development-authority-1999/sch1/7/h/c",
-         "kind": "subclause",
-         "number": "c",
-         "text": "after sub-section (2A), insert— “(2AA) The Authority shall give preference to register the applicant and grant him a certificate of registration if such applicant agrees, in the form and manner as may be specified by the regulations made by the Authority, to carry on the life insurance business or general insurance business for providing health cover to individuals or group of individuals.”;",
-         "pdf_page": 17
-        }
-       ]
+       "pdf_page": 17
+      },
+      {
+       "id": "insurance-regulatory-development-authority-1999/sch1/7/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "after sub-section (2A), insert— “(2AA) The Authority shall give preference to register the applicant and grant him a certificate of registration if such applicant agrees, in the form and manner as may be specified by the regulations made by the Authority, to carry on the life insurance business or general insurance business for providing health cover to individuals or group of individuals.”;",
+       "pdf_page": 17
       },
       {
        "id": "insurance-regulatory-development-authority-1999/sch1/7/d",
@@ -2860,17 +2858,8 @@
        "id": "insurance-regulatory-development-authority-1999/sch1/29/3",
        "kind": "subsection",
        "number": "3",
-       "text": "A licence issued under this section shall remain in force for a period of three years only from the date of issue, but shall, if the applicant, being an individual does not, or being a company or firm any of its directors or partners does not suffer from any of the disqualifications mentioned in clauses",
-       "pdf_page": 25,
-       "children": [
-        {
-         "id": "insurance-regulatory-development-authority-1999/sch1/29/3/b",
-         "kind": "clause",
-         "number": "b",
-         "text": ", (c), (d), (e) and (f) of sub-section (4) of section 42 and the application for renewal of licence reaches the issuing authority at least thirty days before the date on which the licence ceases to remain in force, be renewed for a period of three years at any one time on payment of the fee, determined by the regulations made by the Authority and additional fee for an amount determined by the regulations, not exceeding one hundred rupees by way of penalty, if the application for renewal of the licence does not reach the issuing authority at least thirty days before the date on which the licence ceases to remain in force.",
-         "pdf_page": 25
-        }
-       ]
+       "text": "A licence issued under this section shall remain in force for a period of three years only from the date of issue, but shall, if the applicant, being an individual does not, or being a company or firm any of its directors or partners does not suffer from any of the disqualifications mentioned in clauses (b), (c), (d), (e) and (f) of sub-section (4) of section 42 and the application for renewal of licence reaches the issuing authority at least thirty days before the date on which the licence ceases to remain in force, be renewed for a period of three years at any one time on payment of the fee, determined by the regulations made by the Authority and additional fee for an amount determined by the regulations, not exceeding one hundred rupees by way of penalty, if the application for renewal of the licence does not reach the issuing authority at least thirty days before the date on which the licence ceases to remain in force.",
+       "pdf_page": 25
       },
       {
        "id": "insurance-regulatory-development-authority-1999/sch1/29/4",
@@ -3213,81 +3202,85 @@
          "kind": "subclause",
          "number": "i",
          "text": "in the case of an insurer carrying on life insurance business, the required solvency margin shall be the higher of the following amounts—",
-         "pdf_page": 27
-        }
-       ]
-      },
-      {
-       "id": "insurance-regulatory-development-authority-1999/sch1/37/a-2",
-       "kind": "clause",
-       "number": "a",
-       "text": "fifty crores of rupees (one hundred crores of rupees in case of re-insurers); or",
-       "pdf_page": 27
-      },
-      {
-       "id": "insurance-regulatory-development-authority-1999/sch1/37/b-2",
-       "kind": "clause",
-       "number": "b",
-       "text": "the aggregate sums of the results arrived at in items (I) and (II) stated below:—",
-       "pdf_page": 27,
-       "children": [
-        {
-         "id": "insurance-regulatory-development-authority-1999/sch1/37/b-2/i",
-         "kind": "paragraph",
-         "number": "I",
-         "text": "the aggregate of the results arrived at by applying the calculation described in item (A) below (Step I) and the calculation described in item (B) below (Step II):",
-         "pdf_page": 27
+         "pdf_page": 27,
+         "children": [
+          {
+           "id": "insurance-regulatory-development-authority-1999/sch1/37/b/i/a",
+           "kind": "paragraph",
+           "number": "a",
+           "text": "fifty crores of rupees (one hundred crores of rupees in case of re-insurers); or",
+           "pdf_page": 27
+          },
+          {
+           "id": "insurance-regulatory-development-authority-1999/sch1/37/b/i/b",
+           "kind": "paragraph",
+           "number": "b",
+           "text": "the aggregate sums of the results arrived at in items (I) and (II) stated below:—",
+           "pdf_page": 27
+          },
+          {
+           "id": "insurance-regulatory-development-authority-1999/sch1/37/b/i/i",
+           "kind": "paragraph",
+           "number": "I",
+           "text": "the aggregate of the results arrived at by applying the calculation described in item (A) below (Step I) and the calculation described in item (B) below (Step II):",
+           "pdf_page": 27,
+           "children": [
+            {
+             "id": "insurance-regulatory-development-authority-1999/sch1/37/b/i/i/a",
+             "kind": "paragraph",
+             "number": "A",
+             "text": "for Step I— (A. 1) there shall be taken, a sum equal to a percentage determined by the regulations not exceeding five per cent. of the mathematical reserves for direct business and re-insurance acceptances without any deduction for re-insurance cessions; (A. 2) the amount of mathematical reserves at the end of the preceding financial year after the deduction of re-insurance cessions shall be expressed as a percentage of the amount of those mathematical reserves before any such deduction; and (A. 3) the sum mentioned in item (A. 1) above shall be multiplied— (A.3.1) where the percentage arrived at under item (A. 2) above is greater than eighty-five per cent. (or in the case of a re-insurer carrying on exclusive re-insurance business, fifty per cent.), by that greater percentage; and (A.3.2) in any other case, by eighty-five per cent. (or in the case of a re-insurer carrying on exclusive re-insurance business, by fifty per cent.);",
+             "pdf_page": 27
+            },
+            {
+             "id": "insurance-regulatory-development-authority-1999/sch1/37/b/i/i/b",
+             "kind": "paragraph",
+             "number": "B",
+             "text": "for Step II— (B. 1) there shall be taken, a sum equal to a percentage determined by the regulations made by the Authority not exceeding one per cent. of the sum at risk for the policies on which the sum at risk is not a negative figure, and (B. 2) the amount of sum at risk at the end of the preceding financial year for policies on which the sum at risk is not a negative figure after the deduction of re-insurance cession shall be expressed as a percentage of the amount of that sum at risk before any such deduction, and (B. 3) the sum arrived at under item (B. 1) above shall be multiplied— (B.3.1) where the percentage arrived at under item (B. 2) above is greater than fifty per cent., by that greater percentage; and (B.3.2) in any other case, by fifty per cent.",
+             "pdf_page": 28
+            }
+           ]
+          },
+          {
+           "id": "insurance-regulatory-development-authority-1999/sch1/37/b/i/ii",
+           "kind": "paragraph",
+           "number": "II",
+           "text": "a percentage determined by the regulations made by the Authority of the value of assets determined in accordance with the provisions of section 64V;",
+           "pdf_page": 28
+          }
+         ]
         },
         {
-         "id": "insurance-regulatory-development-authority-1999/sch1/37/b-2/a",
-         "kind": "paragraph",
-         "number": "A",
-         "text": "for Step I— (A. 1) there shall be taken, a sum equal to a percentage determined by the regulations not exceeding five per cent. of the mathematical reserves for direct business and re-insurance acceptances without any deduction for re-insurance cessions; (A. 2) the amount of mathematical reserves at the end of the preceding financial year after the deduction of re-insurance cessions shall be expressed as a percentage of the amount of those mathematical reserves before any such deduction; and (A. 3) the sum mentioned in item (A. 1) above shall be multiplied— (A.3.1) where the percentage arrived at under item (A. 2) above is greater than eighty-five per cent. (or in the case of a re-insurer carrying on exclusive re-insurance business, fifty per cent.), by that greater percentage; and (A.3.2) in any other case, by eighty-five per cent. (or in the case of a re-insurer carrying on exclusive re-insurance business, by fifty per cent.);",
-         "pdf_page": 27
-        },
-        {
-         "id": "insurance-regulatory-development-authority-1999/sch1/37/b-2/b",
-         "kind": "paragraph",
-         "number": "B",
-         "text": "for Step II— (B. 1) there shall be taken, a sum equal to a percentage determined by the regulations made by the Authority not exceeding one per cent. of the sum at risk for the policies on which the sum at risk is not a negative figure, and (B. 2) the amount of sum at risk at the end of the preceding financial year for policies on which the sum at risk is not a negative figure after the deduction of re-insurance cession shall be expressed as a percentage of the amount of that sum at risk before any such deduction, and (B. 3) the sum arrived at under item (B. 1) above shall be multiplied— (B.3.1) where the percentage arrived at under item (B. 2) above is greater than fifty per cent., by that greater percentage; and (B.3.2) in any other case, by fifty per cent.",
-         "pdf_page": 28
-        },
-        {
-         "id": "insurance-regulatory-development-authority-1999/sch1/37/b-2/ii",
-         "kind": "paragraph",
-         "number": "II",
-         "text": "a percentage determined by the regulations made by the Authority of the value of assets determined in accordance with the provisions of section 64V;",
-         "pdf_page": 28
-        },
-        {
-         "id": "insurance-regulatory-development-authority-1999/sch1/37/b-2/ii-2",
+         "id": "insurance-regulatory-development-authority-1999/sch1/37/b/ii",
          "kind": "subclause",
          "number": "ii",
          "text": "in the case of an insurer carrying on general insurance business, the required solvency margin, shall be the highest of the following amounts:—",
-         "pdf_page": 28
+         "pdf_page": 28,
+         "children": [
+          {
+           "id": "insurance-regulatory-development-authority-1999/sch1/37/b/ii/a",
+           "kind": "paragraph",
+           "number": "a",
+           "text": "fifty crores of rupees (one hundred crores of rupees in case of re-insurer); or",
+           "pdf_page": 28
+          },
+          {
+           "id": "insurance-regulatory-development-authority-1999/sch1/37/b/ii/b",
+           "kind": "paragraph",
+           "number": "b",
+           "text": "a sum equivalent to twenty per cent. of net premium income; or",
+           "pdf_page": 28
+          },
+          {
+           "id": "insurance-regulatory-development-authority-1999/sch1/37/b/ii/c",
+           "kind": "paragraph",
+           "number": "c",
+           "text": "a sum equivalent to thirty per cent. of net incurred claims, subject to credit for re-insurance in computing net premiums and net incurred claims being actual but a percentage, determined by the regulations not exceeding fifty per cent.:",
+           "pdf_page": 28
+          }
+         ]
         }
        ]
-      },
-      {
-       "id": "insurance-regulatory-development-authority-1999/sch1/37/a-3",
-       "kind": "clause",
-       "number": "a",
-       "text": "fifty crores of rupees (one hundred crores of rupees in case of re-insurer); or",
-       "pdf_page": 28
-      },
-      {
-       "id": "insurance-regulatory-development-authority-1999/sch1/37/b-3",
-       "kind": "clause",
-       "number": "b",
-       "text": "a sum equivalent to twenty per cent. of net premium income; or",
-       "pdf_page": 28
-      },
-      {
-       "id": "insurance-regulatory-development-authority-1999/sch1/37/c",
-       "kind": "clause",
-       "number": "c",
-       "text": "a sum equivalent to thirty per cent. of net incurred claims, subject to credit for re-insurance in computing net premiums and net incurred claims being actual but a percentage, determined by the regulations not exceeding fifty per cent.:",
-       "pdf_page": 28
       },
       {
        "id": "insurance-regulatory-development-authority-1999/sch1/37/proviso-1",
@@ -3419,21 +3412,23 @@
        "kind": "clause",
        "number": "d",
        "text": "to comply with the directions on the insurance treaties, fails to comply with such directions on the insurance treaties, he shall be liable to a penalty not exceeding five lakh rupees for each such failure and punishable with fine. 103. Penalty for carrying on insurance business in contravention of sections 3, 7 and 98.—If a person makes a statement, or furnishes any document, statement, account, return or report which is false and which he either knows or believes to be false or does not believe to be true,—",
-       "pdf_page": 30
-      },
-      {
-       "id": "insurance-regulatory-development-authority-1999/sch1/42/a-2",
-       "kind": "clause",
-       "number": "a",
-       "text": "he shall be liable to a penalty not exceeding five lakh rupees for each such failure; and",
-       "pdf_page": 30
-      },
-      {
-       "id": "insurance-regulatory-development-authority-1999/sch1/42/b-2",
-       "kind": "clause",
-       "number": "b",
-       "text": "he shall be punishable with imprisonment which may extend to three years or with fine for each such failure. 104. Penalty for false statement in document.—If a person fails to comply with the provisions of section 27 or section 27A or section 27B or section 27C or section 27D, he shall be liable to a penalty not exceeding five lakh rupees for each such failure. 105. Wrongfully obtaining or withholding property.—If any director, managing director, manager or other officer or employees of an insurer wrongfully obtains possession of any property or wrongfully applies to any purpose of the Act, he shall be liable to a penalty not exceeding two lakh rupees for each such failure. 105A. Offences by companies.—(1) Where any offence under this Act has been committed by a company, every person who, at the time the offence was committed, was in charge of, and was responsible to, the company for the conduct of the business of the company as well as the company shall be deemed to be guilty of the offence and shall be liable to be proceeded against and punished accordingly:",
-       "pdf_page": 30
+       "pdf_page": 30,
+       "children": [
+        {
+         "id": "insurance-regulatory-development-authority-1999/sch1/42/d/a",
+         "kind": "paragraph",
+         "number": "a",
+         "text": "he shall be liable to a penalty not exceeding five lakh rupees for each such failure; and",
+         "pdf_page": 30
+        },
+        {
+         "id": "insurance-regulatory-development-authority-1999/sch1/42/d/b",
+         "kind": "paragraph",
+         "number": "b",
+         "text": "he shall be punishable with imprisonment which may extend to three years or with fine for each such failure. 104. Penalty for false statement in document.—If a person fails to comply with the provisions of section 27 or section 27A or section 27B or section 27C or section 27D, he shall be liable to a penalty not exceeding five lakh rupees for each such failure. 105. Wrongfully obtaining or withholding property.—If any director, managing director, manager or other officer or employees of an insurer wrongfully obtains possession of any property or wrongfully applies to any purpose of the Act, he shall be liable to a penalty not exceeding two lakh rupees for each such failure. 105A. Offences by companies.—(1) Where any offence under this Act has been committed by a company, every person who, at the time the offence was committed, was in charge of, and was responsible to, the company for the conduct of the business of the company as well as the company shall be deemed to be guilty of the offence and shall be liable to be proceeded against and punished accordingly:",
+         "pdf_page": 30
+        }
+       ]
       },
       {
        "id": "insurance-regulatory-development-authority-1999/sch1/42/proviso-1",

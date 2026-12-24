@@ -19,6 +19,7 @@ corpus = [
     "pypdfium2>=5.16.0",
 ]
 dev = [
+    {include-group = "corpus"},
     "mypy>=2.5.0",
     "pytest>=9.2.0",
     "ruff>=0.17.8",

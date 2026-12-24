@@ -742,7 +742,7 @@
        "id": "central-vigilance-commission-2003/s8a/1",
        "kind": "subsection",
        "number": "1",
-       "text": "Where, after the conclusion of the preliminary inquiry relating to corruption of public servants belonging to Group C and Group D officials of the Central Government, the findings of the Commission disclose, after giving an opportunity of being heard to the public servant, a prima facie violation of conduct rules relating to corruption under the Prevention of Corruption Act, 1988 (49 of 1988) by such public servant, the Commission shall proceed with one or more ofthe following actions, namely:—",
+       "text": "Where, after the conclusion of the preliminary inquiry relating to corruption of public servants belonging to Group C and Group D officials of the Central Government, the findings of the Commission disclose, after giving an opportunity of being heard to the public servant, a prima facie violation of conduct rules relating to corruption under the Prevention of Corruption Act, 1988 (49 of 1988) by such public servant, the Commission shall proceed with one or more of the following actions, namely:—",
        "pdf_page": 9,
        "children": [
         {
@@ -1230,17 +1230,8 @@
      "kind": "section",
      "number": "22",
      "heading": "Notification, rule, etc., to be laid before Parliament",
-     "text": "Every notification issued under clause",
-     "pdf_page": 12,
-     "children": [
-      {
-       "id": "central-vigilance-commission-2003/s22/b",
-       "kind": "clause",
-       "number": "b",
-       "text": "of sub-section (2) of section 8 and every rule made by the Central Government and every regulation made by the Commission under this Act shall be laid, as soon as may be after it is issued or made, before each House of Parliament, while it is in session, for a total period of thirty days which may be comprised in one session or in two or more successive sessions, and if, before the expiry of the session immediately following the session or the successive sessions aforesaid, both Houses agree in making any modification in the notification or the rule or the regulation, or both Houses agree that the notification or the rule or the regulation should not be made, the notification or the rule or the regulation shall thereafter have effect only in such modified form or be of no effect, as the case may be; so, however, that any such modification or annulment shall be without prejudice to the validity of anything previously done under that notification or rule or regulation.",
-       "pdf_page": 12
-      }
-     ]
+     "text": "Every notification issued under clause (b) of sub-section (2) of section 8 and every rule made by the Central Government and every regulation made by the Commission under this Act shall be laid, as soon as may be after it is issued or made, before each House of Parliament, while it is in session, for a total period of thirty days which may be comprised in one session or in two or more successive sessions, and if, before the expiry of the session immediately following the session or the successive sessions aforesaid, both Houses agree in making any modification in the notification or the rule or the regulation, or both Houses agree that the notification or the rule or the regulation should not be made, the notification or the rule or the regulation shall thereafter have effect only in such modified form or be of no effect, as the case may be; so, however, that any such modification or annulment shall be without prejudice to the validity of anything previously done under that notification or rule or regulation.",
+     "pdf_page": 12
     },
     {
      "id": "central-vigilance-commission-2003/s23",
@@ -1539,21 +1530,23 @@
          "kind": "clause",
          "number": "c",
          "text": "after section 6, the following section shall be inserted, namely:— “6A. Approval of Central Government to conduct inquiry or investigation.—(1) The Delhi Special Police Establishment shall not conduct any inquiry or investigation into any offence alleged to have been committed under the Prevention of Corruption Act, 1988 (49 of 1988) except with the previous approval of the Central Government where such allegation relates to—",
-         "pdf_page": 14
-        },
-        {
-         "id": "central-vigilance-commission-2003/s26/2-4/a",
-         "kind": "clause",
-         "number": "a",
-         "text": "the employees of the Central Government of the level of Joint Secretary and above; and",
-         "pdf_page": 15
-        },
-        {
-         "id": "central-vigilance-commission-2003/s26/2-4/b",
-         "kind": "clause",
-         "number": "b",
-         "text": "such officers as are appointed by the Central Government in corporations established by or under any Central Act, Government companies, societies and local authorities owned or controlled by that Government.",
-         "pdf_page": 15
+         "pdf_page": 14,
+         "children": [
+          {
+           "id": "central-vigilance-commission-2003/s26/2-4/c/a",
+           "kind": "paragraph",
+           "number": "a",
+           "text": "the employees of the Central Government of the level of Joint Secretary and above; and",
+           "pdf_page": 15
+          },
+          {
+           "id": "central-vigilance-commission-2003/s26/2-4/c/b",
+           "kind": "paragraph",
+           "number": "b",
+           "text": "such officers as are appointed by the Central Government in corporations established by or under any Central Act, Government companies, societies and local authorities owned or controlled by that Government.",
+           "pdf_page": 15
+          }
+         ]
         }
        ]
       },

@@ -4,7 +4,7 @@ from pramaan.corpus.build import Correction, correct
 from pramaan.corpus.mappings import Sections, says_the_same
 from pramaan.corpus.pages import MARK_CLOSE, MARK_OPEN, Document, Line
 from pramaan.corpus.tree import parse_act
-from pramaan.law import ContentsEntry, Provision, ProvisionStatus
+from pramaan.law import ContentsEntry, Provision, ProvisionKind, ProvisionStatus
 
 ACT = "invented-boats-1950"
 
@@ -207,3 +207,93 @@ def test_a_table_cell_becomes_ids_that_exist() -> None:
     assert act.find("376 (1)/(2)") == ["x-1900/s376/1", "x-1900/s376/2"]
     assert act.find("29A, 30 to 32") == ["x-1900/s29a", "x-1900/s30", "x-1900/s31", "x-1900/s32"]
     assert act.find("376(9)") == ["x-1900/s376"]
+
+
+def section(body: str) -> list[str]:
+    """The ids inside section 2 of an Act with the given section."""
+    text = CONTENTS.split("=CHAPTER IIA")[0].replace("Definitions", "Boats")
+    document = Document(tuple(lines(text, 1) + lines("*1. Short title.—Boats.\n" + body, 2)), {})
+    _, provisions = parse_act(document, ACT)
+    base = f"{ACT}/s2"
+    return [
+        p.id.removeprefix(base)
+        for top in provisions
+        for p in top.walk()
+        if p.id.startswith(f"{base}/")
+    ]
+
+
+@pytest.mark.parametrize(
+    ("body", "ids"),
+    [
+        (
+            "*2. Boats.—A boat may sail if—\n(a) it floats, and—\n(i) is dry; or\n"
+            "(ii) is safe because—\n(a) it is new; or\n(b) it was mended; or\n(b) it is a raft.",
+            ["/a", "/a/i", "/a/ii", "/a/ii/a", "/a/ii/b", "/b"],
+        ),
+        (
+            "*2. Boats.—The penalties are—\n(a) prison, namely:—\n(1) hard;\n(2) simple;\n"
+            "(b) a fine.",
+            ["/a", "/a/1", "/a/2", "/b"],
+        ),
+        (
+            "*2. Boats.—(1) Whoever—\n(i) sinks a boat; or\n(ii) burns it,\npays a fine:\n"
+            "Provided that no fine is due if—\n(i) old; or\n(ii) it was empty; or\n"
+            "(iii) nobody saw.\n(2) The fine is ten rupees.",
+            ["/1", "/1/i", "/1/ii", "/1/proviso-1", "/2"],
+        ),
+    ],
+)
+def test_lists_inside_lists_nest_the_way_they_are_printed(body: str, ids: list[str]) -> None:
+    assert section(body) == ids
+
+
+def test_words_that_the_pdf_runs_together_are_separated() -> None:
+    act = ferries("*2. The Ferry Board.—The Board shall pay thecheque withinthree months.")
+    assert act["s2"].text == "The Board shall pay the cheque within three months."
+
+
+CONSTITUTION = """
+CONTENTS
+PREAMBLE
+=PART I
+=THE UNION
+ARTICLES
+1. Name of the Union.
+2. Freedoms.
+=SEVENTH SCHEDULE
+"""
+CONSTITUTION_BODY = """
+WE, THE SAILORS, give ourselves this constitution.
+=PART I
+=THE UNION
+=General
+*1. Name of the Union.—The Union is a fleet.
+*2. Freedoms.—(1) All sailors have the right—
+(a) to sail; and
+(b) to swim.
+=*SEVENTH SCHEDULE
+=(Article 2)
+=*List I—Union List
+1. Boats.
+2. Oars.
+=*List II—State List
+1. Rivers.
+{1}[2* * * * *]
+3. Lakes.
+"""
+
+
+def test_the_constitution_has_articles_and_numbered_lists() -> None:
+    lines_read = [
+        Line(x.page, x.text.lstrip("=*"), x.bold or x.text.startswith("*"), x.centered)
+        for x in lines(CONSTITUTION, 1) + lines(CONSTITUTION_BODY, 2)
+    ]
+    _, provisions = parse_act(Document(tuple(lines_read), {}), "sailors-1950")
+    act = {p.id.removeprefix("sailors-1950/"): p for top in provisions for p in top.walk()}
+    assert act["art2/1/b"].text == "to swim."
+    assert act["art2/1/b"].kind is ProvisionKind.SUBCLAUSE
+    assert act["heading-1"].heading == "General"
+    assert act["sch7/list1/2"].text == "Oars."
+    assert act["sch7/list2/2"].status is ProvisionStatus.OMITTED
+    assert act["sch7/list2/3"].text == "Lakes."

@@ -433,65 +433,45 @@
          "pdf_page": 5,
          "amendment_notes": [
           "Ins. by Act 12 of 2022, s. 3 (w.e.f. 10-5-2022)."
-         ],
-         "children": [
-          {
-           "id": "chartered-accountants-1949/s2/1/cb/cc",
-           "kind": "subclause",
-           "number": "cc",
-           "text": "“Disciplinary Committee” means the Disciplinary Committee constituted under sub-section",
-           "pdf_page": 5
-          }
          ]
-        }
-       ]
-      },
-      {
-       "id": "chartered-accountants-1949/s2/1-2",
-       "kind": "subsection",
-       "number": "1",
-       "text": "of section 21B;",
-       "pdf_page": 5,
-       "children": [
+        },
         {
-         "id": "chartered-accountants-1949/s2/1-2/cd",
+         "id": "chartered-accountants-1949/s2/1/cc",
+         "kind": "clause",
+         "number": "cc",
+         "text": "“Disciplinary Committee” means the Disciplinary Committee constituted under sub-section (1) of section 21B;",
+         "pdf_page": 5
+        },
+        {
+         "id": "chartered-accountants-1949/s2/1/cd",
          "kind": "clause",
          "number": "cd",
-         "text": "“Disciplinary Directorate” means the Disciplinary Directorate established under sub-section",
+         "text": "“Disciplinary Directorate” means the Disciplinary Directorate established under sub-section (1) of section 21;",
          "pdf_page": 5
-        }
-       ]
-      },
-      {
-       "id": "chartered-accountants-1949/s2/1-3",
-       "kind": "subsection",
-       "number": "1",
-       "text": "of section 21;",
-       "pdf_page": 5,
-       "children": [
+        },
         {
-         "id": "chartered-accountants-1949/s2/1-3/ce",
+         "id": "chartered-accountants-1949/s2/1/ce",
          "kind": "clause",
          "number": "ce",
          "text": "“fellow” means a fellow member of the Institute;",
          "pdf_page": 5
         },
         {
-         "id": "chartered-accountants-1949/s2/1-3/d",
+         "id": "chartered-accountants-1949/s2/1/d",
          "kind": "clause",
          "number": "d",
          "text": "“holder of a restricted certificate” means a person holding a permanent or temporary restricted certificate granted by a State Government under the Restricted Certificates Rules, 1932;",
          "pdf_page": 5
         },
         {
-         "id": "chartered-accountants-1949/s2/1-3/e",
+         "id": "chartered-accountants-1949/s2/1/e",
          "kind": "clause",
          "number": "e",
          "text": "“Institute” means the Institute of Chartered Accountants of India constituted under this Act;",
          "pdf_page": 5
         },
         {
-         "id": "chartered-accountants-1949/s2/1-3/ea",
+         "id": "chartered-accountants-1949/s2/1/ea",
          "kind": "clause",
          "number": "ea",
          "text": "“notification” means a notification published in the Official Gazette and the term “notify” shall be construed accordingly;",
@@ -501,7 +481,7 @@
          ]
         },
         {
-         "id": "chartered-accountants-1949/s2/1-3/eb",
+         "id": "chartered-accountants-1949/s2/1/eb",
          "kind": "clause",
          "number": "eb",
          "text": "“partner” shall have the meaning assigned to it in section 4 of the Indian Partnership Act, 1932 (9 of 1932), or in clause (q) of sub-section (1) of section 2 of the Limited Liability Partnership Act, 2008 (6 of 2009), as the case may be;",
@@ -511,21 +491,21 @@
          ]
         },
         {
-         "id": "chartered-accountants-1949/s2/1-3/ec",
+         "id": "chartered-accountants-1949/s2/1/ec",
          "kind": "clause",
          "number": "ec",
          "text": "“partnership” means —",
          "pdf_page": 5,
          "children": [
           {
-           "id": "chartered-accountants-1949/s2/1-3/ec/a",
+           "id": "chartered-accountants-1949/s2/1/ec/a",
            "kind": "paragraph",
            "number": "A",
            "text": "a partnership as defined in section 4 of the Indian Partnership Act, 1932 (9 of 1932); or",
            "pdf_page": 5
           },
           {
-           "id": "chartered-accountants-1949/s2/1-3/ec/b",
+           "id": "chartered-accountants-1949/s2/1/ec/b",
            "kind": "paragraph",
            "number": "B",
            "text": "a limited liability partnership which has no company as its partner;",
@@ -534,14 +514,14 @@
          ]
         },
         {
-         "id": "chartered-accountants-1949/s2/1-3/f",
+         "id": "chartered-accountants-1949/s2/1/f",
          "kind": "clause",
          "number": "f",
          "text": "“prescribed” means prescribed by regulations made under this Act;",
          "pdf_page": 5
         },
         {
-         "id": "chartered-accountants-1949/s2/1-3/g",
+         "id": "chartered-accountants-1949/s2/1/g",
          "kind": "clause",
          "number": "g",
          "text": "“Register” means the Register of members of the Institute maintained under section 19 or the Register of firms of the Institute maintained under section 20B, as the case may be;",
@@ -551,14 +531,14 @@
          ]
         },
         {
-         "id": "chartered-accountants-1949/s2/1-3/h",
+         "id": "chartered-accountants-1949/s2/1/h",
          "kind": "clause",
          "number": "h",
          "text": "“registered accountant” means any person who has been enrolled on the Register of Accountants maintained by the Central Government under the Auditor’s Certificates Rules, 1932;",
          "pdf_page": 5
         },
         {
-         "id": "chartered-accountants-1949/s2/1-3/ha",
+         "id": "chartered-accountants-1949/s2/1/ha",
          "kind": "clause",
          "number": "ha",
          "text": "“specified” means specified by rules made by the Central Government under this Act;",
@@ -568,7 +548,7 @@
          ]
         },
         {
-         "id": "chartered-accountants-1949/s2/1-3/haa",
+         "id": "chartered-accountants-1949/s2/1/haa",
          "kind": "clause",
          "number": "haa",
          "text": "“sole proprietorship” means an individual who engages himself in the practice of accountancy or offers to perform services referred to in clauses (ii) to (iv) of sub-section (2);",
@@ -578,7 +558,7 @@
          ]
         },
         {
-         "id": "chartered-accountants-1949/s2/1-3/haaa",
+         "id": "chartered-accountants-1949/s2/1/haaa",
          "kind": "clause",
          "number": "haaa",
          "text": "“Standing Committee” means a Standing Committee constituted under sub-section (1) of section 17;",
@@ -588,14 +568,14 @@
          ]
         },
         {
-         "id": "chartered-accountants-1949/s2/1-3/hb",
+         "id": "chartered-accountants-1949/s2/1/hb",
          "kind": "clause",
          "number": "hb",
          "text": "“Tribunal” means a Tribunal established under sub-section (1) of section 10B;",
          "pdf_page": 5
         },
         {
-         "id": "chartered-accountants-1949/s2/1-3/i",
+         "id": "chartered-accountants-1949/s2/1/i",
          "kind": "clause",
          "number": "i",
          "text": "“year” means the period commencing on the 1st day of April of any year and ending on the 31st day of March of the succeeding year.",
@@ -955,42 +935,40 @@
       },
       {
        "id": "chartered-accountants-1949/s8/iiia",
-       "kind": "clause",
+       "kind": "subclause",
        "number": "iiia",
        "text": "is declared bankrupt under the Insolvency and Bankruptcy Code, 2016 (31 of 2016); or",
        "pdf_page": 8,
        "amendment_notes": [
         "Ins. by Act 12 of 2022, s. 7 (w.e.f. 10-5-2022)."
-       ],
-       "children": [
-        {
-         "id": "chartered-accountants-1949/s8/iiia/iv",
-         "kind": "subclause",
-         "number": "iv",
-         "text": "being a discharged insolvent, has not obtained from the Court a certificate stating that his insolvency was caused by misfortune without any misconduct on his part; or",
-         "pdf_page": 8
-        },
-        {
-         "id": "chartered-accountants-1949/s8/iiia/v",
-         "kind": "subclause",
-         "number": "v",
-         "text": "has been convicted by a competent Court, whether within or outside India, of an offence involving moral turpitude and punishable with imprisonment or of an offence, not of a technical nature, committed by him in his professional capacity unless in respect of the offence committed he has either been granted a pardon or, on an application made by him in this behalf, the Central Government has, by an order in writing, removed the disability; or",
-         "pdf_page": 8,
-         "amendment_notes": [
-          "Subs. by s. 7, ibid., for “without India” (w.e.f. 10-5-2022).",
-          "The words “transportation or” omitted by s. 7, ibid. (w.e.f. 10-5-2022)."
-         ]
-        },
-        {
-         "id": "chartered-accountants-1949/s8/iiia/vi",
-         "kind": "subclause",
-         "number": "vi",
-         "text": "has been removed from membership of the Institute on being found on inquiry to have been guilty of professional or other misconduct:",
-         "pdf_page": 8,
-         "amendment_notes": [
-          "Subs. by Act 15 of 1959, s. 7, for clause (vi) (w.e.f. 1-7-1959)."
-         ]
-        }
+       ]
+      },
+      {
+       "id": "chartered-accountants-1949/s8/iv",
+       "kind": "subclause",
+       "number": "iv",
+       "text": "being a discharged insolvent, has not obtained from the Court a certificate stating that his insolvency was caused by misfortune without any misconduct on his part; or",
+       "pdf_page": 8
+      },
+      {
+       "id": "chartered-accountants-1949/s8/v",
+       "kind": "subclause",
+       "number": "v",
+       "text": "has been convicted by a competent Court, whether within or outside India, of an offence involving moral turpitude and punishable with imprisonment or of an offence, not of a technical nature, committed by him in his professional capacity unless in respect of the offence committed he has either been granted a pardon or, on an application made by him in this behalf, the Central Government has, by an order in writing, removed the disability; or",
+       "pdf_page": 8,
+       "amendment_notes": [
+        "Subs. by s. 7, ibid., for “without India” (w.e.f. 10-5-2022).",
+        "The words “transportation or” omitted by s. 7, ibid. (w.e.f. 10-5-2022)."
+       ]
+      },
+      {
+       "id": "chartered-accountants-1949/s8/vi",
+       "kind": "subclause",
+       "number": "vi",
+       "text": "has been removed from membership of the Institute on being found on inquiry to have been guilty of professional or other misconduct:",
+       "pdf_page": 8,
+       "amendment_notes": [
+        "Subs. by Act 15 of 1959, s. 7, for clause (vi) (w.e.f. 1-7-1959)."
        ]
       },
       {
@@ -2619,24 +2597,17 @@
        "id": "chartered-accountants-1949/s22g/1",
        "kind": "subsection",
        "number": "1",
-       "text": "Any member of the Institute aggrieved by any order of the Board of Discipline or the Disciplinary Committee imposing on him any of the penalties referred to in sub-section",
-       "pdf_page": 18
-      },
-      {
-       "id": "chartered-accountants-1949/s22g/3",
-       "kind": "subsection",
-       "number": "3",
-       "text": "of section 21A and sub-section (3) of section 21B, may within ninety days from the date on which the order is communicated to him, prefer an appeal to the Authority:",
+       "text": "Any member of the Institute aggrieved by any order of the Board of Discipline or the Disciplinary Committee imposing on him any of the penalties referred to in sub-section (3) of section 21A and sub-section (3) of section 21B, may within ninety days from the date on which the order is communicated to him, prefer an appeal to the Authority:",
        "pdf_page": 18,
        "children": [
         {
-         "id": "chartered-accountants-1949/s22g/3/proviso-1",
+         "id": "chartered-accountants-1949/s22g/1/proviso-1",
          "kind": "proviso",
          "text": "Provided that the Director (Discipline) may also appeal against the decision of the Board of Discipline or the Disciplinary Committee to the Authority, if so authorised by the Council, within ninety days:",
          "pdf_page": 19
         },
         {
-         "id": "chartered-accountants-1949/s22g/3/proviso-2",
+         "id": "chartered-accountants-1949/s22g/1/proviso-2",
          "kind": "proviso",
          "text": "Provided further that the Authority may entertain any such appeal after the expiry of the said period of ninety days, if it is satisfied that there was sufficient cause for not filing the appeal in time.",
          "pdf_page": 19
@@ -2745,33 +2716,33 @@
        "kind": "subclause",
        "number": "i",
        "text": "not being a member of the Institute,—",
-       "pdf_page": 19
-      },
-      {
-       "id": "chartered-accountants-1949/s24/a",
-       "kind": "clause",
-       "number": "a",
-       "text": "represents that he is a member of the Institute; or",
-       "pdf_page": 19
-      },
-      {
-       "id": "chartered-accountants-1949/s24/b",
-       "kind": "clause",
-       "number": "b",
-       "text": "uses the designation Chartered Accountant, or",
        "pdf_page": 19,
        "children": [
         {
-         "id": "chartered-accountants-1949/s24/b/ii",
-         "kind": "subclause",
-         "number": "ii",
-         "text": "being a member of the Institute, but not having a certificate of practice, represents that he is in practice or practices as a chartered accountants, shall be punishable on first conviction with fine which may extend to one lakh rupees, and on any subsequent conviction with imprisonment which may extend to six months or with fine which may extend to five lakh rupees, or with both.",
-         "pdf_page": 19,
-         "amendment_notes": [
-          "Subs. by Act 12 of 2022, s. 28, for “one thousand rupees” (w.e.f. 10-5-2022).",
-          "Subs. by s. 28, ibid., for “five thousand rupees” (w.e.f. 10-5-2022)."
-         ]
+         "id": "chartered-accountants-1949/s24/i/a",
+         "kind": "paragraph",
+         "number": "a",
+         "text": "represents that he is a member of the Institute; or",
+         "pdf_page": 19
+        },
+        {
+         "id": "chartered-accountants-1949/s24/i/b",
+         "kind": "paragraph",
+         "number": "b",
+         "text": "uses the designation Chartered Accountant, or",
+         "pdf_page": 19
         }
+       ]
+      },
+      {
+       "id": "chartered-accountants-1949/s24/ii",
+       "kind": "subclause",
+       "number": "ii",
+       "text": "being a member of the Institute, but not having a certificate of practice, represents that he is in practice or practices as a chartered accountants, shall be punishable on first conviction with fine which may extend to one lakh rupees, and on any subsequent conviction with imprisonment which may extend to six months or with fine which may extend to five lakh rupees, or with both.",
+       "pdf_page": 19,
+       "amendment_notes": [
+        "Subs. by Act 12 of 2022, s. 28, for “one thousand rupees” (w.e.f. 10-5-2022).",
+        "Subs. by s. 28, ibid., for “five thousand rupees” (w.e.f. 10-5-2022)."
        ]
       }
      ]
@@ -3159,34 +3130,25 @@
          "id": "chartered-accountants-1949/s29a/2/da",
          "kind": "clause",
          "number": "da",
-         "text": "the procedure while considering the cases by the Disciplinary Committee under sub-section",
+         "text": "the procedure while considering the cases by the Disciplinary Committee under sub-section (2) and time limit for payment of fine under sub-section (7), of section 21B;",
          "pdf_page": 22
-        }
-       ]
-      },
-      {
-       "id": "chartered-accountants-1949/s29a/2-2",
-       "kind": "subsection",
-       "number": "2",
-       "text": "and time limit for payment of fine under sub-section (7), of section 21B;",
-       "pdf_page": 22,
-       "children": [
+        },
         {
-         "id": "chartered-accountants-1949/s29a/2-2/e",
+         "id": "chartered-accountants-1949/s29a/2/e",
          "kind": "clause",
          "number": "e",
          "text": "the allowances and terms and conditions of service of the Chairperson and members of the Authority and the manner of meeting expenditure by the Council under section 22C;",
          "pdf_page": 22
         },
         {
-         "id": "chartered-accountants-1949/s29a/2-2/f",
+         "id": "chartered-accountants-1949/s29a/2/f",
          "kind": "clause",
          "number": "f",
          "text": "the procedure to be followed by the Board in its meetings under section 28C; and",
          "pdf_page": 22
         },
         {
-         "id": "chartered-accountants-1949/s29a/2-2/g",
+         "id": "chartered-accountants-1949/s29a/2/g",
          "kind": "clause",
          "number": "g",
          "text": "the terms and conditions of service of the Chairperson and members of the Board under sub-section (1) of section 28D.",
@@ -3361,83 +3323,74 @@
          "id": "chartered-accountants-1949/s30/2/rb",
          "kind": "clause",
          "number": "rb",
-         "text": "the guidelines for granting or refusal of certificates of practice under clause (f) of sub-section",
+         "text": "the guidelines for granting or refusal of certificates of practice under clause (f) of sub-section (2) of section 15;",
          "pdf_page": 23
-        }
-       ]
-      },
-      {
-       "id": "chartered-accountants-1949/s30/2-2",
-       "kind": "subsection",
-       "number": "2",
-       "text": "of section 15;",
-       "pdf_page": 23,
-       "children": [
+        },
         {
-         "id": "chartered-accountants-1949/s30/2-2/rc",
+         "id": "chartered-accountants-1949/s30/2/rc",
          "kind": "clause",
          "number": "rc",
          "text": "the manner of appointment, powers, duties, functions, salaries, fees, allowances and other terms and conditions of service of the Secretary and other officers and employees of the Council under clause (c) of sub-section (2) of section 16;",
          "pdf_page": 23
         },
         {
-         "id": "chartered-accountants-1949/s30/2-2/rd",
+         "id": "chartered-accountants-1949/s30/2/rd",
          "kind": "clause",
          "number": "rd",
          "text": "the manner of preparing annual financial statement under sub-section (4) and the annual accounts under sub-section (5), of section 18;",
          "pdf_page": 23
         },
         {
-         "id": "chartered-accountants-1949/s30/2-2/re",
+         "id": "chartered-accountants-1949/s30/2/re",
          "kind": "clause",
          "number": "re",
          "text": "the manner of maintaining a Register of members of the Institute under sub-section (1) and the manner in which the annual list of members registered with the Institute shall be published under sub-section (3), of section 19;",
          "pdf_page": 23
         },
         {
-         "id": "chartered-accountants-1949/s30/2-2/rf",
+         "id": "chartered-accountants-1949/s30/2/rf",
          "kind": "clause",
          "number": "rf",
          "text": "the manner of making an application for grant of registration of a firm and the terms and conditions of such registration under section 20A;",
          "pdf_page": 23
         },
         {
-         "id": "chartered-accountants-1949/s30/2-2/rg",
+         "id": "chartered-accountants-1949/s30/2/rg",
          "kind": "clause",
          "number": "rg",
          "text": "the manner of maintenance of Register of firms, and other particulars including details of pendency of any actionable information or complaint or imposition of penalty against the firm under sub-section (1) and sub-section (2) and the manner in which the annual list of firms registered with the Institute shall be published under sub-section (3), of section 20B;",
          "pdf_page": 23
         },
         {
-         "id": "chartered-accountants-1949/s30/2-2/rh",
+         "id": "chartered-accountants-1949/s30/2/rh",
          "kind": "clause",
          "number": "rh",
          "text": "the manner of making available status of actionable information and complaints and orders passed under sub-section (9) of section 21;",
          "pdf_page": 23
         },
         {
-         "id": "chartered-accountants-1949/s30/2-2/ri",
+         "id": "chartered-accountants-1949/s30/2/ri",
          "kind": "clause",
          "number": "ri",
          "text": "the manner of preparing panel of persons under clauses (a), (b) and (c) of sub-section (1) and the allowances payable to the Presiding Officers and members of the Boards of Discipline under sub-section (8), of section 21A;",
          "pdf_page": 23
         },
         {
-         "id": "chartered-accountants-1949/s30/2-2/rj",
+         "id": "chartered-accountants-1949/s30/2/rj",
          "kind": "clause",
          "number": "rj",
          "text": "the manner of preparing panel of persons under clauses (a), (b) and (c) of sub-section (1) and the allowances payable to the Presiding Officers and members of the Disciplinary Committees under sub-section (8), of section 21B;",
          "pdf_page": 23
         },
         {
-         "id": "chartered-accountants-1949/s30/2-2/rk",
+         "id": "chartered-accountants-1949/s30/2/rk",
          "kind": "clause",
          "number": "rk",
          "text": "the salaries and allowances and conditions of service of officers and other staff of Authority under sub-section (2) of section 22E;",
          "pdf_page": 23
         },
         {
-         "id": "chartered-accountants-1949/s30/2-2/rl",
+         "id": "chartered-accountants-1949/s30/2/rl",
          "kind": "clause",
          "number": "rl",
          "text": "the manner in which Regional Council may be constituted under sub-section (2) of section 23 and the functions thereof; and",
@@ -3447,7 +3400,7 @@
          ]
         },
         {
-         "id": "chartered-accountants-1949/s30/2-2/t",
+         "id": "chartered-accountants-1949/s30/2/t",
          "kind": "clause",
          "number": "t",
          "text": "any other matter which is required to be or may be prescribed under this Act.",
@@ -3589,7 +3542,7 @@
      "kind": "section",
      "number": "33",
      "heading": "Amendment of section 144, Indian Companies Act, 1913",
-     "text": "Rep. by the Repealing and Amending Act, 1952 (48 of1952), s. 2 and the First Schedule (w.e.f. 2-8-1952).",
+     "text": "Rep. by the Repealing and Amending Act, 1952 (48 of 1952), s. 2 and the First Schedule (w.e.f. 2-8-1952).",
      "pdf_page": 25,
      "status": "repealed"
     }
@@ -3735,56 +3688,62 @@
      "kind": "subsection",
      "number": "12",
      "text": "allows a person not being a member of the Institute in practice, or a member not being his partner to sign on his behalf or on behalf of his firm, any balance-sheet, profit and loss account, report or financial statements. PART II Professional misconduct in relation to members of the Institute in service A member of the Institute (other than a member in practice) shall be deemed to be guilty of professional misconduct, if he being an employee of any company, firm or person—",
-     "pdf_page": 27
-    },
-    {
-     "id": "chartered-accountants-1949/sch1/1-2",
-     "kind": "subsection",
-     "number": "1",
-     "text": "pays or allows or agrees to pay directly or indirectly to any person any share in the emoluments of the employment undertaken by him;",
-     "pdf_page": 27
-    },
-    {
-     "id": "chartered-accountants-1949/sch1/2-2",
-     "kind": "subsection",
-     "number": "2",
-     "text": "accepts or agrees to accept any part of fees, profits or gains from a lawyer, a chartered accountant or broker engaged by such company, firm or person or agent or customer of such company, firm or person by way of commission or gratification. PART III Professional misconduct in relation to members of the Institute generally A member of the Institute, whether in practice or not, shall be deemed to be guilty of professional misconduct, if he—",
-     "pdf_page": 27
-    },
-    {
-     "id": "chartered-accountants-1949/sch1/1-3",
-     "kind": "subsection",
-     "number": "1",
-     "text": "not being a fellow of the Institute, acts as a fellow of the Institute;",
-     "pdf_page": 27
-    },
-    {
-     "id": "chartered-accountants-1949/sch1/2-3",
-     "kind": "subsection",
-     "number": "2",
-     "text": "does not supply the information called for, or does not comply with the requirements asked for, by the Institute, Council or any of its Committees, Director (Discipline), Board of Discipline, Disciplinary Committee, Quality Review Board or the Appellate Authority;",
-     "pdf_page": 27
-    },
-    {
-     "id": "chartered-accountants-1949/sch1/3-2",
-     "kind": "subsection",
-     "number": "3",
-     "text": "while inviting professional work from another chartered accountant or while responding to tenders or enquiries or while advertising through a write up or anything as provided for in items (6) and (7) of Part I of this Schedule, gives information knowing it to be false. PART IV Other misconduct in relation to members of the Institute generally A member of the Institute, whether in practice or not, shall be deemed to be guilty of other misconduct, if he—",
-     "pdf_page": 28
-    },
-    {
-     "id": "chartered-accountants-1949/sch1/1-4",
-     "kind": "subsection",
-     "number": "1",
-     "text": "is held guilty by any civil or criminal court for an offence which is punishable with imprisonment for a term not exceeding six months;",
-     "pdf_page": 28
-    },
-    {
-     "id": "chartered-accountants-1949/sch1/2-4",
-     "kind": "subsection",
-     "number": "2",
-     "text": "in the opinion of the Council, brings disrepute to the profession or the Institute as a result of his action whether or not related to his professional work.",
-     "pdf_page": 28
+     "pdf_page": 27,
+     "children": [
+      {
+       "id": "chartered-accountants-1949/sch1/12/1",
+       "kind": "paragraph",
+       "number": "1",
+       "text": "pays or allows or agrees to pay directly or indirectly to any person any share in the emoluments of the employment undertaken by him;",
+       "pdf_page": 27
+      },
+      {
+       "id": "chartered-accountants-1949/sch1/12/2",
+       "kind": "paragraph",
+       "number": "2",
+       "text": "accepts or agrees to accept any part of fees, profits or gains from a lawyer, a chartered accountant or broker engaged by such company, firm or person or agent or customer of such company, firm or person by way of commission or gratification. PART III Professional misconduct in relation to members of the Institute generally A member of the Institute, whether in practice or not, shall be deemed to be guilty of professional misconduct, if he—",
+       "pdf_page": 27,
+       "children": [
+        {
+         "id": "chartered-accountants-1949/sch1/12/2/1",
+         "kind": "paragraph",
+         "number": "1",
+         "text": "not being a fellow of the Institute, acts as a fellow of the Institute;",
+         "pdf_page": 27
+        },
+        {
+         "id": "chartered-accountants-1949/sch1/12/2/2",
+         "kind": "paragraph",
+         "number": "2",
+         "text": "does not supply the information called for, or does not comply with the requirements asked for, by the Institute, Council or any of its Committees, Director (Discipline), Board of Discipline, Disciplinary Committee, Quality Review Board or the Appellate Authority;",
+         "pdf_page": 27
+        },
+        {
+         "id": "chartered-accountants-1949/sch1/12/2/3",
+         "kind": "paragraph",
+         "number": "3",
+         "text": "while inviting professional work from another chartered accountant or while responding to tenders or enquiries or while advertising through a write up or anything as provided for in items (6) and (7) of Part I of this Schedule, gives information knowing it to be false. PART IV Other misconduct in relation to members of the Institute generally A member of the Institute, whether in practice or not, shall be deemed to be guilty of other misconduct, if he—",
+         "pdf_page": 28,
+         "children": [
+          {
+           "id": "chartered-accountants-1949/sch1/12/2/3/1",
+           "kind": "paragraph",
+           "number": "1",
+           "text": "is held guilty by any civil or criminal court for an offence which is punishable with imprisonment for a term not exceeding six months;",
+           "pdf_page": 28
+          },
+          {
+           "id": "chartered-accountants-1949/sch1/12/2/3/2",
+           "kind": "paragraph",
+           "number": "2",
+           "text": "in the opinion of the Council, brings disrepute to the profession or the Institute as a result of his action whether or not related to his professional work.",
+           "pdf_page": 28
+          }
+         ]
+        }
+       ]
+      }
+     ]
     }
    ]
   },
@@ -3863,44 +3822,46 @@
      "kind": "subsection",
      "number": "10",
      "text": "fails to keep moneys of his client other than fees or remuneration or money meant to be expended in a separate banking account or to use such moneys for purposes for which they are intended within a reasonable time. PART II Professional misconduct in relation to members of the Institute generally A member of the Institute, whether in practice or not, shall be deemed to be guilty of professional misconduct, if he—",
-     "pdf_page": 29
-    },
-    {
-     "id": "chartered-accountants-1949/sch2/1-2",
-     "kind": "subsection",
-     "number": "1",
-     "text": "contravenes any of the provisions of this Act or the regulations made thereunder or any guidelines issued by the Council;",
-     "pdf_page": 29
-    },
-    {
-     "id": "chartered-accountants-1949/sch2/2-2",
-     "kind": "subsection",
-     "number": "2",
-     "text": "being an employee of any company, firm or person, discloses confidential information acquired in the course of his employment except as and when required by any law for the time being in force or except as permitted by the employer;",
-     "pdf_page": 29
-    },
-    {
-     "id": "chartered-accountants-1949/sch2/3-2",
-     "kind": "subsection",
-     "number": "3",
-     "text": "includes in any information, statement, return or form to be submitted to the Institute, Council or any of its Committees, Director (Discipline), Board of Discipline, Disciplinary Committee, Quality Review Board or the Appellate Authority any particulars knowing them to be false;",
-     "pdf_page": 29
-    },
-    {
-     "id": "chartered-accountants-1949/sch2/4-2",
-     "kind": "subsection",
-     "number": "4",
-     "text": "defalcates or embezzles moneys received in his professional capacity.",
-     "pdf_page": 29
-    },
-    {
-     "id": "chartered-accountants-1949/sch2/5-2",
-     "kind": "subsection",
-     "number": "5",
-     "text": "acts as an auditor of the company in contravention of the provisions of the Companies Act, 2013 (18 of 2013). PART III Other misconduct in relation to members of the Institute generally A member of the Institute, whether in practice or not, shall be deemed to be guilty of other misconduct, if he is held guilty by any civil or criminal court for an offence which is punishable with imprisonment for a term exceeding six months.",
-     "pdf_page": 30,
-     "amendment_notes": [
-      "Ins. by Act 12 of 2022, s. 37 (w.e.f. 10-5-2022)."
+     "pdf_page": 29,
+     "children": [
+      {
+       "id": "chartered-accountants-1949/sch2/10/1",
+       "kind": "paragraph",
+       "number": "1",
+       "text": "contravenes any of the provisions of this Act or the regulations made thereunder or any guidelines issued by the Council;",
+       "pdf_page": 29
+      },
+      {
+       "id": "chartered-accountants-1949/sch2/10/2",
+       "kind": "paragraph",
+       "number": "2",
+       "text": "being an employee of any company, firm or person, discloses confidential information acquired in the course of his employment except as and when required by any law for the time being in force or except as permitted by the employer;",
+       "pdf_page": 29
+      },
+      {
+       "id": "chartered-accountants-1949/sch2/10/3",
+       "kind": "paragraph",
+       "number": "3",
+       "text": "includes in any information, statement, return or form to be submitted to the Institute, Council or any of its Committees, Director (Discipline), Board of Discipline, Disciplinary Committee, Quality Review Board or the Appellate Authority any particulars knowing them to be false;",
+       "pdf_page": 29
+      },
+      {
+       "id": "chartered-accountants-1949/sch2/10/4",
+       "kind": "paragraph",
+       "number": "4",
+       "text": "defalcates or embezzles moneys received in his professional capacity.",
+       "pdf_page": 29
+      },
+      {
+       "id": "chartered-accountants-1949/sch2/10/5",
+       "kind": "paragraph",
+       "number": "5",
+       "text": "acts as an auditor of the company in contravention of the provisions of the Companies Act, 2013 (18 of 2013). PART III Other misconduct in relation to members of the Institute generally A member of the Institute, whether in practice or not, shall be deemed to be guilty of other misconduct, if he is held guilty by any civil or criminal court for an offence which is punishable with imprisonment for a term exceeding six months.",
+       "pdf_page": 30,
+       "amendment_notes": [
+        "Ins. by Act 12 of 2022, s. 37 (w.e.f. 10-5-2022)."
+       ]
+      }
      ]
     }
    ]

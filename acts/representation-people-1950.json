@@ -444,7 +444,7 @@
      "kind": "section",
      "number": "5",
      "heading": "Parliamentary constituencies",
-     "text": "Omitted by the Representation of the People (Amendment) Act, 1956 (2 of1956), s. 4.",
+     "text": "Omitted by the Representation of the People (Amendment) Act, 1956 (2 of 1956), s. 4.",
      "pdf_page": 8,
      "status": "omitted"
     },
@@ -453,192 +453,200 @@
      "kind": "section",
      "number": "6",
      "heading": "Delimitation of parliamentary constituencies",
-     "text": "Omitted by the Adaptation of Laws (No. 2) Order, 1956. The State Legislative Assemblies",
+     "text": "Omitted by the Adaptation of Laws (No. 2) Order, 1956.",
      "pdf_page": 8,
      "status": "omitted"
     },
     {
-     "id": "representation-people-1950/s7",
-     "kind": "section",
-     "number": "7",
-     "heading": "Total number of seats in Legislative Assemblies and Assembly Constituencies",
+     "id": "representation-people-1950/heading-1",
+     "kind": "heading",
+     "heading": "The State Legislative Assemblies",
      "pdf_page": 8,
-     "amendment_notes": [
-      "Subs. by Act 47 of 1966, s. 4, for sections 7, 8 and 9 (w.e.f. 14-12-1966)."
-     ],
      "children": [
       {
-       "id": "representation-people-1950/s7/1",
-       "kind": "subsection",
-       "number": "1",
-       "text": "Subject to the provisions of sub-sections (1A), (1B) and (1C), the total number of seats in the Legislative Assembly of each State specified in the Second Schedule, to be filled by persons chosen by direct election from Assembly Constituencies, and the number of seats, if any, to be reserved for the Scheduled Castes and for the Scheduled Tribes of the State, shall be as shown in that Schedule:",
+       "id": "representation-people-1950/s7",
+       "kind": "section",
+       "number": "7",
+       "heading": "Total number of seats in Legislative Assemblies and Assembly Constituencies",
        "pdf_page": 8,
        "amendment_notes": [
-        "Subs. by Act 8 of 1980, s. 2, for certain words (w.e.f. 1-9-1979).",
-        "Subs. by Act 38 of 1992, s. 2, for “sub-sections (1A) and (1B)” (w.e.f. 5-12-1992)."
+        "Subs. by Act 47 of 1966, s. 4, for sections 7, 8 and 9 (w.e.f. 14-12-1966)."
        ],
        "children": [
         {
-         "id": "representation-people-1950/s7/1/proviso-1",
-         "kind": "proviso",
-         "text": "Provided that for the period referred to in clause (2) of article 371A, the total number of seats allotted to the Legislative Assembly of the State of Nagaland shall be fifty-two, of which— (a) twelve seats shall be allocated to the Tuensang district and shall be filled by persons chosen by the members of the regional council, referred to in that article, from amongst themselves in such manner as the Governor, after consulting that Council may, by notification in the Official Gazette, specify, and (b) the remaining forty seats shall be filled by persons chosen by direct election from assembly constituencies in the rest of the State.",
+         "id": "representation-people-1950/s7/1",
+         "kind": "subsection",
+         "number": "1",
+         "text": "Subject to the provisions of sub-sections (1A), (1B) and (1C), the total number of seats in the Legislative Assembly of each State specified in the Second Schedule, to be filled by persons chosen by direct election from Assembly Constituencies, and the number of seats, if any, to be reserved for the Scheduled Castes and for the Scheduled Tribes of the State, shall be as shown in that Schedule:",
          "pdf_page": 8,
          "amendment_notes": [
-          "Subs. by Act 61 of 1968, s. 4, for “forty-six” (w.e.f. 31-12-1968).",
-          "Subs. by s. 4, ibid., for “six seats” (w.e.f. 31-12-1968)."
+          "Subs. by Act 8 of 1980, s. 2, for certain words (w.e.f. 1-9-1979).",
+          "Subs. by Act 38 of 1992, s. 2, for “sub-sections (1A) and (1B)” (w.e.f. 5-12-1992)."
+         ],
+         "children": [
+          {
+           "id": "representation-people-1950/s7/1/proviso-1",
+           "kind": "proviso",
+           "text": "Provided that for the period referred to in clause (2) of article 371A, the total number of seats allotted to the Legislative Assembly of the State of Nagaland shall be fifty-two, of which— (a) twelve seats shall be allocated to the Tuensang district and shall be filled by persons chosen by the members of the regional council, referred to in that article, from amongst themselves in such manner as the Governor, after consulting that Council may, by notification in the Official Gazette, specify, and (b) the remaining forty seats shall be filled by persons chosen by direct election from assembly constituencies in the rest of the State.",
+           "pdf_page": 8,
+           "amendment_notes": [
+            "Subs. by Act 61 of 1968, s. 4, for “forty-six” (w.e.f. 31-12-1968).",
+            "Subs. by s. 4, ibid., for “six seats” (w.e.f. 31-12-1968)."
+           ]
+          }
          ]
-        }
-       ]
-      },
-      {
-       "id": "representation-people-1950/s7/1a",
-       "kind": "subsection",
-       "number": "1A",
-       "text": "Notwithstanding anything contained in sub-section (1), the total number of seats in the Legislative Assembly of the State of Sikkim, to be constituted at any time after the commencement of the Representation of the People (Amendment) Act, 1980 (8 of 1980), to be filled by persons chosen by direct election from assembly constituencies shall be thirty-two, of which—",
-       "pdf_page": 9,
-       "amendment_notes": [
-        "Ins. by Act 8 of 1980, s. 2 (w.e.f. 1-9-1979)."
-       ],
-       "children": [
-        {
-         "id": "representation-people-1950/s7/1a/a",
-         "kind": "clause",
-         "number": "a",
-         "text": "twelve seats shall be reserved for Sikkimese of Bhutia-Lepcha origin;",
-         "pdf_page": 9
         },
         {
-         "id": "representation-people-1950/s7/1a/b",
-         "kind": "clause",
-         "number": "b",
-         "text": "two seats shall be reserved for the Scheduled Castes of that State; and",
-         "pdf_page": 9
-        },
-        {
-         "id": "representation-people-1950/s7/1a/c",
-         "kind": "clause",
-         "number": "c",
-         "text": "one seat shall be reserved for the Sanghas referred to in section 25A.",
-         "pdf_page": 9
-        },
-        {
-         "id": "representation-people-1950/s7/1a/explanation-1",
-         "kind": "explanation",
-         "text": "In this sub-section “Bhutia” includes Chumbipa, Dopthapa, Dukpa, Kagatey, Sherpa, Tibetan, Tromopa and Yolmo.",
-         "pdf_page": 9
-        }
-       ]
-      },
-      {
-       "id": "representation-people-1950/s7/1b",
-       "kind": "subsection",
-       "number": "1B",
-       "text": "Notwithstanding anything contained in sub-section (1), in the Legislative Assemblies of the States of Arunachal Pradesh, Meghalaya, Mizoram and Nagaland, to be constituted at any time after the commencement of the Representation of the People (Third Amendment) Act, 1987 (40 of 1987),—",
-       "pdf_page": 9,
-       "amendment_notes": [
-        "Ins. by Act 40 of 1987, s. 2 (w.e.f. 22-9-1987)."
-       ],
-       "children": [
-        {
-         "id": "representation-people-1950/s7/1b/a",
-         "kind": "clause",
-         "number": "a",
-         "text": "fifty-nine seats shall be reserved for the Scheduled Tribes in the Legislative Assembly of the State of Arunachal Pradesh;",
+         "id": "representation-people-1950/s7/1a",
+         "kind": "subsection",
+         "number": "1A",
+         "text": "Notwithstanding anything contained in sub-section (1), the total number of seats in the Legislative Assembly of the State of Sikkim, to be constituted at any time after the commencement of the Representation of the People (Amendment) Act, 1980 (8 of 1980), to be filled by persons chosen by direct election from assembly constituencies shall be thirty-two, of which—",
          "pdf_page": 9,
          "amendment_notes": [
-          "Subs. by Act 10 of 2008, s. 3, for “thirty-nine seats” (w.e.f. 16-4-2008)."
+          "Ins. by Act 8 of 1980, s. 2 (w.e.f. 1-9-1979)."
+         ],
+         "children": [
+          {
+           "id": "representation-people-1950/s7/1a/a",
+           "kind": "clause",
+           "number": "a",
+           "text": "twelve seats shall be reserved for Sikkimese of Bhutia-Lepcha origin;",
+           "pdf_page": 9
+          },
+          {
+           "id": "representation-people-1950/s7/1a/b",
+           "kind": "clause",
+           "number": "b",
+           "text": "two seats shall be reserved for the Scheduled Castes of that State; and",
+           "pdf_page": 9
+          },
+          {
+           "id": "representation-people-1950/s7/1a/c",
+           "kind": "clause",
+           "number": "c",
+           "text": "one seat shall be reserved for the Sanghas referred to in section 25A.",
+           "pdf_page": 9
+          },
+          {
+           "id": "representation-people-1950/s7/1a/explanation-1",
+           "kind": "explanation",
+           "text": "In this sub-section “Bhutia” includes Chumbipa, Dopthapa, Dukpa, Kagatey, Sherpa, Tibetan, Tromopa and Yolmo.",
+           "pdf_page": 9
+          }
          ]
         },
         {
-         "id": "representation-people-1950/s7/1b/b",
-         "kind": "clause",
-         "number": "b",
-         "text": "fifty-five seats shall be reserved for the Scheduled Tribes in the Legislative Assembly of the State of Meghalaya;",
-         "pdf_page": 9
+         "id": "representation-people-1950/s7/1b",
+         "kind": "subsection",
+         "number": "1B",
+         "text": "Notwithstanding anything contained in sub-section (1), in the Legislative Assemblies of the States of Arunachal Pradesh, Meghalaya, Mizoram and Nagaland, to be constituted at any time after the commencement of the Representation of the People (Third Amendment) Act, 1987 (40 of 1987),—",
+         "pdf_page": 9,
+         "amendment_notes": [
+          "Ins. by Act 40 of 1987, s. 2 (w.e.f. 22-9-1987)."
+         ],
+         "children": [
+          {
+           "id": "representation-people-1950/s7/1b/a",
+           "kind": "clause",
+           "number": "a",
+           "text": "fifty-nine seats shall be reserved for the Scheduled Tribes in the Legislative Assembly of the State of Arunachal Pradesh;",
+           "pdf_page": 9,
+           "amendment_notes": [
+            "Subs. by Act 10 of 2008, s. 3, for “thirty-nine seats” (w.e.f. 16-4-2008)."
+           ]
+          },
+          {
+           "id": "representation-people-1950/s7/1b/b",
+           "kind": "clause",
+           "number": "b",
+           "text": "fifty-five seats shall be reserved for the Scheduled Tribes in the Legislative Assembly of the State of Meghalaya;",
+           "pdf_page": 9
+          },
+          {
+           "id": "representation-people-1950/s7/1b/c",
+           "kind": "clause",
+           "number": "c",
+           "text": "thirty-nine seats shall be reserved for the Scheduled Tribes in the Legislative Assembly of the State of Mizoram; and",
+           "pdf_page": 9
+          },
+          {
+           "id": "representation-people-1950/s7/1b/d",
+           "kind": "clause",
+           "number": "d",
+           "text": "fifty-nine seats shall be reserved for the Scheduled Tribes in the Legislative Assembly of the State of Nagaland.",
+           "pdf_page": 9
+          }
+         ]
         },
         {
-         "id": "representation-people-1950/s7/1b/c",
-         "kind": "clause",
-         "number": "c",
-         "text": "thirty-nine seats shall be reserved for the Scheduled Tribes in the Legislative Assembly of the State of Mizoram; and",
-         "pdf_page": 9
+         "id": "representation-people-1950/s7/1c",
+         "kind": "subsection",
+         "number": "1C",
+         "text": "Notwithstanding anything contained in sub-section (1), twenty seats shall be reserved for the Scheduled Tribes in the Legislative Assembly of the State of Tripura to be constituted at any time after the commencement of the Representation of the People (Amendment) Act, 1992 (38 of 1992).",
+         "pdf_page": 9,
+         "amendment_notes": [
+          "Ins. by Act 38 of 1992, s. 2 (w.e.f. 5-12-1992)."
+         ]
         },
         {
-         "id": "representation-people-1950/s7/1b/d",
-         "kind": "clause",
-         "number": "d",
-         "text": "fifty-nine seats shall be reserved for the Scheduled Tribes in the Legislative Assembly of the State of Nagaland.",
-         "pdf_page": 9
+         "id": "representation-people-1950/s7/2",
+         "kind": "subsection",
+         "number": "2",
+         "text": "Every assembly constituency referred to in sub-section (1) or sub-section (1A) shall be a single-member constituency.",
+         "pdf_page": 9,
+         "amendment_notes": [
+          "Subs. by Act 8 of 1980, s. 2, for “in sub-section (1)” (w.e.f. 1-9-1979)."
+         ]
+        },
+        {
+         "id": "representation-people-1950/s7/3",
+         "kind": "subsection",
+         "number": "3",
+         "text": "The extent of each assembly constituency in all the States and Union Territories except the assembly constituencies in the States of Arunachal Pradesh, Assam, Jharkhand, Manipur and Nagaland shall be as determined by the orders of the Delimitation Commission made under the provisions of the Delimitation Act, 2002 (33 of 2002) and the extent of each assembly constituency in the States of Arunachal Pradesh, Assam, Jharkhand, Manipur and Nagaland shall be as provided for in the Delimitation of Parliamentary and Assembly Constituencies Order, 2008 having regard to the provisions of sections 10A and 10B of the Delimitation Act, 2002 (33 of 2002).",
+         "pdf_page": 9,
+         "amendment_notes": [
+          "Subs. by Act 10 of 2008, s. 3, for sub-section (3) (w.e.f. 16-4-2008)."
+         ]
         }
        ]
       },
       {
-       "id": "representation-people-1950/s7/1c",
-       "kind": "subsection",
-       "number": "1C",
-       "text": "Notwithstanding anything contained in sub-section (1), twenty seats shall be reserved for the Scheduled Tribes in the Legislative Assembly of the State of Tripura to be constituted at any time after the commencement of the Representation of the People (Amendment) Act, 1992 (38 of 1992).",
+       "id": "representation-people-1950/s7a",
+       "kind": "section",
+       "number": "7A",
+       "heading": "Total number of seats in the Legislative Assembly of Sikkim and Assembly Constituencies",
        "pdf_page": 9,
        "amendment_notes": [
-        "Ins. by Act 38 of 1992, s. 2 (w.e.f. 5-12-1992)."
-       ]
-      },
-      {
-       "id": "representation-people-1950/s7/2",
-       "kind": "subsection",
-       "number": "2",
-       "text": "Every assembly constituency referred to in sub-section (1) or sub-section (1A) shall be a single-member constituency.",
-       "pdf_page": 9,
-       "amendment_notes": [
-        "Subs. by Act 8 of 1980, s. 2, for “in sub-section (1)” (w.e.f. 1-9-1979)."
-       ]
-      },
-      {
-       "id": "representation-people-1950/s7/3",
-       "kind": "subsection",
-       "number": "3",
-       "text": "The extent of each assembly constituency in all the States and Union Territories except the assembly constituencies in the States of Arunachal Pradesh, Assam, Jharkhand, Manipur and Nagaland shall be as determined by the orders of the Delimitation Commission made under the provisions of the Delimitation Act, 2002 (33 of 2002) and the extent of each assembly constituency in the States of Arunachal Pradesh, Assam, Jharkhand, Manipur and Nagaland shall be as provided for in the Delimitation of Parliamentary and Assembly Constituencies Order, 2008 having regard to the provisions of sections 10A and 10B of the Delimitation Act, 2002 (33 of 2002).",
-       "pdf_page": 9,
-       "amendment_notes": [
-        "Subs. by Act 10 of 2008, s. 3, for sub-section (3) (w.e.f. 16-4-2008)."
+        "Ins. by Act 10 of 1976, s. 2 and the Schedule (w.e.f. 9-9-1975)."
+       ],
+       "children": [
+        {
+         "id": "representation-people-1950/s7a/1",
+         "kind": "subsection",
+         "number": "1",
+         "text": "Notwithstanding anything contained in section 7, in the Legislative Assembly of the State of Sikkim [deemed under the Constitution (Thirty-sixth Amendment) Act, 1975 to be the Legislative Assembly of that State duly constituted], the total number of seats to be filled by persons chosen by direct election from Assembly constituencies shall be 32.",
+         "pdf_page": 9
+        },
+        {
+         "id": "representation-people-1950/s7a/2",
+         "kind": "subsection",
+         "number": "2",
+         "text": "Every Assembly constituency referred to in sub-section (1) shall be a single-member constituency.",
+         "pdf_page": 10
+        },
+        {
+         "id": "representation-people-1950/s7a/3",
+         "kind": "subsection",
+         "number": "3",
+         "text": "In the Legislative Assembly so deemed to be duly constituted, the extent of each constituency and the reservation of seats shall be as provided for immediately before the commencement of the Constitution (Thirty-sixth Amendment) Act, 1975.",
+         "pdf_page": 10
+        }
        ]
       }
      ]
     },
     {
-     "id": "representation-people-1950/s7a",
-     "kind": "section",
-     "number": "7A",
-     "heading": "Total number of seats in the Legislative Assembly of Sikkim and Assembly Constituencies",
-     "pdf_page": 9,
-     "amendment_notes": [
-      "Ins. by Act 10 of 1976, s. 2 and the Schedule (w.e.f. 9-9-1975)."
-     ],
-     "children": [
-      {
-       "id": "representation-people-1950/s7a/1",
-       "kind": "subsection",
-       "number": "1",
-       "text": "Notwithstanding anything contained in section 7, in the Legislative Assembly of the State of Sikkim [deemed under the Constitution (Thirty-sixth Amendment) Act, 1975 to be the Legislative Assembly of that State duly constituted], the total number of seats to be filled by persons chosen by direct election from Assembly constituencies shall be 32.",
-       "pdf_page": 9
-      },
-      {
-       "id": "representation-people-1950/s7a/2",
-       "kind": "subsection",
-       "number": "2",
-       "text": "Every Assembly constituency referred to in sub-section (1) shall be a single-member constituency.",
-       "pdf_page": 10
-      },
-      {
-       "id": "representation-people-1950/s7a/3",
-       "kind": "subsection",
-       "number": "3",
-       "text": "In the Legislative Assembly so deemed to be duly constituted, the extent of each constituency and the reservation of seats shall be as provided for immediately before the commencement of the Constitution (Thirty-sixth Amendment) Act, 1975.",
-       "pdf_page": 10
-      }
-     ]
-    },
-    {
-     "id": "representation-people-1950/heading-1",
+     "id": "representation-people-1950/heading-2",
      "kind": "heading",
      "heading": "The Delimitation of Parliamentary and Assembly Constituencies Order",
      "pdf_page": 10,
@@ -920,7 +928,7 @@
      ]
     },
     {
-     "id": "representation-people-1950/heading-2",
+     "id": "representation-people-1950/heading-3",
      "kind": "heading",
      "heading": "The State Legislative Councils",
      "pdf_page": 12,
@@ -1009,7 +1017,7 @@
      ]
     },
     {
-     "id": "representation-people-1950/heading-3",
+     "id": "representation-people-1950/heading-4",
      "kind": "heading",
      "heading": "Provisions as to orders delimiting constituencies",
      "pdf_page": 12,
@@ -1903,7 +1911,7 @@
      "kind": "section",
      "number": "26",
      "heading": "Preparation of electoral rolls for Assembly constituencies",
-     "text": "Omitted by the Representation of the People (Amendment) Act, 1956 (2 of1956), s. 17.",
+     "text": "Omitted by the Representation of the People (Amendment) Act, 1956 (2 of 1956), s. 17.",
      "pdf_page": 19,
      "status": "omitted"
     },
@@ -2510,40 +2518,9 @@
    "id": "representation-people-1950/sch3",
    "kind": "schedule",
    "number": "3",
-   "text": "(See section 10) Allocation of Seats in the Legislative Councils Name of State Total number of Number to be elected or nominated under article 171(3) seats Sub-clause Sub-clause Sub-clause Sub-clause Sub-clause",
+   "text": "(See section 10) Allocation of Seats in the Legislative Councils Name of State Total number of Number to be elected or nominated under article 171(3) seats Sub-clause Sub-clause Sub-clause Sub-clause Sub-clause (a) (b) (c) (d) (e) 1 2 3 4 5 6 7",
    "pdf_page": 27,
    "children": [
-    {
-     "id": "representation-people-1950/sch3/a",
-     "kind": "clause",
-     "number": "a",
-     "pdf_page": 27
-    },
-    {
-     "id": "representation-people-1950/sch3/b",
-     "kind": "clause",
-     "number": "b",
-     "pdf_page": 27
-    },
-    {
-     "id": "representation-people-1950/sch3/c",
-     "kind": "clause",
-     "number": "c",
-     "pdf_page": 27
-    },
-    {
-     "id": "representation-people-1950/sch3/d",
-     "kind": "clause",
-     "number": "d",
-     "pdf_page": 27
-    },
-    {
-     "id": "representation-people-1950/sch3/e",
-     "kind": "clause",
-     "number": "e",
-     "text": "1 2 3 4 5 6 7",
-     "pdf_page": 27
-    },
     {
      "id": "representation-people-1950/sch3/1",
      "kind": "entry",
@@ -2685,7 +2662,7 @@
    "id": "representation-people-1950/sch6",
    "kind": "schedule",
    "number": "6",
-   "text": "[THE SIXTH SCHEDULE.] Omitted by the Representation of the People (Amendment) Act, 1956 (2 of1956), s. 27.",
+   "text": "[THE SIXTH SCHEDULE.] Omitted by the Representation of the People (Amendment) Act, 1956 (2 of 1956), s. 27.",
    "pdf_page": 31,
    "status": "omitted"
   },

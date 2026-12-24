@@ -444,60 +444,60 @@
        "pdf_page": 6,
        "amendment_notes": [
         "Subs. by Act 68 of 1976, s. 2, for cl. (ii) (w.e.f. 27-5-1976)."
-       ]
-      },
-      {
-       "id": "hindu-marriage-1955/s5/a",
-       "kind": "clause",
-       "number": "a",
-       "text": "is incapable of giving a valid consent to it in consequence of unsoundness of mind; or",
-       "pdf_page": 6
-      },
-      {
-       "id": "hindu-marriage-1955/s5/b",
-       "kind": "clause",
-       "number": "b",
-       "text": "though capable of giving a valid consent, has been suffering from mental disorder of such a kind or to such an extent as to be unfit for marriage and the procreation of children; or",
-       "pdf_page": 7
-      },
-      {
-       "id": "hindu-marriage-1955/s5/c",
-       "kind": "clause",
-       "number": "c",
-       "text": "has been subject to recurrent attacks of insanity ;",
-       "pdf_page": 7,
-       "amendment_notes": [
-        "The words “or epilepsy” omitted by Act 39 of 1999, s. 2 (w.e.f. 29-12-1999)."
        ],
        "children": [
         {
-         "id": "hindu-marriage-1955/s5/c/iii",
-         "kind": "subclause",
-         "number": "iii",
-         "text": "the bridegroom has completed the age of twenty-one years and the bride, the age of eighteen years at the time of the marriage;",
-         "pdf_page": 7,
-         "amendment_notes": [
-          "Subs. by Act 2 of 1978, s. 6 and Sch. for “elighteen years” (w.e.f. 1-10-1978).",
-          "Subs. by s. 6 and Sch., ibid., for “fifteen years” (w.e.f. 1-10-1978)."
-         ]
+         "id": "hindu-marriage-1955/s5/ii/a",
+         "kind": "paragraph",
+         "number": "a",
+         "text": "is incapable of giving a valid consent to it in consequence of unsoundness of mind; or",
+         "pdf_page": 6
         },
         {
-         "id": "hindu-marriage-1955/s5/c/iv",
-         "kind": "subclause",
-         "number": "iv",
-         "text": "the parties are not within the degrees of prohibited relationship unless the custom or usage governing each of them permits of a marriage between the two;",
+         "id": "hindu-marriage-1955/s5/ii/b",
+         "kind": "paragraph",
+         "number": "b",
+         "text": "though capable of giving a valid consent, has been suffering from mental disorder of such a kind or to such an extent as to be unfit for marriage and the procreation of children; or",
          "pdf_page": 7
         },
         {
-         "id": "hindu-marriage-1955/s5/c/v",
-         "kind": "subclause",
-         "number": "v",
-         "text": "the parties are not sapindas of each other, unless the custom or usage governing each of them permits of a marriage between the two;",
+         "id": "hindu-marriage-1955/s5/ii/c",
+         "kind": "paragraph",
+         "number": "c",
+         "text": "has been subject to recurrent attacks of insanity ;",
          "pdf_page": 7,
          "amendment_notes": [
-          "Clause (vi) omitted by s. 6 and Sch., ibid. (w.e.f. 1-10-1978)."
+          "The words “or epilepsy” omitted by Act 39 of 1999, s. 2 (w.e.f. 29-12-1999)."
          ]
         }
+       ]
+      },
+      {
+       "id": "hindu-marriage-1955/s5/iii",
+       "kind": "subclause",
+       "number": "iii",
+       "text": "the bridegroom has completed the age of twenty-one years and the bride, the age of eighteen years at the time of the marriage;",
+       "pdf_page": 7,
+       "amendment_notes": [
+        "Subs. by Act 2 of 1978, s. 6 and Sch. for “elighteen years” (w.e.f. 1-10-1978).",
+        "Subs. by s. 6 and Sch., ibid., for “fifteen years” (w.e.f. 1-10-1978)."
+       ]
+      },
+      {
+       "id": "hindu-marriage-1955/s5/iv",
+       "kind": "subclause",
+       "number": "iv",
+       "text": "the parties are not within the degrees of prohibited relationship unless the custom or usage governing each of them permits of a marriage between the two;",
+       "pdf_page": 7
+      },
+      {
+       "id": "hindu-marriage-1955/s5/v",
+       "kind": "subclause",
+       "number": "v",
+       "text": "the parties are not sapindas of each other, unless the custom or usage governing each of them permits of a marriage between the two;",
+       "pdf_page": 7,
+       "amendment_notes": [
+        "Clause (vi) omitted by s. 6 and Sch., ibid. (w.e.f. 1-10-1978)."
        ]
       }
      ]
@@ -798,7 +798,7 @@
         },
         {
          "id": "hindu-marriage-1955/s13/1/ia",
-         "kind": "clause",
+         "kind": "subclause",
          "number": "ia",
          "text": "has, after the solemnization of the marriage, treated the petitioner with cruelty; or",
          "pdf_page": 9
@@ -876,7 +876,7 @@
          "id": "hindu-marriage-1955/s13/1a/ii",
          "kind": "subclause",
          "number": "ii",
-         "text": "that there has been no restitution ofconjugal rights as between the parties to the marriage for a period of one year or upwards after the passing of a decree for restitution of conjugal rights in a proceeding to which they were parties.",
+         "text": "that there has been no restitution of conjugal rights as between the parties to the marriage for a period of one year or upwards after the passing of a decree for restitution of conjugal rights in a proceeding to which they were parties.",
          "pdf_page": 9,
          "amendment_notes": [
           "Subs. by Act 68 of 1976, s. 7, for “two years” (w.e.f. 27-5-1976)."
@@ -1148,22 +1148,20 @@
       },
       {
        "id": "hindu-marriage-1955/s19/iiia",
-       "kind": "clause",
+       "kind": "subclause",
        "number": "iiia",
        "text": "in case the wife is the petitioner, where she is residing on the date of presentation of the petition, or",
        "pdf_page": 12,
        "amendment_notes": [
         "Ins. by Act 50 of 2003, s. 4 (w.e.f. 23-12-2003)."
-       ],
-       "children": [
-        {
-         "id": "hindu-marriage-1955/s19/iiia/iv",
-         "kind": "subclause",
-         "number": "iv",
-         "text": "the petitioner is residing at the time of the presentation of the petition, in a case where the respondent is at that time, residing outside the territories to which this Act extends, or has not been heard of as being alive for a period of seven years or more by those persons who would naturally have heard of him if he were alive.",
-         "pdf_page": 12
-        }
        ]
+      },
+      {
+       "id": "hindu-marriage-1955/s19/iv",
+       "kind": "subclause",
+       "number": "iv",
+       "text": "the petitioner is residing at the time of the presentation of the petition, in a case where the respondent is at that time, residing outside the territories to which this Act extends, or has not been heard of as being alive for a period of seven years or more by those persons who would naturally have heard of him if he were alive.",
+       "pdf_page": 12
       }
      ]
     },
@@ -1632,7 +1630,7 @@
      "kind": "section",
      "number": "30",
      "heading": "Repeals",
-     "text": "Rep. by the Repealing and Amending Act, 1960 (58 of1960), s. 2 and the First Schedule (w.e.f. 26-12-1960).",
+     "text": "Rep. by the Repealing and Amending Act, 1960 (58 of 1960), s. 2 and the First Schedule (w.e.f. 26-12-1960).",
      "pdf_page": 16,
      "status": "repealed"
     }

@@ -606,21 +606,23 @@
          "kind": "subclause",
          "number": "iii",
          "text": "non-compliance, on the part of one or more vessels, with the collision regulations made in pursuance of section 285 of the Merchant Shipping Act, 1958 (44 of 1958), the High Court shall not entertain any action under this section against any defendant unless—",
-         "pdf_page": 7
-        },
-        {
-         "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s7/1/a",
-         "kind": "clause",
-         "number": "a",
-         "text": "the cause of action, wholly or in part, arises in India; or",
-         "pdf_page": 7
-        },
-        {
-         "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s7/1/b",
-         "kind": "clause",
-         "number": "b",
-         "text": "the defendant, at the time of commencement of the action by the High Court, actually and voluntarily resides or carries on business or personally works for gain in India:",
-         "pdf_page": 7
+         "pdf_page": 7,
+         "children": [
+          {
+           "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s7/1/iii/a",
+           "kind": "paragraph",
+           "number": "a",
+           "text": "the cause of action, wholly or in part, arises in India; or",
+           "pdf_page": 7
+          },
+          {
+           "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s7/1/iii/b",
+           "kind": "paragraph",
+           "number": "b",
+           "text": "the defendant, at the time of commencement of the action by the High Court, actually and voluntarily resides or carries on business or personally works for gain in India:",
+           "pdf_page": 7
+          }
+         ]
         },
         {
          "id": "admiralty-jurisdiction-settlement-maritime-claims-2017/s7/1/proviso-1",

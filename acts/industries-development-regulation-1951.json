@@ -375,53 +375,55 @@
        "pdf_page": 6,
        "amendment_notes": [
         "Ins. by Act 26 of 1953, s. 2 (w.e.f. 1-10-1953)."
+       ],
+       "children": [
+        {
+         "id": "industries-development-regulation-1951/s3/bb/a",
+         "kind": "paragraph",
+         "number": "a",
+         "text": "in the case of an industrial undertaking pertaining to any of the industries specified in the First Schedule as originally enacted, an industrial undertaking which was in existence on the commencement of this Act or for the establishment of which effective steps had been taken before such commencement, and",
+         "pdf_page": 6
+        },
+        {
+         "id": "industries-development-regulation-1951/s3/bb/b",
+         "kind": "paragraph",
+         "number": "b",
+         "text": "in the case of an industrial undertaking pertaining to any of the industries added to the First Schedule by an amendment thereof, an industrial undertaking which is in existence on the coming into force of such amendment or for the establishment of which effective steps had been taken before the coming into force of such amendment;",
+         "pdf_page": 6
+        },
+        {
+         "id": "industries-development-regulation-1951/s3/bb/c",
+         "kind": "paragraph",
+         "number": "c",
+         "text": "“factory” means any premises, including the precincts thereof, in any part of which a manufacturing process is being carried on or is ordinarily so carried on—",
+         "pdf_page": 7,
+         "children": [
+          {
+           "id": "industries-development-regulation-1951/s3/bb/c/i",
+           "kind": "paragraph",
+           "number": "i",
+           "text": "with the aid of power, provided that fifty or more workers are working or were working thereon on any day of the preceding twelve months; or",
+           "pdf_page": 7
+          },
+          {
+           "id": "industries-development-regulation-1951/s3/bb/c/ii",
+           "kind": "paragraph",
+           "number": "ii",
+           "text": "without the aid of power, provided that one hundred or more workers are working or were working thereon on any day of the preceding twelve months and provided further that in no part of such premises any manufacturing process is being carried on with the aid of power;",
+           "pdf_page": 7
+          }
+         ]
+        }
        ]
       },
       {
-       "id": "industries-development-regulation-1951/s3/a-2",
+       "id": "industries-development-regulation-1951/s3/cc",
        "kind": "clause",
-       "number": "a",
-       "text": "in the case of an industrial undertaking pertaining to any of the industries specified in the First Schedule as originally enacted, an industrial undertaking which was in existence on the commencement ofthis Act or for the establishment of which effective steps had been taken before such commencement, and",
-       "pdf_page": 6
-      },
-      {
-       "id": "industries-development-regulation-1951/s3/b-2",
-       "kind": "clause",
-       "number": "b",
-       "text": "in the case of an industrial undertaking pertaining to any of the industries added to the First Schedule by an amendment thereof, an industrial undertaking which is in existence on the coming into force of such amendment or for the establishment of which effective steps had been taken before the coming into force of such amendment;",
-       "pdf_page": 6
-      },
-      {
-       "id": "industries-development-regulation-1951/s3/c",
-       "kind": "clause",
-       "number": "c",
-       "text": "“factory” means any premises, including the precincts thereof, in any part of which a manufacturing process is being carried on or is ordinarily so carried on—",
+       "number": "cc",
+       "text": "“High Court” means the High Court having jurisdiction in relation to the place at which the registered office of a company is situate;",
        "pdf_page": 7,
-       "children": [
-        {
-         "id": "industries-development-regulation-1951/s3/c/i",
-         "kind": "subclause",
-         "number": "i",
-         "text": "with the aid of power, provided that fifty or more workers are working or were working thereon on any day of the preceding twelve months; or",
-         "pdf_page": 7
-        },
-        {
-         "id": "industries-development-regulation-1951/s3/c/ii",
-         "kind": "subclause",
-         "number": "ii",
-         "text": "without the aid of power, provided that one hundred or more workers are working or were working thereon on any day of the preceding twelve months and provided further that in no part of such premises any manufacturing process is being carried on with the aid of power;",
-         "pdf_page": 7
-        },
-        {
-         "id": "industries-development-regulation-1951/s3/c/cc",
-         "kind": "subclause",
-         "number": "cc",
-         "text": "“High Court” means the High Court having jurisdiction in relation to the place at which the registered office of a company is situate;",
-         "pdf_page": 7,
-         "amendment_notes": [
-          "Ins. by Act 72 of 1971, s. 2 (w.e.f. 1-11-1971)."
-         ]
-        }
+       "amendment_notes": [
+        "Ins. by Act 72 of 1971, s. 2 (w.e.f. 1-11-1971)."
        ]
       },
       {
@@ -439,21 +441,23 @@
        "pdf_page": 7,
        "amendment_notes": [
         "Ins. by Act 26 of 1953, s. 2 (w.e.f. 1-10-1953)."
+       ],
+       "children": [
+        {
+         "id": "industries-development-regulation-1951/s3/dd/a",
+         "kind": "paragraph",
+         "number": "a",
+         "text": "any article which falls under an item in the First Schedule other than the item under which articles ordinarily manufactured or produced in the industrial undertaking at the date of registration or issue of the licence or permission, as the case may be, fall;",
+         "pdf_page": 7
+        },
+        {
+         "id": "industries-development-regulation-1951/s3/dd/b",
+         "kind": "paragraph",
+         "number": "b",
+         "text": "any article which bears a mark as defined in the Trade Marks Act, 1940 (5 of 1940), or which is the subject of a patent, if at the date of registration or issue of the licence or permission, as the case may be, the industrial undertaking was not manufacturing or producing such article bearing that mark or which is the subject of that patent;",
+         "pdf_page": 7
+        }
        ]
-      },
-      {
-       "id": "industries-development-regulation-1951/s3/a-3",
-       "kind": "clause",
-       "number": "a",
-       "text": "any article which falls under an item in the First Schedule other than the item under which articles ordinarily manufactured or produced in the industrial undertaking at the date of registration or issue of the licence or permission, as the case may be, fall;",
-       "pdf_page": 7
-      },
-      {
-       "id": "industries-development-regulation-1951/s3/b-3",
-       "kind": "clause",
-       "number": "b",
-       "text": "any article which bears a mark as defined in the Trade Marks Act, 1940 (5 of1940), or which is the subject of a patent, if at the date of registrationor issue of the licence or permission, as the case may be, the industrial undertaking was not manufacturing or producing such article bearing that mark or which is the subject of that patent;",
-       "pdf_page": 7
       },
       {
        "id": "industries-development-regulation-1951/s3/e",
@@ -504,7 +508,7 @@
        "id": "industries-development-regulation-1951/s3/k",
        "kind": "clause",
        "number": "k",
-       "text": "words and expressions used herein but not defined in this Act and defined in the Companies Act, 1956 (1 of1956), have the meanings respectively assigned to them in that Act.",
+       "text": "words and expressions used herein but not defined in this Act and defined in the Companies Act, 1956 (1 of 1956), have the meanings respectively assigned to them in that Act.",
        "pdf_page": 7,
        "amendment_notes": [
         "Ins. by Act 72 of 1971, s. 2 (w.e.f. 1-11-1971).",
@@ -518,7 +522,7 @@
      "kind": "section",
      "number": "4",
      "heading": "Saving",
-     "text": "Omitted by the Industries (Development and Regulation) Amendment Act, 1953 (26 of1953), s. 3 (w.e.f. 1-10-1953).",
+     "text": "Omitted by the Industries (Development and Regulation) Amendment Act, 1953 (26 of 1953), s. 3 (w.e.f. 1-10-1953).",
      "pdf_page": 7,
      "status": "omitted"
     }
@@ -1339,7 +1343,7 @@
      "kind": "section",
      "number": "17",
      "heading": "Special provisions for direct control by Central Government in certain cases",
-     "text": "Omitted by the Industries (Development and Regulation) Amendment Act, 1953 (26 of1953), s. 12 (w.e.f. 1-10-1953).",
+     "text": "Omitted by the Industries (Development and Regulation) Amendment Act, 1953 (26 of 1953), s. 12 (w.e.f. 1-10-1953).",
      "pdf_page": 14,
      "status": "omitted"
     },
@@ -1823,7 +1827,7 @@
         {
          "id": "industries-development-regulation-1951/s18fb/2/proviso-1",
          "kind": "proviso",
-         "text": "Provided that no such notified order shall, in any case, remain in force— (a) after the expiry of the period for which the management of the industrial undertaking was taken over under section 18A, section 18AA or section 18FA, or (b) for more thaneight years in the aggregate from the date of issue of the first notified order, whichever is earlier.",
+         "text": "Provided that no such notified order shall, in any case, remain in force— (a) after the expiry of the period for which the management of the industrial undertaking was taken over under section 18A, section 18AA or section 18FA, or (b) for more than eight years in the aggregate from the date of issue of the first notified order, whichever is earlier.",
          "pdf_page": 19,
          "amendment_notes": [
           "Subs. by Act 17 of 1979, s. 2, for “five years” (w.e.f. 30-12-1978)."
@@ -1842,16 +1846,9 @@
        "id": "industries-development-regulation-1951/s18fb/4",
        "kind": "subsection",
        "number": "4",
-       "text": "Any remedy for the enforcement of any right, privilege, obligation or liability referred to in clause",
+       "text": "Any remedy for the enforcement of any right, privilege, obligation or liability referred to in clause (b) of sub-section (1) and suspended or modified by a notified order made under that sub-section shall, in accordance with the terms of the notified order, remain suspended or modified, and all proceedings relating thereto pending before any court, tribunal, officer or other authority shall accordingly remain stayed or be continued subject to such adaptations, so, however, that on the notified order ceasing to have effect—",
        "pdf_page": 19,
        "children": [
-        {
-         "id": "industries-development-regulation-1951/s18fb/4/b",
-         "kind": "clause",
-         "number": "b",
-         "text": "of sub-section (1) and suspended or modified by a notified order made under that sub-section shall, in accordance with the terms of the notified order, remain suspended or modified, and all proceedings relating thereto pending before any court, tribunal, officer or other authority shall accordingly remain stayed or be continued subject to such adaptations, so, however, that on the notified order ceasing to have effect—",
-         "pdf_page": 19
-        },
         {
          "id": "industries-development-regulation-1951/s18fb/4/a",
          "kind": "clause",
@@ -1860,7 +1857,7 @@
          "pdf_page": 19
         },
         {
-         "id": "industries-development-regulation-1951/s18fb/4/b-2",
+         "id": "industries-development-regulation-1951/s18fb/4/b",
          "kind": "clause",
          "number": "b",
          "text": "any proceeding so remaining stayed shall be proceeded with, subject to the provisions of any law which may then be in force, from the stage which had been reached when the proceedings became stayed.",
@@ -2142,17 +2139,8 @@
        "id": "industries-development-regulation-1951/s18fe/9",
        "kind": "subsection",
        "number": "9",
-       "text": "When an industrial undertaking is sold to any person under sub-section (6), or purchased by the Central Government under sub-section (7), there shall be transferred to and vested in the purchaser, free from all incumbrances, all such assets relating to the industrial undertaking as are referred to in sub-clause",
-       "pdf_page": 21,
-       "children": [
-        {
-         "id": "industries-development-regulation-1951/s18fe/9/i",
-         "kind": "subclause",
-         "number": "i",
-         "text": "of clause (a) of section 18FG and existing at the time of the sale or purchase.",
-         "pdf_page": 22
-        }
-       ]
+       "text": "When an industrial undertaking is sold to any person under sub-section (6), or purchased by the Central Government under sub-section (7), there shall be transferred to and vested in the purchaser, free from all incumbrances, all such assets relating to the industrial undertaking as are referred to in sub-clause (i) of clause (a) of section 18FG and existing at the time of the sale or purchase.",
+       "pdf_page": 21
       }
      ]
     },
@@ -2255,84 +2243,84 @@
          "kind": "clause",
          "number": "h",
          "text": "the allotment to the members of the company for shares held by them therein before its reconstruction [whether their interest in such shares has been reduced under clause (f) or not], of shares in the company on its reconstruction and where it is not possible to allot shares to any members, the payment in cash to those members in full satisfaction of their claim—",
-         "pdf_page": 22
-        }
-       ]
-      },
-      {
-       "id": "industries-development-regulation-1951/s18ff/1-2",
-       "kind": "subsection",
-       "number": "1",
-       "text": "in respect of their interest in shares in the company before its reconstruction; or",
-       "pdf_page": 22
-      },
-      {
-       "id": "industries-development-regulation-1951/s18ff/2-2",
-       "kind": "subsection",
-       "number": "2",
-       "text": "where such interest has been reduced under clause (f), in respect of their interest in shares as so reduced;",
-       "pdf_page": 22,
-       "children": [
+         "pdf_page": 22,
+         "children": [
+          {
+           "id": "industries-development-regulation-1951/s18ff/2/h/1",
+           "kind": "paragraph",
+           "number": "1",
+           "text": "in respect of their interest in shares in the company before its reconstruction; or",
+           "pdf_page": 22
+          },
+          {
+           "id": "industries-development-regulation-1951/s18ff/2/h/2",
+           "kind": "paragraph",
+           "number": "2",
+           "text": "where such interest has been reduced under clause (f), in respect of their interest in shares as so reduced;",
+           "pdf_page": 22
+          }
+         ]
+        },
         {
-         "id": "industries-development-regulation-1951/s18ff/2-2/i",
-         "kind": "subclause",
+         "id": "industries-development-regulation-1951/s18ff/2/i",
+         "kind": "clause",
          "number": "i",
          "text": "the offer by the Central Government to acquire by negotiations with the members of the company their respective shares on payment in cash to those members who may volunteer to sell their shares to the Central Government in full satisfaction of their claim—",
-         "pdf_page": 22
-        }
-       ]
-      },
-      {
-       "id": "industries-development-regulation-1951/s18ff/1-3",
-       "kind": "subsection",
-       "number": "1",
-       "text": "in respect of their interest in shares in the company before its reconstruction; or",
-       "pdf_page": 22
-      },
-      {
-       "id": "industries-development-regulation-1951/s18ff/2-3",
-       "kind": "subsection",
-       "number": "2",
-       "text": "where such interest has been reduced under clause (f), in respect of their interest in shares as so reduced;",
-       "pdf_page": 23,
-       "children": [
+         "pdf_page": 22,
+         "children": [
+          {
+           "id": "industries-development-regulation-1951/s18ff/2/i/1",
+           "kind": "paragraph",
+           "number": "1",
+           "text": "in respect of their interest in shares in the company before its reconstruction; or",
+           "pdf_page": 22
+          },
+          {
+           "id": "industries-development-regulation-1951/s18ff/2/i/2",
+           "kind": "paragraph",
+           "number": "2",
+           "text": "where such interest has been reduced under clause (f), in respect of their interest in shares as so reduced;",
+           "pdf_page": 23
+          }
+         ]
+        },
         {
-         "id": "industries-development-regulation-1951/s18ff/2-3/j",
+         "id": "industries-development-regulation-1951/s18ff/2/j",
          "kind": "clause",
          "number": "j",
          "text": "the conversion of any debentures issued by the company after the taking over of the management of the company under section 18A or section 18AA or section 18FA or of any loans obtained by the company after that date or of any part of such debentures or loans, into shares in the company and the allotment of those shares to such debenture-holders or creditors, as the case may be;",
          "pdf_page": 23
         },
         {
-         "id": "industries-development-regulation-1951/s18ff/2-3/k",
+         "id": "industries-development-regulation-1951/s18ff/2/k",
          "kind": "clause",
          "number": "k",
          "text": "the increase of the capital of the company by the issue of new shares and the allotment of such new shares to the Central Government;",
          "pdf_page": 23
         },
         {
-         "id": "industries-development-regulation-1951/s18ff/2-3/l",
+         "id": "industries-development-regulation-1951/s18ff/2/l",
          "kind": "clause",
          "number": "l",
          "text": "the continuance of the services of such of the employees of the company as the Central Government may specify in the scheme in the company itself, on its reconstruction, on such terms and conditions as the Central Government thinks fit;",
          "pdf_page": 23
         },
         {
-         "id": "industries-development-regulation-1951/s18ff/2-3/m",
+         "id": "industries-development-regulation-1951/s18ff/2/m",
          "kind": "clause",
          "number": "m",
          "text": "notwithstanding anything contained in clause (l), where any employees of the company whose services have been continued under clause (l) have, by notice in writing given to the company at any time before the expiry of one month next following the date on which the scheme is sanctioned by the High Court, intimated their intention of not becoming employees of the company, on its reconstruction, the payment to such employees and to other employees whose services have not been continued on the reconstruction of the company, of compensation, if any, to which they are entitled under the Industrial Disputes Act, 1947 (14 of 1947), and such pension, gratuity, provident fund and other retirement benefits ordinarily admissible to them under the rules or authorisations of the company immediately before the date of its reconstruction;",
          "pdf_page": 23
         },
         {
-         "id": "industries-development-regulation-1951/s18ff/2-3/n",
+         "id": "industries-development-regulation-1951/s18ff/2/n",
          "kind": "clause",
          "number": "n",
          "text": "any other terms and conditions for the reconstruction of the company;",
          "pdf_page": 23
         },
         {
-         "id": "industries-development-regulation-1951/s18ff/2-3/o",
+         "id": "industries-development-regulation-1951/s18ff/2/o",
          "kind": "clause",
          "number": "o",
          "text": "such incidental, consequential and supplemental matters as are necessary to secure that the reconstruction of the company shall be fully and effectively carried out.",
@@ -2742,39 +2730,30 @@
          "id": "industries-development-regulation-1951/s24/1/i",
          "kind": "subclause",
          "number": "i",
-         "text": "the provisions of sub-section (1) or sub-section (4) of section 10 or of sub-section (1) of section 11 or of section 11A or of sub-section (1) of section 13 or of sub-sections (2), (2A), (2D),",
+         "text": "the provisions of sub-section (1) or sub-section (4) of section 10 or of sub-section (1) of section 11 or of section 11A or of sub-section (1) of section 13 or of sub-sections (2), (2A), (2D), (2F) and (2G) of section 29B, or",
          "pdf_page": 26,
          "amendment_notes": [
           "Ins. by Act 67 of 1973, s. 3 (w.e.f. 7-2-1974).",
           "Ins. by Act 71 of 1956, s. 4 (w.e.f. 1-3-1957).",
           "Subs. by Act 4 of 1984, s. 4, for “sub-section (2) of section 29B” (w.e.f. 12-1-1984)."
          ]
-        }
-       ]
-      },
-      {
-       "id": "industries-development-regulation-1951/s24/2f",
-       "kind": "subsection",
-       "number": "2F",
-       "text": "and (2G) of section 29B, or",
-       "pdf_page": 26,
-       "children": [
+        },
         {
-         "id": "industries-development-regulation-1951/s24/2f/ii",
+         "id": "industries-development-regulation-1951/s24/1/ii",
          "kind": "subclause",
          "number": "ii",
          "text": "any direction issued under section 16 or sub-section (3) of section 18B, or",
          "pdf_page": 26
         },
         {
-         "id": "industries-development-regulation-1951/s24/2f/iii",
+         "id": "industries-development-regulation-1951/s24/1/iii",
          "kind": "subclause",
          "number": "iii",
          "text": "any order made under section 18G, or",
          "pdf_page": 26
         },
         {
-         "id": "industries-development-regulation-1951/s24/2f/iv",
+         "id": "industries-development-regulation-1951/s24/1/iv",
          "kind": "subclause",
          "number": "iv",
          "text": "any rule the contravention of which is made punishable under this section, he shall be liable to penalty which may extend to twenty-five lakh rupees.",
@@ -2839,7 +2818,7 @@
         {
          "id": "industries-development-regulation-1951/s24a/2/proviso-1",
          "kind": "proviso",
-         "text": "Provided that no such penalty shall be imposed without giving the person concerned a reasonable opportunity ofbeing heard.",
+         "text": "Provided that no such penalty shall be imposed without giving the person concerned a reasonable opportunity of being heard.",
          "pdf_page": 27
         }
        ]
@@ -2933,7 +2912,7 @@
      "kind": "section",
      "number": "27",
      "heading": "Cognizance of offences",
-     "text": "Omitted by the Jan Vishwas (Amendment of Provisions) Act, 2023 (18 of2023), s. 2 and Schedule (w.e.f. 12-12-2023).",
+     "text": "Omitted by the Jan Vishwas (Amendment of Provisions) Act, 2023 (18 of 2023), s. 2 and Schedule (w.e.f. 12-12-2023).",
      "pdf_page": 28,
      "status": "omitted"
     },
@@ -2950,7 +2929,7 @@
      "kind": "section",
      "number": "29",
      "heading": "Jurisdiction of courts",
-     "text": "Omitted by the Jan Vishwas (Amendment of Provisions) Act, 2023 (18 of2023), s. 2 and Schedule (w.e.f. 12-12-2023).",
+     "text": "Omitted by the Jan Vishwas (Amendment of Provisions) Act, 2023 (18 of 2023), s. 2 and Schedule (w.e.f. 12-12-2023).",
      "pdf_page": 28,
      "status": "omitted"
     },
@@ -2959,7 +2938,7 @@
      "kind": "section",
      "number": "29A",
      "heading": "Special provision regarding fines",
-     "text": "Omitted by the Jan Vishwas (Amendment of Provisions) Act, 2023 (18 of2023), s. 2 and Schedule (w.e.f. 12-12-2023).",
+     "text": "Omitted by the Jan Vishwas (Amendment of Provisions) Act, 2023 (18 of 2023), s. 2 and Schedule (w.e.f. 12-12-2023).",
      "pdf_page": 28,
      "status": "omitted"
     },
@@ -3371,7 +3350,7 @@
      "kind": "section",
      "number": "32",
      "heading": "Amendment of section 2, Act 14 of 1947",
-     "text": "Rep. by the Repealing and Amending Act 1957 (36 of1957), s. 2 and Sch. I(w.e.f. 17-9-1957).",
+     "text": "Rep. by the Repealing and Amending Act 1957 (36 of 1957), s. 2 and Sch. I(w.e.f. 17-9-1957).",
      "pdf_page": 31,
      "status": "repealed"
     }
@@ -3438,31 +3417,33 @@
        "kind": "subsection",
        "number": "7",
        "text": "Other products of iron and steel. B. Non-ferrous:",
-       "pdf_page": 32
-      },
-      {
-       "id": "industries-development-regulation-1951/sch1/1/1-2",
-       "kind": "subsection",
-       "number": "1",
-       "text": "Precious metals, including gold and silver, and their alloys;",
        "pdf_page": 32,
-       "amendment_notes": [
-        "Subs. by Act 37 of 1962, s. 2, for item (1) (w.e.f. 16-9-1962)."
+       "children": [
+        {
+         "id": "industries-development-regulation-1951/sch1/1/7/1",
+         "kind": "paragraph",
+         "number": "1",
+         "text": "Precious metals, including gold and silver, and their alloys;",
+         "pdf_page": 32,
+         "amendment_notes": [
+          "Subs. by Act 37 of 1962, s. 2, for item (1) (w.e.f. 16-9-1962)."
+         ]
+        },
+        {
+         "id": "industries-development-regulation-1951/sch1/1/7/1a",
+         "kind": "paragraph",
+         "number": "1A",
+         "text": "Other non-ferrous metals and their alloys.",
+         "pdf_page": 32
+        },
+        {
+         "id": "industries-development-regulation-1951/sch1/1/7/2",
+         "kind": "paragraph",
+         "number": "2",
+         "text": "Semi-manufactures and manufactures.",
+         "pdf_page": 32
+        }
        ]
-      },
-      {
-       "id": "industries-development-regulation-1951/sch1/1/1a",
-       "kind": "subsection",
-       "number": "1A",
-       "text": "Other non-ferrous metals and their alloys.",
-       "pdf_page": 32
-      },
-      {
-       "id": "industries-development-regulation-1951/sch1/1/2-2",
-       "kind": "subsection",
-       "number": "2",
-       "text": "Semi-manufactures and manufactures.",
-       "pdf_page": 32
       }
      ]
     },
@@ -3803,14 +3784,16 @@
        "kind": "subsection",
        "number": "11",
        "text": "Paper machinery. B. General items of machinery used in several industries, such as the equipment required for various ‘unit processes’:—",
-       "pdf_page": 33
-      },
-      {
-       "id": "industries-development-regulation-1951/sch1/8/1-2",
-       "kind": "subsection",
-       "number": "1",
-       "text": "Size reduction equipment—crushers, ball mills and the like.",
-       "pdf_page": 33
+       "pdf_page": 33,
+       "children": [
+        {
+         "id": "industries-development-regulation-1951/sch1/8/11/1",
+         "kind": "paragraph",
+         "number": "1",
+         "text": "Size reduction equipment—crushers, ball mills and the like.",
+         "pdf_page": 33
+        }
+       ]
       },
       {
        "id": "industries-development-regulation-1951/sch1/8/2-2",
@@ -3901,14 +3884,16 @@
        "kind": "subsection",
        "number": "14",
        "text": "Fire-fighting equipment and appliances including fire engines. C. Other items of Industrial Machinery:—",
-       "pdf_page": 34
-      },
-      {
-       "id": "industries-development-regulation-1951/sch1/8/1-3",
-       "kind": "subsection",
-       "number": "1",
-       "text": "Ball, roller and tapered bearings.",
-       "pdf_page": 34
+       "pdf_page": 34,
+       "children": [
+        {
+         "id": "industries-development-regulation-1951/sch1/8/14/1",
+         "kind": "paragraph",
+         "number": "1",
+         "text": "Ball, roller and tapered bearings.",
+         "pdf_page": 34
+        }
+       ]
       },
       {
        "id": "industries-development-regulation-1951/sch1/8/2-3",

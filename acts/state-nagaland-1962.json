@@ -38,7 +38,7 @@
   },
   {
    "number": "6",
-   "heading": "Representation in Council ofStates"
+   "heading": "Representation in Council of States"
   },
   {
    "number": "7",
@@ -336,7 +336,7 @@
      "id": "state-nagaland-1962/s6",
      "kind": "section",
      "number": "6",
-     "heading": "Representation in Council ofStates",
+     "heading": "Representation in Council of States",
      "text": "As from the appointed day—",
      "pdf_page": 6,
      "children": [
@@ -524,24 +524,26 @@
            "kind": "clause",
            "number": "a",
            "text": "in section 7, the following proviso shall be inserted at the end, namely:— “Provided that for the period referred to in clause (2) of article 371A, the total number of seats allotted to the Legislative Assembly of Nagaland shall be 46, of which—",
-           "pdf_page": 7
-          },
-          {
-           "id": "state-nagaland-1962/s11/2/a-2",
-           "kind": "clause",
-           "number": "a",
-           "text": "six seats shall be allocated to the Tuensang district and shall be filled by persons chosen by the members of the regional council referred to in that article from amongst themselves in such manner as the Governor, after consulting that council, may by notification in the Official Gazette specify, and",
-           "pdf_page": 7
+           "pdf_page": 7,
+           "children": [
+            {
+             "id": "state-nagaland-1962/s11/2/a/a",
+             "kind": "paragraph",
+             "number": "a",
+             "text": "six seats shall be allocated to the Tuensang district and shall be filled by persons chosen by the members of the regional council referred to in that article from amongst themselves in such manner as the Governor, after consulting that council, may by notification in the Official Gazette specify, and",
+             "pdf_page": 7
+            },
+            {
+             "id": "state-nagaland-1962/s11/2/a/b",
+             "kind": "paragraph",
+             "number": "b",
+             "text": "the remaining forty seats shall be filled by persons chosen by direct election from assembly constituencies in the rest of the State of Nagaland.”;",
+             "pdf_page": 7
+            }
+           ]
           },
           {
            "id": "state-nagaland-1962/s11/2/b",
-           "kind": "clause",
-           "number": "b",
-           "text": "the remaining forty seats shall be filled by persons chosen by direct election from assembly constituencies in the rest of the State of Nagaland.”;",
-           "pdf_page": 7
-          },
-          {
-           "id": "state-nagaland-1962/s11/2/b-2",
            "kind": "clause",
            "number": "b",
            "text": "in the Second Schedule, after entry 14, the following entry shall be inserted, namely:— 15. Nagaland..... 60 [for the period referred to in clause (2) of articles 371A, 46].”.",
@@ -1043,7 +1045,7 @@
      "id": "state-nagaland-1962/s33",
      "kind": "section",
      "number": "33",
-     "heading": "Regulation 2 of1961",
+     "heading": "Regulation 2 of 1961",
      "text": "Rep. by the Repealing and Amending Act, 1974 (56 of 1978), s. 2 and the First Schedule (w.e.f. 20-12-1974). ______",
      "pdf_page": 11,
      "status": "repealed"

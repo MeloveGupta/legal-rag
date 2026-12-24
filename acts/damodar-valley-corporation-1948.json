@@ -780,7 +780,7 @@
        "kind": "section",
        "number": "18",
        "heading": "Supply and generation of electrical energy",
-       "text": "Omitted by Act the Jan Vishwas (Amendment of Provisions) Act, 2026 (8 of2026), s. 2 and Sch. (w.e.f. 01-06-2026).",
+       "text": "Omitted by Act the Jan Vishwas (Amendment of Provisions) Act, 2026 (8 of 2026), s. 2 and Sch. (w.e.f. 01-06-2026).",
        "pdf_page": 9,
        "status": "omitted"
       },
@@ -804,11 +804,19 @@
         {
          "id": "damodar-valley-corporation-1948/s20/proviso-1",
          "kind": "proviso",
-         "text": "Provided that the Corporation may in any contract for bulk supply of electrical energy impose such terms and conditions including a retail rate schedule as it may deem necessary or desirable to encourage the use of electrical energy. Other activities",
+         "text": "Provided that the Corporation may in any contract for bulk supply of electrical energy impose such terms and conditions including a retail rate schedule as it may deem necessary or desirable to encourage the use of electrical energy.",
          "pdf_page": 9
         }
        ]
-      },
+      }
+     ]
+    },
+    {
+     "id": "damodar-valley-corporation-1948/heading-3",
+     "kind": "heading",
+     "heading": "Other activities",
+     "pdf_page": 9,
+     "children": [
       {
        "id": "damodar-valley-corporation-1948/s21",
        "kind": "section",
@@ -857,11 +865,19 @@
          "id": "damodar-valley-corporation-1948/s21/2",
          "kind": "subsection",
          "number": "2",
-         "text": "The Corporation may set up its own planning, designing, construction and operating agencies, or make arrangements therefor with the participating Governments, local authorities, educational and research institutions or any person carrying on the business of an architect, an engineer or a contractor. Powers",
+         "text": "The Corporation may set up its own planning, designing, construction and operating agencies, or make arrangements therefor with the participating Governments, local authorities, educational and research institutions or any person carrying on the business of an architect, an engineer or a contractor.",
          "pdf_page": 9
         }
        ]
-      },
+      }
+     ]
+    },
+    {
+     "id": "damodar-valley-corporation-1948/heading-4",
+     "kind": "heading",
+     "heading": "Powers",
+     "pdf_page": 9,
+     "children": [
       {
        "id": "damodar-valley-corporation-1948/s22",
        "kind": "section",
@@ -1047,7 +1063,7 @@
      ]
     },
     {
-     "id": "damodar-valley-corporation-1948/heading-3",
+     "id": "damodar-valley-corporation-1948/heading-5",
      "kind": "heading",
      "heading": "Co-operation and avoidance of submersion",
      "pdf_page": 11,
@@ -1576,17 +1592,8 @@
      "kind": "section",
      "number": "50",
      "heading": "Compulsory acquisition of land for the Corporation",
-     "text": "Any land required by the Corporation for carrying out its functions under this Act shall be deemed to be needed for a public purpose and such land shall be acquired for the Corporation as if the provisions of Part VII of the Land Acquisition Act, 1894 (1 of 1894), were applicable to it and the Corporation were a company within the meaning of clause",
-     "pdf_page": 14,
-     "children": [
-      {
-       "id": "damodar-valley-corporation-1948/s50/e",
-       "kind": "clause",
-       "number": "e",
-       "text": "of section 3 of the said Act.",
-       "pdf_page": 14
-      }
-     ]
+     "text": "Any land required by the Corporation for carrying out its functions under this Act shall be deemed to be needed for a public purpose and such land shall be acquired for the Corporation as if the provisions of Part VII of the Land Acquisition Act, 1894 (1 of 1894), were applicable to it and the Corporation were a company within the meaning of clause (e) of section 3 of the said Act.",
+     "pdf_page": 14
     },
     {
      "id": "damodar-valley-corporation-1948/s51",

@@ -212,7 +212,7 @@
      "id": "petroleum-1934/s2/b",
      "kind": "clause",
      "number": "b",
-     "text": "“petroleum Class A” means petroleum having a flash-point below twenty-three degreesCentigrade;",
+     "text": "“petroleum Class A” means petroleum having a flash-point below twenty-three degrees Centigrade;",
      "pdf_page": 3
     },
     {
@@ -227,18 +227,16 @@
      "kind": "clause",
      "number": "bbb",
      "text": "“petroleum Class C” means petroleum having a flash-point of sixty-five degrees Centigrade and above but below ninety-three degree Centigrade;",
+     "pdf_page": 3
+    },
+    {
+     "id": "petroleum-1934/s2/c",
+     "kind": "clause",
+     "number": "c",
+     "text": "“flash-point” of any petroleum means the lowest temperature at which it yields a vapour which will give a momentary flash when ignited, determined in accordance with the provisions of Chapter II and the rules made thereunder;",
      "pdf_page": 3,
-     "children": [
-      {
-       "id": "petroleum-1934/s2/bbb/c",
-       "kind": "subclause",
-       "number": "c",
-       "text": "“flash-point” of any petroleum means the lowest temperature at which it yields a vapour which will give a momentary flash when ignited, determined in accordance with the provisions of Chapter II and the rules made thereunder;",
-       "pdf_page": 3,
-       "amendment_notes": [
-        "Subs. by s. 3, ibid., for “flashing-point” (w.e.f. 1-8-1976)."
-       ]
-      }
+     "amendment_notes": [
+      "Subs. by s. 3, ibid., for “flashing-point” (w.e.f. 1-8-1976)."
      ]
     },
     {
@@ -630,7 +628,7 @@
      "kind": "section",
      "number": "12",
      "heading": "General power of exemption",
-     "text": "TheCentral Government may, by notification in the Official Gazette, exempt any petroleum specified in the notification from all or any of the provisions of this Chapter.",
+     "text": "The Central Government may, by notification in the Official Gazette, exempt any petroleum specified in the notification from all or any of the provisions of this Chapter.",
      "pdf_page": 7,
      "amendment_notes": [
       "Subs. by the A.O. 1937, for “Governor-General-in-Council”."
@@ -657,7 +655,7 @@
        "id": "petroleum-1934/s13/2",
        "kind": "subsection",
        "number": "2",
-       "text": "TheCentral Government may make rules regulating the procedure of officers authorised under this section.",
+       "text": "The Central Government may make rules regulating the procedure of officers authorised under this section.",
        "pdf_page": 7,
        "amendment_notes": [
         "Subs. by the A.O. 1937, for “Governor-General-in-Council”."
@@ -685,7 +683,7 @@
        "id": "petroleum-1934/s14/1",
        "kind": "subsection",
        "number": "1",
-       "text": "TheCentral Government may, by notification in the Official Gazette, authorise, any officer by name or by virtue of office to enter any place where petroleum is being imported, transported, stored, produced, refined or blended and to inspect and take samples for testing of any petroleum found therein.",
+       "text": "The Central Government may, by notification in the Official Gazette, authorise, any officer by name or by virtue of office to enter any place where petroleum is being imported, transported, stored, produced, refined or blended and to inspect and take samples for testing of any petroleum found therein.",
        "pdf_page": 7,
        "amendment_notes": [
         "Subs. by the A.O. 1937, for “Governor-General-in-Council”."
@@ -695,7 +693,7 @@
        "id": "petroleum-1934/s14/2",
        "kind": "subsection",
        "number": "2",
-       "text": "TheCentral Government may make rules—",
+       "text": "The Central Government may make rules—",
        "pdf_page": 7,
        "amendment_notes": [
         "Subs. by the A.O. 1937, for “Governor-General-in-Council”."
@@ -771,7 +769,7 @@
        "id": "petroleum-1934/s16/1",
        "kind": "subsection",
        "number": "1",
-       "text": "The officer appointed under section 15 shall, on payment of the prescribed fee, if any, compare with the Standard Test Apparatus and apparatus for determining theflash-point of petroleum which may be submitted to him for this purpose.",
+       "text": "The officer appointed under section 15 shall, on payment of the prescribed fee, if any, compare with the Standard Test Apparatus and apparatus for determining the flash-point of petroleum which may be submitted to him for this purpose.",
        "pdf_page": 8,
        "amendment_notes": [
         "Subs. by Act 24 of 1970, s. 12, for “flashing-point” (w.e.f. 1-8-1976)."
@@ -812,7 +810,7 @@
      "kind": "section",
      "number": "17",
      "heading": "Testing officers",
-     "text": "TheCentral Government may authorise any officer by name or by virtue of office to test petroleum of which samples have been taken under this Act, or which may have been submitted to him for test by any person, and to grant certificates of the results of such tests.",
+     "text": "The Central Government may authorise any officer by name or by virtue of office to test petroleum of which samples have been taken under this Act, or which may have been submitted to him for test by any person, and to grant certificates of the results of such tests.",
      "pdf_page": 8,
      "amendment_notes": [
       "Subs. by the A.O. 1937, for “Governor-General-in-Council”."
@@ -897,7 +895,7 @@
      "kind": "section",
      "number": "21",
      "heading": "Power to make rules regarding tests",
-     "text": "TheCentral Government may make rules—",
+     "text": "The Central Government may make rules—",
      "pdf_page": 9,
      "amendment_notes": [
       "Subs. by the A.O. 1937, for “Governor-General-in-Council”."
@@ -987,7 +985,7 @@
      "kind": "section",
      "number": "22",
      "heading": "Special rules for testing viscous or solid forms of petroleum",
-     "text": "TheCentral Government may also make rules providing specially for the testing of any form of petroleum which is viscous or solid or contains sediment or thickening ingredients, and such rules may modify or supplement any of the provisions of this Chapter or of the rules made under section 21 in order to adapt them to the special needs of such tests.",
+     "text": "The Central Government may also make rules providing specially for the testing of any form of petroleum which is viscous or solid or contains sediment or thickening ingredients, and such rules may modify or supplement any of the provisions of this Chapter or of the rules made under section 21 in order to adapt them to the special needs of such tests.",
      "pdf_page": 9,
      "amendment_notes": [
       "Subs. by the A.O. 1937, for “Governor-General-in-Council”."
@@ -1089,18 +1087,11 @@
        "id": "petroleum-1934/s24/1",
        "kind": "subsection",
        "number": "1",
-       "text": "In any case in which an offence under clause",
+       "text": "In any case in which an offence under clause (a) or clause (b) or clause (c) of sub-section (1) of section 23 has been committed, the convicting Magistrate may direct that—",
        "pdf_page": 10,
        "children": [
         {
          "id": "petroleum-1934/s24/1/a",
-         "kind": "clause",
-         "number": "a",
-         "text": "or clause (b) or clause (c) of sub-section (1) of section 23 has been committed, the convicting Magistrate may direct that—",
-         "pdf_page": 10
-        },
-        {
-         "id": "petroleum-1934/s24/1/a-2",
          "kind": "clause",
          "number": "a",
          "text": "the petroleum in respect of which the offence has been committed, or",
@@ -1135,7 +1126,7 @@
        "id": "petroleum-1934/s25/1",
        "kind": "subsection",
        "number": "1",
-       "text": "Offences punishable under this Act shall be triable in the Presidency-towns, by a Presidency Magistrate, and elsewhere by a Magistrate of the first class, or by a Magistrate of the second class who has been specially empowered by theCentral Government in this behalf.",
+       "text": "Offences punishable under this Act shall be triable in the Presidency-towns, by a Presidency Magistrate, and elsewhere by a Magistrate of the first class, or by a Magistrate of the second class who has been specially empowered by the Central Government in this behalf.",
        "pdf_page": 10,
        "amendment_notes": [
         "Subs. by the A.O. 1937, for “Local Government”."
@@ -1154,7 +1145,7 @@
        "id": "petroleum-1934/s26/1",
        "kind": "subsection",
        "number": "1",
-       "text": "TheCentral Government may, by notification in the Official Gazette, authorise any officer by name or by virtue of office to enter and search any place where he has reason to believe that any petroleum is being imported, transported, stored, produced, refined or blended otherwise than in accordance with the provisions of this Act and the rules made thereunder, and to seize, detain or remove any or all of the petroleum in respect of which in his opinion an offence under this Act has been committed.",
+       "text": "The Central Government may, by notification in the Official Gazette, authorise any officer by name or by virtue of office to enter and search any place where he has reason to believe that any petroleum is being imported, transported, stored, produced, refined or blended otherwise than in accordance with the provisions of this Act and the rules made thereunder, and to seize, detain or remove any or all of the petroleum in respect of which in his opinion an offence under this Act has been committed.",
        "pdf_page": 11,
        "amendment_notes": [
         "Subs. by the A.O. 1937, for “Governor-General-in-Council”."
@@ -1164,7 +1155,7 @@
        "id": "petroleum-1934/s26/2",
        "kind": "subsection",
        "number": "2",
-       "text": "The provisions of theCode of Criminal Procedure, 1973 (2 of 1974), relating to searches shall, so far as they are applicable, apply to searches by officers authorised under this section.",
+       "text": "The provisions of the Code of Criminal Procedure, 1973 (2 of 1974), relating to searches shall, so far as they are applicable, apply to searches by officers authorised under this section.",
        "pdf_page": 11,
        "amendment_notes": [
         "Subs. by Act 31 of 1977, s. 2, for “Code of Criminal Procedure, 1898” (w.e.f. 12-8-1977)."
@@ -1174,7 +1165,7 @@
        "id": "petroleum-1934/s26/3",
        "kind": "subsection",
        "number": "3",
-       "text": "TheCentral Government may make rules regulating the procedure of authorised officers in the exercise of their powers under this section subject, however, to the provisions of sub-section (2).",
+       "text": "The Central Government may make rules regulating the procedure of authorised officers in the exercise of their powers under this section subject, however, to the provisions of sub-section (2).",
        "pdf_page": 11,
        "amendment_notes": [
         "Subs. by the A.O. 1937, for “Governor-General-in-Council”."
@@ -1187,7 +1178,7 @@
      "kind": "section",
      "number": "27",
      "heading": "Notice of accidents with petroleum",
-     "text": "Whenever there occurs in or about, or in connection with, any place in which petroleum is refined, blended or kept, or any carriage or vessel either conveying petroleumor on or from which petroleum is being loaded or unloaded, any accident by explosion or by fire as a result of the ignition of petroleum or petroleum vapour attended with loss of human life or serious injury to person or property, or of a description usually attended with such loss or injury, the occupier of the place or the person for the time being incharge of the petroleum or the person incharge of the carriage or the master of the vessel, as the case may be, shall, within such time and in such manner as may be prescribed, give notice thereof and of the attendant loss of human life, or injury to person or property, if any, to the nearest Magistrate or to the officerincharge of the nearest police station and to the Chief Controller of Explosives.",
+     "text": "Whenever there occurs in or about, or in connection with, any place in which petroleum is refined, blended or kept, or any carriage or vessel either conveying petroleumor on or from which petroleum is being loaded or unloaded, any accident by explosion or by fire as a result of the ignition of petroleum or petroleum vapour attended with loss of human life or serious injury to person or property, or of a description usually attended with such loss or injury, the occupier of the place or the person for the time being incharge of the petroleum or the person incharge of the carriage or the master of the vessel, as the case may be, shall, within such time and in such manner as may be prescribed, give notice thereof and of the attendant loss of human life, or injury to person or property, if any, to the nearest Magistrate or to the officer in charge of the nearest police station and to the Chief Controller of Explosives.",
      "pdf_page": 11,
      "amendment_notes": [
       "Subs. by Act 24 of 1970, s. 15, for s. 27 (w.e.f. 1-8-1976).",
@@ -1235,7 +1226,7 @@
        "id": "petroleum-1934/s28/4",
        "kind": "subsection",
        "number": "4",
-       "text": "The result of all inquiries held in pursuance of this section and of any inquiry held by a coroner in a case to which sub-section (1) refersshall be submitted as soon as may be to the Central Government, the Chief Controller of Explosives and the State Government.",
+       "text": "The result of all inquiries held in pursuance of this section and of any inquiry held by a coroner in a case to which sub-section (1) refers shall be submitted as soon as may be to the Central Government, the Chief Controller of Explosives and the State Government.",
        "pdf_page": 11,
        "amendment_notes": [
         "Ins. by Act 25 of 1940, s. 3.",
@@ -1266,7 +1257,7 @@
        "id": "petroleum-1934/s29/1",
        "kind": "subsection",
        "number": "1",
-       "text": "In making any rules under this Act, theCentral Government may—",
+       "text": "In making any rules under this Act, the Central Government may—",
        "pdf_page": 12,
        "amendment_notes": [
         "Subs. by the A.O. 1937, for “Local Government”."
@@ -1276,7 +1267,7 @@
          "id": "petroleum-1934/s29/1/a",
          "kind": "clause",
          "number": "a",
-         "text": "provide for any matter ancillary to such rules for which inits opinion provision is necessary to protect the public from danger arising from the import, transport, storage, production, refining or blending of petroleum, and",
+         "text": "provide for any matter ancillary to such rules for which in its opinion provision is necessary to protect the public from danger arising from the import, transport, storage, production, refining or blending of petroleum, and",
          "pdf_page": 12,
          "amendment_notes": [
           "Subs. by ibid., for “his”."
@@ -1334,7 +1325,7 @@
      "kind": "section",
      "number": "31",
      "heading": "Power to limit powers of local authorities over petroleum",
-     "text": "Where any enactment confers powers upon any local authority in respect of the transport or storage of petroleum, theCentral Government may, by notification in the Official Gazette,—",
+     "text": "Where any enactment confers powers upon any local authority in respect of the transport or storage of petroleum, the Central Government may, by notification in the Official Gazette,—",
      "pdf_page": 12,
      "amendment_notes": [
       "Subs. by the A.O. 1937, for “Local Government”."
@@ -1351,7 +1342,7 @@
        "id": "petroleum-1934/s31/b",
        "kind": "clause",
        "number": "b",
-       "text": "restrict the exercise of such powers, in any mannerit deems fit.",
+       "text": "restrict the exercise of such powers, in any manner it deems fit.",
        "pdf_page": 12,
        "amendment_notes": [
         "Subs. by the A.O. 1937, for “he”."
@@ -1364,7 +1355,7 @@
      "kind": "section",
      "number": "32",
      "heading": "Repeals",
-     "text": "Rep. by the Repealing Act, 1938 (1 of1938), s. 2 and the Schedule.",
+     "text": "Rep. by the Repealing Act, 1938 (1 of 1938), s. 2 and the Schedule.",
      "pdf_page": 12,
      "status": "repealed"
     }

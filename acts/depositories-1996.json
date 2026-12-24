@@ -296,7 +296,7 @@
        "id": "depositories-1996/s1/3",
        "kind": "subsection",
        "number": "3",
-       "text": "It shall be deemed to have come into force on the 20th day ofSeptember, 1995.",
+       "text": "It shall be deemed to have come into force on the 20th day of September, 1995.",
        "pdf_page": 5
       }
      ]
@@ -326,7 +326,7 @@
          "id": "depositories-1996/s2/1/b",
          "kind": "clause",
          "number": "b",
-         "text": "“Board” means the Securities and Exchange Board of India established under section 3 of the Securities and Exchange Board ofIndia Act, 1992 (15 of 1992);",
+         "text": "“Board” means the Securities and Exchange Board of India established under section 3 of the Securities and Exchange Board of India Act, 1992 (15 of 1992);",
          "pdf_page": 5
         },
         {
@@ -413,7 +413,7 @@
          "id": "depositories-1996/s2/1/m",
          "kind": "clause",
          "number": "m",
-         "text": "“service” means any service connected with recording ofallotment of securities or transfer of ownership of securities in the record of a depository.",
+         "text": "“service” means any service connected with recording of allotment of securities or transfer of ownership of securities in the record of a depository.",
          "pdf_page": 5
         }
        ]
@@ -447,7 +447,7 @@
        "id": "depositories-1996/s3/1",
        "kind": "subsection",
        "number": "1",
-       "text": "No depository shall act as a depository unless it obtains a certificate ofcommencement of business from the Board.",
+       "text": "No depository shall act as a depository unless it obtains a certificate of commencement of business from the Board.",
        "pdf_page": 6
       },
       {
@@ -755,7 +755,7 @@
        "id": "depositories-1996/s14/3",
        "kind": "subsection",
        "number": "3",
-       "text": "Every issuer shall, within thirty days of the receipt of intimation from the depository and on fulfilment of such conditions and on payment of such fees as may be specified by the regulations, issue the certificate ofsecurities to the beneficial owner or the transferee, as the case may be.",
+       "text": "Every issuer shall, within thirty days of the receipt of intimation from the depository and on fulfilment of such conditions and on payment of such fees as may be specified by the regulations, issue the certificate of securities to the beneficial owner or the transferee, as the case may be.",
        "pdf_page": 7
       }
      ]
@@ -885,21 +885,23 @@
        "kind": "subclause",
        "number": "ii",
        "text": "to prevent the affairs of any depository or participant being conducted in the manner detrimental to the interests of investors or securities market, it may issue such directions—",
-       "pdf_page": 8
-      },
-      {
-       "id": "depositories-1996/s19/a",
-       "kind": "clause",
-       "number": "a",
-       "text": "to any depository or participant or any person associated with the securities market; or",
-       "pdf_page": 8
-      },
-      {
-       "id": "depositories-1996/s19/b",
-       "kind": "clause",
-       "number": "b",
-       "text": "to any issuer, as may be appropriate in the interest of investors or the securities market.",
-       "pdf_page": 8
+       "pdf_page": 8,
+       "children": [
+        {
+         "id": "depositories-1996/s19/ii/a",
+         "kind": "paragraph",
+         "number": "a",
+         "text": "to any depository or participant or any person associated with the securities market; or",
+         "pdf_page": 8
+        },
+        {
+         "id": "depositories-1996/s19/ii/b",
+         "kind": "paragraph",
+         "number": "b",
+         "text": "to any issuer, as may be appropriate in the interest of investors or the securities market.",
+         "pdf_page": 8
+        }
+       ]
       },
       {
        "id": "depositories-1996/s19/explanation-1",
@@ -994,7 +996,7 @@
      "kind": "section",
      "number": "19D",
      "heading": "Penalty for delay in dematerialisation or issue of certificate of securities",
-     "text": "If any issuer or its agent or any person, who is registered as an intermediary under the provisions of section 12 of the Securities and Exchange Board of India Act, 1992 (15 of 1992), fails to dematerialise or issue the certificate ofsecurities on opting out of a depository by the investors, within the time specified under this Act or regulations or bye-laws made thereunder or abets in delaying the process of dematerialisation or issue the certificate of securities on opting out of a depository of securities, such issuer or its agent or intermediary shall be liable to a penalty which shall not be less than one lakh rupees but which may extend to one lakh rupees for each day during which such failure continues subject to a maximum of one crore rupees.",
+     "text": "If any issuer or its agent or any person, who is registered as an intermediary under the provisions of section 12 of the Securities and Exchange Board of India Act, 1992 (15 of 1992), fails to dematerialise or issue the certificate of securities on opting out of a depository by the investors, within the time specified under this Act or regulations or bye-laws made thereunder or abets in delaying the process of dematerialisation or issue the certificate of securities on opting out of a depository of securities, such issuer or its agent or intermediary shall be liable to a penalty which shall not be less than one lakh rupees but which may extend to one lakh rupees for each day during which such failure continues subject to a maximum of one crore rupees.",
      "pdf_page": 9,
      "amendment_notes": [
       "Subs. by s. 45, ibid., for certain words (w.e.f. 8-9-2014)."
@@ -1572,7 +1574,7 @@
      "kind": "section",
      "number": "22E",
      "heading": "Appeal and revision",
-     "text": "The High Court may exercise, so far as may be applicable, all the powers conferred by Chapters XXIX and XXX of the Code of Criminal Procedure, 1973 (2 of 1974) on a High Court, as if a Special Court within the local limits of the jurisdiction of the High Court were a Court of Session trying cases within the local limits of the jurisdiction ofthe High Court.",
+     "text": "The High Court may exercise, so far as may be applicable, all the powers conferred by Chapters XXIX and XXX of the Code of Criminal Procedure, 1973 (2 of 1974) on a High Court, as if a Special Court within the local limits of the jurisdiction of the High Court were a Court of Session trying cases within the local limits of the jurisdiction of the High Court.",
      "pdf_page": 14
     },
     {
@@ -1701,7 +1703,7 @@
         {
          "id": "depositories-1996/s23a/3/proviso-1",
          "kind": "proviso",
-         "text": "Provided that the Securities Appellate Tribunal may entertain an appeal after the expiry of the said period offorty-five days if it is satisfied that there was sufficient cause for not filing it within that period.",
+         "text": "Provided that the Securities Appellate Tribunal may entertain an appeal after the expiry of the said period of forty-five days if it is satisfied that there was sufficient cause for not filing it within that period.",
          "pdf_page": 15
         }
        ]
@@ -1747,7 +1749,7 @@
        "id": "depositories-1996/s23b/2",
        "kind": "subsection",
        "number": "2",
-       "text": "The Securities Appellate Tribunal shall have, for the purpose of discharging their functions under this Act, the same powers as are vested in a civil court under the Code of Civil Procedure, 1908 (5 of 1908), while trying a suit in respect ofthe following matters, namely:—",
+       "text": "The Securities Appellate Tribunal shall have, for the purpose of discharging their functions under this Act, the same powers as are vested in a civil court under the Code of Civil Procedure, 1908 (5 of 1908), while trying a suit in respect of the following matters, namely:—",
        "pdf_page": 15,
        "children": [
         {
@@ -1937,14 +1939,14 @@
          "id": "depositories-1996/s24/2/b",
          "kind": "clause",
          "number": "b",
-         "text": "the form in which an appeal may be preferred under sub-section (3) ofsection 23 and the fees payable in respect of such appeal;",
+         "text": "the form in which an appeal may be preferred under sub-section (3) of section 23 and the fees payable in respect of such appeal;",
          "pdf_page": 16
         },
         {
          "id": "depositories-1996/s24/2/c",
          "kind": "clause",
          "number": "c",
-         "text": "the procedure for disposing of an appeal under sub-section (4) ofsection 23;",
+         "text": "the procedure for disposing of an appeal under sub-section (4) of section 23;",
          "pdf_page": 16
         },
         {
@@ -2147,7 +2149,7 @@
          "id": "depositories-1996/s26/2/k",
          "kind": "clause",
          "number": "k",
-         "text": "the manner of creating pledge or hypothecation in respect ofsecurities held with a depository;",
+         "text": "the manner of creating pledge or hypothecation in respect of securities held with a depository;",
          "pdf_page": 18
         },
         {
@@ -2255,7 +2257,7 @@
      "kind": "section",
      "number": "30",
      "heading": "Amendments to certain enactments",
-     "text": "Rep. by the Repealing and Amending Act, 2001 (30 of2001), s. 2 and the First Schedule (w.e.f. 3-9-2001).",
+     "text": "Rep. by the Repealing and Amending Act, 2001 (30 of 2001), s. 2 and the First Schedule (w.e.f. 3-9-2001).",
      "pdf_page": 18,
      "status": "repealed"
     },

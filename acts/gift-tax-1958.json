@@ -411,32 +411,34 @@
        "kind": "subclause",
        "number": "iii",
        "text": "“assessee” means a person by whom gift-tax or any other sum of money is payable under this Act, and includes—",
-       "pdf_page": 5
-      },
-      {
-       "id": "gift-tax-1958/s2/a",
-       "kind": "clause",
-       "number": "a",
-       "text": "every person in respect of whom any proceeding under this Act has been taken for the determination of gift-tax payable by him or by any other person or the amount of refund due to him or such other person;",
-       "pdf_page": 5
-      },
-      {
-       "id": "gift-tax-1958/s2/b",
-       "kind": "clause",
-       "number": "b",
-       "text": "every person who is deemed to be an assessee under this Act;",
-       "pdf_page": 5
-      },
-      {
-       "id": "gift-tax-1958/s2/c",
-       "kind": "clause",
-       "number": "c",
-       "text": "every person who is deemed to be an assessee in default under this Act;",
-       "pdf_page": 5
+       "pdf_page": 5,
+       "children": [
+        {
+         "id": "gift-tax-1958/s2/iii/a",
+         "kind": "paragraph",
+         "number": "a",
+         "text": "every person in respect of whom any proceeding under this Act has been taken for the determination of gift-tax payable by him or by any other person or the amount of refund due to him or such other person;",
+         "pdf_page": 5
+        },
+        {
+         "id": "gift-tax-1958/s2/iii/b",
+         "kind": "paragraph",
+         "number": "b",
+         "text": "every person who is deemed to be an assessee under this Act;",
+         "pdf_page": 5
+        },
+        {
+         "id": "gift-tax-1958/s2/iii/c",
+         "kind": "paragraph",
+         "number": "c",
+         "text": "every person who is deemed to be an assessee in default under this Act;",
+         "pdf_page": 5
+        }
+       ]
       },
       {
        "id": "gift-tax-1958/s2/iiia",
-       "kind": "clause",
+       "kind": "subclause",
        "number": "iiia",
        "text": "“Assessing Officer” means the Assistant Commissioner or Deputy Commissioner or the Income-tax Officer who is vested with the relevant jurisdiction by virtue of directions or orders issued under sub-section (1) or sub-section (2) of section 120 or any other provision of the Income-tax Act which apply for the purposes of gift-tax under section 7 of this Act, and also the Joint Commissioner who is directed under clause (b) of sub-section (4) of the said section 120 to exercise or perform all or any of the powers and functions conferred on or assigned to the Assessing Officer under that Act;",
        "pdf_page": 5,
@@ -444,39 +446,35 @@
         "Ins. by Act 4 of 1988, s. 162 (w.e.f. 1-4-1988).",
         "Subs. by Act 21 of 1998, s. 76, for “Assistant Commissioner” (w.e.f. 1-10-1998).",
         "Subs. by s. 76, ibid., for “Deputy Commissioner” (w.e.f. 1-10-1998)."
-       ],
-       "children": [
-        {
-         "id": "gift-tax-1958/s2/iiia/iv",
-         "kind": "subclause",
-         "number": "iv",
-         "text": "“assessment” includes reassessment; * Subject to verification and confirmation by the Administrative ministry.",
-         "pdf_page": 5
-        }
        ]
       },
       {
+       "id": "gift-tax-1958/s2/iv",
+       "kind": "subclause",
+       "number": "iv",
+       "text": "“assessment” includes reassessment; * Subject to verification and confirmation by the Administrative ministry.",
+       "pdf_page": 5
+      },
+      {
        "id": "gift-tax-1958/s2/iva",
-       "kind": "clause",
+       "kind": "subclause",
        "number": "iva",
        "text": "“assessment year” means the period of twelve months commencing on the 1st day of April every year;",
+       "pdf_page": 6
+      },
+      {
+       "id": "gift-tax-1958/s2/v",
+       "kind": "subclause",
+       "number": "v",
+       "text": "“Board” means the Central Board of Direct Taxes constituted under the Central Boards of Revenue Act, 1963 (54 of 1963);",
        "pdf_page": 6,
-       "children": [
-        {
-         "id": "gift-tax-1958/s2/iva/v",
-         "kind": "subclause",
-         "number": "v",
-         "text": "“Board” means the Central Board of Direct Taxes constituted under the Central Boards of Revenue Act, 1963 (54 of 1963);",
-         "pdf_page": 6,
-         "amendment_notes": [
-          "Subs. by Act 54 of 1963, s. 5 for “Central Board of Revenue constituted under the Central Board of Revenue Act, 1924” (w.e.f. 1-1-1964)."
-         ]
-        }
+       "amendment_notes": [
+        "Subs. by Act 54 of 1963, s. 5 for “Central Board of Revenue constituted under the Central Board of Revenue Act, 1924” (w.e.f. 1-1-1964)."
        ]
       },
       {
        "id": "gift-tax-1958/s2/va",
-       "kind": "clause",
+       "kind": "subclause",
        "number": "va",
        "text": "“charitable purpose” includes relief of the poor, education, medical relief, and the advancement of any other object of general public utility ;",
        "pdf_page": 6,
@@ -485,85 +483,83 @@
         "The words “not involving the carrying on of any activity for profit” omitted by Act 67 of 1984, s. 71 (w.e.f. 1-4-1984).",
         "Clause (vi) omitted by Act 4 of 1988, s. 162 (w.e.f. 1-4-1988).",
         "Clause (via) omitted by s. 162, ibid. (w.e.f. 1-4-1988)."
+       ]
+      },
+      {
+       "id": "gift-tax-1958/s2/vii",
+       "kind": "subclause",
+       "number": "vii",
+       "text": "the expressions “company”, “Indian company” and “company in which the public are substantially interested” shall have the meanings respectively assigned to them under section 2 of the Income-tax Act;",
+       "pdf_page": 6,
+       "amendment_notes": [
+        "Subs. by s. 162, ibid., for clause (vii) (w.e.f. 1-4-1988).",
+        "Clause (viia) omitted by s. 162, ibid. (w.e.f. 1-4-1988)."
+       ]
+      },
+      {
+       "id": "gift-tax-1958/s2/viii",
+       "kind": "subclause",
+       "number": "viii",
+       "text": "“donee” means any person who acquires any property under a gift, and, where a gift is made to a trustee for the benefit of another person, includes both the trustee and the beneficiary;",
+       "pdf_page": 6
+      },
+      {
+       "id": "gift-tax-1958/s2/ix",
+       "kind": "subclause",
+       "number": "ix",
+       "text": "“donor” means any person who makes a gift;",
+       "pdf_page": 6
+      },
+      {
+       "id": "gift-tax-1958/s2/x",
+       "kind": "subclause",
+       "number": "x",
+       "text": "“executor” means an executor or administrator of the estate of a deceased person;",
+       "pdf_page": 6
+      },
+      {
+       "id": "gift-tax-1958/s2/xi",
+       "kind": "subclause",
+       "number": "xi",
+       "text": "the expressions “firm”, “partner” and “partnership” shall have the meanings respectively assigned to them under section 2 of the Income-tax Act;",
+       "pdf_page": 6,
+       "amendment_notes": [
+        "Subs. by s. 162, ibid., for clause (xi) (w.e.f. 1-4-1989)."
+       ]
+      },
+      {
+       "id": "gift-tax-1958/s2/xii",
+       "kind": "subclause",
+       "number": "xii",
+       "text": "“gift” means the transfer by one person to another of any existing movable or immovable property made voluntarily and without consideration in money or money’s worth, and includes the transfer or conversion of any property referred to in section 4, deemed to be a gift under that section.",
+       "pdf_page": 6,
+       "amendment_notes": [
+        "Subs. by Act 32 of 1971, s. 37, for “includes the transfer of any property deemed to be a gift under section 4” (w.e.f. 1-4-1972)."
        ],
        "children": [
         {
-         "id": "gift-tax-1958/s2/va/vii",
-         "kind": "subclause",
-         "number": "vii",
-         "text": "the expressions “company”, “Indian company” and “company in which the public are substantially interested” shall have the meanings respectively assigned to them under section 2 of the Income-tax Act;",
+         "id": "gift-tax-1958/s2/xii/explanation-1",
+         "kind": "explanation",
+         "text": "A transfer of any building or part thereof referred to in clause (iii), clause (iiia) or clause (iiib) of section 27 of the Income-tax Act by the person who is deemed under the said clause to be the owner thereof made voluntarily and without consideration in money or money’s worth, shall be deemed to be a gift made by such person;",
          "pdf_page": 6,
          "amendment_notes": [
-          "Subs. by s. 162, ibid., for clause (vii) (w.e.f. 1-4-1988).",
-          "Clause (viia) omitted by s. 162, ibid. (w.e.f. 1-4-1988)."
-         ]
-        },
-        {
-         "id": "gift-tax-1958/s2/va/viii",
-         "kind": "subclause",
-         "number": "viii",
-         "text": "“donee” means any person who acquires any property under a gift, and, where a gift is made to a trustee for the benefit of another person, includes both the trustee and the beneficiary;",
-         "pdf_page": 6
-        },
-        {
-         "id": "gift-tax-1958/s2/va/ix",
-         "kind": "subclause",
-         "number": "ix",
-         "text": "“donor” means any person who makes a gift;",
-         "pdf_page": 6
-        },
-        {
-         "id": "gift-tax-1958/s2/va/x",
-         "kind": "subclause",
-         "number": "x",
-         "text": "“executor” means an executor or administrator of the estate of a deceased person;",
-         "pdf_page": 6
-        },
-        {
-         "id": "gift-tax-1958/s2/va/xi",
-         "kind": "subclause",
-         "number": "xi",
-         "text": "the expressions “firm”, “partner” and “partnership” shall have the meanings respectively assigned to them under section 2 of the Income-tax Act;",
-         "pdf_page": 6,
-         "amendment_notes": [
-          "Subs. by s. 162, ibid., for clause (xi) (w.e.f. 1-4-1989)."
-         ]
-        },
-        {
-         "id": "gift-tax-1958/s2/va/xii",
-         "kind": "subclause",
-         "number": "xii",
-         "text": "“gift” means the transfer by one person to another of any existing movable or immovable property made voluntarily and without consideration in money or money’s worth, and includes the transfer or conversion of any property referred to in section 4, deemed to be a gift under that section.",
-         "pdf_page": 6,
-         "amendment_notes": [
-          "Subs. by Act 32 of 1971, s. 37, for “includes the transfer of any property deemed to be a gift under section 4” (w.e.f. 1-4-1972)."
-         ],
-         "children": [
-          {
-           "id": "gift-tax-1958/s2/va/xii/explanation-1",
-           "kind": "explanation",
-           "text": "A transfer of any building or part thereof referred to in clause (iii), clause (iiia) or clause (iiib) of section 27 of the Income-tax Act by the person who is deemed under the said clause to be the owner thereof made voluntarily and without consideration in money or money’s worth, shall be deemed to be a gift made by such person;",
-           "pdf_page": 6,
-           "amendment_notes": [
-            "Ins. by Act 11 of 1987, s. 90 (w.e.f. 1-4-1988).",
-            "Clause (xiii) omitted by Act 4 of 1988, s. 162 (w.e.f. 1-4-1989)."
-           ]
-          }
-         ]
-        },
-        {
-         "id": "gift-tax-1958/s2/va/xiv",
-         "kind": "subclause",
-         "number": "xiv",
-         "text": "“Income-tax Act” means the Income-tax Act, 1961 (43 of 1961);",
-         "pdf_page": 7,
-         "amendment_notes": [
-          "Subs. by Act 53 of 1962, s. 2, for clause (xiv) (w.e.f. 1-4-1963).",
-          "Clause (xv) omitted by Act 4 of 1988, s. 162 (w.e.f. 1-4-1989).",
-          "Clause (xvi) omitted by, s. 162, ibid. (w.e.f. 1-4-1989).",
-          "Clause (xvia) omitted by, s. 162, ibid. (w.e.f. 1-4-1989)."
+          "Ins. by Act 11 of 1987, s. 90 (w.e.f. 1-4-1988).",
+          "Clause (xiii) omitted by Act 4 of 1988, s. 162 (w.e.f. 1-4-1989)."
          ]
         }
+       ]
+      },
+      {
+       "id": "gift-tax-1958/s2/xiv",
+       "kind": "subclause",
+       "number": "xiv",
+       "text": "“Income-tax Act” means the Income-tax Act, 1961 (43 of 1961);",
+       "pdf_page": 7,
+       "amendment_notes": [
+        "Subs. by Act 53 of 1962, s. 2, for clause (xiv) (w.e.f. 1-4-1963).",
+        "Clause (xv) omitted by Act 4 of 1988, s. 162 (w.e.f. 1-4-1989).",
+        "Clause (xvi) omitted by, s. 162, ibid. (w.e.f. 1-4-1989).",
+        "Clause (xvia) omitted by, s. 162, ibid. (w.e.f. 1-4-1989)."
        ]
       },
       {
@@ -596,145 +592,145 @@
          "kind": "subclause",
          "number": "xx",
          "text": "“previous year”, in relation to any assessment year—",
-         "pdf_page": 7
+         "pdf_page": 7,
+         "children": [
+          {
+           "id": "gift-tax-1958/s2/xvib/xx/a",
+           "kind": "paragraph",
+           "number": "a",
+           "text": "in the case of an assessee having no source of income, profits or gains or having a source of income, profits or gains in respect of which there is no previous year under the Income-tax Act, means the twelve months ending on the 31st day of March immediately preceding the assessment year;",
+           "pdf_page": 7,
+           "amendment_notes": [
+            "Ins. by Act 12 of 1959, s. 27 (w.e.f. 1-4-1959).",
+            "Sub-clause (b) omitted by Act 4 of 1988, s. 162 (w.e.f. 1-4-1989)."
+           ]
+          }
+         ]
         }
        ]
       },
       {
-       "id": "gift-tax-1958/s2/a-2",
+       "id": "gift-tax-1958/s2/c",
        "kind": "clause",
-       "number": "a",
-       "text": "in the case of an assessee having no source of income, profits or gains or having a source of income, profits or gains in respect of which there is no previous year under the Income-tax Act, means the twelve months ending on the 31st day of March immediately preceding the assessment year;",
+       "number": "c",
+       "text": "in the case of any other assessee, means the previous year as defined in section 3 of the Income-tax Act if an assessment were to be made under that Act for that year :",
        "pdf_page": 7,
        "amendment_notes": [
-        "Ins. by Act 12 of 1959, s. 27 (w.e.f. 1-4-1959).",
-        "Sub-clause (b) omitted by Act 4 of 1988, s. 162 (w.e.f. 1-4-1989)."
+        "Subs. by Act 53 of 1962, s. 2, for “clause (11) of section 2” (w.e.f. 1-4-1963)."
        ],
        "children": [
         {
-         "id": "gift-tax-1958/s2/a-2/c",
-         "kind": "subclause",
-         "number": "c",
-         "text": "in the case of any other assessee, means the previous year as defined in section 3 of the Income-tax Act if an assessment were to be made under that Act for that year :",
+         "id": "gift-tax-1958/s2/c/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that where a person who has not been assessed under this Act for any assessment year makes a gift on a date which does not fall within a previous year as defined in sub-clause (a) or sub-clause (c), the previous year shall be the twelve months ending on the 31st day of March immediately preceding the assessment year;",
          "pdf_page": 7,
          "amendment_notes": [
-          "Subs. by Act 53 of 1962, s. 2, for “clause (11) of section 2” (w.e.f. 1-4-1963)."
-         ],
+          "Ins. by Act 12 of 1959, s. 27 (w.e.f. 1-4-1959).",
+          "The words “or sub-clause (b)” omitted by Act 4 of 1988, s. 162 (w.e.f. 1-4-1989).",
+          "The Second proviso omitted by s.162, ibid, (w.e.f. 1-4-1989)."
+         ]
+        },
+        {
+         "id": "gift-tax-1958/s2/c/xxi",
+         "kind": "subclause",
+         "number": "xxi",
+         "text": "“principal officer”, used with reference to a company or any association of persons, means—",
+         "pdf_page": 7,
          "children": [
           {
-           "id": "gift-tax-1958/s2/a-2/c/proviso-1",
-           "kind": "proviso",
-           "text": "Provided that where a person who has not been assessed under this Act for any assessment year makes a gift on a date which does not fall within a previous year as defined in sub-clause (a) or sub-clause (c), the previous year shall be the twelve months ending on the 31st day of March immediately preceding the assessment year;",
+           "id": "gift-tax-1958/s2/c/xxi/a",
+           "kind": "paragraph",
+           "number": "a",
+           "text": "the secretary and treasurer, manager, managing agent, managing director or agent of the company or association; or",
+           "pdf_page": 7
+          },
+          {
+           "id": "gift-tax-1958/s2/c/xxi/b",
+           "kind": "paragraph",
+           "number": "b",
+           "text": "any person connected with the management of the affairs of the company or association upon whom the Assessing Officer has served a notice of his intention of treating him as the principal officer thereof;",
            "pdf_page": 7,
            "amendment_notes": [
-            "Ins. by Act 12 of 1959, s. 27 (w.e.f. 1-4-1959).",
-            "The words “or sub-clause (b)” omitted by Act 4 of 1988, s. 162 (w.e.f. 1-4-1989).",
-            "The Second proviso omitted by s.162, ibid, (w.e.f. 1-4-1989)."
+            "Subs. by s. 161, ibid., for “Gift-tax Officer” (w.e.f. 1-4-1988)."
            ]
           }
          ]
         },
         {
-         "id": "gift-tax-1958/s2/a-2/xxi",
-         "kind": "subclause",
-         "number": "xxi",
-         "text": "“principal officer”, used with reference to a company or any association of persons, means—",
-         "pdf_page": 7
-        }
-       ]
-      },
-      {
-       "id": "gift-tax-1958/s2/a-3",
-       "kind": "clause",
-       "number": "a",
-       "text": "the secretary and treasurer, manager, managing agent, managing director or agent of the company or association; or",
-       "pdf_page": 7
-      },
-      {
-       "id": "gift-tax-1958/s2/b-2",
-       "kind": "clause",
-       "number": "b",
-       "text": "any person connected with the management of the affairs of the company or association upon whom the Assessing Officer has served a notice of his intention of treating him as the principal officer thereof;",
-       "pdf_page": 7,
-       "amendment_notes": [
-        "Subs. by s. 161, ibid., for “Gift-tax Officer” (w.e.f. 1-4-1988)."
-       ],
-       "children": [
-        {
-         "id": "gift-tax-1958/s2/b-2/xxii",
+         "id": "gift-tax-1958/s2/c/xxii",
          "kind": "subclause",
          "number": "xxii",
          "text": "“property” includes any interest in property, movable or immovable;",
          "pdf_page": 8
         },
         {
-         "id": "gift-tax-1958/s2/b-2/xxiii",
+         "id": "gift-tax-1958/s2/c/xxiii",
          "kind": "subclause",
          "number": "xxiii",
          "text": "“taxable gifts” means gifts chargeable to gift-tax under this Act; (xxiiia) territories to which this Act extends shall be deemed to include the Union territories of Dadra and Nagar Haveli, Goa, Daman and Diu, and Pondicherry—",
          "pdf_page": 8,
          "amendment_notes": [
           "Ins. by The Taxation Laws (Extension to Union Territories) Regulation, 1963 (3 of 1963), by s. 3 and the Schedule (w.e.f. 1-4-1963)."
+         ],
+         "children": [
+          {
+           "id": "gift-tax-1958/s2/c/xxiii/a",
+           "kind": "paragraph",
+           "number": "a",
+           "text": "as respects any period for the purposes of section 5; and",
+           "pdf_page": 8
+          },
+          {
+           "id": "gift-tax-1958/s2/c/xxiii/b",
+           "kind": "paragraph",
+           "number": "b",
+           "text": "as respects any period included in the previous year, for the purposes of making any assessment for the assessment year commencing on the 1st day of April, 1963, or for any subsequent year;",
+           "pdf_page": 8
+          }
          ]
-        }
-       ]
-      },
-      {
-       "id": "gift-tax-1958/s2/a-4",
-       "kind": "clause",
-       "number": "a",
-       "text": "as respects any period for the purposes of section 5; and",
-       "pdf_page": 8
-      },
-      {
-       "id": "gift-tax-1958/s2/b-3",
-       "kind": "clause",
-       "number": "b",
-       "text": "as respects any period included in the previous year, for the purposes of making any assessment for the assessment year commencing on the 1st day of April, 1963, or for any subsequent year;",
-       "pdf_page": 8,
-       "children": [
+        },
         {
-         "id": "gift-tax-1958/s2/b-3/xxiv",
+         "id": "gift-tax-1958/s2/c/xxiv",
          "kind": "subclause",
          "number": "xxiv",
          "text": "“transfer of property” means any disposition, conveyance, assignment, settlement, delivery, payment or other alienation of property and, without limiting the generality of the foregoing, includes—",
-         "pdf_page": 8
-        }
-       ]
-      },
-      {
-       "id": "gift-tax-1958/s2/a-5",
-       "kind": "clause",
-       "number": "a",
-       "text": "the creation of a trust in property;",
-       "pdf_page": 8
-      },
-      {
-       "id": "gift-tax-1958/s2/b-4",
-       "kind": "clause",
-       "number": "b",
-       "text": "the grant or creation of any lease, mortgage, charge, easement, licence, power, partnership or interest in property;",
-       "pdf_page": 8
-      },
-      {
-       "id": "gift-tax-1958/s2/c-2",
-       "kind": "clause",
-       "number": "c",
-       "text": "the exercise of a power of appointment (whether general, special or subject to any restrictions as to the persons in whose favour the appointment may be made) of property vested in any person, not the owner of the property, to determine its disposition in favour of any person other than the donee of the power; and",
-       "pdf_page": 8,
-       "amendment_notes": [
-        "Ins. by Act 44 of 1980, s. 42 (w.e.f. 1-4-1980)."
-       ]
-      },
-      {
-       "id": "gift-tax-1958/s2/d",
-       "kind": "clause",
-       "number": "d",
-       "text": "any transaction entered into by any person with intent thereby to diminish directly or indirectly the value of his own property and to increase the value of the property of any other person;",
-       "pdf_page": 8,
-       "children": [
+         "pdf_page": 8,
+         "children": [
+          {
+           "id": "gift-tax-1958/s2/c/xxiv/a",
+           "kind": "paragraph",
+           "number": "a",
+           "text": "the creation of a trust in property;",
+           "pdf_page": 8
+          },
+          {
+           "id": "gift-tax-1958/s2/c/xxiv/b",
+           "kind": "paragraph",
+           "number": "b",
+           "text": "the grant or creation of any lease, mortgage, charge, easement, licence, power, partnership or interest in property;",
+           "pdf_page": 8
+          },
+          {
+           "id": "gift-tax-1958/s2/c/xxiv/c",
+           "kind": "paragraph",
+           "number": "c",
+           "text": "the exercise of a power of appointment (whether general, special or subject to any restrictions as to the persons in whose favour the appointment may be made) of property vested in any person, not the owner of the property, to determine its disposition in favour of any person other than the donee of the power; and",
+           "pdf_page": 8,
+           "amendment_notes": [
+            "Ins. by Act 44 of 1980, s. 42 (w.e.f. 1-4-1980)."
+           ]
+          },
+          {
+           "id": "gift-tax-1958/s2/c/xxiv/d",
+           "kind": "paragraph",
+           "number": "d",
+           "text": "any transaction entered into by any person with intent thereby to diminish directly or indirectly the value of his own property and to increase the value of the property of any other person;",
+           "pdf_page": 8
+          }
+         ]
+        },
         {
-         "id": "gift-tax-1958/s2/d/xxv",
+         "id": "gift-tax-1958/s2/c/xxv",
          "kind": "subclause",
          "number": "xxv",
          "text": "the expressions “Chief Commissioner”, “Director General”, “Commissioner”, “Commissioner (Appeals)”, “Director”, “Additional Director of Income-tax”, “Additional Commissioner of Income-tax”, “Additional Commissioner of Income-tax (Appeals)”, “Joint Director” “Joint Commissioner”, “Deputy Commissioner (Appeals)”, “Assistant Commissioner or Deputy Commissioner”, “Income-tax Officer”, “Tax Recovery Officer” and “Inspector of Income-tax” shall have the meanings respectively assigned to them under section 2 of the Income-tax Act.",
@@ -872,25 +868,27 @@
          "kind": "subclause",
          "number": "ii",
          "text": "of movable property situate outside the said territories unless the person—",
-         "pdf_page": 10
-        },
-        {
-         "id": "gift-tax-1958/s5/1/a",
-         "kind": "clause",
-         "number": "a",
-         "text": "being an individual, is a citizen of India and is ordinarily resident in the said territories, or",
-         "pdf_page": 10
-        },
-        {
-         "id": "gift-tax-1958/s5/1/b",
-         "kind": "clause",
-         "number": "b",
-         "text": "not being an individual, is resident in the said territories, during the previous year in which the gift is made;",
-         "pdf_page": 10
+         "pdf_page": 10,
+         "children": [
+          {
+           "id": "gift-tax-1958/s5/1/ii/a",
+           "kind": "paragraph",
+           "number": "a",
+           "text": "being an individual, is a citizen of India and is ordinarily resident in the said territories, or",
+           "pdf_page": 10
+          },
+          {
+           "id": "gift-tax-1958/s5/1/ii/b",
+           "kind": "paragraph",
+           "number": "b",
+           "text": "not being an individual, is resident in the said territories, during the previous year in which the gift is made;",
+           "pdf_page": 10
+          }
+         ]
         },
         {
          "id": "gift-tax-1958/s5/1/iia",
-         "kind": "clause",
+         "kind": "subclause",
          "number": "iia",
          "text": "being an individual who is not resident in India, to any person resident in India, of foreign currency or other foreign exchange as defined respectively, in clause (c) and clause (d) of section 2 of the Foreign Exchange Regulation Act, 1947 (7 of 1947), remitted from a country outside India in accordance with the provisions of the said Act and any rules made thereunder, during the period commencing on the 26th day of October, 1965, and ending on the 28th day of February, 1966, or such later date as the Central Government may, by notification in the Official Gazette, specify in this behalf.",
          "pdf_page": 10,
@@ -1085,7 +1083,7 @@
      "kind": "section",
      "number": "7A",
      "heading": "Powers of Commissioner respecting specified areas, cases, persons, etc",
-     "text": "Omitted by the Direct Tax Laws (Amendment) Act, 1988 (4 of1988), s. 165 (w.e.f. 1-4-1988).",
+     "text": "Omitted by the Direct Tax Laws (Amendment) Act, 1988 (4 of 1988), s. 165 (w.e.f. 1-4-1988).",
      "pdf_page": 14,
      "status": "omitted"
     },
@@ -1120,7 +1118,7 @@
      "kind": "section",
      "number": "8A",
      "heading": "Commissioners of gift-tax Appeals",
-     "text": "Omitted by the Direct Tax Laws (Amendment) Act, 1988 (4 of1988), s. 165 (w.e.f. 1-4-1988).",
+     "text": "Omitted by the Direct Tax Laws (Amendment) Act, 1988 (4 of 1988), s. 165 (w.e.f. 1-4-1988).",
      "pdf_page": 14,
      "status": "omitted"
     },
@@ -1179,7 +1177,7 @@
      "kind": "section",
      "number": "9A",
      "heading": "Directors of Inspection",
-     "text": "Omitted by the Direct Tax Laws (Amendment) Act, 1988 (4 of1988), s. 165 (w.e.f. 1-4-1988).",
+     "text": "Omitted by the Direct Tax Laws (Amendment) Act, 1988 (4 of 1988), s. 165 (w.e.f. 1-4-1988).",
      "pdf_page": 15,
      "status": "omitted"
     },
@@ -1246,7 +1244,7 @@
      "kind": "section",
      "number": "11",
      "heading": "Inspector of Gift-tax",
-     "text": "Omitted by the Direct Tax Laws (Amendment) Act, 1988 (4 of1988), s. 165 (w.e.f. 1-4-1988).",
+     "text": "Omitted by the Direct Tax Laws (Amendment) Act, 1988 (4 of 1988), s. 165 (w.e.f. 1-4-1988).",
      "pdf_page": 15,
      "status": "omitted"
     },
@@ -1569,25 +1567,16 @@
            "kind": "subclause",
            "number": "ii",
            "text": "if any refund is due on the basis of such return, it shall be granted to the assessee :",
-           "pdf_page": 18,
-           "children": [
-            {
-             "id": "gift-tax-1958/s15/1/a/ii/proviso-1",
-             "kind": "proviso",
-             "text": "Provided that in computing the tax or interest payable by, or refundable to the assessee, the following adjustments shall be made in the taxable gifts declared in the return, namely :— (i) any arithmetical errors in the return, accounts or documents accompanying it shall be rectified; (ii) any exemption or deduction, which, on the basis of the information available in such return, accounts or documents is prima facie admissible but which is not claimed or made in the return, shall be allowed;",
-             "pdf_page": 18
-            }
-           ]
-          },
-          {
-           "id": "gift-tax-1958/s15/1/a/iii",
-           "kind": "subclause",
-           "number": "iii",
-           "text": "any exemption or deduction claimed or made in the return, which, on the basis of the information available in such return, accounts or documents, is prima facie inadmissible, shall be disallowed:",
            "pdf_page": 18
           },
           {
            "id": "gift-tax-1958/s15/1/a/proviso-1",
+           "kind": "proviso",
+           "text": "Provided that in computing the tax or interest payable by, or refundable to the assessee, the following adjustments shall be made in the taxable gifts declared in the return, namely :— (i) any arithmetical errors in the return, accounts or documents accompanying it shall be rectified; (ii) any exemption or deduction, which, on the basis of the information available in such return, accounts or documents is prima facie admissible but which is not claimed or made in the return, shall be allowed; (iii) any exemption or deduction claimed or made in the return, which, on the basis of the information available in such return, accounts or documents, is prima facie inadmissible, shall be disallowed:",
+           "pdf_page": 18
+          },
+          {
+           "id": "gift-tax-1958/s15/1/a/proviso-2",
            "kind": "proviso",
            "text": "Provided further that where adjustments are made under the first proviso, an intimation shall be sent to the assessee, notwithstanding that no tax or interest is found due from him after making the said adjustments:",
            "pdf_page": 18,
@@ -1596,7 +1585,7 @@
            ]
           },
           {
-           "id": "gift-tax-1958/s15/1/a/proviso-2",
+           "id": "gift-tax-1958/s15/1/a/proviso-3",
            "kind": "proviso",
            "text": "Provided also that an intimation for any tax or interest due under this clause shall not be sent after the expiry of two years from the end of the assessment year in which the gifts were first assessable.",
            "pdf_page": 18,
@@ -1711,65 +1700,60 @@
        "id": "gift-tax-1958/s15/1b",
        "kind": "subsection",
        "number": "1B",
-       "text": "Where an assessee furnishes a revised return under section 14 after the issue of an intimation, or the grant of refund, if any, under sub-section (1) of this section, the provisions of sub-sections (1) and",
+       "text": "Where an assessee furnishes a revised return under section 14 after the issue of an intimation, or the grant of refund, if any, under sub-section (1) of this section, the provisions of sub-sections (1) and (1A) of this section shall apply in relation to such revised return and—",
        "pdf_page": 19,
        "amendment_notes": [
         "Ins. by Act 12 of 1990, s. 60 (w.e.f. 1-4-1989)."
-       ]
-      },
-      {
-       "id": "gift-tax-1958/s15/1a-2",
-       "kind": "subsection",
-       "number": "1A",
-       "text": "of this section shall apply in relation to such revised return and—",
-       "pdf_page": 19,
+       ],
        "children": [
         {
-         "id": "gift-tax-1958/s15/1a-2/i",
+         "id": "gift-tax-1958/s15/1b/i",
          "kind": "subclause",
          "number": "i",
          "text": "the intimation already sent for any gift-tax, additional gift-tax or interest shall be amended on the basis of the said revised return and where any amount payable by way of gift-tax, additional gift-tax or interest specified in the said intimation has already been paid by the assessee then, if any such amendment has the effect of—",
-         "pdf_page": 19
-        },
-        {
-         "id": "gift-tax-1958/s15/1a-2/a",
-         "kind": "clause",
-         "number": "a",
-         "text": "enhancing the amount already paid, the intimation amended under this clause shall be sent to the assessee specifying the excess amount payable by him and such intimation shall be deemed to be a notice of demand issued under section 31 and all the provisions of this Act, shall apply accordingly;",
-         "pdf_page": 19
-        },
-        {
-         "id": "gift-tax-1958/s15/1a-2/b",
-         "kind": "clause",
-         "number": "b",
-         "text": "reducing, the amount already paid, the excess amount paid shall be refunded to the assessee;",
          "pdf_page": 19,
          "children": [
           {
-           "id": "gift-tax-1958/s15/1a-2/b/ii",
-           "kind": "subclause",
-           "number": "ii",
-           "text": "the amount of the refund already granted shall be enhanced or reduced on the basis of the said revised return and where the amount of refund already granted is—",
+           "id": "gift-tax-1958/s15/1b/i/a",
+           "kind": "paragraph",
+           "number": "a",
+           "text": "enhancing the amount already paid, the intimation amended under this clause shall be sent to the assessee specifying the excess amount payable by him and such intimation shall be deemed to be a notice of demand issued under section 31 and all the provisions of this Act, shall apply accordingly;",
+           "pdf_page": 19
+          },
+          {
+           "id": "gift-tax-1958/s15/1b/i/b",
+           "kind": "paragraph",
+           "number": "b",
+           "text": "reducing, the amount already paid, the excess amount paid shall be refunded to the assessee;",
            "pdf_page": 19
           }
          ]
         },
         {
-         "id": "gift-tax-1958/s15/1a-2/a-2",
-         "kind": "clause",
-         "number": "a",
-         "text": "enhanced, only the excess amount of refund due to the assessee shall be paid to him;",
-         "pdf_page": 19
+         "id": "gift-tax-1958/s15/1b/ii",
+         "kind": "subclause",
+         "number": "ii",
+         "text": "the amount of the refund already granted shall be enhanced or reduced on the basis of the said revised return and where the amount of refund already granted is—",
+         "pdf_page": 19,
+         "children": [
+          {
+           "id": "gift-tax-1958/s15/1b/ii/a",
+           "kind": "paragraph",
+           "number": "a",
+           "text": "enhanced, only the excess amount of refund due to the assessee shall be paid to him;",
+           "pdf_page": 19
+          },
+          {
+           "id": "gift-tax-1958/s15/1b/ii/b",
+           "kind": "paragraph",
+           "number": "b",
+           "text": "reduced, the excess amount so refunded shall be deemed to be the tax payable by the assessee and an intimation shall be sent to the assessee specifying the amount so payable, and such intimation shall be deemed to be a notice of demand issued under section 31 and all the provisions of this Act, shall apply accordingly:",
+           "pdf_page": 19
+          }
+         ]
         },
         {
-         "id": "gift-tax-1958/s15/1a-2/b-2",
-         "kind": "clause",
-         "number": "b",
-         "text": "reduced, the excess amount so refunded shall be deemed to be the tax payable by the assessee and an intimation shall be sent to the assessee specifying the amount so payable, and such intimation shall be deemed to be a notice of demand issued under section 31 and all the provisions of this Act, shall apply accordingly:",
-         "pdf_page": 19
-        },
-        {
-         "id": "gift-tax-1958/s15/1a-2/proviso-1",
+         "id": "gift-tax-1958/s15/1b/proviso-1",
          "kind": "proviso",
          "text": "Provided that an assessee, who has furnished a revised return under section 14 after the service upon him of the intimation under sub-section (1) of this section, shall be liable to pay additional gift-tax in relation to the adjustments made under the first proviso to clause (a) of sub-section (1) and specified in the said intimation, whether or not he has made the said adjustments in the revised return.",
          "pdf_page": 19
@@ -3729,32 +3713,30 @@
       },
       {
        "id": "gift-tax-1958/s28b/va",
-       "kind": "clause",
+       "kind": "subclause",
        "number": "va",
        "text": "in relation to the Union territory of Chandigarh, the High Court of Punjab and Haryana;",
        "pdf_page": 39,
        "amendment_notes": [
         "Ins. by the Punjab Reorganisation and Delhi High Court (Adaptation of Laws on Union Subjects) Order, 1968 (w.r.e.f. 1-11-1966)."
-       ],
-       "children": [
-        {
-         "id": "gift-tax-1958/s28b/va/vi",
-         "kind": "subclause",
-         "number": "vi",
-         "text": "in relation to the Union territories of Dadra and Nagar Haveli and Goa, Daman and Diu, the High Court at Bombay;",
-         "pdf_page": 39,
-         "amendment_notes": [
-          "Ins. by the Taxation Laws (Extension to Union Territories) Regulation, 1963 (3 of 1963), s. 3 and the Schedule (w.e.f. 1-4-1963)."
-         ]
-        },
-        {
-         "id": "gift-tax-1958/s28b/va/vii",
-         "kind": "subclause",
-         "number": "vii",
-         "text": "in relation to the Union territory of Pondicherry, the High Court at Madras.",
-         "pdf_page": 39
-        }
        ]
+      },
+      {
+       "id": "gift-tax-1958/s28b/vi",
+       "kind": "subclause",
+       "number": "vi",
+       "text": "in relation to the Union territories of Dadra and Nagar Haveli and Goa, Daman and Diu, the High Court at Bombay;",
+       "pdf_page": 39,
+       "amendment_notes": [
+        "Ins. by the Taxation Laws (Extension to Union Territories) Regulation, 1963 (3 of 1963), s. 3 and the Schedule (w.e.f. 1-4-1963)."
+       ]
+      },
+      {
+       "id": "gift-tax-1958/s28b/vii",
+       "kind": "subclause",
+       "number": "vii",
+       "text": "in relation to the Union territory of Pondicherry, the High Court at Madras.",
+       "pdf_page": 39
       }
      ]
     }
@@ -4955,21 +4937,19 @@
          "kind": "clause",
          "number": "c",
          "text": "the form in which appeals and applications under this Act may be made, and the manner in which they shall be verified;",
-         "pdf_page": 50,
-         "children": [
-          {
-           "id": "gift-tax-1958/s46/2/c/cc",
-           "kind": "subclause",
-           "number": "cc",
-           "text": "the circumstances in which, the conditions subject to which and the manner in which, the Deputy Commissioner (Appeals) or the Commissioner (Appeals) may permit an appellant to produce evidence which he did not produce or which he was not allowed to produce before the Assessing Officer;",
-           "pdf_page": 51,
-           "amendment_notes": [
-            "Ins. by Act 16 of 1972, s. 56, (w.e.f. 1-4-1972).",
-            "Subs. by Act 4 of 1988, s. 161, for \"Appellate Assistant Commissioner\" (w.e.f. 1-4-1988).",
-            "Ins. by Act 29 of 1977, s. 39 and the Fifth Schedule (w.e.f. 10-7-1978).",
-            "Subs. by Act 4 of 1988, s. 161, for “Gift-tax Officer” (w.e.f. 1-4-1988)."
-           ]
-          }
+         "pdf_page": 50
+        },
+        {
+         "id": "gift-tax-1958/s46/2/cc",
+         "kind": "clause",
+         "number": "cc",
+         "text": "the circumstances in which, the conditions subject to which and the manner in which, the Deputy Commissioner (Appeals) or the Commissioner (Appeals) may permit an appellant to produce evidence which he did not produce or which he was not allowed to produce before the Assessing Officer;",
+         "pdf_page": 51,
+         "amendment_notes": [
+          "Ins. by Act 16 of 1972, s. 56, (w.e.f. 1-4-1972).",
+          "Subs. by Act 4 of 1988, s. 161, for \"Appellate Assistant Commissioner\" (w.e.f. 1-4-1988).",
+          "Ins. by Act 29 of 1977, s. 39 and the Fifth Schedule (w.e.f. 10-7-1978).",
+          "Subs. by Act 4 of 1988, s. 161, for “Gift-tax Officer” (w.e.f. 1-4-1988)."
          ]
         },
         {

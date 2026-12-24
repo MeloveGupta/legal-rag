@@ -503,346 +503,378 @@
        "id": "sale-goods-1930/s4/4",
        "kind": "subsection",
        "number": "4",
-       "text": "An agreement to, sell becomes a sale when the time elapses or the conditions are fulfilled subject to which the property in the goods is to be transferred. Formalities of the contract",
+       "text": "An agreement to, sell becomes a sale when the time elapses or the conditions are fulfilled subject to which the property in the goods is to be transferred.",
        "pdf_page": 5
       }
      ]
     },
     {
-     "id": "sale-goods-1930/s5",
-     "kind": "section",
-     "number": "5",
-     "heading": "Contract of sale how made",
+     "id": "sale-goods-1930/heading-1",
+     "kind": "heading",
+     "heading": "Formalities of the contract",
      "pdf_page": 5,
      "children": [
       {
-       "id": "sale-goods-1930/s5/1",
-       "kind": "subsection",
-       "number": "1",
-       "text": "A contract of sale is made by an offer to buy or sell goods for a price and the acceptance of such offer. The contract may provide for the immediate delivery of the goods or immediate payment of the price or both, or for the delivery or payment by instalments, or that the delivery or payment or both shall be postponed.",
-       "pdf_page": 5
-      },
-      {
-       "id": "sale-goods-1930/s5/2",
-       "kind": "subsection",
-       "number": "2",
-       "text": "Subject to the provisions of any law for the time being in force, a contract of sale may be made in writing or by word of mouth, or partly in writing and partly by word of mouth or may be implied from the conduct of the parties. Subject-matter of contract",
-       "pdf_page": 5
+       "id": "sale-goods-1930/s5",
+       "kind": "section",
+       "number": "5",
+       "heading": "Contract of sale how made",
+       "pdf_page": 5,
+       "children": [
+        {
+         "id": "sale-goods-1930/s5/1",
+         "kind": "subsection",
+         "number": "1",
+         "text": "A contract of sale is made by an offer to buy or sell goods for a price and the acceptance of such offer. The contract may provide for the immediate delivery of the goods or immediate payment of the price or both, or for the delivery or payment by instalments, or that the delivery or payment or both shall be postponed.",
+         "pdf_page": 5
+        },
+        {
+         "id": "sale-goods-1930/s5/2",
+         "kind": "subsection",
+         "number": "2",
+         "text": "Subject to the provisions of any law for the time being in force, a contract of sale may be made in writing or by word of mouth, or partly in writing and partly by word of mouth or may be implied from the conduct of the parties.",
+         "pdf_page": 5
+        }
+       ]
       }
      ]
     },
     {
-     "id": "sale-goods-1930/s6",
-     "kind": "section",
-     "number": "6",
-     "heading": "Existing or future goods",
+     "id": "sale-goods-1930/heading-2",
+     "kind": "heading",
+     "heading": "Subject-matter of contract",
      "pdf_page": 5,
      "children": [
       {
-       "id": "sale-goods-1930/s6/1",
-       "kind": "subsection",
-       "number": "1",
-       "text": "The goods which form the subject of a contract of sale may be either existing goods, owned or possessed by the seller, or future goods.",
+       "id": "sale-goods-1930/s6",
+       "kind": "section",
+       "number": "6",
+       "heading": "Existing or future goods",
+       "pdf_page": 5,
+       "children": [
+        {
+         "id": "sale-goods-1930/s6/1",
+         "kind": "subsection",
+         "number": "1",
+         "text": "The goods which form the subject of a contract of sale may be either existing goods, owned or possessed by the seller, or future goods.",
+         "pdf_page": 5
+        },
+        {
+         "id": "sale-goods-1930/s6/2",
+         "kind": "subsection",
+         "number": "2",
+         "text": "There may be a contract for the sale of goods the acquisition of which by the seller depends upon a contingency which may or may not happen.",
+         "pdf_page": 5
+        },
+        {
+         "id": "sale-goods-1930/s6/3",
+         "kind": "subsection",
+         "number": "3",
+         "text": "Where by a contract of sale the seller purports to effect a present sale of future goods, the contract operates as an agreement to sell the goods.",
+         "pdf_page": 5
+        }
+       ]
+      },
+      {
+       "id": "sale-goods-1930/s7",
+       "kind": "section",
+       "number": "7",
+       "heading": "Goods perishing before making of contract",
+       "text": "Where there is a contract for the sale of specific goods, the contract is void if the goods without the knowledge of the seller have, at the time when the contract was made, perished or become so damaged as no longer to answer to their description in the contract.",
        "pdf_page": 5
       },
       {
-       "id": "sale-goods-1930/s6/2",
-       "kind": "subsection",
-       "number": "2",
-       "text": "There may be a contract for the sale of goods the acquisition of which by the seller depends upon a contingency which may or may not happen.",
-       "pdf_page": 5
-      },
-      {
-       "id": "sale-goods-1930/s6/3",
-       "kind": "subsection",
-       "number": "3",
-       "text": "Where by a contract of sale the seller purports to effect a present sale of future goods, the contract operates as an agreement to sell the goods.",
+       "id": "sale-goods-1930/s8",
+       "kind": "section",
+       "number": "8",
+       "heading": "Goods perishing before sale but after agreement to sell",
+       "text": "Where there is an agreement to sell specific goods, and subsequently the goods without any fault on the part of the seller or buyer perish or become so damaged as no longer to answer to their description in the agreement before the risk passes to the buyer, the agreement is thereby avoided.",
        "pdf_page": 5
       }
      ]
     },
     {
-     "id": "sale-goods-1930/s7",
-     "kind": "section",
-     "number": "7",
-     "heading": "Goods perishing before making of contract",
-     "text": "Where there is a contract for the sale of specific goods, the contract is void if the goods without the knowledge of the seller have, at the time when the contract was made, perished or become so damaged as no longer to answer to their description in the contract.",
-     "pdf_page": 5
-    },
-    {
-     "id": "sale-goods-1930/s8",
-     "kind": "section",
-     "number": "8",
-     "heading": "Goods perishing before sale but after agreement to sell",
-     "text": "Where there is an agreement to sell specific goods, and subsequently the goods without any fault on the part of the seller or buyer perish or become so damaged as no longer to answer to their description in the agreement before the risk passes to the buyer, the agreement is thereby avoided. The price",
-     "pdf_page": 5
-    },
-    {
-     "id": "sale-goods-1930/s9",
-     "kind": "section",
-     "number": "9",
-     "heading": "Ascertainment of price",
+     "id": "sale-goods-1930/heading-3",
+     "kind": "heading",
+     "heading": "The price",
      "pdf_page": 6,
      "children": [
       {
-       "id": "sale-goods-1930/s9/1",
-       "kind": "subsection",
-       "number": "1",
-       "text": "The price in a contract of sale may be fixed by the contract or may be left to be fixed in manner thereby agreed or may be determined by the course of dealing between the parties.",
-       "pdf_page": 6
-      },
-      {
-       "id": "sale-goods-1930/s9/2",
-       "kind": "subsection",
-       "number": "2",
-       "text": "Where the price is not determined in accordance with the foregoing provisions, the buyer shall pay the seller a reasonable price. What is a reasonable price is a question of fact dependent on the circumstances of each particular case.",
-       "pdf_page": 6
-      }
-     ]
-    },
-    {
-     "id": "sale-goods-1930/s10",
-     "kind": "section",
-     "number": "10",
-     "heading": "Agreement to sell at valuation",
-     "pdf_page": 6,
-     "children": [
-      {
-       "id": "sale-goods-1930/s10/1",
-       "kind": "subsection",
-       "number": "1",
-       "text": "Where there is an agreement to sell goods on the terms that the price is to be fixed by the valuation of a third party and such third party cannot or does not make such valuation, the agreement is thereby avoided:",
+       "id": "sale-goods-1930/s9",
+       "kind": "section",
+       "number": "9",
+       "heading": "Ascertainment of price",
        "pdf_page": 6,
        "children": [
         {
-         "id": "sale-goods-1930/s10/1/proviso-1",
-         "kind": "proviso",
-         "text": "Provided that, if the goods or any part thereof have been delivered to, and appropriated by, the buyer, he shall pay a reasonable price therefor.",
+         "id": "sale-goods-1930/s9/1",
+         "kind": "subsection",
+         "number": "1",
+         "text": "The price in a contract of sale may be fixed by the contract or may be left to be fixed in manner thereby agreed or may be determined by the course of dealing between the parties.",
+         "pdf_page": 6
+        },
+        {
+         "id": "sale-goods-1930/s9/2",
+         "kind": "subsection",
+         "number": "2",
+         "text": "Where the price is not determined in accordance with the foregoing provisions, the buyer shall pay the seller a reasonable price. What is a reasonable price is a question of fact dependent on the circumstances of each particular case.",
          "pdf_page": 6
         }
        ]
       },
       {
-       "id": "sale-goods-1930/s10/2",
-       "kind": "subsection",
-       "number": "2",
-       "text": "Where such third party is prevented from making the valuation by the fault of the seller or buyer, the party not in fault may maintain a suit for damages against the party in fault. Conditions and waranties",
-       "pdf_page": 6
-      }
-     ]
-    },
-    {
-     "id": "sale-goods-1930/s11",
-     "kind": "section",
-     "number": "11",
-     "heading": "Stipulations as to time",
-     "text": "Unless a different intention appears from the terms of the contract, stipulations as to time of payment arc not deemed to be of the essence of a contract of sale. Whether any other Stipulation as to time is of the essence of the contract or not depends on the terms of the contract.",
-     "pdf_page": 6
-    },
-    {
-     "id": "sale-goods-1930/s12",
-     "kind": "section",
-     "number": "12",
-     "heading": "Condition and warranty",
-     "pdf_page": 6,
-     "children": [
-      {
-       "id": "sale-goods-1930/s12/1",
-       "kind": "subsection",
-       "number": "1",
-       "text": "A stipulation in a contract of sale with reference to goods which are the subject thereof may be a condition or a warranty.",
-       "pdf_page": 6
-      },
-      {
-       "id": "sale-goods-1930/s12/2",
-       "kind": "subsection",
-       "number": "2",
-       "text": "A condition is a stipulation essential to the main purpose of the contract, the breach of which gives rise to a right to treat the contract as repudiated.",
-       "pdf_page": 6
-      },
-      {
-       "id": "sale-goods-1930/s12/3",
-       "kind": "subsection",
-       "number": "3",
-       "text": "A warranty is a stipulation collateral to the main purpose of the contract, the breach of which gives rise to a claim for damages but not to a right to reject the goods and treat the contract as repudiated.",
-       "pdf_page": 6
-      },
-      {
-       "id": "sale-goods-1930/s12/4",
-       "kind": "subsection",
-       "number": "4",
-       "text": "Whether a stipulation in a contract of sale is a condition or a warranty depends in each case on the construction of the contract. A stipulation may be a condition, though called a warranty in the contract.",
-       "pdf_page": 6
-      }
-     ]
-    },
-    {
-     "id": "sale-goods-1930/s13",
-     "kind": "section",
-     "number": "13",
-     "heading": "When condition to be treated as warranty",
-     "pdf_page": 6,
-     "children": [
-      {
-       "id": "sale-goods-1930/s13/1",
-       "kind": "subsection",
-       "number": "1",
-       "text": "Where a contract of sale is subject to any condition to be fulfilled by the seller, the buyer may waive the condition or elect to treat the breach of the condition as a breach of warranty and not as a ground for treating the contract as repudiated.",
-       "pdf_page": 6
-      },
-      {
-       "id": "sale-goods-1930/s13/2",
-       "kind": "subsection",
-       "number": "2",
-       "text": "Where a contract of sale is not severable and the buyer has accepted the goods or part thereof, the breach of any condition to be fulfilled by the seller can only be treated as a breach of warranty and not as a ground for rejecting the goods and treating the contract as .repudiated, unless there is a term of the contract, express or implied, to that effect.",
+       "id": "sale-goods-1930/s10",
+       "kind": "section",
+       "number": "10",
+       "heading": "Agreement to sell at valuation",
        "pdf_page": 6,
-       "amendment_notes": [
-        "The words “or where the contract is for specific goods the property in which has passed to the buyer,” omitted by Act 33 of 1963, s. 3 (w.e.f. 22-9-1963)."
+       "children": [
+        {
+         "id": "sale-goods-1930/s10/1",
+         "kind": "subsection",
+         "number": "1",
+         "text": "Where there is an agreement to sell goods on the terms that the price is to be fixed by the valuation of a third party and such third party cannot or does not make such valuation, the agreement is thereby avoided:",
+         "pdf_page": 6,
+         "children": [
+          {
+           "id": "sale-goods-1930/s10/1/proviso-1",
+           "kind": "proviso",
+           "text": "Provided that, if the goods or any part thereof have been delivered to, and appropriated by, the buyer, he shall pay a reasonable price therefor.",
+           "pdf_page": 6
+          }
+         ]
+        },
+        {
+         "id": "sale-goods-1930/s10/2",
+         "kind": "subsection",
+         "number": "2",
+         "text": "Where such third party is prevented from making the valuation by the fault of the seller or buyer, the party not in fault may maintain a suit for damages against the party in fault.",
+         "pdf_page": 6
+        }
        ]
-      },
-      {
-       "id": "sale-goods-1930/s13/3",
-       "kind": "subsection",
-       "number": "3",
-       "text": "Nothing in this section shall affect the case of any condition or warranty fulfilment of which is excused by law by reason of impossibility or otherwise.",
-       "pdf_page": 6
       }
      ]
     },
     {
-     "id": "sale-goods-1930/s14",
-     "kind": "section",
-     "number": "14",
-     "heading": "Implied undertaking as to title, etc",
-     "text": "In a contract of sale, unless the circumstances of the contract are such as to show a different intention, there is—",
+     "id": "sale-goods-1930/heading-4",
+     "kind": "heading",
+     "heading": "Conditions and waranties",
      "pdf_page": 6,
      "children": [
       {
-       "id": "sale-goods-1930/s14/a",
-       "kind": "clause",
-       "number": "a",
-       "text": "an implied condition on the part of the seller that, in the case of a sale, he has a right to sell the goods and that, in the case of an agreement to sell, he will have a right to sell the goods at the time when the property is to pass;",
+       "id": "sale-goods-1930/s11",
+       "kind": "section",
+       "number": "11",
+       "heading": "Stipulations as to time",
+       "text": "Unless a different intention appears from the terms of the contract, stipulations as to time of payment arc not deemed to be of the essence of a contract of sale. Whether any other Stipulation as to time is of the essence of the contract or not depends on the terms of the contract.",
        "pdf_page": 6
       },
       {
-       "id": "sale-goods-1930/s14/b",
-       "kind": "clause",
-       "number": "b",
-       "text": "an implied warranty that the buyer shall have and enjoy quiet possession of the goods;",
-       "pdf_page": 6
-      },
-      {
-       "id": "sale-goods-1930/s14/c",
-       "kind": "clause",
-       "number": "c",
-       "text": "an implied warranty that the goods shall be free from any charge or encumbrance in favour of any third party not declared or known to the buyer before or at the time when the contract is made.",
-       "pdf_page": 7
-      }
-     ]
-    },
-    {
-     "id": "sale-goods-1930/s15",
-     "kind": "section",
-     "number": "15",
-     "heading": "Sale by description",
-     "text": "Where there is a contract for the sale of goods by description, there is an implied condition that the goods shall correspond with the description; and, if the sale is by sample as well as by description, it is not sufficient that the bulk of the goods corresponds with the sample if the goods do not also correspond with the description.",
-     "pdf_page": 7
-    },
-    {
-     "id": "sale-goods-1930/s16",
-     "kind": "section",
-     "number": "16",
-     "heading": "Implied conditions as to quality or fitness",
-     "text": "Subject to the provisions of this Act and of any other law for the time being in force, there is no implied warranty or condition as to the quality or fitness for any particular purpose of goods supplied under a contract of sale, except as follows:—",
-     "pdf_page": 7,
-     "children": [
-      {
-       "id": "sale-goods-1930/s16/1",
-       "kind": "subsection",
-       "number": "1",
-       "text": "Where the buyer, expressly or by implication, makes known to the seller the particular purpose for which the goods are required, so as to show that the buyer relies on the seller’s skill or judgment, and the goods are of a description which it is in the course of the seller’s business to supply (whether he is the manufacturer or producer or not), there is an implied condition that the goods shall be reasonably fit for such purpose:",
-       "pdf_page": 7,
+       "id": "sale-goods-1930/s12",
+       "kind": "section",
+       "number": "12",
+       "heading": "Condition and warranty",
+       "pdf_page": 6,
        "children": [
         {
-         "id": "sale-goods-1930/s16/1/proviso-1",
-         "kind": "proviso",
-         "text": "Provided that, in the case of a contract for the sale of a specified article under its patent or other trade name, there is no implied condition as to its fitness for any particular purpose.",
-         "pdf_page": 7
+         "id": "sale-goods-1930/s12/1",
+         "kind": "subsection",
+         "number": "1",
+         "text": "A stipulation in a contract of sale with reference to goods which are the subject thereof may be a condition or a warranty.",
+         "pdf_page": 6
+        },
+        {
+         "id": "sale-goods-1930/s12/2",
+         "kind": "subsection",
+         "number": "2",
+         "text": "A condition is a stipulation essential to the main purpose of the contract, the breach of which gives rise to a right to treat the contract as repudiated.",
+         "pdf_page": 6
+        },
+        {
+         "id": "sale-goods-1930/s12/3",
+         "kind": "subsection",
+         "number": "3",
+         "text": "A warranty is a stipulation collateral to the main purpose of the contract, the breach of which gives rise to a claim for damages but not to a right to reject the goods and treat the contract as repudiated.",
+         "pdf_page": 6
+        },
+        {
+         "id": "sale-goods-1930/s12/4",
+         "kind": "subsection",
+         "number": "4",
+         "text": "Whether a stipulation in a contract of sale is a condition or a warranty depends in each case on the construction of the contract. A stipulation may be a condition, though called a warranty in the contract.",
+         "pdf_page": 6
         }
        ]
       },
       {
-       "id": "sale-goods-1930/s16/2",
-       "kind": "subsection",
-       "number": "2",
-       "text": "Where goods are bought by description from a seller who deals in goods of that description (whether he is the manufacturer or producer or not), there is an implied condition that the goods shall be of merchantable quality:",
-       "pdf_page": 7,
+       "id": "sale-goods-1930/s13",
+       "kind": "section",
+       "number": "13",
+       "heading": "When condition to be treated as warranty",
+       "pdf_page": 6,
        "children": [
         {
-         "id": "sale-goods-1930/s16/2/proviso-1",
-         "kind": "proviso",
-         "text": "Provided that, if the buyer has examined the goods, there shall be no implied condition as regards defects which such examination ought to have revealed.",
-         "pdf_page": 7
+         "id": "sale-goods-1930/s13/1",
+         "kind": "subsection",
+         "number": "1",
+         "text": "Where a contract of sale is subject to any condition to be fulfilled by the seller, the buyer may waive the condition or elect to treat the breach of the condition as a breach of warranty and not as a ground for treating the contract as repudiated.",
+         "pdf_page": 6
+        },
+        {
+         "id": "sale-goods-1930/s13/2",
+         "kind": "subsection",
+         "number": "2",
+         "text": "Where a contract of sale is not severable and the buyer has accepted the goods or part thereof, the breach of any condition to be fulfilled by the seller can only be treated as a breach of warranty and not as a ground for rejecting the goods and treating the contract as .repudiated, unless there is a term of the contract, express or implied, to that effect.",
+         "pdf_page": 6,
+         "amendment_notes": [
+          "The words “or where the contract is for specific goods the property in which has passed to the buyer,” omitted by Act 33 of 1963, s. 3 (w.e.f. 22-9-1963)."
+         ]
+        },
+        {
+         "id": "sale-goods-1930/s13/3",
+         "kind": "subsection",
+         "number": "3",
+         "text": "Nothing in this section shall affect the case of any condition or warranty fulfilment of which is excused by law by reason of impossibility or otherwise.",
+         "pdf_page": 6
         }
        ]
       },
       {
-       "id": "sale-goods-1930/s16/3",
-       "kind": "subsection",
-       "number": "3",
-       "text": "An implied warranty or condition as to quality or fitness for a particular purpose may be annexed by the usage of trade.",
-       "pdf_page": 7
-      },
-      {
-       "id": "sale-goods-1930/s16/4",
-       "kind": "subsection",
-       "number": "4",
-       "text": "An express warranty or condition does not negative a warranty or condition implied by this Act unless inconsistent therewith.",
-       "pdf_page": 7
-      }
-     ]
-    },
-    {
-     "id": "sale-goods-1930/s17",
-     "kind": "section",
-     "number": "17",
-     "heading": "Sale by sample",
-     "pdf_page": 7,
-     "children": [
-      {
-       "id": "sale-goods-1930/s17/1",
-       "kind": "subsection",
-       "number": "1",
-       "text": "A contract of sale is a contract for sale by sample where there is a term in the contract, express or implied, to that effect.",
-       "pdf_page": 7
-      },
-      {
-       "id": "sale-goods-1930/s17/2",
-       "kind": "subsection",
-       "number": "2",
-       "text": "In the case of a contract for sale by sample there is an implied condition—",
-       "pdf_page": 7,
+       "id": "sale-goods-1930/s14",
+       "kind": "section",
+       "number": "14",
+       "heading": "Implied undertaking as to title, etc",
+       "text": "In a contract of sale, unless the circumstances of the contract are such as to show a different intention, there is—",
+       "pdf_page": 6,
        "children": [
         {
-         "id": "sale-goods-1930/s17/2/a",
+         "id": "sale-goods-1930/s14/a",
          "kind": "clause",
          "number": "a",
-         "text": "that the bulk shall correspond with the sample in quality;",
-         "pdf_page": 7
+         "text": "an implied condition on the part of the seller that, in the case of a sale, he has a right to sell the goods and that, in the case of an agreement to sell, he will have a right to sell the goods at the time when the property is to pass;",
+         "pdf_page": 6
         },
         {
-         "id": "sale-goods-1930/s17/2/b",
+         "id": "sale-goods-1930/s14/b",
          "kind": "clause",
          "number": "b",
-         "text": "that the buyer shall have a reasonable opportunity of comparing the bulk with the sample;",
+         "text": "an implied warranty that the buyer shall have and enjoy quiet possession of the goods;",
+         "pdf_page": 6
+        },
+        {
+         "id": "sale-goods-1930/s14/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "an implied warranty that the goods shall be free from any charge or encumbrance in favour of any third party not declared or known to the buyer before or at the time when the contract is made.",
+         "pdf_page": 7
+        }
+       ]
+      },
+      {
+       "id": "sale-goods-1930/s15",
+       "kind": "section",
+       "number": "15",
+       "heading": "Sale by description",
+       "text": "Where there is a contract for the sale of goods by description, there is an implied condition that the goods shall correspond with the description; and, if the sale is by sample as well as by description, it is not sufficient that the bulk of the goods corresponds with the sample if the goods do not also correspond with the description.",
+       "pdf_page": 7
+      },
+      {
+       "id": "sale-goods-1930/s16",
+       "kind": "section",
+       "number": "16",
+       "heading": "Implied conditions as to quality or fitness",
+       "text": "Subject to the provisions of this Act and of any other law for the time being in force, there is no implied warranty or condition as to the quality or fitness for any particular purpose of goods supplied under a contract of sale, except as follows:—",
+       "pdf_page": 7,
+       "children": [
+        {
+         "id": "sale-goods-1930/s16/1",
+         "kind": "subsection",
+         "number": "1",
+         "text": "Where the buyer, expressly or by implication, makes known to the seller the particular purpose for which the goods are required, so as to show that the buyer relies on the seller’s skill or judgment, and the goods are of a description which it is in the course of the seller’s business to supply (whether he is the manufacturer or producer or not), there is an implied condition that the goods shall be reasonably fit for such purpose:",
+         "pdf_page": 7,
+         "children": [
+          {
+           "id": "sale-goods-1930/s16/1/proviso-1",
+           "kind": "proviso",
+           "text": "Provided that, in the case of a contract for the sale of a specified article under its patent or other trade name, there is no implied condition as to its fitness for any particular purpose.",
+           "pdf_page": 7
+          }
+         ]
+        },
+        {
+         "id": "sale-goods-1930/s16/2",
+         "kind": "subsection",
+         "number": "2",
+         "text": "Where goods are bought by description from a seller who deals in goods of that description (whether he is the manufacturer or producer or not), there is an implied condition that the goods shall be of merchantable quality:",
+         "pdf_page": 7,
+         "children": [
+          {
+           "id": "sale-goods-1930/s16/2/proviso-1",
+           "kind": "proviso",
+           "text": "Provided that, if the buyer has examined the goods, there shall be no implied condition as regards defects which such examination ought to have revealed.",
+           "pdf_page": 7
+          }
+         ]
+        },
+        {
+         "id": "sale-goods-1930/s16/3",
+         "kind": "subsection",
+         "number": "3",
+         "text": "An implied warranty or condition as to quality or fitness for a particular purpose may be annexed by the usage of trade.",
          "pdf_page": 7
         },
         {
-         "id": "sale-goods-1930/s17/2/c",
-         "kind": "clause",
-         "number": "c",
-         "text": "that the goods shall be free from any defect, rendering them unmerchantable, which would not be apparent on reasonable examination of the sample.",
+         "id": "sale-goods-1930/s16/4",
+         "kind": "subsection",
+         "number": "4",
+         "text": "An express warranty or condition does not negative a warranty or condition implied by this Act unless inconsistent therewith.",
          "pdf_page": 7
+        }
+       ]
+      },
+      {
+       "id": "sale-goods-1930/s17",
+       "kind": "section",
+       "number": "17",
+       "heading": "Sale by sample",
+       "pdf_page": 7,
+       "children": [
+        {
+         "id": "sale-goods-1930/s17/1",
+         "kind": "subsection",
+         "number": "1",
+         "text": "A contract of sale is a contract for sale by sample where there is a term in the contract, express or implied, to that effect.",
+         "pdf_page": 7
+        },
+        {
+         "id": "sale-goods-1930/s17/2",
+         "kind": "subsection",
+         "number": "2",
+         "text": "In the case of a contract for sale by sample there is an implied condition—",
+         "pdf_page": 7,
+         "children": [
+          {
+           "id": "sale-goods-1930/s17/2/a",
+           "kind": "clause",
+           "number": "a",
+           "text": "that the bulk shall correspond with the sample in quality;",
+           "pdf_page": 7
+          },
+          {
+           "id": "sale-goods-1930/s17/2/b",
+           "kind": "clause",
+           "number": "b",
+           "text": "that the buyer shall have a reasonable opportunity of comparing the bulk with the sample;",
+           "pdf_page": 7
+          },
+          {
+           "id": "sale-goods-1930/s17/2/c",
+           "kind": "clause",
+           "number": "c",
+           "text": "that the goods shall be free from any defect, rendering them unmerchantable, which would not be apparent on reasonable examination of the sample.",
+           "pdf_page": 7
+          }
+         ]
         }
        ]
       }
@@ -1015,63 +1047,71 @@
       {
        "id": "sale-goods-1930/s26/proviso-2",
        "kind": "proviso",
-       "text": "Provided also that nothing in this section shall affect the duties or liabilities of either seller or buyer as a bailee of the goods of the other party. Transfer of title",
+       "text": "Provided also that nothing in this section shall affect the duties or liabilities of either seller or buyer as a bailee of the goods of the other party.",
        "pdf_page": 9
       }
      ]
     },
     {
-     "id": "sale-goods-1930/s27",
-     "kind": "section",
-     "number": "27",
-     "heading": "Sale by person not the owner",
-     "text": "Subject to the provisions of this Act and of any other law for the time being in force, where goods are sold by a person who is not the owner thereof and who does not sell them under the authority or with the consent of the owner, the buyer acquires no better title to the goods than the seller had, unless the owner of the goods is by his conduct precluded from denying the seller’s authority to sell:",
+     "id": "sale-goods-1930/heading-5",
+     "kind": "heading",
+     "heading": "Transfer of title",
      "pdf_page": 9,
      "children": [
       {
-       "id": "sale-goods-1930/s27/proviso-1",
-       "kind": "proviso",
-       "text": "Provided that, where a mercantile agent is, with the consent of the owner, in possession of the goods or of a document of title to the goods, any sale made by him, when acting in the ordinary course of business of a mercantile agent, shall be as valid as if he were expressly authorised by the owner of the goods to make the same; provided that the buyer acts in good faith and has not at the time of the contract of sale notice that the seller has not authority to sell.",
-       "pdf_page": 9
-      }
-     ]
-    },
-    {
-     "id": "sale-goods-1930/s28",
-     "kind": "section",
-     "number": "28",
-     "heading": "Sale by one of joint owners",
-     "text": "If one of several joint owners of goods has the sole possession of them by permission of the co-owners, the property in the goods is transferred to any person who buys them of such joint owner in good faith and has not at the time of the contract of sale notice that the seller has not authority to sell.",
-     "pdf_page": 9
-    },
-    {
-     "id": "sale-goods-1930/s29",
-     "kind": "section",
-     "number": "29",
-     "heading": "Sale by person in possession under voidable contract",
-     "text": "When the seller of goods has obtained possession thereof under a contract voidable under section 19 or section 19A of the Indian Contract Act, 1872 (9 of 1872), but the contract has not been rescinded at the time of the sale, the buyer acquires a good title to the goods, provided he buys them in good faith and without notice of the seller’s defect of title.",
-     "pdf_page": 9
-    },
-    {
-     "id": "sale-goods-1930/s30",
-     "kind": "section",
-     "number": "30",
-     "heading": "Seller or buyer in possession after sale",
-     "pdf_page": 9,
-     "children": [
+       "id": "sale-goods-1930/s27",
+       "kind": "section",
+       "number": "27",
+       "heading": "Sale by person not the owner",
+       "text": "Subject to the provisions of this Act and of any other law for the time being in force, where goods are sold by a person who is not the owner thereof and who does not sell them under the authority or with the consent of the owner, the buyer acquires no better title to the goods than the seller had, unless the owner of the goods is by his conduct precluded from denying the seller’s authority to sell:",
+       "pdf_page": 9,
+       "children": [
+        {
+         "id": "sale-goods-1930/s27/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that, where a mercantile agent is, with the consent of the owner, in possession of the goods or of a document of title to the goods, any sale made by him, when acting in the ordinary course of business of a mercantile agent, shall be as valid as if he were expressly authorised by the owner of the goods to make the same; provided that the buyer acts in good faith and has not at the time of the contract of sale notice that the seller has not authority to sell.",
+         "pdf_page": 9
+        }
+       ]
+      },
       {
-       "id": "sale-goods-1930/s30/1",
-       "kind": "subsection",
-       "number": "1",
-       "text": "Where a person, having sold goods, continues or is in possession of the goods or of the documents of title to the goods, the delivery or transfer by that person or by a mercantile agent acting for him, of the goods or documents of title under any sale, pledge or other disposition thereof to any person receiving the same in good faith and without notice of the previous sale shall have the same effect as if the person making the delivery or transfer were expressly authorised by the owner of the goods to make the same.",
+       "id": "sale-goods-1930/s28",
+       "kind": "section",
+       "number": "28",
+       "heading": "Sale by one of joint owners",
+       "text": "If one of several joint owners of goods has the sole possession of them by permission of the co-owners, the property in the goods is transferred to any person who buys them of such joint owner in good faith and has not at the time of the contract of sale notice that the seller has not authority to sell.",
        "pdf_page": 9
       },
       {
-       "id": "sale-goods-1930/s30/2",
-       "kind": "subsection",
-       "number": "2",
-       "text": "Where a person, having bought or agreed to buy goods, obtains, with the consent of the seller, possession of the goods or the documents of title to the goods, the delivery or transfer by that person or by a mercantile agent acting for him, of the goods or documents of title under any sale, pledge or other disposition thereof to any person receiving the same in good faith and without notice of any lien or other right of the original seller in respect of the goods shall have effect as if such lien or right did not exist.",
+       "id": "sale-goods-1930/s29",
+       "kind": "section",
+       "number": "29",
+       "heading": "Sale by person in possession under voidable contract",
+       "text": "When the seller of goods has obtained possession thereof under a contract voidable under section 19 or section 19A of the Indian Contract Act, 1872 (9 of 1872), but the contract has not been rescinded at the time of the sale, the buyer acquires a good title to the goods, provided he buys them in good faith and without notice of the seller’s defect of title.",
        "pdf_page": 9
+      },
+      {
+       "id": "sale-goods-1930/s30",
+       "kind": "section",
+       "number": "30",
+       "heading": "Seller or buyer in possession after sale",
+       "pdf_page": 9,
+       "children": [
+        {
+         "id": "sale-goods-1930/s30/1",
+         "kind": "subsection",
+         "number": "1",
+         "text": "Where a person, having sold goods, continues or is in possession of the goods or of the documents of title to the goods, the delivery or transfer by that person or by a mercantile agent acting for him, of the goods or documents of title under any sale, pledge or other disposition thereof to any person receiving the same in good faith and without notice of the previous sale shall have the same effect as if the person making the delivery or transfer were expressly authorised by the owner of the goods to make the same.",
+         "pdf_page": 9
+        },
+        {
+         "id": "sale-goods-1930/s30/2",
+         "kind": "subsection",
+         "number": "2",
+         "text": "Where a person, having bought or agreed to buy goods, obtains, with the consent of the seller, possession of the goods or the documents of title to the goods, the delivery or transfer by that person or by a mercantile agent acting for him, of the goods or documents of title under any sale, pledge or other disposition thereof to any person receiving the same in good faith and without notice of any lien or other right of the original seller in respect of the goods shall have effect as if such lien or right did not exist.",
+         "pdf_page": 9
+        }
+       ]
       }
      ]
     }
@@ -1418,113 +1458,121 @@
        "id": "sale-goods-1930/s46/2",
        "kind": "subsection",
        "number": "2",
-       "text": "Where the property in goods has not passed to the buyer, the unpaid seller has, in addition to his other remedies, a right of withholding delivery similar to and co-extensive with his rights of lien and stoppage in transit where the property has passed to the buyer. Unpaid seller’s lien",
+       "text": "Where the property in goods has not passed to the buyer, the unpaid seller has, in addition to his other remedies, a right of withholding delivery similar to and co-extensive with his rights of lien and stoppage in transit where the property has passed to the buyer.",
        "pdf_page": 12
       }
      ]
     },
     {
-     "id": "sale-goods-1930/s47",
-     "kind": "section",
-     "number": "47",
-     "heading": "Seller’s lien",
+     "id": "sale-goods-1930/heading-6",
+     "kind": "heading",
+     "heading": "Unpaid seller’s lien",
      "pdf_page": 12,
      "children": [
       {
-       "id": "sale-goods-1930/s47/1",
-       "kind": "subsection",
-       "number": "1",
-       "text": "Subject to the provisions of this Act, the unpaid seller of goods who is in possession of them is entitled to retain possession of them until payment or tender of the price in the following cases, namely:—",
+       "id": "sale-goods-1930/s47",
+       "kind": "section",
+       "number": "47",
+       "heading": "Seller’s lien",
        "pdf_page": 12,
        "children": [
         {
-         "id": "sale-goods-1930/s47/1/a",
-         "kind": "clause",
-         "number": "a",
-         "text": "where the goods have been sold without any stipulation as to credit;",
-         "pdf_page": 12
+         "id": "sale-goods-1930/s47/1",
+         "kind": "subsection",
+         "number": "1",
+         "text": "Subject to the provisions of this Act, the unpaid seller of goods who is in possession of them is entitled to retain possession of them until payment or tender of the price in the following cases, namely:—",
+         "pdf_page": 12,
+         "children": [
+          {
+           "id": "sale-goods-1930/s47/1/a",
+           "kind": "clause",
+           "number": "a",
+           "text": "where the goods have been sold without any stipulation as to credit;",
+           "pdf_page": 12
+          },
+          {
+           "id": "sale-goods-1930/s47/1/b",
+           "kind": "clause",
+           "number": "b",
+           "text": "where the goods have been sold on credit, but the term of credit has expired;",
+           "pdf_page": 12
+          },
+          {
+           "id": "sale-goods-1930/s47/1/c",
+           "kind": "clause",
+           "number": "c",
+           "text": "where the buyer becomes insolvent.",
+           "pdf_page": 12
+          }
+         ]
         },
         {
-         "id": "sale-goods-1930/s47/1/b",
-         "kind": "clause",
-         "number": "b",
-         "text": "where the goods have been sold on credit, but the term of credit has expired;",
-         "pdf_page": 12
-        },
-        {
-         "id": "sale-goods-1930/s47/1/c",
-         "kind": "clause",
-         "number": "c",
-         "text": "where the buyer becomes insolvent.",
+         "id": "sale-goods-1930/s47/2",
+         "kind": "subsection",
+         "number": "2",
+         "text": "The seller may exercise his right of lien notwithstanding that he is in possession of the goods as agent or bailee for the buyer.",
          "pdf_page": 12
         }
        ]
       },
       {
-       "id": "sale-goods-1930/s47/2",
-       "kind": "subsection",
-       "number": "2",
-       "text": "The seller may exercise his right of lien notwithstanding that he is in possession of the goods as agent or bailee for the buyer.",
+       "id": "sale-goods-1930/s48",
+       "kind": "section",
+       "number": "48",
+       "heading": "Part delivery",
+       "text": "Where an unpaid seller has made part delivery of the goods, he may exercise his right of lien on the remainder, unless such part delivery has been made under such circumstances as to show an agreement to waive the lien.",
        "pdf_page": 12
-      }
-     ]
-    },
-    {
-     "id": "sale-goods-1930/s48",
-     "kind": "section",
-     "number": "48",
-     "heading": "Part delivery",
-     "text": "Where an unpaid seller has made part delivery of the goods, he may exercise his right of lien on the remainder, unless such part delivery has been made under such circumstances as to show an agreement to waive the lien.",
-     "pdf_page": 12
-    },
-    {
-     "id": "sale-goods-1930/s49",
-     "kind": "section",
-     "number": "49",
-     "heading": "Termination of lien",
-     "pdf_page": 12,
-     "children": [
+      },
       {
-       "id": "sale-goods-1930/s49/1",
-       "kind": "subsection",
-       "number": "1",
-       "text": "The unpaid seller of goods loses his lien thereon—",
+       "id": "sale-goods-1930/s49",
+       "kind": "section",
+       "number": "49",
+       "heading": "Termination of lien",
        "pdf_page": 12,
        "children": [
         {
-         "id": "sale-goods-1930/s49/1/a",
-         "kind": "clause",
-         "number": "a",
-         "text": "when he delivers the goods to a carrier or other bailee for the purpose of transmission to the buyer without reserving the right of disposal of the goods;",
-         "pdf_page": 12
+         "id": "sale-goods-1930/s49/1",
+         "kind": "subsection",
+         "number": "1",
+         "text": "The unpaid seller of goods loses his lien thereon—",
+         "pdf_page": 12,
+         "children": [
+          {
+           "id": "sale-goods-1930/s49/1/a",
+           "kind": "clause",
+           "number": "a",
+           "text": "when he delivers the goods to a carrier or other bailee for the purpose of transmission to the buyer without reserving the right of disposal of the goods;",
+           "pdf_page": 12
+          },
+          {
+           "id": "sale-goods-1930/s49/1/b",
+           "kind": "clause",
+           "number": "b",
+           "text": "when the buyer or his agent lawfully obtains possession of the goods;",
+           "pdf_page": 12
+          },
+          {
+           "id": "sale-goods-1930/s49/1/c",
+           "kind": "clause",
+           "number": "c",
+           "text": "by waiver thereof.",
+           "pdf_page": 12
+          }
+         ]
         },
         {
-         "id": "sale-goods-1930/s49/1/b",
-         "kind": "clause",
-         "number": "b",
-         "text": "when the buyer or his agent lawfully obtains possession of the goods;",
-         "pdf_page": 12
-        },
-        {
-         "id": "sale-goods-1930/s49/1/c",
-         "kind": "clause",
-         "number": "c",
-         "text": "by waiver thereof.",
+         "id": "sale-goods-1930/s49/2",
+         "kind": "subsection",
+         "number": "2",
+         "text": "The unpaid seller of goods, having a lien thereon, does not lose his lien by reason only that he has obtained a decree for the price of the goods.",
          "pdf_page": 12
         }
        ]
-      },
-      {
-       "id": "sale-goods-1930/s49/2",
-       "kind": "subsection",
-       "number": "2",
-       "text": "The unpaid seller of goods, having a lien thereon, does not lose his lien by reason only that he has obtained a decree for the price of the goods.",
-       "pdf_page": 12
       }
      ]
     },
     {
-     "id": "sale-goods-1930/heading-1",
+     "id": "sale-goods-1930/heading-7",
      "kind": "heading",
      "heading": "Stoppage in transit",
      "pdf_page": 12,
@@ -1606,18 +1654,26 @@
          "id": "sale-goods-1930/s52/1",
          "kind": "subsection",
          "number": "1",
-         "text": "The unpaid sellermay exercise his right of stoppage in transit either by taking actual possession of the goods, or by giving notice of his claim to the carrier or other bailee in whose possession the goods are. Such notice may be given either to the person in actual possession of the goods or to his principal. In the latter case the notice, to be effectual, shall be given at such time and in such circumstances that the principal, by the exercise of reasonable diligence, may communicate it to his servant or agent in time to prevent a delivery to the buyer.",
+         "text": "The unpaid seller may exercise his right of stoppage in transit either by taking actual possession of the goods, or by giving notice of his claim to the carrier or other bailee in whose possession the goods are. Such notice may be given either to the person in actual possession of the goods or to his principal. In the latter case the notice, to be effectual, shall be given at such time and in such circumstances that the principal, by the exercise of reasonable diligence, may communicate it to his servant or agent in time to prevent a delivery to the buyer.",
          "pdf_page": 13
         },
         {
          "id": "sale-goods-1930/s52/2",
          "kind": "subsection",
          "number": "2",
-         "text": "When notice of stoppage in transit is given by the seller to the carrier or other bailee in possession of the goods, he shall re-deliver the goods to, or according to the directions of, the seller. The expenses of such re-delivery shall be borne by the seller. Transfer by buyer and seller",
+         "text": "When notice of stoppage in transit is given by the seller to the carrier or other bailee in possession of the goods, he shall re-deliver the goods to, or according to the directions of, the seller. The expenses of such re-delivery shall be borne by the seller.",
          "pdf_page": 13
         }
        ]
-      },
+      }
+     ]
+    },
+    {
+     "id": "sale-goods-1930/heading-8",
+     "kind": "heading",
+     "heading": "Transfer by buyer and seller",
+     "pdf_page": 13,
+     "children": [
       {
        "id": "sale-goods-1930/s53",
        "kind": "section",
@@ -1970,7 +2026,7 @@
      "kind": "section",
      "number": "65",
      "heading": "Repeal",
-     "text": "Rep. by the Repealing Act, 1938 (1 of1938), s. 2 and Sch.",
+     "text": "Rep. by the Repealing Act, 1938 (1 of 1938), s. 2 and Sch.",
      "pdf_page": 15,
      "status": "repealed"
     },

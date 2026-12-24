@@ -1081,29 +1081,27 @@
         },
         {
          "id": "registration-1908/s17/2/xa",
-         "kind": "clause",
+         "kind": "subclause",
          "number": "xa",
          "text": "any order made under the Charitable Endowments Act, 1890 (6 of 1890), vesting any property in a Treasurer of Charitable Endowments or divesting any such Treasurer of any property; or",
          "pdf_page": 10,
          "amendment_notes": [
           "Ins. by Act 39 of 1948, s. 2."
-         ],
-         "children": [
-          {
-           "id": "registration-1908/s17/2/xa/xi",
-           "kind": "subclause",
-           "number": "xi",
-           "text": "any endorsement on a mortgage-deed acknowledging the payment of the whole or any part of the mortgage-money, and any other receipt for payment of money due under a mortgage when the receipt does not purport to extinguish the mortgage; or",
-           "pdf_page": 10
-          },
-          {
-           "id": "registration-1908/s17/2/xa/xii",
-           "kind": "subclause",
-           "number": "xii",
-           "text": "any certificate of sale granted to the purchaser of any property sold by public auction by a Civil or Revenue-Officer.",
-           "pdf_page": 10
-          }
          ]
+        },
+        {
+         "id": "registration-1908/s17/2/xi",
+         "kind": "subclause",
+         "number": "xi",
+         "text": "any endorsement on a mortgage-deed acknowledging the payment of the whole or any part of the mortgage-money, and any other receipt for payment of money due under a mortgage when the receipt does not purport to extinguish the mortgage; or",
+         "pdf_page": 10
+        },
+        {
+         "id": "registration-1908/s17/2/xii",
+         "kind": "subclause",
+         "number": "xii",
+         "text": "any certificate of sale granted to the purchaser of any property sold by public auction by a Civil or Revenue-Officer.",
+         "pdf_page": 10
         },
         {
          "id": "registration-1908/s17/2/explanation-1",
@@ -1152,18 +1150,16 @@
        "kind": "clause",
        "number": "c",
        "text": "leases of immovable property for any term not exceeding one year, and leases exempted under section 17;",
+       "pdf_page": 12
+      },
+      {
+       "id": "registration-1908/s18/cc",
+       "kind": "clause",
+       "number": "cc",
+       "text": "instruments transferring or assigning any decree or order of a Court or any award when such decree or order or award purports or operates to create, declare, assign, limit or extinguish, whether in present or in future, any right, title or interest, whether vested or contingent, of a value less than one hundred rupees, to or in immovable property;",
        "pdf_page": 12,
-       "children": [
-        {
-         "id": "registration-1908/s18/c/cc",
-         "kind": "subclause",
-         "number": "cc",
-         "text": "instruments transferring or assigning any decree or order of a Court or any award when such decree or order or award purports or operates to create, declare, assign, limit or extinguish, whether in present or in future, any right, title or interest, whether vested or contingent, of a value less than one hundred rupees, to or in immovable property;",
-         "pdf_page": 12,
-         "amendment_notes": [
-          "Ins. by Act 33 of 1940, s. 2."
-         ]
-        }
+       "amendment_notes": [
+        "Ins. by Act 33 of 1940, s. 2."
        ]
       },
       {
@@ -1268,7 +1264,7 @@
        "id": "registration-1908/s22/1",
        "kind": "subsection",
        "number": "1",
-       "text": "Where it is, in the opinion of the State Government, practicable to describe houses, not being houses in towns, and lands by reference to a Government map or survey, theState Government may, by rule made under this Act, require that such houses and lands as aforesaid shall, for the purposes of section 21, be so described.",
+       "text": "Where it is, in the opinion of the State Government, practicable to describe houses, not being houses in towns, and lands by reference to a Government map or survey, the State Government may, by rule made under this Act, require that such houses and lands as aforesaid shall, for the purposes of section 21, be so described.",
        "pdf_page": 15,
        "amendment_notes": [
         "Subs. by the A.O. 1950, for “Provincial Government”.",
@@ -1414,28 +1410,11 @@
      "kind": "section",
      "number": "28",
      "heading": "Place for registering documents relating to land",
-     "text": "Save as in this Part otherwise provided, every document mentioned in section 17, sub-section (1), clauses (a), (b), (c) , (d) and (e), section 17, sub-section (2), insofar as such document affects immovable property, and section 18, clauses (a),",
+     "text": "Save as in this Part otherwise provided, every document mentioned in section 17, sub-section (1), clauses (a), (b), (c) , (d) and (e), section 17, sub-section (2), insofar as such document affects immovable property, and section 18, clauses (a), (b) (c) and (cc), shall be presented for registration in the office of a Sub-Registrar within whose sub-district the whole or some portion of the property to which such document relates is situate.",
      "pdf_page": 18,
      "amendment_notes": [
-      "Subs. by Act 33 of 1940, s. 3, for “and (d)”."
-     ],
-     "children": [
-      {
-       "id": "registration-1908/s28/b",
-       "kind": "clause",
-       "number": "b",
-       "pdf_page": 18
-      },
-      {
-       "id": "registration-1908/s28/c",
-       "kind": "clause",
-       "number": "c",
-       "text": "and (cc), shall be presented for registration in the office of a Sub-Registrar within whose sub-district the whole or some portion of the property to which such document relates is situate.",
-       "pdf_page": 18,
-       "amendment_notes": [
-        "Subs. by Act 33 of 1940, s. 3, for “and (c)”."
-       ]
-      }
+      "Subs. by Act 33 of 1940, s. 3, for “and (d)”.",
+      "Subs. by Act 33 of 1940, s. 3, for “and (c)”."
      ]
     },
     {
@@ -1805,7 +1784,7 @@
         {
          "id": "registration-1908/s35/3/proviso-2",
          "kind": "proviso",
-         "text": "Provided further that theState Government may, by notification in theOfficial Gazette, declare that any Sub-Registrar named in the notification shall, in respect of documents the execution of which is denied, be deemed to be a Registrar for the purposes of this sub-section and of Part XII.",
+         "text": "Provided further that the State Government may, by notification in the Official Gazette, declare that any Sub-Registrar named in the notification shall, in respect of documents the execution of which is denied, be deemed to be a Registrar for the purposes of this sub-section and of Part XII.",
          "pdf_page": 24,
          "amendment_notes": [
           "Ins. by Act 13 of 1926, s. 2.",
@@ -3444,7 +3423,7 @@
      "kind": "section",
      "number": "93",
      "heading": "Repeals",
-     "text": "Rep. by the Repealing Act, 1938 (1 of1938), s. 2 and Schedule.",
+     "text": "Rep. by the Repealing Act, 1938 (1 of 1938), s. 2 and Schedule.",
      "pdf_page": 63,
      "status": "repealed"
     }
@@ -3453,7 +3432,7 @@
   {
    "id": "registration-1908/sch1",
    "kind": "schedule",
-   "text": "THE SCHEDULE. [Repeal of Enactments].Rep. by the Repealing Act, 1938 (1 of1938), s. 2 and the Schedule. ________",
+   "text": "THE SCHEDULE. [Repeal of Enactments].Rep. by the Repealing Act, 1938 (1 of 1938), s. 2 and the Schedule. ________",
    "pdf_page": 64,
    "status": "omitted"
   }

@@ -284,16 +284,14 @@
      "kind": "clause",
      "number": "cb",
      "text": "“import” means bringing into India from a place outside India;",
-     "pdf_page": 4,
-     "children": [
-      {
-       "id": "central-silk-board-1948/s3/cb/cc",
-       "kind": "subclause",
-       "number": "cc",
-       "text": "“notified kind or variety” in relation to silk-worm seed means, any kind or variety thereof notified under sub-section (1) of section 8C;",
-       "pdf_page": 4
-      }
-     ]
+     "pdf_page": 4
+    },
+    {
+     "id": "central-silk-board-1948/s3/cc",
+     "kind": "clause",
+     "number": "cc",
+     "text": "“notified kind or variety” in relation to silk-worm seed means, any kind or variety thereof notified under sub-section (1) of section 8C;",
+     "pdf_page": 4
     },
     {
      "id": "central-silk-board-1948/s3/d",
@@ -632,14 +630,7 @@
      "id": "central-silk-board-1948/s5/1",
      "kind": "subsection",
      "number": "1",
-     "text": "If any Government other than the Central Government fails to make any nomination which it is entitled to make under sub-section",
-     "pdf_page": 7
-    },
-    {
-     "id": "central-silk-board-1948/s5/3",
-     "kind": "subsection",
-     "number": "3",
-     "text": "of section 4 within the time prescribed in that behalf, the Central Government may make the nomination itself.",
+     "text": "If any Government other than the Central Government fails to make any nomination which it is entitled to make under sub-section (3) of section 4 within the time prescribed in that behalf, the Central Government may make the nomination itself.",
      "pdf_page": 7
     },
     {
@@ -650,7 +641,7 @@
      "pdf_page": 7
     },
     {
-     "id": "central-silk-board-1948/s5/3-2",
+     "id": "central-silk-board-1948/s5/3",
      "kind": "subsection",
      "number": "3",
      "text": "No act done by the Board shall be questioned on the ground merely of the existence of any vacancy in, or defect in the constitution of, the Board.",
@@ -797,19 +788,17 @@
        "amendment_notes": [
         "Subs by Act 42 of 2006, s. 8, for clause (a) (w.e.f. 1-7-2007).",
         "Clause (b) omitted by Act 21 of 1970, s. 3."
-       ],
-       "children": [
-        {
-         "id": "central-silk-board-1948/s8/3/a/c",
-         "kind": "subclause",
-         "number": "c",
-         "text": "to prepare and furnish such reports relating to the silk industry as may be required by the Central Government from time to time.",
-         "pdf_page": 8,
-         "amendment_notes": [
-          "The word “other” omitted by s. 3, ibid.",
-          "The word “raw” omitted by Act 31 of 1953, s. 6 (w.e.f. 25-3-1954)."
-         ]
-        }
+       ]
+      },
+      {
+       "id": "central-silk-board-1948/s8/3/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "to prepare and furnish such reports relating to the silk industry as may be required by the Central Government from time to time.",
+       "pdf_page": 8,
+       "amendment_notes": [
+        "The word “other” omitted by s. 3, ibid.",
+        "The word “raw” omitted by Act 31 of 1953, s. 6 (w.e.f. 25-3-1954)."
        ]
       }
      ]
@@ -1620,72 +1609,70 @@
       },
       {
        "id": "central-silk-board-1948/s13/2/viiia",
-       "kind": "clause",
+       "kind": "subclause",
        "number": "viiia",
        "text": "the form of the annual report of the Board and the date on or before which it shall be submitted to the Central Government;",
        "pdf_page": 13,
        "amendment_notes": [
         "Ins. by s. 6, ibid."
-       ],
-       "children": [
-        {
-         "id": "central-silk-board-1948/s13/2/viiia/ix",
-         "kind": "subclause",
-         "number": "ix",
-         "text": "the deposit of the funds of the Board in bank and the investment of such funds;",
-         "pdf_page": 13
-        },
-        {
-         "id": "central-silk-board-1948/s13/2/viiia/x",
-         "kind": "subclause",
-         "number": "x",
-         "text": "the re-appropriation of estimated savings from one budget head to any other budget head;",
-         "pdf_page": 13
-        },
-        {
-         "id": "central-silk-board-1948/s13/2/viiia/xi",
-         "kind": "subclause",
-         "number": "xi",
-         "text": "the conditions subject to which the Board may borrow funds;",
-         "pdf_page": 13
-        },
-        {
-         "id": "central-silk-board-1948/s13/2/viiia/xii",
-         "kind": "subclause",
-         "number": "xii",
-         "text": "the conditions subject to which and the manner in which contracts may be entered into by or on behalf of the Board;",
-         "pdf_page": 13
-        },
-        {
-         "id": "central-silk-board-1948/s13/2/viiia/xiii",
-         "kind": "subclause",
-         "number": "xiii",
-         "text": "the delegation to the Standing Committee or the Chairperson or the Vice-Chairperson or members or officers of the Board of any of the powers and duties of the Board under this act;",
-         "pdf_page": 13,
-         "amendment_notes": [
-          "Subs. by Act 42 of 2006, s. 3, for “Chairman”, (w.e.f. 1-7-2007).",
-          "Subs. by s. 3, ibid., for “Vice-Chairman” (w.e.f. 1-7-2007)."
-         ]
-        },
-        {
-         "id": "central-silk-board-1948/s13/2/viiia/xiv",
-         "kind": "subclause",
-         "number": "xiv",
-         "text": "the staff which may be employed by the Board and the pay and allowances, leave and other conditions of service of officers and other employees of the Board;",
-         "pdf_page": 13
-        },
-        {
-         "id": "central-silk-board-1948/s13/2/viiia/xv",
-         "kind": "subclause",
-         "number": "xv",
-         "text": "the travelling and other allowances of members of the Board and or the Standing Committee;",
-         "pdf_page": 13
-        }
        ]
       },
       {
+       "id": "central-silk-board-1948/s13/2/ix",
+       "kind": "subclause",
+       "number": "ix",
+       "text": "the deposit of the funds of the Board in bank and the investment of such funds;",
+       "pdf_page": 13
+      },
+      {
+       "id": "central-silk-board-1948/s13/2/x",
+       "kind": "subclause",
+       "number": "x",
+       "text": "the re-appropriation of estimated savings from one budget head to any other budget head;",
+       "pdf_page": 13
+      },
+      {
+       "id": "central-silk-board-1948/s13/2/xi",
+       "kind": "subclause",
+       "number": "xi",
+       "text": "the conditions subject to which the Board may borrow funds;",
+       "pdf_page": 13
+      },
+      {
+       "id": "central-silk-board-1948/s13/2/xii",
+       "kind": "subclause",
+       "number": "xii",
+       "text": "the conditions subject to which and the manner in which contracts may be entered into by or on behalf of the Board;",
+       "pdf_page": 13
+      },
+      {
+       "id": "central-silk-board-1948/s13/2/xiii",
+       "kind": "subclause",
+       "number": "xiii",
+       "text": "the delegation to the Standing Committee or the Chairperson or the Vice-Chairperson or members or officers of the Board of any of the powers and duties of the Board under this act;",
+       "pdf_page": 13,
+       "amendment_notes": [
+        "Subs. by Act 42 of 2006, s. 3, for “Chairman”, (w.e.f. 1-7-2007).",
+        "Subs. by s. 3, ibid., for “Vice-Chairman” (w.e.f. 1-7-2007)."
+       ]
+      },
+      {
+       "id": "central-silk-board-1948/s13/2/xiv",
+       "kind": "subclause",
+       "number": "xiv",
+       "text": "the staff which may be employed by the Board and the pay and allowances, leave and other conditions of service of officers and other employees of the Board;",
+       "pdf_page": 13
+      },
+      {
+       "id": "central-silk-board-1948/s13/2/xv",
+       "kind": "subclause",
+       "number": "xv",
+       "text": "the travelling and other allowances of members of the Board and or the Standing Committee;",
+       "pdf_page": 13
+      },
+      {
        "id": "central-silk-board-1948/s13/2/xva",
-       "kind": "clause",
+       "kind": "subclause",
        "number": "xva",
        "text": "specifying the allowances or fees of the persons associated by the Committee under sub-section (2) of section 8A;",
        "pdf_page": 13,
@@ -1860,18 +1847,16 @@
        "pdf_page": 14,
        "amendment_notes": [
         "Clause (b) omitted by Act 8 of 2026, s. 2 and Sch., (w.e.f. 22-6-2026)."
-       ],
-       "children": [
-        {
-         "id": "central-silk-board-1948/s14/1/a/c",
-         "kind": "subclause",
-         "number": "c",
-         "text": "having the control or custody of any account book or other record, fails to produce such book or record when required so to do under this Act, he shall be warned at the first instance, and in case of continuing or repeated contraventions, he shall be liable to penalty of not less than twenty-five thousand rupees but may extend to one lakh rupees.",
-         "pdf_page": 14,
-         "amendment_notes": [
-          "Subs. by s. 2 and Sch., ibid., for certain words (w.e.f. 22-6-2026)."
-         ]
-        }
+       ]
+      },
+      {
+       "id": "central-silk-board-1948/s14/1/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "having the control or custody of any account book or other record, fails to produce such book or record when required so to do under this Act, he shall be warned at the first instance, and in case of continuing or repeated contraventions, he shall be liable to penalty of not less than twenty-five thousand rupees but may extend to one lakh rupees.",
+       "pdf_page": 14,
+       "amendment_notes": [
+        "Subs. by s. 2 and Sch., ibid., for certain words (w.e.f. 22-6-2026)."
        ]
       }
      ]
@@ -1931,16 +1916,9 @@
      "id": "central-silk-board-1948/s14b/1",
      "kind": "subsection",
      "number": "1",
-     "text": "For the purpose of adjudicating penalties under clauses (a) and",
+     "text": "For the purpose of adjudicating penalties under clauses (a) and (c) of sub-section (1) of section 14, and section 14A, an officer not below the rank of Director to the Government of India or equivalent in rank as may be appointed by the Central Government shall be the adjudicating officer for holding an inquiry and imposing penalties in such manner as may be prescribed:",
      "pdf_page": 15,
      "children": [
-      {
-       "id": "central-silk-board-1948/s14b/1/c",
-       "kind": "clause",
-       "number": "c",
-       "text": "of sub-section (1) of section 14, and section 14A, an officer not below the rank of Director to the Government of India or equivalent in rank as may be appointed by the Central Government shall be the adjudicating officer for holding an inquiry and imposing penalties in such manner as may be prescribed:",
-       "pdf_page": 15
-      },
       {
        "id": "central-silk-board-1948/s14b/1/proviso-1",
        "kind": "proviso",
@@ -1991,7 +1969,7 @@
    "kind": "section",
    "number": "15",
    "heading": "Prosecution to be with consent of Central Government",
-   "text": "Omitted by the Central Silk Board (Amendment) Act, 2006 (42 of2006), s. 14 (w.e.f. 1-7-2007).",
+   "text": "Omitted by the Central Silk Board (Amendment) Act, 2006 (42 of 2006), s. 14 (w.e.f. 1-7-2007).",
    "pdf_page": 15,
    "status": "omitted"
   },

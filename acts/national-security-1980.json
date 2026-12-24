@@ -664,42 +664,44 @@
        "kind": "subclause",
        "number": "ii",
        "text": "from acting in any manner prejudicial to—",
-       "pdf_page": 8
-      },
-      {
-       "id": "national-security-1980/s14a/1/a",
-       "kind": "clause",
-       "number": "a",
-       "text": "the defence of India; or",
-       "pdf_page": 8
-      },
-      {
-       "id": "national-security-1980/s14a/1/b",
-       "kind": "clause",
-       "number": "b",
-       "text": "the security of India; or",
-       "pdf_page": 8
-      },
-      {
-       "id": "national-security-1980/s14a/1/c",
-       "kind": "clause",
-       "number": "c",
-       "text": "the security of the State; or",
-       "pdf_page": 8
-      },
-      {
-       "id": "national-security-1980/s14a/1/d",
-       "kind": "clause",
-       "number": "d",
-       "text": "the maintenance of public order; or",
-       "pdf_page": 8
-      },
-      {
-       "id": "national-security-1980/s14a/1/e",
-       "kind": "clause",
-       "number": "e",
-       "text": "the maintenance of supplies and services essential to the community.",
-       "pdf_page": 8
+       "pdf_page": 8,
+       "children": [
+        {
+         "id": "national-security-1980/s14a/1/ii/a",
+         "kind": "paragraph",
+         "number": "a",
+         "text": "the defence of India; or",
+         "pdf_page": 8
+        },
+        {
+         "id": "national-security-1980/s14a/1/ii/b",
+         "kind": "paragraph",
+         "number": "b",
+         "text": "the security of India; or",
+         "pdf_page": 8
+        },
+        {
+         "id": "national-security-1980/s14a/1/ii/c",
+         "kind": "paragraph",
+         "number": "c",
+         "text": "the security of the State; or",
+         "pdf_page": 8
+        },
+        {
+         "id": "national-security-1980/s14a/1/ii/d",
+         "kind": "paragraph",
+         "number": "d",
+         "text": "the maintenance of public order; or",
+         "pdf_page": 8
+        },
+        {
+         "id": "national-security-1980/s14a/1/ii/e",
+         "kind": "paragraph",
+         "number": "e",
+         "text": "the maintenance of supplies and services essential to the community.",
+         "pdf_page": 8
+        }
+       ]
       },
       {
        "id": "national-security-1980/s14a/1/explanation-1",
@@ -909,7 +911,7 @@
        "id": "national-security-1980/s17/1/ii",
        "kind": "subclause",
        "number": "ii",
-       "text": "after such commencement, by an enactment which is passed by the Legislature of that State and the application of which is confined to orders of detention made before such commencement under the State Ordinance, by such enactment, as ifthis Act had not been enacted.",
+       "text": "after such commencement, by an enactment which is passed by the Legislature of that State and the application of which is confined to orders of detention made before such commencement under the State Ordinance, by such enactment, as if this Act had not been enacted.",
        "pdf_page": 9
       }
      ]

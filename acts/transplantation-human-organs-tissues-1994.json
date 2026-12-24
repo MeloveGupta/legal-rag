@@ -90,7 +90,7 @@
   },
   {
    "number": "14A",
-   "heading": "Registration ofTissue Bank"
+   "heading": "Registration of Tissue Bank"
   },
   {
    "number": "15",
@@ -181,7 +181,7 @@
        "id": "transplantation-human-organs-tissues-1994/s1/2",
        "kind": "subsection",
        "number": "2",
-       "text": "It applies, in the first instance, to the whole of the States of Goa, Himachal Pradesh and Maharashtra and to all the Union territories and it shall also apply to such other State which adopts this Act by resolution passed in that behalf under clause (1) ofarticle 252 of the Constitution.",
+       "text": "It applies, in the first instance, to the whole of the States of Goa, Himachal Pradesh and Maharashtra and to all the Union territories and it shall also apply to such other State which adopts this Act by resolution passed in that behalf under clause (1) of article 252 of the Constitution.",
        "pdf_page": 5
       },
       {
@@ -222,7 +222,7 @@
        "id": "transplantation-human-organs-tissues-1994/s2/c",
        "kind": "clause",
        "number": "c",
-       "text": "“Authorisation Committee” means the committee constituted under clause (a) or clause (b) of sub-section (4) ofsection 9;",
+       "text": "“Authorisation Committee” means the committee constituted under clause (a) or clause (b) of sub-section (4) of section 9;",
        "pdf_page": 5
       },
       {
@@ -271,21 +271,23 @@
        "pdf_page": 6,
        "amendment_notes": [
         "Ins. by s. 5, ibid. (w.e.f. 10-1-2014)."
+       ],
+       "children": [
+        {
+         "id": "transplantation-human-organs-tissues-1994/s2/ha/i",
+         "kind": "subclause",
+         "number": "i",
+         "text": "which has adequate facilities for treating seriously ill patients who can be potential donors of organs in the event of death; and",
+         "pdf_page": 6
+        },
+        {
+         "id": "transplantation-human-organs-tissues-1994/s2/ha/ii",
+         "kind": "subclause",
+         "number": "ii",
+         "text": "which is registered under sub-section (1) of section 14 for retrieval of human organs;",
+         "pdf_page": 6
+        }
        ]
-      },
-      {
-       "id": "transplantation-human-organs-tissues-1994/s2/i",
-       "kind": "clause",
-       "number": "i",
-       "text": "which has adequate facilities for treating seriously ill patients who can be potential donors of organs in the event of death; and",
-       "pdf_page": 6
-      },
-      {
-       "id": "transplantation-human-organs-tissues-1994/s2/ii",
-       "kind": "clause",
-       "number": "ii",
-       "text": "which is registered under sub-section (1) of section 14 for retrieval of human organs;",
-       "pdf_page": 6
       },
       {
        "id": "transplantation-human-organs-tissues-1994/s2/hb",
@@ -295,7 +297,7 @@
        "pdf_page": 6
       },
       {
-       "id": "transplantation-human-organs-tissues-1994/s2/i-2",
+       "id": "transplantation-human-organs-tissues-1994/s2/i",
        "kind": "clause",
        "number": "i",
        "text": "“near relative” means spouse, son, daughter, father, mother, brother, sister, grandfather, grandmother, grandson or granddaughter;",
@@ -368,7 +370,7 @@
        "id": "transplantation-human-organs-tissues-1994/s2/o",
        "kind": "clause",
        "number": "o",
-       "text": "“therapeutic purposes” means systematic treatment ofany disease or the measures to improve health according to any particular method or modality;",
+       "text": "“therapeutic purposes” means systematic treatment of any disease or the measures to improve health according to any particular method or modality;",
        "pdf_page": 6,
        "amendment_notes": [
         "The word “and” omitted by s. 5, ibid. (w.e.f. 10-1-2014)."
@@ -496,7 +498,7 @@
        "id": "transplantation-human-organs-tissues-1994/s3/3",
        "kind": "subsection",
        "number": "3",
-       "text": "Where no such authority as is referred to in sub-section (2), was made by any person before his death but no objection was also expressed by such person to any of his human organs or tissues or both being used after his death for therapeutic purposes, the person lawfully in possession of the dead body of such person may, unless he has reason to believe that any near relative of the deceased person has objection to any ofthe deceased person’s human organs or tissues or both being used for therapeutic purposes, authorise the removal of any human organ or tissue or both of the deceased person for its use for therapeutic purposes.",
+       "text": "Where no such authority as is referred to in sub-section (2), was made by any person before his death but no objection was also expressed by such person to any of his human organs or tissues or both being used after his death for therapeutic purposes, the person lawfully in possession of the dead body of such person may, unless he has reason to believe that any near relative of the deceased person has objection to any of the deceased person’s human organs or tissues or both being used for therapeutic purposes, authorise the removal of any human organ or tissue or both of the deceased person for its use for therapeutic purposes.",
        "pdf_page": 7,
        "amendment_notes": [
         "Subs. by Act of 16 of 2011, s. 4, for “human organs” (w.e.f. 10-1-2014).",
@@ -508,21 +510,14 @@
        "id": "transplantation-human-organs-tissues-1994/s3/4",
        "kind": "subsection",
        "number": "4",
-       "text": "The authority given under sub-section (1) or sub-section (2) or, as the case may be, sub-section",
-       "pdf_page": 7
-      },
-      {
-       "id": "transplantation-human-organs-tissues-1994/s3/3-2",
-       "kind": "subsection",
-       "number": "3",
-       "text": "shall be sufficient warrant for the removal, for therapeutic purposes, of the human organ or tissue or both; but no such removal shall be made by any person other than the registered medical practitioner:",
+       "text": "The authority given under sub-section (1) or sub-section (2) or, as the case may be, sub-section (3) shall be sufficient warrant for the removal, for therapeutic purposes, of the human organ or tissue or both; but no such removal shall be made by any person other than the registered medical practitioner:",
        "pdf_page": 7,
        "amendment_notes": [
         "Subs. by s. 4, ibid., for “human organ” (w.e.f. 10-1-2014)."
        ],
        "children": [
         {
-         "id": "transplantation-human-organs-tissues-1994/s3/3-2/proviso-1",
+         "id": "transplantation-human-organs-tissues-1994/s3/4/proviso-1",
          "kind": "proviso",
          "text": "Provided that a technician possessing such qualifications and experience, as may be prescribed, may enucleate a cornea.",
          "pdf_page": 7,
@@ -623,7 +618,7 @@
        "id": "transplantation-human-organs-tissues-1994/s4/1",
        "kind": "subsection",
        "number": "1",
-       "text": "No facilities shall be granted under sub-section (2) of section 3 and no authority shall be given under sub-section (3) of that section for the removal of any human organ or tissue or both from the body of a deceased person, if the person required to grant such facilities, or empowered to give such authority, has reason to believe that an inquest may be required to be held in relation to such body in pursuance of the provisions ofany law for the time being in force.",
+       "text": "No facilities shall be granted under sub-section (2) of section 3 and no authority shall be given under sub-section (3) of that section for the removal of any human organ or tissue or both from the body of a deceased person, if the person required to grant such facilities, or empowered to give such authority, has reason to believe that an inquest may be required to be held in relation to such body in pursuance of the provisions of any law for the time being in force.",
        "pdf_page": 8,
        "amendment_notes": [
         "Subs. by s. 4, ibid., for “human organ” (w.e.f. 10-1-2014)."
@@ -925,7 +920,7 @@
        "id": "transplantation-human-organs-tissues-1994/s10/1",
        "kind": "subsection",
        "number": "1",
-       "text": "On and from the commencement ofthis Act,—",
+       "text": "On and from the commencement of this Act,—",
        "pdf_page": 10,
        "children": [
         {
@@ -1098,29 +1093,27 @@
         },
         {
          "id": "transplantation-human-organs-tissues-1994/s13/3/iva",
-         "kind": "clause",
+         "kind": "subclause",
          "number": "iva",
          "text": "to inspect Tissue Banks periodically;",
          "pdf_page": 11,
          "amendment_notes": [
           "Ins. by s. 9, ibid. (w.e.f. 10-1-2014)."
-         ],
-         "children": [
-          {
-           "id": "transplantation-human-organs-tissues-1994/s13/3/iva/v",
-           "kind": "subclause",
-           "number": "v",
-           "text": "to inspect hospitals periodically for examination of the quality of transplantation and the follow-up medical care to persons who have undergone transplantation and persons from whom organs are removed; and",
-           "pdf_page": 11
-          },
-          {
-           "id": "transplantation-human-organs-tissues-1994/s13/3/iva/vi",
-           "kind": "subclause",
-           "number": "vi",
-           "text": "to undertake such other measures as may be prescribed.",
-           "pdf_page": 11
-          }
          ]
+        },
+        {
+         "id": "transplantation-human-organs-tissues-1994/s13/3/v",
+         "kind": "subclause",
+         "number": "v",
+         "text": "to inspect hospitals periodically for examination of the quality of transplantation and the follow-up medical care to persons who have undergone transplantation and persons from whom organs are removed; and",
+         "pdf_page": 11
+        },
+        {
+         "id": "transplantation-human-organs-tissues-1994/s13/3/vi",
+         "kind": "subclause",
+         "number": "vi",
+         "text": "to undertake such other measures as may be prescribed.",
+         "pdf_page": 11
         }
        ]
       }
@@ -1476,14 +1469,14 @@
        "id": "transplantation-human-organs-tissues-1994/s17/i",
        "kind": "subclause",
        "number": "i",
-       "text": "the Central Government where the appeal is against the order of the Authorisation Committee constituted under clause (a) of sub-section (4) of section 9 or against the order of the Appropriate Authority appointed under sub-section (1) ofsection 13; or",
+       "text": "the Central Government where the appeal is against the order of the Authorisation Committee constituted under clause (a) of sub-section (4) of section 9 or against the order of the Appropriate Authority appointed under sub-section (1) of section 13; or",
        "pdf_page": 14
       },
       {
        "id": "transplantation-human-organs-tissues-1994/s17/ii",
        "kind": "subclause",
        "number": "ii",
-       "text": "the State Government, where the appeal is against the order of the Authorisation Committee constituted under clause (b) of sub-section (4) of section 9 or against the order of the Appropriate Authority appointed under sub-section (2) ofsection 13.",
+       "text": "the State Government, where the appeal is against the order of the Authorisation Committee constituted under clause (b) of sub-section (4) of section 9 or against the order of the Appropriate Authority appointed under sub-section (2) of section 13.",
        "pdf_page": 14
       }
      ]
@@ -1587,28 +1580,30 @@
        "kind": "clause",
        "number": "f",
        "text": "publishes or distributes or causes to be published or distributed any advertisement,—",
-       "pdf_page": 14
-      },
-      {
-       "id": "transplantation-human-organs-tissues-1994/s19/a-2",
-       "kind": "clause",
-       "number": "a",
-       "text": "inviting persons to supply for payment of any human organ;",
-       "pdf_page": 14
-      },
-      {
-       "id": "transplantation-human-organs-tissues-1994/s19/b-2",
-       "kind": "clause",
-       "number": "b",
-       "text": "offering to supply any human organ for payment; or",
-       "pdf_page": 14
-      },
-      {
-       "id": "transplantation-human-organs-tissues-1994/s19/c-2",
-       "kind": "clause",
-       "number": "c",
-       "text": "indicating that the advertiser is willing to initiate or negotiate any arrangement referred to in clause (d);",
-       "pdf_page": 15
+       "pdf_page": 14,
+       "children": [
+        {
+         "id": "transplantation-human-organs-tissues-1994/s19/f/a",
+         "kind": "paragraph",
+         "number": "a",
+         "text": "inviting persons to supply for payment of any human organ;",
+         "pdf_page": 14
+        },
+        {
+         "id": "transplantation-human-organs-tissues-1994/s19/f/b",
+         "kind": "paragraph",
+         "number": "b",
+         "text": "offering to supply any human organ for payment; or",
+         "pdf_page": 14
+        },
+        {
+         "id": "transplantation-human-organs-tissues-1994/s19/f/c",
+         "kind": "paragraph",
+         "number": "c",
+         "text": "indicating that the advertiser is willing to initiate or negotiate any arrangement referred to in clause (d);",
+         "pdf_page": 15
+        }
+       ]
       },
       {
        "id": "transplantation-human-organs-tissues-1994/s19/g",
@@ -1768,7 +1763,7 @@
        "id": "transplantation-human-organs-tissues-1994/s22/1",
        "kind": "subsection",
        "number": "1",
-       "text": "No court shall take cognizance ofan offence under this Act except on a complaint made by—",
+       "text": "No court shall take cognizance of an offence under this Act except on a complaint made by—",
        "pdf_page": 16,
        "children": [
         {
@@ -1887,41 +1882,32 @@
          "id": "transplantation-human-organs-tissues-1994/s24/2/ac",
          "kind": "clause",
          "number": "ac",
-         "text": "the manner of informing the Human Organ Retrieval Centre under clause (iii) of sub-section",
+         "text": "the manner of informing the Human Organ Retrieval Centre under clause (iii) of sub-section (1A) of section 3;",
          "pdf_page": 16
-        }
-       ]
-      },
-      {
-       "id": "transplantation-human-organs-tissues-1994/s24/1a",
-       "kind": "subsection",
-       "number": "1A",
-       "text": "of section 3;",
-       "pdf_page": 16,
-       "children": [
+        },
         {
-         "id": "transplantation-human-organs-tissues-1994/s24/1a/ad",
+         "id": "transplantation-human-organs-tissues-1994/s24/2/ad",
          "kind": "clause",
          "number": "ad",
          "text": "the date from which duties mentioned in sub-section (1A) are applicable to registered medical practitioner working in a unregistered hospital under sub-section (1B) of section 3;",
          "pdf_page": 16
         },
         {
-         "id": "transplantation-human-organs-tissues-1994/s24/1a/ae",
+         "id": "transplantation-human-organs-tissues-1994/s24/2/ae",
          "kind": "clause",
          "number": "ae",
          "text": "the qualification and experience of a technician under the proviso to sub-section (4) of section 3;",
          "pdf_page": 16
         },
         {
-         "id": "transplantation-human-organs-tissues-1994/s24/1a/b",
+         "id": "transplantation-human-organs-tissues-1994/s24/2/b",
          "kind": "clause",
          "number": "b",
-         "text": "the form and the manner in which a brain-stem death is to be certified and the conditions and requirements which are to be satisfied for that purpose under sub-section (6) ofsection 3;",
+         "text": "the form and the manner in which a brain-stem death is to be certified and the conditions and requirements which are to be satisfied for that purpose under sub-section (6) of section 3;",
          "pdf_page": 17
         },
         {
-         "id": "transplantation-human-organs-tissues-1994/s24/1a/ba",
+         "id": "transplantation-human-organs-tissues-1994/s24/2/ba",
          "kind": "clause",
          "number": "ba",
          "text": "the conditions for nomination of a surgeon or a physician and an anaesthetist or intensivist to be included in the Board of medical experts under the proviso to clause (iii) of sub-section (6) of section 3;",
@@ -1931,17 +1917,17 @@
          ]
         },
         {
-         "id": "transplantation-human-organs-tissues-1994/s24/1a/c",
+         "id": "transplantation-human-organs-tissues-1994/s24/2/c",
          "kind": "clause",
          "number": "c",
-         "text": "the form and the manner in which any of the parents may give authority, in the case of brain-stem death of a minor, for the removal of any human organ or tissue or both under sub-section (7) ofsection 3;",
+         "text": "the form and the manner in which any of the parents may give authority, in the case of brain-stem death of a minor, for the removal of any human organ or tissue or both under sub-section (7) of section 3;",
          "pdf_page": 17,
          "amendment_notes": [
           "Subs. by s. 4, ibid., for “human organ” (w.e.f. 10-1-2014)."
          ]
         },
         {
-         "id": "transplantation-human-organs-tissues-1994/s24/1a/d",
+         "id": "transplantation-human-organs-tissues-1994/s24/2/d",
          "kind": "clause",
          "number": "d",
          "text": "the form in which authority for the removal of any human organ or tissue or both from an, unclaimed dead body may be given by the person incharge of the management or control of the hospital or prison under sub-section (1) of section 5;",
@@ -1951,7 +1937,7 @@
          ]
         },
         {
-         "id": "transplantation-human-organs-tissues-1994/s24/1a/e",
+         "id": "transplantation-human-organs-tissues-1994/s24/2/e",
          "kind": "clause",
          "number": "e",
          "text": "the steps to be taken for the preservation of the human organ or tissue or both removed from the body of any person, under section 7;",
@@ -1961,7 +1947,7 @@
          ]
         },
         {
-         "id": "transplantation-human-organs-tissues-1994/s24/1a/ea",
+         "id": "transplantation-human-organs-tissues-1994/s24/2/ea",
          "kind": "clause",
          "number": "ea",
          "text": "the manner of removal of human organs or tissues or both from the body of a minor before his death for transplantation under sub-section (1B) of section 9;",
@@ -1971,28 +1957,28 @@
          ]
         },
         {
-         "id": "transplantation-human-organs-tissues-1994/s24/1a/eb",
+         "id": "transplantation-human-organs-tissues-1994/s24/2/eb",
          "kind": "clause",
          "number": "eb",
          "text": "the composition of the Authorisation Committees under sub-section (4) of section 9;",
          "pdf_page": 17
         },
         {
-         "id": "transplantation-human-organs-tissues-1994/s24/1a/f",
+         "id": "transplantation-human-organs-tissues-1994/s24/2/f",
          "kind": "clause",
          "number": "f",
          "text": "the form and the manner in which an application may be jointly made by the donor and the recipient under sub-section (5) of section 9;",
          "pdf_page": 17
         },
         {
-         "id": "transplantation-human-organs-tissues-1994/s24/1a/g",
+         "id": "transplantation-human-organs-tissues-1994/s24/2/g",
          "kind": "clause",
          "number": "g",
          "text": "the manner in which all possible effects, complications and hazards connected with the removal and transplantation is to be explained by the registered medical practitioner to the donor and the recipient under section 12;",
          "pdf_page": 17
         },
         {
-         "id": "transplantation-human-organs-tissues-1994/s24/1a/h",
+         "id": "transplantation-human-organs-tissues-1994/s24/2/h",
          "kind": "clause",
          "number": "h",
          "text": "the standards as are to be enforced by the Appropriate Authority for hospitals engaged in the removal, storage or transplantation of any human organ or tissue or both under clause (iii) of sub-section (3) of section 13;",
@@ -2002,14 +1988,14 @@
          ]
         },
         {
-         "id": "transplantation-human-organs-tissues-1994/s24/1a/i",
+         "id": "transplantation-human-organs-tissues-1994/s24/2/i",
          "kind": "clause",
          "number": "i",
-         "text": "the other measures as the Appropriate Authority shall undertake in performing its functions under clause (vi) ofsub-section (3) of section 13;",
+         "text": "the other measures as the Appropriate Authority shall undertake in performing its functions under clause (vi) of sub-section (3) of section 13;",
          "pdf_page": 17
         },
         {
-         "id": "transplantation-human-organs-tissues-1994/s24/1a/ia",
+         "id": "transplantation-human-organs-tissues-1994/s24/2/ia",
          "kind": "clause",
          "number": "ia",
          "text": "the qualifications of medical experts and the terms and conditions for appointment to Advisory committee under sub-sections (2) and (3) of section 13A;",
@@ -2019,42 +2005,42 @@
          ]
         },
         {
-         "id": "transplantation-human-organs-tissues-1994/s24/1a/ib",
+         "id": "transplantation-human-organs-tissues-1994/s24/2/ib",
          "kind": "clause",
          "number": "ib",
          "text": "the power of the Appropriate Authority in any other matter under clause (d) of section 13B;",
          "pdf_page": 17
         },
         {
-         "id": "transplantation-human-organs-tissues-1994/s24/1a/ic",
+         "id": "transplantation-human-organs-tissues-1994/s24/2/ic",
          "kind": "clause",
          "number": "ic",
          "text": "the manner of establishment of a National Human Organs and Tissues Removal and Storage Network and Regional Network and functions to be performed by them under section 13C;",
          "pdf_page": 17
         },
         {
-         "id": "transplantation-human-organs-tissues-1994/s24/1a/id",
+         "id": "transplantation-human-organs-tissues-1994/s24/2/id",
          "kind": "clause",
          "number": "id",
          "text": "the information in the national registry of the donors and recipients of human organs and tissues and all information under section 13D;",
          "pdf_page": 17
         },
         {
-         "id": "transplantation-human-organs-tissues-1994/s24/1a/j",
+         "id": "transplantation-human-organs-tissues-1994/s24/2/j",
          "kind": "clause",
          "number": "j",
          "text": "the form and the manner in which an application for registration shall be made and the fee which shall be accompanied, under sub-section (2) of section 14;",
          "pdf_page": 17
         },
         {
-         "id": "transplantation-human-organs-tissues-1994/s24/1a/k",
+         "id": "transplantation-human-organs-tissues-1994/s24/2/k",
          "kind": "clause",
          "number": "k",
          "text": "the specialised services and the facilities to be provided, skilled manpower and the equipments to be possessed and the standards to be maintained by a hospital for registration, under sub-section (3) of section 14;",
          "pdf_page": 17
         },
         {
-         "id": "transplantation-human-organs-tissues-1994/s24/1a/ka",
+         "id": "transplantation-human-organs-tissues-1994/s24/2/ka",
          "kind": "clause",
          "number": "ka",
          "text": "the qualifications and experience of a transplant co-ordinator under sub-section (4) of section 14;",
@@ -2064,21 +2050,21 @@
          ]
         },
         {
-         "id": "transplantation-human-organs-tissues-1994/s24/1a/kb",
+         "id": "transplantation-human-organs-tissues-1994/s24/2/kb",
          "kind": "clause",
          "number": "kb",
          "text": "the form and the manner in which an application for registration shall be made and the fee which shall be accompanied, under sub-section (2) of section 14A;",
          "pdf_page": 17
         },
         {
-         "id": "transplantation-human-organs-tissues-1994/s24/1a/kc",
+         "id": "transplantation-human-organs-tissues-1994/s24/2/kc",
          "kind": "clause",
          "number": "kc",
          "text": "the specialised service and the facilities to be provided, skilled manpower and the equipment to be possessed and the standards to be maintained by a Tissue Bank, under sub-section (3) of section 14A;",
          "pdf_page": 17
         },
         {
-         "id": "transplantation-human-organs-tissues-1994/s24/1a/l",
+         "id": "transplantation-human-organs-tissues-1994/s24/2/l",
          "kind": "clause",
          "number": "l",
          "text": "the form in which, the period for which and the conditions subject to which certificate of registration is to be granted to a hospital or Tissue Bank, under sub-section (1) of section 15;",
@@ -2088,28 +2074,28 @@
          ]
         },
         {
-         "id": "transplantation-human-organs-tissues-1994/s24/1a/m",
+         "id": "transplantation-human-organs-tissues-1994/s24/2/m",
          "kind": "clause",
          "number": "m",
          "text": "the manner in which and the fee on payment of which certificate of registration is to be renewed under sub-section (3) of section 15;",
          "pdf_page": 18
         },
         {
-         "id": "transplantation-human-organs-tissues-1994/s24/1a/n",
+         "id": "transplantation-human-organs-tissues-1994/s24/2/n",
          "kind": "clause",
          "number": "n",
          "text": "the manner in which an appeal may be preferred under section 17;",
          "pdf_page": 18
         },
         {
-         "id": "transplantation-human-organs-tissues-1994/s24/1a/o",
+         "id": "transplantation-human-organs-tissues-1994/s24/2/o",
          "kind": "clause",
          "number": "o",
          "text": "the manner in which a person is required to give notice to the Appropriate Authority of the alleged offence and of his intention to make a complaint to the court, under clause (b) of sub-section (1) of section 22; and",
          "pdf_page": 18
         },
         {
-         "id": "transplantation-human-organs-tissues-1994/s24/1a/p",
+         "id": "transplantation-human-organs-tissues-1994/s24/2/p",
          "kind": "clause",
          "number": "p",
          "text": "any other matter which is required to be, or may be, prescribed.",

@@ -1670,7 +1670,7 @@
      "kind": "section",
      "number": "10A",
      "heading": "Board of directors",
-     "text": "Omitted by the State Financial Corporation (Amendment) Act, 2000 (39 of2000), s. 8 (w.e.f. 5-9-2000).",
+     "text": "Omitted by the State Financial Corporation (Amendment) Act, 2000 (39 of 2000), s. 8 (w.e.f. 5-9-2000).",
      "pdf_page": 15,
      "status": "omitted"
     },
@@ -3008,7 +3008,7 @@
        "id": "state-financial-corporations-1951/s32b/a",
        "kind": "clause",
        "number": "a",
-       "text": "in any case in which the industrial concern is a company as defined in the Companies Act, 1956 (1 of 1956) all persons holding office as directors of the industrial concern and in any other case, all persons holding any office having the powers of superintendence, direction and control of the industrial concern, immediately before the issue ofthe notified order, shall be deemed to have vacated their offices as such;",
+       "text": "in any case in which the industrial concern is a company as defined in the Companies Act, 1956 (1 of 1956) all persons holding office as directors of the industrial concern and in any other case, all persons holding any office having the powers of superintendence, direction and control of the industrial concern, immediately before the issue of the notified order, shall be deemed to have vacated their offices as such;",
        "pdf_page": 25
       },
       {
@@ -3523,7 +3523,7 @@
        "id": "state-financial-corporations-1951/s39/2",
        "kind": "subsection",
        "number": "2",
-       "text": "If any dispute arises between the State Government and the Board as to whether a question is or is not a question ofpolicy, the decision of the State Government shall be final.",
+       "text": "If any dispute arises between the State Government and the Board as to whether a question is or is not a question of policy, the decision of the State Government shall be final.",
        "pdf_page": 30
       },
       {
@@ -3621,7 +3621,7 @@
        "text": "Nothing contained in this section shall apply to the credit information disclosed under the Credit Information Companies (Regulation) Act, 2005 (30 of 2005).",
        "pdf_page": 31,
        "amendment_notes": [
-        "Ins. Act 30 of2005, s. 34 and the Sch. (w.e.f. 14-12-2006)."
+        "Ins. Act 30 of 2005, s. 34 and the Sch. (w.e.f. 14-12-2006)."
        ]
       }
      ]
@@ -3893,7 +3893,7 @@
      "kind": "section",
      "number": "47",
      "heading": "Power of Board to make regulations",
-     "text": "Omitted by the State Financial Corporations (Amendment) Act, 2000 (39 of2000), s. 34 (w.e.f. 5-9-2000).",
+     "text": "Omitted by the State Financial Corporations (Amendment) Act, 2000 (39 of 2000), s. 34 (w.e.f. 5-9-2000).",
      "pdf_page": 33,
      "status": "omitted"
     },
@@ -3957,16 +3957,14 @@
          "kind": "clause",
          "number": "cb",
          "text": "the manner of nomination of directors under clause (d) of section 10;",
-         "pdf_page": 33,
-         "children": [
-          {
-           "id": "state-financial-corporations-1951/s48/2/cb/cc",
-           "kind": "subclause",
-           "number": "cc",
-           "text": "the entrusting or delegation of duties to the managing director by the Board under clause (c) of sub-section (1) of section 17;",
-           "pdf_page": 33
-          }
-         ]
+         "pdf_page": 33
+        },
+        {
+         "id": "state-financial-corporations-1951/s48/2/cc",
+         "kind": "clause",
+         "number": "cc",
+         "text": "the entrusting or delegation of duties to the managing director by the Board under clause (c) of sub-section (1) of section 17;",
+         "pdf_page": 33
         },
         {
          "id": "state-financial-corporations-1951/s48/2/cd",
@@ -4033,64 +4031,64 @@
            "number": "i",
            "text": "the forms of returns and statements required under this Act;",
            "pdf_page": 34
+          },
+          {
+           "id": "state-financial-corporations-1951/s48/2/g/j",
+           "kind": "subclause",
+           "number": "j",
+           "text": "the duties and conduct of officers, other employees, advisers and agents of the Financial Corporation;",
+           "pdf_page": 34
+          },
+          {
+           "id": "state-financial-corporations-1951/s48/2/g/k",
+           "kind": "subclause",
+           "number": "k",
+           "text": "the establishment and maintenance of provident or other benefit funds for employees of the Financial Corporation;",
+           "pdf_page": 34
+          },
+          {
+           "id": "state-financial-corporations-1951/s48/2/g/l",
+           "kind": "subclause",
+           "number": "l",
+           "text": "the taking over of the management of any industrial concern on a breach of its agreement with the Financial Corporation;",
+           "pdf_page": 34
+          },
+          {
+           "id": "state-financial-corporations-1951/s48/2/g/m",
+           "kind": "subclause",
+           "number": "m",
+           "text": "the appointment of committees for the purposes of this Act, fees for attending meetings thereof and the conduct of business thereat; and",
+           "pdf_page": 34,
+           "amendment_notes": [
+            "Subs. by s. 30, ibid., for “advisory committees for technical and other advice” (w.e.f. 21-8-1985)",
+            "Ins. by Act 56 of 1956, s. 25 (w.e.f. 1-10-1956)."
+           ]
+          },
+          {
+           "id": "state-financial-corporations-1951/s48/2/g/n",
+           "kind": "subclause",
+           "number": "n",
+           "text": "generally, the efficient conduct of the affairs of the Financial Corporation.",
+           "pdf_page": 34
+          },
+          {
+           "id": "state-financial-corporations-1951/s48/2/g/o",
+           "kind": "subclause",
+           "number": "o",
+           "text": "the form and manner in which the balance-sheet and the accounts of the Financial Corporation shall be prepared;",
+           "pdf_page": 34,
+           "amendment_notes": [
+            "Ins. by Act 39 of 2000, s. 35 (w.e.f. 5-9-2000)."
+           ]
+          },
+          {
+           "id": "state-financial-corporations-1951/s48/2/g/p",
+           "kind": "subclause",
+           "number": "p",
+           "text": "any other matter which is to be, or may be, prescribed.",
+           "pdf_page": 34
           }
          ]
-        },
-        {
-         "id": "state-financial-corporations-1951/s48/2/j",
-         "kind": "clause",
-         "number": "j",
-         "text": "the duties and conduct of officers, other employees, advisers and agents of the Financial Corporation;",
-         "pdf_page": 34
-        },
-        {
-         "id": "state-financial-corporations-1951/s48/2/k",
-         "kind": "clause",
-         "number": "k",
-         "text": "the establishment and maintenance of provident or other benefit funds for employees of the Financial Corporation;",
-         "pdf_page": 34
-        },
-        {
-         "id": "state-financial-corporations-1951/s48/2/l",
-         "kind": "clause",
-         "number": "l",
-         "text": "the taking over of the management of any industrial concern on a breach of its agreement with the Financial Corporation;",
-         "pdf_page": 34
-        },
-        {
-         "id": "state-financial-corporations-1951/s48/2/m",
-         "kind": "clause",
-         "number": "m",
-         "text": "the appointment of committees for the purposes of this Act, fees for attending meetings thereof and the conduct of business thereat; and",
-         "pdf_page": 34,
-         "amendment_notes": [
-          "Subs. by s. 30, ibid., for “advisory committees for technical and other advice” (w.e.f. 21-8-1985)",
-          "Ins. by Act 56 of 1956, s. 25 (w.e.f. 1-10-1956)."
-         ]
-        },
-        {
-         "id": "state-financial-corporations-1951/s48/2/n",
-         "kind": "clause",
-         "number": "n",
-         "text": "generally, the efficient conduct of the affairs of the Financial Corporation.",
-         "pdf_page": 34
-        },
-        {
-         "id": "state-financial-corporations-1951/s48/2/o",
-         "kind": "clause",
-         "number": "o",
-         "text": "the form and manner in which the balance-sheet and the accounts of the Financial Corporation shall be prepared;",
-         "pdf_page": 34,
-         "amendment_notes": [
-          "Ins. by Act 39 of 2000, s. 35 (w.e.f. 5-9-2000)."
-         ]
-        },
-        {
-         "id": "state-financial-corporations-1951/s48/2/p",
-         "kind": "clause",
-         "number": "p",
-         "text": "any other matter which is to be, or may be, prescribed.",
-         "pdf_page": 34
         }
        ]
       },

@@ -52,6 +52,7 @@ class _Char:
     left: float
     right: float
     baseline: float
+    spaced: bool = False  # whether PDFium sees a space before it
 
 
 _Row = list[_Char]
@@ -94,9 +95,11 @@ def _chars(page: pdfium.PdfPage) -> Iterator[_Char]:
     matrix, box = raw.FS_MATRIX(), raw.FS_RECTF()
     x, y, flags = ctypes.c_double(), ctypes.c_double(), ctypes.c_int()
     font = ctypes.create_string_buffer(128)
+    spaced = False
     for index in range(text.count_chars()):
         # Spaces and line breaks that PDFium guesses are left out, because _text adds its own.
         if raw.FPDFText_IsGenerated(text, index) == 1:
+            spaced = True
             continue
         code = raw.FPDFText_GetUnicode(text, index)
         character = "-" if code == 2 else chr(code)  # PDFium returns 2 for a hyphen at a line end
@@ -116,7 +119,9 @@ def _chars(page: pdfium.PdfPage) -> Iterator[_Char]:
             left=box.left,
             right=box.right,
             baseline=y.value,
+            spaced=spaced,
         )
+        spaced = False
 
 
 def _body_size(pages: list[list[_Row]]) -> float:
@@ -236,7 +241,10 @@ def _text(row: _Row, body_size: float | None) -> str:
         )
         if in_mark and not raised:
             out.append(MARK_CLOSE)
-        if previous is not None and char.left - previous.right > char.size * 0.18:
+        # An "f" leans over the space after it, which can hide the gap in "of any".
+        if previous is not None and (
+            char.left - previous.right > char.size * 0.18 or (char.spaced and previous.text == "f")
+        ):
             out.append(" ")
         if raised and not in_mark:
             out.append(MARK_OPEN)

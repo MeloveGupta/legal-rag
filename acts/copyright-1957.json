@@ -809,30 +809,32 @@
            "pdf_page": 9,
            "amendment_notes": [
             "Subs. by Act 23 of 1983, s. 2, for clause (l) (w.e.f. 9-8-1984)."
+           ],
+           "children": [
+            {
+             "id": "copyright-1957/s2/k/iii/i/i",
+             "kind": "paragraph",
+             "number": "i",
+             "text": "the author of which is a citizen of India; or",
+             "pdf_page": 9
+            },
+            {
+             "id": "copyright-1957/s2/k/iii/i/ii",
+             "kind": "paragraph",
+             "number": "ii",
+             "text": "which is first published in India; or",
+             "pdf_page": 9
+            },
+            {
+             "id": "copyright-1957/s2/k/iii/i/iii",
+             "kind": "paragraph",
+             "number": "iii",
+             "text": "the author of which, in the case of an unpublished work, is, at the time of the making of the work, a citizen of India;",
+             "pdf_page": 9
+            }
            ]
           }
          ]
-        },
-        {
-         "id": "copyright-1957/s2/k/i-2",
-         "kind": "subclause",
-         "number": "i",
-         "text": "the author of which is a citizen of India; or",
-         "pdf_page": 9
-        },
-        {
-         "id": "copyright-1957/s2/k/ii-2",
-         "kind": "subclause",
-         "number": "ii",
-         "text": "which is first published in India; or",
-         "pdf_page": 9
-        },
-        {
-         "id": "copyright-1957/s2/k/iii-2",
-         "kind": "subclause",
-         "number": "iii",
-         "text": "the author of which, in the case of an unpublished work, is, at the time of the making of the work, a citizen of India;",
-         "pdf_page": 9
         }
        ]
       },
@@ -960,18 +962,16 @@
         "Ins. by s. 2, ibid. (10-5-1995).",
         "Cl. (v) omitted by Act 23 of 1983, s. 2 (w.e.f. 9-8-1984).",
         "Cl. (w) omitted by Act 38 of 1994, s. 2 (w.e.f. 10-5-1995)."
-       ],
-       "children": [
-        {
-         "id": "copyright-1957/s2/uu/x",
-         "kind": "subclause",
-         "number": "x",
-         "text": "“reprography” means the making of copies of a work, by photocopying or similar means;",
-         "pdf_page": 10,
-         "amendment_notes": [
-          "Subs. by s. 2, ibid., for clause (x) (w.e.f. 10-5-1995)."
-         ]
-        }
+       ]
+      },
+      {
+       "id": "copyright-1957/s2/x",
+       "kind": "clause",
+       "number": "x",
+       "text": "“reprography” means the making of copies of a work, by photocopying or similar means;",
+       "pdf_page": 10,
+       "amendment_notes": [
+        "Subs. by s. 2, ibid., for clause (x) (w.e.f. 10-5-1995)."
        ]
       },
       {
@@ -982,51 +982,51 @@
        "pdf_page": 10,
        "amendment_notes": [
         "Ins. by Act 27 of 2012, s. 2 (w.e.f. 21-6-2012)."
-       ]
-      },
-      {
-       "id": "copyright-1957/s2/a-2",
-       "kind": "clause",
-       "number": "a",
-       "text": "the title or other information identifying the work or performance;",
-       "pdf_page": 10
-      },
-      {
-       "id": "copyright-1957/s2/b-2",
-       "kind": "clause",
-       "number": "b",
-       "text": "the name of the author or performer;",
-       "pdf_page": 10
-      },
-      {
-       "id": "copyright-1957/s2/c-2",
-       "kind": "clause",
-       "number": "c",
-       "text": "the name and address of the owner of rights;",
-       "pdf_page": 10
-      },
-      {
-       "id": "copyright-1957/s2/d-2",
-       "kind": "clause",
-       "number": "d",
-       "text": "terms and conditions regarding the use of the rights; and",
-       "pdf_page": 10
-      },
-      {
-       "id": "copyright-1957/s2/e-2",
-       "kind": "clause",
-       "number": "e",
-       "text": "any number or code that represents the information referred to in sub-clauses (a) to (d), but does not include any device or procedure intended to identify the user;",
-       "pdf_page": 10,
+       ],
        "children": [
         {
-         "id": "copyright-1957/s2/e-2/xx",
-         "kind": "subclause",
-         "number": "xx",
-         "text": "“sound recording” means a recording of sounds from which such sounds may be produced regardless of the medium on which such recording is made or the method by which the sounds are produced;",
+         "id": "copyright-1957/s2/xa/a",
+         "kind": "paragraph",
+         "number": "a",
+         "text": "the title or other information identifying the work or performance;",
+         "pdf_page": 10
+        },
+        {
+         "id": "copyright-1957/s2/xa/b",
+         "kind": "paragraph",
+         "number": "b",
+         "text": "the name of the author or performer;",
+         "pdf_page": 10
+        },
+        {
+         "id": "copyright-1957/s2/xa/c",
+         "kind": "paragraph",
+         "number": "c",
+         "text": "the name and address of the owner of rights;",
+         "pdf_page": 10
+        },
+        {
+         "id": "copyright-1957/s2/xa/d",
+         "kind": "paragraph",
+         "number": "d",
+         "text": "terms and conditions regarding the use of the rights; and",
+         "pdf_page": 10
+        },
+        {
+         "id": "copyright-1957/s2/xa/e",
+         "kind": "paragraph",
+         "number": "e",
+         "text": "any number or code that represents the information referred to in sub-clauses (a) to (d), but does not include any device or procedure intended to identify the user;",
          "pdf_page": 10
         }
        ]
+      },
+      {
+       "id": "copyright-1957/s2/xx",
+       "kind": "clause",
+       "number": "xx",
+       "text": "“sound recording” means a recording of sounds from which such sounds may be produced regardless of the medium on which such recording is made or the method by which the sounds are produced;",
+       "pdf_page": 10
       },
       {
        "id": "copyright-1957/s2/xxa",
@@ -1123,7 +1123,7 @@
      "pdf_page": 11,
      "amendment_notes": [
       "Subs. by Act 38 of 1994, s. 4, for section 6 (w.e.f. 10-5-1995).",
-      "Subs. by Act 7 of2017, s. 160, for “Copyright Board” (w.e.f. 26-5-2017)."
+      "Subs. by Act 7 of 2017, s. 160, for “Copyright Board” (w.e.f. 26-5-2017)."
      ],
      "children": [
       {
@@ -1140,7 +1140,7 @@
        "text": "whether the term of copyright for any work is shorter in any other country than that provided in respect of that work under this Act, it shall be referred to the Appellate Board constituted under section 11 whose decision thereon shall be final:",
        "pdf_page": 11,
        "amendment_notes": [
-        "Subs. by Act 7 of2017, s. 160, for “Copyright Board” (w.e.f. 26-5-2017)."
+        "Subs. by Act 7 of 2017, s. 160, for “Copyright Board” (w.e.f. 26-5-2017)."
        ]
       },
       {
@@ -1149,7 +1149,7 @@
        "text": "Provided that if in the opinion of the Appellate Board, the issue of copies or communication to the public referred to in section 3 was of an insignificant nature, it shall not be deemed to be publication for the purposes of that section.",
        "pdf_page": 11,
        "amendment_notes": [
-        "Subs. by Act 7 of2017, s. 160, for “Copyright Board” (w.e.f. 26-5-2017)."
+        "Subs. by Act 7 of 2017, s. 160, for “Copyright Board” (w.e.f. 26-5-2017)."
        ]
       }
      ]
@@ -1258,7 +1258,7 @@
      "heading": "Powers and procedure of Appellate Board",
      "pdf_page": 11,
      "amendment_notes": [
-      "Subs. by Act 7 of2017, s. 160, for “Copyright Board” (w.e.f. 26-5-2017)."
+      "Subs. by Act 7 of 2017, s. 160, for “Copyright Board” (w.e.f. 26-5-2017)."
      ],
      "children": [
       {
@@ -1268,7 +1268,7 @@
        "text": "The Appellate Board shall, subject to any rules that may be made under this Act, have power to regulate its own procedure, including the fixing of places and times of its sittings:",
        "pdf_page": 11,
        "amendment_notes": [
-        "Subs. by Act 7 of2017, s. 160, for “Copyright Board” (w.e.f. 26-5-2017)."
+        "Subs. by Act 7 of 2017, s. 160, for “Copyright Board” (w.e.f. 26-5-2017)."
        ],
        "children": [
         {
@@ -1479,7 +1479,7 @@
        "id": "copyright-1957/s13/5",
        "kind": "subsection",
        "number": "5",
-       "text": "In the case of a work of architecture, copyright shall subsist only in the artistic character and design and shall not extend to processes or methods ofconstruction.",
+       "text": "In the case of a work of architecture, copyright shall subsist only in the artistic character and design and shall not extend to processes or methods of construction.",
        "pdf_page": 13,
        "amendment_notes": [
         "Subs. by s. 2, ibid., for “architectural work of art” (w.e.f. 10-5-1995)."
@@ -2059,7 +2059,7 @@
        "id": "copyright-1957/s19a/3",
        "kind": "subsection",
        "number": "3",
-       "text": "Every complaint received under sub-section (2) shall be dealt with by the Appellate Board as far as possible and efforts shall be made to pass the final order in the matter within a period of six months from the date ofreceipt of the complaint and any delay in compliance of the same, the Appellate Board shall record the reasons thereof.",
+       "text": "Every complaint received under sub-section (2) shall be dealt with by the Appellate Board as far as possible and efforts shall be made to pass the final order in the matter within a period of six months from the date of receipt of the complaint and any delay in compliance of the same, the Appellate Board shall record the reasons thereof.",
        "pdf_page": 17,
        "amendment_notes": [
         "Ins. by Act 27 of 2012, s. 10 (w.e.f. 21-6-2012).",
@@ -2283,7 +2283,7 @@
      "kind": "section",
      "number": "25",
      "heading": "Term of copyright in photographs",
-     "text": "Omitted by the Copyright (Amendment) Act, 2012 (27 of2012), s. 13 (w.e.f. 21-6-2012).",
+     "text": "Omitted by the Copyright (Amendment) Act, 2012 (27 of 2012), s. 13 (w.e.f. 21-6-2012).",
      "pdf_page": 18,
      "status": "omitted"
     },
@@ -2853,34 +2853,11 @@
         {
          "id": "copyright-1957/s32/4/proviso-1",
          "kind": "proviso",
-         "text": "Provided that nothing in clause (ii) shall apply to the export by Government or any authority under the Government of copies of such translation in a language other than English, French or Spanish to any country if—",
+         "text": "Provided that nothing in clause (ii) shall apply to the export by Government or any authority under the Government of copies of such translation in a language other than English, French or Spanish to any country if— (1) such copies are sent to citizens of India residing outside India or to any association of such citizens outside India; or (2) such copies are meant to be used for purposes of teaching, scholarship or research and not for any commercial purpose; and (3) in either case, the permission for such export has been given by the Government of that country:",
          "pdf_page": 23
-        }
-       ]
-      },
-      {
-       "id": "copyright-1957/s32/1-2",
-       "kind": "subsection",
-       "number": "1",
-       "text": "such copies are sent to citizens of India residing outside India or to any association of such citizens outside India; or",
-       "pdf_page": 23
-      },
-      {
-       "id": "copyright-1957/s32/2-2",
-       "kind": "subsection",
-       "number": "2",
-       "text": "such copies are meant to be used for purposes of teaching, scholarship or research and not for any commercial purpose; and",
-       "pdf_page": 23
-      },
-      {
-       "id": "copyright-1957/s32/3-2",
-       "kind": "subsection",
-       "number": "3",
-       "text": "in either case, the permission for such export has been given by the Government of that country:",
-       "pdf_page": 23,
-       "children": [
+        },
         {
-         "id": "copyright-1957/s32/3-2/proviso-1",
+         "id": "copyright-1957/s32/4/proviso-2",
          "kind": "proviso",
          "text": "Provided further that no licence under this section shall be granted, unless— (a) a translation of the work in the language mentioned in the application has not been published by the owner of the copyright in the work or any person authorised by him, within seven years or three years or one year, as the case may be, of the first publication of the work, or if a translation has been so published, it has been out of print; (b) the applicant has proved to the satisfaction of the Appellate Board that he had requested and had been denied authorisation by the owner of the copyright to produce and publish such translation, or that he was, after due diligence on his part, unable to find the owner of the copyright; (c) where the applicant was unable to find the owner of the copyright, he had sent a copy of his request for such authorisation by registered air mail post to the publisher whose name appears from the work, and in the case of an application for a licence under sub-section (1), not less than two months before such application; (cc) a period of six months in the case of an application under sub-section (1A) (not being an application under the proviso thereto), or nine months in the case of an application under the proviso to that sub-section, has elapsed from the date of making the request under clause (b) of this proviso or where a copy of the request has been sent under clause (c) of this proviso, from the date of sending of such copy, and the translation of the work in the language mentioned in the application has not been published by the owner of the copyright in the work or any person authorised by him within the said period of six months or nine months, as the case may be; (ccc) in the case of any application made under sub-section (1A),— (i) the name of the author and the title of the particular edition of the work proposed to be translated are printed on all the copies of the translation; (ii) if the work is composed mainly of illustrations, the provisions of section 32A are also complied with; (d) the Appellate Board is satisfied that the applicant is competent to produce and publish a correct translation of the work and possesses the means to pay to the owner of the copyright the royalties payable to him under this section; (e) the author has not withdrawn from circulation copies of the work; and (f) an opportunity of being heard is given, wherever practicable, to the owner of the copyright in the work.",
          "pdf_page": 23,
@@ -3372,7 +3349,7 @@
          "id": "copyright-1957/s34/3/iii",
          "kind": "subclause",
          "number": "iii",
-         "text": "distribute such fees among author and other owners ofright after making deductions for its own expenses;",
+         "text": "distribute such fees among author and other owners of right after making deductions for its own expenses;",
          "pdf_page": 28,
          "amendment_notes": [
           "Subs. by Act 27 of 2012, s. 21, for “owner of rights” (w.e.f. 21-6-2012)."
@@ -3897,7 +3874,7 @@
          "id": "copyright-1957/s40a/1/d",
          "kind": "clause",
          "number": "d",
-         "text": "to performances not fixed on a sound recording broadcast by a broadcasting organisation the headquarters of which is located in a country to which the order relates or where the broadcast is transmitted from a transmitte which is situated in a country to which the order relates as if the headquarters ofsuch organisation were situated in India or such broadcast were made from India.",
+         "text": "to performances not fixed on a sound recording broadcast by a broadcasting organisation the headquarters of which is located in a country to which the order relates or where the broadcast is transmitted from a transmitte which is situated in a country to which the order relates as if the headquarters of such organisation were situated in India or such broadcast were made from India.",
          "pdf_page": 32
         }
        ]
@@ -3913,7 +3890,7 @@
          "id": "copyright-1957/s40a/2/i",
          "kind": "subclause",
          "number": "i",
-         "text": "the provisions of Chapter VIII shall apply either generally or in relation to such class or classes ofbroadcasts or performances or such other class or classes ofcases as may be specified in the order;",
+         "text": "the provisions of Chapter VIII shall apply either generally or in relation to such class or classes of broadcasts or performances or such other class or classes of cases as may be specified in the order;",
          "pdf_page": 32
         },
         {
@@ -4494,13 +4471,13 @@
         {
          "id": "copyright-1957/s52/1/proviso-2",
          "kind": "proviso",
-         "text": "Provided that— (i) no alterations shall be made which have not been made previously by or with the consent of the owner ofrights, or which are not reasonably necessary for the adaptation of the work for the purpose of making the sound recordings: (ii) the sound recordings shall not be issued in any form of packaging or with any label which is likely to mislead or confuse the public as to their identity; (iii) no such sound recording shall be made until the expiration of two calendar years after the end of the year in which the first sound recording of the work was made; and (iv) the person making such sound recordings shall allow the owner of rights or his duly authorised agent or representative to inspect all records and books of account relating to such sound recording:",
+         "text": "Provided that— (i) no alterations shall be made which have not been made previously by or with the consent of the owner of rights, or which are not reasonably necessary for the adaptation of the work for the purpose of making the sound recordings: (ii) the sound recordings shall not be issued in any form of packaging or with any label which is likely to mislead or confuse the public as to their identity; (iii) no such sound recording shall be made until the expiration of two calendar years after the end of the year in which the first sound recording of the work was made; and (iv) the person making such sound recordings shall allow the owner of rights or his duly authorised agent or representative to inspect all records and books of account relating to such sound recording:",
          "pdf_page": 36
         },
         {
          "id": "copyright-1957/s52/1/proviso-3",
          "kind": "proviso",
-         "text": "Provided further that if on a complaint brought before the Copyright Board to the effect that the owner of rights has not been paid in full for any sound recordings purporting to be made in pursuance of this clause, the Copyright Board is, prima fade, satisfied that the complaint is genuine, it may pass an order ex parte directing the person making the sound recording to cease from making further copies and, after holding such inquiry as it considers necessary, make such further order as it may deem fit, including an order for payment of royalty; (k) the causing of a recording to be heard in public by utilising it,— (i) in an enclosed room or hall meant for the common use of residents in any residential premises (not being a hotel or similar commercial establishment) as part of the amenities provided exclusively or mainly for residents therein; or (ii) as part of the activities of a club or similar organisation which is not established or conduct for profit; (l) the performance of a literary, dramatic or musical work by an amateur, club or society, if the performance is given to a non-paying audience, or for the benefit of a religious institution; (m) the reproduction in a newspaper, magazine or other periodical of an article on current economic, political, social or religious topics, unless the author of such article has expressly reserved to himself the right of such reproduction; (n) the storing of a work in any medium by electronic means by a non-commercial public library, for preservation ifthe library already possesses a non-digital copy of the work; (o) the making of not more than three copies of a book (including a pamphlet, sheet of music, map, chart or plan) by or under the direction of the person in charge of a non-commercial public library for the use of the library if such book is not available for sale in India; (p) the reproduction, for the purpose of research or private study or with a view to publication, of an unpublished literary, dramatic or musical work kept in a library, museum or other institution to which the public has access:",
+         "text": "Provided further that if on a complaint brought before the Copyright Board to the effect that the owner of rights has not been paid in full for any sound recordings purporting to be made in pursuance of this clause, the Copyright Board is, prima fade, satisfied that the complaint is genuine, it may pass an order ex parte directing the person making the sound recording to cease from making further copies and, after holding such inquiry as it considers necessary, make such further order as it may deem fit, including an order for payment of royalty; (k) the causing of a recording to be heard in public by utilising it,— (i) in an enclosed room or hall meant for the common use of residents in any residential premises (not being a hotel or similar commercial establishment) as part of the amenities provided exclusively or mainly for residents therein; or (ii) as part of the activities of a club or similar organisation which is not established or conduct for profit; (l) the performance of a literary, dramatic or musical work by an amateur, club or society, if the performance is given to a non-paying audience, or for the benefit of a religious institution; (m) the reproduction in a newspaper, magazine or other periodical of an article on current economic, political, social or religious topics, unless the author of such article has expressly reserved to himself the right of such reproduction; (n) the storing of a work in any medium by electronic means by a non-commercial public library, for preservation if the library already possesses a non-digital copy of the work; (o) the making of not more than three copies of a book (including a pamphlet, sheet of music, map, chart or plan) by or under the direction of the person in charge of a non-commercial public library for the use of the library if such book is not available for sale in India; (p) the reproduction, for the purpose of research or private study or with a view to publication, of an unpublished literary, dramatic or musical work kept in a library, museum or other institution to which the public has access:",
          "pdf_page": 36,
          "amendment_notes": [
           "Subs. by Act 27 of 2012, s. 32, for clause (n) (w.e.f. 21-6-2012).",
@@ -4519,7 +4496,7 @@
         {
          "id": "copyright-1957/s52/1/proviso-5",
          "kind": "proviso",
-         "text": "Provided that such translation contains a statement at a prominent place to the effect that the translation has not been authorised or accepted as authentic by the Government; (s) the making or publishing of a painting, drawing, engraving or photograph of a work of architecture or the display of a work of architecture; (t) the making or publishing of a painting, drawing, engraving or photograph of a sculpture, or other artistic work falling under sub-clause (iii) of clause (c) of section 2, if such work is permanently situate in a public place or any premises to which the public has access; (u) the inclusion in a cinematograph film of— (i) any artistic work permanently situate in a public place or any premises to which the public has access; or (ii) any other artistic work, if such inclusion is only by way of background or is otherwise incidental to the principal matters represented in the film; (v) the use by the author of an artistic work, where the author of such work is not the owner of the copyright therein, of any mould, cast, sketch, plan, model or study made by him for the purpose ofthe work:",
+         "text": "Provided that such translation contains a statement at a prominent place to the effect that the translation has not been authorised or accepted as authentic by the Government; (s) the making or publishing of a painting, drawing, engraving or photograph of a work of architecture or the display of a work of architecture; (t) the making or publishing of a painting, drawing, engraving or photograph of a sculpture, or other artistic work falling under sub-clause (iii) of clause (c) of section 2, if such work is permanently situate in a public place or any premises to which the public has access; (u) the inclusion in a cinematograph film of— (i) any artistic work permanently situate in a public place or any premises to which the public has access; or (ii) any other artistic work, if such inclusion is only by way of background or is otherwise incidental to the principal matters represented in the film; (v) the use by the author of an artistic work, where the author of such work is not the owner of the copyright therein, of any mould, cast, sketch, plan, model or study made by him for the purpose of the work:",
          "pdf_page": 37,
          "amendment_notes": [
           "Subs. by Act 38 of 1994, s. 17, for clause (s) (w.e.f. 10-5-1995)."
@@ -4675,7 +4652,7 @@
      "kind": "section",
      "number": "52B",
      "heading": "Accounts and audit",
-     "text": "Omitted by the Copyright Act, 2012 (27 of2012), s. 33 (w.e.f. 21-6-2012).",
+     "text": "Omitted by the Copyright Act, 2012 (27 of 2012), s. 33 (w.e.f. 21-6-2012).",
      "pdf_page": 39,
      "status": "omitted"
     },
@@ -5659,19 +5636,17 @@
          "kind": "clause",
          "number": "cb",
          "text": "the conditions subject to which a copyright society may be registered under sub-section (3) of section 33;",
+         "pdf_page": 46
+        },
+        {
+         "id": "copyright-1957/s78/2/cc",
+         "kind": "clause",
+         "number": "cc",
+         "text": "the inquiry for cancellation of registration under sub-section (4) of section 33; (ccA) the manner in which a copyright society may publish its Tariff Scheme under sub-section (1) of section 33A; (ccB) the fee which is to be paid before filing an appeal to the Appellate Board under sub-section (2) of section 33A; (ccC) the form of application for renewal of registration of a copyright society and the fee which may accompany such application under sub-section (3A) of section 33;",
          "pdf_page": 46,
-         "children": [
-          {
-           "id": "copyright-1957/s78/2/cb/cc",
-           "kind": "subclause",
-           "number": "cc",
-           "text": "the inquiry for cancellation of registration under sub-section (4) of section 33; (ccA) the manner in which a copyright society may publish its Tariff Scheme under sub-section (1) of section 33A; (ccB) the fee which is to be paid before filing an appeal to the Appellate Board under sub-section (2) of section 33A; (ccC) the form of application for renewal of registration of a copyright society and the fee which may accompany such application under sub-section (3A) of section 33;",
-           "pdf_page": 46,
-           "amendment_notes": [
-            "Ins. by Act 27 of 2012, s. 39 (w.e.f. 21-6-2012).",
-            "Subs. by Act 7 of 2017, s.160, for “Copyright Board” (w.e.f. 26-5-2017)."
-           ]
-          }
+         "amendment_notes": [
+          "Ins. by Act 27 of 2012, s. 39 (w.e.f. 21-6-2012).",
+          "Subs. by Act 7 of 2017, s.160, for “Copyright Board” (w.e.f. 26-5-2017)."
          ]
         },
         {

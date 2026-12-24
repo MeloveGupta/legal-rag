@@ -456,22 +456,22 @@
            "number": "ii",
            "text": "weapons of any description designed or adapted for the discharge of any noxious liquid, gas or other such thing, and includes artillery, anti-aircraft and anti-tank firearms and such other arms as the Central Government may, by notification in the Official Gazette, specify to be prohibited arms;",
            "pdf_page": 4
+          },
+          {
+           "id": "arms-1959/s2/1/i/j",
+           "kind": "subclause",
+           "number": "j",
+           "text": "“public servant” has the same meaning as in section 21 of the Indian Penal Code (45 of 1860);",
+           "pdf_page": 4
+          },
+          {
+           "id": "arms-1959/s2/1/i/k",
+           "kind": "subclause",
+           "number": "k",
+           "text": "“transfer” with its grammatical variations and cognate expressions, includes letting on hire, lending, giving and parting with possession.",
+           "pdf_page": 4
           }
          ]
-        },
-        {
-         "id": "arms-1959/s2/1/j",
-         "kind": "clause",
-         "number": "j",
-         "text": "“public servant” has the same meaning as in section 21 of the Indian Penal Code (45 of 1860);",
-         "pdf_page": 4
-        },
-        {
-         "id": "arms-1959/s2/1/k",
-         "kind": "clause",
-         "number": "k",
-         "text": "“transfer” with its grammatical variations and cognate expressions, includes letting on hire, lending, giving and parting with possession.",
-         "pdf_page": 4
         }
        ]
       },
@@ -1066,6 +1066,36 @@
            "kind": "subclause",
            "number": "i",
            "text": "where such licence is required by a person whom the licensing authority has reason to believe—",
+           "pdf_page": 10,
+           "children": [
+            {
+             "id": "arms-1959/s14/1/b/i/1",
+             "kind": "paragraph",
+             "number": "1",
+             "text": "to be prohibited by this Act or by any other law for the time being in force from acquiring, having in his possession or carrying any arms or ammunition; or",
+             "pdf_page": 10
+            },
+            {
+             "id": "arms-1959/s14/1/b/i/2",
+             "kind": "paragraph",
+             "number": "2",
+             "text": "to be of unsound mind; or",
+             "pdf_page": 10
+            },
+            {
+             "id": "arms-1959/s14/1/b/i/3",
+             "kind": "paragraph",
+             "number": "3",
+             "text": "to be for any reason unfit for a licence under this Act; or",
+             "pdf_page": 10
+            }
+           ]
+          },
+          {
+           "id": "arms-1959/s14/1/b/ii",
+           "kind": "subclause",
+           "number": "ii",
+           "text": "where the licensing authority deems it necessary for the security of the public peace or for public safety to refuse to grant such licence.",
            "pdf_page": 10
           }
          ]
@@ -1073,44 +1103,14 @@
        ]
       },
       {
-       "id": "arms-1959/s14/1-2",
-       "kind": "subsection",
-       "number": "1",
-       "text": "to be prohibited by this Act or by any other law for the time being in force from acquiring, having in his possession or carrying any arms or ammunition; or",
-       "pdf_page": 10
-      },
-      {
        "id": "arms-1959/s14/2",
-       "kind": "subsection",
-       "number": "2",
-       "text": "to be of unsound mind; or",
-       "pdf_page": 10
-      },
-      {
-       "id": "arms-1959/s14/3",
-       "kind": "subsection",
-       "number": "3",
-       "text": "to be for any reason unfit for a licence under this Act; or",
-       "pdf_page": 10,
-       "children": [
-        {
-         "id": "arms-1959/s14/3/ii",
-         "kind": "subclause",
-         "number": "ii",
-         "text": "where the licensing authority deems it necessary for the security of the public peace or for public safety to refuse to grant such licence.",
-         "pdf_page": 10
-        }
-       ]
-      },
-      {
-       "id": "arms-1959/s14/2-2",
        "kind": "subsection",
        "number": "2",
        "text": "The licensing authority shall not refuse to grant any licence to any person merely on the ground that such person does not own or possess sufficient property.",
        "pdf_page": 10
       },
       {
-       "id": "arms-1959/s14/3-2",
+       "id": "arms-1959/s14/3",
        "kind": "subsection",
        "number": "3",
        "text": "Where the licensing authority refuses to grant a licence to any person it shall record in writing the reasons for such refusal and furnish to that person on demand a brief statement of the same unless in any case the licensing authority is of the opinion that it will not be in the public interest to furnish such statement.",

@@ -852,21 +852,23 @@
        "kind": "subclause",
        "number": "v",
        "text": "if endorsement of certificate does not disclose,––",
-       "pdf_page": 9
-      },
-      {
-       "id": "recycling-ships-2019/s10/a",
-       "kind": "clause",
-       "number": "a",
-       "text": "conduct of an additional survey as required under section 7; or",
-       "pdf_page": 9
-      },
-      {
-       "id": "recycling-ships-2019/s10/b",
-       "kind": "clause",
-       "number": "b",
-       "text": "extension of the validity of the certificate required under section 9:",
-       "pdf_page": 9
+       "pdf_page": 9,
+       "children": [
+        {
+         "id": "recycling-ships-2019/s10/v/a",
+         "kind": "paragraph",
+         "number": "a",
+         "text": "conduct of an additional survey as required under section 7; or",
+         "pdf_page": 9
+        },
+        {
+         "id": "recycling-ships-2019/s10/v/b",
+         "kind": "paragraph",
+         "number": "b",
+         "text": "extension of the validity of the certificate required under section 9:",
+         "pdf_page": 9
+        }
+       ]
       },
       {
        "id": "recycling-ships-2019/s10/proviso-1",

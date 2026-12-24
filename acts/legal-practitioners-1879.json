@@ -594,7 +594,7 @@
      "id": "legal-practitioners-1879/s39",
      "kind": "section",
      "number": "39",
-     "heading": "Suspension or dismissal ofperson holding mukhtar and revenue-agent’s certificate",
+     "heading": "Suspension or dismissal of person holding mukhtar and revenue-agent’s certificate",
      "text": "Rep. by the Advocates Act, 1961 (25 of 1961), s. 50(4) (w.e.f. 1-9-1963).",
      "pdf_page": 5,
      "status": "repealed"
@@ -697,42 +697,44 @@
      "kind": "clause",
      "number": "h",
      "text": "in all other subordinate Courts—rupees fifteen:",
-     "pdf_page": 7
-    },
-    {
-     "id": "legal-practitioners-1879/sch2/i",
-     "kind": "clause",
-     "number": "i",
-     "text": "in the Courts of Subordinate Judges, Munsifs, Assistant Commissioners, Extra Assistant Commissioners and Tahsildars, in Courts of Small Causes outside the Presidency-towns and in all Criminal Courts subordinate to the High Court--rupees ten:",
-     "pdf_page": 7
-    },
-    {
-     "id": "legal-practitioners-1879/sch2/j",
-     "kind": "clause",
-     "number": "j",
-     "text": "in the Courts of Munsifs and any Civil or Criminal Court of first instance not hereinbefore specifically mentioned—rupees five. III For a certificate authorising the holder to practise as a revenue-agent—",
-     "pdf_page": 7
-    },
-    {
-     "id": "legal-practitioners-1879/sch2/k",
-     "kind": "clause",
-     "number": "k",
-     "text": "in the office of the Chief Controlling Revenue-authority and in any revenue-office subordinate to such authority— rupees fifteen:",
-     "pdf_page": 7
-    },
-    {
-     "id": "legal-practitioners-1879/sch2/l",
-     "kind": "clause",
-     "number": "l",
-     "text": "in the office of a Commissioner and in any revenue-office subordinate to a Commissioner— rupees ten:",
-     "pdf_page": 7
-    },
-    {
-     "id": "legal-practitioners-1879/sch2/m",
-     "kind": "clause",
-     "number": "m",
-     "text": "in the office of a Collector and in any revenue-office subordinate to a Collector— rupees five. ____________",
-     "pdf_page": 7
+     "pdf_page": 7,
+     "children": [
+      {
+       "id": "legal-practitioners-1879/sch2/h/i",
+       "kind": "subclause",
+       "number": "i",
+       "text": "in the Courts of Subordinate Judges, Munsifs, Assistant Commissioners, Extra Assistant Commissioners and Tahsildars, in Courts of Small Causes outside the Presidency-towns and in all Criminal Courts subordinate to the High Court--rupees ten:",
+       "pdf_page": 7
+      },
+      {
+       "id": "legal-practitioners-1879/sch2/h/j",
+       "kind": "subclause",
+       "number": "j",
+       "text": "in the Courts of Munsifs and any Civil or Criminal Court of first instance not hereinbefore specifically mentioned—rupees five. III For a certificate authorising the holder to practise as a revenue-agent—",
+       "pdf_page": 7
+      },
+      {
+       "id": "legal-practitioners-1879/sch2/h/k",
+       "kind": "subclause",
+       "number": "k",
+       "text": "in the office of the Chief Controlling Revenue-authority and in any revenue-office subordinate to such authority— rupees fifteen:",
+       "pdf_page": 7
+      },
+      {
+       "id": "legal-practitioners-1879/sch2/h/l",
+       "kind": "subclause",
+       "number": "l",
+       "text": "in the office of a Commissioner and in any revenue-office subordinate to a Commissioner— rupees ten:",
+       "pdf_page": 7
+      },
+      {
+       "id": "legal-practitioners-1879/sch2/h/m",
+       "kind": "subclause",
+       "number": "m",
+       "text": "in the office of a Collector and in any revenue-office subordinate to a Collector— rupees five. ____________",
+       "pdf_page": 7
+      }
+     ]
     }
    ]
   }

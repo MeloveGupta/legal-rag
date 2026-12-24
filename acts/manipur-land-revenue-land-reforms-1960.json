@@ -374,7 +374,7 @@
   },
   {
    "number": "90",
-   "heading": "Use offorce"
+   "heading": "Use of force"
   },
   {
    "number": "91",
@@ -3296,16 +3296,14 @@
            "kind": "clause",
            "number": "bb",
            "text": "the manner of publication of notices and proclamations of attachment and sale of property;",
-           "pdf_page": 25,
-           "children": [
-            {
-             "id": "manipur-land-revenue-land-reforms-1960/s98/2/bb/cc",
-             "kind": "subclause",
-             "number": "cc",
-             "text": "the manner in which the cost and expenses incidental to the attachment and sale of property shall be determined;",
-             "pdf_page": 25
-            }
-           ]
+           "pdf_page": 25
+          },
+          {
+           "id": "manipur-land-revenue-land-reforms-1960/s98/2/cc",
+           "kind": "clause",
+           "number": "cc",
+           "text": "the manner in which the cost and expenses incidental to the attachment and sale of property shall be determined;",
+           "pdf_page": 25
           },
           {
            "id": "manipur-land-revenue-land-reforms-1960/s98/2/dd",
@@ -3621,28 +3619,28 @@
              "kind": "subclause",
              "number": "iii",
              "text": "owns more than a family holding—",
-             "pdf_page": 27
+             "pdf_page": 27,
+             "children": [
+              {
+               "id": "manipur-land-revenue-land-reforms-1960/s103/1/b/iii/1",
+               "kind": "paragraph",
+               "number": "1",
+               "text": "if he has no land, or any land which is less than a family holding under his personal cultivation, one-half of the area leased to the tenant but not exceeding the area by which land under his personal cultivation falls short of a family holding, provided that the tenant is left with not less than a basic holding and provided further that a landowner shall in any case be entitled to resume an area by which land under his personal cultivation falls short of a basic holding; and",
+               "pdf_page": 27
+              },
+              {
+               "id": "manipur-land-revenue-land-reforms-1960/s103/1/b/iii/2",
+               "kind": "paragraph",
+               "number": "2",
+               "text": "if he has family holding or more under his personal cultivation, the area leased to any tenant in excess of a family holding but not exceeding the area by which land in his personal cultivation falls short of 25 acres.",
+               "pdf_page": 27
+              }
+             ]
             }
            ]
-          }
-         ]
-        },
-        {
-         "id": "manipur-land-revenue-land-reforms-1960/s103/1-2",
-         "kind": "subsection",
-         "number": "1",
-         "text": "if he has no land, or any land which is less than a family holding under his personal cultivation, one-half of the area leased to the tenant but not exceeding the area by which land under his personal cultivation falls short of a family holding, provided that the tenant is left with not less than a basic holding and provided further that a landowner shall in any case be entitled to resume an area by which land under his personal cultivation falls short of a basic holding; and",
-         "pdf_page": 27
-        },
-        {
-         "id": "manipur-land-revenue-land-reforms-1960/s103/2",
-         "kind": "subsection",
-         "number": "2",
-         "text": "if he has family holding or more under his personal cultivation, the area leased to any tenant in excess of a family holding but not exceeding the area by which land in his personal cultivation falls short of 25 acres.",
-         "pdf_page": 27,
-         "children": [
+          },
           {
-           "id": "manipur-land-revenue-land-reforms-1960/s103/2/explanation-1",
+           "id": "manipur-land-revenue-land-reforms-1960/s103/1/explanation-1",
            "kind": "explanation",
            "text": "For the purpose of determining the permissible limit of a landowner under this sub-section, any no-resumable land which he may hold as a tenant shall also be taken into account.",
            "pdf_page": 27
@@ -3650,7 +3648,7 @@
          ]
         },
         {
-         "id": "manipur-land-revenue-land-reforms-1960/s103/2-2",
+         "id": "manipur-land-revenue-land-reforms-1960/s103/2",
          "kind": "subsection",
          "number": "2",
          "text": "Any transfer of land made on or after the 6th day of March, 1956, shall be disregarded in computing the permissible limit.",
@@ -3693,7 +3691,7 @@
          "id": "manipur-land-revenue-land-reforms-1960/s106/1",
          "kind": "subsection",
          "number": "1",
-         "text": "Subject to the provisions ofthis Act, a landowner may lease out his land to another person on such rent not exceeding the maximum rent referred to in section 112 as may be agreed upon between him and such person.",
+         "text": "Subject to the provisions of this Act, a landowner may lease out his land to another person on such rent not exceeding the maximum rent referred to in section 112 as may be agreed upon between him and such person.",
          "pdf_page": 27
         },
         {
@@ -4909,7 +4907,7 @@
            "id": "manipur-land-revenue-land-reforms-1960/s139/1/e",
            "kind": "clause",
            "number": "e",
-           "text": "the excess land in respect of which the tenant or the mortgagee with possession may acquire the rights ofthe landowner of the mortgagor, as the case may be;",
+           "text": "the excess land in respect of which the tenant or the mortgagee with possession may acquire the rights of the landowner of the mortgagor, as the case may be;",
            "pdf_page": 35
           },
           {

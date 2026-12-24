@@ -375,7 +375,7 @@
   },
   {
    "number": "69",
-   "heading": "Vacation ofseats by persons already members of one House on election to other House of Parliament"
+   "heading": "Vacation of seats by persons already members of one House on election to other House of Parliament"
   },
   {
    "number": "70",
@@ -876,18 +876,16 @@
          "pdf_page": 12,
          "amendment_notes": [
           "The words and figures “or section 124” omitted by s. 3, ibid. (w.e.f. 28-8-1956)."
-         ],
-         "children": [
-          {
-           "id": "representation-people-1951/s2/1/c/cc",
-           "kind": "subclause",
-           "number": "cc",
-           "text": "“district election officer” means the officer designated or nominated under section 13AA of the Representation of the People Act, 1950 (43 of 1950);",
-           "pdf_page": 12,
-           "amendment_notes": [
-            "Ins. by Act 47 of 1966, s. 15 (w.e.f. 14-12-1966)."
-           ]
-          }
+         ]
+        },
+        {
+         "id": "representation-people-1951/s2/1/cc",
+         "kind": "clause",
+         "number": "cc",
+         "text": "“district election officer” means the officer designated or nominated under section 13AA of the Representation of the People Act, 1950 (43 of 1950);",
+         "pdf_page": 12,
+         "amendment_notes": [
+          "Ins. by Act 47 of 1966, s. 15 (w.e.f. 14-12-1966)."
          ]
         },
         {
@@ -1072,30 +1070,28 @@
          "pdf_page": 13,
          "amendment_notes": [
           "The word “and” omitted by Act 47 of 1966, s. 18 (w.e.f. 14-12-1966)."
-         ],
-         "children": [
-          {
-           "id": "representation-people-1951/s4/c/cc",
-           "kind": "subclause",
-           "number": "cc",
-           "text": "in the case of the seat reserved for the Scheduled Tribes in the Union territory of Lakshadweep, he is a member of any of those Scheduled Tribes and is an elector for the Parliamentary constituency of that Union territory;",
-           "pdf_page": 14,
-           "amendment_notes": [
-            "Ins. by s. 18, ibid. (w.e.f. 14-12-1966).",
-            "Subs. by the Laccadive, Minicoy and Aminidivi Islands (alteration of Name) Adaptation of Laws Order, 1974 (w.e.f. 1-11-1973).",
-            "The word “and” omitted by Act 10 of 1976, s. 2 and the Schedule (w.e.f. 9-9-1975)."
-           ]
-          },
-          {
-           "id": "representation-people-1951/s4/c/ccc",
-           "kind": "subclause",
-           "number": "ccc",
-           "text": "in the case of the seat allotted to the State of Sikkim, he is an elector for the Parliamentary constituency for Sikkim;",
-           "pdf_page": 14,
-           "amendment_notes": [
-            "Ins. by s. 2 and the Sch., ibid. (w.e.f. 9-9-1975)."
-           ]
-          }
+         ]
+        },
+        {
+         "id": "representation-people-1951/s4/cc",
+         "kind": "clause",
+         "number": "cc",
+         "text": "in the case of the seat reserved for the Scheduled Tribes in the Union territory of Lakshadweep, he is a member of any of those Scheduled Tribes and is an elector for the Parliamentary constituency of that Union territory;",
+         "pdf_page": 14,
+         "amendment_notes": [
+          "Ins. by s. 18, ibid. (w.e.f. 14-12-1966).",
+          "Subs. by the Laccadive, Minicoy and Aminidivi Islands (alteration of Name) Adaptation of Laws Order, 1974 (w.e.f. 1-11-1973).",
+          "The word “and” omitted by Act 10 of 1976, s. 2 and the Schedule (w.e.f. 9-9-1975)."
+         ]
+        },
+        {
+         "id": "representation-people-1951/s4/ccc",
+         "kind": "clause",
+         "number": "ccc",
+         "text": "in the case of the seat allotted to the State of Sikkim, he is an elector for the Parliamentary constituency for Sikkim;",
+         "pdf_page": 14,
+         "amendment_notes": [
+          "Ins. by s. 2 and the Sch., ibid. (w.e.f. 9-9-1975)."
          ]
         },
         {
@@ -1757,7 +1753,7 @@
      "kind": "section",
      "number": "13",
      "heading": "Notification for reconstitution of electoral colleges of certain Union territories",
-     "text": "Omitted by the Territorial Councils Act, 1956 (103 of1956), s. 66 (w.e.f. 1-1-1957).",
+     "text": "Omitted by the Territorial Councils Act, 1956 (103 of 1956), s. 66 (w.e.f. 1-1-1957).",
      "pdf_page": 19,
      "status": "omitted"
     },
@@ -3309,7 +3305,7 @@
        "kind": "section",
        "number": "43",
        "heading": "Effect of default in appointment of election agent under section 42",
-       "text": "Omitted by the Representation of the People (Second Amendment) Act, 1956 (27 of1956), s. 25 (w.e.f. 28-8-1956).",
+       "text": "Omitted by the Representation of the People (Second Amendment) Act, 1956 (27 of 1956), s. 25 (w.e.f. 28-8-1956).",
        "pdf_page": 32,
        "status": "omitted"
       },
@@ -3581,7 +3577,7 @@
        "kind": "section",
        "number": "54",
        "heading": "Special procedure at elections in constituencies where seats are reserved for Scheduled Caste or Scheduled Tribes",
-       "text": "Omitted by the Representation of the People (Amendment) Act, 1961 (40 of1961), s. 12 (w.e.f. 20-9-1961).",
+       "text": "Omitted by the Representation of the People (Amendment) Act, 1961 (40 of 1961), s. 12 (w.e.f. 20-9-1961).",
        "pdf_page": 34,
        "status": "omitted"
       },
@@ -3601,7 +3597,7 @@
        "kind": "section",
        "number": "55A",
        "heading": "Retirement from contest at elections in Parliamentary and Assembly constituencies",
-       "text": "Omitted by the Representation of the People (Amendment) Act, 1958 (58 of1958), s. 22 (w.e.f. 30-12-1958).",
+       "text": "Omitted by the Representation of the People (Amendment) Act, 1958 (58 of 1958), s. 22 (w.e.f. 30-12-1958).",
        "pdf_page": 34,
        "status": "omitted"
       }
@@ -3896,7 +3892,7 @@
        "kind": "section",
        "number": "61",
        "heading": "Special procedure for preventing personation of electors",
-       "text": "With a view to preventing personation ofelectors provision may be made by rules made under this Act:—",
+       "text": "With a view to preventing personation of electors provision may be made by rules made under this Act:—",
        "pdf_page": 36,
        "amendment_notes": [
         "Subs. by Act 58 of 1958, s. 25, for section 61 (w.e.f. 30-12-1958)."
@@ -4020,7 +4016,7 @@
        "kind": "section",
        "number": "63",
        "heading": "Method of voting",
-       "text": "Omitted by the Representation of the People (Amendment) Act, 1961 (40 of1961), s. 14 (w.e.f. 20-9-1961).",
+       "text": "Omitted by the Representation of the People (Amendment) Act, 1961 (40 of 1961), s. 14 (w.e.f. 20-9-1961).",
        "pdf_page": 37,
        "status": "omitted"
       }
@@ -4254,7 +4250,7 @@
        "kind": "section",
        "number": "72",
        "heading": "Publication of results of elections for the reconstitution of electoral colleges for certain Union territories",
-       "text": "Omitted by the Territorial Councils Act, 1956 (103 of1956), s. 66 (w.e.f. 1-1-1957).",
+       "text": "Omitted by the Territorial Councils Act, 1956 (103 of 1956), s. 66 (w.e.f. 1-1-1957).",
        "pdf_page": 39,
        "status": "omitted"
       },
@@ -4513,7 +4509,13 @@
    "id": "representation-people-1951/part5a",
    "kind": "part",
    "number": "VA",
-   "heading": "FREE SUPPLY OF CERTAIN MATERIAL TO CANDIDATES OF RECOGNISED POLITICAL PARTIES",
+   "heading": "FREE SUPPLY OF CERTAIN MATERIAL TO CANDIDATES OF RECOGNISED POLITICAL",
+   "pdf_page": 42
+  },
+  {
+   "id": "representation-people-1951/part1es",
+   "kind": "part",
+   "number": "IES",
    "pdf_page": 42,
    "children": [
     {
@@ -4527,7 +4529,7 @@
        "id": "representation-people-1951/s78a/1",
        "kind": "subsection",
        "number": "1",
-       "text": "The Government shall, at any election to be held for the purposes of constituting the House of the People or the Legislative Assembly of a State, supply, free of cost, to the candidates ofrecognised political parties such number of copies of the electoral roll, as finally published under the Representation of the People Act, 1950 (43 of 1950) and such other material as may be prescribed.",
+       "text": "The Government shall, at any election to be held for the purposes of constituting the House of the People or the Legislative Assembly of a State, supply, free of cost, to the candidates of recognised political parties such number of copies of the electoral roll, as finally published under the Representation of the People Act, 1950 (43 of 1950) and such other material as may be prescribed.",
        "pdf_page": 42
       },
       {
@@ -4573,7 +4575,7 @@
        "id": "representation-people-1951/s78b/2",
        "kind": "subsection",
        "number": "2",
-       "text": "Where the Election Commission supplies the items to the candidates under sub-section (1), the Central Government may, in consultation with the Election Commission, impose conditions with respect to the reduction ofthe maximum expenditure which may be incurred by the candidate under section 77.",
+       "text": "Where the Election Commission supplies the items to the candidates under sub-section (1), the Central Government may, in consultation with the Election Commission, impose conditions with respect to the reduction of the maximum expenditure which may be incurred by the candidate under section 77.",
        "pdf_page": 42,
        "children": [
         {
@@ -4871,7 +4873,7 @@
        "kind": "section",
        "number": "85",
        "heading": "Procedure on receiving petition",
-       "text": "Omitted by Representation of the People (Amendment) Act, 1966 (47 of1966), s. 40 (w.e.f. 14-12-1966).",
+       "text": "Omitted by Representation of the People (Amendment) Act, 1966 (47 of 1966), s. 40 (w.e.f. 14-12-1966).",
        "pdf_page": 44,
        "status": "omitted"
       }
@@ -5333,18 +5335,16 @@
            "amendment_notes": [
             "Subs. by s. 55, ibid., for “without the sanction or connivance” (w.e.f. 28-8-1956).",
             "Clause (b) omitted by Act 58 of 1958, s. 30 (w.e.f. 30-12-1958)."
-           ],
-           "children": [
-            {
-             "id": "representation-people-1951/s100/2/a/c",
-             "kind": "subclause",
-             "number": "c",
-             "text": "that the candidate and his election agent took all reasonable means for preventing the commission of corrupt practices at the election; and",
-             "pdf_page": 47,
-             "amendment_notes": [
-              "The words “or illegal” omitted by Act 27 of 1956, s. 55 (w.e.f. 28-8-1956)."
-             ]
-            }
+           ]
+          },
+          {
+           "id": "representation-people-1951/s100/2/c",
+           "kind": "clause",
+           "number": "c",
+           "text": "that the candidate and his election agent took all reasonable means for preventing the commission of corrupt practices at the election; and",
+           "pdf_page": 47,
+           "amendment_notes": [
+            "The words “or illegal” omitted by Act 27 of 1956, s. 55 (w.e.f. 28-8-1956)."
            ]
           },
           {
@@ -5436,7 +5436,7 @@
        "kind": "section",
        "number": "104",
        "heading": "Difference of opinion among the members of the Tribunal",
-       "text": "Omitted by the Representation of the People (Second Amendment) Act, 1956 (27 of1956), s. 57 (w.e.f. 28-8-1956).",
+       "text": "Omitted by the Representation of the People (Second Amendment) Act, 1956 (27 of 1956), s. 57 (w.e.f. 28-8-1956).",
        "pdf_page": 48,
        "status": "omitted"
       },
@@ -5521,7 +5521,7 @@
        "kind": "section",
        "number": "108",
        "heading": "Withdrawal of petitions before appointment of Tribunal",
-       "text": "Omitted by the Representation of the People (Amendment) Act, 1966 (47 of1966), s. 45 (w.e.f. 14-12-1966).",
+       "text": "Omitted by the Representation of the People (Amendment) Act, 1966 (47 of 1966), s. 45 (w.e.f. 14-12-1966).",
        "pdf_page": 49,
        "status": "omitted"
       },
@@ -5908,47 +5908,40 @@
          "kind": "paragraph",
          "number": "A",
          "text": "any gift, offer or promise by a candidate or his agent or by any other person with the consent of a candidate or his election agent of any gratification, to any person whomsoever, with the object, directly or indirectly of inducing—",
-         "pdf_page": 52
-        },
-        {
-         "id": "representation-people-1951/s123/1/a-2",
-         "kind": "clause",
-         "number": "a",
-         "text": "a person to stand or not to stand as, or to withdraw or not to withdraw from being a candidate at an election, or",
-         "pdf_page": 52,
-         "amendment_notes": [
-          "Subs. by Act 47 of 1966, s. 53, for “to withdraw” (w.e.f. 14-12-1966)."
-         ]
-        },
-        {
-         "id": "representation-people-1951/s123/1/b",
-         "kind": "clause",
-         "number": "b",
-         "text": "an elector to vote or refrain from voting at an election, or as a reward to—",
          "pdf_page": 52,
          "children": [
           {
-           "id": "representation-people-1951/s123/1/b/i",
-           "kind": "subclause",
-           "number": "i",
-           "text": "a person for having so stood or not stood, or for having withdrawn or not having withdrawn his candidature; or",
+           "id": "representation-people-1951/s123/1/a/a",
+           "kind": "paragraph",
+           "number": "a",
+           "text": "a person to stand or not to stand as, or to withdraw or not to withdraw from being a candidate at an election, or",
            "pdf_page": 52,
            "amendment_notes": [
-            "Subs. by s. 53, ibid., for “having withdrawn” (w.e.f. 14-12-1966)."
+            "Subs. by Act 47 of 1966, s. 53, for “to withdraw” (w.e.f. 14-12-1966)."
            ]
           },
           {
-           "id": "representation-people-1951/s123/1/b/ii",
-           "kind": "subclause",
-           "number": "ii",
-           "text": "an elector for having voted or refrained from voting;",
+           "id": "representation-people-1951/s123/1/a/b",
+           "kind": "paragraph",
+           "number": "b",
+           "text": "an elector to vote or refrain from voting at an election, or as a reward to—",
            "pdf_page": 52,
            "children": [
             {
-             "id": "representation-people-1951/s123/1/b/ii/b",
+             "id": "representation-people-1951/s123/1/a/b/i",
              "kind": "paragraph",
-             "number": "B",
-             "text": "the receipt of, or agreement to receive, any gratification, whether as a motive or a reward—",
+             "number": "i",
+             "text": "a person for having so stood or not stood, or for having withdrawn or not having withdrawn his candidature; or",
+             "pdf_page": 52,
+             "amendment_notes": [
+              "Subs. by s. 53, ibid., for “having withdrawn” (w.e.f. 14-12-1966)."
+             ]
+            },
+            {
+             "id": "representation-people-1951/s123/1/a/b/ii",
+             "kind": "paragraph",
+             "number": "ii",
+             "text": "an elector for having voted or refrained from voting;",
              "pdf_page": 52
             }
            ]
@@ -5956,23 +5949,32 @@
          ]
         },
         {
-         "id": "representation-people-1951/s123/1/a-3",
-         "kind": "clause",
-         "number": "a",
-         "text": "by a person for standing or not standing as, or for withdrawing or not withdrawing from being, a candidate; or",
+         "id": "representation-people-1951/s123/1/b",
+         "kind": "paragraph",
+         "number": "B",
+         "text": "the receipt of, or agreement to receive, any gratification, whether as a motive or a reward—",
          "pdf_page": 52,
-         "amendment_notes": [
-          "Subs. by s. 53, ibid., for “withdrawing” (w.e.f. 14-12-1966)."
-         ]
-        },
-        {
-         "id": "representation-people-1951/s123/1/b-2",
-         "kind": "clause",
-         "number": "b",
-         "text": "by any person whomsoever for himself or any other person for voting or refraining from voting, or inducing or attempting to induce any elector to vote or refrain from voting, or any candidate to withdraw or not to withdraw his candidature.",
-         "pdf_page": 52,
-         "amendment_notes": [
-          "Subs. by Act 58 of 1958, s. 36, for clause (1) (w.e.f. 30-12-1958)."
+         "children": [
+          {
+           "id": "representation-people-1951/s123/1/b/a",
+           "kind": "paragraph",
+           "number": "a",
+           "text": "by a person for standing or not standing as, or for withdrawing or not withdrawing from being, a candidate; or",
+           "pdf_page": 52,
+           "amendment_notes": [
+            "Subs. by s. 53, ibid., for “withdrawing” (w.e.f. 14-12-1966)."
+           ]
+          },
+          {
+           "id": "representation-people-1951/s123/1/b/b",
+           "kind": "paragraph",
+           "number": "b",
+           "text": "by any person whomsoever for himself or any other person for voting or refraining from voting, or inducing or attempting to induce any elector to vote or refrain from voting, or any candidate to withdraw or not to withdraw his candidature.",
+           "pdf_page": 52,
+           "amendment_notes": [
+            "Subs. by Act 58 of 1958, s. 36, for clause (1) (w.e.f. 30-12-1958)."
+           ]
+          }
          ]
         },
         {
@@ -6901,7 +6903,7 @@
          "id": "representation-people-1951/s134/3",
          "kind": "subsection",
          "number": "3",
-         "text": "The persons to whom this section applies are the district election officers, returning officers, assistant returning officers, presiding officers, polling officers and any other person appointed to perform any duty in connection with the receipt of nominations or withdrawal ofcandidatures, or the recording or counting of votes at an election; and the expression “official duty” shall for the purposes of this section be construed accordingly, but shall not include duties imposed otherwise than by or under this Act .",
+         "text": "The persons to whom this section applies are the district election officers, returning officers, assistant returning officers, presiding officers, polling officers and any other person appointed to perform any duty in connection with the receipt of nominations or withdrawal of candidatures, or the recording or counting of votes at an election; and the expression “official duty” shall for the purposes of this section be construed accordingly, but shall not include duties imposed otherwise than by or under this Act .",
          "pdf_page": 59,
          "amendment_notes": [
           "Certain words omitted by Act 58 of 1958, s. 37 (w.e.f. 30-12-1958).",
@@ -7245,7 +7247,7 @@
        "kind": "section",
        "number": "137",
        "heading": "Prosecution regarding certain offences",
-       "text": "Omitted by the Representation of the People (Amendment) Act, 1966 (47 of1966), s. 61 (w.e.f. 14-12-1966).",
+       "text": "Omitted by the Representation of the People (Amendment) Act, 1966 (47 of 1966), s. 61 (w.e.f. 14-12-1966).",
        "pdf_page": 62,
        "status": "omitted"
       },
@@ -7254,7 +7256,7 @@
        "kind": "section",
        "number": "138",
        "heading": "Amendment of Act 5 of 1898",
-       "text": "Rep. by the Repealing and Amending Act, 1957 (36 of1957), s. 2 and the First Schedule (w.e.f. 17-9-1957).",
+       "text": "Rep. by the Repealing and Amending Act, 1957 (36 of 1957), s. 2 and the First Schedule (w.e.f. 17-9-1957).",
        "pdf_page": 62,
        "status": "repealed"
       }
@@ -7266,7 +7268,7 @@
    "id": "representation-people-1951/part8",
    "kind": "part",
    "number": "VIII",
-   "heading": "DISQUALIFICATIONS 139—145. [Chapters I to III.] Omitted by the Representation of the People (Amendment) Act, 1966 (47 of1966), s. 62 (w.e.f. 14-12-1966). 3[CHAPTER IV.—POWERS OF ELECTION COMMISSION IN CONNECTION WITH INQUIRIES AS TODISQUALIFICATIONS OF MEMBERS",
+   "heading": "DISQUALIFICATIONS 139—145. [Chapters I to III.] Omitted by the Representation of the People (Amendment) Act, 1966 (47 of 1966), s. 62 (w.e.f. 14-12-1966). 3[CHAPTER IV.—POWERS OF ELECTION COMMISSION IN CONNECTION WITH INQUIRIES AS TODISQUALIFICATIONS OF MEMBERS",
    "pdf_page": 62,
    "children": [
     {
@@ -7420,7 +7422,7 @@
      "kind": "section",
      "number": "148",
      "heading": "Casual vacancies in the electoral colleges for certain Union territories",
-     "text": "Omitted by the Territorial Councils Act, 1956 (103 of1956), s. 66 (w.e.f. 1-1-1957).",
+     "text": "Omitted by the Territorial Councils Act, 1956 (103 of 1956), s. 66 (w.e.f. 1-1-1957).",
      "pdf_page": 63,
      "status": "omitted"
     },
@@ -7511,7 +7513,7 @@
        "id": "representation-people-1951/s152/1",
        "kind": "subsection",
        "number": "1",
-       "text": "The returning officer for an election by the elected members of the Legislative Assembly of a State to fill a seat or seats in the Council of States or for an election, by the members of the Legislative Assembly of a State to fill a seat or seats in the Legislative Council of the State shall, for the purposes of such election maintain in his office in the prescribed manner and form a list of elected members or a list ofmembers, as the case may be, of that Legislative Assembly.",
+       "text": "The returning officer for an election by the elected members of the Legislative Assembly of a State to fill a seat or seats in the Council of States or for an election, by the members of the Legislative Assembly of a State to fill a seat or seats in the Legislative Council of the State shall, for the purposes of such election maintain in his office in the prescribed manner and form a list of elected members or a list of members, as the case may be, of that Legislative Assembly.",
        "pdf_page": 64
       },
       {
@@ -7826,7 +7828,7 @@
          "id": "representation-people-1951/s160/1/b",
          "kind": "clause",
          "number": "b",
-         "text": "any vehicle, vessel or animal is needed or is likely to be needed for the purpose of transport ofballot boxes to or from any polling station, or transport of members of the police force for maintaining order during the conduct of such election, or transport of any officer or other person for performance of any duties in connection with such election, the Government may by order in writing requisition such premises, or such vehicle, vessel or animal, as the case may be, and may make such further orders as may appear to it to be necessary or expedient in connection with the requisitioning:",
+         "text": "any vehicle, vessel or animal is needed or is likely to be needed for the purpose of transport of ballot boxes to or from any polling station, or transport of members of the police force for maintaining order during the conduct of such election, or transport of any officer or other person for performance of any duties in connection with such election, the Government may by order in writing requisition such premises, or such vehicle, vessel or animal, as the case may be, and may make such further orders as may appear to it to be necessary or expedient in connection with the requisitioning:",
          "pdf_page": 66
         },
         {
@@ -8061,7 +8063,7 @@
      "kind": "section",
      "number": "168",
      "heading": "Special provisions with respect to Rulers of former Indian States",
-     "text": "Omitted by Rulers of Indian States (Abolition of Privileges) Act, 1972 (54 of1972), s. 4 (w.e.f. 9-9-1972).",
+     "text": "Omitted by Rulers of Indian States (Abolition of Privileges) Act, 1972 (54 of 1972), s. 4 (w.e.f. 9-9-1972).",
      "pdf_page": 68,
      "status": "omitted"
     }
@@ -8255,7 +8257,7 @@
      "kind": "section",
      "number": "171",
      "heading": "Repeal of Act 39 of 1920",
-     "text": "Rep. by the Repealing and Amending Act, 1957 (36 of1957), s. 2 and the Sch. II(w.e.f. 17-9-1957).",
+     "text": "Rep. by the Repealing and Amending Act, 1957 (36 of 1957), s. 2 and the Sch. II(w.e.f. 17-9-1957).",
      "pdf_page": 70,
      "status": "repealed"
     }

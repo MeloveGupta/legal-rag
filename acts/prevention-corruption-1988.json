@@ -386,7 +386,7 @@
        "id": "prevention-corruption-1988/s3/1",
        "kind": "subsection",
        "number": "1",
-       "text": "The Central Government or the State Government may, by notification in the Official Gazette, appoint as many special Judges as may be necessary for such area or areas or for such case or group ofcases as may be specified in the notification to try the following offences, namely:—",
+       "text": "The Central Government or the State Government may, by notification in the Official Gazette, appoint as many special Judges as may be necessary for such area or areas or for such case or group of cases as may be specified in the notification to try the following offences, namely:—",
        "pdf_page": 6,
        "children": [
         {
@@ -1323,21 +1323,23 @@
        "kind": "clause",
        "number": "d",
        "text": "in sub-section (1) of section 397, before the Explanation, the following proviso had been inserted, namely :— “Provided that where the powers under this section are exercised by a Court on an application made by a party to such proceedings, the Court shall not ordinarily call for the record of the proceedings:—",
-       "pdf_page": 17
-      },
-      {
-       "id": "prevention-corruption-1988/s22/a-2",
-       "kind": "clause",
-       "number": "a",
-       "text": "without giving the other party an opportunity of showing cause why the record should not be called for; or",
-       "pdf_page": 17
-      },
-      {
-       "id": "prevention-corruption-1988/s22/b-2",
-       "kind": "clause",
-       "number": "b",
-       "text": "if it is satisfied that an examination of the record of the proceedings may be made from the certified copies.”.",
-       "pdf_page": 17
+       "pdf_page": 17,
+       "children": [
+        {
+         "id": "prevention-corruption-1988/s22/d/a",
+         "kind": "paragraph",
+         "number": "a",
+         "text": "without giving the other party an opportunity of showing cause why the record should not be called for; or",
+         "pdf_page": 17
+        },
+        {
+         "id": "prevention-corruption-1988/s22/d/b",
+         "kind": "paragraph",
+         "number": "b",
+         "text": "if it is satisfied that an examination of the record of the proceedings may be made from the certified copies.”.",
+         "pdf_page": 17
+        }
+       ]
       }
      ]
     },
@@ -1366,7 +1368,7 @@
      "kind": "section",
      "number": "24",
      "heading": "Statement by bribe giver not to subject him to prosecution",
-     "text": "Omitted by the Prevention of Corruption (Amendment) Act, 2018 (16 of2018), s. 17 (w.e.f. 26-7-2018).",
+     "text": "Omitted by the Prevention of Corruption (Amendment) Act, 2018 (16 of 2018), s. 17 (w.e.f. 26-7-2018).",
      "pdf_page": 18,
      "status": "omitted"
     },
@@ -1458,33 +1460,33 @@
          "kind": "subclause",
          "number": "ii",
          "text": "in paragraphs 2 and 4,—",
-         "pdf_page": 18
-        }
-       ]
-      },
-      {
-       "id": "prevention-corruption-1988/s29/a-2",
-       "kind": "clause",
-       "number": "a",
-       "text": "after the words “a local authority”, the words and figures “or a corporation established by or under a Central, Provincial or State Act, or an authority or a body owned or controlled or aided by Government or a Government company as defined in section 617 of the Companies Act, 1956 (1 of 1956) or a society aided by such corporation, authority, body or Government company” shall be inserted;",
-       "pdf_page": 18
-      },
-      {
-       "id": "prevention-corruption-1988/s29/b-2",
-       "kind": "clause",
-       "number": "b",
-       "text": "after the words “or authority”, the words “or corporation or body or Government company or society” shall be inserted;",
-       "pdf_page": 19,
-       "children": [
+         "pdf_page": 18,
+         "children": [
+          {
+           "id": "prevention-corruption-1988/s29/c/ii/a",
+           "kind": "paragraph",
+           "number": "a",
+           "text": "after the words “a local authority”, the words and figures “or a corporation established by or under a Central, Provincial or State Act, or an authority or a body owned or controlled or aided by Government or a Government company as defined in section 617 of the Companies Act, 1956 (1 of 1956) or a society aided by such corporation, authority, body or Government company” shall be inserted;",
+           "pdf_page": 18
+          },
+          {
+           "id": "prevention-corruption-1988/s29/c/ii/b",
+           "kind": "paragraph",
+           "number": "b",
+           "text": "after the words “or authority”, the words “or corporation or body or Government company or society” shall be inserted;",
+           "pdf_page": 19
+          }
+         ]
+        },
         {
-         "id": "prevention-corruption-1988/s29/b-2/iii",
+         "id": "prevention-corruption-1988/s29/c/iii",
          "kind": "subclause",
          "number": "iii",
          "text": "for paragraph 4A, the following paragraph shall be substituted, namely:— “4A. An offence punishable under the Prevention of Corruption Act, 1988.”;",
          "pdf_page": 19
         },
         {
-         "id": "prevention-corruption-1988/s29/b-2/iv",
+         "id": "prevention-corruption-1988/s29/c/iv",
          "kind": "subclause",
          "number": "iv",
          "text": "in paragraph 5, for the words and figures “items 2, 3 and 4”, the words, figures and letter “items 2, 3, 4 and 4A” shall be substituted.",
@@ -1578,7 +1580,7 @@
      "kind": "section",
      "number": "31",
      "heading": "Omission of certain sections of Act 45 of 1860",
-     "text": "Rep. by the Repealing and Amending Act, 2001(30 of2001), s. 2 and the First Schedule (w.e.f. 3-9-2001).",
+     "text": "Rep. by the Repealing and Amending Act, 2001(30 of 2001), s. 2 and the First Schedule (w.e.f. 3-9-2001).",
      "pdf_page": 19,
      "status": "repealed"
     }

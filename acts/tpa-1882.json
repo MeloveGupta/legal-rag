@@ -738,51 +738,28 @@
         {
          "id": "tpa-1882/s3/c/proviso-1",
          "kind": "proviso",
-         "text": "Provided that—",
-         "pdf_page": 9
-        }
-       ]
-      },
-      {
-       "id": "tpa-1882/s3/1",
-       "kind": "subsection",
-       "number": "1",
-       "text": "the instrument has been registered and its registration completed in the manner prescribed by the Indian Registration Act, 1908 (16 of 1908) and the rules made thereunder,",
-       "pdf_page": 9
-      },
-      {
-       "id": "tpa-1882/s3/2",
-       "kind": "subsection",
-       "number": "2",
-       "text": "the instrument or memorandum has been duly entered or filed, as the case may be, in books kept under section 51 of that Act, and",
-       "pdf_page": 9,
-       "amendment_notes": [
-        "Ins. by s. 2, ibid."
-       ]
-      },
-      {
-       "id": "tpa-1882/s3/3",
-       "kind": "subsection",
-       "number": "3",
-       "text": "the particulars regarding the transaction to which the instrument relates have been correctly entered in the indexes kept under section 55 of that Act.",
-       "pdf_page": 9,
-       "children": [
+         "text": "Provided that— (1) the instrument has been registered and its registration completed in the manner prescribed by the Indian Registration Act, 1908 (16 of 1908) and the rules made thereunder, (2) the instrument or memorandum has been duly entered or filed, as the case may be, in books kept under section 51 of that Act, and (3) the particulars regarding the transaction to which the instrument relates have been correctly entered in the indexes kept under section 55 of that Act.",
+         "pdf_page": 9,
+         "amendment_notes": [
+          "Ins. by s. 2, ibid."
+         ]
+        },
         {
-         "id": "tpa-1882/s3/3/explanation-ii",
+         "id": "tpa-1882/s3/c/explanation-ii",
          "kind": "explanation",
          "number": "II",
          "text": "Any person acquiring any immoveable property or any share or interest in any such property shall be deemed to have notice of the title, if any, of any person who is for the time being in actual possession thereof.",
          "pdf_page": 9
         },
         {
-         "id": "tpa-1882/s3/3/explanation-iii",
+         "id": "tpa-1882/s3/c/explanation-iii",
          "kind": "explanation",
          "number": "III",
          "text": "A person shall be deemed to have had notice of any fact if his agent acquires notice thereof whilst acting on his behalf in the course of business to which that fact is material:",
          "pdf_page": 9
         },
         {
-         "id": "tpa-1882/s3/3/proviso-1",
+         "id": "tpa-1882/s3/c/proviso-2",
          "kind": "proviso",
          "text": "Provided that, if the agent fraudulently conceals the fact, the principal shall not be charged with notice thereof as against any person who was a party to or otherwise cognizant of the fraud.]",
          "pdf_page": 9
@@ -817,7 +794,7 @@
      "kind": "section",
      "number": "5",
      "heading": "“Transfer of property” defined",
-     "text": "In the following sections “transfer of property” means an act bywhich a living person conveys property, in present or in future, to one or more other living persons, or to himself, or to himself and one or more other living persons; and “to transfer property” is to perform such act. In this section “living person” includes a company or association or body of individuals, whether incorporated or not, but nothing herein contained shall affect any law for the time being in force relating to transfer of property to or by companies, associations or bodies of individuals.",
+     "text": "In the following sections “transfer of property” means an act by which a living person conveys property, in present or in future, to one or more other living persons, or to himself, or to himself and one or more other living persons; and “to transfer property” is to perform such act. In this section “living person” includes a company or association or body of individuals, whether incorporated or not, but nothing herein contained shall affect any law for the time being in force relating to transfer of property to or by companies, associations or bodies of individuals.",
      "pdf_page": 10,
      "amendment_notes": [
       "Ins. by Act 20 of 1929, s. 6.",
@@ -1357,11 +1334,19 @@
         {
          "id": "tpa-1882/s35/illustration-2",
          "kind": "illustration",
-         "text": "A transfers to B an estate to which C is entitled, and as part of the same transaction gives C a coal-mine. C takes possession of the mine and exhausts it. He has thereby confirmed the transfer of the estate to B. If he does not within one year after the date of the transfer signify to the transferor or his representatives his intention to confirm or to dissent from the transfer, the transferor or his representative may, upon the expiration of that period, require him to make his election; and, if he does not comply with such requisition within a reasonable time after he has received it, he shall be deemed to have elected to confirm the transfer. In case of disability, the election shall be postponed until the disability ceases, or until the election is made by some competent authority. Appointment",
+         "text": "A transfers to B an estate to which C is entitled, and as part of the same transaction gives C a coal-mine. C takes possession of the mine and exhausts it. He has thereby confirmed the transfer of the estate to B. If he does not within one year after the date of the transfer signify to the transferor or his representatives his intention to confirm or to dissent from the transfer, the transferor or his representative may, upon the expiration of that period, require him to make his election; and, if he does not comply with such requisition within a reasonable time after he has received it, he shall be deemed to have elected to confirm the transfer. In case of disability, the election shall be postponed until the disability ceases, or until the election is made by some competent authority.",
          "pdf_page": 15
         }
        ]
-      },
+      }
+     ]
+    },
+    {
+     "id": "tpa-1882/heading-2",
+     "kind": "heading",
+     "heading": "Appointment",
+     "pdf_page": 16,
+     "children": [
       {
        "id": "tpa-1882/s36",
        "kind": "section",
@@ -1898,7 +1883,7 @@
      ]
     },
     {
-     "id": "tpa-1882/heading-2",
+     "id": "tpa-1882/heading-3",
      "kind": "heading",
      "heading": "Discharge of Incumbrances on Sale",
      "pdf_page": 22,
@@ -1915,51 +1900,51 @@
          "kind": "clause",
          "number": "a",
          "text": "Where immoveable property subject to any incumbrance, whether immediately payable or not, is sold by the Court or in execution of a decree, or out of Court, the Court may, if it thinks fit, on the application of any party to the sale, direct or allow payment into Court,—",
-         "pdf_page": 22
-        },
-        {
-         "id": "tpa-1882/s57/1",
-         "kind": "subsection",
-         "number": "1",
-         "text": "in case of an annual or monthly sum charged on the property, or of a capital sum charged on a determinable interest in the property—of such amount as, when invested in securities of the Central Government, the Court considers will be sufficient, by means of the interest thereof, to keep down or otherwise provide for that charge, and",
-         "pdf_page": 22
-        },
-        {
-         "id": "tpa-1882/s57/2",
-         "kind": "subsection",
-         "number": "2",
-         "text": "in any other case of a capital sum charged on the property—of the amount sufficient to meet the incumbrance and an interest due thereon. But in either case there shall also be paid into Court such additional amount as the Court considers will be sufficient to meet the contingency of further costs, expenses and interest, and any other contingency, except depreciation of investments, not exceeding one-tenth part of the original amount to be paid in, unless the Court for special reasons (which it shall record) thinks fit to require a larger additional amount.",
          "pdf_page": 22,
          "children": [
           {
-           "id": "tpa-1882/s57/2/b",
-           "kind": "clause",
-           "number": "b",
-           "text": "Thereupon the Court may, if it thinks fit, and after notice to the incumbrancer, unless the Court, for reasons to be recorded in writing, thinks fit to dispense with such notice, declare the property to be freed from the incumbrance, and make any order for conveyance, or vesting order, proper for giving effect to the sale, and give directions for the retention and investment of the money in Court.",
+           "id": "tpa-1882/s57/a/1",
+           "kind": "paragraph",
+           "number": "1",
+           "text": "in case of an annual or monthly sum charged on the property, or of a capital sum charged on a determinable interest in the property—of such amount as, when invested in securities of the Central Government, the Court considers will be sufficient, by means of the interest thereof, to keep down or otherwise provide for that charge, and",
            "pdf_page": 22
           },
           {
-           "id": "tpa-1882/s57/2/c",
-           "kind": "clause",
-           "number": "c",
-           "text": "After notice served on the persons interested in or entitled to the money or fund in Court, the Court may direct payment or transfer thereof to the persons entitled to receive or give a discharge for the same, and generally may give directions respecting the application or distribution of the capital or income thereof.",
-           "pdf_page": 23
-          },
-          {
-           "id": "tpa-1882/s57/2/d",
-           "kind": "clause",
-           "number": "d",
-           "text": "An appeal shall lie from any declaration, order or direction under this section as if the same were a decree.",
-           "pdf_page": 23
-          },
-          {
-           "id": "tpa-1882/s57/2/e",
-           "kind": "clause",
-           "number": "e",
-           "text": "In this section “Court” means (1) a High Court in the exercise of its ordinary or extraordinary original civil jurisdiction, (2) the Court of a District Judge within the local limits of whose jurisdiction the property or any part thereof is situate, (3) any other Court which the State Government may, from time to time, by notification in the Official Gazette, declare to be competent to exercise the jurisdiction conferred by this section.",
-           "pdf_page": 23
+           "id": "tpa-1882/s57/a/2",
+           "kind": "paragraph",
+           "number": "2",
+           "text": "in any other case of a capital sum charged on the property—of the amount sufficient to meet the incumbrance and an interest due thereon. But in either case there shall also be paid into Court such additional amount as the Court considers will be sufficient to meet the contingency of further costs, expenses and interest, and any other contingency, except depreciation of investments, not exceeding one-tenth part of the original amount to be paid in, unless the Court for special reasons (which it shall record) thinks fit to require a larger additional amount.",
+           "pdf_page": 22
           }
          ]
+        },
+        {
+         "id": "tpa-1882/s57/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "Thereupon the Court may, if it thinks fit, and after notice to the incumbrancer, unless the Court, for reasons to be recorded in writing, thinks fit to dispense with such notice, declare the property to be freed from the incumbrance, and make any order for conveyance, or vesting order, proper for giving effect to the sale, and give directions for the retention and investment of the money in Court.",
+         "pdf_page": 22
+        },
+        {
+         "id": "tpa-1882/s57/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "After notice served on the persons interested in or entitled to the money or fund in Court, the Court may direct payment or transfer thereof to the persons entitled to receive or give a discharge for the same, and generally may give directions respecting the application or distribution of the capital or income thereof.",
+         "pdf_page": 23
+        },
+        {
+         "id": "tpa-1882/s57/d",
+         "kind": "clause",
+         "number": "d",
+         "text": "An appeal shall lie from any declaration, order or direction under this section as if the same were a decree.",
+         "pdf_page": 23
+        },
+        {
+         "id": "tpa-1882/s57/e",
+         "kind": "clause",
+         "number": "e",
+         "text": "In this section “Court” means (1) a High Court in the exercise of its ordinary or extraordinary original civil jurisdiction, (2) the Court of a District Judge within the local limits of whose jurisdiction the property or any part thereof is situate, (3) any other Court which the State Government may, from time to time, by notification in the Official Gazette, declare to be competent to exercise the jurisdiction conferred by this section.",
+         "pdf_page": 23
         }
        ]
       }
@@ -2079,7 +2064,7 @@
      ]
     },
     {
-     "id": "tpa-1882/heading-3",
+     "id": "tpa-1882/heading-4",
      "kind": "heading",
      "heading": "Rights and Liabilities of Mortgagor",
      "pdf_page": 24,
@@ -2378,7 +2363,7 @@
      ]
     },
     {
-     "id": "tpa-1882/heading-4",
+     "id": "tpa-1882/heading-5",
      "kind": "heading",
      "heading": "Rights and Liabilities of Mortgagee",
      "pdf_page": 27,
@@ -2987,7 +2972,7 @@
      ]
     },
     {
-     "id": "tpa-1882/heading-5",
+     "id": "tpa-1882/heading-6",
      "kind": "heading",
      "heading": "Priority",
      "pdf_page": 33,
@@ -3028,7 +3013,7 @@
      ]
     },
     {
-     "id": "tpa-1882/heading-6",
+     "id": "tpa-1882/heading-7",
      "kind": "heading",
      "heading": "Marshalling and Contribution",
      "pdf_page": 34,
@@ -3059,7 +3044,7 @@
      ]
     },
     {
-     "id": "tpa-1882/heading-7",
+     "id": "tpa-1882/heading-8",
      "kind": "heading",
      "heading": "Deposit in Court",
      "pdf_page": 34,
@@ -3105,7 +3090,7 @@
      ]
     },
     {
-     "id": "tpa-1882/heading-8",
+     "id": "tpa-1882/heading-9",
      "kind": "heading",
      "heading": "Suits for Foreclosure, Sale or Redemption",
      "pdf_page": 35,
@@ -3122,7 +3107,7 @@
      ]
     },
     {
-     "id": "tpa-1882/heading-9",
+     "id": "tpa-1882/heading-10",
      "kind": "heading",
      "heading": "Foreclosure and Sale",
      "pdf_page": 35,
@@ -3175,7 +3160,7 @@
      ]
     },
     {
-     "id": "tpa-1882/heading-10",
+     "id": "tpa-1882/heading-11",
      "kind": "heading",
      "heading": "Redemption",
      "pdf_page": 35,
@@ -3275,7 +3260,7 @@
      ]
     },
     {
-     "id": "tpa-1882/heading-11",
+     "id": "tpa-1882/heading-12",
      "kind": "heading",
      "heading": "Anomalous Mortgages",
      "pdf_page": 36,
@@ -3303,7 +3288,7 @@
      ]
     },
     {
-     "id": "tpa-1882/heading-12",
+     "id": "tpa-1882/heading-13",
      "kind": "heading",
      "heading": "Charges",
      "pdf_page": 36,
@@ -3333,7 +3318,7 @@
      ]
     },
     {
-     "id": "tpa-1882/heading-13",
+     "id": "tpa-1882/heading-14",
      "kind": "heading",
      "heading": "Notice and Tender",
      "pdf_page": 37,
@@ -3554,74 +3539,76 @@
        "amendment_notes": [
         "Ins. by Act 20 of 1929, s. 56.",
         "Subs. by s. 56, ibid., for “during the continuance of the lease”."
+       ],
+       "children": [
+        {
+         "id": "tpa-1882/s108/h/i",
+         "kind": "subclause",
+         "number": "i",
+         "text": "when a lease of uncertain duration determines by any means except the fault of the lessee, he or his legal representative is entitled to all the crops planted or sown by the lessee and growing upon the property when the lease determines, and to free ingress and egress to gather and carry them:",
+         "pdf_page": 39
+        },
+        {
+         "id": "tpa-1882/s108/h/j",
+         "kind": "subclause",
+         "number": "j",
+         "text": "the lessee may transfer absolutely or by way of mortgage or sub-lease the whole or any part of his interest in the property, and any transferee of such interest or part may again transfer it. The lessee shall not, by reason only of such transfer, cease to be subject to any of the liabilities attaching to the lease: nothing in this clause shall be deemed to authorise a tenant having an un-transferable right of occupancy, the farmer of an estate in respect of which default has been made in paying revenue, or the lessee of an estate under the management of a Court of Wards, to assign his interest as such tenant, farmer or lessee:",
+         "pdf_page": 39
+        },
+        {
+         "id": "tpa-1882/s108/h/k",
+         "kind": "subclause",
+         "number": "k",
+         "text": "the lessee is bound to disclose to the lessor any fact as to the nature or extent of the interest which the lessee is about to take, of which the lessee is, and the lessor is not, aware, and which materially increases the value of such interest:",
+         "pdf_page": 39
+        },
+        {
+         "id": "tpa-1882/s108/h/l",
+         "kind": "subclause",
+         "number": "l",
+         "text": "the lessee is bound to pay or tender, at the proper time and place, the premium or rent to the lessor or his agent in this behalf:",
+         "pdf_page": 39
+        },
+        {
+         "id": "tpa-1882/s108/h/m",
+         "kind": "subclause",
+         "number": "m",
+         "text": "the lessee is bound to keep, and on the termination of the lease to restore, the property in as good condition as it was in at the time when he was put in possession, subject only to the changes caused by reasonable wear and tear or irresistible force, and to allow the lessor and his agents, at all reasonable times during the term, to enter upon the property and inspect the condition thereof and give or leave notice of any defect in such condition; and, when such defect has been caused by any act or default on the part of the lessee, his servants or agents, he is bound to make it good within three months after such notice has been given or left:",
+         "pdf_page": 39
+        },
+        {
+         "id": "tpa-1882/s108/h/n",
+         "kind": "subclause",
+         "number": "n",
+         "text": "if the lessee becomes aware of any proceeding to recover the property or any part thereof, or of any encroachment made upon, or any interference with, the lessor’s rights concerning such property, he is bound to give, with reasonable diligence, notice thereof to the lessor:",
+         "pdf_page": 39
+        },
+        {
+         "id": "tpa-1882/s108/h/o",
+         "kind": "subclause",
+         "number": "o",
+         "text": "the lessee may use the property and its products (if any) as a person of ordinary prudence would use them if they were his own; but he must not use, or permit another to use, the property for a purpose other than that for which it was leased, or fell or sell timber, pull down or damage buildings belonging to the lessor, or work mines or quarries not open when the lease was granted, or commit any other act which is destructive or permanently injurious thereto:",
+         "pdf_page": 39,
+         "amendment_notes": [
+          "Ins. by Act 20 of 1929, s. 56.",
+          "Ins. by Act 20 of 1929, s. 56."
+         ]
+        },
+        {
+         "id": "tpa-1882/s108/h/p",
+         "kind": "subclause",
+         "number": "p",
+         "text": "he must not, without the lessor’s consent, correct on the property any permanent structure, except for agricultural purposes:",
+         "pdf_page": 40
+        },
+        {
+         "id": "tpa-1882/s108/h/q",
+         "kind": "subclause",
+         "number": "q",
+         "text": "on the determination of the lease, the lessee is bound to put the lessor into possession of the property.",
+         "pdf_page": 40
+        }
        ]
-      },
-      {
-       "id": "tpa-1882/s108/i",
-       "kind": "clause",
-       "number": "i",
-       "text": "when a lease of uncertain duration determines by any means except the fault of the lessee, he or his legal representative is entitled to all the crops planted or sown by the lessee and growing upon the property when the lease determines, and to free ingress and egress to gather and carry them:",
-       "pdf_page": 39
-      },
-      {
-       "id": "tpa-1882/s108/j",
-       "kind": "clause",
-       "number": "j",
-       "text": "the lessee may transfer absolutely or by way of mortgage or sub-lease the whole or any part of his interest in the property, and any transferee of such interest or part may again transfer it. The lessee shall not, by reason only of such transfer, cease to be subject to any of the liabilities attaching to the lease: nothing in this clause shall be deemed to authorise a tenant having an un-transferable right of occupancy, the farmer of an estate in respect of which default has been made in paying revenue, or the lessee of an estate under the management of a Court of Wards, to assign his interest as such tenant, farmer or lessee:",
-       "pdf_page": 39
-      },
-      {
-       "id": "tpa-1882/s108/k",
-       "kind": "clause",
-       "number": "k",
-       "text": "the lessee is bound to disclose to the lessor any fact as to the nature or extent of the interest which the lessee is about to take, of which the lessee is, and the lessor is not, aware, and which materially increases the value of such interest:",
-       "pdf_page": 39
-      },
-      {
-       "id": "tpa-1882/s108/l",
-       "kind": "clause",
-       "number": "l",
-       "text": "the lessee is bound to pay or tender, at the proper time and place, the premium or rent to the lessor or his agent in this behalf:",
-       "pdf_page": 39
-      },
-      {
-       "id": "tpa-1882/s108/m",
-       "kind": "clause",
-       "number": "m",
-       "text": "the lessee is bound to keep, and on the termination of the lease to restore, the property in as good condition as it was in at the time when he was put in possession, subject only to the changes caused by reasonable wear and tear or irresistible force, and to allow the lessor and his agents, at all reasonable times during the term, to enter upon the property and inspect the condition thereof and give or leave notice of any defect in such condition; and, when such defect has been caused by any act or default on the part of the lessee, his servants or agents, he is bound to make it good within three months after such notice has been given or left:",
-       "pdf_page": 39
-      },
-      {
-       "id": "tpa-1882/s108/n",
-       "kind": "clause",
-       "number": "n",
-       "text": "if the lessee becomes aware of any proceeding to recover the property or any part thereof, or of any encroachment made upon, or any interference with, the lessor’s rights concerning such property, he is bound to give, with reasonable diligence, notice thereof to the lessor:",
-       "pdf_page": 39
-      },
-      {
-       "id": "tpa-1882/s108/o",
-       "kind": "clause",
-       "number": "o",
-       "text": "the lessee may use the property and its products (if any) as a person of ordinary prudence would use them if they were his own; but he must not use, or permit another to use, the property for a purpose other than that for which it was leased, or fell or sell timber, pull down or damage buildings belonging to the lessor, or work mines or quarries not open when the lease was granted, or commit any other act which is destructive or permanently injurious thereto:",
-       "pdf_page": 39,
-       "amendment_notes": [
-        "Ins. by Act 20 of 1929, s. 56.",
-        "Ins. by Act 20 of 1929, s. 56."
-       ]
-      },
-      {
-       "id": "tpa-1882/s108/p",
-       "kind": "clause",
-       "number": "p",
-       "text": "he must not, without the lessor’s consent, correct on the property any permanent structure, except for agricultural purposes:",
-       "pdf_page": 40
-      },
-      {
-       "id": "tpa-1882/s108/q",
-       "kind": "clause",
-       "number": "q",
-       "text": "on the determination of the lease, the lessee is bound to put the lessor into possession of the property.",
-       "pdf_page": 40
       }
      ]
     },
@@ -4193,7 +4180,7 @@
      "id": "tpa-1882/sch1/b",
      "kind": "clause",
      "number": "b",
-     "text": "ACTS OF THE GOVERNOR GENERAL IN COUNCIL Number and year Subject Extent of repeal IX of 1842 …… Lease and release . The whole. Modes of conveying XXXI of 1854…. Section 17. land. Section 1; in the title, the words Mesne profits and XI of 1855… “to mesne profits and”, and in improvements. the preamble “to limit the liability for mesne profitand”. XXVII of 1866….. Indian Trustee Act Section 31. So far as it relates to Bengal IV of 1872…… Punjab Laws Act Regulations I of 1798 and XVII of 1806. So far as it relates to Central Provinces Laws XX of 1875…. Bengal Regulations I of Act 1798 and XVII of 1806. So far as it XVIII of 1876 ….. Oudh Laws Act relates to Bengal Regulation XVII of 1806. I of 1877…… Specific Relief In sections 35 and 36, the word “in writing”.",
+     "text": "ACTS OF THE GOVERNOR GENERAL IN COUNCIL Number and year Subject Extent of repeal IX of 1842 …… Lease and release . The whole. Modes of conveying XXXI of 1854…. Section 17. land. Section 1; in the title, the words Mesne profits and XI of 1855… “to mesne profits and”, and in improvements. the preamble “to limit the liability for mesne profit and”. XXVII of 1866….. Indian Trustee Act Section 31. So far as it relates to Bengal IV of 1872…… Punjab Laws Act Regulations I of 1798 and XVII of 1806. So far as it relates to Central Provinces Laws XX of 1875…. Bengal Regulations I of Act 1798 and XVII of 1806. So far as it XVIII of 1876 ….. Oudh Laws Act relates to Bengal Regulation XVII of 1806. I of 1877…… Specific Relief In sections 35 and 36, the word “in writing”.",
      "pdf_page": 46
     },
     {

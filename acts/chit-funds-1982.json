@@ -505,24 +505,24 @@
          "number": "i",
          "text": "“draw” means the manner specified in the chit agreement for the purpose of ascertaining the prized subscriber at any instalment of the chit;",
          "pdf_page": 9
+        },
+        {
+         "id": "chit-funds-1982/s2/g/j",
+         "kind": "subclause",
+         "number": "j",
+         "text": "“foreman” means the person who under the chit agreement is responsible for the conduct of the chit and includes any person discharging the functions of the foreman under section 39;",
+         "pdf_page": 9
+        },
+        {
+         "id": "chit-funds-1982/s2/g/ja",
+         "kind": "subclause",
+         "number": "ja",
+         "text": "“gross chit amount” means the sum-total of the subscriptions payable by all the subscribers for any installment of a chit without any deduction of discount or otherwise;",
+         "pdf_page": 9,
+         "amendment_notes": [
+          "Ins. by s. 2, ibid., (w.e.f. 1-1-2020)."
+         ]
         }
-       ]
-      },
-      {
-       "id": "chit-funds-1982/s2/j",
-       "kind": "clause",
-       "number": "j",
-       "text": "“foreman” means the person who under the chit agreement is responsible for the conduct of the chit and includes any person discharging the functions of the foreman under section 39;",
-       "pdf_page": 9
-      },
-      {
-       "id": "chit-funds-1982/s2/ja",
-       "kind": "clause",
-       "number": "ja",
-       "text": "“gross chit amount” means the sum-total of the subscriptions payable by all the subscribers for any installment of a chit without any deduction of discount or otherwise;",
-       "pdf_page": 9,
-       "amendment_notes": [
-        "Ins. by s. 2, ibid., (w.e.f. 1-1-2020)."
        ]
       },
       {
@@ -2072,11 +2072,20 @@
        "id": "chit-funds-1982/s30/3",
        "kind": "subsection",
        "number": "3",
-       "text": "The contributions of any defaulting subscriber who has not been substituted till the termination of the chit shall be paid to him within fifteen days from the date of termination of the chit subject to such deductions as may be provided for in the chit agreement. CHAPER V RIGHTS AND DUTIES OF PRIZED SUBSCRIBERS",
+       "text": "The contributions of any defaulting subscriber who has not been substituted till the termination of the chit shall be paid to him within fifteen days from the date of termination of the chit subject to such deductions as may be provided for in the chit agreement.",
        "pdf_page": 20
       }
      ]
-    },
+    }
+   ]
+  },
+  {
+   "id": "chit-funds-1982/ch5",
+   "kind": "chapter",
+   "number": "V",
+   "heading": "RIGHTS AND DUTIES OF PRIZED SUBSCRIBERS",
+   "pdf_page": 20,
+   "children": [
     {
      "id": "chit-funds-1982/s31",
      "kind": "section",
@@ -2202,9 +2211,18 @@
      "kind": "section",
      "number": "37",
      "heading": "Entry of transferee’s name in the books",
-     "text": "Every transfer under section 34 or section 35 shall be entered by the foreman in the books of the chit forthwith and a true copy of such entry shall be filed by the foreman with the Registrar within fourteen days from the date of making such entry. CHAPTET VII MEETINGS OF GENERAL BODY OF SUBSCRIBERS",
+     "text": "Every transfer under section 34 or section 35 shall be entered by the foreman in the books of the chit forthwith and a true copy of such entry shall be filed by the foreman with the Registrar within fourteen days from the date of making such entry.",
      "pdf_page": 21
-    },
+    }
+   ]
+  },
+  {
+   "id": "chit-funds-1982/ch7",
+   "kind": "chapter",
+   "number": "VII",
+   "heading": "MEETINGS OF GENERAL BODY OF SUBSCRIBERS",
+   "pdf_page": 21,
+   "children": [
     {
      "id": "chit-funds-1982/s38",
      "kind": "section",

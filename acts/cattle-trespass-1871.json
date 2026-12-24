@@ -206,7 +206,7 @@
      "kind": "section",
      "number": "2",
      "heading": "Repeal of Acts. References to repealed Acts",
-     "text": "Rep. by the Repealing Act, 1938 (1 of1938).",
+     "text": "Rep. by the Repealing Act, 1938 (1 of 1938).",
      "pdf_page": 6,
      "status": "repealed"
     },
@@ -288,7 +288,7 @@
      "kind": "section",
      "number": "6",
      "heading": "Appointment of pound-keepers. Pound-keepers may hold other offices. Pound-keepers to be public servants",
-     "text": "The State Government shall appoint a pound-keeper for every pound. Any pound-keeper may hold simultaneously any other office under the Government. Every pound-keeper shall be deemed to be a public servant within the meaning of clause (28) of section 2 of the Bharatiya Nyaya Sanhita, 2023 (45 of 2023). DUTIES OF POUND-KEEPERS",
+     "text": "The State Government shall appoint a pound-keeper for every pound. Any pound-keeper may hold simultaneously any other office under the Government. Every pound-keeper shall be deemed to be a public servant within the meaning of clause (28) of section 2 of the Bharatiya Nyaya Sanhita, 2023 (45 of 2023).",
      "pdf_page": 6,
      "amendment_notes": [
       "Subs. by the A.O. 1937, for s. 6.",
@@ -296,61 +296,69 @@
      ]
     },
     {
-     "id": "cattle-trespass-1871/s7",
-     "kind": "section",
-     "number": "7",
-     "heading": "To keep registers and furnish returns",
-     "text": "Every pound-keeper shall keep such registers and furnish such returns as the State Government from time to time directs.",
-     "pdf_page": 6
-    },
-    {
-     "id": "cattle-trespass-1871/s8",
-     "kind": "section",
-     "number": "8",
-     "heading": "To register seizures",
-     "text": "When cattle are brought to a pound, the pound-keeper shall enter in his register,—",
+     "id": "cattle-trespass-1871/heading-1",
+     "kind": "heading",
+     "heading": "DUTIES OF POUND-KEEPERS",
      "pdf_page": 6,
      "children": [
       {
-       "id": "cattle-trespass-1871/s8/a",
-       "kind": "clause",
-       "number": "a",
-       "text": "the number and description of the cattle,",
+       "id": "cattle-trespass-1871/s7",
+       "kind": "section",
+       "number": "7",
+       "heading": "To keep registers and furnish returns",
+       "text": "Every pound-keeper shall keep such registers and furnish such returns as the State Government from time to time directs.",
+       "pdf_page": 6
+      },
+      {
+       "id": "cattle-trespass-1871/s8",
+       "kind": "section",
+       "number": "8",
+       "heading": "To register seizures",
+       "text": "When cattle are brought to a pound, the pound-keeper shall enter in his register,—",
        "pdf_page": 6,
-       "amendment_notes": [
-        "Subs. by s. 2 and Sch., ibid., for “animals” (w.e.f. 1-6-2026)."
+       "children": [
+        {
+         "id": "cattle-trespass-1871/s8/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "the number and description of the cattle,",
+         "pdf_page": 6,
+         "amendment_notes": [
+          "Subs. by s. 2 and Sch., ibid., for “animals” (w.e.f. 1-6-2026)."
+         ]
+        },
+        {
+         "id": "cattle-trespass-1871/s8/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "the day and hour on and at which they were so brought,",
+         "pdf_page": 6
+        },
+        {
+         "id": "cattle-trespass-1871/s8/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "the name and residence of the seizure, and",
+         "pdf_page": 6
+        },
+        {
+         "id": "cattle-trespass-1871/s8/d",
+         "kind": "clause",
+         "number": "d",
+         "text": "the name and residence of the owner, if known, and shall give the seizer or his agent a copy of the entry.",
+         "pdf_page": 6
+        }
        ]
       },
       {
-       "id": "cattle-trespass-1871/s8/b",
-       "kind": "clause",
-       "number": "b",
-       "text": "the day and hour on and at which they were so brought,",
-       "pdf_page": 6
-      },
-      {
-       "id": "cattle-trespass-1871/s8/c",
-       "kind": "clause",
-       "number": "c",
-       "text": "the name and residence of the seizure, and",
-       "pdf_page": 6
-      },
-      {
-       "id": "cattle-trespass-1871/s8/d",
-       "kind": "clause",
-       "number": "d",
-       "text": "the name and residence of the owner, if known, and shall give the seizer or his agent a copy of the entry.",
+       "id": "cattle-trespass-1871/s9",
+       "kind": "section",
+       "number": "9",
+       "heading": "To take charge of and feed cattle",
+       "text": "The pound-keeper shall take charge of, feed and water the cattle until they are disposed of as hereinafter directed.",
        "pdf_page": 6
       }
      ]
-    },
-    {
-     "id": "cattle-trespass-1871/s9",
-     "kind": "section",
-     "number": "9",
-     "heading": "To take charge of and feed cattle",
-     "text": "The pound-keeper shall take charge of, feed and water the cattle until they are disposed of as hereinafter directed.",
-     "pdf_page": 6
     }
    ]
   },
@@ -914,7 +922,7 @@
   {
    "id": "cattle-trespass-1871/sch1",
    "kind": "schedule",
-   "text": "[SCHEDULE.] Rep. by the Repealing Act, 1938 (1 of1938).",
+   "text": "[SCHEDULE.] Rep. by the Repealing Act, 1938 (1 of 1938).",
    "pdf_page": 16,
    "status": "omitted"
   }

@@ -393,7 +393,7 @@
        "id": "biological-diversity-2002/s2/b",
        "kind": "clause",
        "number": "b",
-       "text": "“biological diversity” or “biodiversity” means the variability among living organisms from all sources and the ecological complexes of which they are part and includes diversity within species or between species and ofeco-systems;",
+       "text": "“biological diversity” or “biodiversity” means the variability among living organisms from all sources and the ecological complexes of which they are part and includes diversity within species or between species and of eco-systems;",
        "pdf_page": 7,
        "amendment_notes": [
         "Ins. by Act 10 of 2023, s. 3, (w.e.f. 1-4-2024)."
@@ -635,38 +635,29 @@
      "kind": "section",
      "number": "4",
      "heading": "Results of research not to be transferred to certain persons without approval of National Biodiversity Authority",
-     "text": "No person or entity shall share or transfer any result of the research on any biological resource occurring in, or obtained or accessed from, India or traditional knowledge associated thereto, for monetary consideration or otherwise, to a person or body corporate referred to in sub-section",
+     "text": "No person or entity shall share or transfer any result of the research on any biological resource occurring in, or obtained or accessed from, India or traditional knowledge associated thereto, for monetary consideration or otherwise, to a person or body corporate referred to in sub-section (2) of section 3, without the prior written approval of the National Biodiversity Authority, except the codified traditional knowledge which is only for Indians:",
      "pdf_page": 8,
      "amendment_notes": [
       "Subs. by s. 6, ibid., for section 4 (w.e.f. 1-4-2024)."
      ],
      "children": [
       {
-       "id": "biological-diversity-2002/s4/2",
-       "kind": "subsection",
-       "number": "2",
-       "text": "of section 3, without the prior written approval of the National Biodiversity Authority, except the codified traditional knowledge which is only for Indians:",
-       "pdf_page": 8,
-       "children": [
-        {
-         "id": "biological-diversity-2002/s4/2/proviso-1",
-         "kind": "proviso",
-         "text": "Provided that the provisions of this section shall not apply if publication of research papers or dissemination of knowledge in any seminar or workshop involving financial benefit is as per the guidelines issued by the Central Government:",
-         "pdf_page": 8
-        },
-        {
-         "id": "biological-diversity-2002/s4/2/proviso-2",
-         "kind": "proviso",
-         "text": "Provided further that where the results of research are used for further research, then, the registration with the National Biodiversity Authority shall be necessary:",
-         "pdf_page": 8
-        },
-        {
-         "id": "biological-diversity-2002/s4/2/proviso-3",
-         "kind": "proviso",
-         "text": "Provided also that if the results of research are used for commercial utilisation or for obtaining any intellectual property rights, within or outside India, prior approval of the National Biodiversity Authority shall be required to be taken in accordance with the provisions of this Act.",
-         "pdf_page": 8
-        }
-       ]
+       "id": "biological-diversity-2002/s4/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that the provisions of this section shall not apply if publication of research papers or dissemination of knowledge in any seminar or workshop involving financial benefit is as per the guidelines issued by the Central Government:",
+       "pdf_page": 8
+      },
+      {
+       "id": "biological-diversity-2002/s4/proviso-2",
+       "kind": "proviso",
+       "text": "Provided further that where the results of research are used for further research, then, the registration with the National Biodiversity Authority shall be necessary:",
+       "pdf_page": 8
+      },
+      {
+       "id": "biological-diversity-2002/s4/proviso-3",
+       "kind": "proviso",
+       "text": "Provided also that if the results of research are used for commercial utilisation or for obtaining any intellectual property rights, within or outside India, prior approval of the National Biodiversity Authority shall be required to be taken in accordance with the provisions of this Act.",
+       "pdf_page": 8
       }
      ]
     },
@@ -1299,7 +1290,7 @@
          "id": "biological-diversity-2002/s18/3/a",
          "kind": "clause",
          "number": "a",
-         "text": "advise the Central Government on matters relating to the conservation of biodiversity, sustainable use of its components and fair and equitable sharing of benefits arising out of the utilisation ofbiological resources;",
+         "text": "advise the Central Government on matters relating to the conservation of biodiversity, sustainable use of its components and fair and equitable sharing of benefits arising out of the utilisation of biological resources;",
          "pdf_page": 13,
          "amendment_notes": [
           "Subs. by Act 10 of 2023, s. 16, for “equitable” (w.e.f. 1-4-2024)."
@@ -1793,11 +1784,20 @@
        "id": "biological-diversity-2002/s25/c",
        "kind": "clause",
        "number": "c",
-       "text": "reference to the Consolidated Fund of India shall be construed as reference to the Consolidated Fund of the State. CHAPER VII FINANACE, ACCOUNTS AND AUDIT OF NATIONAL BIODIVERSITY AUTHORITY",
+       "text": "reference to the Consolidated Fund of India shall be construed as reference to the Consolidated Fund of the State.",
        "pdf_page": 16
       }
      ]
-    },
+    }
+   ]
+  },
+  {
+   "id": "biological-diversity-2002/ch7",
+   "kind": "chapter",
+   "number": "VII",
+   "heading": "FINANACE, ACCOUNTS AND AUDIT OF NATIONAL BIODIVERSITY AUTHORITY",
+   "pdf_page": 16,
+   "children": [
     {
      "id": "biological-diversity-2002/s26",
      "kind": "section",
@@ -2010,7 +2010,7 @@
          "id": "biological-diversity-2002/s32/2/b",
          "kind": "clause",
          "number": "b",
-         "text": "compensating or rehabilitating any section of the people economically affected by notification under sub-section (1) ofsection 37;",
+         "text": "compensating or rehabilitating any section of the people economically affected by notification under sub-section (1) of section 37;",
          "pdf_page": 18
         },
         {
@@ -2619,7 +2619,7 @@
        "id": "biological-diversity-2002/s48/2",
        "kind": "subsection",
        "number": "2",
-       "text": "The decision of the Central Government whether a question is one ofpolicy or not shall be final.",
+       "text": "The decision of the Central Government whether a question is one of policy or not shall be final.",
        "pdf_page": 22
       }
      ]
@@ -2650,7 +2650,7 @@
        "id": "biological-diversity-2002/s49/2",
        "kind": "subsection",
        "number": "2",
-       "text": "The decision of the State Government whether a question is one ofpolicy or not shall be final.",
+       "text": "The decision of the State Government whether a question is one of policy or not shall be final.",
        "pdf_page": 22
       }
      ]
@@ -2712,7 +2712,7 @@
        "id": "biological-diversity-2002/s50/6",
        "kind": "subsection",
        "number": "6",
-       "text": "The National Biodiversity Authority shall have, for the purposes ofdischarging its functions under this section, the same powers as are vested in a civil court under the Code of Civil Procedure, 1908 (5 of 1908) in respect of the following matters, namely:—",
+       "text": "The National Biodiversity Authority shall have, for the purposes of discharging its functions under this section, the same powers as are vested in a civil court under the Code of Civil Procedure, 1908 (5 of 1908) in respect of the following matters, namely:—",
        "pdf_page": 23,
        "children": [
         {
@@ -3048,7 +3048,7 @@
      "kind": "section",
      "number": "60",
      "heading": "Power of Central Government to give directions to State Government",
-     "text": "The Central Government may give directions to any State Government as to the carrying into execution in the State of any of the provisions ofthis Act or of any rule or regulation or order made thereunder.",
+     "text": "The Central Government may give directions to any State Government as to the carrying into execution in the State of any of the provisions of this Act or of any rule or regulation or order made thereunder.",
      "pdf_page": 25
     },
     {
@@ -3209,7 +3209,7 @@
          "id": "biological-diversity-2002/s62/2/j",
          "kind": "clause",
          "number": "j",
-         "text": "the additional matter in which the National Biodiversity Authority may exercise powers of the civil court under clause (h) ofsub-section (6) of section 50;",
+         "text": "the additional matter in which the National Biodiversity Authority may exercise powers of the civil court under clause (h) of sub-section (6) of section 50;",
          "pdf_page": 26
         },
         {
@@ -3370,7 +3370,7 @@
      "kind": "section",
      "number": "64",
      "heading": "Power to make regulations",
-     "text": "The National Biodiversity Authority shall, with the previous approval ofthe Central Government, by notification in the Official Gazette, make regulations for carrying out the purposes of this Act.",
+     "text": "The National Biodiversity Authority shall, with the previous approval of the Central Government, by notification in the Official Gazette, make regulations for carrying out the purposes of this Act.",
      "pdf_page": 27
     },
     {

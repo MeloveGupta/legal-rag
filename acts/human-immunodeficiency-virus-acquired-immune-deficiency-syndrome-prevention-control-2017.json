@@ -318,20 +318,11 @@
            "id": "human-immunodeficiency-virus-acquired-immune-deficiency-syndrome-prevention-control-2017/s2/d/ii/explanation-1",
            "kind": "explanation",
            "number": "1",
-           "text": "For the purposes of this clause, HIV-related grounds include— (i) being an HIV-positive person; (ii) ordinarily living, residing or cohabiting with a person who is HIV-positive person;",
+           "text": "For the purposes of this clause, HIV-related grounds include— (i) being an HIV-positive person; (ii) ordinarily living, residing or cohabiting with a person who is HIV-positive person; (iii) ordinarily lived, resided or cohabited with a person who was HIV-positive.",
            "pdf_page": 6
-          }
-         ]
-        },
-        {
-         "id": "human-immunodeficiency-virus-acquired-immune-deficiency-syndrome-prevention-control-2017/s2/d/iii",
-         "kind": "subclause",
-         "number": "iii",
-         "text": "ordinarily lived, resided or cohabited with a person who was HIV-positive.",
-         "pdf_page": 6,
-         "children": [
+          },
           {
-           "id": "human-immunodeficiency-virus-acquired-immune-deficiency-syndrome-prevention-control-2017/s2/d/iii/explanation-2",
+           "id": "human-immunodeficiency-virus-acquired-immune-deficiency-syndrome-prevention-control-2017/s2/d/ii/explanation-2",
            "kind": "explanation",
            "number": "2",
            "text": "For the removal of doubts, it is hereby clarified that adoption of medically advised safeguards and precautions to minimise the risk of infection shall not amount to discrimination;",
@@ -569,107 +560,95 @@
        "kind": "clause",
        "number": "v",
        "text": "“significant-risk” means—",
-       "pdf_page": 7
-      },
-      {
-       "id": "human-immunodeficiency-virus-acquired-immune-deficiency-syndrome-prevention-control-2017/s2/a-2",
-       "kind": "clause",
-       "number": "a",
-       "text": "the presence of significant-risk body substances;",
-       "pdf_page": 7
-      },
-      {
-       "id": "human-immunodeficiency-virus-acquired-immune-deficiency-syndrome-prevention-control-2017/s2/b-2",
-       "kind": "clause",
-       "number": "b",
-       "text": "a circumstance which constitutes significant-risk for transmitting or contracting HIV infection; or",
-       "pdf_page": 7
-      },
-      {
-       "id": "human-immunodeficiency-virus-acquired-immune-deficiency-syndrome-prevention-control-2017/s2/c-2",
-       "kind": "clause",
-       "number": "c",
-       "text": "the presence of an infectious source and an uninfected person.",
        "pdf_page": 7,
        "children": [
         {
-         "id": "human-immunodeficiency-virus-acquired-immune-deficiency-syndrome-prevention-control-2017/s2/c-2/explanation-1",
-         "kind": "explanation",
-         "text": "For the purpose of this clause,—",
-         "pdf_page": 8
+         "id": "human-immunodeficiency-virus-acquired-immune-deficiency-syndrome-prevention-control-2017/s2/v/a",
+         "kind": "paragraph",
+         "number": "a",
+         "text": "the presence of significant-risk body substances;",
+         "pdf_page": 7
         },
         {
-         "id": "human-immunodeficiency-virus-acquired-immune-deficiency-syndrome-prevention-control-2017/s2/c-2/i",
+         "id": "human-immunodeficiency-virus-acquired-immune-deficiency-syndrome-prevention-control-2017/s2/v/b",
+         "kind": "paragraph",
+         "number": "b",
+         "text": "a circumstance which constitutes significant-risk for transmitting or contracting HIV infection; or",
+         "pdf_page": 7
+        },
+        {
+         "id": "human-immunodeficiency-virus-acquired-immune-deficiency-syndrome-prevention-control-2017/s2/v/c",
+         "kind": "paragraph",
+         "number": "c",
+         "text": "the presence of an infectious source and an uninfected person.",
+         "pdf_page": 7,
+         "children": [
+          {
+           "id": "human-immunodeficiency-virus-acquired-immune-deficiency-syndrome-prevention-control-2017/s2/v/c/explanation-1",
+           "kind": "explanation",
+           "text": "For the purpose of this clause,—",
+           "pdf_page": 8
+          }
+         ]
+        },
+        {
+         "id": "human-immunodeficiency-virus-acquired-immune-deficiency-syndrome-prevention-control-2017/s2/v/i",
          "kind": "subclause",
          "number": "i",
          "text": "“significant-risk body substances” are blood, blood products, semen, vaginal secretions, breast milk, tissue and the body fluids, namely, cerebrospinal, amniotic, peritoneal, synovial, pericardial and pleural;",
          "pdf_page": 8
         },
         {
-         "id": "human-immunodeficiency-virus-acquired-immune-deficiency-syndrome-prevention-control-2017/s2/c-2/ii",
+         "id": "human-immunodeficiency-virus-acquired-immune-deficiency-syndrome-prevention-control-2017/s2/v/ii",
          "kind": "subclause",
          "number": "ii",
          "text": "‘‘circumstances which constitute significant-risk for transmitting or contracting HIV infection” are—",
          "pdf_page": 8,
          "children": [
           {
-           "id": "human-immunodeficiency-virus-acquired-immune-deficiency-syndrome-prevention-control-2017/s2/c-2/ii/a",
+           "id": "human-immunodeficiency-virus-acquired-immune-deficiency-syndrome-prevention-control-2017/s2/v/ii/a",
            "kind": "paragraph",
            "number": "A",
            "text": "sexual intercourse including vaginal, anal or oral sexual intercourse which exposes an uninfected person to blood, blood products, semen or vaginal secretions of an HIV-positive person;",
            "pdf_page": 8
           },
           {
-           "id": "human-immunodeficiency-virus-acquired-immune-deficiency-syndrome-prevention-control-2017/s2/c-2/ii/b",
+           "id": "human-immunodeficiency-virus-acquired-immune-deficiency-syndrome-prevention-control-2017/s2/v/ii/b",
            "kind": "paragraph",
            "number": "B",
            "text": "sharing of needles and other paraphernalia used for preparing and injecting drugs between HIV-positive persons and uninfected persons;",
            "pdf_page": 8
           },
           {
-           "id": "human-immunodeficiency-virus-acquired-immune-deficiency-syndrome-prevention-control-2017/s2/c-2/ii/c",
+           "id": "human-immunodeficiency-virus-acquired-immune-deficiency-syndrome-prevention-control-2017/s2/v/ii/c",
            "kind": "paragraph",
            "number": "C",
            "text": "the gestation, giving birth or breast feeding of an infant when the mother is an HIV-positive person;",
            "pdf_page": 8
           },
           {
-           "id": "human-immunodeficiency-virus-acquired-immune-deficiency-syndrome-prevention-control-2017/s2/c-2/ii/d",
+           "id": "human-immunodeficiency-virus-acquired-immune-deficiency-syndrome-prevention-control-2017/s2/v/ii/d",
            "kind": "paragraph",
            "number": "D",
            "text": "transfusion of blood, blood products, and transplantation of organs or other tissues from an HIV-positive person to an uninfected person, provided such blood, blood products, organs or other tissues have not been tested conclusively for the antibody or antigen of HIV and have not been rendered non-infective by heat or chemical treatment; and",
            "pdf_page": 8
           },
           {
-           "id": "human-immunodeficiency-virus-acquired-immune-deficiency-syndrome-prevention-control-2017/s2/c-2/ii/e",
+           "id": "human-immunodeficiency-virus-acquired-immune-deficiency-syndrome-prevention-control-2017/s2/v/ii/e",
            "kind": "paragraph",
            "number": "E",
            "text": "other circumstances during which a significant-risk body substance, other than breast milk, of an HIV-positive person contacts or may contact mucous membranes including eyes, nose or mouth, non-intact skin including open wounds, skin with a dermatitis condition or abraded areas or the vascular system of an uninfected person, and including such circumstances not limited to needle-stick or puncture wound injuries and direct saturation or permeation of these body surfaces by the significant-risk body substances:",
            "pdf_page": 8,
            "children": [
             {
-             "id": "human-immunodeficiency-virus-acquired-immune-deficiency-syndrome-prevention-control-2017/s2/c-2/ii/e/proviso-1",
+             "id": "human-immunodeficiency-virus-acquired-immune-deficiency-syndrome-prevention-control-2017/s2/v/ii/e/proviso-1",
              "kind": "proviso",
-             "text": "Provided that “significant-risk” shall not include— (i) exposure to urine, faeces, sputum, nasal secretions, saliva, sweat, tears or vomit that does not contain blood that is visible to the naked eye; (ii) human bites where there is no direct blood to blood, or no blood to mucous membrane contact;",
+             "text": "Provided that “significant-risk” shall not include— (i) exposure to urine, faeces, sputum, nasal secretions, saliva, sweat, tears or vomit that does not contain blood that is visible to the naked eye; (ii) human bites where there is no direct blood to blood, or no blood to mucous membrane contact; (iii) exposure of intact skin to blood or any other blood substance; and (iv) occupational centres where individuals use scientifically accepted Universal Precautions, prohibitive techniques and preventive practices in circumstances which would otherwise pose a significant-risk and such techniques are not breached and remain intact;",
              "pdf_page": 8
             }
            ]
           }
          ]
-        },
-        {
-         "id": "human-immunodeficiency-virus-acquired-immune-deficiency-syndrome-prevention-control-2017/s2/c-2/iii",
-         "kind": "subclause",
-         "number": "iii",
-         "text": "exposure of intact skin to blood or any other blood substance; and",
-         "pdf_page": 8
-        },
-        {
-         "id": "human-immunodeficiency-virus-acquired-immune-deficiency-syndrome-prevention-control-2017/s2/c-2/iv",
-         "kind": "subclause",
-         "number": "iv",
-         "text": "occupational centres where individuals use scientifically accepted Universal Precautions, prohibitive techniques and preventive practices in circumstances which would otherwise pose a significant-risk and such techniques are not breached and remain intact;",
-         "pdf_page": 8
         }
        ]
       },
@@ -1325,37 +1304,37 @@
        "kind": "subclause",
        "number": "i",
        "text": "provide, in accordance with the guidelines,—",
-       "pdf_page": 12
-      },
-      {
-       "id": "human-immunodeficiency-virus-acquired-immune-deficiency-syndrome-prevention-control-2017/s19/a",
-       "kind": "clause",
-       "number": "a",
-       "text": "Universal Precautions to all persons working in such establishment who may be occupationally exposed to HIV; and",
-       "pdf_page": 13
-      },
-      {
-       "id": "human-immunodeficiency-virus-acquired-immune-deficiency-syndrome-prevention-control-2017/s19/b",
-       "kind": "clause",
-       "number": "b",
-       "text": "training for the use of such Universal Precautions;",
-       "pdf_page": 13
-      },
-      {
-       "id": "human-immunodeficiency-virus-acquired-immune-deficiency-syndrome-prevention-control-2017/s19/c",
-       "kind": "clause",
-       "number": "c",
-       "text": "Post Exposure Prophylaxis to all persons working in such establishment who may be occupationally exposed to HIV or AIDS; and",
-       "pdf_page": 13,
+       "pdf_page": 12,
        "children": [
         {
-         "id": "human-immunodeficiency-virus-acquired-immune-deficiency-syndrome-prevention-control-2017/s19/c/ii",
-         "kind": "subclause",
-         "number": "ii",
-         "text": "inform and educate all persons working in the establishment of the availability of Universal Precautions and Post Exposure Prophylaxis.",
+         "id": "human-immunodeficiency-virus-acquired-immune-deficiency-syndrome-prevention-control-2017/s19/i/a",
+         "kind": "paragraph",
+         "number": "a",
+         "text": "Universal Precautions to all persons working in such establishment who may be occupationally exposed to HIV; and",
+         "pdf_page": 13
+        },
+        {
+         "id": "human-immunodeficiency-virus-acquired-immune-deficiency-syndrome-prevention-control-2017/s19/i/b",
+         "kind": "paragraph",
+         "number": "b",
+         "text": "training for the use of such Universal Precautions;",
+         "pdf_page": 13
+        },
+        {
+         "id": "human-immunodeficiency-virus-acquired-immune-deficiency-syndrome-prevention-control-2017/s19/i/c",
+         "kind": "paragraph",
+         "number": "c",
+         "text": "Post Exposure Prophylaxis to all persons working in such establishment who may be occupationally exposed to HIV or AIDS; and",
          "pdf_page": 13
         }
        ]
+      },
+      {
+       "id": "human-immunodeficiency-virus-acquired-immune-deficiency-syndrome-prevention-control-2017/s19/ii",
+       "kind": "subclause",
+       "number": "ii",
+       "text": "inform and educate all persons working in the establishment of the availability of Universal Precautions and Post Exposure Prophylaxis.",
+       "pdf_page": 13
       }
      ]
     },

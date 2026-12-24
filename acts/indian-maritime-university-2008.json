@@ -632,28 +632,30 @@
      "kind": "subclause",
      "number": "x",
      "text": "to provide for the terms and conditions of service of—",
-     "pdf_page": 7
-    },
-    {
-     "id": "indian-maritime-university-2008/s5/i-2",
-     "kind": "subclause",
-     "number": "i",
-     "text": "Directors, Principals and teachers and other members of the academic staff appointed by the University;",
-     "pdf_page": 7
-    },
-    {
-     "id": "indian-maritime-university-2008/s5/ii-2",
-     "kind": "subclause",
-     "number": "ii",
-     "text": "teachers and other members of the academic staff appointed by any college or institution; and",
-     "pdf_page": 7
-    },
-    {
-     "id": "indian-maritime-university-2008/s5/iii-2",
-     "kind": "subclause",
-     "number": "iii",
-     "text": "any other employee of recognised college or institution, whether appointed by the University or such college or institution;",
-     "pdf_page": 7
+     "pdf_page": 7,
+     "children": [
+      {
+       "id": "indian-maritime-university-2008/s5/x/i",
+       "kind": "paragraph",
+       "number": "i",
+       "text": "Directors, Principals and teachers and other members of the academic staff appointed by the University;",
+       "pdf_page": 7
+      },
+      {
+       "id": "indian-maritime-university-2008/s5/x/ii",
+       "kind": "paragraph",
+       "number": "ii",
+       "text": "teachers and other members of the academic staff appointed by any college or institution; and",
+       "pdf_page": 7
+      },
+      {
+       "id": "indian-maritime-university-2008/s5/x/iii",
+       "kind": "paragraph",
+       "number": "iii",
+       "text": "any other employee of recognised college or institution, whether appointed by the University or such college or institution;",
+       "pdf_page": 7
+      }
+     ]
     },
     {
      "id": "indian-maritime-university-2008/s5/xi",
@@ -4747,65 +4749,65 @@
        "kind": "subclause",
        "number": "ii",
        "text": "Every such college or institution shall satisfy the Executive Council on the following matters, namely:—",
-       "pdf_page": 36
-      },
-      {
-       "id": "indian-maritime-university-2008/sch1/34/a",
-       "kind": "clause",
-       "number": "a",
-       "text": "the suitability and adequacy of its accommodation and equipment for teaching;",
-       "pdf_page": 36
-      },
-      {
-       "id": "indian-maritime-university-2008/sch1/34/b",
-       "kind": "clause",
-       "number": "b",
-       "text": "the qualifications and adequacy of its teaching staff and the conditions of their service;",
-       "pdf_page": 36
-      },
-      {
-       "id": "indian-maritime-university-2008/sch1/34/c",
-       "kind": "clause",
-       "number": "c",
-       "text": "the arrangements for the residence, welfare, discipline and supervision of students;",
-       "pdf_page": 36
-      },
-      {
-       "id": "indian-maritime-university-2008/sch1/34/d",
-       "kind": "clause",
-       "number": "d",
-       "text": "the adequacy of financial provision made for the continued maintenance of the college or institution; and",
-       "pdf_page": 36
-      },
-      {
-       "id": "indian-maritime-university-2008/sch1/34/e",
-       "kind": "clause",
-       "number": "e",
-       "text": "such other matters as are essential for the maintenance of the standards of University education.",
        "pdf_page": 36,
        "children": [
         {
-         "id": "indian-maritime-university-2008/sch1/34/e/iii",
-         "kind": "subclause",
-         "number": "iii",
-         "text": "No college or institution shall be admitted to any privileges of the University except on the recommendation of the Academic Council made after considering the report of a Committee of Inspection appointed for the purpose by the Academic Council.",
+         "id": "indian-maritime-university-2008/sch1/34/ii/a",
+         "kind": "paragraph",
+         "number": "a",
+         "text": "the suitability and adequacy of its accommodation and equipment for teaching;",
          "pdf_page": 36
         },
         {
-         "id": "indian-maritime-university-2008/sch1/34/e/iv",
-         "kind": "subclause",
-         "number": "iv",
-         "text": "Colleges and institutions desirous of admission to any privileges of the University shall be required to intimate their intention to do so in writing so as to reach the Registrar not later than the 15th August, preceding the year from which permission applied for is to have effect.",
-         "pdf_page": 37
+         "id": "indian-maritime-university-2008/sch1/34/ii/b",
+         "kind": "paragraph",
+         "number": "b",
+         "text": "the qualifications and adequacy of its teaching staff and the conditions of their service;",
+         "pdf_page": 36
         },
         {
-         "id": "indian-maritime-university-2008/sch1/34/e/v",
-         "kind": "subclause",
-         "number": "v",
-         "text": "A college or an institution shall not, without the previous permission of the Executive Council and the Academic Council, suspend instruction in any subject or course of study which it is authorised to teach and teaches.",
-         "pdf_page": 37
+         "id": "indian-maritime-university-2008/sch1/34/ii/c",
+         "kind": "paragraph",
+         "number": "c",
+         "text": "the arrangements for the residence, welfare, discipline and supervision of students;",
+         "pdf_page": 36
+        },
+        {
+         "id": "indian-maritime-university-2008/sch1/34/ii/d",
+         "kind": "paragraph",
+         "number": "d",
+         "text": "the adequacy of financial provision made for the continued maintenance of the college or institution; and",
+         "pdf_page": 36
+        },
+        {
+         "id": "indian-maritime-university-2008/sch1/34/ii/e",
+         "kind": "paragraph",
+         "number": "e",
+         "text": "such other matters as are essential for the maintenance of the standards of University education.",
+         "pdf_page": 36
         }
        ]
+      },
+      {
+       "id": "indian-maritime-university-2008/sch1/34/iii",
+       "kind": "subclause",
+       "number": "iii",
+       "text": "No college or institution shall be admitted to any privileges of the University except on the recommendation of the Academic Council made after considering the report of a Committee of Inspection appointed for the purpose by the Academic Council.",
+       "pdf_page": 36
+      },
+      {
+       "id": "indian-maritime-university-2008/sch1/34/iv",
+       "kind": "subclause",
+       "number": "iv",
+       "text": "Colleges and institutions desirous of admission to any privileges of the University shall be required to intimate their intention to do so in writing so as to reach the Registrar not later than the 15th August, preceding the year from which permission applied for is to have effect.",
+       "pdf_page": 37
+      },
+      {
+       "id": "indian-maritime-university-2008/sch1/34/v",
+       "kind": "subclause",
+       "number": "v",
+       "text": "A college or an institution shall not, without the previous permission of the Executive Council and the Academic Council, suspend instruction in any subject or course of study which it is authorised to teach and teaches.",
+       "pdf_page": 37
       },
       {
        "id": "indian-maritime-university-2008/sch1/34/2",

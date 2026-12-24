@@ -281,30 +281,30 @@
        "kind": "clause",
        "number": "h",
        "text": "“State Government” means,—",
-       "pdf_page": 5
+       "pdf_page": 5,
+       "children": [
+        {
+         "id": "regional-rural-banks-1976/s2/h/i",
+         "kind": "subclause",
+         "number": "i",
+         "text": "in relation to a Regional Rural Bank established in a Union territory, the Central Government;",
+         "pdf_page": 5
+        },
+        {
+         "id": "regional-rural-banks-1976/s2/h/ii",
+         "kind": "subclause",
+         "number": "ii",
+         "text": "in relation to a Regional Rural Bank established in a State, the Government of that State;",
+         "pdf_page": 5
+        }
+       ]
       },
       {
        "id": "regional-rural-banks-1976/s2/i",
        "kind": "clause",
        "number": "i",
-       "text": "in relation to a Regional Rural Bank established in a Union territory, the Central Government;",
+       "text": "words and expressions used herein and not defined but defined in the Reserve Bank of India Act, 1934 (2 of 1934), shall have the meanings respectively assigned to them in that Act;",
        "pdf_page": 5
-      },
-      {
-       "id": "regional-rural-banks-1976/s2/ii",
-       "kind": "clause",
-       "number": "ii",
-       "text": "in relation to a Regional Rural Bank established in a State, the Government of that State;",
-       "pdf_page": 5,
-       "children": [
-        {
-         "id": "regional-rural-banks-1976/s2/ii/i",
-         "kind": "subclause",
-         "number": "i",
-         "text": "words and expressions used herein and not defined but defined in the Reserve Bank of India Act, 1934 (2 of 1934), shall have the meanings respectively assigned to them in that Act;",
-         "pdf_page": 5
-        }
-       ]
       },
       {
        "id": "regional-rural-banks-1976/s2/j",
@@ -730,7 +730,13 @@
           {
            "id": "regional-rural-banks-1976/s11/1a/a/proviso-1",
            "kind": "proviso",
-           "text": "Provided that no such termination shall be made,— (a) if the Chairman is an officer of the Sponsor Bank, except after consultation with the National Bank; and",
+           "text": "Provided that no such termination shall be made,— (a) if the Chairman is an officer of the Sponsor Bank, except after consultation with the National Bank; and (b) in any other case, except with the prior approval of the Central Government:",
+           "pdf_page": 8
+          },
+          {
+           "id": "regional-rural-banks-1976/s11/1a/a/proviso-2",
+           "kind": "proviso",
+           "text": "Provided further that where the Chairman is not an officer of the Central Government, State Government, Reserve Bank, National Bank, Sponsor Bank or any other bank, he shall be given notice of not less than three months in writing or three months’ salary and allowances in lieu of such notice; and",
            "pdf_page": 8
           }
          ]
@@ -739,13 +745,7 @@
          "id": "regional-rural-banks-1976/s11/1a/b",
          "kind": "clause",
          "number": "b",
-         "text": "in any other case, except with the prior approval of the Central Government:",
-         "pdf_page": 8
-        },
-        {
-         "id": "regional-rural-banks-1976/s11/1a/proviso-1",
-         "kind": "proviso",
-         "text": "Provided further that where the Chairman is not an officer of the Central Government, State Government, Reserve Bank, National Bank, Sponsor Bank or any other bank, he shall be given notice of not less than three months in writing or three months’ salary and allowances in lieu of such notice; and (b) the Chairman shall have the right to resign his office at any time before the expiry of the period specified in sub-section (1) by giving to the Sponsor Bank, notice of not less than three months in writing.",
+         "text": "the Chairman shall have the right to resign his office at any time before the expiry of the period specified in sub-section (1) by giving to the Sponsor Bank, notice of not less than three months in writing.",
          "pdf_page": 8
         }
        ]
@@ -1296,7 +1296,7 @@
          "id": "regional-rural-banks-1976/s23a/3/a",
          "kind": "clause",
          "number": "a",
-         "text": "the continuance in service of all the employees of the transferor Regional Rural Banks (excepting such ofthem as not being workmen with the meaning of the Industrial Disputes Act, 1947 (14 of 1947) are specifically mentioned in the notification) in the transferee Regional Rural Bank at the same remuneration and on the same terms and conditions of service, which they were getting or, as the case may be, by which they were being governed, immediately before the date on which the amalgamation takes effect;",
+         "text": "the continuance in service of all the employees of the transferor Regional Rural Banks (excepting such of them as not being workmen with the meaning of the Industrial Disputes Act, 1947 (14 of 1947) are specifically mentioned in the notification) in the transferee Regional Rural Bank at the same remuneration and on the same terms and conditions of service, which they were getting or, as the case may be, by which they were being governed, immediately before the date on which the amalgamation takes effect;",
          "pdf_page": 13
         },
         {
@@ -1536,7 +1536,7 @@
        "id": "regional-rural-banks-1976/s29/1",
        "kind": "subsection",
        "number": "1",
-       "text": "The Central Government may, after consultation with the National Bank and the Sponsor Bank, by notification in the Official Gazette, make rules for carrying out the provisions ofthis Act.",
+       "text": "The Central Government may, after consultation with the National Bank and the Sponsor Bank, by notification in the Official Gazette, make rules for carrying out the provisions of this Act.",
        "pdf_page": 15,
        "amendment_notes": [
         "Subs. by s. 16, ibid., for “Reserve Bank” (w.e.f. 28-9-1988)."

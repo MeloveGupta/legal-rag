@@ -1847,35 +1847,39 @@
      "kind": "clause",
      "number": "d",
      "text": "Any credit availed of for purpose of trade or manufacturing operations. Category II.—",
-     "pdf_page": 22
-    },
-    {
-     "id": "sick-textile-undertakings-nationalisation-1974/sch2/a-2",
-     "kind": "clause",
-     "number": "a",
-     "text": "Revenue, taxes, cesses, rates or any other dues to the Central Government or a State Government.",
-     "pdf_page": 22
-    },
-    {
-     "id": "sick-textile-undertakings-nationalisation-1974/sch2/b-2",
-     "kind": "clause",
-     "number": "b",
-     "text": "Any other dues. PART B Pre-take-over management period Category III.— Arrears in relation to provident fund, salaries and wages, and other amounts, due to an employee. Category IV.— Secured loans. Category V.— Revenue, taxes, cesses, rates or any other dues to the Central Government, a State Government, a local authority or a State Electricity Board. Category VI.—",
-     "pdf_page": 22
-    },
-    {
-     "id": "sick-textile-undertakings-nationalisation-1974/sch2/a-3",
-     "kind": "clause",
-     "number": "a",
-     "text": "Any credit availed of for purpose of trade or manufacturing operations.",
-     "pdf_page": 22
-    },
-    {
-     "id": "sick-textile-undertakings-nationalisation-1974/sch2/b-3",
-     "kind": "clause",
-     "number": "b",
-     "text": "Any other dues.",
-     "pdf_page": 22
+     "pdf_page": 22,
+     "children": [
+      {
+       "id": "sick-textile-undertakings-nationalisation-1974/sch2/d/a",
+       "kind": "paragraph",
+       "number": "a",
+       "text": "Revenue, taxes, cesses, rates or any other dues to the Central Government or a State Government.",
+       "pdf_page": 22
+      },
+      {
+       "id": "sick-textile-undertakings-nationalisation-1974/sch2/d/b",
+       "kind": "paragraph",
+       "number": "b",
+       "text": "Any other dues. PART B Pre-take-over management period Category III.— Arrears in relation to provident fund, salaries and wages, and other amounts, due to an employee. Category IV.— Secured loans. Category V.— Revenue, taxes, cesses, rates or any other dues to the Central Government, a State Government, a local authority or a State Electricity Board. Category VI.—",
+       "pdf_page": 22,
+       "children": [
+        {
+         "id": "sick-textile-undertakings-nationalisation-1974/sch2/d/b/a",
+         "kind": "paragraph",
+         "number": "a",
+         "text": "Any credit availed of for purpose of trade or manufacturing operations.",
+         "pdf_page": 22
+        },
+        {
+         "id": "sick-textile-undertakings-nationalisation-1974/sch2/d/b/b",
+         "kind": "paragraph",
+         "number": "b",
+         "text": "Any other dues.",
+         "pdf_page": 22
+        }
+       ]
+      }
+     ]
     }
    ]
   }

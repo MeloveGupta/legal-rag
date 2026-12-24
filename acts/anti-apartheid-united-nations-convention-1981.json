@@ -222,21 +222,23 @@
      "kind": "clause",
      "number": "f",
      "text": "Persecution of organisations and persons, by depriving them of fundamental rights and freedoms, because they oppose apartheid. Article III International criminal responsibility shall apply, irrespective of the motive involved, to individuals, members of organisations and institutions and representatives of the State, whether residing in the territory of the State in which the acts are perpetrated or in some other State, whenever they:",
-     "pdf_page": 4
-    },
-    {
-     "id": "anti-apartheid-united-nations-convention-1981/sch1/a-2",
-     "kind": "clause",
-     "number": "a",
-     "text": "Commit, participate in, directly incite or conspire in the commission of the acts mentioned in article II of the present Convention;",
-     "pdf_page": 4
-    },
-    {
-     "id": "anti-apartheid-united-nations-convention-1981/sch1/b-2",
-     "kind": "clause",
-     "number": "b",
-     "text": "Directly abet, encourage or co-operate in the commission of the crime of apartheid.",
-     "pdf_page": 4
+     "pdf_page": 4,
+     "children": [
+      {
+       "id": "anti-apartheid-united-nations-convention-1981/sch1/f/a",
+       "kind": "paragraph",
+       "number": "a",
+       "text": "Commit, participate in, directly incite or conspire in the commission of the acts mentioned in article II of the present Convention;",
+       "pdf_page": 4
+      },
+      {
+       "id": "anti-apartheid-united-nations-convention-1981/sch1/f/b",
+       "kind": "paragraph",
+       "number": "b",
+       "text": "Directly abet, encourage or co-operate in the commission of the crime of apartheid.",
+       "pdf_page": 4
+      }
+     ]
     }
    ]
   }

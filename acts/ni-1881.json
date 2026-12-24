@@ -1063,208 +1063,216 @@
    "id": "ni-1881/ch3",
    "kind": "chapter",
    "number": "III",
-   "heading": "PARTIES TONOTES, BILLSANDCHEQUES.",
    "pdf_page": 12,
    "children": [
     {
-     "id": "ni-1881/s26",
-     "kind": "section",
-     "number": "26",
-     "heading": "Capacity to make, etc., promissory notes, etc",
-     "text": "Every person capable of contracting, according to the law to which he is subject, may bind himself and be bound by the making, drawing, acceptance, indorsement, delivery and negotiation of a promissory note, bill of exchange or cheque. Minor.—A minor may draw, indorse, deliver and negotiate such instrument so as to bind all parties except himself. Nothing herein contained shall be deemed to empower a corporation to make, indorse or accept such instruments except in cases in which, under the law for the time being in force, they are so empowered.",
-     "pdf_page": 12
-    },
-    {
-     "id": "ni-1881/s27",
-     "kind": "section",
-     "number": "27",
-     "heading": "Agency",
-     "text": "Every person capable of binding himself or of being bound, as mentioned in section 26, may so bind himself or be bound by a duly authorized agent acting in his name. A general authority to transact business and to receive and discharge debts does not confer upon an agent the power of accepting or indorsing bills of exchange so as to bind his principal. An authority to draw bills of exchange does not of itself import an authority to indorse.",
-     "pdf_page": 12
-    },
-    {
-     "id": "ni-1881/s28",
-     "kind": "section",
-     "number": "28",
-     "heading": "Liability of agent signing",
-     "text": "An agent who signs his name to a promissory note, bill of exchange or cheque without indicating thereon that he signs as agent, or that he does not intend thereby to incur personal responsibility, is liable personally on the instrument, except to those who induced him to sign upon the belief that the principal only would be held liable.",
-     "pdf_page": 12
-    },
-    {
-     "id": "ni-1881/s29",
-     "kind": "section",
-     "number": "29",
-     "heading": "Liability of legal representative signing",
-     "text": "A legal representative of a deceased person who signs his name to a promissory note, bill of exchange or cheque is liable personally thereon unless he expressly limits his liability to the extent of the assets received by him as such.",
-     "pdf_page": 12
-    },
-    {
-     "id": "ni-1881/s30",
-     "kind": "section",
-     "number": "30",
-     "heading": "Liability of drawer",
-     "text": "The drawer of a bill of exchange or cheque is bound, in case of dishonour by the drawee or acceptor thereof, to compensate the holder, provided due notice of dishonour has been given to, or received by, the drawer as hereinafter provided.",
-     "pdf_page": 12
-    },
-    {
-     "id": "ni-1881/s31",
-     "kind": "section",
-     "number": "31",
-     "heading": "Liability of drawee of cheque",
-     "text": "The drawee of a cheque having sufficient funds of the drawer in his hands properly applicable to the payment of such cheque must pay the cheque when duly required so to do, and , in default of such payment, must compensate the drawer for any loss or damage caused by such default.",
-     "pdf_page": 12
-    },
-    {
-     "id": "ni-1881/s32",
-     "kind": "section",
-     "number": "32",
-     "heading": "Liability of maker of note and acceptor of bill",
-     "text": "In the absence of a contract to the contrary, the maker of a promissory note and the acceptor before maturity of a bill of exchange are bound to pay the amount thereof at maturity according to the apparent tenor of the note or acceptance respectively, and the acceptor of a bill of exchange at or after maturity is bound to pay the amount thereof to the holder on demand. In default of such payment as aforesaid, such maker or acceptor is bound to compensate any party to the note or bill for any loss or damage sustained by him and caused by such default.",
-     "pdf_page": 12
-    },
-    {
-     "id": "ni-1881/s33",
-     "kind": "section",
-     "number": "33",
-     "heading": "Only drawee can be acceptor except in need or for honour",
-     "text": "No person except the drawee of a bill exchange, or all or some of several drawees, or a person named therein as a drawee in case of need, or an acceptor for honour, can bind himself by an acceptance.",
-     "pdf_page": 13
-    },
-    {
-     "id": "ni-1881/s34",
-     "kind": "section",
-     "number": "34",
-     "heading": "Acceptance by several drawees not partners",
-     "text": "Where there are several drawees of a bill of exchange who are not partners, each of them can accept it for himself, but none of them can accept it for another without his authority.",
-     "pdf_page": 13
-    },
-    {
-     "id": "ni-1881/s35",
-     "kind": "section",
-     "number": "35",
-     "heading": "Liability of indorser",
-     "text": "In the absence of a contract to the contrary, whoever indorses and delivers a negotiable instrument before maturity without, in such it indorsement, expressly excluding or making conditional his own liability, is bound thereby to every subsequent holder, in case of dishonour by the drawee, acceptor or maker, to compensate such holder for any loss or damage caused to him by such dishonour, provided due notice of dishonour has been given to, or received by, such indorser as hereinafter provided. Every indorser after dishonour is liable as upon an instrument payable on demand.",
-     "pdf_page": 13
-    },
-    {
-     "id": "ni-1881/s36",
-     "kind": "section",
-     "number": "36",
-     "heading": "Liability of prior parties to holder in due course",
-     "text": "Every prior party to a negotiable instrument is liable thereon to a holder in due course until the instrument is duly satisfied.",
-     "pdf_page": 13
-    },
-    {
-     "id": "ni-1881/s37",
-     "kind": "section",
-     "number": "37",
-     "heading": "Maker, drawer and acceptor principals",
-     "text": "The maker of a promissory note or cheque, the drawer of a bill of exchange until acceptance, and the acceptor are, in the absence of a contract to the contrary, respectively liable thereon as principal debtors, and the other parties thereto are liable thereon as sureties for the maker, drawer or acceptor, as the case may be.",
-     "pdf_page": 13
-    },
-    {
-     "id": "ni-1881/s38",
-     "kind": "section",
-     "number": "38",
-     "heading": "Prior party a principal in respect of each subsequent party",
-     "text": "As between the parties so liable as sureties, each prior party is, in the absence of a contract to the contrary, also liable thereon as a principal debtor in respect of each subsequent party.",
-     "pdf_page": 13,
+     "id": "ni-1881/ch3/part1es",
+     "kind": "part",
+     "number": "IES",
+     "heading": "TONOTES, BILLSANDCHEQUES",
+     "pdf_page": 12,
      "children": [
       {
-       "id": "ni-1881/s38/illustration-1",
-       "kind": "illustration",
-       "text": "A draws a bill payable to his own order on B, who accepts. A afterwards indorses the bill to C, C to D, and D to E. As between E and B, B is the principal debtor, and A, C and D are his sureties. As between E and A, A is the principal debtor, and C and D are his sureties. As between E and C, C is the principal debtor and D is his surety.",
+       "id": "ni-1881/s26",
+       "kind": "section",
+       "number": "26",
+       "heading": "Capacity to make, etc., promissory notes, etc",
+       "text": "Every person capable of contracting, according to the law to which he is subject, may bind himself and be bound by the making, drawing, acceptance, indorsement, delivery and negotiation of a promissory note, bill of exchange or cheque. Minor.—A minor may draw, indorse, deliver and negotiate such instrument so as to bind all parties except himself. Nothing herein contained shall be deemed to empower a corporation to make, indorse or accept such instruments except in cases in which, under the law for the time being in force, they are so empowered.",
+       "pdf_page": 12
+      },
+      {
+       "id": "ni-1881/s27",
+       "kind": "section",
+       "number": "27",
+       "heading": "Agency",
+       "text": "Every person capable of binding himself or of being bound, as mentioned in section 26, may so bind himself or be bound by a duly authorized agent acting in his name. A general authority to transact business and to receive and discharge debts does not confer upon an agent the power of accepting or indorsing bills of exchange so as to bind his principal. An authority to draw bills of exchange does not of itself import an authority to indorse.",
+       "pdf_page": 12
+      },
+      {
+       "id": "ni-1881/s28",
+       "kind": "section",
+       "number": "28",
+       "heading": "Liability of agent signing",
+       "text": "An agent who signs his name to a promissory note, bill of exchange or cheque without indicating thereon that he signs as agent, or that he does not intend thereby to incur personal responsibility, is liable personally on the instrument, except to those who induced him to sign upon the belief that the principal only would be held liable.",
+       "pdf_page": 12
+      },
+      {
+       "id": "ni-1881/s29",
+       "kind": "section",
+       "number": "29",
+       "heading": "Liability of legal representative signing",
+       "text": "A legal representative of a deceased person who signs his name to a promissory note, bill of exchange or cheque is liable personally thereon unless he expressly limits his liability to the extent of the assets received by him as such.",
+       "pdf_page": 12
+      },
+      {
+       "id": "ni-1881/s30",
+       "kind": "section",
+       "number": "30",
+       "heading": "Liability of drawer",
+       "text": "The drawer of a bill of exchange or cheque is bound, in case of dishonour by the drawee or acceptor thereof, to compensate the holder, provided due notice of dishonour has been given to, or received by, the drawer as hereinafter provided.",
+       "pdf_page": 12
+      },
+      {
+       "id": "ni-1881/s31",
+       "kind": "section",
+       "number": "31",
+       "heading": "Liability of drawee of cheque",
+       "text": "The drawee of a cheque having sufficient funds of the drawer in his hands properly applicable to the payment of such cheque must pay the cheque when duly required so to do, and , in default of such payment, must compensate the drawer for any loss or damage caused by such default.",
+       "pdf_page": 12
+      },
+      {
+       "id": "ni-1881/s32",
+       "kind": "section",
+       "number": "32",
+       "heading": "Liability of maker of note and acceptor of bill",
+       "text": "In the absence of a contract to the contrary, the maker of a promissory note and the acceptor before maturity of a bill of exchange are bound to pay the amount thereof at maturity according to the apparent tenor of the note or acceptance respectively, and the acceptor of a bill of exchange at or after maturity is bound to pay the amount thereof to the holder on demand. In default of such payment as aforesaid, such maker or acceptor is bound to compensate any party to the note or bill for any loss or damage sustained by him and caused by such default.",
+       "pdf_page": 12
+      },
+      {
+       "id": "ni-1881/s33",
+       "kind": "section",
+       "number": "33",
+       "heading": "Only drawee can be acceptor except in need or for honour",
+       "text": "No person except the drawee of a bill exchange, or all or some of several drawees, or a person named therein as a drawee in case of need, or an acceptor for honour, can bind himself by an acceptance.",
        "pdf_page": 13
-      }
-     ]
-    },
-    {
-     "id": "ni-1881/s39",
-     "kind": "section",
-     "number": "39",
-     "heading": "Suretyship",
-     "text": "When the holder of an accepted bill of exchange enters into any contract with the acceptor which, under section 134 or 135 of the Indian Contract Act, 1872 (9 of 1872), would discharge the other parties, the holder may expressly reserve his right to charge the other parties, and in such case they are not discharged.",
-     "pdf_page": 13
-    },
-    {
-     "id": "ni-1881/s40",
-     "kind": "section",
-     "number": "40",
-     "heading": "Discharge of indorser's liability",
-     "text": "Where the holder of a negotiable instrument, without the consent of the indorser, destroys or impairs the indorser’s remedy against a prior party, the indorser is discharged from liability to the holder to the same extent as if the instrument had been paid at maturity.",
-     "pdf_page": 13,
-     "children": [
+      },
       {
-       "id": "ni-1881/s40/illustration-1",
-       "kind": "illustration",
-       "text": "A is the holder of a bill of exchange made payable to the order of B, which contains the following indorsements in blank:— First indorsement, “B”. Second indorsement, “Peter Williams”. Third indorsement, “Wright & Co.” Fourth indorsement. “John Rozario”. This bill A puts in suit against John Rozario and strikes out, without John Rozario's consent, the indorsements by Peter Williams and Wright & Co. A is not entitled to recover anything from John Rozario.",
+       "id": "ni-1881/s34",
+       "kind": "section",
+       "number": "34",
+       "heading": "Acceptance by several drawees not partners",
+       "text": "Where there are several drawees of a bill of exchange who are not partners, each of them can accept it for himself, but none of them can accept it for another without his authority.",
        "pdf_page": 13
-      }
-     ]
-    },
-    {
-     "id": "ni-1881/s41",
-     "kind": "section",
-     "number": "41",
-     "heading": "Acceptor bound, although, indorsement forged",
-     "text": "An acceptor of a bill of exchange already indorsed is not relieved from liability by reason that such indorsement is forged, if he knew or had reason to believe the indorsement to be forged when he accepted the bill.",
-     "pdf_page": 13
-    },
-    {
-     "id": "ni-1881/s42",
-     "kind": "section",
-     "number": "42",
-     "heading": "Acceptance of bill drawn in fictitious name",
-     "text": "An acceptor of a bill of exchange drawn in a fictitious name and payable to the drawer's order is not, by reason that such name is fictitious, relieved from liability to any holder in due course claiming under an indorsement by the same hand as the drawer's signature, and purporting to be made by the drawer.",
-     "pdf_page": 13
-    },
-    {
-     "id": "ni-1881/s43",
-     "kind": "section",
-     "number": "43",
-     "heading": "Negotiable instrument made, etc., without consideration",
-     "text": "A negotiable instrument made, drawn, accepted, indorsed or transferred without consideration, or for a consideration which fails, creates no obligation of payment between the parties to the transaction. But if any such party has transferred the instrument with or without indorsement to a holder for consideration, such holder, and every subsequent holder deriving title from him, may recover the amount due on such instrument from the transferor for consideration or any prior party thereto. Exception I.—No party for whose accommodation a negotiable instrument has been made, drawn, accepted or indorsed can, if he have paid the amount thereof, recover thereon such amount from any person who became a party to such instrument for his accommodation. Exception II.—No party to the instrument who has induced any other party to make, draw, accept, indorse or transfer the same to him for a consideration which he has failed to pay or perform in full shall recover thereon an amount exceeding the value of the consideration (if any) which he has actually paid or performed.",
-     "pdf_page": 14
-    },
-    {
-     "id": "ni-1881/s44",
-     "kind": "section",
-     "number": "44",
-     "heading": "Partial absence or failure of money-consideration",
-     "text": "When the consideration for which a person signed a promissory note, bill of exchange or cheque consisted of money, and was originally absent in part or has subsequently failed in part, the sum which a holder standing in immediate relation with such signer is entitled to receive from him is proportionally reduced.",
-     "pdf_page": 14,
-     "children": [
+      },
       {
-       "id": "ni-1881/s44/explanation-1",
-       "kind": "explanation",
-       "text": "The drawer of a bill of exchange stands in immediate relation with the acceptor. The maker of a promissory note, bill of exchange or cheque stands in immediate relation with the payee, and the indorser with his indorsee. Other signers may by agreement stand in immediate relation with a holder.",
+       "id": "ni-1881/s35",
+       "kind": "section",
+       "number": "35",
+       "heading": "Liability of indorser",
+       "text": "In the absence of a contract to the contrary, whoever indorses and delivers a negotiable instrument before maturity without, in such it indorsement, expressly excluding or making conditional his own liability, is bound thereby to every subsequent holder, in case of dishonour by the drawee, acceptor or maker, to compensate such holder for any loss or damage caused to him by such dishonour, provided due notice of dishonour has been given to, or received by, such indorser as hereinafter provided. Every indorser after dishonour is liable as upon an instrument payable on demand.",
+       "pdf_page": 13
+      },
+      {
+       "id": "ni-1881/s36",
+       "kind": "section",
+       "number": "36",
+       "heading": "Liability of prior parties to holder in due course",
+       "text": "Every prior party to a negotiable instrument is liable thereon to a holder in due course until the instrument is duly satisfied.",
+       "pdf_page": 13
+      },
+      {
+       "id": "ni-1881/s37",
+       "kind": "section",
+       "number": "37",
+       "heading": "Maker, drawer and acceptor principals",
+       "text": "The maker of a promissory note or cheque, the drawer of a bill of exchange until acceptance, and the acceptor are, in the absence of a contract to the contrary, respectively liable thereon as principal debtors, and the other parties thereto are liable thereon as sureties for the maker, drawer or acceptor, as the case may be.",
+       "pdf_page": 13
+      },
+      {
+       "id": "ni-1881/s38",
+       "kind": "section",
+       "number": "38",
+       "heading": "Prior party a principal in respect of each subsequent party",
+       "text": "As between the parties so liable as sureties, each prior party is, in the absence of a contract to the contrary, also liable thereon as a principal debtor in respect of each subsequent party.",
+       "pdf_page": 13,
+       "children": [
+        {
+         "id": "ni-1881/s38/illustration-1",
+         "kind": "illustration",
+         "text": "A draws a bill payable to his own order on B, who accepts. A afterwards indorses the bill to C, C to D, and D to E. As between E and B, B is the principal debtor, and A, C and D are his sureties. As between E and A, A is the principal debtor, and C and D are his sureties. As between E and C, C is the principal debtor and D is his surety.",
+         "pdf_page": 13
+        }
+       ]
+      },
+      {
+       "id": "ni-1881/s39",
+       "kind": "section",
+       "number": "39",
+       "heading": "Suretyship",
+       "text": "When the holder of an accepted bill of exchange enters into any contract with the acceptor which, under section 134 or 135 of the Indian Contract Act, 1872 (9 of 1872), would discharge the other parties, the holder may expressly reserve his right to charge the other parties, and in such case they are not discharged.",
+       "pdf_page": 13
+      },
+      {
+       "id": "ni-1881/s40",
+       "kind": "section",
+       "number": "40",
+       "heading": "Discharge of indorser's liability",
+       "text": "Where the holder of a negotiable instrument, without the consent of the indorser, destroys or impairs the indorser’s remedy against a prior party, the indorser is discharged from liability to the holder to the same extent as if the instrument had been paid at maturity.",
+       "pdf_page": 13,
+       "children": [
+        {
+         "id": "ni-1881/s40/illustration-1",
+         "kind": "illustration",
+         "text": "A is the holder of a bill of exchange made payable to the order of B, which contains the following indorsements in blank:— First indorsement, “B”. Second indorsement, “Peter Williams”. Third indorsement, “Wright & Co.” Fourth indorsement. “John Rozario”. This bill A puts in suit against John Rozario and strikes out, without John Rozario's consent, the indorsements by Peter Williams and Wright & Co. A is not entitled to recover anything from John Rozario.",
+         "pdf_page": 13
+        }
+       ]
+      },
+      {
+       "id": "ni-1881/s41",
+       "kind": "section",
+       "number": "41",
+       "heading": "Acceptor bound, although, indorsement forged",
+       "text": "An acceptor of a bill of exchange already indorsed is not relieved from liability by reason that such indorsement is forged, if he knew or had reason to believe the indorsement to be forged when he accepted the bill.",
+       "pdf_page": 13
+      },
+      {
+       "id": "ni-1881/s42",
+       "kind": "section",
+       "number": "42",
+       "heading": "Acceptance of bill drawn in fictitious name",
+       "text": "An acceptor of a bill of exchange drawn in a fictitious name and payable to the drawer's order is not, by reason that such name is fictitious, relieved from liability to any holder in due course claiming under an indorsement by the same hand as the drawer's signature, and purporting to be made by the drawer.",
+       "pdf_page": 13
+      },
+      {
+       "id": "ni-1881/s43",
+       "kind": "section",
+       "number": "43",
+       "heading": "Negotiable instrument made, etc., without consideration",
+       "text": "A negotiable instrument made, drawn, accepted, indorsed or transferred without consideration, or for a consideration which fails, creates no obligation of payment between the parties to the transaction. But if any such party has transferred the instrument with or without indorsement to a holder for consideration, such holder, and every subsequent holder deriving title from him, may recover the amount due on such instrument from the transferor for consideration or any prior party thereto. Exception I.—No party for whose accommodation a negotiable instrument has been made, drawn, accepted or indorsed can, if he have paid the amount thereof, recover thereon such amount from any person who became a party to such instrument for his accommodation. Exception II.—No party to the instrument who has induced any other party to make, draw, accept, indorse or transfer the same to him for a consideration which he has failed to pay or perform in full shall recover thereon an amount exceeding the value of the consideration (if any) which he has actually paid or performed.",
        "pdf_page": 14
       },
       {
-       "id": "ni-1881/s44/illustration-1",
-       "kind": "illustration",
-       "text": "A draws a bill on B for Rs. 500 payable to the order of A, B accepts the bill, but subsequently dishonours, it by non-payment. A sues B on the bill, B proves that it was accepted for value as to Rs. 400, and as an accommodation to the plaintiff as to the residue. A can only recover Rs. 400.",
+       "id": "ni-1881/s44",
+       "kind": "section",
+       "number": "44",
+       "heading": "Partial absence or failure of money-consideration",
+       "text": "When the consideration for which a person signed a promissory note, bill of exchange or cheque consisted of money, and was originally absent in part or has subsequently failed in part, the sum which a holder standing in immediate relation with such signer is entitled to receive from him is proportionally reduced.",
+       "pdf_page": 14,
+       "children": [
+        {
+         "id": "ni-1881/s44/explanation-1",
+         "kind": "explanation",
+         "text": "The drawer of a bill of exchange stands in immediate relation with the acceptor. The maker of a promissory note, bill of exchange or cheque stands in immediate relation with the payee, and the indorser with his indorsee. Other signers may by agreement stand in immediate relation with a holder.",
+         "pdf_page": 14
+        },
+        {
+         "id": "ni-1881/s44/illustration-1",
+         "kind": "illustration",
+         "text": "A draws a bill on B for Rs. 500 payable to the order of A, B accepts the bill, but subsequently dishonours, it by non-payment. A sues B on the bill, B proves that it was accepted for value as to Rs. 400, and as an accommodation to the plaintiff as to the residue. A can only recover Rs. 400.",
+         "pdf_page": 14
+        }
+       ]
+      },
+      {
+       "id": "ni-1881/s45",
+       "kind": "section",
+       "number": "45",
+       "heading": "Partial failure of consideration not consisting of money",
+       "text": "Where a part of the consideration for which a person signed a promissory note, bill of exchange or cheque, though not consisting of money, is ascertainable in money without collateral enquiry, and there has been a failure of that part, the sum which a holder standing in immediate relation with such signer is entitled to receive from him is proportionally reduced.",
        "pdf_page": 14
+      },
+      {
+       "id": "ni-1881/s45a",
+       "kind": "section",
+       "number": "45A",
+       "heading": "Holder's right to duplicate of lost bill",
+       "text": "Where a bill of exchange has been lost before it is over-due, the person who was the holder of it may apply to the drawer to give him another bill of the same tenor, giving security to the drawer, if required, to indemnify him against all persons whatever in case the bill alleged to have been lost shall be found again. If the drawer on request as aforesaid refuses to give such duplicate bill, he may be compelled to do so.",
+       "pdf_page": 14,
+       "amendment_notes": [
+        "Ins. by Act 2 of 1885, s. 3."
+       ]
       }
-     ]
-    },
-    {
-     "id": "ni-1881/s45",
-     "kind": "section",
-     "number": "45",
-     "heading": "Partial failure of consideration not consisting of money",
-     "text": "Where a part of the consideration for which a person signed a promissory note, bill of exchange or cheque, though not consisting of money, is ascertainable in money without collateral enquiry, and there has been a failure of that part, the sum which a holder standing in immediate relation with such signer is entitled to receive from him is proportionally reduced.",
-     "pdf_page": 14
-    },
-    {
-     "id": "ni-1881/s45a",
-     "kind": "section",
-     "number": "45A",
-     "heading": "Holder's right to duplicate of lost bill",
-     "text": "Where a bill of exchange has been lost before it is over-due, the person who was the holder of it may apply to the drawer to give him another bill of the same tenor, giving security to the drawer, if required, to indemnify him against all persons whatever in case the bill alleged to have been lost shall be found again. If the drawer on request as aforesaid refuses to give such duplicate bill, he may be compelled to do so.",
-     "pdf_page": 14,
-     "amendment_notes": [
-      "Ins. by Act 2 of 1885, s. 3."
      ]
     }
    ]
@@ -2805,7 +2813,7 @@
       {
        "id": "ni-1881/s138/proviso-1",
        "kind": "proviso",
-       "text": "Provided that nothing contained in this section shall apply unless— (a) thecheque has been presented to the bank within a period of six months from the date on which it is drawn or within the period of its validity, whichever is earlier; (b) the payee or the holder in due course of the cheque, as the case may be, makes a demand for the payment of the said amount of money by giving a notice; in writing, to the drawer of the cheque, within thirty days of the receipt of information by him from the bank regarding the return of the cheque as unpaid; and (c) the drawer of such cheque fails to make the payment of the said amount of money to the payee or, as the case may be, to the holder in due course of the cheque, within fifteen days of the receipt of the said notice.",
+       "text": "Provided that nothing contained in this section shall apply unless— (a) the cheque has been presented to the bank within a period of six months from the date on which it is drawn or within the period of its validity, whichever is earlier; (b) the payee or the holder in due course of the cheque, as the case may be, makes a demand for the payment of the said amount of money by giving a notice; in writing, to the drawer of the cheque, within thirty days of the receipt of information by him from the bank regarding the return of the cheque as unpaid; and (c) the drawer of such cheque fails to make the payment of the said amount of money to the payee or, as the case may be, to the holder in due course of the cheque, within fifteen days of the receipt of the said notice.",
        "pdf_page": 28,
        "amendment_notes": [
         "Subs. by s. 7, ibid., for “within fifteen days” (w.e.f. 6-2-2003)."
@@ -2832,7 +2840,7 @@
      "kind": "section",
      "number": "140",
      "heading": "Defence which may not be allowed in any prosecution under section 138",
-     "text": "Itshall not be a defence in a prosecution for an offence under section 138 that the drawer had no reason to believe when he issued the cheque that the cheque may be dishonoured on presentment for the reasons stated in that section.",
+     "text": "It shall not be a defence in a prosecution for an offence under section 138 that the drawer had no reason to believe when he issued the cheque that the cheque may be dishonoured on presentment for the reasons stated in that section.",
      "pdf_page": 28
     },
     {

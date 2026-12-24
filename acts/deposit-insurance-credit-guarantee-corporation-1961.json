@@ -634,21 +634,19 @@
           "Subs. by Act 21 of 1976, s. 33, for “a banking company” (w.e.f. 26-9-1975).",
           "Ins. by Act 56 of 1968, s. 3 (w.e.f. 1-7-1971)."
          ]
-        }
-       ]
-      },
-      {
-       "id": "deposit-insurance-credit-guarantee-corporation-1961/s2/ia",
-       "kind": "clause",
-       "number": "ia",
-       "text": "any amount due on account of any deposit with any insured bank which has been specially exempted in this behalf by the Corporation with the previous approval of the Reserve Bank; or",
-       "pdf_page": 7,
-       "amendment_notes": [
-        "Ins. by Act 81 of 1985, s. 5 (w.e.f. 1-5-1986)."
-       ],
-       "children": [
+        },
         {
-         "id": "deposit-insurance-credit-guarantee-corporation-1961/s2/ia/ii",
+         "id": "deposit-insurance-credit-guarantee-corporation-1961/s2/g/ia",
+         "kind": "subclause",
+         "number": "ia",
+         "text": "any amount due on account of any deposit with any insured bank which has been specially exempted in this behalf by the Corporation with the previous approval of the Reserve Bank; or",
+         "pdf_page": 7,
+         "amendment_notes": [
+          "Ins. by Act 81 of 1985, s. 5 (w.e.f. 1-5-1986)."
+         ]
+        },
+        {
+         "id": "deposit-insurance-credit-guarantee-corporation-1961/s2/g/ii",
          "kind": "subclause",
          "number": "ii",
          "text": "any amount due on account of any deposit received outside India;",
@@ -744,52 +742,52 @@
           "Subs. by Act 19 of 1988, s. 3 and Second Schedule, for “corresponding new bank or a banking company” (w.e.f. 31-3-1988).",
           "Ins. by Act 1 of 1984, s. 56 (w.e.f. 1-7-1971).",
           "Ins. by Act 21 of 1976, s. 33 (w.e.f. 26-9-1975)."
+         ],
+         "children": [
+          {
+           "id": "deposit-insurance-credit-guarantee-corporation-1961/s2/hha/i/i",
+           "kind": "paragraph",
+           "number": "i",
+           "text": "a banking company referred to in clause (a) or clause (b) of sub-section (1) of section 13, or",
+           "pdf_page": 8,
+           "amendment_notes": [
+            "Subs. by s. 56, ibid., for, sub-clause (i) (w.e.f. 19-7-1969)."
+           ]
+          },
+          {
+           "id": "deposit-insurance-credit-guarantee-corporation-1961/s2/hha/i/ia",
+           "kind": "paragraph",
+           "number": "ia",
+           "text": "a corresponding new bank to which the provisions of clause (a) of sub-section (1) of section 13 apply, or",
+           "pdf_page": 8
+          }
          ]
         },
         {
-         "id": "deposit-insurance-credit-guarantee-corporation-1961/s2/hha/i-2",
-         "kind": "subclause",
-         "number": "i",
-         "text": "a banking company referred to in clause (a) or clause (b) of sub-section (1) of section 13, or",
-         "pdf_page": 8,
-         "amendment_notes": [
-          "Subs. by s. 56, ibid., for, sub-clause (i) (w.e.f. 19-7-1969)."
-         ]
-        }
-       ]
-      },
-      {
-       "id": "deposit-insurance-credit-guarantee-corporation-1961/s2/ia-2",
-       "kind": "clause",
-       "number": "ia",
-       "text": "a corresponding new bank to which the provisions of clause (a) of sub-section (1) of section 13 apply, or",
-       "pdf_page": 8,
-       "children": [
-        {
-         "id": "deposit-insurance-credit-guarantee-corporation-1961/s2/ia-2/ii",
+         "id": "deposit-insurance-credit-guarantee-corporation-1961/s2/hha/ii",
          "kind": "subclause",
          "number": "ii",
          "text": "a co-operative bank referred to in clause (a) or clause (b) of section 13C,] the registration whereof has been cancelled under section 13, or, as the case may be, under section 13C;]",
          "pdf_page": 8
+        },
+        {
+         "id": "deposit-insurance-credit-guarantee-corporation-1961/s2/hha/j",
+         "kind": "subclause",
+         "number": "j",
+         "text": "”insured deposit” means the deposit or any portion thereof the repayment whereof is insured by the Corporation under the provisions of this Act;",
+         "pdf_page": 8
+        },
+        {
+         "id": "deposit-insurance-credit-guarantee-corporation-1961/s2/hha/k",
+         "kind": "subclause",
+         "number": "k",
+         "text": "“new banking company” means a banking company which begins to transact the business of banking after the commencement of this Act under a licence granted to it under section 22 the Banking Regulation Act, 1949 (10 of 1949) ;",
+         "pdf_page": 8,
+         "amendment_notes": [
+          "Subs. by Act 56 of 1968, s. 2, for “the Banking Companies Act, 1949” (w.e.f. 1-7-1971).",
+          "The words and figures “, and includes any banking institution notified under section 51 of the said Act after such commencement” omitted by Act 1 of 1984, s. 56 (w.e.f. 15-2-1984)."
+         ]
         }
-       ]
-      },
-      {
-       "id": "deposit-insurance-credit-guarantee-corporation-1961/s2/j",
-       "kind": "clause",
-       "number": "j",
-       "text": "”insured deposit” means the deposit or any portion thereof the repayment whereof is insured by the Corporation under the provisions of this Act;",
-       "pdf_page": 8
-      },
-      {
-       "id": "deposit-insurance-credit-guarantee-corporation-1961/s2/k",
-       "kind": "clause",
-       "number": "k",
-       "text": "“new banking company” means a banking company which begins to transact the business of banking after the commencement of this Act under a licence granted to it under section 22 the Banking Regulation Act, 1949 (10 of 1949) ;",
-       "pdf_page": 8,
-       "amendment_notes": [
-        "Subs. by Act 56 of 1968, s. 2, for “the Banking Companies Act, 1949” (w.e.f. 1-7-1971).",
-        "The words and figures “, and includes any banking institution notified under section 51 of the said Act after such commencement” omitted by Act 1 of 1984, s. 56 (w.e.f. 15-2-1984)."
        ]
       },
       {
@@ -1090,7 +1088,7 @@
        "id": "deposit-insurance-credit-guarantee-corporation-1961/s6/4",
        "kind": "subsection",
        "number": "4",
-       "text": "If a director nominated under clause (d) ofsub-section (1)—",
+       "text": "If a director nominated under clause (d) of sub-section (1)—",
        "pdf_page": 10,
        "children": [
         {
@@ -1293,7 +1291,7 @@
        "id": "deposit-insurance-credit-guarantee-corporation-1961/s13/1",
        "kind": "subsection",
        "number": "1",
-       "text": "The registration of a banking company as an insured bank shall stand cancelled on the occurrence of any ofthe following events, namely:—",
+       "text": "The registration of a banking company as an insured bank shall stand cancelled on the occurrence of any of the following events, namely:—",
        "pdf_page": 12,
        "amendment_notes": [
         "Section 13 re-numbered as sub-section (1) thereof by Act 5 of 1970, s. 20 (w.e.f. 19-7-1969)."
@@ -1880,14 +1878,7 @@
        "id": "deposit-insurance-credit-guarantee-corporation-1961/s17/1",
        "kind": "subsection",
        "number": "1",
-       "text": "Where an insured bank has been ordered to be wound up or to be taken into liquidation and a liquidator, by whatever name called, has been appointed in respect thereof, the liquidator shall, with the lest possible delay and in any case not later than three months from the date of his assuming charge of office, furnish to the Corporation a list in such form and manner as may be specified by the Corporation showing separately the deposits in respect of each depositor and the amounts of set off referred to in sub-section",
-       "pdf_page": 16
-      },
-      {
-       "id": "deposit-insurance-credit-guarantee-corporation-1961/s17/3",
-       "kind": "subsection",
-       "number": "3",
-       "text": "of section 16.",
+       "text": "Where an insured bank has been ordered to be wound up or to be taken into liquidation and a liquidator, by whatever name called, has been appointed in respect thereof, the liquidator shall, with the lest possible delay and in any case not later than three months from the date of his assuming charge of office, furnish to the Corporation a list in such form and manner as may be specified by the Corporation showing separately the deposits in respect of each depositor and the amounts of set off referred to in sub-section (3) of section 16.",
        "pdf_page": 16
       },
       {
@@ -1924,7 +1915,7 @@
        ]
       },
       {
-       "id": "deposit-insurance-credit-guarantee-corporation-1961/s17/3-2",
+       "id": "deposit-insurance-credit-guarantee-corporation-1961/s17/3",
        "kind": "subsection",
        "number": "3",
        "text": "Where the Corporation pays under sub-section (2), any amount in respect of the deposit of a depositor to the liquidator, the liquidator shall pay or cause to be paid that amount to the depositor and any expenses incurred by the liquidator in making such payment shall be treated as expenses incurred in the winding up of the insured bank.",
@@ -2740,7 +2731,7 @@
        "id": "deposit-insurance-credit-guarantee-corporation-1961/s35/1",
        "kind": "subsection",
        "number": "1",
-       "text": "The Corporation shall have free access to all such records of an insured bank or a credit institution perusal where ofmay appear to the Corporation to the necessary for the discharge of its functions under this Act.",
+       "text": "The Corporation shall have free access to all such records of an insured bank or a credit institution perusal where of may appear to the Corporation to the necessary for the discharge of its functions under this Act.",
        "pdf_page": 22,
        "amendment_notes": [
         "Ins. by Act 21 of 1978, s. 8 (w.e.f. 15-7-1978)."
@@ -2781,7 +2772,7 @@
        "id": "deposit-insurance-credit-guarantee-corporation-1961/s36/2",
        "kind": "subsection",
        "number": "2",
-       "text": "The provisions of sub-section (2) and sub-section (3) of section 35 ofthe Banking Regulation Act, 1949 (10 of 1949) shall apply to an inspection or investigation under sub-section (1) as they apply to an inspection under that section.",
+       "text": "The provisions of sub-section (2) and sub-section (3) of section 35 of the Banking Regulation Act, 1949 (10 of 1949) shall apply to an inspection or investigation under sub-section (1) as they apply to an inspection under that section.",
        "pdf_page": 22,
        "amendment_notes": [
         "Subs. by s. 2, ibid., for “the Banking Companies Act, 1949” (w.e.f. 1-7-1971)."
@@ -2945,14 +2936,14 @@
        "id": "deposit-insurance-credit-guarantee-corporation-1961/s43a/a",
        "kind": "clause",
        "number": "a",
-       "text": "shall not extend to an International Financial Services Centre set up under sub-section (1) ofsection of the Special Economic Zones Act, 2005 (28 of 2005);",
+       "text": "shall not extend to an International Financial Services Centre set up under sub-section (1) of section of the Special Economic Zones Act, 2005 (28 of 2005);",
        "pdf_page": 23
       },
       {
        "id": "deposit-insurance-credit-guarantee-corporation-1961/s43a/b",
        "kind": "clause",
        "number": "b",
-       "text": "shall be exercisable by the International Financial Services Centres Authority established under sub-section (1) ofsection 4 of the International Financial Services Centres Authority Act, 2019, in so far as regulation of financial products, financial services and financial institutions that are permitted in the International Financial Services Centres are concerned.",
+       "text": "shall be exercisable by the International Financial Services Centres Authority established under sub-section (1) of section 4 of the International Financial Services Centres Authority Act, 2019, in so far as regulation of financial products, financial services and financial institutions that are permitted in the International Financial Services Centres are concerned.",
        "pdf_page": 23
       }
      ]

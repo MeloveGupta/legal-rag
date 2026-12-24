@@ -228,85 +228,87 @@
          "kind": "paragraph",
          "number": "II",
          "text": "in relation to services or technology,—",
-         "pdf_page": 5
-        },
-        {
-         "id": "foreign-trade-development-regulation-1992/s2/e/i-2",
-         "kind": "subclause",
-         "number": "i",
-         "text": "supplying, services or technology—",
          "pdf_page": 5,
          "children": [
           {
-           "id": "foreign-trade-development-regulation-1992/s2/e/i-2/a",
+           "id": "foreign-trade-development-regulation-1992/s2/e/ii/i",
            "kind": "paragraph",
-           "number": "A",
-           "text": "from the territory of another country into the territory of India;",
-           "pdf_page": 5
-          },
-          {
-           "id": "foreign-trade-development-regulation-1992/s2/e/i-2/b",
-           "kind": "paragraph",
-           "number": "B",
-           "text": "in the territory of another country to an Indian service consumer;",
-           "pdf_page": 5
-          },
-          {
-           "id": "foreign-trade-development-regulation-1992/s2/e/i-2/c",
-           "kind": "paragraph",
-           "number": "C",
-           "text": "by a service supplier of another country, through commercial presence in India;",
-           "pdf_page": 5
-          },
-          {
-           "id": "foreign-trade-development-regulation-1992/s2/e/i-2/d",
-           "kind": "paragraph",
-           "number": "D",
-           "text": "by a service supplier of another country, through presence of their natural persons in India;",
-           "pdf_page": 5
-          }
-         ]
-        },
-        {
-         "id": "foreign-trade-development-regulation-1992/s2/e/ii-2",
-         "kind": "subclause",
-         "number": "ii",
-         "text": "supplying, services or technology—",
-         "pdf_page": 5,
-         "children": [
-          {
-           "id": "foreign-trade-development-regulation-1992/s2/e/ii-2/a",
-           "kind": "paragraph",
-           "number": "A",
-           "text": "from India into the territory of any other country;",
-           "pdf_page": 5
-          },
-          {
-           "id": "foreign-trade-development-regulation-1992/s2/e/ii-2/b",
-           "kind": "paragraph",
-           "number": "B",
-           "text": "in India to the service consumer of any other country;",
-           "pdf_page": 5
-          },
-          {
-           "id": "foreign-trade-development-regulation-1992/s2/e/ii-2/c",
-           "kind": "paragraph",
-           "number": "C",
-           "text": "by a service supplier of India, through commercial presence in the territory of any other country;",
-           "pdf_page": 5
-          },
-          {
-           "id": "foreign-trade-development-regulation-1992/s2/e/ii-2/d",
-           "kind": "paragraph",
-           "number": "D",
-           "text": "by a service supplier of India, through presence of Indian natural persons in the territory of any other country:",
-           "pdf_page": 6,
+           "number": "i",
+           "text": "supplying, services or technology—",
+           "pdf_page": 5,
            "children": [
             {
-             "id": "foreign-trade-development-regulation-1992/s2/e/ii-2/d/proviso-1",
-             "kind": "proviso",
-             "text": "Provided that “import” and “export” in relation to the goods, services and technology regarding Special Economic Zone or between two Special Economic Zones shall be governed in accordance with the provisions contained in the Special Economic Zones Act, 2005 (28 of 2005).",
-             "pdf_page": 6
+             "id": "foreign-trade-development-regulation-1992/s2/e/ii/i/a",
+             "kind": "paragraph",
+             "number": "A",
+             "text": "from the territory of another country into the territory of India;",
+             "pdf_page": 5
+            },
+            {
+             "id": "foreign-trade-development-regulation-1992/s2/e/ii/i/b",
+             "kind": "paragraph",
+             "number": "B",
+             "text": "in the territory of another country to an Indian service consumer;",
+             "pdf_page": 5
+            },
+            {
+             "id": "foreign-trade-development-regulation-1992/s2/e/ii/i/c",
+             "kind": "paragraph",
+             "number": "C",
+             "text": "by a service supplier of another country, through commercial presence in India;",
+             "pdf_page": 5
+            },
+            {
+             "id": "foreign-trade-development-regulation-1992/s2/e/ii/i/d",
+             "kind": "paragraph",
+             "number": "D",
+             "text": "by a service supplier of another country, through presence of their natural persons in India;",
+             "pdf_page": 5
+            }
+           ]
+          },
+          {
+           "id": "foreign-trade-development-regulation-1992/s2/e/ii/ii",
+           "kind": "paragraph",
+           "number": "ii",
+           "text": "supplying, services or technology—",
+           "pdf_page": 5,
+           "children": [
+            {
+             "id": "foreign-trade-development-regulation-1992/s2/e/ii/ii/a",
+             "kind": "paragraph",
+             "number": "A",
+             "text": "from India into the territory of any other country;",
+             "pdf_page": 5
+            },
+            {
+             "id": "foreign-trade-development-regulation-1992/s2/e/ii/ii/b",
+             "kind": "paragraph",
+             "number": "B",
+             "text": "in India to the service consumer of any other country;",
+             "pdf_page": 5
+            },
+            {
+             "id": "foreign-trade-development-regulation-1992/s2/e/ii/ii/c",
+             "kind": "paragraph",
+             "number": "C",
+             "text": "by a service supplier of India, through commercial presence in the territory of any other country;",
+             "pdf_page": 5
+            },
+            {
+             "id": "foreign-trade-development-regulation-1992/s2/e/ii/ii/d",
+             "kind": "paragraph",
+             "number": "D",
+             "text": "by a service supplier of India, through presence of Indian natural persons in the territory of any other country:",
+             "pdf_page": 6,
+             "children": [
+              {
+               "id": "foreign-trade-development-regulation-1992/s2/e/ii/ii/d/proviso-1",
+               "kind": "proviso",
+               "text": "Provided that “import” and “export” in relation to the goods, services and technology regarding Special Economic Zone or between two Special Economic Zones shall be governed in accordance with the provisions contained in the Special Economic Zones Act, 2005 (28 of 2005).",
+               "pdf_page": 6
+              }
+             ]
             }
            ]
           }
@@ -727,7 +729,7 @@
        "id": "foreign-trade-development-regulation-1992/s9a/1",
        "kind": "subsection",
        "number": "1",
-       "text": "If the Central Government, after conducting such enquiry as it deems fit, is satisfied that any goods are imported into India in such increased quantities and under such conditions as to cause or threaten to cause serious injury to domestic industry, it may, by notification in the Official Gazette, impose such quantitative restrictions on the import ofsuch goods as it may deem fit:",
+       "text": "If the Central Government, after conducting such enquiry as it deems fit, is satisfied that any goods are imported into India in such increased quantities and under such conditions as to cause or threaten to cause serious injury to domestic industry, it may, by notification in the Official Gazette, impose such quantitative restrictions on the import of such goods as it may deem fit:",
        "pdf_page": 9,
        "children": [
         {
@@ -1007,7 +1009,7 @@
      "text": "All sums realised by way of penalties under this Act shall be credited to the Consolidated Fund of India.",
      "pdf_page": 11,
      "amendment_notes": [
-      "Ins. by Act 25 of2010, s. 13 (w.e.f. 27-8-2010)."
+      "Ins. by Act 25 of 2010, s. 13 (w.e.f. 27-8-2010)."
      ]
     },
     {
@@ -1429,7 +1431,7 @@
        "id": "foreign-trade-development-regulation-1992/s19/2",
        "kind": "subsection",
        "number": "2",
-       "text": "In particular, and without prejudice to the generality of the foregoing power, such rules may provide for all or any ofthe following matters, namely:—",
+       "text": "In particular, and without prejudice to the generality of the foregoing power, such rules may provide for all or any of the following matters, namely:—",
        "pdf_page": 15,
        "children": [
         {
@@ -1443,7 +1445,7 @@
          "id": "foreign-trade-development-regulation-1992/s19/2/b",
          "kind": "clause",
          "number": "b",
-         "text": "the exceptions subject to which and the person or class of persons in respect of whom fees may be levied and the manner in which a licence, certificate, scrip or any instrument bestowing financial or fiscal benefits may be granted or renewed under sub-section (1) ofsection 9;",
+         "text": "the exceptions subject to which and the person or class of persons in respect of whom fees may be levied and the manner in which a licence, certificate, scrip or any instrument bestowing financial or fiscal benefits may be granted or renewed under sub-section (1) of section 9;",
          "pdf_page": 15,
          "amendment_notes": [
           "Subs. by Act 25 of 2010, s. 21, for “licence” (w.e.f. 27-8-2010)."

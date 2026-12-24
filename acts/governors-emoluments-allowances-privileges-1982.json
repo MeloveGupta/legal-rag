@@ -210,7 +210,7 @@
    "kind": "section",
    "number": "3",
    "heading": "Emoluments",
-   "text": "There shall be paid to every Governor emoluments at the rate of rupees three lakh fifty thousand permensem:",
+   "text": "There shall be paid to every Governor emoluments at the rate of rupees three lakh fifty thousand per mensem:",
    "pdf_page": 4,
    "amendment_notes": [
     "Subs. by s. 3, ibid., for “rupees thirty-six thousand per mensem” (w.e.f.1-1-2006).",
@@ -366,56 +366,58 @@
      "kind": "subclause",
      "number": "ii",
      "text": "paid, subject to any rules made in this behalf, such amount, as the President may, by general or special order, determine by way of the following, namely:—",
-     "pdf_page": 6
-    },
-    {
-     "id": "governors-emoluments-allowances-privileges-1982/s11/a",
-     "kind": "clause",
-     "number": "a",
-     "text": "entertainment allowance;",
-     "pdf_page": 6
-    },
-    {
-     "id": "governors-emoluments-allowances-privileges-1982/s11/b",
-     "kind": "clause",
-     "number": "b",
-     "text": "hospitality grant;",
-     "pdf_page": 6
-    },
-    {
-     "id": "governors-emoluments-allowances-privileges-1982/s11/c",
-     "kind": "clause",
-     "number": "c",
-     "text": "household establishment expenses;",
-     "pdf_page": 6
-    },
-    {
-     "id": "governors-emoluments-allowances-privileges-1982/s11/d",
-     "kind": "clause",
-     "number": "d",
-     "text": "office expenses;",
-     "pdf_page": 6
-    },
-    {
-     "id": "governors-emoluments-allowances-privileges-1982/s11/e",
-     "kind": "clause",
-     "number": "e",
-     "text": "contract allowance, i.e., an allowance for miscellaneous expenses;",
-     "pdf_page": 6
-    },
-    {
-     "id": "governors-emoluments-allowances-privileges-1982/s11/f",
-     "kind": "clause",
-     "number": "f",
-     "text": "tour expenses; and",
-     "pdf_page": 6
-    },
-    {
-     "id": "governors-emoluments-allowances-privileges-1982/s11/g",
-     "kind": "clause",
-     "number": "g",
-     "text": "such other allowances or expenses as may be provided for by rules.",
-     "pdf_page": 6
+     "pdf_page": 6,
+     "children": [
+      {
+       "id": "governors-emoluments-allowances-privileges-1982/s11/ii/a",
+       "kind": "paragraph",
+       "number": "a",
+       "text": "entertainment allowance;",
+       "pdf_page": 6
+      },
+      {
+       "id": "governors-emoluments-allowances-privileges-1982/s11/ii/b",
+       "kind": "paragraph",
+       "number": "b",
+       "text": "hospitality grant;",
+       "pdf_page": 6
+      },
+      {
+       "id": "governors-emoluments-allowances-privileges-1982/s11/ii/c",
+       "kind": "paragraph",
+       "number": "c",
+       "text": "household establishment expenses;",
+       "pdf_page": 6
+      },
+      {
+       "id": "governors-emoluments-allowances-privileges-1982/s11/ii/d",
+       "kind": "paragraph",
+       "number": "d",
+       "text": "office expenses;",
+       "pdf_page": 6
+      },
+      {
+       "id": "governors-emoluments-allowances-privileges-1982/s11/ii/e",
+       "kind": "paragraph",
+       "number": "e",
+       "text": "contract allowance, i.e., an allowance for miscellaneous expenses;",
+       "pdf_page": 6
+      },
+      {
+       "id": "governors-emoluments-allowances-privileges-1982/s11/ii/f",
+       "kind": "paragraph",
+       "number": "f",
+       "text": "tour expenses; and",
+       "pdf_page": 6
+      },
+      {
+       "id": "governors-emoluments-allowances-privileges-1982/s11/ii/g",
+       "kind": "paragraph",
+       "number": "g",
+       "text": "such other allowances or expenses as may be provided for by rules.",
+       "pdf_page": 6
+      }
+     ]
     }
    ]
   },

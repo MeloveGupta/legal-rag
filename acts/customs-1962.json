@@ -842,7 +842,7 @@
   },
   {
    "number": "127G",
-   "heading": "Inspection, etc., ofreports"
+   "heading": "Inspection, etc., of reports"
   },
   {
    "number": "127H",
@@ -1922,7 +1922,7 @@
      "id": "customs-1962/s4",
      "kind": "section",
      "number": "4",
-     "heading": "Appointment of officers ofcustoms",
+     "heading": "Appointment of officers of customs",
      "pdf_page": 18,
      "children": [
       {
@@ -2369,7 +2369,7 @@
          "id": "customs-1962/s11/2/q",
          "kind": "clause",
          "number": "q",
-         "text": "the fulfilment of obligations under the Charter of the United Nations for the maintenance ofinternational peace and security;",
+         "text": "the fulfilment of obligations under the Charter of the United Nations for the maintenance of international peace and security;",
          "pdf_page": 20
         },
         {
@@ -2548,30 +2548,30 @@
        "kind": "subclause",
        "number": "i",
        "text": "unless such goods are accompanied by,—",
-       "pdf_page": 22
-      },
-      {
-       "id": "customs-1962/s11d/a",
-       "kind": "clause",
-       "number": "a",
-       "text": "the voucher referred to in section 11F or the memorandum referred to in sub-section (2) of section 11G, as the case may be, or",
-       "pdf_page": 22
-      },
-      {
-       "id": "customs-1962/s11d/b",
-       "kind": "clause",
-       "number": "b",
-       "text": "in the case of a person who has himself imported any goods, any evidence showing clearance of such goods by the Customs Authorities; and",
        "pdf_page": 22,
        "children": [
         {
-         "id": "customs-1962/s11d/b/ii",
-         "kind": "subclause",
-         "number": "ii",
-         "text": "unless he has taken, before acquiring such goods from a person other than a dealer having a fixed place of business, such reasonable steps as may be specified by rules made in this behalf, to ensure that the goods so acquired by him are not goods which have been illegally imported.",
+         "id": "customs-1962/s11d/i/a",
+         "kind": "paragraph",
+         "number": "a",
+         "text": "the voucher referred to in section 11F or the memorandum referred to in sub-section (2) of section 11G, as the case may be, or",
+         "pdf_page": 22
+        },
+        {
+         "id": "customs-1962/s11d/i/b",
+         "kind": "paragraph",
+         "number": "b",
+         "text": "in the case of a person who has himself imported any goods, any evidence showing clearance of such goods by the Customs Authorities; and",
          "pdf_page": 22
         }
        ]
+      },
+      {
+       "id": "customs-1962/s11d/ii",
+       "kind": "subclause",
+       "number": "ii",
+       "text": "unless he has taken, before acquiring such goods from a person other than a dealer having a fixed place of business, such reasonable steps as may be specified by rules made in this behalf, to ensure that the goods so acquired by him are not goods which have been illegally imported.",
+       "pdf_page": 22
       }
      ]
     },
@@ -3002,7 +3002,7 @@
       {
        "id": "customs-1962/s14/explanation-1",
        "kind": "explanation",
-       "text": "For the purposes of this section— (a) “rate of exchange” means the rate of exchange— (i) determined by the Board, or (ii) ascertained in such manner as the Board may direct, for the conversion of Indian currency into foreign currency or foreign currency into Indian currency; (b) “foreign currency” and “Indian currency” have the meanings respectively assigned to them in clause (m) and clause (q) of section 2 of the Foreign Exchange Management Act, 1999 (42 of1999).",
+       "text": "For the purposes of this section— (a) “rate of exchange” means the rate of exchange— (i) determined by the Board, or (ii) ascertained in such manner as the Board may direct, for the conversion of Indian currency into foreign currency or foreign currency into Indian currency; (b) “foreign currency” and “Indian currency” have the meanings respectively assigned to them in clause (m) and clause (q) of section 2 of the Foreign Exchange Management Act, 1999 (42 of 1999).",
        "pdf_page": 26
       }
      ]
@@ -3384,7 +3384,7 @@
       {
        "id": "customs-1962/s19/proviso-1",
        "kind": "proviso",
-       "text": "Provided that, — (a) accessories of, and spare parts or maintenance and repairing implements for, any article which satisfy the conditions specified in the rules made in this behalf shall be chargeable at the same rate of duty as that article; (b) ifthe importer produces evidence to the satisfaction of the proper officer or the evidence is available regarding the value of any of the articles liable to different rates of duty, such article shall be chargeable to duty separately at the rate applicable to it.",
+       "text": "Provided that, — (a) accessories of, and spare parts or maintenance and repairing implements for, any article which satisfy the conditions specified in the rules made in this behalf shall be chargeable at the same rate of duty as that article; (b) if the importer produces evidence to the satisfaction of the proper officer or the evidence is available regarding the value of any of the articles liable to different rates of duty, such article shall be chargeable to duty separately at the rate applicable to it.",
        "pdf_page": 29,
        "amendment_notes": [
         "Ins. by Act 8 of 2011, s. 40 (w.e.f. 8-4-2011)."
@@ -3852,7 +3852,7 @@
         {
          "id": "customs-1962/s26a/2/explanation-1",
          "kind": "explanation",
-         "text": "For the purposes of this sub-section, “relevant date” means, — (a) in cases where the goods are exported out of India, the date on which the proper officer makes an order permitting clearance and loading of goods for exportation under section 51; (b) in cases where the title to the goods is relinquished, the date of such relinquishment; (c) in cases where the goods are destroyed or rendered commercially valueless, the date ofsuch destruction or rendering of goods commercially valueless.",
+         "text": "For the purposes of this sub-section, “relevant date” means, — (a) in cases where the goods are exported out of India, the date on which the proper officer makes an order permitting clearance and loading of goods for exportation under section 51; (b) in cases where the title to the goods is relinquished, the date of such relinquishment; (c) in cases where the goods are destroyed or rendered commercially valueless, the date of such destruction or rendering of goods commercially valueless.",
          "pdf_page": 33
         }
        ]
@@ -3940,7 +3940,7 @@
        "id": "customs-1962/s27/1a",
        "kind": "subsection",
        "number": "1A",
-       "text": "The application under sub-section (1) shall be accompanied by such documentary or other evidence (including the documents referred to in section 28C) as the applicant may furnish to establish that the amount of duty or interest, in relation to which such refund is claimed was collected from, or paid by him and the incidence of such duty or interest, has not been passed on by him to any otherperson.",
+       "text": "The application under sub-section (1) shall be accompanied by such documentary or other evidence (including the documents referred to in section 28C) as the applicant may furnish to establish that the amount of duty or interest, in relation to which such refund is claimed was collected from, or paid by him and the incidence of such duty or interest, has not been passed on by him to any other person.",
        "pdf_page": 34
       },
       {
@@ -3954,7 +3954,7 @@
          "id": "customs-1962/s27/1b/a",
          "kind": "clause",
          "number": "a",
-         "text": "in the case of goods which are exempt from payment of duty by a special order issued under sub-section (2) of section 25, the limitation of one year shall be computed from the date ofissue of such order;",
+         "text": "in the case of goods which are exempt from payment of duty by a special order issued under sub-section (2) of section 25, the limitation of one year shall be computed from the date of issue of such order;",
          "pdf_page": 34
         },
         {
@@ -4170,19 +4170,10 @@
        "id": "customs-1962/s28/3",
        "kind": "subsection",
        "number": "3",
-       "text": "Where the proper officer is of the opinion that the amount paid under clause (b) of sub-section (1) falls short of the amount actually payable, then, he shall proceed to issue the notice as provided for in clause",
+       "text": "Where the proper officer is of the opinion that the amount paid under clause (b) of sub-section (1) falls short of the amount actually payable, then, he shall proceed to issue the notice as provided for in clause (a) of that sub-section in respect of such amount which falls short of the amount actually payable in the manner specified under that sub-section and the period of two years shall be computed from the date of receipt of information under sub-section (2).",
        "pdf_page": 37,
-       "children": [
-        {
-         "id": "customs-1962/s28/3/a",
-         "kind": "clause",
-         "number": "a",
-         "text": "of that sub-section in respect of such amount which falls short of the amount actually payable in the manner specified under that sub-section and the period of two years shall be computed from the date of receipt of information under sub-section (2).",
-         "pdf_page": 37,
-         "amendment_notes": [
-          "Subs. by Act 28 of 2016, s. 120, for “one year” (w.e.f. 14-5-2016)."
-         ]
-        }
+       "amendment_notes": [
+        "Subs. by Act 28 of 2016, s. 120, for “one year” (w.e.f. 14-5-2016)."
        ]
       },
       {
@@ -5195,7 +5186,7 @@
      "kind": "section",
      "number": "28G",
      "heading": "Vacancies, etc., not to invalidate proceedings",
-     "text": "Omitted by the Finance Act (7 of2017), s. 95 (w.e.f. 31-3-2017).",
+     "text": "Omitted by the Finance Act (7 of 2017), s. 95 (w.e.f. 31-3-2017).",
      "pdf_page": 47,
      "status": "omitted"
     },
@@ -5473,7 +5464,7 @@
         {
          "id": "customs-1962/s28j/2/proviso-1",
          "kind": "proviso",
-         "text": "Provided that in respect of any advance ruling in force on the date on which the Finance Bill, 2022 receives the assent of the President, the said period of three years shall be reckoned from the date on which the said Finance Bill receives the assent ofthe President.",
+         "text": "Provided that in respect of any advance ruling in force on the date on which the Finance Bill, 2022 receives the assent of the President, the said period of three years shall be reckoned from the date on which the said Finance Bill receives the assent of the President.",
          "pdf_page": 49
         }
        ]
@@ -5957,7 +5948,7 @@
        "id": "customs-1962/s40/a",
        "kind": "clause",
        "number": "a",
-       "text": "of export goods, other than baggage and mail bags, unless a shipping bill or bill of export or a bill oftranshipment, as the case may be, duly passed by the proper officer, has been handed over to him by the exporter;",
+       "text": "of export goods, other than baggage and mail bags, unless a shipping bill or bill of export or a bill of transhipment, as the case may be, duly passed by the proper officer, has been handed over to him by the exporter;",
        "pdf_page": 53
       },
       {
@@ -6106,7 +6097,7 @@
          "id": "customs-1962/s42/2/c",
          "kind": "clause",
          "number": "c",
-         "text": "the shipping bills or bills of export, the bills oftranshipment, if any, and such other documents as the proper officer may require have been delivered to him;",
+         "text": "the shipping bills or bills of export, the bills of transhipment, if any, and such other documents as the proper officer may require have been delivered to him;",
          "pdf_page": 54
         },
         {
@@ -6206,483 +6197,499 @@
      "kind": "section",
      "number": "44",
      "heading": "Chapter not to apply to baggage and postal articles",
-     "text": "The provisions of this Chapter shall not apply to (a) baggage, and (b) goods imported or to be exported by post. Clearance of Imported goods",
+     "text": "The provisions of this Chapter shall not apply to (a) baggage, and (b) goods imported or to be exported by post.",
      "pdf_page": 55
     },
     {
-     "id": "customs-1962/s45",
-     "kind": "section",
-     "number": "45",
-     "heading": "Restrictions on custody and removal of imported goods",
+     "id": "customs-1962/heading-1",
+     "kind": "heading",
+     "heading": "Clearance of Imported goods",
      "pdf_page": 55,
      "children": [
       {
-       "id": "customs-1962/s45/1",
-       "kind": "subsection",
-       "number": "1",
-       "text": "Save as otherwise provided in any law for the time being in force, all imported goods unloaded in a customs area shall remain in the custody of such person as may be approved by the Principal Commissioner of Customs or Commissioner of Customs until they are cleared for home consumption or are warehoused or are transhipped in accordance with the provisions of Chapter VIII.",
-       "pdf_page": 55,
-       "amendment_notes": [
-        "Subs. by Act 25 of 2014, s. 78, for “Commissioner of Customs” (w.e.f. 6-8-2014)."
-       ]
-      },
-      {
-       "id": "customs-1962/s45/2",
-       "kind": "subsection",
-       "number": "2",
-       "text": "The person having custody of any imported goods in a customs area, whether under the provisions of sub-section (1) or under any law for the time being in force,—",
+       "id": "customs-1962/s45",
+       "kind": "section",
+       "number": "45",
+       "heading": "Restrictions on custody and removal of imported goods",
        "pdf_page": 55,
        "children": [
         {
-         "id": "customs-1962/s45/2/a",
-         "kind": "clause",
-         "number": "a",
-         "text": "shall keep a record of such goods and send a copy thereof to the proper officer;",
-         "pdf_page": 55
-        },
-        {
-         "id": "customs-1962/s45/2/b",
-         "kind": "clause",
-         "number": "b",
-         "text": "shall not permit such goods to be removed from the customs area or otherwise dealt with, except under and in accordance with the permission in writing of the proper officer or in such manner as may be prescribed.",
+         "id": "customs-1962/s45/1",
+         "kind": "subsection",
+         "number": "1",
+         "text": "Save as otherwise provided in any law for the time being in force, all imported goods unloaded in a customs area shall remain in the custody of such person as may be approved by the Principal Commissioner of Customs or Commissioner of Customs until they are cleared for home consumption or are warehoused or are transhipped in accordance with the provisions of Chapter VIII.",
          "pdf_page": 55,
          "amendment_notes": [
-          "Ins. by Act 13 of 2018, s. 75 (w.e.f. 28-3-2018)."
+          "Subs. by Act 25 of 2014, s. 78, for “Commissioner of Customs” (w.e.f. 6-8-2014)."
+         ]
+        },
+        {
+         "id": "customs-1962/s45/2",
+         "kind": "subsection",
+         "number": "2",
+         "text": "The person having custody of any imported goods in a customs area, whether under the provisions of sub-section (1) or under any law for the time being in force,—",
+         "pdf_page": 55,
+         "children": [
+          {
+           "id": "customs-1962/s45/2/a",
+           "kind": "clause",
+           "number": "a",
+           "text": "shall keep a record of such goods and send a copy thereof to the proper officer;",
+           "pdf_page": 55
+          },
+          {
+           "id": "customs-1962/s45/2/b",
+           "kind": "clause",
+           "number": "b",
+           "text": "shall not permit such goods to be removed from the customs area or otherwise dealt with, except under and in accordance with the permission in writing of the proper officer or in such manner as may be prescribed.",
+           "pdf_page": 55,
+           "amendment_notes": [
+            "Ins. by Act 13 of 2018, s. 75 (w.e.f. 28-3-2018)."
+           ]
+          }
+         ]
+        },
+        {
+         "id": "customs-1962/s45/3",
+         "kind": "subsection",
+         "number": "3",
+         "text": "Notwithstanding anything contained in any law for the time being in force, if any imported goods are pilferred after unloading thereof in a customs area while in the custody of a person referred to in sub-section (1), that person shall be liable to pay duty on such goods at the rate prevailing on the date of delivery of an arrival manifest or import manifest or, as the case may be, an import report to the proper officer under section 30 for the arrival of the conveyance in which the said goods were carried.",
+         "pdf_page": 55,
+         "amendment_notes": [
+          "Ins. by Act 22 of 1995, s. 58 (w.e.f. 26-5-1995).",
+          "Subs. by Act 13 of 2018, s. 56, for “import manifest” (w.e.f. 28-3-2018)."
          ]
         }
        ]
       },
       {
-       "id": "customs-1962/s45/3",
-       "kind": "subsection",
-       "number": "3",
-       "text": "Notwithstanding anything contained in any law for the time being in force, if any imported goods are pilferred after unloading thereof in a customs area while in the custody of a person referred to in sub-section (1), that person shall be liable to pay duty on such goods at the rate prevailing on the date of delivery of an arrival manifest or import manifest or, as the case may be, an import report to the proper officer under section 30 for the arrival of the conveyance in which the said goods were carried.",
+       "id": "customs-1962/s46",
+       "kind": "section",
+       "number": "46",
+       "heading": "Entry of goods on importation",
        "pdf_page": 55,
-       "amendment_notes": [
-        "Ins. by Act 22 of 1995, s. 58 (w.e.f. 26-5-1995).",
-        "Subs. by Act 13 of 2018, s. 56, for “import manifest” (w.e.f. 28-3-2018)."
-       ]
-      }
-     ]
-    },
-    {
-     "id": "customs-1962/s46",
-     "kind": "section",
-     "number": "46",
-     "heading": "Entry of goods on importation",
-     "pdf_page": 55,
-     "children": [
-      {
-       "id": "customs-1962/s46/1",
-       "kind": "subsection",
-       "number": "1",
-       "text": "The importer of any goods, other than goods intended for transit or transhipment, shall make entry thereof by presenting electronically on the customs automated system to the proper officer a bill of entry for home consumption or warehousing in such form and manner as may be prescribed:",
-       "pdf_page": 55,
-       "amendment_notes": [
-        "Ins. by Act 8 of 2011, s. 44 (w.e.f. 8-4-2011).",
-        "Ins. by Act 13 of 2018, s. 76 (w.e.f. 28-3-2018).",
-        "Subs. by Act 13 of 2018, s. 76, for “in the prescribed form” (w.e.f. 28-3-2018)."
-       ],
        "children": [
         {
-         "id": "customs-1962/s46/1/proviso-1",
-         "kind": "proviso",
-         "text": "Provided that the Principal Commissioner of Customs or Commissioner of Customs may, in cases where it is not feasible to make entry by presenting electronically on the customs automated system, allow an entry to be presented in any other manner:",
-         "pdf_page": 56,
+         "id": "customs-1962/s46/1",
+         "kind": "subsection",
+         "number": "1",
+         "text": "The importer of any goods, other than goods intended for transit or transhipment, shall make entry thereof by presenting electronically on the customs automated system to the proper officer a bill of entry for home consumption or warehousing in such form and manner as may be prescribed:",
+         "pdf_page": 55,
          "amendment_notes": [
-          "Subs. by Act 8 of 2011, s. 44, for “Provided that” (w.e.f. 8-4-2011).",
-          "Subs. by Act 25 of 2014, s. 78, for “Commissioner of Customs” (w.e.f. 6-8-2014).",
-          "Ins. by Act 13 of 2018, s. 76 (w.e.f. 28-3-2018)."
+          "Ins. by Act 8 of 2011, s. 44 (w.e.f. 8-4-2011).",
+          "Ins. by Act 13 of 2018, s. 76 (w.e.f. 28-3-2018).",
+          "Subs. by Act 13 of 2018, s. 76, for “in the prescribed form” (w.e.f. 28-3-2018)."
+         ],
+         "children": [
+          {
+           "id": "customs-1962/s46/1/proviso-1",
+           "kind": "proviso",
+           "text": "Provided that the Principal Commissioner of Customs or Commissioner of Customs may, in cases where it is not feasible to make entry by presenting electronically on the customs automated system, allow an entry to be presented in any other manner:",
+           "pdf_page": 56,
+           "amendment_notes": [
+            "Subs. by Act 8 of 2011, s. 44, for “Provided that” (w.e.f. 8-4-2011).",
+            "Subs. by Act 25 of 2014, s. 78, for “Commissioner of Customs” (w.e.f. 6-8-2014).",
+            "Ins. by Act 13 of 2018, s. 76 (w.e.f. 28-3-2018)."
+           ]
+          },
+          {
+           "id": "customs-1962/s46/1/proviso-2",
+           "kind": "proviso",
+           "text": "Provided further that if the importer makes and subscribes to a declaration before the proper officer, to the effect that he is unable for want of full information to furnish all the particulars of the goods required under this sub-section, the proper officer may, pending the production of such information, permit him, previous to the entry thereof (a) to examine the goods in the presence of an officer of customs, or (b) to deposit the goods in a public warehouse appointed under section 57 without warehousing the same.",
+           "pdf_page": 56
+          }
          ]
         },
         {
-         "id": "customs-1962/s46/1/proviso-2",
-         "kind": "proviso",
-         "text": "Provided further that if the importer makes and subscribes to a declaration before the proper officer, to the effect that he is unable for want of full information to furnish all the particulars of the goods required under this sub-section, the proper officer may, pending the production of such information, permit him, previous to the entry thereof (a) to examine the goods in the presence of an officer of customs, or (b) to deposit the goods in a public warehouse appointed under section 57 without warehousing the same.",
+         "id": "customs-1962/s46/2",
+         "kind": "subsection",
+         "number": "2",
+         "text": "Save as otherwise permitted by the proper officer, a bill of entry shall include all the goods mentioned in the bill of lading or other receipt given by the carrier to the consignor.",
+         "pdf_page": 56
+        },
+        {
+         "id": "customs-1962/s46/3",
+         "kind": "subsection",
+         "number": "3",
+         "text": "The importer shall present the bill of entry under sub-section (1) before the end of the day (including holidays) on which the aircraft or vessel or vehicle carrying the goods arrives at a customs station at which such goods are to be cleared for home consumption or warehousing:",
+         "pdf_page": 56,
+         "amendment_notes": [
+          "Subs. by Act 7 of 2017, s. 100 for sub-section (3) (w.e.f. 31-3-2017).",
+          "Subs. by Act 13 of 2021, s. 93, for “before the end of the next day following the day (excluding holidays)” (w.e.f. 28-3-2021)."
+         ],
+         "children": [
+          {
+           "id": "customs-1962/s46/3/proviso-1",
+           "kind": "proviso",
+           "text": "Provided that the Board may, in such cases as it may deem fit, prescribe different time limits for presentation of the bill of entry, which shall not be later than the end of the day of such arrival:",
+           "pdf_page": 56,
+           "amendment_notes": [
+            "Subs. by s. 93, ibid., for “Provided further day” (w.e.f. 28-3-2021)."
+           ]
+          },
+          {
+           "id": "customs-1962/s46/3/proviso-2",
+           "kind": "proviso",
+           "text": "Provided further that a bill of entry may be presented at any time not exceeding thirty days prior to the expected arrival of the aircraft or vessel or vehicle by which the goods have been shipped for importation into India:",
+           "pdf_page": 56,
+           "amendment_notes": [
+            "Subs. by Act 13 of 2018, s. 76, for “within thirty days of” (w.e.f. 28-3-2018)."
+           ]
+          },
+          {
+           "id": "customs-1962/s46/3/proviso-3",
+           "kind": "proviso",
+           "text": "Provided further that where the bill of entry is not presented within the time so specified and the proper officer is satisfied that there was no sufficient cause for such delay, the importer shall pay such charges for late presentation of the bill of entry as may be prescribed.",
+           "pdf_page": 56
+          }
+         ]
+        },
+        {
+         "id": "customs-1962/s46/4",
+         "kind": "subsection",
+         "number": "4",
+         "text": "The importer while presenting a bill of entry shall make and subscribe to a declaration as to the truth of the contents of such bill of entry and shall, in support of such declaration, produce to the proper officer the invoice, if any, and such other documents relating to the imported goods as may be prescribed.",
+         "pdf_page": 56,
+         "amendment_notes": [
+          "The words “at the foot thereof” omitted by Act 8 of 2011, s. 44 (w.e.f. 8-4-2011)",
+          "Subs. by Act 13 of 2018, s. 76, for “relating to the imported goods” (w.e.f. 28-3-2018)."
+         ]
+        },
+        {
+         "id": "customs-1962/s46/4a",
+         "kind": "subsection",
+         "number": "4A",
+         "text": "The importer who presents a bill of entry shall ensure the following, namely:—",
+         "pdf_page": 56,
+         "amendment_notes": [
+          "Ins. by s. 76, ibid. (w.e.f. 28-3-2018)."
+         ],
+         "children": [
+          {
+           "id": "customs-1962/s46/4a/a",
+           "kind": "clause",
+           "number": "a",
+           "text": "the accuracy and completeness of the information given therein;",
+           "pdf_page": 56
+          },
+          {
+           "id": "customs-1962/s46/4a/b",
+           "kind": "clause",
+           "number": "b",
+           "text": "the authenticity and validity of any document supporting it; and",
+           "pdf_page": 56
+          },
+          {
+           "id": "customs-1962/s46/4a/c",
+           "kind": "clause",
+           "number": "c",
+           "text": "compliance with the restriction or prohibition, if any, relating to the goods under this Act or under any other law for the time being in force.",
+           "pdf_page": 56
+          }
+         ]
+        },
+        {
+         "id": "customs-1962/s46/5",
+         "kind": "subsection",
+         "number": "5",
+         "text": "If the proper officer is satisfied that the interests of revenue are not prejudicially affected and that there was no fraudulent intention, he may permit substitution of a bill of entry for home consumption for a bill of entry for warehousing or vice versa.",
          "pdf_page": 56
         }
        ]
       },
       {
-       "id": "customs-1962/s46/2",
-       "kind": "subsection",
-       "number": "2",
-       "text": "Save as otherwise permitted by the proper officer, a bill of entry shall include all the goods mentioned in the bill of lading or other receipt given by the carrier to the consignor.",
-       "pdf_page": 56
-      },
-      {
-       "id": "customs-1962/s46/3",
-       "kind": "subsection",
-       "number": "3",
-       "text": "The importer shall present the bill of entry under sub-section (1) before the end of the day (including holidays) on which the aircraft or vessel or vehicle carrying the goods arrives at a customs station at which such goods are to be cleared for home consumption or warehousing:",
+       "id": "customs-1962/s47",
+       "kind": "section",
+       "number": "47",
+       "heading": "Clearance of goods for home consumption",
        "pdf_page": 56,
-       "amendment_notes": [
-        "Subs. by Act 7 of 2017, s. 100 for sub-section (3) (w.e.f. 31-3-2017).",
-        "Subs. by Act 13 of 2021, s. 93, for “before the end of the next day following the day (excluding holidays)” (w.e.f. 28-3-2021)."
-       ],
        "children": [
         {
-         "id": "customs-1962/s46/3/proviso-1",
-         "kind": "proviso",
-         "text": "Provided that the Board may, in such cases as it may deem fit, prescribe different time limits for presentation of the bill of entry, which shall not be later than the end of the day of such arrival:",
+         "id": "customs-1962/s47/1",
+         "kind": "subsection",
+         "number": "1",
+         "text": "Where the proper officer is satisfied that any goods entered for home consumption are not prohibited goods and the importer has paid the import duty, if any, assessed thereon and any charges payable under this Act in respect of the same, the proper officer may make an order permitting clearance of the goods for home consumption:",
          "pdf_page": 56,
          "amendment_notes": [
-          "Subs. by s. 93, ibid., for “Provided further day” (w.e.f. 28-3-2021)."
+          "S. 47 renumbered as sub-section (1) thereof by Act 55 of 1991, s. 3 (w.e.f. 23-12-1991)."
+         ],
+         "children": [
+          {
+           "id": "customs-1962/s47/1/proviso-1",
+           "kind": "proviso",
+           "text": "Provided that such order may also be made electronically through the customs automated system on the basis or risk evaluation through appropriate selection criteria:",
+           "pdf_page": 57,
+           "amendment_notes": [
+            "Ins. by Act 28 of 2016, s. 121 (w.e.f. 14-5-2016).",
+            "Subs. by Act 13 of 2018, s. 77, for “Provided that” (w.e.f. 28-3-2018)."
+           ]
+          },
+          {
+           "id": "customs-1962/s47/1/proviso-2",
+           "kind": "proviso",
+           "text": "Provided further that the Central Government may, by notification in the Official Gazette, permit certain class of importers to make deferred payment of said duty or any charges in such manner as may be provided by rules.",
+           "pdf_page": 57
+          }
          ]
         },
         {
-         "id": "customs-1962/s46/3/proviso-2",
-         "kind": "proviso",
-         "text": "Provided further that a bill of entry may be presented at any time not exceeding thirty days prior to the expected arrival of the aircraft or vessel or vehicle by which the goods have been shipped for importation into India:",
-         "pdf_page": 56,
-         "amendment_notes": [
-          "Subs. by Act 13 of 2018, s. 76, for “within thirty days of” (w.e.f. 28-3-2018)."
-         ]
-        },
-        {
-         "id": "customs-1962/s46/3/proviso-3",
-         "kind": "proviso",
-         "text": "Provided further that where the bill of entry is not presented within the time so specified and the proper officer is satisfied that there was no sufficient cause for such delay, the importer shall pay such charges for late presentation of the bill of entry as may be prescribed.",
-         "pdf_page": 56
-        }
-       ]
-      },
-      {
-       "id": "customs-1962/s46/4",
-       "kind": "subsection",
-       "number": "4",
-       "text": "The importer while presenting a bill of entry shall make and subscribe to a declaration as to the truth of the contents of such bill of entry and shall, in support of such declaration, produce to the proper officer the invoice, if any, and such other documents relating to the imported goods as may be prescribed.",
-       "pdf_page": 56,
-       "amendment_notes": [
-        "The words “at the foot thereof” omitted by Act 8 of 2011, s. 44 (w.e.f. 8-4-2011)",
-        "Subs. by Act 13 of 2018, s. 76, for “relating to the imported goods” (w.e.f. 28-3-2018)."
-       ]
-      },
-      {
-       "id": "customs-1962/s46/4a",
-       "kind": "subsection",
-       "number": "4A",
-       "text": "The importer who presents a bill of entry shall ensure the following, namely:—",
-       "pdf_page": 56,
-       "amendment_notes": [
-        "Ins. by s. 76, ibid. (w.e.f. 28-3-2018)."
-       ],
-       "children": [
-        {
-         "id": "customs-1962/s46/4a/a",
-         "kind": "clause",
-         "number": "a",
-         "text": "the accuracy and completeness of the information given therein;",
-         "pdf_page": 56
-        },
-        {
-         "id": "customs-1962/s46/4a/b",
-         "kind": "clause",
-         "number": "b",
-         "text": "the authenticity and validity of any document supporting it; and",
-         "pdf_page": 56
-        },
-        {
-         "id": "customs-1962/s46/4a/c",
-         "kind": "clause",
-         "number": "c",
-         "text": "compliance with the restriction or prohibition, if any, relating to the goods under this Act or under any other law for the time being in force.",
-         "pdf_page": 56
-        }
-       ]
-      },
-      {
-       "id": "customs-1962/s46/5",
-       "kind": "subsection",
-       "number": "5",
-       "text": "If the proper officer is satisfied that the interests of revenue are not prejudicially affected and that there was no fraudulent intention, he may permit substitution of a bill of entry for home consumption for a bill of entry for warehousing or vice versa.",
-       "pdf_page": 56
-      }
-     ]
-    },
-    {
-     "id": "customs-1962/s47",
-     "kind": "section",
-     "number": "47",
-     "heading": "Clearance of goods for home consumption",
-     "pdf_page": 56,
-     "children": [
-      {
-       "id": "customs-1962/s47/1",
-       "kind": "subsection",
-       "number": "1",
-       "text": "Where the proper officer is satisfied that any goods entered for home consumption are not prohibited goods and the importer has paid the import duty, if any, assessed thereon and any charges payable under this Act in respect of the same, the proper officer may make an order permitting clearance of the goods for home consumption:",
-       "pdf_page": 56,
-       "amendment_notes": [
-        "S. 47 renumbered as sub-section (1) thereof by Act 55 of 1991, s. 3 (w.e.f. 23-12-1991)."
-       ],
-       "children": [
-        {
-         "id": "customs-1962/s47/1/proviso-1",
-         "kind": "proviso",
-         "text": "Provided that such order may also be made electronically through the customs automated system on the basis or risk evaluation through appropriate selection criteria:",
+         "id": "customs-1962/s47/2",
+         "kind": "subsection",
+         "number": "2",
+         "text": "The importer shall pay the import duty—",
          "pdf_page": 57,
          "amendment_notes": [
-          "Ins. by Act 28 of 2016, s. 121 (w.e.f. 14-5-2016).",
-          "Subs. by Act 13 of 2018, s. 77, for “Provided that” (w.e.f. 28-3-2018)."
+          "Ins. by Act 55 of 1991, s. 3 (w.e.f. 23-12-1991).",
+          "Subs. by Act 7 of 2017, s. 101, for certain words, brackets, letters and figure (w.e.f. 31-3-2017)."
+         ],
+         "children": [
+          {
+           "id": "customs-1962/s47/2/a",
+           "kind": "clause",
+           "number": "a",
+           "text": "on the date of presentation of the bill of entry in the case of self assessment; or",
+           "pdf_page": 57
+          },
+          {
+           "id": "customs-1962/s47/2/b",
+           "kind": "clause",
+           "number": "b",
+           "text": "within one day (excluding holidays) from the date on which the bill of entry is returned to him by the proper officer for payment of duty in the case of assessment, reassessment or provisional assessment; or",
+           "pdf_page": 57
+          },
+          {
+           "id": "customs-1962/s47/2/c",
+           "kind": "clause",
+           "number": "c",
+           "text": "in the case of deferred payment under the proviso to sub-section (1), from such due date as may be specified by rules made in this behalf, and if he fails to pay the duty within the time so specified, he shall pay interest on the duty not paid or short-paid till the date of its payment, at such rate, not less than ten per cent. but not exceeding thirty-six per cent. per annum, as may be fixed by the Central Government, by notification in the Official Gazette.",
+           "pdf_page": 57
+          },
+          {
+           "id": "customs-1962/s47/2/proviso-1",
+           "kind": "proviso",
+           "text": "Provided that the Central Government may, by notification in the Official Gazette, specify the class or classes of importers who shall pay such duty electronically:",
+           "pdf_page": 57,
+           "amendment_notes": [
+            "Subs. by Act 23 of 2012, s. 124, for “Provided that” (w.e.f. 28-5-2012)."
+           ]
+          },
+          {
+           "id": "customs-1962/s47/2/proviso-2",
+           "kind": "proviso",
+           "text": "Provided also that where the bill of entry is returned for payment of duty before the commencement of the Customs (Amendment) Act, 1991 (55 of 1991) and the importer has not paid such duty before such commencement, the date of return of such bill of entry to him shall be deemed to be the date of such commencement for the purpose of this section:",
+           "pdf_page": 57,
+           "amendment_notes": [
+            "Subs. by Act 13 of 2021, s. 94, for “Provided further that” (w.e.f. 28-3-2021)."
+           ]
+          },
+          {
+           "id": "customs-1962/s47/2/proviso-3",
+           "kind": "proviso",
+           "text": "Provided also that if the Board is satisfied that it is necessary in the public interest so to do, it may, by order for reasons to be recorded, waive the whole or part of any interest payable under this section.",
+           "pdf_page": 57,
+           "amendment_notes": [
+            "Ins. by Act 22 of 1995, s. 59 (w.e.f. 26-5-1995).",
+            "Subs. by Act 23 of 2012, s. 124, for “Provided further that” (w.e.f. 28-5-2012)."
+           ]
+          }
          ]
-        },
-        {
-         "id": "customs-1962/s47/1/proviso-2",
-         "kind": "proviso",
-         "text": "Provided further that the Central Government may, by notification in the Official Gazette, permit certain class of importers to make deferred payment of said duty or any charges in such manner as may be provided by rules.",
-         "pdf_page": 57
         }
        ]
       },
       {
-       "id": "customs-1962/s47/2",
-       "kind": "subsection",
-       "number": "2",
-       "text": "The importer shall pay the import duty—",
+       "id": "customs-1962/s48",
+       "kind": "section",
+       "number": "48",
+       "heading": "Procedure in case of goods not cleared, warehoused, or transhipped within thirty days] after unloading",
+       "text": "If any goods brought into India from a place outside India are not cleared for home consumption or warehoused or transhipped within thirty days from the date of the unloading thereof at a customs station or within such further time as the proper officer may allow or if the title to any imported goods is relinquished, such goods may, after notice to the importer and with the permission of the proper officer be sold by the person having the custody thereof:",
        "pdf_page": 57,
        "amendment_notes": [
-        "Ins. by Act 55 of 1991, s. 3 (w.e.f. 23-12-1991).",
-        "Subs. by Act 7 of 2017, s. 101, for certain words, brackets, letters and figure (w.e.f. 31-3-2017)."
+        "Subs. by Act 55 of 1991, s. 4, for “two months” (w.e.f. 21-12-1991).",
+        "Subs. by Act 80 of 1985 s. 4, for “within two months” (w.e.f. 27-12-1985).",
+        "Subs. by Act 55 of 1991, s. 4, for “forty-five days” (w.e.f. 21-12-1991)."
        ],
        "children": [
         {
-         "id": "customs-1962/s47/2/a",
-         "kind": "clause",
-         "number": "a",
-         "text": "on the date of presentation of the bill of entry in the case of self assessment; or",
-         "pdf_page": 57
-        },
-        {
-         "id": "customs-1962/s47/2/b",
-         "kind": "clause",
-         "number": "b",
-         "text": "within one day (excluding holidays) from the date on which the bill of entry is returned to him by the proper officer for payment of duty in the case of assessment, reassessment or provisional assessment; or",
-         "pdf_page": 57
-        },
-        {
-         "id": "customs-1962/s47/2/c",
-         "kind": "clause",
-         "number": "c",
-         "text": "in the case of deferred payment under the proviso to sub-section (1), from such due date as may be specified by rules made in this behalf, and if he fails to pay the duty within the time so specified, he shall pay interest on the duty not paid or short-paid till the date of its payment, at such rate, not less than ten per cent. but not exceeding thirty-six per cent. per annum, as may be fixed by the Central Government, by notification in the Official Gazette.",
-         "pdf_page": 57
-        },
-        {
-         "id": "customs-1962/s47/2/proviso-1",
+         "id": "customs-1962/s48/proviso-1",
          "kind": "proviso",
-         "text": "Provided that the Central Government may, by notification in the Official Gazette, specify the class or classes of importers who shall pay such duty electronically:",
-         "pdf_page": 57,
-         "amendment_notes": [
-          "Subs. by Act 23 of 2012, s. 124, for “Provided that” (w.e.f. 28-5-2012)."
-         ]
+         "text": "Provided that — (a) animals, perishable goods and hazardous goods, may, with the permission of the proper officer, be sold at any time; (b) arms and ammunition may be sold at such time and place and in such manner as the Central Government may direct.",
+         "pdf_page": 58
         },
         {
-         "id": "customs-1962/s47/2/proviso-2",
-         "kind": "proviso",
-         "text": "Provided also that where the bill of entry is returned for payment of duty before the commencement of the Customs (Amendment) Act, 1991 (55 of 1991) and the importer has not paid such duty before such commencement, the date of return of such bill of entry to him shall be deemed to be the date of such commencement for the purpose of this section:",
-         "pdf_page": 57,
-         "amendment_notes": [
-          "Subs. by Act 13 of 2021, s. 94, for “Provided further that” (w.e.f. 28-3-2021)."
-         ]
-        },
-        {
-         "id": "customs-1962/s47/2/proviso-3",
-         "kind": "proviso",
-         "text": "Provided also that if the Board is satisfied that it is necessary in the public interest so to do, it may, by order for reasons to be recorded, waive the whole or part of any interest payable under this section.",
-         "pdf_page": 57,
-         "amendment_notes": [
-          "Ins. by Act 22 of 1995, s. 59 (w.e.f. 26-5-1995).",
-          "Subs. by Act 23 of 2012, s. 124, for “Provided further that” (w.e.f. 28-5-2012)."
-         ]
+         "id": "customs-1962/s48/explanation-1",
+         "kind": "explanation",
+         "text": "In this section, “arms” and “ammunition” have the meanings respectively assigned to them in the Arms Act, 1959 (54 of 1959).",
+         "pdf_page": 58
         }
        ]
-      }
-     ]
-    },
-    {
-     "id": "customs-1962/s48",
-     "kind": "section",
-     "number": "48",
-     "heading": "Procedure in case of goods not cleared, warehoused, or transhipped within thirty days] after unloading",
-     "text": "If any goods brought into India from a place outside India are not cleared for home consumption or warehoused or transhipped within thirty days from the date of the unloading thereof at a customs station or within such further time as the proper officer may allow or if the title to any imported goods is relinquished, such goods may, after notice to the importer and with the permission of the proper officer be sold by the person having the custody thereof:",
-     "pdf_page": 57,
-     "amendment_notes": [
-      "Subs. by Act 55 of 1991, s. 4, for “two months” (w.e.f. 21-12-1991).",
-      "Subs. by Act 80 of 1985 s. 4, for “within two months” (w.e.f. 27-12-1985).",
-      "Subs. by Act 55 of 1991, s. 4, for “forty-five days” (w.e.f. 21-12-1991)."
-     ],
-     "children": [
-      {
-       "id": "customs-1962/s48/proviso-1",
-       "kind": "proviso",
-       "text": "Provided that — (a) animals, perishable goods and hazardous goods, may, with the permission of the proper officer, be sold at any time; (b) arms and ammunition may be sold at such time and place and in such manner as the Central Government may direct.",
-       "pdf_page": 58
       },
       {
-       "id": "customs-1962/s48/explanation-1",
-       "kind": "explanation",
-       "text": "In this section, “arms” and “ammunition” have the meanings respectively assigned to them in the Arms Act, 1959 (54 of 1959).",
-       "pdf_page": 58
-      }
-     ]
-    },
-    {
-     "id": "customs-1962/s49",
-     "kind": "section",
-     "number": "49",
-     "heading": "Storage of imported goods in warehouse pending clearance or removal",
-     "text": "Where,––",
-     "pdf_page": 58,
-     "amendment_notes": [
-      "Subs. by Act 7 of 2017, s. 102, for s. 49 (w.e.f. 31-3-2017)."
-     ],
-     "children": [
-      {
-       "id": "customs-1962/s49/a",
-       "kind": "clause",
-       "number": "a",
-       "text": "in the case of any imported goods, whether dutiable or not, entered for home consumption, the Assistant Commissioner of Customs or Deputy Commissioner of Customs is satisfied on the application of the importer that the goods cannot be cleared within a reasonable time;",
-       "pdf_page": 58
-      },
-      {
-       "id": "customs-1962/s49/b",
-       "kind": "clause",
-       "number": "b",
-       "text": "in the case of any imported dutiable goods, entered for warehousing, the Assistant Commissioner of Customs or Deputy Commissioner of Customs is satisfied on the application of the importer that the goods cannot be removed for deposit in a warehouse within a reasonable time, the goods may pending clearance or removal, as the case may be, be permitted to be stored in a public warehouse for a period not exceeding thirty days:",
-       "pdf_page": 58
-      },
-      {
-       "id": "customs-1962/s49/proviso-1",
-       "kind": "proviso",
-       "text": "Provided that the provisions of Chapter IX shall not apply to goods permitted to be stored in a public warehouse under this section:",
-       "pdf_page": 58
-      },
-      {
-       "id": "customs-1962/s49/proviso-2",
-       "kind": "proviso",
-       "text": "Provided further that the Principal Commissioner of Customs or Commissioner of Customs may extend the period of storage for a further period not exceeding thirty days at a time. Clearance of export goods",
-       "pdf_page": 58
-      }
-     ]
-    },
-    {
-     "id": "customs-1962/s50",
-     "kind": "section",
-     "number": "50",
-     "heading": "Entry of goods for exportation",
-     "pdf_page": 58,
-     "children": [
-      {
-       "id": "customs-1962/s50/1",
-       "kind": "subsection",
-       "number": "1",
-       "text": "The exporter of any goods shall make entry thereof by presenting electronically on the customs automated system to the proper officer in the case of goods to be exported in a vessel or aircraft, a shipping bill, and in the case of goods to be exported by land, a bill of export in such form and manner as may be prescribed.",
+       "id": "customs-1962/s49",
+       "kind": "section",
+       "number": "49",
+       "heading": "Storage of imported goods in warehouse pending clearance or removal",
+       "text": "Where,––",
        "pdf_page": 58,
        "amendment_notes": [
-        "Ins. by Act 8 of 2011, s. 45 (w.e.f. 8-4-2011).",
-        "Ins. by Act 13 of 2018, s. 78 (w.e.f. 28-3-2018).",
-        "Subs. by s. 78, ibid., for “in the prescribed form” (w.e.f. 28-3-2018)."
+        "Subs. by Act 7 of 2017, s. 102, for s. 49 (w.e.f. 31-3-2017)."
        ],
        "children": [
         {
-         "id": "customs-1962/s50/1/proviso-1",
-         "kind": "proviso",
-         "text": "Provided that the Principal Commissioner of Customs or Commissioner of Customs may, in cases where it is not feasible to make entry by presenting electronically on the customs automated system, allow an entry to be presented in any other manner.",
-         "pdf_page": 58,
-         "amendment_notes": [
-          "Subs. by Act 7 of 2017, s. 102, for s. 49 (w.e.f. 31-3-2017).",
-          "Subs. by Act 25 of 2014, s. 78, for “Commissioner of Customs” (w.e.f. 6-8-2014).",
-          "Ins. by Act 8 of 2011, s. 45 (w.e.f. 8-4-2011)."
-         ]
-        }
-       ]
-      },
-      {
-       "id": "customs-1962/s50/2",
-       "kind": "subsection",
-       "number": "2",
-       "text": "The exporter of any goods, while presenting a shipping bill or bill of export, shall make and subscribe to a declaration as to the truth of its contents.",
-       "pdf_page": 59,
-       "amendment_notes": [
-        "The words “at the foot thereof” omitted by Act 8 of 2011, s. 45 (w.e.f. 8-4-2011)."
-       ]
-      },
-      {
-       "id": "customs-1962/s50/3",
-       "kind": "subsection",
-       "number": "3",
-       "text": "The exporter who presents a shipping bill or bill of export under this section shall ensure the following, namely:—",
-       "pdf_page": 59,
-       "amendment_notes": [
-        "S. 51 renumbered as sub-section (1) thereof by Act 28 of 2016, s. 122 (w.e.f. 14-5-2016)."
-       ],
-       "children": [
-        {
-         "id": "customs-1962/s50/3/a",
+         "id": "customs-1962/s49/a",
          "kind": "clause",
          "number": "a",
-         "text": "the accuracy and completeness of the information given therein;",
-         "pdf_page": 59
+         "text": "in the case of any imported goods, whether dutiable or not, entered for home consumption, the Assistant Commissioner of Customs or Deputy Commissioner of Customs is satisfied on the application of the importer that the goods cannot be cleared within a reasonable time;",
+         "pdf_page": 58
         },
         {
-         "id": "customs-1962/s50/3/b",
+         "id": "customs-1962/s49/b",
          "kind": "clause",
          "number": "b",
-         "text": "the authenticity and validity of any document supporting it; and",
-         "pdf_page": 59
+         "text": "in the case of any imported dutiable goods, entered for warehousing, the Assistant Commissioner of Customs or Deputy Commissioner of Customs is satisfied on the application of the importer that the goods cannot be removed for deposit in a warehouse within a reasonable time, the goods may pending clearance or removal, as the case may be, be permitted to be stored in a public warehouse for a period not exceeding thirty days:",
+         "pdf_page": 58
         },
         {
-         "id": "customs-1962/s50/3/c",
-         "kind": "clause",
-         "number": "c",
-         "text": "compliance with the restriction or prohibition, if any, relating to the goods under this Act or under any other law for the time being in force.",
-         "pdf_page": 59
+         "id": "customs-1962/s49/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that the provisions of Chapter IX shall not apply to goods permitted to be stored in a public warehouse under this section:",
+         "pdf_page": 58
+        },
+        {
+         "id": "customs-1962/s49/proviso-2",
+         "kind": "proviso",
+         "text": "Provided further that the Principal Commissioner of Customs or Commissioner of Customs may extend the period of storage for a further period not exceeding thirty days at a time.",
+         "pdf_page": 58
         }
        ]
       }
      ]
     },
     {
-     "id": "customs-1962/s51",
-     "kind": "section",
-     "number": "51",
-     "heading": "Clearance of goods for exportation",
-     "pdf_page": 59,
+     "id": "customs-1962/heading-2",
+     "kind": "heading",
+     "heading": "Clearance of export goods",
+     "pdf_page": 58,
      "children": [
       {
-       "id": "customs-1962/s51/1",
-       "kind": "subsection",
-       "number": "1",
-       "text": "Where the proper officer is satisfied that any goods entered for export are not prohibited goods and the exporter has paid the duty, if any, assessed thereon and any charges payable under this Act in respect of the same, the proper officer may make an order permitting clearance and loading of the goods for exportation:",
-       "pdf_page": 59,
-       "amendment_notes": [
-        "S. 51 renumbered as sub-section (1) thereof by Act 28 of 2016, s. 122 (w.e.f. 14-5-2016)."
-       ],
+       "id": "customs-1962/s50",
+       "kind": "section",
+       "number": "50",
+       "heading": "Entry of goods for exportation",
+       "pdf_page": 58,
        "children": [
         {
-         "id": "customs-1962/s51/1/proviso-1",
-         "kind": "proviso",
-         "text": "Provided that such order may also be made electronically through the customs automated system on the basis of risk evaluation through appropriate selection criteria:",
-         "pdf_page": 59,
+         "id": "customs-1962/s50/1",
+         "kind": "subsection",
+         "number": "1",
+         "text": "The exporter of any goods shall make entry thereof by presenting electronically on the customs automated system to the proper officer in the case of goods to be exported in a vessel or aircraft, a shipping bill, and in the case of goods to be exported by land, a bill of export in such form and manner as may be prescribed.",
+         "pdf_page": 58,
          "amendment_notes": [
-          "Ins. by s. 122, ibid. (w.e.f. 14-5-2016).",
-          "Subs. by Act 13 of 2018, s. 79, for “Provided that” (w.e.f. 28-3-2018)."
+          "Ins. by Act 8 of 2011, s. 45 (w.e.f. 8-4-2011).",
+          "Ins. by Act 13 of 2018, s. 78 (w.e.f. 28-3-2018).",
+          "Subs. by s. 78, ibid., for “in the prescribed form” (w.e.f. 28-3-2018)."
+         ],
+         "children": [
+          {
+           "id": "customs-1962/s50/1/proviso-1",
+           "kind": "proviso",
+           "text": "Provided that the Principal Commissioner of Customs or Commissioner of Customs may, in cases where it is not feasible to make entry by presenting electronically on the customs automated system, allow an entry to be presented in any other manner.",
+           "pdf_page": 58,
+           "amendment_notes": [
+            "Subs. by Act 7 of 2017, s. 102, for s. 49 (w.e.f. 31-3-2017).",
+            "Subs. by Act 25 of 2014, s. 78, for “Commissioner of Customs” (w.e.f. 6-8-2014).",
+            "Ins. by Act 8 of 2011, s. 45 (w.e.f. 8-4-2011)."
+           ]
+          }
          ]
         },
         {
-         "id": "customs-1962/s51/1/proviso-2",
-         "kind": "proviso",
-         "text": "Provided further that the Central Government may, by notification in the Official Gazette, permit certain class of exporters to make deferred payment of said duty or any charges in such manner as may be provided by rules.",
-         "pdf_page": 59
+         "id": "customs-1962/s50/2",
+         "kind": "subsection",
+         "number": "2",
+         "text": "The exporter of any goods, while presenting a shipping bill or bill of export, shall make and subscribe to a declaration as to the truth of its contents.",
+         "pdf_page": 59,
+         "amendment_notes": [
+          "The words “at the foot thereof” omitted by Act 8 of 2011, s. 45 (w.e.f. 8-4-2011)."
+         ]
+        },
+        {
+         "id": "customs-1962/s50/3",
+         "kind": "subsection",
+         "number": "3",
+         "text": "The exporter who presents a shipping bill or bill of export under this section shall ensure the following, namely:—",
+         "pdf_page": 59,
+         "amendment_notes": [
+          "S. 51 renumbered as sub-section (1) thereof by Act 28 of 2016, s. 122 (w.e.f. 14-5-2016)."
+         ],
+         "children": [
+          {
+           "id": "customs-1962/s50/3/a",
+           "kind": "clause",
+           "number": "a",
+           "text": "the accuracy and completeness of the information given therein;",
+           "pdf_page": 59
+          },
+          {
+           "id": "customs-1962/s50/3/b",
+           "kind": "clause",
+           "number": "b",
+           "text": "the authenticity and validity of any document supporting it; and",
+           "pdf_page": 59
+          },
+          {
+           "id": "customs-1962/s50/3/c",
+           "kind": "clause",
+           "number": "c",
+           "text": "compliance with the restriction or prohibition, if any, relating to the goods under this Act or under any other law for the time being in force.",
+           "pdf_page": 59
+          }
+         ]
         }
        ]
       },
       {
-       "id": "customs-1962/s51/2",
-       "kind": "subsection",
-       "number": "2",
-       "text": "Where the exporter fails to pay the export duty, either in full or in part, under the proviso to sub-section (1) by such due date as may be specified by rules, he shall pay interest on said duty not paid or short-paid till the date of its payment at such rate, not below five per cent and not exceeding thirty-six per cent per annum, as may be fixed by the Central Government, by notification in the Official Gazette.",
-       "pdf_page": 59
+       "id": "customs-1962/s51",
+       "kind": "section",
+       "number": "51",
+       "heading": "Clearance of goods for exportation",
+       "pdf_page": 59,
+       "children": [
+        {
+         "id": "customs-1962/s51/1",
+         "kind": "subsection",
+         "number": "1",
+         "text": "Where the proper officer is satisfied that any goods entered for export are not prohibited goods and the exporter has paid the duty, if any, assessed thereon and any charges payable under this Act in respect of the same, the proper officer may make an order permitting clearance and loading of the goods for exportation:",
+         "pdf_page": 59,
+         "amendment_notes": [
+          "S. 51 renumbered as sub-section (1) thereof by Act 28 of 2016, s. 122 (w.e.f. 14-5-2016)."
+         ],
+         "children": [
+          {
+           "id": "customs-1962/s51/1/proviso-1",
+           "kind": "proviso",
+           "text": "Provided that such order may also be made electronically through the customs automated system on the basis of risk evaluation through appropriate selection criteria:",
+           "pdf_page": 59,
+           "amendment_notes": [
+            "Ins. by s. 122, ibid. (w.e.f. 14-5-2016).",
+            "Subs. by Act 13 of 2018, s. 79, for “Provided that” (w.e.f. 28-3-2018)."
+           ]
+          },
+          {
+           "id": "customs-1962/s51/1/proviso-2",
+           "kind": "proviso",
+           "text": "Provided further that the Central Government may, by notification in the Official Gazette, permit certain class of exporters to make deferred payment of said duty or any charges in such manner as may be provided by rules.",
+           "pdf_page": 59
+          }
+         ]
+        },
+        {
+         "id": "customs-1962/s51/2",
+         "kind": "subsection",
+         "number": "2",
+         "text": "Where the exporter fails to pay the export duty, either in full or in part, under the proviso to sub-section (1) by such due date as may be specified by rules, he shall pay interest on said duty not paid or short-paid till the date of its payment at such rate, not below five per cent and not exceeding thirty-six per cent per annum, as may be fixed by the Central Government, by notification in the Official Gazette.",
+         "pdf_page": 59
+        }
+       ]
       }
      ]
     }
@@ -6822,7 +6829,7 @@
        "id": "customs-1962/s54/1",
        "kind": "subsection",
        "number": "1",
-       "text": "Where any goods imported into a customs station are intended for transhipment, a bill oftranshipment shall be presented to the proper officer in such form and manner as may be prescribed:",
+       "text": "Where any goods imported into a customs station are intended for transhipment, a bill of transhipment shall be presented to the proper officer in such form and manner as may be prescribed:",
        "pdf_page": 60,
        "amendment_notes": [
         "Subs. by s. 81, ibid., for “the prescribed form” (w.e.f. 28-3-2018)."
@@ -6831,7 +6838,7 @@
         {
          "id": "customs-1962/s54/1/proviso-1",
          "kind": "proviso",
-         "text": "Provided that where the goods are being transhipped under an international treaty or bilateral agreement between the Government of India and Government of a foreign country, a declaration for transhipment instead of a bill oftranshipment shall be presented to the proper officer in such form and manner as may be prescribed.",
+         "text": "Provided that where the goods are being transhipped under an international treaty or bilateral agreement between the Government of India and Government of a foreign country, a declaration for transhipment instead of a bill of transhipment shall be presented to the proper officer in such form and manner as may be prescribed.",
          "pdf_page": 60,
          "amendment_notes": [
           "Ins. by Act 27 of 1999, s. 106 (w.e.f. 11-5-1999).",
@@ -7173,7 +7180,7 @@
        "id": "customs-1962/s61/2",
        "kind": "subsection",
        "number": "2",
-       "text": "Where any warehoused goods specified in clause (c) of sub-section (1) remain in a warehouse beyond a period of ninety days from the date on which the proper officer has made an order under sub-section (1) of section 60, interest shall be payable at such rate as may be fixed by the Central Government under section 47, on the amount of duty payable at the time of clearance of the goods, for the period from the expiry of the said ninety days till the date ofpayment of duty on the warehoused goods:",
+       "text": "Where any warehoused goods specified in clause (c) of sub-section (1) remain in a warehouse beyond a period of ninety days from the date on which the proper officer has made an order under sub-section (1) of section 60, interest shall be payable at such rate as may be fixed by the Central Government under section 47, on the amount of duty payable at the time of clearance of the goods, for the period from the expiry of the said ninety days till the date of payment of duty on the warehoused goods:",
        "pdf_page": 63,
        "children": [
         {
@@ -7642,24 +7649,26 @@
          "pdf_page": 66,
          "amendment_notes": [
           "Subs. by Act 13 of 2018, s. 85, for “section 82” (w.e.f. 28-3-2018)."
+         ],
+         "children": [
+          {
+           "id": "customs-1962/s74/1/iii/a",
+           "kind": "paragraph",
+           "number": "a",
+           "text": "the goods are identified to the satisfaction of the Assistant Commissioner of Customs or Deputy Commissioner of Customs as the goods which were imported; and",
+           "pdf_page": 67,
+           "amendment_notes": [
+            "Subs. by Act 27 of 1999, s. 100, for “Assistant Commissioner of Customs” (w.e.f. 11-5-1999)."
+           ]
+          },
+          {
+           "id": "customs-1962/s74/1/iii/b",
+           "kind": "paragraph",
+           "number": "b",
+           "text": "the goods are entered for export within two years from the date of payment of duty on the importation thereof:",
+           "pdf_page": 67
+          }
          ]
-        },
-        {
-         "id": "customs-1962/s74/1/a",
-         "kind": "clause",
-         "number": "a",
-         "text": "the goods are identified to the satisfaction of the Assistant Commissioner of Customs or Deputy Commissioner of Customs as the goods which were imported; and",
-         "pdf_page": 67,
-         "amendment_notes": [
-          "Subs. by Act 27 of 1999, s. 100, for “Assistant Commissioner of Customs” (w.e.f. 11-5-1999)."
-         ]
-        },
-        {
-         "id": "customs-1962/s74/1/b",
-         "kind": "clause",
-         "number": "b",
-         "text": "the goods are entered for export within two years from the date of payment of duty on the importation thereof:",
-         "pdf_page": 67
         },
         {
          "id": "customs-1962/s74/1/proviso-1",
@@ -7897,7 +7906,7 @@
        "id": "customs-1962/s75a/2",
        "kind": "subsection",
        "number": "2",
-       "text": "Where any drawback has been paid to the claimant erroneously or it becomes otherwise recoverable under this Act or the rules made thereunder, the claimant shall, within a period of two months from the date of demand, pay in addition to the said amount ofdrawback, interest at the rate fixed under section 28AA and the amount of interest shall be calculated for the period beginning from the date of payment of such drawback to the claimant till the date of recovery of such drawback.",
+       "text": "Where any drawback has been paid to the claimant erroneously or it becomes otherwise recoverable under this Act or the rules made thereunder, the claimant shall, within a period of two months from the date of demand, pay in addition to the said amount of drawback, interest at the rate fixed under section 28AA and the amount of interest shall be calculated for the period beginning from the date of payment of such drawback to the claimant till the date of recovery of such drawback.",
        "pdf_page": 69,
        "amendment_notes": [
         "Subs. by Act 22 of 2007, s. 98, for sub-section (2) (w.e.f. 11-5-2007).",
@@ -8217,7 +8226,7 @@
      ]
     },
     {
-     "id": "customs-1962/heading-1",
+     "id": "customs-1962/heading-3",
      "kind": "heading",
      "heading": "Goods imported or exported by post",
      "pdf_page": 70,
@@ -8320,7 +8329,7 @@
      ]
     },
     {
-     "id": "customs-1962/heading-2",
+     "id": "customs-1962/heading-4",
      "kind": "heading",
      "heading": "Stores",
      "pdf_page": 71,
@@ -8776,58 +8785,58 @@
          "kind": "subclause",
          "number": "i",
          "text": "failed to comply with the requirements of the said sub-section or submitted incorrect documents or information under the said sub-section, he may, by order, suspend—",
-         "pdf_page": 74
-        },
-        {
-         "id": "customs-1962/s99b/3/a",
-         "kind": "clause",
-         "number": "a",
-         "text": "clearance of imported goods or export goods;",
-         "pdf_page": 74
-        },
-        {
-         "id": "customs-1962/s99b/3/b",
-         "kind": "clause",
-         "number": "b",
-         "text": "sanction of refund;",
-         "pdf_page": 74
-        },
-        {
-         "id": "customs-1962/s99b/3/c",
-         "kind": "clause",
-         "number": "c",
-         "text": "sanction of drawback;",
-         "pdf_page": 74
-        },
-        {
-         "id": "customs-1962/s99b/3/d",
-         "kind": "clause",
-         "number": "d",
-         "text": "exemption from duty;",
-         "pdf_page": 74
-        },
-        {
-         "id": "customs-1962/s99b/3/e",
-         "kind": "clause",
-         "number": "e",
-         "text": "licence or registration granted under this Act; or",
-         "pdf_page": 74
-        },
-        {
-         "id": "customs-1962/s99b/3/f",
-         "kind": "clause",
-         "number": "f",
-         "text": "any benefit, monetary or otherwise, arising out of import or export, relating to such person, subject to such conditions as may be prescribed;",
          "pdf_page": 74,
          "children": [
           {
-           "id": "customs-1962/s99b/3/f/ii",
-           "kind": "subclause",
-           "number": "ii",
-           "text": "failed authentication as required under the said sub-section, he may, by order, direct that such person shall not have the benefit of any of the items specified in sub-clauses (a) to (f) of clause (i).",
+           "id": "customs-1962/s99b/3/i/a",
+           "kind": "paragraph",
+           "number": "a",
+           "text": "clearance of imported goods or export goods;",
+           "pdf_page": 74
+          },
+          {
+           "id": "customs-1962/s99b/3/i/b",
+           "kind": "paragraph",
+           "number": "b",
+           "text": "sanction of refund;",
+           "pdf_page": 74
+          },
+          {
+           "id": "customs-1962/s99b/3/i/c",
+           "kind": "paragraph",
+           "number": "c",
+           "text": "sanction of drawback;",
+           "pdf_page": 74
+          },
+          {
+           "id": "customs-1962/s99b/3/i/d",
+           "kind": "paragraph",
+           "number": "d",
+           "text": "exemption from duty;",
+           "pdf_page": 74
+          },
+          {
+           "id": "customs-1962/s99b/3/i/e",
+           "kind": "paragraph",
+           "number": "e",
+           "text": "licence or registration granted under this Act; or",
+           "pdf_page": 74
+          },
+          {
+           "id": "customs-1962/s99b/3/i/f",
+           "kind": "paragraph",
+           "number": "f",
+           "text": "any benefit, monetary or otherwise, arising out of import or export, relating to such person, subject to such conditions as may be prescribed;",
            "pdf_page": 74
           }
          ]
+        },
+        {
+         "id": "customs-1962/s99b/3/ii",
+         "kind": "subclause",
+         "number": "ii",
+         "text": "failed authentication as required under the said sub-section, he may, by order, direct that such person shall not have the benefit of any of the items specified in sub-clauses (a) to (f) of clause (i).",
+         "pdf_page": 74
         }
        ]
       },
@@ -8841,7 +8850,7 @@
       {
        "id": "customs-1962/s99b/explanation-1",
        "kind": "explanation",
-       "text": "For the purposes of this section, the expression \"Aadhaar number\" shall have the same meaning as assigned to it in clause (a) ofsection 2 of the Aadhaar (Targeted Delivery of Financial and Other Subsidies, Benefits and Services) Act, 2016 (18 of 2016).",
+       "text": "For the purposes of this section, the expression \"Aadhaar number\" shall have the same meaning as assigned to it in clause (a) of section 2 of the Aadhaar (Targeted Delivery of Financial and Other Subsidies, Benefits and Services) Act, 2016 (18 of 2016).",
        "pdf_page": 74
       }
      ]
@@ -9230,17 +9239,8 @@
          "id": "customs-1962/s104/6/b",
          "kind": "clause",
          "number": "b",
-         "text": "prohibited goods notified under section 11 which are also notified under sub-clause (c) of clause",
-         "pdf_page": 76,
-         "children": [
-          {
-           "id": "customs-1962/s104/6/b/i",
-           "kind": "subclause",
-           "number": "i",
-           "text": "of sub-section (1) of section 135; or",
-           "pdf_page": 76
-          }
-         ]
+         "text": "prohibited goods notified under section 11 which are also notified under sub-clause (c) of clause (i) of sub-section (1) of section 135; or",
+         "pdf_page": 76
         },
         {
          "id": "customs-1962/s104/6/c",
@@ -9763,18 +9763,11 @@
        "id": "customs-1962/s110/1d",
        "kind": "subsection",
        "number": "1D",
-       "text": "Where the goods seized under sub-section (1) is gold in any form as notified under sub-section",
+       "text": "Where the goods seized under sub-section (1) is gold in any form as notified under sub-section (1A), then, the proper officer shall, instead of making an application under sub-section (1B) to the Magistrate, make such application to the Commissioner (Appeals) having jurisdiction, who shall, as soon as may be, allow the application and thereafter, the proper officer shall dispose of such goods in such manner as the Central Government may determine.",
        "pdf_page": 80,
        "amendment_notes": [
         "Ins. by Act 13 of 2021, s. 94 (w.e.f. 28-3-2021)."
        ]
-      },
-      {
-       "id": "customs-1962/s110/1a-2",
-       "kind": "subsection",
-       "number": "1A",
-       "text": ", then, the proper officer shall, instead of making an application under sub-section (1B) to the Magistrate, make such application to the Commissioner (Appeals) having jurisdiction, who shall, as soon as may be, allow the application and thereafter, the proper officer shall dispose of such goods in such manner as the Central Government may determine.",
-       "pdf_page": 80
       },
       {
        "id": "customs-1962/s110/2",
@@ -10230,53 +10223,55 @@
        "pdf_page": 84,
        "amendment_notes": [
         "Subs. by s. 116, ibid., for cl. (i) (w.e.f. 14-5-2003)."
-       ]
-      },
-      {
-       "id": "customs-1962/s113/ii",
-       "kind": "clause",
-       "number": "ii",
-       "text": "any goods entered for exportation under claim for drawback which do not correspond in any material particular with any information furnished by the exporter or manufacturer under this Act in relation to the fixation of rate of drawback under section 75;",
-       "pdf_page": 84,
-       "amendment_notes": [
-        "Ins. by Act 49 of 1991, s. 120 (w.e.f. 27-9-1991)."
-       ]
-      },
-      {
-       "id": "customs-1962/s113/j",
-       "kind": "clause",
-       "number": "j",
-       "text": "any goods on which import duty has not been paid and which are entered for exportation under a claim for drawback under section 74;",
-       "pdf_page": 84
-      },
-      {
-       "id": "customs-1962/s113/ja",
-       "kind": "clause",
-       "number": "ja",
-       "text": "any goods entered for exportation under claim of remission or refund of any duty or tax or levy to make a wrongful claim in contravention of the provisions of this Act or any other law for the time being in force;",
-       "pdf_page": 84,
-       "amendment_notes": [
-        "Ins. by Act 13 of 2021, s. 95 (w.e.f. 28-3-2021)."
-       ]
-      },
-      {
-       "id": "customs-1962/s113/k",
-       "kind": "clause",
-       "number": "k",
-       "text": "any goods cleared for exportation which are not loaded for exportation on account of any wilful act, negligence or default of the exporter, his agent or employee, or which after having been loaded for exportation are unloaded without the permission of the proper officer;",
-       "pdf_page": 84,
-       "amendment_notes": [
-        "The words “under a claim for drawback” omitted by Act 32 of 2003, s. 116 (w.e.f. 14-5-2003)."
-       ]
-      },
-      {
-       "id": "customs-1962/s113/l",
-       "kind": "clause",
-       "number": "l",
-       "text": "any specified goods in relation to which any provisions of Chapter IVB or of any rule made under this Act for carrying out the purposes of that Chapter have been contravened.",
-       "pdf_page": 84,
-       "amendment_notes": [
-        "Ins. by Act 12 of 1969, s. 5 (w.e.f. 3-1-1969)."
+       ],
+       "children": [
+        {
+         "id": "customs-1962/s113/i/ii",
+         "kind": "subclause",
+         "number": "ii",
+         "text": "any goods entered for exportation under claim for drawback which do not correspond in any material particular with any information furnished by the exporter or manufacturer under this Act in relation to the fixation of rate of drawback under section 75;",
+         "pdf_page": 84,
+         "amendment_notes": [
+          "Ins. by Act 49 of 1991, s. 120 (w.e.f. 27-9-1991)."
+         ]
+        },
+        {
+         "id": "customs-1962/s113/i/j",
+         "kind": "subclause",
+         "number": "j",
+         "text": "any goods on which import duty has not been paid and which are entered for exportation under a claim for drawback under section 74;",
+         "pdf_page": 84
+        },
+        {
+         "id": "customs-1962/s113/i/ja",
+         "kind": "subclause",
+         "number": "ja",
+         "text": "any goods entered for exportation under claim of remission or refund of any duty or tax or levy to make a wrongful claim in contravention of the provisions of this Act or any other law for the time being in force;",
+         "pdf_page": 84,
+         "amendment_notes": [
+          "Ins. by Act 13 of 2021, s. 95 (w.e.f. 28-3-2021)."
+         ]
+        },
+        {
+         "id": "customs-1962/s113/i/k",
+         "kind": "subclause",
+         "number": "k",
+         "text": "any goods cleared for exportation which are not loaded for exportation on account of any wilful act, negligence or default of the exporter, his agent or employee, or which after having been loaded for exportation are unloaded without the permission of the proper officer;",
+         "pdf_page": 84,
+         "amendment_notes": [
+          "The words “under a claim for drawback” omitted by Act 32 of 2003, s. 116 (w.e.f. 14-5-2003)."
+         ]
+        },
+        {
+         "id": "customs-1962/s113/i/l",
+         "kind": "subclause",
+         "number": "l",
+         "text": "any specified goods in relation to which any provisions of Chapter IVB or of any rule made under this Act for carrying out the purposes of that Chapter have been contravened.",
+         "pdf_page": 84,
+         "amendment_notes": [
+          "Ins. by Act 12 of 1969, s. 5 (w.e.f. 3-1-1969)."
+         ]
+        }
        ]
       }
      ]
@@ -11370,7 +11365,7 @@
        "id": "customs-1962/s127i/3",
        "kind": "subsection",
        "number": "3",
-       "text": "For the purposes of the time limit under section 28 and for the purposes of interest under section 28AA, in a case referred to in sub-section (1), the period commencing on and from the date of the application to the Settlement Commission under section 127B and ending with the date of receipt by the officer of customs of the order of the Settlement Commission sending the case back to the officer ofcustoms shall be excluded.",
+       "text": "For the purposes of the time limit under section 28 and for the purposes of interest under section 28AA, in a case referred to in sub-section (1), the period commencing on and from the date of the application to the Settlement Commission under section 127B and ending with the date of receipt by the officer of customs of the order of the Settlement Commission sending the case back to the officer of customs shall be excluded.",
        "pdf_page": 94
       }
      ]
@@ -12569,7 +12564,7 @@
        "id": "customs-1962/s129e/i",
        "kind": "subclause",
        "number": "i",
-       "text": "under sub-section (1) of section 128, unless the appellant has deposited seven and a half per cent. of the duty, in case where duty or duty and penalty are in dispute, or penalty, where such penalty is in dispute, in pursuance of a decision or an order passed by an officer ofcustoms lower in rank than the Principal Commissioner of Customs or Commissioner of Customs;",
+       "text": "under sub-section (1) of section 128, unless the appellant has deposited seven and a half per cent. of the duty, in case where duty or duty and penalty are in dispute, or penalty, where such penalty is in dispute, in pursuance of a decision or an order passed by an officer of customs lower in rank than the Principal Commissioner of Customs or Commissioner of Customs;",
        "pdf_page": 104,
        "amendment_notes": [
         "Subs. by s. 78, ibid., for “Commissioner of Customs” (w.e.f. 6-8-2014)."
@@ -13679,19 +13674,10 @@
      "kind": "section",
      "number": "138",
      "heading": "Offences to be tried summarily",
-     "text": "Notwithstanding anything contained in the Code of Criminal Procedure, 1898 (5 of 1898), an offence under this Chapter other than an offence punishable under clause",
+     "text": "Notwithstanding anything contained in the Code of Criminal Procedure, 1898 (5 of 1898), an offence under this Chapter other than an offence punishable under clause (i) of sub-section (1) of section 135 or under sub-section (2) of that section may be tried summarily by a Magistrate.",
      "pdf_page": 113,
      "amendment_notes": [
       "Subs. by Act 36 of 1973, s. 8, for “under clause (i) of section 135” (w.e.f. 1-9-1973)."
-     ],
-     "children": [
-      {
-       "id": "customs-1962/s138/i",
-       "kind": "subclause",
-       "number": "i",
-       "text": "of sub-section (1) of section 135 or under sub-section (2) of that section may be tried summarily by a Magistrate.",
-       "pdf_page": 113
-      }
      ]
     },
     {
@@ -13970,28 +13956,30 @@
        "kind": "subclause",
        "number": "ii",
        "text": "has been received from any place outside India in the course of investigation of any offence alleged to have been committed by any person under this Act, and such document is tendered by the prosecution in evidence against him or against him and any other person who is tried jointly with him, the court shall—",
-       "pdf_page": 115
-      },
-      {
-       "id": "customs-1962/s139/a",
-       "kind": "clause",
-       "number": "a",
-       "text": "presume, unless the contrary is proved, that the signature and every other part of such document which purports to be in the handwriting of any particular person or which the court may reasonably assume to have been signed by, or to be in the handwriting of, any particular person, is in that person’s handwriting, and in the case of a document executed or attested, that it was executed or attested by the person by whom it purports to have been so executed or attested;",
-       "pdf_page": 115
-      },
-      {
-       "id": "customs-1962/s139/b",
-       "kind": "clause",
-       "number": "b",
-       "text": "admit the document in evidence, notwithstanding that it is not duly stamped, if such document is otherwise admissible in evidence;",
-       "pdf_page": 115
-      },
-      {
-       "id": "customs-1962/s139/c",
-       "kind": "clause",
-       "number": "c",
-       "text": "in a case falling under clause (i) also presume, unless the contrary is proved, the truth of the contents of such document.",
-       "pdf_page": 115
+       "pdf_page": 115,
+       "children": [
+        {
+         "id": "customs-1962/s139/ii/a",
+         "kind": "paragraph",
+         "number": "a",
+         "text": "presume, unless the contrary is proved, that the signature and every other part of such document which purports to be in the handwriting of any particular person or which the court may reasonably assume to have been signed by, or to be in the handwriting of, any particular person, is in that person’s handwriting, and in the case of a document executed or attested, that it was executed or attested by the person by whom it purports to have been so executed or attested;",
+         "pdf_page": 115
+        },
+        {
+         "id": "customs-1962/s139/ii/b",
+         "kind": "paragraph",
+         "number": "b",
+         "text": "admit the document in evidence, notwithstanding that it is not duly stamped, if such document is otherwise admissible in evidence;",
+         "pdf_page": 115
+        },
+        {
+         "id": "customs-1962/s139/ii/c",
+         "kind": "paragraph",
+         "number": "c",
+         "text": "in a case falling under clause (i) also presume, unless the contrary is proved, the truth of the contents of such document.",
+         "pdf_page": 115
+        }
+       ]
       },
       {
        "id": "customs-1962/s139/explanation-1",
@@ -14546,7 +14534,7 @@
          "pdf_page": 119,
          "amendment_notes": [
           "Subs. by Act 25 of 2014, s. 78, for “Commissioner of Customs” (w.e.f. 6-8-2014).",
-          "Subs. by Act 17 of 2013, s. 83, for “Central Excises and Salt Act, 1944 (1 of 1944) or the Gold (Control) Act, 1968 (45 of1968)” (w.e.f. 10-5-2013)."
+          "Subs. by Act 17 of 2013, s. 83, for “Central Excises and Salt Act, 1944 (1 of 1944) or the Gold (Control) Act, 1968 (45 of 1968)” (w.e.f. 10-5-2013)."
          ]
         }
        ]
@@ -15021,7 +15009,7 @@
      "kind": "section",
      "number": "154A",
      "heading": "Rounding off of duty, etc",
-     "text": "The amount of duty, interest, penalty, fine or any other sum payable, and the amount of refund, drawback or any other sum due, under the provisions of this Act shall be rounded off to the nearest rupee and, for this purpose, where such amount contains a part of a rupee consisting ofpaise then, if such part is fifty paise or more, it shall be increased to one rupee and if such part is less than fifty paise it shall be ignored.",
+     "text": "The amount of duty, interest, penalty, fine or any other sum payable, and the amount of refund, drawback or any other sum due, under the provisions of this Act shall be rounded off to the nearest rupee and, for this purpose, where such amount contains a part of a rupee consisting of paise then, if such part is fifty paise or more, it shall be increased to one rupee and if such part is less than fifty paise it shall be ignored.",
      "pdf_page": 123,
      "amendment_notes": [
       "Ins. by Act 12 of 1990, s. 62 (w.e.f. 31-5-1990)."
@@ -15102,7 +15090,7 @@
        "id": "customs-1962/s156/2",
        "kind": "subsection",
        "number": "2",
-       "text": "In particular and without prejudice to the generality of the foregoing power, such rules may provide for all or any ofthe following matters, namely:—",
+       "text": "In particular and without prejudice to the generality of the foregoing power, such rules may provide for all or any of the following matters, namely:—",
        "pdf_page": 124,
        "children": [
         {
@@ -15213,7 +15201,7 @@
          "id": "customs-1962/s157/2/a",
          "kind": "clause",
          "number": "a",
-         "text": "the form and manner to deliver or present of a bill of entry, shipping bill, bill of export, arrival manifest or import manifest, import report, departure manifest or export manifest, export report, bill oftranshipment, declaration for transhipment boat note and bill of coastal goods;",
+         "text": "the form and manner to deliver or present of a bill of entry, shipping bill, bill of export, arrival manifest or import manifest, import report, departure manifest or export manifest, export report, bill of transhipment, declaration for transhipment boat note and bill of coastal goods;",
          "pdf_page": 125,
          "amendment_notes": [
           "Ins. by Act 13 of 2018, s. 100 (w.e.f. 28-3-2018).",

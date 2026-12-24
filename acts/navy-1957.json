@@ -118,7 +118,7 @@
   },
   {
    "number": "24",
-   "heading": "Priority of hearing ofcases concerning persons in the naval service"
+   "heading": "Priority of hearing of cases concerning persons in the naval service"
   },
   {
    "number": "25",
@@ -302,7 +302,7 @@
   },
   {
    "number": "66",
-   "heading": "Unlawful taking ofransoming a prize"
+   "heading": "Unlawful taking of ransoming a prize"
   },
   {
    "number": "67",
@@ -2358,21 +2358,23 @@
        "kind": "clause",
        "number": "e",
        "text": "surrenders any such naval establishment or any part of such an establishment to the enemy when it is capable of being successfully defended or when it is his duty to cause it to be destroyed, shall,—",
-       "pdf_page": 22
-      },
-      {
-       "id": "navy-1957/s34/a-2",
-       "kind": "clause",
-       "number": "a",
-       "text": "if such act is committed with intent to assist the enemy or from cowardice, be punished with death or such other punishment as is hereinafter mentioned; and",
-       "pdf_page": 22
-      },
-      {
-       "id": "navy-1957/s34/b-2",
-       "kind": "clause",
-       "number": "b",
-       "text": "in any other case, be punished with imprisonment for a term which may extend to seven years or such other punishment as is hereinafter mentioned.",
-       "pdf_page": 22
+       "pdf_page": 22,
+       "children": [
+        {
+         "id": "navy-1957/s34/e/a",
+         "kind": "paragraph",
+         "number": "a",
+         "text": "if such act is committed with intent to assist the enemy or from cowardice, be punished with death or such other punishment as is hereinafter mentioned; and",
+         "pdf_page": 22
+        },
+        {
+         "id": "navy-1957/s34/e/b",
+         "kind": "paragraph",
+         "number": "b",
+         "text": "in any other case, be punished with imprisonment for a term which may extend to seven years or such other punishment as is hereinafter mentioned.",
+         "pdf_page": 22
+        }
+       ]
       }
      ]
     },
@@ -2610,7 +2612,7 @@
        "id": "navy-1957/s43/c",
        "kind": "clause",
        "number": "c",
-       "text": "endeavours to incite any person to join in a mutiny or to commit an act ofmutiny; or",
+       "text": "endeavours to incite any person to join in a mutiny or to commit an act of mutiny; or",
        "pdf_page": 23
       },
       {
@@ -3174,7 +3176,7 @@
        "id": "navy-1957/s63/2",
        "kind": "subsection",
        "number": "2",
-       "text": "Every commanding officer who wilfully fails to send the papers, charter-parties, bills of lading, passports or other writings whatsoever that shall be taken, seized, or found aboard any ships which are taken as prize to the proper Court or other authority shall be punished with dismissal from the naval service or such other punishment as is hereinafter mentioned and in addition shall forfeit and lose any share ofthe capture.",
+       "text": "Every commanding officer who wilfully fails to send the papers, charter-parties, bills of lading, passports or other writings whatsoever that shall be taken, seized, or found aboard any ships which are taken as prize to the proper Court or other authority shall be punished with dismissal from the naval service or such other punishment as is hereinafter mentioned and in addition shall forfeit and lose any share of the capture.",
        "pdf_page": 28,
        "amendment_notes": [
         "Subs. by Act 58 of 1960, s. 3 and Sch. II, for “abroad” (w.e.f. 26-12-1960)."
@@ -3854,7 +3856,7 @@
        "id": "navy-1957/s82/21",
        "kind": "subsection",
        "number": "21",
-       "text": "Subject to the provisions of the foregoing sub-sections, where any punishment is specified by this Act as the penalty for an offence and it is further declared that “such other punishment as is hereinafter mentioned” may be awarded in respect of the same offence, the expression “such other punishment” shall be deemed to comprise any one or more of the punishments inferior in degree to the specified punishment according to the scale ofpunishments laid down in sub-section (1) of section 81.",
+       "text": "Subject to the provisions of the foregoing sub-sections, where any punishment is specified by this Act as the penalty for an offence and it is further declared that “such other punishment as is hereinafter mentioned” may be awarded in respect of the same offence, the expression “such other punishment” shall be deemed to comprise any one or more of the punishments inferior in degree to the specified punishment according to the scale of punishments laid down in sub-section (1) of section 81.",
        "pdf_page": 33
       }
      ]
@@ -5500,18 +5502,11 @@
        "id": "navy-1957/s124/1",
        "kind": "subsection",
        "number": "1",
-       "text": "Subject to the provisions of sub-sections (2) and",
-       "pdf_page": 44
-      },
-      {
-       "id": "navy-1957/s124/3",
-       "kind": "subsection",
-       "number": "3",
-       "text": ", every question for determination by a court-martial shall be decided by the vote of the majority:",
+       "text": "Subject to the provisions of sub-sections (2) and (3), every question for determination by a court-martial shall be decided by the vote of the majority:",
        "pdf_page": 44,
        "children": [
         {
-         "id": "navy-1957/s124/3/proviso-1",
+         "id": "navy-1957/s124/1/proviso-1",
          "kind": "proviso",
          "text": "Provided that where there is an equality of votes, the decision most favourable to the accused shall prevail.",
          "pdf_page": 44
@@ -5526,7 +5521,7 @@
        "pdf_page": 44
       },
       {
-       "id": "navy-1957/s124/3-2",
+       "id": "navy-1957/s124/3",
        "kind": "subsection",
        "number": "3",
        "text": "Where in respect of an offence, the only punishment which may be awarded is death, a finding that a charge for such offence is proved shall not be given unless four at least of the members present at the court-martial where the number does not exceed five, and in all other cases a majority of not less than two-thirds of the members present, concur in the finding.",
@@ -6928,24 +6923,15 @@
          "kind": "clause",
          "number": "b",
          "text": "is qualified for enrolment as an advocate or a leader of a High Court.",
-         "pdf_page": 55,
-         "children": [
-          {
-           "id": "navy-1957/s168/5/b/explanation-1",
-           "kind": "explanation",
-           "text": "For the purposes of this section,— (a) in computing the period during which a person has been an advocate of a High Court, there shall be included any period during which the person has held judicial office after he became an advocate; (b) in computing the period during which a person has held judicial office in the territory of India or been an advocate of a High Court, there shall be included any period before the commencement of the Constitution during which he has held judicial office in any area which was comprised before the 15th day of August, 1947, within India as defined in the Government of India Act, 1935, or has practised as an advocate of any High Court in any such area as the case may be;",
-           "pdf_page": 55
-          }
-         ]
-        },
-        {
-         "id": "navy-1957/s168/5/c",
-         "kind": "clause",
-         "number": "c",
-         "text": "the expression “judicial office” shall be deemed to include the office of the Judge Advocate of the Fleet or any of his deputies or assistants and any other legal or judicial office in the department of the Judge Advocate of the Fleet held before the commencement of this Act, and the office of the Judge Advocate General of the Navy or of a judge advocate held after the commencement of this Act.",
-         "pdf_page": 56
+         "pdf_page": 55
         }
        ]
+      },
+      {
+       "id": "navy-1957/s168/explanation-1",
+       "kind": "explanation",
+       "text": "For the purposes of this section,— (a) in computing the period during which a person has been an advocate of a High Court, there shall be included any period during which the person has held judicial office after he became an advocate; (b) in computing the period during which a person has held judicial office in the territory of India or been an advocate of a High Court, there shall be included any period before the commencement of the Constitution during which he has held judicial office in any area which was comprised before the 15th day of August, 1947, within India as defined in the Government of India Act, 1935, or has practised as an advocate of any High Court in any such area as the case may be; (c) the expression “judicial office” shall be deemed to include the office of the Judge Advocate of the Fleet or any of his deputies or assistants and any other legal or judicial office in the department of the Judge Advocate of the Fleet held before the commencement of this Act, and the office of the Judge Advocate General of the Navy or of a judge advocate held after the commencement of this Act.",
+       "pdf_page": 55
       }
      ]
     },

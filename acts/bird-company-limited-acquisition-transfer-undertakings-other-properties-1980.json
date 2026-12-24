@@ -74,7 +74,7 @@
   },
   {
    "number": "15",
-   "heading": "Certain powers ofthe Central Government or Government company"
+   "heading": "Certain powers of the Central Government or Government company"
   },
   {
    "number": "16",
@@ -985,7 +985,7 @@
        "id": "bird-company-limited-acquisition-transfer-undertakings-other-properties-1980/s25/c",
        "kind": "clause",
        "number": "c",
-       "text": "wrongfully recovers or destroys any property forming part ofany undertaking of the Company or prefers any claim under this Act which he knows or has reasonable cause to believe to be false or grossly inaccurate, shall be punishable with imprisonment for a term which may extend to two years or with fine which may extend to ten thousand rupees, or with both.",
+       "text": "wrongfully recovers or destroys any property forming part of any undertaking of the Company or prefers any claim under this Act which he knows or has reasonable cause to believe to be false or grossly inaccurate, shall be punishable with imprisonment for a term which may extend to two years or with fine which may extend to ten thousand rupees, or with both.",
        "pdf_page": 11
       }
      ]
@@ -1362,72 +1362,78 @@
        "kind": "subclause",
        "number": "iv",
        "text": "public financial institutions. Category III— Principal amount of unsecured loans advanced by—",
-       "pdf_page": 15
-      },
-      {
-       "id": "bird-company-limited-acquisition-transfer-undertakings-other-properties-1980/sch2/b/i-2",
-       "kind": "subclause",
-       "number": "i",
-       "text": "Central Government;",
-       "pdf_page": 15
-      },
-      {
-       "id": "bird-company-limited-acquisition-transfer-undertakings-other-properties-1980/sch2/b/ii-2",
-       "kind": "subclause",
-       "number": "ii",
-       "text": "State Government;",
-       "pdf_page": 15
-      },
-      {
-       "id": "bird-company-limited-acquisition-transfer-undertakings-other-properties-1980/sch2/b/iii-2",
-       "kind": "subclause",
-       "number": "iii",
-       "text": "Banks;",
-       "pdf_page": 15
-      },
-      {
-       "id": "bird-company-limited-acquisition-transfer-undertakings-other-properties-1980/sch2/b/iv-2",
-       "kind": "subclause",
-       "number": "iv",
-       "text": "public financial institutions. Category IV—",
-       "pdf_page": 15
+       "pdf_page": 15,
+       "children": [
+        {
+         "id": "bird-company-limited-acquisition-transfer-undertakings-other-properties-1980/sch2/b/iv/i",
+         "kind": "paragraph",
+         "number": "i",
+         "text": "Central Government;",
+         "pdf_page": 15
+        },
+        {
+         "id": "bird-company-limited-acquisition-transfer-undertakings-other-properties-1980/sch2/b/iv/ii",
+         "kind": "paragraph",
+         "number": "ii",
+         "text": "State Government;",
+         "pdf_page": 15
+        },
+        {
+         "id": "bird-company-limited-acquisition-transfer-undertakings-other-properties-1980/sch2/b/iv/iii",
+         "kind": "paragraph",
+         "number": "iii",
+         "text": "Banks;",
+         "pdf_page": 15
+        },
+        {
+         "id": "bird-company-limited-acquisition-transfer-undertakings-other-properties-1980/sch2/b/iv/iv",
+         "kind": "paragraph",
+         "number": "iv",
+         "text": "public financial institutions. Category IV—",
+         "pdf_page": 15,
+         "children": [
+          {
+           "id": "bird-company-limited-acquisition-transfer-undertakings-other-properties-1980/sch2/b/iv/iv/a",
+           "kind": "paragraph",
+           "number": "a",
+           "text": "Any credit availed of by the Company for the purpose of carrying on any trading or manufacturing operations.",
+           "pdf_page": 15
+          },
+          {
+           "id": "bird-company-limited-acquisition-transfer-undertakings-other-properties-1980/sch2/b/iv/iv/b",
+           "kind": "paragraph",
+           "number": "b",
+           "text": "Any dues payable to the State Electricity Boards or other Government or semi-Government institutions for supply of goods or services.",
+           "pdf_page": 15
+          }
+         ]
+        }
+       ]
       }
      ]
-    },
-    {
-     "id": "bird-company-limited-acquisition-transfer-undertakings-other-properties-1980/sch2/a-2",
-     "kind": "clause",
-     "number": "a",
-     "text": "Any credit availed of by the Company for the purpose of carrying on any trading or manufacturing operations.",
-     "pdf_page": 15
-    },
-    {
-     "id": "bird-company-limited-acquisition-transfer-undertakings-other-properties-1980/sch2/b-2",
-     "kind": "clause",
-     "number": "b",
-     "text": "Any dues payable to the State Electricity Boards or other Government or semi-Government institutions for supply of goods or services.",
-     "pdf_page": 15
     },
     {
      "id": "bird-company-limited-acquisition-transfer-undertakings-other-properties-1980/sch2/c",
      "kind": "clause",
      "number": "c",
      "text": "Arrears of interest on loans and advances. Category V—",
-     "pdf_page": 15
-    },
-    {
-     "id": "bird-company-limited-acquisition-transfer-undertakings-other-properties-1980/sch2/a-3",
-     "kind": "clause",
-     "number": "a",
-     "text": "Revenue, taxes, cesses, rates or other dues to Central Government, State Government and local authorities.",
-     "pdf_page": 15
-    },
-    {
-     "id": "bird-company-limited-acquisition-transfer-undertakings-other-properties-1980/sch2/b-3",
-     "kind": "clause",
-     "number": "b",
-     "text": "Any other loans or dues.",
-     "pdf_page": 15
+     "pdf_page": 15,
+     "children": [
+      {
+       "id": "bird-company-limited-acquisition-transfer-undertakings-other-properties-1980/sch2/c/a",
+       "kind": "paragraph",
+       "number": "a",
+       "text": "Revenue, taxes, cesses, rates or other dues to Central Government, State Government and local authorities.",
+       "pdf_page": 15
+      },
+      {
+       "id": "bird-company-limited-acquisition-transfer-undertakings-other-properties-1980/sch2/c/b",
+       "kind": "paragraph",
+       "number": "b",
+       "text": "Any other loans or dues.",
+       "pdf_page": 15
+      }
+     ]
     }
    ]
   }

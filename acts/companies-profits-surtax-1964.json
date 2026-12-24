@@ -499,7 +499,7 @@
    "heading": "Advance payment of surtax",
    "pdf_page": 7,
    "amendment_notes": [
-    "Ins. by Act 16 of1981, s. 36 (w.e.f.1-4-1981)."
+    "Ins. by Act 16 of 1981, s. 36 (w.e.f.1-4-1981)."
    ],
    "children": [
     {
@@ -605,39 +605,32 @@
        "id": "companies-profits-surtax-1964/s7a/5/a",
        "kind": "clause",
        "number": "a",
-       "text": "where it has been previously assessed by way of regular assessment under this Act, a statement of advance surtax payable by it computed in the manner laid down in sub-section (3), or",
-       "pdf_page": 8
-      },
-      {
-       "id": "companies-profits-surtax-1964/s7a/5/b",
-       "kind": "clause",
-       "number": "b",
-       "text": "where it has not previously been assessed by way of regular assessment under this Act, an estimate of—",
+       "text": "where it has been previously assessed by way of regular assessment under this Act, a statement of advance surtax payable by it computed in the manner laid down in sub-section (3), or (b) where it has not previously been assessed by way of regular assessment under this Act, an estimate of—",
        "pdf_page": 8,
        "children": [
         {
-         "id": "companies-profits-surtax-1964/s7a/5/b/i",
+         "id": "companies-profits-surtax-1964/s7a/5/a/i",
          "kind": "subclause",
          "number": "i",
          "text": "the current chargeable amount, and",
          "pdf_page": 8
         },
         {
-         "id": "companies-profits-surtax-1964/s7a/5/b/ii",
+         "id": "companies-profits-surtax-1964/s7a/5/a/ii",
          "kind": "subclause",
          "number": "ii",
          "text": "the advance surtax payable by it on the amount specified in (i) above calculated in the,manner laid down in sub-section (3), and shall pay such amount of advance surtax,―",
          "pdf_page": 8,
          "children": [
           {
-           "id": "companies-profits-surtax-1964/s7a/5/b/ii/i",
+           "id": "companies-profits-surtax-1964/s7a/5/a/ii/i",
            "kind": "paragraph",
            "number": "I",
            "text": "in a case falling under clause (a), as accords with the statement in equal instalments on the dates applicable in its case under sub-section (4); and",
            "pdf_page": 8
           },
           {
-           "id": "companies-profits-surtax-1964/s7a/5/b/ii/ii",
+           "id": "companies-profits-surtax-1964/s7a/5/a/ii/ii",
            "kind": "paragraph",
            "number": "II",
            "text": "in a case falling under clause (b), as accords with the estimate in equal instalments on such of the dates applicable in its case as have not expired, or in one sum if only the last of such dates has not expired.",
@@ -828,20 +821,11 @@
        "id": "companies-profits-surtax-1964/s7c/4/i",
        "kind": "subclause",
        "number": "i",
-       "text": "interest shall be calculated in accordance with the provisions of sub-section (1) or sub-section",
+       "text": "interest shall be calculated in accordance with the provisions of sub-section (1) or sub-section (2) or, as the case may be, sub-section (3) up to the date on which the surtax provisionally assessed is paid; and",
        "pdf_page": 10
-      }
-     ]
-    },
-    {
-     "id": "companies-profits-surtax-1964/s7c/2-2",
-     "kind": "subsection",
-     "number": "2",
-     "text": "or, as the case may be, sub-section (3) up to the date on which the surtax provisionally assessed is paid; and",
-     "pdf_page": 10,
-     "children": [
+      },
       {
-       "id": "companies-profits-surtax-1964/s7c/2-2/ii",
+       "id": "companies-profits-surtax-1964/s7c/4/ii",
        "kind": "subclause",
        "number": "ii",
        "text": "thereafter interest shall be calculated at the rate of fifteen per cent. per annum on the amount by which the surtax provisionally assessed falls short of the assessed surtax.",
@@ -1008,6 +992,29 @@
          "kind": "subclause",
          "number": "i",
          "text": "which, in the case referred to in clause (a), shall not be less than ten per cent. but shall not exceed one and a half times the amount by which the surtax actually paid during the financial year immediately preceding the assessment year under the provisions of section 7A falls short of—",
+         "pdf_page": 12,
+         "children": [
+          {
+           "id": "companies-profits-surtax-1964/s9a/1/b/i/1",
+           "kind": "paragraph",
+           "number": "1",
+           "text": "eighty-three and one-third per-cent. of the assessed surtax, or",
+           "pdf_page": 12
+          },
+          {
+           "id": "companies-profits-surtax-1964/s9a/1/b/i/2",
+           "kind": "paragraph",
+           "number": "2",
+           "text": "the amount which would have been payable by way of advance surtax if the assessee had furnished a correct and complete statement in accordance with the provisions of clause (a) of sub-section (5) of section 7A, whichever is less;",
+           "pdf_page": 12
+          }
+         ]
+        },
+        {
+         "id": "companies-profits-surtax-1964/s9a/1/b/ii",
+         "kind": "subclause",
+         "number": "ii",
+         "text": "which, in the case referred to in clause (b), shall not be less than ten per cent. but shall not exceed one and a half times of eighty-three and one-third per cent. of the assessed surtax.",
          "pdf_page": 12
         }
        ]
@@ -1015,30 +1022,7 @@
      ]
     },
     {
-     "id": "companies-profits-surtax-1964/s9a/1-2",
-     "kind": "subsection",
-     "number": "1",
-     "text": "eighty-three and one-third per-cent. of the assessed surtax, or",
-     "pdf_page": 12
-    },
-    {
      "id": "companies-profits-surtax-1964/s9a/2",
-     "kind": "subsection",
-     "number": "2",
-     "text": "the amount which would have been payable by way of advance surtax if the assessee had furnished a correct and complete statement in accordance with the provisions of clause (a) of sub-section (5) of section 7A, whichever is less;",
-     "pdf_page": 12,
-     "children": [
-      {
-       "id": "companies-profits-surtax-1964/s9a/2/ii",
-       "kind": "subclause",
-       "number": "ii",
-       "text": "which, in the case referred to in clause (b), shall not be less than ten per cent. but shall not exceed one and a half times of eighty-three and one-third per cent. of the assessed surtax.",
-       "pdf_page": 12
-      }
-     ]
-    },
-    {
-     "id": "companies-profits-surtax-1964/s9a/2-2",
      "kind": "subsection",
      "number": "2",
      "text": "If the Assessing Officer, in the course of any proceedings in connection with the regular assessment for any assessment year, is satisfied that any assessee―",
@@ -1048,88 +1032,81 @@
      ],
      "children": [
       {
-       "id": "companies-profits-surtax-1964/s9a/2-2/a",
+       "id": "companies-profits-surtax-1964/s9a/2/a",
        "kind": "clause",
        "number": "a",
        "text": "has furnished under clause (b) of sub-section (5) or sub-section (6) or sub-section (7) or sub-section (9) of section 7A, an estimate of the advance surtax payable by him which he knew or had reason to believe to be untrue, or",
        "pdf_page": 12
       },
       {
-       "id": "companies-profits-surtax-1964/s9a/2-2/b",
+       "id": "companies-profits-surtax-1964/s9a/2/b",
        "kind": "clause",
        "number": "b",
        "text": "has furnished under sub-section (8) of section 7A, an estimate of the advance surtax payable by him which he knew or had reason to believe to be untrue, or",
        "pdf_page": 12
       },
       {
-       "id": "companies-profits-surtax-1964/s9a/2-2/c",
+       "id": "companies-profits-surtax-1964/s9a/2/c",
        "kind": "clause",
        "number": "c",
        "text": "has without reasonable cause failed to furnish an estimate of the advance surtax payable by him in accordance with the provisions of clause (b) of sub-section (5) of section 7A, or",
        "pdf_page": 12
       },
       {
-       "id": "companies-profits-surtax-1964/s9a/2-2/d",
+       "id": "companies-profits-surtax-1964/s9a/2/d",
        "kind": "clause",
        "number": "d",
        "text": "has without reasonable cause failed to furnish an estimate of advance surtax payable by him in accordance with the provisions of sub-section (8) of section 7A, he may direct that such assessee shall, in addition to the amount of surtax, if any, payable by him, pay by way of penalty a sum―",
        "pdf_page": 12,
        "children": [
         {
-         "id": "companies-profits-surtax-1964/s9a/2-2/d/i",
+         "id": "companies-profits-surtax-1964/s9a/2/d/i",
          "kind": "subclause",
          "number": "i",
          "text": "which, in the case referred to in clause (a), shall not be less than ten per cent. but shall not exceed one and a half times the amount by which the surtax actually paid during the financial year immediately preceding the assessment year under the provisions of section 7A falls short of―",
+         "pdf_page": 12,
+         "children": [
+          {
+           "id": "companies-profits-surtax-1964/s9a/2/d/i/1",
+           "kind": "paragraph",
+           "number": "1",
+           "text": "eighty-three and one-third per cent. of the assessed surtax, or",
+           "pdf_page": 12
+          },
+          {
+           "id": "companies-profits-surtax-1964/s9a/2/d/i/2",
+           "kind": "paragraph",
+           "number": "2",
+           "text": "where a statement under clause (a) of sub-section (5) of section 7A was furnished by the assessee, the amount payable under such statement, whichever is less;",
+           "pdf_page": 12
+          }
+         ]
+        },
+        {
+         "id": "companies-profits-surtax-1964/s9a/2/d/ii",
+         "kind": "subclause",
+         "number": "ii",
+         "text": "which, in the case referred to in clause (b), shall not be less than ten per cent. but shall not exceed one and a half times the amount by which the surtax actually paid during the financial year immediately preceding the assessment year under the provisions of section 7A falls short of eighty-three and one-third per cent. of the assessed surtax;",
          "pdf_page": 12
+        },
+        {
+         "id": "companies-profits-surtax-1964/s9a/2/d/iii",
+         "kind": "subclause",
+         "number": "iii",
+         "text": "which, in the case referred to in clause (c), shall not be less than ten per cent. but shall not exceed one and a half times of eighty-three and one-third per cent. of the assessed surtax; and",
+         "pdf_page": 13
+        },
+        {
+         "id": "companies-profits-surtax-1964/s9a/2/d/iv",
+         "kind": "subclause",
+         "number": "iv",
+         "text": "which, in the case referred to in clause (d), shall not be less than ten per cent. but shall not exceed one and a half times the amount of surtax payable in accordance with a statement under clause (a) or an estimate under clause (b) of sub-section (5) of section 7A or an estimate in lieu of a statement under sub-section (6) of that section falls short of eighty-three and one-third per cent. of the assessed surtax.",
+         "pdf_page": 13
         }
        ]
-      }
-     ]
-    },
-    {
-     "id": "companies-profits-surtax-1964/s9a/1-3",
-     "kind": "subsection",
-     "number": "1",
-     "text": "eighty-three and one-third per cent. of the assessed surtax, or",
-     "pdf_page": 12
-    },
-    {
-     "id": "companies-profits-surtax-1964/s9a/2-3",
-     "kind": "subsection",
-     "number": "2",
-     "text": "where a statement under clause (a) of sub-section (5) of section 7A was furnished by the assessee, the amount payable under such statement, whichever is less;",
-     "pdf_page": 12,
-     "children": [
-      {
-       "id": "companies-profits-surtax-1964/s9a/2-3/ii",
-       "kind": "subclause",
-       "number": "ii",
-       "text": "which, in the case referred to in clause (b), shall not be less than ten per cent. but shall not exceed one and a half times the amount by which the surtax actually paid during the financial year immediately preceding the assessment year under the provisions of section 7A falls short of eighty-three and one-third per cent. of the assessed surtax;",
-       "pdf_page": 12
       },
       {
-       "id": "companies-profits-surtax-1964/s9a/2-3/iii",
-       "kind": "subclause",
-       "number": "iii",
-       "text": "which, in the case referred to in clause (c), shall not be less than ten per cent. but shall not exceed one and a half times of eighty-three and one-third per cent. of the assessed surtax; and",
-       "pdf_page": 13
-      },
-      {
-       "id": "companies-profits-surtax-1964/s9a/2-3/iv",
-       "kind": "subclause",
-       "number": "iv",
-       "text": "which, in the case referred to in clause (d), shall not be less than ten per cent. but shall not exceed one and a half times the amount of surtax payable in accordance with a statement under clause",
-       "pdf_page": 13
-      },
-      {
-       "id": "companies-profits-surtax-1964/s9a/2-3/a",
-       "kind": "clause",
-       "number": "a",
-       "text": "or an estimate under clause (b) of sub-section (5) of section 7A or an estimate in lieu of a statement under sub-section (6) of that section falls short of eighty-three and one-third per cent. of the assessed surtax.",
-       "pdf_page": 13
-      },
-      {
-       "id": "companies-profits-surtax-1964/s9a/2-3/explanation-1",
+       "id": "companies-profits-surtax-1964/s9a/2/explanation-1",
        "kind": "explanation",
        "text": "Where the Chief Commissioner or Commissioner has, in exercise of the powers conferred by the first proviso to sub-section (4) of section 209A, or the first proviso to sub-section (3A) of section 212, of the Income-tax Act, extended the date for furnishing the estimate referred to in the said sub-section (4) or, as the case may be, the said sub-section (3A ) and the date so extended falls beyond the financial year immediately preceding the assessment year, then, the amount of surtax paid by the assessee on or before the date so extended shall, for the purposes of clause (ii) of sub-section (2) also be regarded as surtax actually paid during that financial year.",
        "pdf_page": 13,
@@ -1821,20 +1798,18 @@
        "kind": "clause",
        "number": "c",
        "text": "the form in which appeals under section 11 or section 12 may be filed and the manner in which they shall be verified;",
+       "pdf_page": 18
+      },
+      {
+       "id": "companies-profits-surtax-1964/s25/2/cc",
+       "kind": "clause",
+       "number": "cc",
+       "text": "the circumstances in which, the conditions subject to which and the manner in which, the Commissioner (Appeals) may permit an appellant to produce evidence which he did not produce or which he was not allowed to produce before the Assessing Officer;",
        "pdf_page": 18,
-       "children": [
-        {
-         "id": "companies-profits-surtax-1964/s25/2/c/cc",
-         "kind": "subclause",
-         "number": "cc",
-         "text": "the circumstances in which, the conditions subject to which and the manner in which, the Commissioner (Appeals) may permit an appellant to produce evidence which he did not produce or which he was not allowed to produce before the Assessing Officer;",
-         "pdf_page": 18,
-         "amendment_notes": [
-          "Ins. by Act 16 of 1972, s. 58 (w.e.f. 1-4-1972).",
-          "Subs. by Act 29 of 1977, s. 39 and Fifth Sch., for “Appellate Assistant Commissioner” (w.e.f. 1-4-1977).",
-          "Subs. by Act 4 of 1988, s. 187, for “Income-tax Officer” (w.e.f. 1-4-1988)."
-         ]
-        }
+       "amendment_notes": [
+        "Ins. by Act 16 of 1972, s. 58 (w.e.f. 1-4-1972).",
+        "Subs. by Act 29 of 1977, s. 39 and Fifth Sch., for “Appellate Assistant Commissioner” (w.e.f. 1-4-1977).",
+        "Subs. by Act 4 of 1988, s. 187, for “Income-tax Officer” (w.e.f. 1-4-1988)."
        ]
       },
       {
@@ -1982,32 +1957,32 @@
        "kind": "subclause",
        "number": "xi",
        "text": "in the case of a banking company―",
-       "pdf_page": 20
-      },
-      {
-       "id": "companies-profits-surtax-1964/sch1/1/a",
-       "kind": "clause",
-       "number": "a",
-       "text": "any sum which during the previous year is transferred by it to a reserve fund under sub-section (1) of section 17 of the Banking Regulation Act, 1949 (10 of 1949) or is deposited by it with the Reserve Bank of India under sub-clause (ii) of clause (b) of sub-section (2) of section 11 of that Act, not exceeding the amount required under the aforesaid provisions to be so transferred or deposited, as the case may be, or",
-       "pdf_page": 20
-      },
-      {
-       "id": "companies-profits-surtax-1964/sch1/1/b",
-       "kind": "clause",
-       "number": "b",
-       "text": "any sum transferred by it during the previous year to any reserves in India including reserves not shown as such in its published balance-sheet in so far as the sums transferred to such reserves are attributable to income chargeable to tax under the Income-tax Act and have not been allowed as a deduction in computing its total income under that Act and in so far as the aggregate of such sums does not exceed the highest of the aggregate of such sums, if any, so transferred during any one of the three years prior to the previous year, whichever is higher;",
        "pdf_page": 20,
        "children": [
         {
-         "id": "companies-profits-surtax-1964/sch1/1/b/xii",
-         "kind": "subclause",
-         "number": "xii",
-         "text": "the amount of any deduction from the income-tax chargeable on the total income allowed under the annual Finance Act in connection with export of any goods or merchandise out of India or the sale by a manufacturer of any articles to any person who exports them out of India.",
-         "pdf_page": 20,
-         "amendment_notes": [
-          "The words “and super-tax” omitted by Act 10 of 1965, s. 74 (w.e.f. 1-4-1965)."
-         ]
+         "id": "companies-profits-surtax-1964/sch1/1/xi/a",
+         "kind": "paragraph",
+         "number": "a",
+         "text": "any sum which during the previous year is transferred by it to a reserve fund under sub-section (1) of section 17 of the Banking Regulation Act, 1949 (10 of 1949) or is deposited by it with the Reserve Bank of India under sub-clause (ii) of clause (b) of sub-section (2) of section 11 of that Act, not exceeding the amount required under the aforesaid provisions to be so transferred or deposited, as the case may be, or",
+         "pdf_page": 20
+        },
+        {
+         "id": "companies-profits-surtax-1964/sch1/1/xi/b",
+         "kind": "paragraph",
+         "number": "b",
+         "text": "any sum transferred by it during the previous year to any reserves in India including reserves not shown as such in its published balance-sheet in so far as the sums transferred to such reserves are attributable to income chargeable to tax under the Income-tax Act and have not been allowed as a deduction in computing its total income under that Act and in so far as the aggregate of such sums does not exceed the highest of the aggregate of such sums, if any, so transferred during any one of the three years prior to the previous year, whichever is higher;",
+         "pdf_page": 20
         }
+       ]
+      },
+      {
+       "id": "companies-profits-surtax-1964/sch1/1/xii",
+       "kind": "subclause",
+       "number": "xii",
+       "text": "the amount of any deduction from the income-tax chargeable on the total income allowed under the annual Finance Act in connection with export of any goods or merchandise out of India or the sale by a manufacturer of any articles to any person who exports them out of India.",
+       "pdf_page": 20,
+       "amendment_notes": [
+        "The words “and super-tax” omitted by Act 10 of 1965, s. 74 (w.e.f. 1-4-1965)."
        ]
       },
       {
@@ -2037,50 +2012,59 @@
        "amendment_notes": [
         "The words “and super-tax” omitted by Act 10 of 1965, s. 74 (w.e.f. 1-4-1965).",
         "The words “and super-tax” omitted by Act 10 of 1965, s. 74 (w.e.f. 1-4-1965)."
-       ]
-      },
-      {
-       "id": "companies-profits-surtax-1964/sch1/2/a",
-       "kind": "clause",
-       "number": "a",
-       "text": "the amount of income-tax if any, payable by the company in respect of any income referred to in clause (i) or clause (ii) or clause (iii) or clause (viii) of rule,1 included in the total income;",
-       "pdf_page": 20,
-       "amendment_notes": [
-        "The words “and super-tax” omitted by Act 10 of 1965, s. 74 (w.e.f. 1-4-1965)."
-       ]
-      },
-      {
-       "id": "companies-profits-surtax-1964/sch1/2/b",
-       "kind": "clause",
-       "number": "b",
-       "text": "the amount of income-tax, if any, payable by the company under the provisions of the annual Finance Act with reference to the relevant amount of distributions of dividends by it.",
-       "pdf_page": 20,
-       "amendment_notes": [
-        "Subs. by Act 13 of 1966, s. 43, for sub-clause (b) (w.e.f. 1-4-1966)."
        ],
        "children": [
         {
-         "id": "companies-profits-surtax-1964/sch1/2/b/explanation-1",
+         "id": "companies-profits-surtax-1964/sch1/2/i/a",
+         "kind": "paragraph",
+         "number": "a",
+         "text": "the amount of income-tax if any, payable by the company in respect of any income referred to in clause (i) or clause (ii) or clause (iii) or clause (viii) of rule,1 included in the total income;",
+         "pdf_page": 20,
+         "amendment_notes": [
+          "The words “and super-tax” omitted by Act 10 of 1965, s. 74 (w.e.f. 1-4-1965)."
+         ]
+        },
+        {
+         "id": "companies-profits-surtax-1964/sch1/2/i/b",
+         "kind": "paragraph",
+         "number": "b",
+         "text": "the amount of income-tax, if any, payable by the company under the provisions of the annual Finance Act with reference to the relevant amount of distributions of dividends by it.",
+         "pdf_page": 20,
+         "amendment_notes": [
+          "Subs. by Act 13 of 1966, s. 43, for sub-clause (b) (w.e.f. 1-4-1966)."
+         ],
+         "children": [
+          {
+           "id": "companies-profits-surtax-1964/sch1/2/i/b/explanation-1",
+           "kind": "explanation",
+           "text": "In this sub-clause, the expression “the relevant amount of distributions of dividends” has the meaning assigned to it in the Finance Act of the relevant year;",
+           "pdf_page": 20
+          }
+         ]
+        },
+        {
+         "id": "companies-profits-surtax-1964/sch1/2/i/c",
+         "kind": "paragraph",
+         "number": "c",
+         "text": "the amount of income-tax, if any, payable by the company under section 104 of the Income-tax Act.",
+         "pdf_page": 20,
+         "amendment_notes": [
+          "Ins. by s. 43, ibid. (retrospectively)."
+         ]
+        },
+        {
+         "id": "companies-profits-surtax-1964/sch1/2/i/explanation-1",
          "kind": "explanation",
-         "text": "In this sub-clause, the expression “the relevant amount of distributions of dividends” has the meaning assigned to it in the Finance Act of the relevant year;",
+         "text": "In relation to the assessment year commencing on the 1st day of April, 1964, the reference in this sub-clause to “income-tax” shall be construed as a reference to “super-tax”;",
          "pdf_page": 20
         }
        ]
       },
       {
-       "id": "companies-profits-surtax-1964/sch1/2/c",
-       "kind": "clause",
-       "number": "c",
-       "text": "the amount of income-tax, if any, payable by the company under section 104 of the Income-tax Act.",
-       "pdf_page": 20,
-       "amendment_notes": [
-        "Ins. by s. 43, ibid. (retrospectively)."
-       ]
-      },
-      {
-       "id": "companies-profits-surtax-1964/sch1/2/explanation-1",
-       "kind": "explanation",
-       "text": "In relation to the assessment year commencing on the 1st day of April, 1964, the reference in this sub-clause to “income-tax” shall be construed as a reference to “super-tax”; (ii) in the case of a company which has been charged to tax in a country outside India on any portion of its income, profits and gains included in its total income as computed under the Income-tax Act, the tax actually paid in respect of such income, profits and gains in the said country in accordance with the laws in force in that country after allowance of every relief due under the said laws:",
+       "id": "companies-profits-surtax-1964/sch1/2/ii",
+       "kind": "subclause",
+       "number": "ii",
+       "text": "in the case of a company which has been charged to tax in a country outside India on any portion of its income, profits and gains included in its total income as computed under the Income-tax Act, the tax actually paid in respect of such income, profits and gains in the said country in accordance with the laws in force in that country after allowance of every relief due under the said laws:",
        "pdf_page": 20
       },
       {
@@ -2170,16 +2154,9 @@
      "id": "companies-profits-surtax-1964/sch2/2",
      "kind": "entry",
      "number": "2",
-     "text": "Where a company owns any assets the income from which in accordance with clause (iii) or clause",
+     "text": "Where a company owns any assets the income from which in accordance with clause (iii) or clause (vi) or clause (viii) of rule 1 of the First Schedule is required to be excluded from its total income in computing its chargeable profits, the amount of its capital as computed under rule 1 of this Schedule shall be diminished by the cost to it of the said assets as on the first day of the previous year relevant to the assessment year in so far as such cost exceeds the aggregate of―",
      "pdf_page": 21,
      "children": [
-      {
-       "id": "companies-profits-surtax-1964/sch2/2/vi",
-       "kind": "subclause",
-       "number": "vi",
-       "text": "or clause (viii) of rule 1 of the First Schedule is required to be excluded from its total income in computing its chargeable profits, the amount of its capital as computed under rule 1 of this Schedule shall be diminished by the cost to it of the said assets as on the first day of the previous year relevant to the assessment year in so far as such cost exceeds the aggregate of―",
-       "pdf_page": 21
-      },
       {
        "id": "companies-profits-surtax-1964/sch2/2/i",
        "kind": "subclause",

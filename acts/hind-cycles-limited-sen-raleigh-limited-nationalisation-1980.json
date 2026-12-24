@@ -54,7 +54,7 @@
   },
   {
    "number": "10",
-   "heading": "Duty of persons in charge of management ofthe undertakings of the two companies to deliver all assets, etc"
+   "heading": "Duty of persons in charge of management of the undertakings of the two companies to deliver all assets, etc"
   },
   {
    "number": "11",
@@ -1090,7 +1090,7 @@
        "id": "hind-cycles-limited-sen-raleigh-limited-nationalisation-1980/s27a/3",
        "kind": "subsection",
        "number": "3",
-       "text": "The appellate authority may admit an appeal after the expiry of the said period of thirty days, ifthe appellant satisfies the appellate authority that he had sufficient cause for not preferring the appeal within that period.",
+       "text": "The appellate authority may admit an appeal after the expiry of the said period of thirty days, if the appellant satisfies the appellate authority that he had sufficient cause for not preferring the appeal within that period.",
        "pdf_page": 13
       },
       {
@@ -1121,7 +1121,7 @@
      "kind": "section",
      "number": "28",
      "heading": "Offences by companies",
-     "text": "Omitted by The Jan Vishwas (Amendment ofProvisions) Act, 2026 (8 of 2026) s. 2 and Sch., (w.e.f. 15-7-2026).",
+     "text": "Omitted by The Jan Vishwas (Amendment of Provisions) Act, 2026 (8 of 2026) s. 2 and Sch., (w.e.f. 15-7-2026).",
      "pdf_page": 13,
      "status": "omitted"
     },
@@ -1189,7 +1189,7 @@
        "id": "hind-cycles-limited-sen-raleigh-limited-nationalisation-1980/s31/2",
        "kind": "subsection",
        "number": "2",
-       "text": "In particular, and without prejudice to the generality of the foregoing power, such rules may provide for all or any ofthe following matters, namely,—",
+       "text": "In particular, and without prejudice to the generality of the foregoing power, such rules may provide for all or any of the following matters, namely,—",
        "pdf_page": 14,
        "children": [
         {
@@ -1394,23 +1394,25 @@
        "kind": "subclause",
        "number": "iv",
        "text": "any other sources. Category III—",
-       "pdf_page": 17
+       "pdf_page": 17,
+       "children": [
+        {
+         "id": "hind-cycles-limited-sen-raleigh-limited-nationalisation-1980/sch3/b/iv/a",
+         "kind": "paragraph",
+         "number": "a",
+         "text": "Arrears in relation to contributions to be made by the companies to provident fund, the Employees’ State Insurance Fund or under any other law for the time being in force providing for such contributions.",
+         "pdf_page": 17
+        },
+        {
+         "id": "hind-cycles-limited-sen-raleigh-limited-nationalisation-1980/sch3/b/iv/b",
+         "kind": "paragraph",
+         "number": "b",
+         "text": "Any credits availed of by the companies for the purpose of carrying on any trading or manufacturing operations, other than those specified in sub-section (2) of section 5.",
+         "pdf_page": 17
+        }
+       ]
       }
      ]
-    },
-    {
-     "id": "hind-cycles-limited-sen-raleigh-limited-nationalisation-1980/sch3/a-2",
-     "kind": "clause",
-     "number": "a",
-     "text": "Arrears in relation to contributions to be made by the companies to provident fund, the Employees’ State Insurance Fund or under any other law for the time being in force providing for such contributions.",
-     "pdf_page": 17
-    },
-    {
-     "id": "hind-cycles-limited-sen-raleigh-limited-nationalisation-1980/sch3/b-2",
-     "kind": "clause",
-     "number": "b",
-     "text": "Any credits availed of by the companies for the purpose of carrying on any trading or manufacturing operations, other than those specified in sub-section (2) of section 5.",
-     "pdf_page": 17
     },
     {
      "id": "hind-cycles-limited-sen-raleigh-limited-nationalisation-1980/sch3/c",
@@ -1424,123 +1426,131 @@
      "kind": "clause",
      "number": "d",
      "text": "Arrears of interest on loans and advances. Category IV—",
-     "pdf_page": 17
-    },
-    {
-     "id": "hind-cycles-limited-sen-raleigh-limited-nationalisation-1980/sch3/a-3",
-     "kind": "clause",
-     "number": "a",
-     "text": "Revenue, taxes, cesses, rates or other dues to the Central Government, a State Government or any local authority.",
-     "pdf_page": 17
-    },
-    {
-     "id": "hind-cycles-limited-sen-raleigh-limited-nationalisation-1980/sch3/b-3",
-     "kind": "clause",
-     "number": "b",
-     "text": "Any other dues. Pre-take-over management period Category V—",
-     "pdf_page": 17
-    },
-    {
-     "id": "hind-cycles-limited-sen-raleigh-limited-nationalisation-1980/sch3/a-4",
-     "kind": "clause",
-     "number": "a",
-     "text": "Wages, salaries and other dues payable to the employees of the companies.",
-     "pdf_page": 17
-    },
-    {
-     "id": "hind-cycles-limited-sen-raleigh-limited-nationalisation-1980/sch3/b-4",
-     "kind": "clause",
-     "number": "b",
-     "text": "Deductions made from the salaries and wages of the employees for provident fund, the Employees’ State Insurance Fund, premium relating to the Life Insurance Corporation of India or for any other purpose. Category VI—",
-     "pdf_page": 17
-    },
-    {
-     "id": "hind-cycles-limited-sen-raleigh-limited-nationalisation-1980/sch3/a-5",
-     "kind": "clause",
-     "number": "a",
-     "text": "Principal amount of secured loans advanced by—",
      "pdf_page": 17,
      "children": [
       {
-       "id": "hind-cycles-limited-sen-raleigh-limited-nationalisation-1980/sch3/a-5/i",
-       "kind": "subclause",
-       "number": "i",
-       "text": "the Central Government;",
+       "id": "hind-cycles-limited-sen-raleigh-limited-nationalisation-1980/sch3/d/a",
+       "kind": "paragraph",
+       "number": "a",
+       "text": "Revenue, taxes, cesses, rates or other dues to the Central Government, a State Government or any local authority.",
        "pdf_page": 17
       },
       {
-       "id": "hind-cycles-limited-sen-raleigh-limited-nationalisation-1980/sch3/a-5/ii",
-       "kind": "subclause",
-       "number": "ii",
-       "text": "a State Government;",
-       "pdf_page": 17
+       "id": "hind-cycles-limited-sen-raleigh-limited-nationalisation-1980/sch3/d/b",
+       "kind": "paragraph",
+       "number": "b",
+       "text": "Any other dues. Pre-take-over management period Category V—",
+       "pdf_page": 17,
+       "children": [
+        {
+         "id": "hind-cycles-limited-sen-raleigh-limited-nationalisation-1980/sch3/d/b/a",
+         "kind": "paragraph",
+         "number": "a",
+         "text": "Wages, salaries and other dues payable to the employees of the companies.",
+         "pdf_page": 17
+        },
+        {
+         "id": "hind-cycles-limited-sen-raleigh-limited-nationalisation-1980/sch3/d/b/b",
+         "kind": "paragraph",
+         "number": "b",
+         "text": "Deductions made from the salaries and wages of the employees for provident fund, the Employees’ State Insurance Fund, premium relating to the Life Insurance Corporation of India or for any other purpose. Category VI—",
+         "pdf_page": 17,
+         "children": [
+          {
+           "id": "hind-cycles-limited-sen-raleigh-limited-nationalisation-1980/sch3/d/b/b/a",
+           "kind": "paragraph",
+           "number": "a",
+           "text": "Principal amount of secured loans advanced by—",
+           "pdf_page": 17,
+           "children": [
+            {
+             "id": "hind-cycles-limited-sen-raleigh-limited-nationalisation-1980/sch3/d/b/b/a/i",
+             "kind": "paragraph",
+             "number": "i",
+             "text": "the Central Government;",
+             "pdf_page": 17
+            },
+            {
+             "id": "hind-cycles-limited-sen-raleigh-limited-nationalisation-1980/sch3/d/b/b/a/ii",
+             "kind": "paragraph",
+             "number": "ii",
+             "text": "a State Government;",
+             "pdf_page": 17
+            },
+            {
+             "id": "hind-cycles-limited-sen-raleigh-limited-nationalisation-1980/sch3/d/b/b/a/iii",
+             "kind": "paragraph",
+             "number": "iii",
+             "text": "Banks and financial institutions.",
+             "pdf_page": 17
+            }
+           ]
+          },
+          {
+           "id": "hind-cycles-limited-sen-raleigh-limited-nationalisation-1980/sch3/d/b/b/b",
+           "kind": "paragraph",
+           "number": "b",
+           "text": "Arrears in relation to contributions to be made by the companies to provident fund, the Employees’ State Insurance Fund or under any other law for the time being in force providing for such contributions. Category VII— Principal amount of unsecured loans advanced by—",
+           "pdf_page": 18,
+           "children": [
+            {
+             "id": "hind-cycles-limited-sen-raleigh-limited-nationalisation-1980/sch3/d/b/b/b/i",
+             "kind": "paragraph",
+             "number": "i",
+             "text": "the Central Government;",
+             "pdf_page": 18
+            },
+            {
+             "id": "hind-cycles-limited-sen-raleigh-limited-nationalisation-1980/sch3/d/b/b/b/ii",
+             "kind": "paragraph",
+             "number": "ii",
+             "text": "a State Government;",
+             "pdf_page": 18
+            },
+            {
+             "id": "hind-cycles-limited-sen-raleigh-limited-nationalisation-1980/sch3/d/b/b/b/iii",
+             "kind": "paragraph",
+             "number": "iii",
+             "text": "Banks and financial institutions. Category VIII—",
+             "pdf_page": 18,
+             "children": [
+              {
+               "id": "hind-cycles-limited-sen-raleigh-limited-nationalisation-1980/sch3/d/b/b/b/iii/a",
+               "kind": "paragraph",
+               "number": "a",
+               "text": "Any credits availed of by the companies for the purpose of carrying on any trading or manufacturing operations.",
+               "pdf_page": 18
+              },
+              {
+               "id": "hind-cycles-limited-sen-raleigh-limited-nationalisation-1980/sch3/d/b/b/b/iii/b",
+               "kind": "paragraph",
+               "number": "b",
+               "text": "Any dues of State Electricity Boards or other Government and semi-Government institutions against supply of goods or services.",
+               "pdf_page": 18
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
       },
       {
-       "id": "hind-cycles-limited-sen-raleigh-limited-nationalisation-1980/sch3/a-5/iii",
-       "kind": "subclause",
-       "number": "iii",
-       "text": "Banks and financial institutions.",
-       "pdf_page": 17
+       "id": "hind-cycles-limited-sen-raleigh-limited-nationalisation-1980/sch3/d/c",
+       "kind": "paragraph",
+       "number": "c",
+       "text": "Arrears of interest on loans and advances.",
+       "pdf_page": 18
+      },
+      {
+       "id": "hind-cycles-limited-sen-raleigh-limited-nationalisation-1980/sch3/d/d",
+       "kind": "paragraph",
+       "number": "d",
+       "text": "Revenue, taxes, cesses, rates or other dues to the Central Government, a State Government or any local authority.",
+       "pdf_page": 18
       }
      ]
-    },
-    {
-     "id": "hind-cycles-limited-sen-raleigh-limited-nationalisation-1980/sch3/b-5",
-     "kind": "clause",
-     "number": "b",
-     "text": "Arrears in relation to contributions to be made by the companies to provident fund, the Employees’ State Insurance Fund or under any other law for the time being in force providing for such contributions. Category VII— Principal amount of unsecured loans advanced by—",
-     "pdf_page": 18,
-     "children": [
-      {
-       "id": "hind-cycles-limited-sen-raleigh-limited-nationalisation-1980/sch3/b-5/i",
-       "kind": "subclause",
-       "number": "i",
-       "text": "the Central Government;",
-       "pdf_page": 18
-      },
-      {
-       "id": "hind-cycles-limited-sen-raleigh-limited-nationalisation-1980/sch3/b-5/ii",
-       "kind": "subclause",
-       "number": "ii",
-       "text": "a State Government;",
-       "pdf_page": 18
-      },
-      {
-       "id": "hind-cycles-limited-sen-raleigh-limited-nationalisation-1980/sch3/b-5/iii",
-       "kind": "subclause",
-       "number": "iii",
-       "text": "Banks and financial institutions. Category VIII—",
-       "pdf_page": 18
-      }
-     ]
-    },
-    {
-     "id": "hind-cycles-limited-sen-raleigh-limited-nationalisation-1980/sch3/a-6",
-     "kind": "clause",
-     "number": "a",
-     "text": "Any credits availed of by the companies for the purpose of carrying on any trading or manufacturing operations.",
-     "pdf_page": 18
-    },
-    {
-     "id": "hind-cycles-limited-sen-raleigh-limited-nationalisation-1980/sch3/b-6",
-     "kind": "clause",
-     "number": "b",
-     "text": "Any dues of State Electricity Boards or other Government and semi-Government institutions against supply of goods or services.",
-     "pdf_page": 18
-    },
-    {
-     "id": "hind-cycles-limited-sen-raleigh-limited-nationalisation-1980/sch3/c-2",
-     "kind": "clause",
-     "number": "c",
-     "text": "Arrears of interest on loans and advances.",
-     "pdf_page": 18
-    },
-    {
-     "id": "hind-cycles-limited-sen-raleigh-limited-nationalisation-1980/sch3/d-2",
-     "kind": "clause",
-     "number": "d",
-     "text": "Revenue, taxes, cesses, rates or other dues to the Central Government, a State Government or any local authority.",
-     "pdf_page": 18
     },
     {
      "id": "hind-cycles-limited-sen-raleigh-limited-nationalisation-1980/sch3/e",

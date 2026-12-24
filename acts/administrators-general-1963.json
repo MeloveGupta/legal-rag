@@ -349,7 +349,7 @@
        "id": "administrators-general-1963/s2/c",
        "kind": "clause",
        "number": "c",
-       "text": "“next-of-kin” includes a widower or widow of a deceased person, or any other person who by law would be entitled to letters of administration in preference to a creditor or legatee ofthe deceased; and",
+       "text": "“next-of-kin” includes a widower or widow of a deceased person, or any other person who by law would be entitled to letters of administration in preference to a creditor or legatee of the deceased; and",
        "pdf_page": 6
       },
       {
@@ -713,28 +713,30 @@
        "kind": "clause",
        "number": "c",
        "text": "the High Court is satisfied that there is no apprehension of misappropriation, deterioration, or waste of the assets and that the grant of letters of administration in such proceedings is not otherwise necessary for the protection of the assets; the High Court shall—",
-       "pdf_page": 8
-      },
-      {
-       "id": "administrators-general-1963/s11/1",
-       "kind": "subsection",
-       "number": "1",
-       "text": "in the case mentioned in clause (a), grant probate of the will or letters of administration accordingly;",
-       "pdf_page": 8
-      },
-      {
-       "id": "administrators-general-1963/s11/2",
-       "kind": "subsection",
-       "number": "2",
-       "text": "in the case mentioned in clause (b) or clause (c), drop the proceedings; and",
-       "pdf_page": 8
-      },
-      {
-       "id": "administrators-general-1963/s11/3",
-       "kind": "subsection",
-       "number": "3",
-       "text": "in all the cases award to the Administrator-General the costs of any proceedings taken by him under those sections to be paid out of the estate as part of the testamentary or interstate expenses thereof.",
-       "pdf_page": 8
+       "pdf_page": 8,
+       "children": [
+        {
+         "id": "administrators-general-1963/s11/c/1",
+         "kind": "paragraph",
+         "number": "1",
+         "text": "in the case mentioned in clause (a), grant probate of the will or letters of administration accordingly;",
+         "pdf_page": 8
+        },
+        {
+         "id": "administrators-general-1963/s11/c/2",
+         "kind": "paragraph",
+         "number": "2",
+         "text": "in the case mentioned in clause (b) or clause (c), drop the proceedings; and",
+         "pdf_page": 8
+        },
+        {
+         "id": "administrators-general-1963/s11/c/3",
+         "kind": "paragraph",
+         "number": "3",
+         "text": "in all the cases award to the Administrator-General the costs of any proceedings taken by him under those sections to be paid out of the estate as part of the testamentary or interstate expenses thereof.",
+         "pdf_page": 8
+        }
+       ]
       }
      ]
     },
@@ -923,7 +925,7 @@
      "kind": "section",
      "number": "21",
      "heading": "Effect of grant by the High Court of Jammu and Kashmir",
-     "text": "Omitted by the Central Laws (Extension to Jammu and Kashmir) Act, 1968 (25 of1968), s. 2 and Sch. (w.e.f. 15-8-1968).",
+     "text": "Omitted by the Central Laws (Extension to Jammu and Kashmir) Act, 1968 (25 of 1968), s. 2 and Sch. (w.e.f. 15-8-1968).",
      "pdf_page": 10,
      "status": "omitted"
     },

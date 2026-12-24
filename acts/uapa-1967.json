@@ -186,7 +186,7 @@
   },
   {
    "number": "36",
-   "heading": "Denotification ofterrorist organisation or individual"
+   "heading": "Denotification of terrorist organisation or individual"
   },
   {
    "number": "37",
@@ -758,14 +758,14 @@
          "id": "uapa-1967/s3/4/b",
          "kind": "clause",
          "number": "b",
-         "text": "by serving a copy of the notification, where possible, on the principal office-bearers, if any, ofthe association; or",
+         "text": "by serving a copy of the notification, where possible, on the principal office-bearers, if any, of the association; or",
          "pdf_page": 9
         },
         {
          "id": "uapa-1967/s3/4/c",
          "kind": "clause",
          "number": "c",
-         "text": "by proclaiming by beat ofdrum or by means of loudspeakers, the contents of the notification in the area in which the activities of the association are ordinarily carried on; or",
+         "text": "by proclaiming by beat of drum or by means of loudspeakers, the contents of the notification in the area in which the activities of the association are ordinarily carried on; or",
          "pdf_page": 9
         },
         {
@@ -1203,7 +1203,7 @@
      "kind": "section",
      "number": "11",
      "heading": "Penalty for dealing with funds of an unlawful association",
-     "text": "If any person on whom a prohibitory order has been served under sub-section (1) of section 7 in respect of any moneys, securities or credits pays, delivers, transfers or otherwise deals in any manner whatsoever with the same in contravention of the prohibitory order, he shall be punishable with imprisonment for a term which may extend to three years, or with fine, or with both, and notwithstanding anything contained in theCode, the court trying such contravention may also impose on the person convicted an additional fine to recover from him the amount of the moneys or credits or the market value of the securities in respect of which the prohibitory order has been contravened or such part thereof as the court may deem fit.",
+     "text": "If any person on whom a prohibitory order has been served under sub-section (1) of section 7 in respect of any moneys, securities or credits pays, delivers, transfers or otherwise deals in any manner whatsoever with the same in contravention of the prohibitory order, he shall be punishable with imprisonment for a term which may extend to three years, or with fine, or with both, and notwithstanding anything contained in the Code, the court trying such contravention may also impose on the person convicted an additional fine to recover from him the amount of the moneys or credits or the market value of the securities in respect of which the prohibitory order has been contravened or such part thereof as the court may deem fit.",
      "pdf_page": 12,
      "amendment_notes": [
       "Subs. by s. 3, ibid., for “Code of Criminal Procedure, 1898 (5 of 1898)” (w.e.f. 21-9-2004)."
@@ -1266,18 +1266,11 @@
        "id": "uapa-1967/s13/2",
        "kind": "subsection",
        "number": "2",
-       "text": "Whoever, in any way, assists any unlawful activity of any association, declared unlawful under section 3, after the notification by which it has been so declared has become effective under sub-section",
+       "text": "Whoever, in any way, assists any unlawful activity of any association, declared unlawful under section 3, after the notification by which it has been so declared has become effective under sub-section (3) of that section, shall be punishable with imprisonment for a term which may extend to five years, or with fine, or with both.",
        "pdf_page": 13
       },
       {
        "id": "uapa-1967/s13/3",
-       "kind": "subsection",
-       "number": "3",
-       "text": "of that section, shall be punishable with imprisonment for a term which may extend to five years, or with fine, or with both.",
-       "pdf_page": 13
-      },
-      {
-       "id": "uapa-1967/s13/3-2",
        "kind": "subsection",
        "number": "3",
        "text": "Nothing in this section shall apply to any treaty, agreement or convention entered into between the Government of India and the Government of any other country or to any negotiations there for carried on by any person authorised in this behalf by the Government of India.",
@@ -1353,21 +1346,19 @@
            "number": "iii",
            "text": "disruption of any supplies or services essential to the life of the community in India or in any foreign country; or",
            "pdf_page": 13
-          }
-         ]
-        },
-        {
-         "id": "uapa-1967/s15/1/iiia",
-         "kind": "clause",
-         "number": "iiia",
-         "text": "damage to, the monetary stability of India by way of production or smuggling or circulation of high quality counterfeit Indian paper currency, coin or of any other material; or",
-         "pdf_page": 13,
-         "amendment_notes": [
-          "Ins. by s. 4, ibid. (w.e.f. 1-2-2013)."
-         ],
-         "children": [
+          },
           {
-           "id": "uapa-1967/s15/1/iiia/iv",
+           "id": "uapa-1967/s15/1/a/iiia",
+           "kind": "subclause",
+           "number": "iiia",
+           "text": "damage to, the monetary stability of India by way of production or smuggling or circulation of high quality counterfeit Indian paper currency, coin or of any other material; or",
+           "pdf_page": 13,
+           "amendment_notes": [
+            "Ins. by s. 4, ibid. (w.e.f. 1-2-2013)."
+           ]
+          },
+          {
+           "id": "uapa-1967/s15/1/a/iv",
            "kind": "subclause",
            "number": "iv",
            "text": "damage or destruction of any property in India or in a foreign country used or intended to be used for the defence of India or in connection with any other purposes of the Government of India, any State Government or any of their agencies; or",
@@ -1775,52 +1766,22 @@
          "kind": "clause",
          "number": "b",
          "text": "it forms the whole or part of the resources of a terrorist organisation:",
-         "pdf_page": 17,
-         "children": [
-          {
-           "id": "uapa-1967/s25/5/b/proviso-1",
-           "kind": "proviso",
-           "text": "Provided that the cash seized under this sub-section by the investigating officer shall be released within a period of forty-eight hours beginning with the time when it is seized unless the matter involving the cash is before the Designated Authority and such Authority passes an order allowing its retention beyond forty-eight hours.",
-           "pdf_page": 17
-          },
-          {
-           "id": "uapa-1967/s25/5/b/explanation-1",
-           "kind": "explanation",
-           "text": "For the purposes of this sub-section, “cash” means— (a) coins or notes in any currency; (b) postal orders;",
-           "pdf_page": 17
-          }
-         ]
-        },
-        {
-         "id": "uapa-1967/s25/5/c",
-         "kind": "clause",
-         "number": "c",
-         "text": "traveller’ scheques;",
          "pdf_page": 17
         },
         {
-         "id": "uapa-1967/s25/5/ca",
-         "kind": "clause",
-         "number": "ca",
-         "text": "credit or debit cards or cards that serve a similar purpose;",
+         "id": "uapa-1967/s25/5/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that the cash seized under this sub-section by the investigating officer shall be released within a period of forty-eight hours beginning with the time when it is seized unless the matter involving the cash is before the Designated Authority and such Authority passes an order allowing its retention beyond forty-eight hours.",
+         "pdf_page": 17
+        },
+        {
+         "id": "uapa-1967/s25/5/explanation-1",
+         "kind": "explanation",
+         "text": "For the purposes of this sub-section, “cash” means— (a) coins or notes in any currency; (b) postal orders; (c) traveller’ scheques; (ca) credit or debit cards or cards that serve a similar purpose; (d) banker’s drafts; and (e) such other monetary instruments as the Central Government or, as the case may be, the State Government may specify by an order made in writing.",
          "pdf_page": 17,
          "amendment_notes": [
           "Ins. by Act 35 of 2008, s. 11 (w.e.f. 31-12-2008)."
          ]
-        },
-        {
-         "id": "uapa-1967/s25/5/d",
-         "kind": "clause",
-         "number": "d",
-         "text": "banker’s drafts; and",
-         "pdf_page": 17
-        },
-        {
-         "id": "uapa-1967/s25/5/e",
-         "kind": "clause",
-         "number": "e",
-         "text": "such other monetary instruments as the Central Government or, as the case may be, the State Government may specify by an order made in writing.",
-         "pdf_page": 17
         }
        ]
       },
@@ -3606,7 +3567,7 @@
    "id": "uapa-1967/sch4",
    "kind": "schedule",
    "number": "4",
-   "text": "[See sections 35(1) and 36] S. No. Name of Individuals Maulana Masood Azhar @ Maulana Mohammad Masood Azhar Alvi @ Vali Adam Issa] [1. Hafiz Muhammad Saeed @ Hafiz Mohammad Sahib @ Hafiz Mohaddad Sayid @ Hafiz [2. Muhammad @ Hafiz Saeed @ Hafez Mohammad Saeed @ Hafiz Mohammad Sayeed @ Mohammad Sayed @ Muhammad Saeed] Zaki-ur-Rehman Lakhvi @ Abu Waheed Irshad Ahmad Arshad @ Kaki Ur-Rehman @ Zakir [3. Rehman Lakhvi @ Zaki-Ur-Rehman Lakvi @ Zakir Rehman] Dawood Ibrahim Kaskar @ Dawood Hasan Shiekh Kaskar @ Dawood Bhai @ Dawood Sabri @ [4. Iqbal Seth @ Bada Patel @ Dawood Ebrahim @ Sheikh Dawood Hassan @ Abdul Hamid Abdul Aziz @ Anis Ibrahim @ Aziz Dilip @ Daud Hasan Shaikh Ibrahim Kaskar @ Daud Ibrahim Memon Kaskar @ Dawood Hasan Ibrahim Kaskar @ Dawood Ibrahim Memon @ Kaskar Dawood Hasan @ Shaikh Mohd Ismail Abdul Rehman @ Dowood Hassan Shaikh Ibrahim @ Dawood Bhai Low quality @ Ibrahim Shaikh Modh Anis @ Shaikh Ismail Abdul @ Sheikh Farooqi @ Iqbal Bhai] Wadhawa Singh Babbar @ Chacha @ Babbar.] [5. 6. Lakhbir Singh @ Rode 7. Ranjeet Singh @ Neeta. 8. Paramjit Singh @ Panjwar 9. Bhupinder Singh Bhinda 10. Gurmeet Singh Bagga. 11. Gurpatwant Singh Pannun. 12. Hardeep Singh Nijjar. 13. Paramjit Singh @Pamma. 14. Sajid Mir @ Sajid Majeed @ Ibrahim Shah @ Wasi @ Khalid @ Muhammad Waseem. 15. Yusuf Muzammil @ Ahmad Bhai @ Yousuf Muzammil Butt @ Hurreira Bhai. 16. Abdur Rehman Makki @ Abdul Rehman Makki. 17. Shahid Mehmood @ Shahid Mehmood Rehmatullah. 18. Farhatullah Ghori @ Abu Sufiyan @ Sardar Sahab @ Faru. 19. Abdul Rauf Asghar @ Mufti @ Mufti Asghar @ Saad baba @ Maulana Mufti Rauf Asghar. 20. Ibrahim Athar @ Ahmed Ali Mohd. Ali Shaikh @ Javed Amjad Siddiqui @ A.A. Shaikh @ Chief. 21. Yusuf Azhar @ Azhar Yusuf @ Mohd. Salim. 22. Shahid Latif @ Chota Shahid Bhai @ Noor Al Din 23. Syed Mohammad Yusuf Shah @ Syed Salahudeen @ Peer Sahab @ Buzurg. 24. Ghulam Nabi Khan @ Amir Khan @ Saifullah Khalid @ Khalid Saifullah @ Jawaad @ Daand. 25. Zafar Hussain Bhat @ Khursheed @ Mohd. Zafar Khan @ Moulvi @ Khursheed Ibrahim. 26. Riyaz Ismail Shahbandri @ Shah Riyaz Ahmed @ Riyaz Bhatkal @ Md. Riyaz @ Ahmed Bhai @ Rasool Khan @ Roshan Khan @ Aziz. 27. Md. Iqbal @ Shabandri Mohammed Iqbal @ Iqbal Bhatkal. 28. Shaikh Shakeel @ Chhota Shakeel. 29. Mohammad Anis. 30. Ibrahim Abdul Razak Memon @ Mustaq @ Tiger Memon. 31. Javed Chikna @ Javed Dawood Tailor. 32. Hafiz Talha Saeed. 33. Mohiuddin Aurangzeb Alamgir @ Maktab Ameer @Mujahid Bhai @Muhammad Bhai @M. Ammar @Abu Ammar Madan @ Orangzaib Anzar @ Maulana Ammar Madni @ Maulana Ammar @ Abu Ammar @Ammar Alvi. 34. Ali KashifJan @ Jan Ali Kashif. 35. Mushtaq Ahmed Zargar @ Latram. 36. Ashiq Ahmed Negroo @ Ashaq Hussain Nengroo @ Ashaq Moulvi. 37. Sheikh Sajad @ Sheikh Sajjad Gul @ Sajjad Gul @ Sajjad Ah Sheikh. 38. Arjumand Gulzar Dar @ Hamza Burhan @ Doctor. 39. Imtiyaz Ahmed Kandoo @ Sajad @Fayaz Sopore. 40. Showkat Ahmad Sheikh @ Showkat Mochi. 41. Basit Ahmad Reshi. 42. Habibullah Malik @Sajid Jutt @Saifullah @ Noomi @ Numan@ Langda @ Ali Sajid @ Usman Habid @ Shani. 43. Bashir Ahmad Peer @ Imtiyaz Alam @ Haji. 44. Irshad Ahmad @ Idrees. 45. Rafiq Nai @ Sultan. 46. Zafar Iqbal @ Salim @ Jamaldeen @ Shamsher Nai @ Shamsher khan. 47. Bilal Ahmad Beigh @ Babar. 48. Sheikh Jameel-ur-Rehman @Sheikh Sahab @ Rehman @ Abu Nusrat @ Fayaz Ahmed Dar. 49. Aijaz Ahmad Ahanger @ Abu Usman Al-Kashmiri. 50. Mohammed Amin Khubaib @ Abu Khubaib @Pinna @Muhammed Amin Butt. 51. Arbaz Ahmed Mir. 52. Dr. Asif Maqbool Dar. 53. Arshdeep Singh Gill @Arsh Dala. 54. Harwinder Singh Sandhu @ Rinda. 55. Lakhbir Singh @ Landa. 56. Satwinder Singh@ Satinderjit Singh @ Goldy Brar. 57. Mohammad Qasim Gujjar @ Salman @ Suleman.",
+   "text": "[See sections 35(1) and 36] S. No. Name of Individuals Maulana Masood Azhar @ Maulana Mohammad Masood Azhar Alvi @ Vali Adam Issa] [1. Hafiz Muhammad Saeed @ Hafiz Mohammad Sahib @ Hafiz Mohaddad Sayid @ Hafiz [2. Muhammad @ Hafiz Saeed @ Hafez Mohammad Saeed @ Hafiz Mohammad Sayeed @ Mohammad Sayed @ Muhammad Saeed] Zaki-ur-Rehman Lakhvi @ Abu Waheed Irshad Ahmad Arshad @ Kaki Ur-Rehman @ Zakir [3. Rehman Lakhvi @ Zaki-Ur-Rehman Lakvi @ Zakir Rehman] Dawood Ibrahim Kaskar @ Dawood Hasan Shiekh Kaskar @ Dawood Bhai @ Dawood Sabri @ [4. Iqbal Seth @ Bada Patel @ Dawood Ebrahim @ Sheikh Dawood Hassan @ Abdul Hamid Abdul Aziz @ Anis Ibrahim @ Aziz Dilip @ Daud Hasan Shaikh Ibrahim Kaskar @ Daud Ibrahim Memon Kaskar @ Dawood Hasan Ibrahim Kaskar @ Dawood Ibrahim Memon @ Kaskar Dawood Hasan @ Shaikh Mohd Ismail Abdul Rehman @ Dowood Hassan Shaikh Ibrahim @ Dawood Bhai Low quality @ Ibrahim Shaikh Modh Anis @ Shaikh Ismail Abdul @ Sheikh Farooqi @ Iqbal Bhai] Wadhawa Singh Babbar @ Chacha @ Babbar.] [5. 6. Lakhbir Singh @ Rode 7. Ranjeet Singh @ Neeta. 8. Paramjit Singh @ Panjwar 9. Bhupinder Singh Bhinda 10. Gurmeet Singh Bagga. 11. Gurpatwant Singh Pannun. 12. Hardeep Singh Nijjar. 13. Paramjit Singh @Pamma. 14. Sajid Mir @ Sajid Majeed @ Ibrahim Shah @ Wasi @ Khalid @ Muhammad Waseem. 15. Yusuf Muzammil @ Ahmad Bhai @ Yousuf Muzammil Butt @ Hurreira Bhai. 16. Abdur Rehman Makki @ Abdul Rehman Makki. 17. Shahid Mehmood @ Shahid Mehmood Rehmatullah. 18. Farhatullah Ghori @ Abu Sufiyan @ Sardar Sahab @ Faru. 19. Abdul Rauf Asghar @ Mufti @ Mufti Asghar @ Saad baba @ Maulana Mufti Rauf Asghar. 20. Ibrahim Athar @ Ahmed Ali Mohd. Ali Shaikh @ Javed Amjad Siddiqui @ A.A. Shaikh @ Chief. 21. Yusuf Azhar @ Azhar Yusuf @ Mohd. Salim. 22. Shahid Latif @ Chota Shahid Bhai @ Noor Al Din 23. Syed Mohammad Yusuf Shah @ Syed Salahudeen @ Peer Sahab @ Buzurg. 24. Ghulam Nabi Khan @ Amir Khan @ Saifullah Khalid @ Khalid Saifullah @ Jawaad @ Daand. 25. Zafar Hussain Bhat @ Khursheed @ Mohd. Zafar Khan @ Moulvi @ Khursheed Ibrahim. 26. Riyaz Ismail Shahbandri @ Shah Riyaz Ahmed @ Riyaz Bhatkal @ Md. Riyaz @ Ahmed Bhai @ Rasool Khan @ Roshan Khan @ Aziz. 27. Md. Iqbal @ Shabandri Mohammed Iqbal @ Iqbal Bhatkal. 28. Shaikh Shakeel @ Chhota Shakeel. 29. Mohammad Anis. 30. Ibrahim Abdul Razak Memon @ Mustaq @ Tiger Memon. 31. Javed Chikna @ Javed Dawood Tailor. 32. Hafiz Talha Saeed. 33. Mohiuddin Aurangzeb Alamgir @ Maktab Ameer @Mujahid Bhai @Muhammad Bhai @M. Ammar @Abu Ammar Madan @ Orangzaib Anzar @ Maulana Ammar Madni @ Maulana Ammar @ Abu Ammar @Ammar Alvi. 34. Ali Kashif Jan @ Jan Ali Kashif. 35. Mushtaq Ahmed Zargar @ Latram. 36. Ashiq Ahmed Negroo @ Ashaq Hussain Nengroo @ Ashaq Moulvi. 37. Sheikh Sajad @ Sheikh Sajjad Gul @ Sajjad Gul @ Sajjad Ah Sheikh. 38. Arjumand Gulzar Dar @ Hamza Burhan @ Doctor. 39. Imtiyaz Ahmed Kandoo @ Sajad @Fayaz Sopore. 40. Showkat Ahmad Sheikh @ Showkat Mochi. 41. Basit Ahmad Reshi. 42. Habibullah Malik @Sajid Jutt @Saifullah @ Noomi @ Numan@ Langda @ Ali Sajid @ Usman Habid @ Shani. 43. Bashir Ahmad Peer @ Imtiyaz Alam @ Haji. 44. Irshad Ahmad @ Idrees. 45. Rafiq Nai @ Sultan. 46. Zafar Iqbal @ Salim @ Jamaldeen @ Shamsher Nai @ Shamsher khan. 47. Bilal Ahmad Beigh @ Babar. 48. Sheikh Jameel-ur-Rehman @Sheikh Sahab @ Rehman @ Abu Nusrat @ Fayaz Ahmed Dar. 49. Aijaz Ahmad Ahanger @ Abu Usman Al-Kashmiri. 50. Mohammed Amin Khubaib @ Abu Khubaib @Pinna @Muhammed Amin Butt. 51. Arbaz Ahmed Mir. 52. Dr. Asif Maqbool Dar. 53. Arshdeep Singh Gill @Arsh Dala. 54. Harwinder Singh Sandhu @ Rinda. 55. Lakhbir Singh @ Landa. 56. Satwinder Singh@ Satinderjit Singh @ Goldy Brar. 57. Mohammad Qasim Gujjar @ Salman @ Suleman.",
    "pdf_page": 32,
    "amendment_notes": [
     "Ins. by notifn. No. S.O. 3193(E), dated 4th September, 2019.",

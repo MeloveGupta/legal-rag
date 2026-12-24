@@ -1,6 +1,6 @@
 """Links the three repealed criminal Acts to the ones that replaced them, section by section.
 
-``uv run python -m pramaan.corpus.mappings ../acts ../mappings.json --cache /tmp/pdfs``
+``uv run python -m pramaan.corpus.mappings ../acts ../mappings/old-to-new.json --cache /tmp/pdfs``
 
 The section numbers come from three comparison tables by the Central Academy for Police Training,
 Bhopal. Only the numbers and "No change" are taken. The notes are written here, and each link is

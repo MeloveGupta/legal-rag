@@ -1457,19 +1457,10 @@
      "kind": "section",
      "number": "24",
      "heading": "Additional capital of the Corporation",
-     "text": "If, after the issue of shares under section 23 a Corporation requires any further capital, the Corporation may, with the previous sanction of the State Government, raise such additional capital by the issue of new shares and the provisions of sub-sections",
+     "text": "If, after the issue of shares under section 23 a Corporation requires any further capital, the Corporation may, with the previous sanction of the State Government, raise such additional capital by the issue of new shares and the provisions of sub-sections (2), (2A), (3), (4), (5) and (6) of the said section shall apply to the issue of such shares.",
      "pdf_page": 14,
-     "children": [
-      {
-       "id": "road-transport-corporations-1950/s24/2",
-       "kind": "subsection",
-       "number": "2",
-       "text": ", (2A), (3), (4), (5) and (6) of the said section shall apply to the issue of such shares.",
-       "pdf_page": 14,
-       "amendment_notes": [
-        "Ins. by Act 63 of 1982, s. 16 and the Sch. (w.e.f. 13-11-1982)."
-       ]
-      }
+     "amendment_notes": [
+      "Ins. by Act 63 of 1982, s. 16 and the Sch. (w.e.f. 13-11-1982)."
      ]
     },
     {
@@ -2120,16 +2111,14 @@
          "amendment_notes": [
           "Subs. by Act 28 of 1959, s. 12, for cl. (j) (w.e.f. 1-9-1959).",
           "Cl. (k) omitted by s. 12, ibid. (w.e.f. 1-9-1959)."
-         ],
-         "children": [
-          {
-           "id": "road-transport-corporations-1950/s44/2/j/l",
-           "kind": "subclause",
-           "number": "l",
-           "text": "the form in which the returns, statistics or reports shall be submitted under section 35;",
-           "pdf_page": 19
-          }
          ]
+        },
+        {
+         "id": "road-transport-corporations-1950/s44/2/l",
+         "kind": "clause",
+         "number": "l",
+         "text": "the form in which the returns, statistics or reports shall be submitted under section 35;",
+         "pdf_page": 19
         },
         {
          "id": "road-transport-corporations-1950/s44/2/m",

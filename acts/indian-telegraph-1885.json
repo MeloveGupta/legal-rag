@@ -305,61 +305,15 @@
         {
          "id": "indian-telegraph-1885/s3/1aa/explanation-1",
          "kind": "explanation",
-         "text": "“Radio waves” or “Hertzian waves” means electro-magnetic waves of frequencies lower than 3,000 giga-cycles per second propagated in space without artificial guide:",
-         "pdf_page": 3
+         "text": "“Radio waves” or “Hertzian waves” means electro-magnetic waves of frequencies lower than 3,000 giga-cycles per second propagated in space without artificial guide: (2) “telegraph officer” means any person employed either permanently or temporarily in connection with a telegraph established, maintained or worked by the Central Government or by a person licensed under this Act; (3) “message” means any communication sent by telegraph, or given to a telegraph officer to be sent by telegraph or to be delivered; (4) “telegraph line” means a wire or wires used for the purpose of a telegraph, with any casing, coating, tube or pipe enclosing the same, and any appliances and apparatus connected therewith for the purpose of fixing or insulating the same; (5) “post” means a post, pole, standard, stay, strut or other above-ground contrivance for carrying, suspending or supporting a telegraph line; (6) “telegraph authority” means the Director General of Posts and Telegraphs, and includes any officer empowered by him to perform all or any of the functions of the telegraph authority under this Act; (7) “local authority” means any municipal committee, district board, body of port commissioners or other authority legally entitled to, or entrusted by the Central or any State Government with, the control or management of any municipal or local fund.",
+         "pdf_page": 3,
+         "amendment_notes": [
+          "Subs. by the A.O. 1937, for “the Govt.”.",
+          "Subs. by Act 14 of 1914, s. 2, for “Telegraphs”",
+          "Subs. by the A.O. 1937, for “the Govt.”.",
+          "Clause (8) rep. by Act 3 of 1951, s. 3 and the Schedule. Earlier clause (8) was inserted by the A.O. 1950."
+         ]
         }
-       ]
-      },
-      {
-       "id": "indian-telegraph-1885/s3/2",
-       "kind": "subsection",
-       "number": "2",
-       "text": "“telegraph officer” means any person employed either permanently or temporarily in connection with a telegraph established, maintained or worked by the Central Government or by a person licensed under this Act;",
-       "pdf_page": 3,
-       "amendment_notes": [
-        "Subs. by the A.O. 1937, for “the Govt.”."
-       ]
-      },
-      {
-       "id": "indian-telegraph-1885/s3/3",
-       "kind": "subsection",
-       "number": "3",
-       "text": "“message” means any communication sent by telegraph, or given to a telegraph officer to be sent by telegraph or to be delivered;",
-       "pdf_page": 3
-      },
-      {
-       "id": "indian-telegraph-1885/s3/4",
-       "kind": "subsection",
-       "number": "4",
-       "text": "“telegraph line” means a wire or wires used for the purpose of a telegraph, with any casing, coating, tube or pipe enclosing the same, and any appliances and apparatus connected therewith for the purpose of fixing or insulating the same;",
-       "pdf_page": 3
-      },
-      {
-       "id": "indian-telegraph-1885/s3/5",
-       "kind": "subsection",
-       "number": "5",
-       "text": "“post” means a post, pole, standard, stay, strut or other above-ground contrivance for carrying, suspending or supporting a telegraph line;",
-       "pdf_page": 4
-      },
-      {
-       "id": "indian-telegraph-1885/s3/6",
-       "kind": "subsection",
-       "number": "6",
-       "text": "“telegraph authority” means the Director General of Posts and Telegraphs, and includes any officer empowered by him to perform all or any of the functions of the telegraph authority under this Act;",
-       "pdf_page": 4,
-       "amendment_notes": [
-        "Subs. by Act 14 of 1914, s. 2, for “Telegraphs”"
-       ]
-      },
-      {
-       "id": "indian-telegraph-1885/s3/7",
-       "kind": "subsection",
-       "number": "7",
-       "text": "“local authority” means any municipal committee, district board, body of port commissioners or other authority legally entitled to, or entrusted by the Central or any State Government with, the control or management of any municipal or local fund.",
-       "pdf_page": 4,
-       "amendment_notes": [
-        "Subs. by the A.O. 1937, for “the Govt.”.",
-        "Clause (8) rep. by Act 3 of 1951, s. 3 and the Schedule. Earlier clause (8) was inserted by the A.O. 1950."
        ]
       }
      ]
@@ -447,7 +401,7 @@
          "id": "indian-telegraph-1885/s4/3/a",
          "kind": "clause",
          "number": "a",
-         "text": "authentication under theAadhaar (Targeted Delivery ofFinancial and Other Subsidies, Benefits and Services) Act, 2016 (18 of 2016); or",
+         "text": "authentication under the Aadhaar (Targeted Delivery of Financial and Other Subsidies, Benefits and Services) Act, 2016 (18 of 2016); or",
          "pdf_page": 4
         },
         {
@@ -461,14 +415,14 @@
          "id": "indian-telegraph-1885/s4/3/c",
          "kind": "clause",
          "number": "c",
-         "text": "use of passport issued under section 4 of the PassportsAct, 1967 (15 of 1967); or",
+         "text": "use of passport issued under section 4 of the Passports Act, 1967 (15 of 1967); or",
          "pdf_page": 5
         },
         {
          "id": "indian-telegraph-1885/s4/3/d",
          "kind": "clause",
          "number": "d",
-         "text": "use of any other officially valid document or modes of identification as may be notified by the Central Government in thisbehalf.",
+         "text": "use of any other officially valid document or modes of identification as may be notified by the Central Government in this behalf.",
          "pdf_page": 5
         }
        ]
@@ -491,7 +445,7 @@
        "id": "indian-telegraph-1885/s4/6",
        "kind": "subsection",
        "number": "6",
-       "text": "If, for identification of a person, authentication under clause (a) of sub-section (3) is used, neitherhiscorebiometricinformationnortheAadhaarnumber of the person shall be stored.",
+       "text": "If, for identification of a person, authentication under clause (a) of sub-section (3) is used, neitherhiscorebiometricinformationnorthe Aadhaarnumber of the person shall be stored.",
        "pdf_page": 5
       },
       {
@@ -743,21 +697,23 @@
          "kind": "clause",
          "number": "i",
          "text": "the payment of compensation to the Central Government for any loss incurred in connection with the provision of any telegraph line, appliance or apparatus for the benefit of any person—",
-         "pdf_page": 6
-        },
-        {
-         "id": "indian-telegraph-1885/s7/2/a-2",
-         "kind": "clause",
-         "number": "a",
-         "text": "where the line, appliance or apparatus is, after it has been connected for use, given up by that person before the expiration of the period fixed by these rules, or",
-         "pdf_page": 7
-        },
-        {
-         "id": "indian-telegraph-1885/s7/2/b-2",
-         "kind": "clause",
-         "number": "b",
-         "text": "where the work done for the purpose of providing the line, appliance or apparatus is, before it is connected for use, rendered abortive by some act or omission on the part of that person;",
-         "pdf_page": 7
+         "pdf_page": 6,
+         "children": [
+          {
+           "id": "indian-telegraph-1885/s7/2/i/a",
+           "kind": "paragraph",
+           "number": "a",
+           "text": "where the line, appliance or apparatus is, after it has been connected for use, given up by that person before the expiration of the period fixed by these rules, or",
+           "pdf_page": 7
+          },
+          {
+           "id": "indian-telegraph-1885/s7/2/i/b",
+           "kind": "paragraph",
+           "number": "b",
+           "text": "where the work done for the purpose of providing the line, appliance or apparatus is, before it is connected for use, rendered abortive by some act or omission on the part of that person;",
+           "pdf_page": 7
+          }
+         ]
         },
         {
          "id": "indian-telegraph-1885/s7/2/j",
@@ -1027,72 +983,80 @@
      "kind": "section",
      "number": "11",
      "heading": "Power to enter on property in order to repair or remove telegraph lines or posts",
-     "text": "The telegraph authority may, at any time, for the purpose of examining, repairing, altering or removing any telegraph line or post, enter on the property under, over, along, across, in or upon which the line or post has been placed. Provisions applicable to property vested in or under the control or management of local authorities",
+     "text": "The telegraph authority may, at any time, for the purpose of examining, repairing, altering or removing any telegraph line or post, enter on the property under, over, along, across, in or upon which the line or post has been placed.",
      "pdf_page": 9
-    },
-    {
-     "id": "indian-telegraph-1885/s12",
-     "kind": "section",
-     "number": "12",
-     "heading": "Power for local authority to give permission under section 10, clause (c), subject to conditions",
-     "text": "Any permission given by a local authority under section 10, clause (c), may be given subject to such reasonable conditions as that authority thinks fit to impose, as to the payment of any expenses to which the authority will necessarily be put in consequence of the exercise of the powers conferred by that section, or as to the time or mode of execution of any work, or as to any other thing connected with or relative to any work undertaken by the telegraph authority under those powers.",
-     "pdf_page": 9
-    },
-    {
-     "id": "indian-telegraph-1885/s13",
-     "kind": "section",
-     "number": "13",
-     "heading": "Power for local authority to require removal or alteration of telegraph line or post",
-     "text": "When, under the foregoing provisions of this Act, a telegraph line or post has been placed by the telegraph authority under, over, along, across, in or upon any property vested in or under the control or management of a local authority, and the local authority, having regard to circumstances which have arisen since the telegraph line or post was so placed, considers it expedient that it should be removed or that its position should be altered, the local authority may require the telegraph authority to remove it or alter its position, as the case may be.",
-     "pdf_page": 9
-    },
-    {
-     "id": "indian-telegraph-1885/s14",
-     "kind": "section",
-     "number": "14",
-     "heading": "Power to alter position of gas or water pipes or drains",
-     "text": "The telegraph authority may, for the purpose of exercising the powers conferred upon it by this Act in respect of any property vested in or under the control or management of a local authority, alter the position thereunder of any pipe (not being a main) for the supply of gas or water, or of any drain (not being a main drain):",
-     "pdf_page": 9,
-     "children": [
-      {
-       "id": "indian-telegraph-1885/s14/proviso-1",
-       "kind": "proviso",
-       "text": "Provided that— (a) when the telegraph authority desires to alter the position of any such pipe or drain it shall give reasonable notice of its intention to do so, specifying the time at which it will begin to do so, to the local authority, and, when the pipe or drain is not under the control of the local authority, to the person under whose control the pipe or drain is; (b) a local authority or person receiving notice under clause (a) may send a person to superintend the work, and the telegraph authority shall execute the work to the reasonable satisfaction of the person so sent.",
-       "pdf_page": 9
-      }
-     ]
-    },
-    {
-     "id": "indian-telegraph-1885/s15",
-     "kind": "section",
-     "number": "15",
-     "heading": "Disputes between telegraph authority and local authority",
-     "pdf_page": 9,
-     "children": [
-      {
-       "id": "indian-telegraph-1885/s15/1",
-       "kind": "subsection",
-       "number": "1",
-       "text": "If any dispute arises between the telegraph authority and a local authority in consequence of the local authority refusing the permission referred to in section 10, clause (c), or prescribing any condition under section 12, or in consequence of the telegraph authority omitting to comply with a requisition made under section 13, or otherwise in respect of the exercise of the powers conferred by this Act, it shall be determined by such officer as the Central Government may appoint either generally or specially in this behalf.",
-       "pdf_page": 9,
-       "amendment_notes": [
-        "Subs. by the A.O. 1937, for “L.G.”."
-       ]
-      },
-      {
-       "id": "indian-telegraph-1885/s15/2",
-       "kind": "subsection",
-       "number": "2",
-       "text": "An appeal from the determination of the officer so appointed shall lie to the '[Central Government]; and the order of the Central Government shall be final.",
-       "pdf_page": 10,
-       "amendment_notes": [
-        "Subs. by the A.O. 1937, for “L.G.”."
-       ]
-      }
-     ]
     },
     {
      "id": "indian-telegraph-1885/heading-1",
+     "kind": "heading",
+     "heading": "Provisions applicable to property vested in or under the control or management of local authorities",
+     "pdf_page": 9,
+     "children": [
+      {
+       "id": "indian-telegraph-1885/s12",
+       "kind": "section",
+       "number": "12",
+       "heading": "Power for local authority to give permission under section 10, clause (c), subject to conditions",
+       "text": "Any permission given by a local authority under section 10, clause (c), may be given subject to such reasonable conditions as that authority thinks fit to impose, as to the payment of any expenses to which the authority will necessarily be put in consequence of the exercise of the powers conferred by that section, or as to the time or mode of execution of any work, or as to any other thing connected with or relative to any work undertaken by the telegraph authority under those powers.",
+       "pdf_page": 9
+      },
+      {
+       "id": "indian-telegraph-1885/s13",
+       "kind": "section",
+       "number": "13",
+       "heading": "Power for local authority to require removal or alteration of telegraph line or post",
+       "text": "When, under the foregoing provisions of this Act, a telegraph line or post has been placed by the telegraph authority under, over, along, across, in or upon any property vested in or under the control or management of a local authority, and the local authority, having regard to circumstances which have arisen since the telegraph line or post was so placed, considers it expedient that it should be removed or that its position should be altered, the local authority may require the telegraph authority to remove it or alter its position, as the case may be.",
+       "pdf_page": 9
+      },
+      {
+       "id": "indian-telegraph-1885/s14",
+       "kind": "section",
+       "number": "14",
+       "heading": "Power to alter position of gas or water pipes or drains",
+       "text": "The telegraph authority may, for the purpose of exercising the powers conferred upon it by this Act in respect of any property vested in or under the control or management of a local authority, alter the position thereunder of any pipe (not being a main) for the supply of gas or water, or of any drain (not being a main drain):",
+       "pdf_page": 9,
+       "children": [
+        {
+         "id": "indian-telegraph-1885/s14/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that— (a) when the telegraph authority desires to alter the position of any such pipe or drain it shall give reasonable notice of its intention to do so, specifying the time at which it will begin to do so, to the local authority, and, when the pipe or drain is not under the control of the local authority, to the person under whose control the pipe or drain is; (b) a local authority or person receiving notice under clause (a) may send a person to superintend the work, and the telegraph authority shall execute the work to the reasonable satisfaction of the person so sent.",
+         "pdf_page": 9
+        }
+       ]
+      },
+      {
+       "id": "indian-telegraph-1885/s15",
+       "kind": "section",
+       "number": "15",
+       "heading": "Disputes between telegraph authority and local authority",
+       "pdf_page": 9,
+       "children": [
+        {
+         "id": "indian-telegraph-1885/s15/1",
+         "kind": "subsection",
+         "number": "1",
+         "text": "If any dispute arises between the telegraph authority and a local authority in consequence of the local authority refusing the permission referred to in section 10, clause (c), or prescribing any condition under section 12, or in consequence of the telegraph authority omitting to comply with a requisition made under section 13, or otherwise in respect of the exercise of the powers conferred by this Act, it shall be determined by such officer as the Central Government may appoint either generally or specially in this behalf.",
+         "pdf_page": 9,
+         "amendment_notes": [
+          "Subs. by the A.O. 1937, for “L.G.”."
+         ]
+        },
+        {
+         "id": "indian-telegraph-1885/s15/2",
+         "kind": "subsection",
+         "number": "2",
+         "text": "An appeal from the determination of the officer so appointed shall lie to the '[Central Government]; and the order of the Central Government shall be final.",
+         "pdf_page": 10,
+         "amendment_notes": [
+          "Subs. by the A.O. 1937, for “L.G.”."
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "indian-telegraph-1885/heading-2",
      "kind": "heading",
      "heading": "Provisions applicable to other property",
      "pdf_page": 10,
@@ -1182,11 +1146,19 @@
          "id": "indian-telegraph-1885/s17/3",
          "kind": "subsection",
          "number": "3",
-         "text": "A District Magistrate receiving an application under sub-section (2) may, in his discretion, reject the same or make an order, absolutely or subject to conditions, for the removal of the telegraph line or post to any other part of the property or to a higher or lower level or for the alteration of its form; and the order so made shall be final. Provisions applicable to all property",
+         "text": "A District Magistrate receiving an application under sub-section (2) may, in his discretion, reject the same or make an order, absolutely or subject to conditions, for the removal of the telegraph line or post to any other part of the property or to a higher or lower level or for the alteration of its form; and the order so made shall be final.",
          "pdf_page": 11
         }
        ]
-      },
+      }
+     ]
+    },
+    {
+     "id": "indian-telegraph-1885/heading-3",
+     "kind": "heading",
+     "heading": "Provisions applicable to all property",
+     "pdf_page": 11,
+     "children": [
       {
        "id": "indian-telegraph-1885/s18",
        "kind": "section",
@@ -1268,292 +1240,301 @@
         {
          "id": "indian-telegraph-1885/s19b/proviso-1",
          "kind": "proviso",
-         "text": "Provided that the notice prescribed in section 19A shall always be given to the telegraph authority or officer empowered to receive notice under section 19A (1). PARTIV PENALTIES",
+         "text": "Provided that the notice prescribed in section 19A shall always be given to the telegraph authority or officer empowered to receive notice under section 19A (1).",
          "pdf_page": 11
         }
        ]
-      },
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "indian-telegraph-1885/part4",
+   "kind": "part",
+   "number": "IV",
+   "heading": "PENALTIES",
+   "pdf_page": 12,
+   "children": [
+    {
+     "id": "indian-telegraph-1885/s20",
+     "kind": "section",
+     "number": "20",
+     "heading": "Establishing, maintaining or working unauthorised telegraph",
+     "pdf_page": 12,
+     "amendment_notes": [
+      "Subs. by Act 7 of 1914, s. 6, for section 20."
+     ],
+     "children": [
       {
-       "id": "indian-telegraph-1885/s20",
-       "kind": "section",
-       "number": "20",
-       "heading": "Establishing, maintaining or working unauthorised telegraph",
+       "id": "indian-telegraph-1885/s20/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "If any person establishes, maintains or works a telegraph within India in contravention of the provisions of section 4 or otherwise tlian as permitted by rules made under that section, he shall be punished, if the telegraph is a wireless telegraph, with imprisonment which may extend to three years, or with fine, or with both, and, in any other case, with a fine which may extend to one thousand rupees.",
        "pdf_page": 12,
        "amendment_notes": [
-        "Subs. by Act 7 of 1914, s. 6, for section 20."
-       ],
-       "children": [
-        {
-         "id": "indian-telegraph-1885/s20/1",
-         "kind": "subsection",
-         "number": "1",
-         "text": "If any person establishes, maintains or works a telegraph within India in contravention of the provisions of section 4 or otherwise tlian as permitted by rules made under that section, he shall be punished, if the telegraph is a wireless telegraph, with imprisonment which may extend to three years, or with fine, or with both, and, in any other case, with a fine which may extend to one thousand rupees.",
-         "pdf_page": 12,
-         "amendment_notes": [
-          "Subs. by Act 45 of 1948, s. 3, for “the Provinces”."
-         ]
-        },
-        {
-         "id": "indian-telegraph-1885/s20/2",
-         "kind": "subsection",
-         "number": "2",
-         "text": "Notwithstanding anything contained in the Code of Criminal Procedure, 1898 (5 of 1898), offences under this section in respect of a wireless telegraph shall, for the purposes of the said Code, be bailable and non-cognizable.",
-         "pdf_page": 12
-        },
-        {
-         "id": "indian-telegraph-1885/s20/3",
-         "kind": "subsection",
-         "number": "3",
-         "text": "When any person is convicted of an offence punishable under this section, the Court before which he is convicted may direct that the telegraph in respect of which the offence has been committed, or any part of such telegraph, be forfeited to Government.",
-         "pdf_page": 12
-        }
+        "Subs. by Act 45 of 1948, s. 3, for “the Provinces”."
        ]
       },
       {
-       "id": "indian-telegraph-1885/s20a",
-       "kind": "section",
-       "number": "20A",
-       "heading": "Breach of condition of license",
-       "text": "If the holder of a license granted under section 4 contravenes any condition contained in his license, he shall be punished with fine which may extend to one thousand rupees, and with a further fine which may extend to five hundred rupees for every week during which the breach of the condition continues.",
-       "pdf_page": 12,
-       "amendment_notes": [
-        "Ins. by Act 7 of 1914, s. 7."
-       ]
-      },
-      {
-       "id": "indian-telegraph-1885/s21",
-       "kind": "section",
-       "number": "21",
-       "heading": "Using unauthorised telegraphs",
-       "text": "If any person, knowing or having, reason to believe that a telegraph has been established or is maintained or worked, in contravention of this Act, transmits or receives any message by such telegraph, or performs any service incidental thereto, or delivers any message for transmission by such telegraph or accepts delivery of any message sent thereby, he shall be punished with fine which may extend to fifty rupees.",
+       "id": "indian-telegraph-1885/s20/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Notwithstanding anything contained in the Code of Criminal Procedure, 1898 (5 of 1898), offences under this section in respect of a wireless telegraph shall, for the purposes of the said Code, be bailable and non-cognizable.",
        "pdf_page": 12
       },
       {
-       "id": "indian-telegraph-1885/s22",
-       "kind": "section",
-       "number": "22",
-       "heading": "Opposing establishment of telegraphs on railway land",
-       "text": "If a Railway Company, or an officer of a Railway Company, neglects or refuses to comply with the provisions of section 6, it or he shall be punished with fine which may extend to one thousand rupees for everyday during which the neglect or refusal continues.",
+       "id": "indian-telegraph-1885/s20/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "When any person is convicted of an offence punishable under this section, the Court before which he is convicted may direct that the telegraph in respect of which the offence has been committed, or any part of such telegraph, be forfeited to Government.",
+       "pdf_page": 12
+      }
+     ]
+    },
+    {
+     "id": "indian-telegraph-1885/s20a",
+     "kind": "section",
+     "number": "20A",
+     "heading": "Breach of condition of license",
+     "text": "If the holder of a license granted under section 4 contravenes any condition contained in his license, he shall be punished with fine which may extend to one thousand rupees, and with a further fine which may extend to five hundred rupees for every week during which the breach of the condition continues.",
+     "pdf_page": 12,
+     "amendment_notes": [
+      "Ins. by Act 7 of 1914, s. 7."
+     ]
+    },
+    {
+     "id": "indian-telegraph-1885/s21",
+     "kind": "section",
+     "number": "21",
+     "heading": "Using unauthorised telegraphs",
+     "text": "If any person, knowing or having, reason to believe that a telegraph has been established or is maintained or worked, in contravention of this Act, transmits or receives any message by such telegraph, or performs any service incidental thereto, or delivers any message for transmission by such telegraph or accepts delivery of any message sent thereby, he shall be punished with fine which may extend to fifty rupees.",
+     "pdf_page": 12
+    },
+    {
+     "id": "indian-telegraph-1885/s22",
+     "kind": "section",
+     "number": "22",
+     "heading": "Opposing establishment of telegraphs on railway land",
+     "text": "If a Railway Company, or an officer of a Railway Company, neglects or refuses to comply with the provisions of section 6, it or he shall be punished with fine which may extend to one thousand rupees for everyday during which the neglect or refusal continues.",
+     "pdf_page": 12
+    },
+    {
+     "id": "indian-telegraph-1885/s23",
+     "kind": "section",
+     "number": "23",
+     "heading": "Instruction into signal-room, trespass in telegraph office or obstruction",
+     "text": "If any person—",
+     "pdf_page": 12,
+     "children": [
+      {
+       "id": "indian-telegraph-1885/s23/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "without permission of competent authority, enters the signal-room of a telegraph office of the Government, or of a person licensed under this Act, or",
        "pdf_page": 12
       },
       {
-       "id": "indian-telegraph-1885/s23",
-       "kind": "section",
-       "number": "23",
-       "heading": "Instruction into signal-room, trespass in telegraph office or obstruction",
-       "text": "If any person—",
-       "pdf_page": 12,
-       "children": [
-        {
-         "id": "indian-telegraph-1885/s23/a",
-         "kind": "clause",
-         "number": "a",
-         "text": "without permission of competent authority, enters the signal-room of a telegraph office of the Government, or of a person licensed under this Act, or",
-         "pdf_page": 12
-        },
-        {
-         "id": "indian-telegraph-1885/s23/b",
-         "kind": "clause",
-         "number": "b",
-         "text": "enters a fenced enclosure round such a telegraph office in contravention of any rule or notice not to do so, or",
-         "pdf_page": 12
-        },
-        {
-         "id": "indian-telegraph-1885/s23/c",
-         "kind": "clause",
-         "number": "c",
-         "text": "refuses to quit such room or enclosure on being requested to do so by any officer or servant employed therein, or",
-         "pdf_page": 12
-        },
-        {
-         "id": "indian-telegraph-1885/s23/d",
-         "kind": "clause",
-         "number": "d",
-         "text": "wilfully obstructs or impedes any such officer or servant in the performance of his duty, he shall be punished with fine which may extend to five hundred rupees.",
-         "pdf_page": 12
-        }
-       ]
-      },
-      {
-       "id": "indian-telegraph-1885/s24",
-       "kind": "section",
-       "number": "24",
-       "heading": "Unlawfully attempting to learn contents of messages",
-       "text": "If any person does any of the acts mentioned in section 23 with the intention of unlawfully learning the contents of any message, or of committing any offence punishable under this Act, he may (in addition to the fine with which he is punishable under section 23) be punished with imprisonment for a term which may extend to one year.",
+       "id": "indian-telegraph-1885/s23/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "enters a fenced enclosure round such a telegraph office in contravention of any rule or notice not to do so, or",
        "pdf_page": 12
       },
       {
-       "id": "indian-telegraph-1885/s25",
-       "kind": "section",
-       "number": "25",
-       "heading": "Intentionally damaging or tampering with telegraphs",
-       "text": "If any person intending—",
-       "pdf_page": 12,
-       "children": [
-        {
-         "id": "indian-telegraph-1885/s25/a",
-         "kind": "clause",
-         "number": "a",
-         "text": "to prevent or obstruct the transmission or delivery of any message, or",
-         "pdf_page": 12
-        },
-        {
-         "id": "indian-telegraph-1885/s25/b",
-         "kind": "clause",
-         "number": "b",
-         "text": "to intercept or to acquaint himself with the contents of any message, or",
-         "pdf_page": 13
-        },
-        {
-         "id": "indian-telegraph-1885/s25/c",
-         "kind": "clause",
-         "number": "c",
-         "text": "to commit mischief, damages, removes, tampers with or touches any battery, machinery, telegraph line, post or other thing whatever, being part of or used in or about any telegraph or in the working thereof, he shall be punished with imprisonment for a term which may extend to three years, or with fine, or with both.",
-         "pdf_page": 13
-        }
-       ]
+       "id": "indian-telegraph-1885/s23/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "refuses to quit such room or enclosure on being requested to do so by any officer or servant employed therein, or",
+       "pdf_page": 12
       },
       {
-       "id": "indian-telegraph-1885/s25a",
-       "kind": "section",
-       "number": "25A",
-       "heading": "Injury to or interference with a telegraph line or post",
-       "text": "If, in any case not provided for by section 25, any person deals with any property and thereby wilfully or negligently damages any telegraph line or post duly placed on such property in accordance with the provisions of this Act, he shall be liable to pay the telegraph authority such expenses (if any) as may be incurred in making good such damage, and shall also, if the telegraphic communication is by reason of the damage so caused interrupted, be punishable with a fine which may extend to one thousand rupees:",
-       "pdf_page": 13,
-       "amendment_notes": [
-        "Ins. by Act 7 of 1914, s. 8."
-       ],
-       "children": [
-        {
-         "id": "indian-telegraph-1885/s25a/proviso-1",
-         "kind": "proviso",
-         "text": "Provided that the provisions of this section shall not apply where such damage or interruption is caused by a person dealing with any property in the legal exercise of a right if he has complied with the provisions of section 19A (1).",
-         "pdf_page": 13
-        }
-       ]
+       "id": "indian-telegraph-1885/s23/d",
+       "kind": "clause",
+       "number": "d",
+       "text": "wilfully obstructs or impedes any such officer or servant in the performance of his duty, he shall be punished with fine which may extend to five hundred rupees.",
+       "pdf_page": 12
+      }
+     ]
+    },
+    {
+     "id": "indian-telegraph-1885/s24",
+     "kind": "section",
+     "number": "24",
+     "heading": "Unlawfully attempting to learn contents of messages",
+     "text": "If any person does any of the acts mentioned in section 23 with the intention of unlawfully learning the contents of any message, or of committing any offence punishable under this Act, he may (in addition to the fine with which he is punishable under section 23) be punished with imprisonment for a term which may extend to one year.",
+     "pdf_page": 12
+    },
+    {
+     "id": "indian-telegraph-1885/s25",
+     "kind": "section",
+     "number": "25",
+     "heading": "Intentionally damaging or tampering with telegraphs",
+     "text": "If any person intending—",
+     "pdf_page": 12,
+     "children": [
+      {
+       "id": "indian-telegraph-1885/s25/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "to prevent or obstruct the transmission or delivery of any message, or",
+       "pdf_page": 12
       },
       {
-       "id": "indian-telegraph-1885/s26",
-       "kind": "section",
-       "number": "26",
-       "heading": "Telegraph officer or other official making away with or altering, or unlawfully intercepting or disclosing messages, or divulging purport of signals",
-       "text": "If any telegraph officer, or any person, not being a telegraph officer but having official duties connected with any office which is used as a telegraph office,—",
-       "pdf_page": 13,
-       "children": [
-        {
-         "id": "indian-telegraph-1885/s26/a",
-         "kind": "clause",
-         "number": "a",
-         "text": "wilfully secretes makes away with or alters any message which he has received for transmission or delivery, or",
-         "pdf_page": 13
-        },
-        {
-         "id": "indian-telegraph-1885/s26/b",
-         "kind": "clause",
-         "number": "b",
-         "text": "wilfully, and otherwise than in obedience to an order of the Central Government or of a State Government, or of an officer specially authorized by the Central or a State Government to make the order, omits to transmit, or intercepts or detains, any message or any part thereof, or otherwise than in pursuance of his official duty or in obedience to the direction of a competent Court, discloses the contents or any part of the contents of any message, to any person not entitled to receive the same, or",
-         "pdf_page": 13,
-         "amendment_notes": [
-          "Subs. by the A.O. 1937, for “by the G.O. in C.”"
-         ]
-        },
-        {
-         "id": "indian-telegraph-1885/s26/c",
-         "kind": "clause",
-         "number": "c",
-         "text": "divulges the purport of any telegraphic signal to any person not entitled to become acquainted with the same, he shall be punished with imprisonment for a term which may extend to three years, or with fine, or with both.",
-         "pdf_page": 13
-        }
-       ]
-      },
-      {
-       "id": "indian-telegraph-1885/s27",
-       "kind": "section",
-       "number": "27",
-       "heading": "Telegraph officer fraudulently sending messages without payment",
-       "text": "If any telegraph officer transmits by telegraph any message on which the charge prescribed by the Central Government, or by a person licensed under this Act, as the case may be, has not been paid, intending thereby to defraud the Central Government or that person, he shall be punished with imprisonment for a term which may extend to three years, or with fine, or with both.",
-       "pdf_page": 13,
-       "amendment_notes": [
-        "Subs. by the A.O. 1937, for “Govt.”",
-        "Subs. by the A.O. 1937, for “Govt.”"
-       ]
-      },
-      {
-       "id": "indian-telegraph-1885/s28",
-       "kind": "section",
-       "number": "28",
-       "heading": "Misconduct",
-       "text": "If any telegraph officer, or any person not being a telegraph officer but having official duties connected with any office which is used as a telegraph office, is guilty of any act of drunkenness, carelessness or other misconduct whereby the correct transmission or the delivery of any message is impeded or delayed, or if any telegraph officer loiters or delays in the transmission or delivery of any message, he shall be punished with imprisonment for a term which may extend to three months, or with fine which may extend to one hundred rupees, or with both.",
+       "id": "indian-telegraph-1885/s25/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "to intercept or to acquaint himself with the contents of any message, or",
        "pdf_page": 13
       },
       {
-       "id": "indian-telegraph-1885/s29",
-       "kind": "section",
-       "number": "29",
-       "heading": "Sending fabricated message",
-       "text": "Rep. by the Indian Telegraph (Amendment) Act, 1971 (33 of 1971), s. 4.",
-       "pdf_page": 13,
-       "status": "repealed"
+       "id": "indian-telegraph-1885/s25/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "to commit mischief, damages, removes, tampers with or touches any battery, machinery, telegraph line, post or other thing whatever, being part of or used in or about any telegraph or in the working thereof, he shall be punished with imprisonment for a term which may extend to three years, or with fine, or with both.",
+       "pdf_page": 13
+      }
+     ]
+    },
+    {
+     "id": "indian-telegraph-1885/s25a",
+     "kind": "section",
+     "number": "25A",
+     "heading": "Injury to or interference with a telegraph line or post",
+     "text": "If, in any case not provided for by section 25, any person deals with any property and thereby wilfully or negligently damages any telegraph line or post duly placed on such property in accordance with the provisions of this Act, he shall be liable to pay the telegraph authority such expenses (if any) as may be incurred in making good such damage, and shall also, if the telegraphic communication is by reason of the damage so caused interrupted, be punishable with a fine which may extend to one thousand rupees:",
+     "pdf_page": 13,
+     "amendment_notes": [
+      "Ins. by Act 7 of 1914, s. 8."
+     ],
+     "children": [
+      {
+       "id": "indian-telegraph-1885/s25a/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that the provisions of this section shall not apply where such damage or interruption is caused by a person dealing with any property in the legal exercise of a right if he has complied with the provisions of section 19A (1).",
+       "pdf_page": 13
+      }
+     ]
+    },
+    {
+     "id": "indian-telegraph-1885/s26",
+     "kind": "section",
+     "number": "26",
+     "heading": "Telegraph officer or other official making away with or altering, or unlawfully intercepting or disclosing messages, or divulging purport of signals",
+     "text": "If any telegraph officer, or any person, not being a telegraph officer but having official duties connected with any office which is used as a telegraph office,—",
+     "pdf_page": 13,
+     "children": [
+      {
+       "id": "indian-telegraph-1885/s26/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "wilfully secretes makes away with or alters any message which he has received for transmission or delivery, or",
+       "pdf_page": 13
       },
       {
-       "id": "indian-telegraph-1885/s29a",
-       "kind": "section",
-       "number": "29A",
-       "heading": "Penalty",
-       "text": "If any person, without due authority,—",
-       "pdf_page": 14,
+       "id": "indian-telegraph-1885/s26/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "wilfully, and otherwise than in obedience to an order of the Central Government or of a State Government, or of an officer specially authorized by the Central or a State Government to make the order, omits to transmit, or intercepts or detains, any message or any part thereof, or otherwise than in pursuance of his official duty or in obedience to the direction of a competent Court, discloses the contents or any part of the contents of any message, to any person not entitled to receive the same, or",
+       "pdf_page": 13,
        "amendment_notes": [
-        "Ins. by Act 7 of 1914, s. 9."
-       ],
-       "children": [
-        {
-         "id": "indian-telegraph-1885/s29a/a",
-         "kind": "clause",
-         "number": "a",
-         "text": "makes or issues any document of a nature reasonably calculated to cause it to be believed that the document has been issued by, or under the authority of, the Director-General of Posts and Telegraphs, or",
-         "pdf_page": 14,
-         "amendment_notes": [
-          "Subs. by Act 14 of 1914, s. 2, for “Telegraphs”."
-         ]
-        },
-        {
-         "id": "indian-telegraph-1885/s29a/b",
-         "kind": "clause",
-         "number": "b",
-         "text": "makes on any document any mark in imitation of, or similar to, or purporting to be, any stamp or mark of any telegraph office under the Director-General of Posts and Telegraphs, or a mark of a nature reasonably calculated to cause it to be believed that the document so marked has been issued by, or under the authority of, the Director-General of Posts and Telegraphs, he shall be punished with fine which may extend to fifty rupees.",
-         "pdf_page": 14,
-         "amendment_notes": [
-          "Ins. by Act 7 of 1914, s. 9.",
-          "Ins. by Act 7 of 1914, s. 9."
-         ]
-        }
+        "Subs. by the A.O. 1937, for “by the G.O. in C.”"
        ]
       },
       {
-       "id": "indian-telegraph-1885/s30",
-       "kind": "section",
-       "number": "30",
-       "heading": "Retaining a message delivered by mistake",
-       "text": "If any person fraudulently retains, or wilfully secretes, makes away with or detains a message which ought to have been delivered to some other person, or, being required by a telegraph officer to deliver up any such message, neglects or refuses to do so, he shall be punished with imprisonment for a term which may extend to two years, or with fine, or with both.",
-       "pdf_page": 14
-      },
-      {
-       "id": "indian-telegraph-1885/s31",
-       "kind": "section",
-       "number": "31",
-       "heading": "Bribery",
-       "text": "A telegraph officer shall be deemed a public servant within the meaning of sections 161, 162, 163, 164 and 165 of the Indian Penal Code (45 of 1860); and in the definition of “legal remuneration” contained in the said section 161, the word “Government” shall, for the purposes of this Act, be deemed to include a person licensed under this Act.",
-       "pdf_page": 14
-      },
-      {
-       "id": "indian-telegraph-1885/s32",
-       "kind": "section",
-       "number": "32",
-       "heading": "Attempts to commit offences",
-       "text": "Whoever attempts to commit any offence punishable under this Act shall be punished with the punishment herein provided for the offence.",
-       "pdf_page": 14
+       "id": "indian-telegraph-1885/s26/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "divulges the purport of any telegraphic signal to any person not entitled to become acquainted with the same, he shall be punished with imprisonment for a term which may extend to three years, or with fine, or with both.",
+       "pdf_page": 13
       }
      ]
+    },
+    {
+     "id": "indian-telegraph-1885/s27",
+     "kind": "section",
+     "number": "27",
+     "heading": "Telegraph officer fraudulently sending messages without payment",
+     "text": "If any telegraph officer transmits by telegraph any message on which the charge prescribed by the Central Government, or by a person licensed under this Act, as the case may be, has not been paid, intending thereby to defraud the Central Government or that person, he shall be punished with imprisonment for a term which may extend to three years, or with fine, or with both.",
+     "pdf_page": 13,
+     "amendment_notes": [
+      "Subs. by the A.O. 1937, for “Govt.”",
+      "Subs. by the A.O. 1937, for “Govt.”"
+     ]
+    },
+    {
+     "id": "indian-telegraph-1885/s28",
+     "kind": "section",
+     "number": "28",
+     "heading": "Misconduct",
+     "text": "If any telegraph officer, or any person not being a telegraph officer but having official duties connected with any office which is used as a telegraph office, is guilty of any act of drunkenness, carelessness or other misconduct whereby the correct transmission or the delivery of any message is impeded or delayed, or if any telegraph officer loiters or delays in the transmission or delivery of any message, he shall be punished with imprisonment for a term which may extend to three months, or with fine which may extend to one hundred rupees, or with both.",
+     "pdf_page": 13
+    },
+    {
+     "id": "indian-telegraph-1885/s29",
+     "kind": "section",
+     "number": "29",
+     "heading": "Sending fabricated message",
+     "text": "Rep. by the Indian Telegraph (Amendment) Act, 1971 (33 of 1971), s. 4.",
+     "pdf_page": 13,
+     "status": "repealed"
+    },
+    {
+     "id": "indian-telegraph-1885/s29a",
+     "kind": "section",
+     "number": "29A",
+     "heading": "Penalty",
+     "text": "If any person, without due authority,—",
+     "pdf_page": 14,
+     "amendment_notes": [
+      "Ins. by Act 7 of 1914, s. 9."
+     ],
+     "children": [
+      {
+       "id": "indian-telegraph-1885/s29a/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "makes or issues any document of a nature reasonably calculated to cause it to be believed that the document has been issued by, or under the authority of, the Director-General of Posts and Telegraphs, or",
+       "pdf_page": 14,
+       "amendment_notes": [
+        "Subs. by Act 14 of 1914, s. 2, for “Telegraphs”."
+       ]
+      },
+      {
+       "id": "indian-telegraph-1885/s29a/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "makes on any document any mark in imitation of, or similar to, or purporting to be, any stamp or mark of any telegraph office under the Director-General of Posts and Telegraphs, or a mark of a nature reasonably calculated to cause it to be believed that the document so marked has been issued by, or under the authority of, the Director-General of Posts and Telegraphs, he shall be punished with fine which may extend to fifty rupees.",
+       "pdf_page": 14,
+       "amendment_notes": [
+        "Ins. by Act 7 of 1914, s. 9.",
+        "Ins. by Act 7 of 1914, s. 9."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "indian-telegraph-1885/s30",
+     "kind": "section",
+     "number": "30",
+     "heading": "Retaining a message delivered by mistake",
+     "text": "If any person fraudulently retains, or wilfully secretes, makes away with or detains a message which ought to have been delivered to some other person, or, being required by a telegraph officer to deliver up any such message, neglects or refuses to do so, he shall be punished with imprisonment for a term which may extend to two years, or with fine, or with both.",
+     "pdf_page": 14
+    },
+    {
+     "id": "indian-telegraph-1885/s31",
+     "kind": "section",
+     "number": "31",
+     "heading": "Bribery",
+     "text": "A telegraph officer shall be deemed a public servant within the meaning of sections 161, 162, 163, 164 and 165 of the Indian Penal Code (45 of 1860); and in the definition of “legal remuneration” contained in the said section 161, the word “Government” shall, for the purposes of this Act, be deemed to include a person licensed under this Act.",
+     "pdf_page": 14
+    },
+    {
+     "id": "indian-telegraph-1885/s32",
+     "kind": "section",
+     "number": "32",
+     "heading": "Attempts to commit offences",
+     "text": "Whoever attempts to commit any offence punishable under this Act shall be punished with the punishment herein provided for the offence.",
+     "pdf_page": 14
     }
    ]
   },

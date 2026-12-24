@@ -598,7 +598,7 @@
        "id": "sebi-1992/s3/1",
        "kind": "subsection",
        "number": "1",
-       "text": "With effect from such date as the Central Government may, by notification, appoint, there shall be established, for the purposes ofthis Act, a Board by the name of the Securities and Exchange Board of India.",
+       "text": "With effect from such date as the Central Government may, by notification, appoint, there shall be established, for the purposes of this Act, a Board by the name of the Securities and Exchange Board of India.",
        "pdf_page": 7
       },
       {
@@ -1045,7 +1045,7 @@
          "id": "sebi-1992/s11/2/f",
          "kind": "clause",
          "number": "f",
-         "text": "promoting investors’ education and training of intermediaries ofsecurities markets;",
+         "text": "promoting investors’ education and training of intermediaries of securities markets;",
          "pdf_page": 10
         },
         {
@@ -1059,7 +1059,7 @@
          "id": "sebi-1992/s11/2/h",
          "kind": "clause",
          "number": "h",
-         "text": "regulating substantial acquisition of shares and take-over ofcompanies;",
+         "text": "regulating substantial acquisition of shares and take-over of companies;",
          "pdf_page": 10
         },
         {
@@ -1114,7 +1114,7 @@
          "id": "sebi-1992/s11/2/k",
          "kind": "clause",
          "number": "k",
-         "text": "levying fees or other charges for carrying out the purposes ofthis section;",
+         "text": "levying fees or other charges for carrying out the purposes of this section;",
          "pdf_page": 10
         },
         {
@@ -1128,7 +1128,7 @@
          "id": "sebi-1992/s11/2/la",
          "kind": "clause",
          "number": "la",
-         "text": "calling from or furnishing to any such agencies, as may be specified by the Board, such information as may be considered necessary by it for the efficient discharge ofits functions;",
+         "text": "calling from or furnishing to any such agencies, as may be specified by the Board, such information as may be considered necessary by it for the efficient discharge of its functions;",
          "pdf_page": 10,
          "amendment_notes": [
           "Ins. by s. 5, ibid. (w.e.f. 25-1-1995)."
@@ -1445,7 +1445,7 @@
          "id": "sebi-1992/s11aa/2/iii",
          "kind": "subclause",
          "number": "iii",
-         "text": "the property, contribution or investment forming part of scheme or arrangement, whether identifiable or not, is managed on behalf ofthe investors;",
+         "text": "the property, contribution or investment forming part of scheme or arrangement, whether identifiable or not, is managed on behalf of the investors;",
          "pdf_page": 12
         },
         {
@@ -1495,7 +1495,7 @@
          "id": "sebi-1992/s11aa/3/iii",
          "kind": "subclause",
          "number": "iii",
-         "text": "being a contract of insurance to which the Insurance Act, 1938 (4 of1938), applies;",
+         "text": "being a contract of insurance to which the Insurance Act, 1938 (4 of 1938), applies;",
          "pdf_page": 13
         },
         {
@@ -1586,21 +1586,23 @@
          "kind": "subclause",
          "number": "iii",
          "text": "to secure the proper management of any such intermediary or person, it may issue such directions,—",
-         "pdf_page": 13
-        },
-        {
-         "id": "sebi-1992/s11b/1/a",
-         "kind": "clause",
-         "number": "a",
-         "text": "to any person or class of persons referred to in section 12, or associated with the securities market; or",
-         "pdf_page": 13
-        },
-        {
-         "id": "sebi-1992/s11b/1/b",
-         "kind": "clause",
-         "number": "b",
-         "text": "to any company in respect of matters specified in section 11A, as may be appropriate in the interests of investors in securities and the securities market.",
-         "pdf_page": 13
+         "pdf_page": 13,
+         "children": [
+          {
+           "id": "sebi-1992/s11b/1/iii/a",
+           "kind": "paragraph",
+           "number": "a",
+           "text": "to any person or class of persons referred to in section 12, or associated with the securities market; or",
+           "pdf_page": 13
+          },
+          {
+           "id": "sebi-1992/s11b/1/iii/b",
+           "kind": "paragraph",
+           "number": "b",
+           "text": "to any company in respect of matters specified in section 11A, as may be appropriate in the interests of investors in securities and the securities market.",
+           "pdf_page": 13
+          }
+         ]
         },
         {
          "id": "sebi-1992/s11b/1/explanation-1",
@@ -1878,7 +1880,7 @@
         {
          "id": "sebi-1992/s12/1/proviso-1",
          "kind": "proviso",
-         "text": "Provided that a person buying or selling securities or otherwise dealing with the securities market as a stock-broker, sub-broker, share transfer agent, banker to an issue, trustee of trust deed, registrar to an issue, merchant banker, underwriter, portfolio manager, investment adviser and such other intermediary who may be associated with securities market immediately before the establishment of the Board for which no registration certificate was necessary prior to such establishment, may continue to do so for a period of three months from such establishment or, if he has made an application for such registration within the said period of three months, till the disposal ofsuch application:",
+         "text": "Provided that a person buying or selling securities or otherwise dealing with the securities market as a stock-broker, sub-broker, share transfer agent, banker to an issue, trustee of trust deed, registrar to an issue, merchant banker, underwriter, portfolio manager, investment adviser and such other intermediary who may be associated with securities market immediately before the establishment of the Board for which no registration certificate was necessary prior to such establishment, may continue to do so for a period of three months from such establishment or, if he has made an application for such registration within the said period of three months, till the disposal of such application:",
          "pdf_page": 15
         },
         {
@@ -1924,7 +1926,7 @@
         {
          "id": "sebi-1992/s12/1b/proviso-1",
          "kind": "proviso",
-         "text": "Provided that any person sponsoring or causing to be sponsored, carrying or causing to be carried on any venture capital funds or collective investment scheme operating in the securities market immediately before the commencement of the Securities Laws (Amendment) Act, 1995 (9 of 1995) for which no certificate of registration was required prior to such commencement, may continue to operate till such time regulations are made under clause (d) of sub-section (2) ofsection 30. (IC) No person shall sponsor or cause to be sponsored or carry on or cause to be carried on the activity of an alternative investment fund or a business trust as defined in clause (13A) of section 2 of the Income-tax Act, 1961 (43 of 1961), unless a certificate or registration is granted by the Board in accordance with the regulations made under this Act.",
+         "text": "Provided that any person sponsoring or causing to be sponsored, carrying or causing to be carried on any venture capital funds or collective investment scheme operating in the securities market immediately before the commencement of the Securities Laws (Amendment) Act, 1995 (9 of 1995) for which no certificate of registration was required prior to such commencement, may continue to operate till such time regulations are made under clause (d) of sub-section (2) of section 30. (IC) No person shall sponsor or cause to be sponsored or carry on or cause to be carried on the activity of an alternative investment fund or a business trust as defined in clause (13A) of section 2 of the Income-tax Act, 1961 (43 of 1961), unless a certificate or registration is granted by the Board in accordance with the regulations made under this Act.",
          "pdf_page": 16,
          "amendment_notes": [
           "Ins. by Act 13 of 2021, s. 159 (w.e.f. 1-4-2021)."
@@ -1958,7 +1960,7 @@
         {
          "id": "sebi-1992/s12/3/proviso-1",
          "kind": "proviso",
-         "text": "Provided that no order under this sub-section shall be made unless the person concerned has been given a reasonable opportunity ofbeing heard.",
+         "text": "Provided that no order under this sub-section shall be made unless the person concerned has been given a reasonable opportunity of being heard.",
          "pdf_page": 16
         }
        ]
@@ -2206,7 +2208,7 @@
        "id": "sebi-1992/s15a/b",
        "kind": "clause",
        "number": "b",
-       "text": "to file any return or furnish any information, books or other documents within the time specified therefor in the regulations, fails to file return or furnish the same within the time specified therefor in the regulations or who furnishes or files false, incorrect or incomplete information, return, report, books or other documents, he shall be liable to a penalty which shall not be less than one lakh rupees but which may extend to one lakh rupees for each day during which such failure continues subject to a maximum ofone crore rupees;",
+       "text": "to file any return or furnish any information, books or other documents within the time specified therefor in the regulations, fails to file return or furnish the same within the time specified therefor in the regulations or who furnishes or files false, incorrect or incomplete information, return, report, books or other documents, he shall be liable to a penalty which shall not be less than one lakh rupees but which may extend to one lakh rupees for each day during which such failure continues subject to a maximum of one crore rupees;",
        "pdf_page": 18,
        "amendment_notes": [
         "Ins. by Act 13 of 2018, s. 181 (w.e.f. 8-3-2019).",
@@ -2218,7 +2220,7 @@
        "id": "sebi-1992/s15a/c",
        "kind": "clause",
        "number": "c",
-       "text": "to maintain books of account or records, fails to maintain the same, he shall be liable to a penalty which shall not be less than one lakh rupees but which may extend to one lakh rupees for each day during which such failure continues subject to a maximum ofone crore rupees.",
+       "text": "to maintain books of account or records, fails to maintain the same, he shall be liable to a penalty which shall not be less than one lakh rupees but which may extend to one lakh rupees for each day during which such failure continues subject to a maximum of one crore rupees.",
        "pdf_page": 18,
        "amendment_notes": [
         "Subs. by s. 9, ibid., for “a penalty not exceeding ten thousand rupees for every day during which such failure continues” (w.e.f. 29-10-2002).",
@@ -2264,7 +2266,7 @@
        "id": "sebi-1992/s15d/a",
        "kind": "clause",
        "number": "a",
-       "text": "required under this Act or any rules or regulations made thereunder to obtain a certificate of registration from the Board for sponsoring or carrying on any collective investment scheme, including mutual funds, sponsors or carries on any collective investment scheme, including mutual funds, without obtaining such certificate of registration, he shall be liable to a penalty which shall not be less than one lakh rupees but which may extend to one lakh rupees for each day during which he sponsors or carries on any such collective investment scheme including mutual funds subject to a maximum ofone crore rupees;",
+       "text": "required under this Act or any rules or regulations made thereunder to obtain a certificate of registration from the Board for sponsoring or carrying on any collective investment scheme, including mutual funds, sponsors or carries on any collective investment scheme, including mutual funds, without obtaining such certificate of registration, he shall be liable to a penalty which shall not be less than one lakh rupees but which may extend to one lakh rupees for each day during which he sponsors or carries on any such collective investment scheme including mutual funds subject to a maximum of one crore rupees;",
        "pdf_page": 18,
        "amendment_notes": [
         "Subs. by Act 59 of 2002, s. 12, for “a penalty not exceeding ten thousand rupees for each day during which he carries on any such collective investment scheme including mutual funds, or ten lakh rupees, whichever is higher” (w.e.f. 29-10-2002).",
@@ -2333,7 +2335,7 @@
      "kind": "section",
      "number": "15E",
      "heading": "Penalty for failure to observe rules and regulations by an asset management company",
-     "text": "Where any asset management company of a mutual fund registered under this Act fails to comply with any of the regulations providing for restrictions on the activities ofthe asset management companies, such asset management company shall be liable to a penalty which shall not be less than one lakh rupees but which may extend to one lakh rupees for each day during which such failure continues subject to a maximum of one crore rupees.",
+     "text": "Where any asset management company of a mutual fund registered under this Act fails to comply with any of the regulations providing for restrictions on the activities of the asset management companies, such asset management company shall be liable to a penalty which shall not be less than one lakh rupees but which may extend to one lakh rupees for each day during which such failure continues subject to a maximum of one crore rupees.",
      "pdf_page": 19,
      "amendment_notes": [
       "Subs. by s. 13, ibid., for “a penalty not exceeding five lakh rupees for each such failure” (w.e.f. 29-10-2002).",
@@ -3503,7 +3505,7 @@
        "id": "sebi-1992/s16/2",
        "kind": "subsection",
        "number": "2",
-       "text": "The decision of the Central Government whether a question is one ofpolicy or not shall be final.",
+       "text": "The decision of the Central Government whether a question is one of policy or not shall be final.",
        "pdf_page": 28
       }
      ]
@@ -3724,7 +3726,7 @@
      "kind": "section",
      "number": "22",
      "heading": "Members, officers and employees of the Board to be public servants",
-     "text": "All members, officers and other employees of the Board shall be deemed, when acting or purporting to act in pursuance of any of the provisions of this Act, to be public servants within the meaning of section 21 of the Indian Penal Code (45 of1860).",
+     "text": "All members, officers and other employees of the Board shall be deemed, when acting or purporting to act in pursuance of any of the provisions of this Act, to be public servants within the meaning of section 21 of the Indian Penal Code (45 of 1860).",
      "pdf_page": 29
     },
     {

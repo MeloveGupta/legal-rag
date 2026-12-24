@@ -586,81 +586,81 @@
        "kind": "subclause",
        "number": "v",
        "text": "no surrogacy clinic, registered medical practitioner, gynaecologist, paediatrician, embryologist or any other person shall promote, publish, canvass, propagate or advertise or cause to be promoted, published, canvassed, propagated or advertised which—",
-       "pdf_page": 8
-      },
-      {
-       "id": "surrogacy-regulation-2021/s3/a",
-       "kind": "clause",
-       "number": "a",
-       "text": "is aimed at inducing or is likely to induce a woman to act as a surrogate mother;",
-       "pdf_page": 8
-      },
-      {
-       "id": "surrogacy-regulation-2021/s3/b",
-       "kind": "clause",
-       "number": "b",
-       "text": "is aimed at promoting a surrogacy clinic for commercial surrogacy or promoting commercial surrogacy in general;",
-       "pdf_page": 8
-      },
-      {
-       "id": "surrogacy-regulation-2021/s3/c",
-       "kind": "clause",
-       "number": "c",
-       "text": "seeks or aimed at seeking a woman to act as a surrogate mother;",
-       "pdf_page": 8
-      },
-      {
-       "id": "surrogacy-regulation-2021/s3/d",
-       "kind": "clause",
-       "number": "d",
-       "text": "states or implies that a woman is willing to become a surrogate mother; or",
-       "pdf_page": 8
-      },
-      {
-       "id": "surrogacy-regulation-2021/s3/e",
-       "kind": "clause",
-       "number": "e",
-       "text": "advertises commercial surrogacy in print or electronic media or in any other form;",
        "pdf_page": 8,
        "children": [
         {
-         "id": "surrogacy-regulation-2021/s3/e/vi",
-         "kind": "subclause",
-         "number": "vi",
-         "text": "no surrogacy clinic, registered medical practitioner, gynaecologist, paediatrician, embryologist, intending couple or any other person shall conduct or cause abortion during the period of surrogacy without the written consent of the surrogate mother and on authorisation of the same by the appropriate authority concerned:",
-         "pdf_page": 8,
-         "children": [
-          {
-           "id": "surrogacy-regulation-2021/s3/e/vi/proviso-1",
-           "kind": "proviso",
-           "text": "Provided that the authorisation of the appropriate authority shall be subject to, and in compliance with, the provisions of the Medical Termination of Pregnancy Act, 1971 (34 of 1971);",
-           "pdf_page": 8
-          }
-         ]
+         "id": "surrogacy-regulation-2021/s3/v/a",
+         "kind": "paragraph",
+         "number": "a",
+         "text": "is aimed at inducing or is likely to induce a woman to act as a surrogate mother;",
+         "pdf_page": 8
         },
         {
-         "id": "surrogacy-regulation-2021/s3/e/vii",
-         "kind": "subclause",
-         "number": "vii",
-         "text": "no surrogacy clinic, registered medical practitioner, gynaecologist, paediatrician, embryologist, intending couple or any other person shall store a human embryo or gamete for the purpose of surrogacy:",
-         "pdf_page": 8,
-         "children": [
-          {
-           "id": "surrogacy-regulation-2021/s3/e/vii/proviso-1",
-           "kind": "proviso",
-           "text": "Provided that nothing contained in this clause shall affect such storage for other legal purposes like sperm banks, IVF and medical research for such period and in such manner as may be prescribed;",
-           "pdf_page": 8
-          }
-         ]
+         "id": "surrogacy-regulation-2021/s3/v/b",
+         "kind": "paragraph",
+         "number": "b",
+         "text": "is aimed at promoting a surrogacy clinic for commercial surrogacy or promoting commercial surrogacy in general;",
+         "pdf_page": 8
         },
         {
-         "id": "surrogacy-regulation-2021/s3/e/viii",
-         "kind": "subclause",
-         "number": "viii",
-         "text": "no surrogacy clinic, registered medical practitioner, gynaecologist, paediatrician, embryologist, intending couple or any other person shall in any form conduct or cause to be conducted sex selection for surrogacy.",
+         "id": "surrogacy-regulation-2021/s3/v/c",
+         "kind": "paragraph",
+         "number": "c",
+         "text": "seeks or aimed at seeking a woman to act as a surrogate mother;",
+         "pdf_page": 8
+        },
+        {
+         "id": "surrogacy-regulation-2021/s3/v/d",
+         "kind": "paragraph",
+         "number": "d",
+         "text": "states or implies that a woman is willing to become a surrogate mother; or",
+         "pdf_page": 8
+        },
+        {
+         "id": "surrogacy-regulation-2021/s3/v/e",
+         "kind": "paragraph",
+         "number": "e",
+         "text": "advertises commercial surrogacy in print or electronic media or in any other form;",
          "pdf_page": 8
         }
        ]
+      },
+      {
+       "id": "surrogacy-regulation-2021/s3/vi",
+       "kind": "subclause",
+       "number": "vi",
+       "text": "no surrogacy clinic, registered medical practitioner, gynaecologist, paediatrician, embryologist, intending couple or any other person shall conduct or cause abortion during the period of surrogacy without the written consent of the surrogate mother and on authorisation of the same by the appropriate authority concerned:",
+       "pdf_page": 8,
+       "children": [
+        {
+         "id": "surrogacy-regulation-2021/s3/vi/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that the authorisation of the appropriate authority shall be subject to, and in compliance with, the provisions of the Medical Termination of Pregnancy Act, 1971 (34 of 1971);",
+         "pdf_page": 8
+        }
+       ]
+      },
+      {
+       "id": "surrogacy-regulation-2021/s3/vii",
+       "kind": "subclause",
+       "number": "vii",
+       "text": "no surrogacy clinic, registered medical practitioner, gynaecologist, paediatrician, embryologist, intending couple or any other person shall store a human embryo or gamete for the purpose of surrogacy:",
+       "pdf_page": 8,
+       "children": [
+        {
+         "id": "surrogacy-regulation-2021/s3/vii/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that nothing contained in this clause shall affect such storage for other legal purposes like sperm banks, IVF and medical research for such period and in such manner as may be prescribed;",
+         "pdf_page": 8
+        }
+       ]
+      },
+      {
+       "id": "surrogacy-regulation-2021/s3/viii",
+       "kind": "subclause",
+       "number": "viii",
+       "text": "no surrogacy clinic, registered medical practitioner, gynaecologist, paediatrician, embryologist, intending couple or any other person shall in any form conduct or cause to be conducted sex selection for surrogacy.",
+       "pdf_page": 8
       }
      ]
     }
@@ -693,82 +693,82 @@
        "kind": "subclause",
        "number": "ii",
        "text": "no surrogacy or surrogacy procedures shall be conducted, undertaken, performed or availed of, except for the following purposes, namely:",
-       "pdf_page": 8
-      },
-      {
-       "id": "surrogacy-regulation-2021/s4/a",
-       "kind": "clause",
-       "number": "a",
-       "text": "when an intending couple has a medical indication necessitating gestational surrogacy:",
        "pdf_page": 8,
        "children": [
         {
-         "id": "surrogacy-regulation-2021/s4/a/proviso-1",
-         "kind": "proviso",
-         "text": "Provided that a couple of Indian origin or an intending woman who intends to avail surrogacy, shall obtain a certificate of recommendation from the Board on an application made by the said persons in such form and manner as may be prescribed.",
-         "pdf_page": 8
+         "id": "surrogacy-regulation-2021/s4/ii/a",
+         "kind": "paragraph",
+         "number": "a",
+         "text": "when an intending couple has a medical indication necessitating gestational surrogacy:",
+         "pdf_page": 8,
+         "children": [
+          {
+           "id": "surrogacy-regulation-2021/s4/ii/a/proviso-1",
+           "kind": "proviso",
+           "text": "Provided that a couple of Indian origin or an intending woman who intends to avail surrogacy, shall obtain a certificate of recommendation from the Board on an application made by the said persons in such form and manner as may be prescribed.",
+           "pdf_page": 8
+          },
+          {
+           "id": "surrogacy-regulation-2021/s4/ii/a/explanation-1",
+           "kind": "explanation",
+           "text": "For the purposes of this sub-clause and item (I) of sub-clause (a) of clause (iii) the expression “gestational surrogacy” means a practice whereby a surrogate mother carries a child for the intending couple through implantation of embryo in her womb and the child is not genetically related to the surrogate mother;",
+           "pdf_page": 8
+          }
+         ]
         },
         {
-         "id": "surrogacy-regulation-2021/s4/a/explanation-1",
-         "kind": "explanation",
-         "text": "For the purposes of this sub-clause and item (I) of sub-clause (a) of clause (iii) the expression “gestational surrogacy” means a practice whereby a surrogate mother carries a child for the intending couple through implantation of embryo in her womb and the child is not genetically related to the surrogate mother;",
-         "pdf_page": 8
-        }
-       ]
-      },
-      {
-       "id": "surrogacy-regulation-2021/s4/b",
-       "kind": "clause",
-       "number": "b",
-       "text": "when it is only for altruistic surrogacy purposes;",
-       "pdf_page": 9
-      },
-      {
-       "id": "surrogacy-regulation-2021/s4/c",
-       "kind": "clause",
-       "number": "c",
-       "text": "when it is not for commercial purposes or for commercialisation of surrogacy or surrogacy procedures;",
-       "pdf_page": 9
-      },
-      {
-       "id": "surrogacy-regulation-2021/s4/d",
-       "kind": "clause",
-       "number": "d",
-       "text": "when it is not for producing children for sale, prostitution or any other form of exploitation; and",
-       "pdf_page": 9
-      },
-      {
-       "id": "surrogacy-regulation-2021/s4/e",
-       "kind": "clause",
-       "number": "e",
-       "text": "any other condition or disease as may be specified by regulations made by the Board;",
-       "pdf_page": 9,
-       "children": [
+         "id": "surrogacy-regulation-2021/s4/ii/b",
+         "kind": "paragraph",
+         "number": "b",
+         "text": "when it is only for altruistic surrogacy purposes;",
+         "pdf_page": 9
+        },
         {
-         "id": "surrogacy-regulation-2021/s4/e/iii",
-         "kind": "subclause",
-         "number": "iii",
-         "text": "no surrogacy or surrogacy procedures shall be conducted, undertaken, performed or initiated, unless the Director or in-charge of the surrogacy clinic and the person qualified to do so are satisfied, for reasons to be recorded in writing, that the following conditions have been fulfilled, namely:—",
+         "id": "surrogacy-regulation-2021/s4/ii/c",
+         "kind": "paragraph",
+         "number": "c",
+         "text": "when it is not for commercial purposes or for commercialisation of surrogacy or surrogacy procedures;",
+         "pdf_page": 9
+        },
+        {
+         "id": "surrogacy-regulation-2021/s4/ii/d",
+         "kind": "paragraph",
+         "number": "d",
+         "text": "when it is not for producing children for sale, prostitution or any other form of exploitation; and",
+         "pdf_page": 9
+        },
+        {
+         "id": "surrogacy-regulation-2021/s4/ii/e",
+         "kind": "paragraph",
+         "number": "e",
+         "text": "any other condition or disease as may be specified by regulations made by the Board;",
          "pdf_page": 9
         }
        ]
       },
       {
-       "id": "surrogacy-regulation-2021/s4/a-2",
-       "kind": "clause",
-       "number": "a",
-       "text": "the intending couple is in possession of a certificate of essentiality issued by the appropriate authority, after satisfying itself, for the reasons to be recorded in writing, about the fulfilment of the following conditions, namely: —",
+       "id": "surrogacy-regulation-2021/s4/iii",
+       "kind": "subclause",
+       "number": "iii",
+       "text": "no surrogacy or surrogacy procedures shall be conducted, undertaken, performed or initiated, unless the Director or in-charge of the surrogacy clinic and the person qualified to do so are satisfied, for reasons to be recorded in writing, that the following conditions have been fulfilled, namely:—",
        "pdf_page": 9,
        "children": [
         {
-         "id": "surrogacy-regulation-2021/s4/a-2/i",
+         "id": "surrogacy-regulation-2021/s4/iii/a",
+         "kind": "paragraph",
+         "number": "a",
+         "text": "the intending couple is in possession of a certificate of essentiality issued by the appropriate authority, after satisfying itself, for the reasons to be recorded in writing, about the fulfilment of the following conditions, namely: —",
+         "pdf_page": 9
+        },
+        {
+         "id": "surrogacy-regulation-2021/s4/iii/i",
          "kind": "paragraph",
          "number": "I",
          "text": "a certificate of a medical indication in favour of either or both members of the intending couple or intending woman necessitating gestational surrogacy from a District Medical Board.",
          "pdf_page": 9,
          "children": [
           {
-           "id": "surrogacy-regulation-2021/s4/a-2/i/explanation-1",
+           "id": "surrogacy-regulation-2021/s4/iii/i/explanation-1",
            "kind": "explanation",
            "text": "For the purposes of this item, the expression “District Medical Board” means a medical board under the Chairpersonship of Chief Medical Officer or Chief Civil Surgeon or Joint Director of Health Services of the district and comprising of at least two other specialists, namely, the chief gynaecologist or obstetrician and chief paediatrician of the district;",
            "pdf_page": 9
@@ -776,14 +776,14 @@
          ]
         },
         {
-         "id": "surrogacy-regulation-2021/s4/a-2/ii",
+         "id": "surrogacy-regulation-2021/s4/iii/ii",
          "kind": "paragraph",
          "number": "II",
          "text": "an order concerning the parentage and custody of the child to be born through surrogacy, has been passed by a court of the Magistrate of the first class or above on an application made by the intending couple or the intending woman and the surrogate mother, which shall be the birth affidavit after the surrogate child is born; and",
          "pdf_page": 9
         },
         {
-         "id": "surrogacy-regulation-2021/s4/a-2/iii",
+         "id": "surrogacy-regulation-2021/s4/iii/iii",
          "kind": "paragraph",
          "number": "III",
          "text": "an insurance coverage of such amount and in such manner as may be prescribed in favour of the surrogate mother for a period of thirty-six months covering postpartum delivery complications from an insurance company or an agent recognised by the Insurance Regulatory and Development Authority established under the Insurance Regulatory and Development Authority Act, 1999 (41 of 1999);",
@@ -792,28 +792,28 @@
        ]
       },
       {
-       "id": "surrogacy-regulation-2021/s4/b-2",
+       "id": "surrogacy-regulation-2021/s4/b",
        "kind": "clause",
        "number": "b",
        "text": "the surrogate mother is in possession of an eligibility certificate issued by the appropriate authority on fulfilment of the following conditions, namely: —",
        "pdf_page": 9,
        "children": [
         {
-         "id": "surrogacy-regulation-2021/s4/b-2/i",
+         "id": "surrogacy-regulation-2021/s4/b/i",
          "kind": "paragraph",
          "number": "I",
          "text": "no woman, other than an ever married woman having a child of her own and between the age of 25 to 35 years on the day of implantation, shall be a surrogate mother or help in surrogacy by donating her egg or oocyte or otherwise;",
          "pdf_page": 9
         },
         {
-         "id": "surrogacy-regulation-2021/s4/b-2/ii",
+         "id": "surrogacy-regulation-2021/s4/b/ii",
          "kind": "paragraph",
          "number": "II",
          "text": "a willing woman shall act as a surrogate mother and be permitted to undergo surrogacy procedures as per the provisions of this Act:",
          "pdf_page": 9,
          "children": [
           {
-           "id": "surrogacy-regulation-2021/s4/b-2/ii/proviso-1",
+           "id": "surrogacy-regulation-2021/s4/b/ii/proviso-1",
            "kind": "proviso",
            "text": "Provided that the intending couple or the intending woman shall approach the appropriate authority with a willing woman who agrees to act as a surrogate mother;",
            "pdf_page": 10
@@ -821,21 +821,21 @@
          ]
         },
         {
-         "id": "surrogacy-regulation-2021/s4/b-2/iii",
+         "id": "surrogacy-regulation-2021/s4/b/iii",
          "kind": "paragraph",
          "number": "III",
          "text": "no woman shall act as a surrogate mother by providing her own gametes;",
          "pdf_page": 10
         },
         {
-         "id": "surrogacy-regulation-2021/s4/b-2/iv",
+         "id": "surrogacy-regulation-2021/s4/b/iv",
          "kind": "paragraph",
          "number": "IV",
          "text": "no woman shall act as a surrogate mother more than once in her lifetime:",
          "pdf_page": 10,
          "children": [
           {
-           "id": "surrogacy-regulation-2021/s4/b-2/iv/proviso-1",
+           "id": "surrogacy-regulation-2021/s4/b/iv/proviso-1",
            "kind": "proviso",
            "text": "Provided that the number of attempts for surrogacy procedures on the surrogate mother shall be such as may be prescribed; and",
            "pdf_page": 10
@@ -843,7 +843,7 @@
          ]
         },
         {
-         "id": "surrogacy-regulation-2021/s4/b-2/v",
+         "id": "surrogacy-regulation-2021/s4/b/v",
          "kind": "paragraph",
          "number": "V",
          "text": "a certificate of medical and psychological fitness for surrogacy and surrogacy procedures from a registered medical practitioner;",
@@ -852,28 +852,28 @@
        ]
       },
       {
-       "id": "surrogacy-regulation-2021/s4/c-2",
+       "id": "surrogacy-regulation-2021/s4/c",
        "kind": "clause",
        "number": "c",
        "text": "an eligibility certificate for intending couple is issued separately by the appropriate authority on fulfilment of the following conditions, namely:--",
        "pdf_page": 10,
        "children": [
         {
-         "id": "surrogacy-regulation-2021/s4/c-2/i",
+         "id": "surrogacy-regulation-2021/s4/c/i",
          "kind": "paragraph",
          "number": "I",
          "text": "the intending couple are married and between the age of 23 to 50 years in case of female and between 26 to 55 years in case of male on the day of certification;",
          "pdf_page": 10
         },
         {
-         "id": "surrogacy-regulation-2021/s4/c-2/ii",
+         "id": "surrogacy-regulation-2021/s4/c/ii",
          "kind": "paragraph",
          "number": "II",
          "text": "the intending couple have not had any surviving child biologically or through adoption or through surrogacy earlier:",
          "pdf_page": 10,
          "children": [
           {
-           "id": "surrogacy-regulation-2021/s4/c-2/ii/proviso-1",
+           "id": "surrogacy-regulation-2021/s4/c/ii/proviso-1",
            "kind": "proviso",
            "text": "Provided that nothing contained in this item shall affect the intending couple who have a child and who is mentally or physically challenged or suffers from life threatening disorder or fatal illness with no permanent cure and approved by the appropriate authority with due medical certificate from a District Medical Board; and",
            "pdf_page": 10
@@ -881,7 +881,7 @@
          ]
         },
         {
-         "id": "surrogacy-regulation-2021/s4/c-2/iii",
+         "id": "surrogacy-regulation-2021/s4/c/iii",
          "kind": "paragraph",
          "number": "III",
          "text": "such other conditions as may be specified by the regulations.",
@@ -1470,14 +1470,7 @@
        "id": "surrogacy-regulation-2021/s21/3",
        "kind": "subsection",
        "number": "3",
-       "text": "The Central Government may suspend any Member against whom an inquiry under sub-section",
-       "pdf_page": 14
-      },
-      {
-       "id": "surrogacy-regulation-2021/s21/2-2",
-       "kind": "subsection",
-       "number": "2",
-       "text": "is being initiated or pending until the Central Government has passed an order on receipt of the report of the inquiry.",
+       "text": "The Central Government may suspend any Member against whom an inquiry under sub-section (2) is being initiated or pending until the Central Government has passed an order on receipt of the report of the inquiry.",
        "pdf_page": 14
       }
      ]
@@ -1934,14 +1927,7 @@
        "id": "surrogacy-regulation-2021/s31/3",
        "kind": "subsection",
        "number": "3",
-       "text": "The State Government may suspend any member against whom an inquiry under sub-section",
-       "pdf_page": 17
-      },
-      {
-       "id": "surrogacy-regulation-2021/s31/2-2",
-       "kind": "subsection",
-       "number": "2",
-       "text": "is being initiated or pending until the State Government has passed an order on receipt of the report of the inquiry.",
+       "text": "The State Government may suspend any member against whom an inquiry under sub-section (2) is being initiated or pending until the State Government has passed an order on receipt of the report of the inquiry.",
        "pdf_page": 17
       }
      ]
@@ -2152,14 +2138,7 @@
        "id": "surrogacy-regulation-2021/s36/h",
        "kind": "clause",
        "number": "h",
-       "text": "to consider and grant or reject any application under clause (vi) of section 3 and sub-clauses",
-       "pdf_page": 18
-      },
-      {
-       "id": "surrogacy-regulation-2021/s36/a-2",
-       "kind": "clause",
-       "number": "a",
-       "text": "to (c) of clause (iii) of section 4 within a period of ninety days.",
+       "text": "to consider and grant or reject any application under clause (vi) of section 3 and sub-clauses (a) to (c) of clause (iii) of section 4 within a period of ninety days.",
        "pdf_page": 18
       }
      ]
@@ -2527,17 +2506,8 @@
          "id": "surrogacy-regulation-2021/s50/2/c",
          "kind": "clause",
          "number": "c",
-         "text": "the period and manner in which a person shall store human embryo or gamete under clause",
-         "pdf_page": 21,
-         "children": [
-          {
-           "id": "surrogacy-regulation-2021/s50/2/c/vii",
-           "kind": "subclause",
-           "number": "vii",
-           "text": "of section 3;",
-           "pdf_page": 21
-          }
-         ]
+         "text": "the period and manner in which a person shall store human embryo or gamete under clause (vii) of section 3;",
+         "pdf_page": 21
         },
         {
          "id": "surrogacy-regulation-2021/s50/2/d",

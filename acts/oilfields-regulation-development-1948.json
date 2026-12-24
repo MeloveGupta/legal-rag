@@ -170,18 +170,16 @@
      "pdf_page": 4,
      "amendment_notes": [
       "Cl. (b) omitted by Act 6 of 2025, s. 2 (w.e.f. 15-4-2025)."
-     ],
-     "children": [
-      {
-       "id": "oilfields-regulation-development-1948/s3/a/c",
-       "kind": "subclause",
-       "number": "c",
-       "text": "“mineral oils” means any naturally occurring hydrocarbon, whether in the form of natural gas or in a liquid, viscous or solid form, or a mixture thereof, and includes crude oil, natural gas, petroleum, condensate, coal bed methane, oil shale, shale gas, shale oil, tight gas, tight oil, gas hydrate in their usual industrial connotation and other gases occurring in association with mineral oils, but does not include coal, lignite and helium occurring in association with petroleum or coal or shale;",
-       "pdf_page": 4,
-       "amendment_notes": [
-        "Subs. by s. 2, ibid., for cl. (c) (w.e.f. 15-4-2025)."
-       ]
-      }
+     ]
+    },
+    {
+     "id": "oilfields-regulation-development-1948/s3/c",
+     "kind": "clause",
+     "number": "c",
+     "text": "“mineral oils” means any naturally occurring hydrocarbon, whether in the form of natural gas or in a liquid, viscous or solid form, or a mixture thereof, and includes crude oil, natural gas, petroleum, condensate, coal bed methane, oil shale, shale gas, shale oil, tight gas, tight oil, gas hydrate in their usual industrial connotation and other gases occurring in association with mineral oils, but does not include coal, lignite and helium occurring in association with petroleum or coal or shale;",
+     "pdf_page": 4,
+     "amendment_notes": [
+      "Subs. by s. 2, ibid., for cl. (c) (w.e.f. 15-4-2025)."
      ]
     },
     {
@@ -715,18 +713,11 @@
      "id": "oilfields-regulation-development-1948/s9/1",
      "kind": "subsection",
      "number": "1",
-     "text": "Whoever contravenes the provisions of section 4A or sub-section (1) or sub-section",
+     "text": "Whoever contravenes the provisions of section 4A or sub-section (1) or sub-section (2) of section 6A shall be liable to a penalty of twenty-five lakh rupees.",
      "pdf_page": 8
     },
     {
      "id": "oilfields-regulation-development-1948/s9/2",
-     "kind": "subsection",
-     "number": "2",
-     "text": "of section 6A shall be liable to a penalty of twenty-five lakh rupees.",
-     "pdf_page": 8
-    },
-    {
-     "id": "oilfields-regulation-development-1948/s9/2-2",
      "kind": "subsection",
      "number": "2",
      "text": "Any rule made under any of the provisions of this Act may provide that any contravention thereof shall be liable to a penalty of twenty-five lakh rupees.",
@@ -955,59 +946,61 @@
          "kind": "subclause",
          "number": "ii",
          "text": "from 1.4.1996 to 31.3.1998: @ Rs. 603.95 Per Metric Tonne B. PRODUCTION FROM AREAS AWARDED ON NOMINATION BASIS TO NATIONAL OIL COMPANIES (NOCs), EXPLORATION BLOCKS AWARDED TO PRIVATE/ JOINT VENTURE CONTRACTORS PRIOR TO NEW EXPLORATION LICENSING POLICY (NELP) AND ONLAND DISCOVERED FIELDS AWARDED TO PRIVATE/JOINT VENTURE CONTRACTORS:",
-         "pdf_page": 10
-        },
-        {
-         "id": "oilfields-regulation-development-1948/sch1/1/1/i-2",
-         "kind": "subclause",
-         "number": "i",
-         "text": "from 1.4.1998 to 31.3.2002 : Monthly average rate per Metric Tonne as per Statement appended;",
-         "pdf_page": 10
-        },
-        {
-         "id": "oilfields-regulation-development-1948/sch1/1/1/ii-2",
-         "kind": "subclause",
-         "number": "ii",
-         "text": "With effect from 1.4.2002:",
-         "pdf_page": 10
-        },
-        {
-         "id": "oilfields-regulation-development-1948/sch1/1/1/a",
-         "kind": "clause",
-         "number": "a",
-         "text": "On land areas: @ 20% of Well Head Price",
-         "pdf_page": 10
-        },
-        {
-         "id": "oilfields-regulation-development-1948/sch1/1/1/b",
-         "kind": "clause",
-         "number": "b",
-         "text": "Shallow water offshore areas (upto 400 Mtr water depth): @ 10% of Well Head Price",
-         "pdf_page": 10
-        },
-        {
-         "id": "oilfields-regulation-development-1948/sch1/1/1/c",
-         "kind": "clause",
-         "number": "c",
-         "text": "Deep water offshore areas (> 400 Mtr. Water depth) : @ 5 % of well head price during first 7 years after commercial production and normal rates as applicable to Shallow water areas (upto 400 Mtr. Water depth) during other periods.",
-         "pdf_page": 10
-        },
-        {
-         "id": "oilfields-regulation-development-1948/sch1/1/1/d",
-         "kind": "clause",
-         "number": "d",
-         "text": "Heavier Crude Oils of 25° API and less : 2.5% lesser than the applicable rates as above",
-         "pdf_page": 10
-        },
-        {
-         "id": "oilfields-regulation-development-1948/sch1/1/1/e",
-         "kind": "clause",
-         "number": "e",
-         "text": "Reduced rates of royalty, as may be notified by the Government from time to time, will be levied on production from fields under Enhanced Oil Recovery (EOR)/ Improved Oil Recovery",
          "pdf_page": 10,
          "children": [
           {
-           "id": "oilfields-regulation-development-1948/sch1/1/1/e/ior",
+           "id": "oilfields-regulation-development-1948/sch1/1/1/ii/i",
+           "kind": "paragraph",
+           "number": "i",
+           "text": "from 1.4.1998 to 31.3.2002 : Monthly average rate per Metric Tonne as per Statement appended;",
+           "pdf_page": 10
+          },
+          {
+           "id": "oilfields-regulation-development-1948/sch1/1/1/ii/ii",
+           "kind": "paragraph",
+           "number": "ii",
+           "text": "With effect from 1.4.2002:",
+           "pdf_page": 10,
+           "children": [
+            {
+             "id": "oilfields-regulation-development-1948/sch1/1/1/ii/ii/a",
+             "kind": "paragraph",
+             "number": "a",
+             "text": "On land areas: @ 20% of Well Head Price",
+             "pdf_page": 10
+            },
+            {
+             "id": "oilfields-regulation-development-1948/sch1/1/1/ii/ii/b",
+             "kind": "paragraph",
+             "number": "b",
+             "text": "Shallow water offshore areas (upto 400 Mtr water depth): @ 10% of Well Head Price",
+             "pdf_page": 10
+            },
+            {
+             "id": "oilfields-regulation-development-1948/sch1/1/1/ii/ii/c",
+             "kind": "paragraph",
+             "number": "c",
+             "text": "Deep water offshore areas (> 400 Mtr. Water depth) : @ 5 % of well head price during first 7 years after commercial production and normal rates as applicable to Shallow water areas (upto 400 Mtr. Water depth) during other periods.",
+             "pdf_page": 10
+            },
+            {
+             "id": "oilfields-regulation-development-1948/sch1/1/1/ii/ii/d",
+             "kind": "paragraph",
+             "number": "d",
+             "text": "Heavier Crude Oils of 25° API and less : 2.5% lesser than the applicable rates as above",
+             "pdf_page": 10
+            },
+            {
+             "id": "oilfields-regulation-development-1948/sch1/1/1/ii/ii/e",
+             "kind": "paragraph",
+             "number": "e",
+             "text": "Reduced rates of royalty, as may be notified by the Government from time to time, will be levied on production from fields under Enhanced Oil Recovery (EOR)/ Improved Oil Recovery",
+             "pdf_page": 10
+            }
+           ]
+          },
+          {
+           "id": "oilfields-regulation-development-1948/sch1/1/1/ii/ior",
            "kind": "paragraph",
            "number": "IOR",
            "text": ". C. PRODUCTION FROM OFFSHORE DISCOVERED FIELDS AWARDED TO PRIVATE /JOINT VENTURE CONTRACTORS: At the rates as specified in respective Production Sharing Contracts (PSCs)",
@@ -1108,118 +1101,120 @@
          "kind": "paragraph",
          "number": "A",
          "text": "In case of on-hand blocks: If commercial production is commenced within four years from the effective date as specified in the respective contract:",
-         "pdf_page": 11
-        },
-        {
-         "id": "oilfields-regulation-development-1948/sch1/1/5/a-2",
-         "kind": "clause",
-         "number": "a",
-         "text": "in Category—I Basins: 11.25%",
-         "pdf_page": 11
+         "pdf_page": 11,
+         "children": [
+          {
+           "id": "oilfields-regulation-development-1948/sch1/1/5/a/a",
+           "kind": "paragraph",
+           "number": "a",
+           "text": "in Category—I Basins: 11.25%",
+           "pdf_page": 11
+          },
+          {
+           "id": "oilfields-regulation-development-1948/sch1/1/5/a/b",
+           "kind": "paragraph",
+           "number": "b",
+           "text": "in Category—II Basins: 10%",
+           "pdf_page": 11
+          },
+          {
+           "id": "oilfields-regulation-development-1948/sch1/1/5/a/c",
+           "kind": "paragraph",
+           "number": "c",
+           "text": "in Category—III Basins: 8.75%",
+           "pdf_page": 11
+          }
+         ]
         },
         {
          "id": "oilfields-regulation-development-1948/sch1/1/5/b",
-         "kind": "clause",
-         "number": "b",
-         "text": "in Category—II Basins: 10%",
-         "pdf_page": 11
+         "kind": "paragraph",
+         "number": "B",
+         "text": "In case of shallow water blocks; If commercial production is commenced within four years from the effective date as specified in the respective contract:",
+         "pdf_page": 11,
+         "children": [
+          {
+           "id": "oilfields-regulation-development-1948/sch1/1/5/b/a",
+           "kind": "paragraph",
+           "number": "a",
+           "text": "in Category—I Basins: 6.75%",
+           "pdf_page": 11
+          },
+          {
+           "id": "oilfields-regulation-development-1948/sch1/1/5/b/b",
+           "kind": "paragraph",
+           "number": "b",
+           "text": "in Category—II Basins: 6%",
+           "pdf_page": 11
+          },
+          {
+           "id": "oilfields-regulation-development-1948/sch1/1/5/b/c",
+           "kind": "paragraph",
+           "number": "c",
+           "text": "in Category—III Basins: 5.25%",
+           "pdf_page": 11
+          }
+         ]
         },
         {
          "id": "oilfields-regulation-development-1948/sch1/1/5/c",
-         "kind": "clause",
-         "number": "c",
-         "text": "in Category—III Basins: 8.75%",
+         "kind": "paragraph",
+         "number": "C",
+         "text": "In case of deep water blocks; If commercial production is commenced within five years from the effective date as specified in the respective contract: No royalty shall be payable for the first seven years from the date of commercial production and shall be payable thereafter as below:",
          "pdf_page": 11,
          "children": [
+          {
+           "id": "oilfields-regulation-development-1948/sch1/1/5/c/a",
+           "kind": "paragraph",
+           "number": "a",
+           "text": "in Category—I Basins: 4.5%",
+           "pdf_page": 11
+          },
           {
            "id": "oilfields-regulation-development-1948/sch1/1/5/c/b",
            "kind": "paragraph",
-           "number": "B",
-           "text": "In case of shallow water blocks; If commercial production is commenced within four years from the effective date as specified in the respective contract:",
+           "number": "b",
+           "text": "in Category—II Basins: 4%",
+           "pdf_page": 11
+          },
+          {
+           "id": "oilfields-regulation-development-1948/sch1/1/5/c/c",
+           "kind": "paragraph",
+           "number": "c",
+           "text": "in Category—II Basins: 3.5%",
            "pdf_page": 11
           }
          ]
         },
         {
-         "id": "oilfields-regulation-development-1948/sch1/1/5/a-3",
-         "kind": "clause",
-         "number": "a",
-         "text": "in Category—I Basins: 6.75%",
-         "pdf_page": 11
-        },
-        {
-         "id": "oilfields-regulation-development-1948/sch1/1/5/b-2",
-         "kind": "clause",
-         "number": "b",
-         "text": "in Category—II Basins: 6%",
-         "pdf_page": 11
-        },
-        {
-         "id": "oilfields-regulation-development-1948/sch1/1/5/c-2",
-         "kind": "clause",
-         "number": "c",
-         "text": "in Category—III Basins: 5.25%",
+         "id": "oilfields-regulation-development-1948/sch1/1/5/d",
+         "kind": "paragraph",
+         "number": "D",
+         "text": "In case of ultra deep water blocks: If commercial production is commenced within five years from the effective date specified in the respective contract: No royalty shall be payable for the first seven years from the date of commercial production and shall be payable thereafter as below:",
          "pdf_page": 11,
          "children": [
           {
-           "id": "oilfields-regulation-development-1948/sch1/1/5/c-2/c",
+           "id": "oilfields-regulation-development-1948/sch1/1/5/d/a",
            "kind": "paragraph",
-           "number": "C",
-           "text": "In case of deep water blocks; If commercial production is commenced within five years from the effective date as specified in the respective contract: No royalty shall be payable for the first seven years from the date of commercial production and shall be payable thereafter as below:",
+           "number": "a",
+           "text": "in Category—I Basins: 1.8%",
            "pdf_page": 11
-          }
-         ]
-        },
-        {
-         "id": "oilfields-regulation-development-1948/sch1/1/5/a-4",
-         "kind": "clause",
-         "number": "a",
-         "text": "in Category—I Basins: 4.5%",
-         "pdf_page": 11
-        },
-        {
-         "id": "oilfields-regulation-development-1948/sch1/1/5/b-3",
-         "kind": "clause",
-         "number": "b",
-         "text": "in Category—II Basins: 4%",
-         "pdf_page": 11
-        },
-        {
-         "id": "oilfields-regulation-development-1948/sch1/1/5/c-3",
-         "kind": "clause",
-         "number": "c",
-         "text": "in Category—II Basins: 3.5%",
-         "pdf_page": 11,
-         "children": [
+          },
           {
-           "id": "oilfields-regulation-development-1948/sch1/1/5/c-3/d",
+           "id": "oilfields-regulation-development-1948/sch1/1/5/d/b",
            "kind": "paragraph",
-           "number": "D",
-           "text": "In case of ultra deep water blocks: If commercial production is commenced within five years from the effective date specified in the respective contract: No royalty shall be payable for the first seven years from the date of commercial production and shall be payable thereafter as below:",
+           "number": "b",
+           "text": "in Category—II Basins: 1.6%",
+           "pdf_page": 11
+          },
+          {
+           "id": "oilfields-regulation-development-1948/sch1/1/5/d/c",
+           "kind": "paragraph",
+           "number": "c",
+           "text": "in Category—III Basins:1.4%.",
            "pdf_page": 11
           }
          ]
-        },
-        {
-         "id": "oilfields-regulation-development-1948/sch1/1/5/a-5",
-         "kind": "clause",
-         "number": "a",
-         "text": "in Category—I Basins: 1.8%",
-         "pdf_page": 11
-        },
-        {
-         "id": "oilfields-regulation-development-1948/sch1/1/5/b-4",
-         "kind": "clause",
-         "number": "b",
-         "text": "in Category—II Basins: 1.6%",
-         "pdf_page": 11
-        },
-        {
-         "id": "oilfields-regulation-development-1948/sch1/1/5/c-4",
-         "kind": "clause",
-         "number": "c",
-         "text": "in Category—III Basins:1.4%.",
-         "pdf_page": 11
         }
        ]
       }
@@ -1258,52 +1253,54 @@
          "kind": "subclause",
          "number": "ii",
          "text": "from 1.4.1996 to 31.3.1998: @ Rs. 603.95 Per Metric Tonne B. PRODUCTION FROM AREAS AWARDED ON NOMINATION BASIS TO NATIONAL OIL COMPANIES (NOCS), EXPLORATION BLOCKS AWARDED TO PRIVATE/ JOINT VENTURE (PRIVATE /JOINT VENTURE) CONTRACTORS PRIOR TO NELP AND ONLAND DISCOVERED FIELDS AWARDED TO PRIVATE/JOINT VENTURE CONTRACTORS:",
-         "pdf_page": 12
-        },
-        {
-         "id": "oilfields-regulation-development-1948/sch1/2/1/i-2",
-         "kind": "subclause",
-         "number": "i",
-         "text": "from 1.4.1998 to 31.3.2002 : Monthly average rate per Metric Tonne as per Statement appended:",
-         "pdf_page": 12
-        },
-        {
-         "id": "oilfields-regulation-development-1948/sch1/2/1/ii-2",
-         "kind": "subclause",
-         "number": "ii",
-         "text": "With effect from 1.4.2002:",
-         "pdf_page": 12
-        },
-        {
-         "id": "oilfields-regulation-development-1948/sch1/2/1/a",
-         "kind": "clause",
-         "number": "a",
-         "text": "On land areas: @ 20% of Well Head Price.",
-         "pdf_page": 12
-        },
-        {
-         "id": "oilfields-regulation-development-1948/sch1/2/1/b",
-         "kind": "clause",
-         "number": "b",
-         "text": "Shallow water offshore areas (upto 400 Mtr water depth): @ 10% of Well Head Price.",
-         "pdf_page": 12
-        },
-        {
-         "id": "oilfields-regulation-development-1948/sch1/2/1/c",
-         "kind": "clause",
-         "number": "c",
-         "text": "Deep water offshore areas (> 400 Mtr. Water depth): @ 5% of well head price during first 7 years after commercial production and normal rates as applicable to Shallow water areas (upto 400 Mtr. Water depth) during other periods.",
-         "pdf_page": 12
-        },
-        {
-         "id": "oilfields-regulation-development-1948/sch1/2/1/d",
-         "kind": "clause",
-         "number": "d",
-         "text": "Reduced rates of royalty, as may be notified by the Government from time to time, will be levied on production from fields under Enhanced Oil Recovery (EOR)/ Improved Oil Recovery",
          "pdf_page": 12,
          "children": [
           {
-           "id": "oilfields-regulation-development-1948/sch1/2/1/d/ior",
+           "id": "oilfields-regulation-development-1948/sch1/2/1/ii/i",
+           "kind": "paragraph",
+           "number": "i",
+           "text": "from 1.4.1998 to 31.3.2002 : Monthly average rate per Metric Tonne as per Statement appended:",
+           "pdf_page": 12
+          },
+          {
+           "id": "oilfields-regulation-development-1948/sch1/2/1/ii/ii",
+           "kind": "paragraph",
+           "number": "ii",
+           "text": "With effect from 1.4.2002:",
+           "pdf_page": 12,
+           "children": [
+            {
+             "id": "oilfields-regulation-development-1948/sch1/2/1/ii/ii/a",
+             "kind": "paragraph",
+             "number": "a",
+             "text": "On land areas: @ 20% of Well Head Price.",
+             "pdf_page": 12
+            },
+            {
+             "id": "oilfields-regulation-development-1948/sch1/2/1/ii/ii/b",
+             "kind": "paragraph",
+             "number": "b",
+             "text": "Shallow water offshore areas (upto 400 Mtr water depth): @ 10% of Well Head Price.",
+             "pdf_page": 12
+            },
+            {
+             "id": "oilfields-regulation-development-1948/sch1/2/1/ii/ii/c",
+             "kind": "paragraph",
+             "number": "c",
+             "text": "Deep water offshore areas (> 400 Mtr. Water depth): @ 5% of well head price during first 7 years after commercial production and normal rates as applicable to Shallow water areas (upto 400 Mtr. Water depth) during other periods.",
+             "pdf_page": 12
+            },
+            {
+             "id": "oilfields-regulation-development-1948/sch1/2/1/ii/ii/d",
+             "kind": "paragraph",
+             "number": "d",
+             "text": "Reduced rates of royalty, as may be notified by the Government from time to time, will be levied on production from fields under Enhanced Oil Recovery (EOR)/ Improved Oil Recovery",
+             "pdf_page": 12
+            }
+           ]
+          },
+          {
+           "id": "oilfields-regulation-development-1948/sch1/2/1/ii/ior",
            "kind": "paragraph",
            "number": "IOR",
            "text": ". C. PRODUCTION FROM OFFSHORE DISCOVERED FIELDS AWARDED TO PRIVATE /JOINT VENTURE CONTRACTORS: At the rates as specified in respective Production Sharing Contracts (PSCs).",
@@ -1470,118 +1467,120 @@
          "kind": "paragraph",
          "number": "A",
          "text": "In case of on-hand blocks: If commercial production is commenced within four years from the effective date as specified in the respective contract:",
-         "pdf_page": 13
-        },
-        {
-         "id": "oilfields-regulation-development-1948/sch1/3/4/a-2",
-         "kind": "clause",
-         "number": "a",
-         "text": "in Category—I Basins: 9%",
-         "pdf_page": 13
+         "pdf_page": 13,
+         "children": [
+          {
+           "id": "oilfields-regulation-development-1948/sch1/3/4/a/a",
+           "kind": "paragraph",
+           "number": "a",
+           "text": "in Category—I Basins: 9%",
+           "pdf_page": 13
+          },
+          {
+           "id": "oilfields-regulation-development-1948/sch1/3/4/a/b",
+           "kind": "paragraph",
+           "number": "b",
+           "text": "in Category—II Basins: 8%",
+           "pdf_page": 13
+          },
+          {
+           "id": "oilfields-regulation-development-1948/sch1/3/4/a/c",
+           "kind": "paragraph",
+           "number": "c",
+           "text": "in Category—III Basins:7%",
+           "pdf_page": 13
+          }
+         ]
         },
         {
          "id": "oilfields-regulation-development-1948/sch1/3/4/b",
-         "kind": "clause",
-         "number": "b",
-         "text": "in Category—II Basins: 8%",
-         "pdf_page": 13
+         "kind": "paragraph",
+         "number": "B",
+         "text": "In case of shallow water blocks; If commercial production is commenced within four years from the effective date as specified in the respective contract:",
+         "pdf_page": 13,
+         "children": [
+          {
+           "id": "oilfields-regulation-development-1948/sch1/3/4/b/a",
+           "kind": "paragraph",
+           "number": "a",
+           "text": "in Category—I Basins: 6.75%",
+           "pdf_page": 13
+          },
+          {
+           "id": "oilfields-regulation-development-1948/sch1/3/4/b/b",
+           "kind": "paragraph",
+           "number": "b",
+           "text": "in Category—II Basins: 6%",
+           "pdf_page": 13
+          },
+          {
+           "id": "oilfields-regulation-development-1948/sch1/3/4/b/c",
+           "kind": "paragraph",
+           "number": "c",
+           "text": "in Category—III Basins: 5.25%",
+           "pdf_page": 13
+          }
+         ]
         },
         {
          "id": "oilfields-regulation-development-1948/sch1/3/4/c",
-         "kind": "clause",
-         "number": "c",
-         "text": "in Category—III Basins:7%",
+         "kind": "paragraph",
+         "number": "C",
+         "text": "In case of deep water blocks; If commercial production is commenced within five years from the effective date as specified in the respective contract: No royalty shall be payable for the first seven years from the date of commercial production and shall be payable thereafter as below:",
          "pdf_page": 13,
          "children": [
+          {
+           "id": "oilfields-regulation-development-1948/sch1/3/4/c/a",
+           "kind": "paragraph",
+           "number": "a",
+           "text": "in Category—I Basins: 4.5%",
+           "pdf_page": 14
+          },
           {
            "id": "oilfields-regulation-development-1948/sch1/3/4/c/b",
            "kind": "paragraph",
-           "number": "B",
-           "text": "In case of shallow water blocks; If commercial production is commenced within four years from the effective date as specified in the respective contract:",
-           "pdf_page": 13
-          }
-         ]
-        },
-        {
-         "id": "oilfields-regulation-development-1948/sch1/3/4/a-3",
-         "kind": "clause",
-         "number": "a",
-         "text": "in Category—I Basins: 6.75%",
-         "pdf_page": 13
-        },
-        {
-         "id": "oilfields-regulation-development-1948/sch1/3/4/b-2",
-         "kind": "clause",
-         "number": "b",
-         "text": "in Category—II Basins: 6%",
-         "pdf_page": 13
-        },
-        {
-         "id": "oilfields-regulation-development-1948/sch1/3/4/c-2",
-         "kind": "clause",
-         "number": "c",
-         "text": "in Category—III Basins: 5.25%",
-         "pdf_page": 13,
-         "children": [
+           "number": "b",
+           "text": "in Category—II Basins:4%",
+           "pdf_page": 14
+          },
           {
-           "id": "oilfields-regulation-development-1948/sch1/3/4/c-2/c",
+           "id": "oilfields-regulation-development-1948/sch1/3/4/c/c",
            "kind": "paragraph",
-           "number": "C",
-           "text": "In case of deep water blocks; If commercial production is commenced within five years from the effective date as specified in the respective contract: No royalty shall be payable for the first seven years from the date of commercial production and shall be payable thereafter as below:",
-           "pdf_page": 13
-          }
-         ]
-        },
-        {
-         "id": "oilfields-regulation-development-1948/sch1/3/4/a-4",
-         "kind": "clause",
-         "number": "a",
-         "text": "in Category—I Basins: 4.5%",
-         "pdf_page": 14
-        },
-        {
-         "id": "oilfields-regulation-development-1948/sch1/3/4/b-3",
-         "kind": "clause",
-         "number": "b",
-         "text": "in Category—II Basins:4%",
-         "pdf_page": 14
-        },
-        {
-         "id": "oilfields-regulation-development-1948/sch1/3/4/c-3",
-         "kind": "clause",
-         "number": "c",
-         "text": "in Category—II Basins: 3.5%",
-         "pdf_page": 14,
-         "children": [
-          {
-           "id": "oilfields-regulation-development-1948/sch1/3/4/c-3/d",
-           "kind": "paragraph",
-           "number": "D",
-           "text": "In case of ultra deep water blocks: If commercial production is commenced within five years from the effective date specified in the respective contract: No royalty shall be payable for the first seven years from the date of commercial production and shall be payable thereafter as below:",
+           "number": "c",
+           "text": "in Category—II Basins: 3.5%",
            "pdf_page": 14
           }
          ]
         },
         {
-         "id": "oilfields-regulation-development-1948/sch1/3/4/a-5",
-         "kind": "clause",
-         "number": "a",
-         "text": "in Category—I Basins: 1.8%",
-         "pdf_page": 14
-        },
-        {
-         "id": "oilfields-regulation-development-1948/sch1/3/4/b-4",
-         "kind": "clause",
-         "number": "b",
-         "text": "in Category—II Basins: 1.6%",
-         "pdf_page": 14
-        },
-        {
-         "id": "oilfields-regulation-development-1948/sch1/3/4/c-4",
-         "kind": "clause",
-         "number": "c",
-         "text": "in Category—III Basins:1.4%",
-         "pdf_page": 14
+         "id": "oilfields-regulation-development-1948/sch1/3/4/d",
+         "kind": "paragraph",
+         "number": "D",
+         "text": "In case of ultra deep water blocks: If commercial production is commenced within five years from the effective date specified in the respective contract: No royalty shall be payable for the first seven years from the date of commercial production and shall be payable thereafter as below:",
+         "pdf_page": 14,
+         "children": [
+          {
+           "id": "oilfields-regulation-development-1948/sch1/3/4/d/a",
+           "kind": "paragraph",
+           "number": "a",
+           "text": "in Category—I Basins: 1.8%",
+           "pdf_page": 14
+          },
+          {
+           "id": "oilfields-regulation-development-1948/sch1/3/4/d/b",
+           "kind": "paragraph",
+           "number": "b",
+           "text": "in Category—II Basins: 1.6%",
+           "pdf_page": 14
+          },
+          {
+           "id": "oilfields-regulation-development-1948/sch1/3/4/d/c",
+           "kind": "paragraph",
+           "number": "c",
+           "text": "in Category—III Basins:1.4%",
+           "pdf_page": 14
+          }
+         ]
         }
        ]
       },
@@ -1637,35 +1636,37 @@
        "pdf_page": 14,
        "amendment_notes": [
         "Ins. by GSR.559(E), dated 20 August, 2007"
+       ],
+       "children": [
+        {
+         "id": "oilfields-regulation-development-1948/sch1/3/4-2/1",
+         "kind": "paragraph",
+         "number": "1",
+         "text": "Per unit rate of post well head cost, that is, per metric tonne or barrel for crude oil or casing head condensate and per Million Metric British Thermal Unit for natural gas shall be determined based on actual post well head expenditure reported in previous year's audited accounts.",
+         "pdf_page": 15
+        },
+        {
+         "id": "oilfields-regulation-development-1948/sch1/3/4-2/2",
+         "kind": "paragraph",
+         "number": "2",
+         "text": "In case of production from a new field under the Production Sharing Contract, the post well head cost for the first year may be provisionally estimated by the lessee and duly certified by the Directorate General of Hydro -carbons and final adjustments shall be made within one hundred twenty days from the end of the first year, based on the audited accounts of the first year.",
+         "pdf_page": 15
+        },
+        {
+         "id": "oilfields-regulation-development-1948/sch1/3/4-2/3",
+         "kind": "paragraph",
+         "number": "3",
+         "text": "Oil Industry Development Cess and Education Cess, Depreciation expense, Income Tax, surcharge thereon and profit petroleum shall not be allowed as expenditure under post well head cost.",
+         "pdf_page": 15
+        },
+        {
+         "id": "oilfields-regulation-development-1948/sch1/3/4-2/4",
+         "kind": "paragraph",
+         "number": "4",
+         "text": "Full records shall be maintained and got audited by lesses or procedures to assess the actual post well head cost incurred in previous year.",
+         "pdf_page": 15
+        }
        ]
-      },
-      {
-       "id": "oilfields-regulation-development-1948/sch1/3/1-2",
-       "kind": "subsection",
-       "number": "1",
-       "text": "Per unit rate of post well head cost, that is, per metric tonne or barrel for crude oil or casing head condensate and per Million Metric British Thermal Unit for natural gas shall be determined based on actual post well head expenditure reported in previous year's audited accounts.",
-       "pdf_page": 15
-      },
-      {
-       "id": "oilfields-regulation-development-1948/sch1/3/2-3",
-       "kind": "subsection",
-       "number": "2",
-       "text": "In case of production from a new field under the Production Sharing Contract, the post well head cost for the first year may be provisionally estimated by the lessee and duly certified by the Directorate General of Hydro -carbons and final adjustments shall be made within one hundred twenty days from the end of the first year, based on the audited accounts of the first year.",
-       "pdf_page": 15
-      },
-      {
-       "id": "oilfields-regulation-development-1948/sch1/3/3-3",
-       "kind": "subsection",
-       "number": "3",
-       "text": "Oil Industry Development Cess and Education Cess, Depreciation expense, Income Tax, surcharge thereon and profit petroleum shall not be allowed as expenditure under post well head cost.",
-       "pdf_page": 15
-      },
-      {
-       "id": "oilfields-regulation-development-1948/sch1/3/4-3",
-       "kind": "subsection",
-       "number": "4",
-       "text": "Full records shall be maintained and got audited by lesses or procedures to assess the actual post well head cost incurred in previous year.",
-       "pdf_page": 15
       },
       {
        "id": "oilfields-regulation-development-1948/sch1/3/5-2",

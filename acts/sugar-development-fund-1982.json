@@ -234,16 +234,14 @@
        "pdf_page": 5,
        "amendment_notes": [
         "Ins. by Act 4 of 2008, s. 2 (w.e.f. 5-2-2008)."
-       ],
-       "children": [
-        {
-         "id": "sugar-development-fund-1982/s4/1/bbbb/c",
-         "kind": "subclause",
-         "number": "c",
-         "text": "for defraying any other expenditure for the purposes of this Act.",
-         "pdf_page": 5
-        }
        ]
+      },
+      {
+       "id": "sugar-development-fund-1982/s4/1/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "for defraying any other expenditure for the purposes of this Act.",
+       "pdf_page": 5
       }
      ]
     },

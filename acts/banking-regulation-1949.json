@@ -612,7 +612,7 @@
      "kind": "section",
      "number": "2",
      "heading": "Application of other laws not barred",
-     "text": "The provisions of this Act shall be in addition to, and not, save as hereinafter expressly provided, in derogation ofthe Companies Act, 1956 (1 of 1956), any other law for the time being in force.",
+     "text": "The provisions of this Act shall be in addition to, and not, save as hereinafter expressly provided, in derogation of the Companies Act, 1956 (1 of 1956), any other law for the time being in force.",
      "pdf_page": 9,
      "amendment_notes": [
       "Subs. by Act 95 of 1956, s. 14 and Sch., for “Indian Companies Act, 1913 (7 of 1913)” (w.e.f. 14-1-1957)."
@@ -739,18 +739,16 @@
        "pdf_page": 10,
        "amendment_notes": [
         "Ins. by Act 58 of 1968, s. 2 (w.e.f. 1-2-1969)."
-       ],
-       "children": [
-        {
-         "id": "banking-regulation-1949/s5/ca/cc",
-         "kind": "subclause",
-         "number": "cc",
-         "text": "“branch” or “branch office”, in relation to a banking company, means any branch or branch office, whether called a pay office or sub-pay office or by any other name, at which deposits are received, cheques cashed or moneys lent, and for the purposes of section 35 includes any place of business where any other form of business referred to in sub-section (1) of section 6 is transacted;",
-         "pdf_page": 10,
-         "amendment_notes": [
-          "Ins. by Act 33 of 1959, s. 2 (w.e.f. 1-10-1959)."
-         ]
-        }
+       ]
+      },
+      {
+       "id": "banking-regulation-1949/s5/cc",
+       "kind": "clause",
+       "number": "cc",
+       "text": "“branch” or “branch office”, in relation to a banking company, means any branch or branch office, whether called a pay office or sub-pay office or by any other name, at which deposits are received, cheques cashed or moneys lent, and for the purposes of section 35 includes any place of business where any other form of business referred to in sub-section (1) of section 6 is transacted;",
+       "pdf_page": 10,
+       "amendment_notes": [
+        "Ins. by Act 33 of 1959, s. 2 (w.e.f. 1-10-1959)."
        ]
       },
       {
@@ -927,19 +925,17 @@
        "amendment_notes": [
         "Ins. by Act 61 of 1981, s. 61 and Sch. II (w.e.f. 1-5-1982).",
         "Cls. (k) and (m) omitted by Act 33 of 1959, s. 2 (w.e.f. 1-10-1959)."
-       ],
-       "children": [
-        {
-         "id": "banking-regulation-1949/s5/ja/l",
-         "kind": "subclause",
-         "number": "l",
-         "text": "“Reserve Bank” means the Reserve Bank of India constituted under section 3 of the Reserve Bank of India Act, 1934 (2 of 1934);",
-         "pdf_page": 12,
-         "amendment_notes": [
-          "Subs. by Act 1 of 1984, s. 13, for cl. (l) (w.e.f. 15-2-1984).",
-          "Cls. (k) and (m) omitted by Act 33 of 1959, s. 2 (w.e.f. 1-10-1959)."
-         ]
-        }
+       ]
+      },
+      {
+       "id": "banking-regulation-1949/s5/l",
+       "kind": "clause",
+       "number": "l",
+       "text": "“Reserve Bank” means the Reserve Bank of India constituted under section 3 of the Reserve Bank of India Act, 1934 (2 of 1934);",
+       "pdf_page": 12,
+       "amendment_notes": [
+        "Subs. by Act 1 of 1984, s. 13, for cl. (l) (w.e.f. 15-2-1984).",
+        "Cls. (k) and (m) omitted by Act 33 of 1959, s. 2 (w.e.f. 1-10-1959)."
        ]
       },
       {
@@ -1264,7 +1260,7 @@
      "kind": "section",
      "number": "8",
      "heading": "Prohibition of trading",
-     "text": "Notwithstanding anything contained in section 6 or in any contract, no banking company shall directly or indirectly deal in the buying or selling or bartering of goods, except in connection with the realisation of security given to or held by it, or engage in any trade, or buy, sell or barter goods for others otherwise than in connection with bills of exchange received for collection or negotiation or with such of its business as is referred to in clause (i) ofsub-section (1) ofsection 6:",
+     "text": "Notwithstanding anything contained in section 6 or in any contract, no banking company shall directly or indirectly deal in the buying or selling or bartering of goods, except in connection with the realisation of security given to or held by it, or engage in any trade, or buy, sell or barter goods for others otherwise than in connection with bills of exchange received for collection or negotiation or with such of its business as is referred to in clause (i) of sub-section (1) of section 6:",
      "pdf_page": 14,
      "children": [
       {
@@ -1386,35 +1382,51 @@
            "pdf_page": 15,
            "amendment_notes": [
             "Subs. by s. 6, ibid., for sub-clause (i) (w.e.f. 1-10-1959)."
+           ],
+           "children": [
+            {
+             "id": "banking-regulation-1949/s10/1/c/i/a",
+             "kind": "paragraph",
+             "number": "a",
+             "text": "a subsidiary of the banking company, or",
+             "pdf_page": 15
+            },
+            {
+             "id": "banking-regulation-1949/s10/1/c/i/b",
+             "kind": "paragraph",
+             "number": "b",
+             "text": "a company registered under section 25 of the Companies Act, 1956 (1 of 1956):",
+             "pdf_page": 15
+            },
+            {
+             "id": "banking-regulation-1949/s10/1/c/i/proviso-1",
+             "kind": "proviso",
+             "text": "Provided that the prohibition in this sub-clause shall not apply in respect of any such director for a temporary period not exceeding three months or such further period not exceeding nine months as the Reserve Bank may allow; or",
+             "pdf_page": 15
+            }
+           ]
+          },
+          {
+           "id": "banking-regulation-1949/s10/1/c/ii",
+           "kind": "subclause",
+           "number": "ii",
+           "text": "who is engaged in any other business or vocation; or",
+           "pdf_page": 15
+          },
+          {
+           "id": "banking-regulation-1949/s10/1/c/iii",
+           "kind": "subclause",
+           "number": "iii",
+           "text": "whose term of office as a person managing the company is for a period exceeding five years at any one time:",
+           "pdf_page": 15,
+           "amendment_notes": [
+            "Subs. by Act 55 of 1963, s. 8, for “who has a contract with the company for its management” (w.e.f. 1-2-1964)."
            ]
           }
          ]
         },
         {
-         "id": "banking-regulation-1949/s10/1/a-2",
-         "kind": "clause",
-         "number": "a",
-         "text": "a subsidiary of the banking company, or",
-         "pdf_page": 15
-        },
-        {
-         "id": "banking-regulation-1949/s10/1/b-2",
-         "kind": "clause",
-         "number": "b",
-         "text": "a company registered under section 25 of the Companies Act, 1956 (1 of 1956):",
-         "pdf_page": 15
-        },
-        {
          "id": "banking-regulation-1949/s10/1/proviso-1",
-         "kind": "proviso",
-         "text": "Provided that the prohibition in this sub-clause shall not apply in respect of any such director for a temporary period not exceeding three months or such further period not exceeding nine months as the Reserve Bank may allow; or (ii) who is engaged in any other business or vocation; or (iii) whose term of office as a person managing the company is for a period exceeding five years at any one time:",
-         "pdf_page": 15,
-         "amendment_notes": [
-          "Subs. by Act 55 of 1963, s. 8, for “who has a contract with the company for its management” (w.e.f. 1-2-1964)."
-         ]
-        },
-        {
-         "id": "banking-regulation-1949/s10/1/proviso-2",
          "kind": "proviso",
          "text": "Provided that the term of office of any such person may be renewed or extended by further periods not exceeding five years on each occasion subject to the condition that such renewal or extension shall not be sanctioned earlier than two years from the date on which it is to come into force:",
          "pdf_page": 15,
@@ -1423,13 +1435,13 @@
          ]
         },
         {
-         "id": "banking-regulation-1949/s10/1/proviso-3",
+         "id": "banking-regulation-1949/s10/1/proviso-2",
          "kind": "proviso",
          "text": "Provided also that where the term of office of such person is for an indefinite period, such term, unless it otherwise comes to an end earlier, shall come to an end immediately on the expiry of five years from the date of his appointment or on the expiry of three months from the date of commencement of section 8 of the Banking Laws (Miscellaneous Provisions) Act, 1963 (55 of 1963), whichever is later:",
          "pdf_page": 15
         },
         {
-         "id": "banking-regulation-1949/s10/1/proviso-4",
+         "id": "banking-regulation-1949/s10/1/proviso-3",
          "kind": "proviso",
          "text": "Provided further that nothing in this clause shall apply to a director, other than the managing director, of a banking company by reason only of his being such director.",
          "pdf_page": 16
@@ -1628,39 +1640,41 @@
          "kind": "clause",
          "number": "b",
          "text": "shall not—",
-         "pdf_page": 17
+         "pdf_page": 17,
+         "children": [
+          {
+           "id": "banking-regulation-1949/s10a/2/b/1",
+           "kind": "paragraph",
+           "number": "1",
+           "text": "have substantial interest in, or be connected with, whether as employee, manager or managing agent,—",
+           "pdf_page": 17,
+           "children": [
+            {
+             "id": "banking-regulation-1949/s10a/2/b/1/i",
+             "kind": "paragraph",
+             "number": "i",
+             "text": "any company, not being a company registered under section 25 of the Companies Act, 1956 (1 of 1956), or",
+             "pdf_page": 17
+            },
+            {
+             "id": "banking-regulation-1949/s10a/2/b/1/ii",
+             "kind": "paragraph",
+             "number": "ii",
+             "text": "any firm, which carries on any trade, commerce or industry and which, in either case, is not a small-scale industrial concern, or",
+             "pdf_page": 17
+            }
+           ]
+          },
+          {
+           "id": "banking-regulation-1949/s10a/2/b/2",
+           "kind": "paragraph",
+           "number": "2",
+           "text": "be proprietors of any trading, commercial or industrial concern, not being a small-scale industrial concern.",
+           "pdf_page": 17
+          }
+         ]
         }
        ]
-      },
-      {
-       "id": "banking-regulation-1949/s10a/1-2",
-       "kind": "subsection",
-       "number": "1",
-       "text": "have substantial interest in, or be connected with, whether as employee, manager or managing agent,—",
-       "pdf_page": 17,
-       "children": [
-        {
-         "id": "banking-regulation-1949/s10a/1-2/i",
-         "kind": "subclause",
-         "number": "i",
-         "text": "any company, not being a company registered under section 25 of the Companies Act, 1956 (1 of 1956), or",
-         "pdf_page": 17
-        },
-        {
-         "id": "banking-regulation-1949/s10a/1-2/ii",
-         "kind": "subclause",
-         "number": "ii",
-         "text": "any firm, which carries on any trade, commerce or industry and which, in either case, is not a small-scale industrial concern, or",
-         "pdf_page": 17
-        }
-       ]
-      },
-      {
-       "id": "banking-regulation-1949/s10a/2-2",
-       "kind": "subsection",
-       "number": "2",
-       "text": "be proprietors of any trading, commercial or industrial concern, not being a small-scale industrial concern.",
-       "pdf_page": 17
       },
       {
        "id": "banking-regulation-1949/s10a/2a",
@@ -1954,7 +1968,7 @@
      "id": "banking-regulation-1949/s10bb",
      "kind": "section",
      "number": "10BB",
-     "heading": "Power of Reserve Bank to appoint chairman ofthe Board of directors appointed on a whole-time basis or a managing director] of a banking company",
+     "heading": "Power of Reserve Bank to appoint chairman of the Board of directors appointed on a whole-time basis or a managing director] of a banking company",
      "pdf_page": 20,
      "amendment_notes": [
       "Ins. by Act 1 of 1984, s. 18 (w.e.f. 15-2-1984).",
@@ -2262,21 +2276,23 @@
          "pdf_page": 23,
          "amendment_notes": [
           "Subs. by Act 4 of 2013, s. 3, for clause (ii) (w.e.f. 18-1-2013)."
+         ],
+         "children": [
+          {
+           "id": "banking-regulation-1949/s12/1/ii/a",
+           "kind": "paragraph",
+           "number": "a",
+           "text": "equity shares only; or",
+           "pdf_page": 23
+          },
+          {
+           "id": "banking-regulation-1949/s12/1/ii/b",
+           "kind": "paragraph",
+           "number": "b",
+           "text": "equity shares and preference shares:",
+           "pdf_page": 23
+          }
          ]
-        },
-        {
-         "id": "banking-regulation-1949/s12/1/a",
-         "kind": "clause",
-         "number": "a",
-         "text": "equity shares only; or",
-         "pdf_page": 23
-        },
-        {
-         "id": "banking-regulation-1949/s12/1/b",
-         "kind": "clause",
-         "number": "b",
-         "text": "equity shares and preference shares:",
-         "pdf_page": 23
         },
         {
          "id": "banking-regulation-1949/s12/1/proviso-1",
@@ -2793,7 +2809,7 @@
       {
        "id": "banking-regulation-1949/s18/explanation-1",
        "kind": "explanation",
-       "text": "In this section, and in section 24,— (a) “liabilities in India” shall not include— (i) the paid-up capital or the reserves or any credit balance in the profit and loss account of the banking company; (ii) any advance taken from the Reserve Bank or from the Exim Bank or from the Reconstruction Bank or from the National Housing Bank or from the National Bank , or from the Small Industries Bank, or from the National Bank for Financing Infrastructure and Development or from the other development financial institution by the banking company; (iii) in the case of a Regional Rural Bank, also any loan taken by such bank from its Sponsor Bank; (b) “fortnight” shall mean the period from the first day to the fifteenth day of each calendar month or sixteenth day to the last day ofeach calendar month, both days inclusive; (c) “net balance in current accounts” shall, in relation to a banking company, mean the excess, if any, of the aggregate of the credit balances in current account maintained by that banking company with the State Bank of India or a subsidiary bank or a corresponding new bank over the aggregate of the credit balances in current account held by the said banks with such banking company; (d) for the purposes of computation of liabilities, the aggregate of the liabilities of a banking company to the State Bank of India, a subsidiary bank, a corresponding new bank, a regional rural bank, another banking company, a co-operative bank or any other financial institution notified by the Central Government in this behalf, shall be reduce by the aggregate of the liabilities of all such banks institutions to the banking company; (e) the expression “co-operative bank” shall have the meaning assigned to it in clause (cci) of section 56.",
+       "text": "In this section, and in section 24,— (a) “liabilities in India” shall not include— (i) the paid-up capital or the reserves or any credit balance in the profit and loss account of the banking company; (ii) any advance taken from the Reserve Bank or from the Exim Bank or from the Reconstruction Bank or from the National Housing Bank or from the National Bank , or from the Small Industries Bank, or from the National Bank for Financing Infrastructure and Development or from the other development financial institution by the banking company; (iii) in the case of a Regional Rural Bank, also any loan taken by such bank from its Sponsor Bank; (b) “fortnight” shall mean the period from the first day to the fifteenth day of each calendar month or sixteenth day to the last day of each calendar month, both days inclusive; (c) “net balance in current accounts” shall, in relation to a banking company, mean the excess, if any, of the aggregate of the credit balances in current account maintained by that banking company with the State Bank of India or a subsidiary bank or a corresponding new bank over the aggregate of the credit balances in current account held by the said banks with such banking company; (d) for the purposes of computation of liabilities, the aggregate of the liabilities of a banking company to the State Bank of India, a subsidiary bank, a corresponding new bank, a regional rural bank, another banking company, a co-operative bank or any other financial institution notified by the Central Government in this behalf, shall be reduce by the aggregate of the liabilities of all such banks institutions to the banking company; (e) the expression “co-operative bank” shall have the meaning assigned to it in clause (cci) of section 56.",
        "pdf_page": 27,
        "amendment_notes": [
         "The words “or from the Development Bank” omitted by Act 4 of 2013, s. 6 (w.e.f. 18-1-2013).",
@@ -3218,7 +3234,7 @@
        "id": "banking-regulation-1949/s22/3",
        "kind": "subsection",
        "number": "3",
-       "text": "Before granting any licence under this section, the Reserve Bank may require to be satisfied by an inspection of the books ofthe company or otherwise that the following conditions are fulfilled, namely:—",
+       "text": "Before granting any licence under this section, the Reserve Bank may require to be satisfied by an inspection of the books of the company or otherwise that the following conditions are fulfilled, namely:—",
        "pdf_page": 32,
        "amendment_notes": [
         "The words “all or any of” omitted by Act 1 of 1984, s. 25 (w.e.f. 15-2-1984)."
@@ -3516,7 +3532,7 @@
          "id": "banking-regulation-1949/s24/5/a",
          "kind": "clause",
          "number": "a",
-         "text": "Without prejudice to the provisions of sub-section (3), the Reserve Bank may require a banking company to furnish to it a return in the form and manner specified by it showing particulars of its assets maintained in accordance with this section and its demand and time liabilities in India, as at the close ofbusiness on each day of a month; and",
+         "text": "Without prejudice to the provisions of sub-section (3), the Reserve Bank may require a banking company to furnish to it a return in the form and manner specified by it showing particulars of its assets maintained in accordance with this section and its demand and time liabilities in India, as at the close of business on each day of a month; and",
          "pdf_page": 34
         },
         {
@@ -4796,7 +4812,7 @@
        "id": "banking-regulation-1949/s36aa/8",
        "kind": "subsection",
        "number": "8",
-       "text": "Notwithstanding anything contained in any law or in any contract, memorandum or articles of association, on the removal of a person from office under this section, that person shall not be entitled to claim any compensation for the loss or termination ofoffice.",
+       "text": "Notwithstanding anything contained in any law or in any contract, memorandum or articles of association, on the removal of a person from office under this section, that person shall not be entitled to claim any compensation for the loss or termination of office.",
        "pdf_page": 45
       }
      ]
@@ -6033,18 +6049,11 @@
        "id": "banking-regulation-1949/s43a/10",
        "kind": "subsection",
        "number": "10",
-       "text": "After preferential payments referred to in sub-section (1) have been made or adequate provision has been made in respect thereof, the remaining assets of the banking company referred to in sub-section",
-       "pdf_page": 56
-      },
-      {
-       "id": "banking-regulation-1949/s43a/9-2",
-       "kind": "subsection",
-       "number": "9",
-       "text": "available for payment to general creditors shall be utilised for payment on pro rata basis of the debts of the general creditors and of the sums due to the depositors:",
+       "text": "After preferential payments referred to in sub-section (1) have been made or adequate provision has been made in respect thereof, the remaining assets of the banking company referred to in sub-section (9) available for payment to general creditors shall be utilised for payment on pro rata basis of the debts of the general creditors and of the sums due to the depositors:",
        "pdf_page": 56,
        "children": [
         {
-         "id": "banking-regulation-1949/s43a/9-2/proviso-1",
+         "id": "banking-regulation-1949/s43a/10/proviso-1",
          "kind": "proviso",
          "text": "Provided that where any amount in respect of any deposit is to be paid by the liquidator to the Deposit Insurance Corporation under section 21 of the Deposit Insurance Corporation Act, 1961 (47 of 1961), only the balance, if any, left after making the said payment shall be payable to the depositor.",
          "pdf_page": 56
@@ -6411,55 +6420,46 @@
          "kind": "clause",
          "number": "h",
          "text": "the allotment to the members of the banking company for shares held by them therein before its reconstruction or amalgamation [whether their interest in such shares has been reduced under clause (f) or not], of shares in the banking company on its reconstruction or, as the case may be, in the transferee bank and where any members claim payment in cash and not allotment of shares, or where it is not possible to allot shares to any members, the payment in cash to those members in full satisfaction of their claim—",
-         "pdf_page": 60
+         "pdf_page": 60,
+         "children": [
+          {
+           "id": "banking-regulation-1949/s45/5/h/i",
+           "kind": "subclause",
+           "number": "i",
+           "text": "in respect of their interest in shares in the banking company before its reconstruction or amalgamation; or",
+           "pdf_page": 60
+          },
+          {
+           "id": "banking-regulation-1949/s45/5/h/ii",
+           "kind": "subclause",
+           "number": "ii",
+           "text": "where such interest has been reduced under clause (f) in respect of their interest in shares as so reduced;",
+           "pdf_page": 60
+          }
+         ]
         },
         {
          "id": "banking-regulation-1949/s45/5/i",
          "kind": "clause",
          "number": "i",
-         "text": "in respect of their interest in shares in the banking company before its reconstruction or amalgamation; or",
-         "pdf_page": 60
-        },
-        {
-         "id": "banking-regulation-1949/s45/5/ii",
-         "kind": "clause",
-         "number": "ii",
-         "text": "where such interest has been reduced under clause (f) in respect of their interest in shares as so reduced;",
+         "text": "the continuance of the services of all the employees of the banking company (excepting such of them as not being workmen within the meaning of the Industrial Disputes Act, 1947 (14 of 1947) are specifically mentioned in the scheme) in the banking company itself on its reconstruction or, as the case may be, in the transferee bank at the same remuneration and on the same terms and conditions of service, which they were getting or, as the case may be, by which they were being governed, immediately before the reconstruction or amalgamation:",
          "pdf_page": 60,
+         "amendment_notes": [
+          "Subs. by Act 39 of 2020, s. 3, for “date of the order of moratorium” (w.e.f. 26-6-2020)."
+         ],
          "children": [
           {
-           "id": "banking-regulation-1949/s45/5/ii/i",
-           "kind": "subclause",
-           "number": "i",
-           "text": "the continuance of the services of all the employees of the banking company (excepting such of them as not being workmen within the meaning of the Industrial Disputes Act, 1947 (14 of 1947) are specifically mentioned in the scheme) in the banking company itself on its reconstruction or, as the case may be, in the transferee bank at the same remuneration and on the same terms and conditions of service, which they were getting or, as the case may be, by which they were being governed, immediately before the reconstruction or amalgamation:",
+           "id": "banking-regulation-1949/s45/5/i/proviso-1",
+           "kind": "proviso",
+           "text": "Provided that the scheme shall contain a provision that— (i) the banking company shall pay or grant not later than the expiry of the period of three years from the date on which the scheme is sanctioned by the Central Government, to the said employees the same remuneration and the same terms and conditions of service as are, at the time of such payment or grant, applicable to employees of corresponding rank or status of a comparable banking company to be determined for this purpose by the Reserve Bank (whose determination in this respect shall be final); (ii) the transferee bank shall pay or grant not later than the expiry of the aforesaid period of three years, to the said employees the same remuneration and the same terms and conditions of service as are, at the time of such payment or grant, applicable to the other employees of corresponding rank or status of the transferee bank subject to the qualifications and experience of the said employees being the same as or equivalent to those of such other employees of the transferee bank:",
            "pdf_page": 60,
            "amendment_notes": [
-            "Subs. by Act 39 of 2020, s. 3, for “date of the order of moratorium” (w.e.f. 26-6-2020)."
-           ],
-           "children": [
-            {
-             "id": "banking-regulation-1949/s45/5/ii/i/proviso-1",
-             "kind": "proviso",
-             "text": "Provided that the scheme shall contain a provision that— (i) the banking company shall pay or grant not later than the expiry of the period of three years from the date on which the scheme is sanctioned by the Central Government, to the said employees the same remuneration and the same terms and conditions of service as are, at the time of such payment or grant, applicable to employees of corresponding rank or status of a comparable banking company to be determined for this purpose by the Reserve Bank (whose determination in this respect shall be final);",
-             "pdf_page": 60,
-             "amendment_notes": [
-              "Subs. by Act 1 of 1984, s. 34, for “as are applicable” (w.e.f. 15-2-1984)."
-             ]
-            }
-           ]
-          },
-          {
-           "id": "banking-regulation-1949/s45/5/ii/ii",
-           "kind": "subclause",
-           "number": "ii",
-           "text": "the transferee bank shall pay or grant not later than the expiry of the aforesaid period of three years, to the said employees the same remuneration and the same terms and conditions of service as are, at the time of such payment or grant, applicable to the other employees of corresponding rank or status of the transferee bank subject to the qualifications and experience of the said employees being the same as or equivalent to those of such other employees of the transferee bank:",
-           "pdf_page": 60,
-           "amendment_notes": [
+            "Subs. by Act 1 of 1984, s. 34, for “as are applicable” (w.e.f. 15-2-1984).",
             "Subs. by Act 1 of 1984, s. 34, for “as are applicable” (w.e.f. 15-2-1984)."
            ]
           },
           {
-           "id": "banking-regulation-1949/s45/5/ii/proviso-1",
+           "id": "banking-regulation-1949/s45/5/i/proviso-2",
            "kind": "proviso",
            "text": "Provided further that if in any case under clause (ii) of the first proviso any doubt or difference arises as to whether the qualification and experience of any of the said employees are the same as or equivalent to the qualifications and experience of the other employees of corresponding rank or status of the transferee bank, the doubt or difference shall be referred, before the expiry of a period of three years from the date of the payment or grant mentioned in that clause, to the Reserve Bank whose decision thereon shall be final;",
            "pdf_page": 61,
@@ -6473,7 +6473,7 @@
          "id": "banking-regulation-1949/s45/5/j",
          "kind": "clause",
          "number": "j",
-         "text": "notwithstanding anything contained in clause (i) where any of the employees of the banking company not being workmen within the meaning of the Industrial Disputes Act, 1947 (14 of 1947) are specifically mentioned in the scheme under clause (i), or where any employees of the banking company have by notice in writing given to the banking company or, as the case may be, the transferee bank at any time before the expiry ofthe one month next following the date on which the scheme is sanctioned by the Central Government, intimated their intention of not becoming employees of the banking company on its reconstruction or, as the case may be, of the transferee bank, the payment to such employees of compensation if any, to which they are entitled under the Industrial Disputes Act, 1947 and such pension, gratuity, provident fund and other retirement benefits ordinarily admissible to them under the rules or authorisations of the banking company immediately before the reconstruction or amalgamation;",
+         "text": "notwithstanding anything contained in clause (i) where any of the employees of the banking company not being workmen within the meaning of the Industrial Disputes Act, 1947 (14 of 1947) are specifically mentioned in the scheme under clause (i), or where any employees of the banking company have by notice in writing given to the banking company or, as the case may be, the transferee bank at any time before the expiry of the one month next following the date on which the scheme is sanctioned by the Central Government, intimated their intention of not becoming employees of the banking company on its reconstruction or, as the case may be, of the transferee bank, the payment to such employees of compensation if any, to which they are entitled under the Industrial Disputes Act, 1947 and such pension, gratuity, provident fund and other retirement benefits ordinarily admissible to them under the rules or authorisations of the banking company immediately before the reconstruction or amalgamation;",
          "pdf_page": 61,
          "amendment_notes": [
           "Subs. by Act 39 of 2020, s. 3, for “date of the order of moratorium” (w.e.f. 26-6-2020)."
@@ -6559,7 +6559,7 @@
        "id": "banking-regulation-1949/s45/9",
        "kind": "subsection",
        "number": "9",
-       "text": "On and from the date of the coming into operation of, or as the case may be, the date specified in this behalf in, the scheme, the properties and assets of the banking company shall, by virtue of and to the extent provided in the scheme, stand transferred to, and vest in, and the liabilities of the banking company shall, by virtue of and to the extent provided in the scheme, stand transferred to, and become the liabilities ofthe transferee bank.",
+       "text": "On and from the date of the coming into operation of, or as the case may be, the date specified in this behalf in, the scheme, the properties and assets of the banking company shall, by virtue of and to the extent provided in the scheme, stand transferred to, and vest in, and the liabilities of the banking company shall, by virtue of and to the extent provided in the scheme, stand transferred to, and become the liabilities of the transferee bank.",
        "pdf_page": 62,
        "amendment_notes": [
         "Subs. by s. 34, ibid., for certain words (w.e.f. 15-2-1984)."
@@ -6694,14 +6694,7 @@
        "id": "banking-regulation-1949/s45c/4",
        "kind": "subsection",
        "number": "4",
-       "text": "If any proceeding pending in a court is not so transferred to the High Court under sub-section",
-       "pdf_page": 63
-      },
-      {
-       "id": "banking-regulation-1949/s45c/3-2",
-       "kind": "subsection",
-       "number": "3",
-       "text": ", such proceeding shall be continued in the court in which the proceeding was pending.",
+       "text": "If any proceeding pending in a court is not so transferred to the High Court under sub-section (3), such proceeding shall be continued in the court in which the proceeding was pending.",
        "pdf_page": 63
       },
       {
@@ -7121,7 +7114,7 @@
      "kind": "section",
      "number": "45K",
      "heading": "Power of High Court to enforce schemes of arrangements, etc",
-     "text": "Omitted by the Banking Companies (Amendment) Act, 1959 (33 of1959), s. 31 (w.e.f. 1-10-1959).",
+     "text": "Omitted by the Banking Companies (Amendment) Act, 1959 (33 of 1959), s. 31 (w.e.f. 1-10-1959).",
      "pdf_page": 67,
      "status": "omitted"
     },
@@ -7517,7 +7510,7 @@
      "kind": "section",
      "number": "45X",
      "heading": "Validation of certain proceedings",
-     "text": "Notwithstanding anything contained in section 45B or any other provision of this Part or in section 11 of the Banking Companies (Amendment) Act, 1950 (20 of 1950), no proceeding held, judgment delivered or decree or order made before the commencement of the Banking Companies (Amendment) Act, 1953 (52 of 1953), by any court other than the High Court in respect of any matter over which the High Court hasjurisdiction under this Act shall be invalid or be deemed ever to have been invalid merely by reason of the fact that such proceeding, judgment, decree or order was held, delivered or made by a court other than the High Court.",
+     "text": "Notwithstanding anything contained in section 45B or any other provision of this Part or in section 11 of the Banking Companies (Amendment) Act, 1950 (20 of 1950), no proceeding held, judgment delivered or decree or order made before the commencement of the Banking Companies (Amendment) Act, 1953 (52 of 1953), by any court other than the High Court in respect of any matter over which the High Court has jurisdiction under this Act shall be invalid or be deemed ever to have been invalid merely by reason of the fact that such proceeding, judgment, decree or order was held, delivered or made by a court other than the High Court.",
      "pdf_page": 71
     }
    ]
@@ -8105,14 +8098,7 @@
        "id": "banking-regulation-1949/s47a/7",
        "kind": "subsection",
        "number": "7",
-       "text": "Where any complaint has been filed against any banking company in any court in respect of the contravention or default of the nature referred to in sub-section (3) or, as the case may be, sub-section",
-       "pdf_page": 76
-      },
-      {
-       "id": "banking-regulation-1949/s47a/4-2",
-       "kind": "subsection",
-       "number": "4",
-       "text": "of section 46, then, no proceedings for the imposition of any penalty on the banking company shall be taken under this section.",
+       "text": "Where any complaint has been filed against any banking company in any court in respect of the contravention or default of the nature referred to in sub-section (3) or, as the case may be, sub-section (4) of section 46, then, no proceedings for the imposition of any penalty on the banking company shall be taken under this section.",
        "pdf_page": 76
       }
      ]
@@ -8495,21 +8481,19 @@
          "number": "ccii",
          "text": "“co-operative credit society” means a co-operative society, the primary object of which is to provide financial accommodation to its members and includes a co-operative land mortgage bank;",
          "pdf_page": 80
-        }
-       ]
-      },
-      {
-       "id": "banking-regulation-1949/s56/cciia",
-       "kind": "clause",
-       "number": "cciia",
-       "text": "“co-operative society” means a society registered or deemed to have been registered under any Central Act for the time being in force relating to the multi-State co-operative societies, or any other Central or State law relating to co-operative societies for the time being in force;",
-       "pdf_page": 80,
-       "amendment_notes": [
-        "Ins. by Act 24 of 2004, s. 2 (w.e.f. 1-3-1966)."
-       ],
-       "children": [
+        },
         {
-         "id": "banking-regulation-1949/s56/cciia/cciii",
+         "id": "banking-regulation-1949/s56/c/cciia",
+         "kind": "subclause",
+         "number": "cciia",
+         "text": "“co-operative society” means a society registered or deemed to have been registered under any Central Act for the time being in force relating to the multi-State co-operative societies, or any other Central or State law relating to co-operative societies for the time being in force;",
+         "pdf_page": 80,
+         "amendment_notes": [
+          "Ins. by Act 24 of 2004, s. 2 (w.e.f. 1-3-1966)."
+         ]
+        },
+        {
+         "id": "banking-regulation-1949/s56/c/cciii",
          "kind": "subclause",
          "number": "cciii",
          "text": "“director”, in relation to a co-operative society, includes a member of any committee or body for the time being vested with the management of the affairs of that society; (cciiia) “multi-State co-operative bank” means a multi-State co-operative society which is a primary co-operative bank; (cciiib) “multi-State co-operative society” means a multi-State co-operative society registered as such under any Central Act for the time being in force relating to the multi-State co-operative societies but does not include a national co-operative society and a federal co-operative;",
@@ -8519,124 +8503,78 @@
          ]
         },
         {
-         "id": "banking-regulation-1949/s56/cciia/cciv",
+         "id": "banking-regulation-1949/s56/c/cciv",
          "kind": "subclause",
          "number": "cciv",
          "text": "“primary agricultural credit society” means a co-operative society,—",
-         "pdf_page": 80
-        }
-       ]
-      },
-      {
-       "id": "banking-regulation-1949/s56/1",
-       "kind": "subsection",
-       "number": "1",
-       "text": "the primary object or principal business of which is to provide financial accommodation to its members for agricultural purposes or for purposes connected with agricultural activities (including the marketing of crops); and",
-       "pdf_page": 80
-      },
-      {
-       "id": "banking-regulation-1949/s56/2",
-       "kind": "subsection",
-       "number": "2",
-       "text": "the bye-laws of which do not permit admission of any other co-operative society as a member:",
-       "pdf_page": 80,
-       "children": [
-        {
-         "id": "banking-regulation-1949/s56/2/proviso-1",
-         "kind": "proviso",
-         "text": "Provided that this sub-clause shall not apply to the admission of a co-operative bank as a member by reason of such co-operative bank subscribing to the share capital of such co-operative society out of funds provided by the State Government for the purpose; (ccv) “primary co-operative bank” means a co-operative society, other than a primary agricultural credit society,—",
-         "pdf_page": 81
-        }
-       ]
-      },
-      {
-       "id": "banking-regulation-1949/s56/1-2",
-       "kind": "subsection",
-       "number": "1",
-       "text": "the primary object or principal business of which is the transaction of banking business;",
-       "pdf_page": 81
-      },
-      {
-       "id": "banking-regulation-1949/s56/2-2",
-       "kind": "subsection",
-       "number": "2",
-       "text": "the paid-up share capital and reserves of which are not less than one lakh of rupees; and",
-       "pdf_page": 81
-      },
-      {
-       "id": "banking-regulation-1949/s56/3",
-       "kind": "subsection",
-       "number": "3",
-       "text": "the bye-laws of which do not permit admission of any other co-operative society as a member:",
-       "pdf_page": 81,
-       "children": [
-        {
-         "id": "banking-regulation-1949/s56/3/proviso-1",
-         "kind": "proviso",
-         "text": "Provided that this sub-clause shall not apply to the admission of a co-operative bank as a member by reason of such co-operative bank subscribing to the share capital of such co-operative society out of funds provided by the State Government for the purpose; (ccvi) “primary credit society” means a co-operative society, other than a primary agricultural credit society,—",
-         "pdf_page": 81
-        }
-       ]
-      },
-      {
-       "id": "banking-regulation-1949/s56/1-3",
-       "kind": "subsection",
-       "number": "1",
-       "text": "the primary object or principal business of which is the transaction of banking business;",
-       "pdf_page": 81
-      },
-      {
-       "id": "banking-regulation-1949/s56/2-3",
-       "kind": "subsection",
-       "number": "2",
-       "text": "the paid-up share capital and reserves of which are less than one lakh of rupees; and",
-       "pdf_page": 81
-      },
-      {
-       "id": "banking-regulation-1949/s56/3-2",
-       "kind": "subsection",
-       "number": "3",
-       "text": "the bye-laws of which do not permit admission of any other co-operative society as a member:",
-       "pdf_page": 81,
-       "children": [
-        {
-         "id": "banking-regulation-1949/s56/3-2/proviso-1",
-         "kind": "proviso",
-         "text": "Provided that this sub-clause shall not apply to the admission of a co-operative bank as a member by reason of such co-operative bank subscribing to the share capital of such co-operative society out of funds provided by the State Government for the purpose.",
-         "pdf_page": 81
-        },
-        {
-         "id": "banking-regulation-1949/s56/3-2/explanation-1",
-         "kind": "explanation",
-         "text": "If any dispute arises as to the primary object or principal business of any co-operative society referred to in clauses (cciv), (ccv) and (ccvi), a determination thereof by the Reserve Bank shall be final; (ccvii) “central co-operative bank”, “primary rural credit society” and “state co-operative bank” shall have the meanings respectively assigned to them in the National Bank for Agriculture and Rural Development Act, 1981 (61 of 1981); (ii) clause (nb) shall be omitted; (e) in section 6, in sub-section (1),— (ii) in clause (d), after the word “company”, the words “co-operative society,” shall be inserted; (f) for section 7, the following section shall be substituted, namely:— “7. Use of words “bank”, “banker” or “banking”.—(1) No co-operative society other than a co-operative bank shall use as part of its name or in connection with its business any of the words “bank”, “banker” or “banking”, and no co-operative society shall carry on the business of banking in India unless it uses as part of its name at least one of such words.",
-         "pdf_page": 81,
-         "amendment_notes": [
-          "The words “co-operative society,” omitted by Act 24 of 2004, s. 2 (w.e.f. 1-3-1966).",
-          "Cl. (d) omitted by Act 16 of 2025, s. 14 (w.e.f. 15-12-2025).",
-          "Cl. (d) omitted by Act 39 of 2020, s. 4 (w.e.f. 1-4-2021).",
-          "Sub-clause (i) omitted by s. 4, ibid. (w.e.f. 1-4-2021).",
-          "Sub-clause (iii) omitted by Act 39 of 2020, s. 4 (w.e.f. 1-4-2021).",
-          "Subs. by Act 1 of 1984, s. 42, for clause (f) (w.e.f. 15-2-1984)."
+         "pdf_page": 80,
+         "children": [
+          {
+           "id": "banking-regulation-1949/s56/c/cciv/1",
+           "kind": "paragraph",
+           "number": "1",
+           "text": "the primary object or principal business of which is to provide financial accommodation to its members for agricultural purposes or for purposes connected with agricultural activities (including the marketing of crops); and",
+           "pdf_page": 80
+          },
+          {
+           "id": "banking-regulation-1949/s56/c/cciv/2",
+           "kind": "paragraph",
+           "number": "2",
+           "text": "the bye-laws of which do not permit admission of any other co-operative society as a member:",
+           "pdf_page": 80
+          }
          ]
         }
        ]
       },
       {
-       "id": "banking-regulation-1949/s56/2-4",
+       "id": "banking-regulation-1949/s56/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that this sub-clause shall not apply to the admission of a co-operative bank as a member by reason of such co-operative bank subscribing to the share capital of such co-operative society out of funds provided by the State Government for the purpose; (ccv) “primary co-operative bank” means a co-operative society, other than a primary agricultural credit society,— (1) the primary object or principal business of which is the transaction of banking business; (2) the paid-up share capital and reserves of which are not less than one lakh of rupees; and (3) the bye-laws of which do not permit admission of any other co-operative society as a member:",
+       "pdf_page": 81
+      },
+      {
+       "id": "banking-regulation-1949/s56/proviso-2",
+       "kind": "proviso",
+       "text": "Provided that this sub-clause shall not apply to the admission of a co-operative bank as a member by reason of such co-operative bank subscribing to the share capital of such co-operative society out of funds provided by the State Government for the purpose; (ccvi) “primary credit society” means a co-operative society, other than a primary agricultural credit society,— (1) the primary object or principal business of which is the transaction of banking business; (2) the paid-up share capital and reserves of which are less than one lakh of rupees; and (3) the bye-laws of which do not permit admission of any other co-operative society as a member:",
+       "pdf_page": 81
+      },
+      {
+       "id": "banking-regulation-1949/s56/proviso-3",
+       "kind": "proviso",
+       "text": "Provided that this sub-clause shall not apply to the admission of a co-operative bank as a member by reason of such co-operative bank subscribing to the share capital of such co-operative society out of funds provided by the State Government for the purpose.",
+       "pdf_page": 81
+      },
+      {
+       "id": "banking-regulation-1949/s56/explanation-1",
+       "kind": "explanation",
+       "text": "If any dispute arises as to the primary object or principal business of any co-operative society referred to in clauses (cciv), (ccv) and (ccvi), a determination thereof by the Reserve Bank shall be final; (ccvii) “central co-operative bank”, “primary rural credit society” and “state co-operative bank” shall have the meanings respectively assigned to them in the National Bank for Agriculture and Rural Development Act, 1981 (61 of 1981); (ii) clause (nb) shall be omitted; (e) in section 6, in sub-section (1),— (ii) in clause (d), after the word “company”, the words “co-operative society,” shall be inserted; (f) for section 7, the following section shall be substituted, namely:— “7. Use of words “bank”, “banker” or “banking”.—(1) No co-operative society other than a co-operative bank shall use as part of its name or in connection with its business any of the words “bank”, “banker” or “banking”, and no co-operative society shall carry on the business of banking in India unless it uses as part of its name at least one of such words.",
+       "pdf_page": 81,
+       "amendment_notes": [
+        "The words “co-operative society,” omitted by Act 24 of 2004, s. 2 (w.e.f. 1-3-1966).",
+        "Cl. (d) omitted by Act 16 of 2025, s. 14 (w.e.f. 15-12-2025).",
+        "Cl. (d) omitted by Act 39 of 2020, s. 4 (w.e.f. 1-4-2021).",
+        "Sub-clause (i) omitted by s. 4, ibid. (w.e.f. 1-4-2021).",
+        "Sub-clause (iii) omitted by Act 39 of 2020, s. 4 (w.e.f. 1-4-2021).",
+        "Subs. by Act 1 of 1984, s. 42, for clause (f) (w.e.f. 15-2-1984)."
+       ]
+      },
+      {
+       "id": "banking-regulation-1949/s56/2",
        "kind": "subsection",
        "number": "2",
        "text": "Nothing in this section shall apply to—",
        "pdf_page": 82,
        "children": [
         {
-         "id": "banking-regulation-1949/s56/2-4/a",
+         "id": "banking-regulation-1949/s56/2/a",
          "kind": "clause",
          "number": "a",
          "text": "a primary credit society, or",
          "pdf_page": 82
         },
         {
-         "id": "banking-regulation-1949/s56/2-4/b",
+         "id": "banking-regulation-1949/s56/2/b",
          "kind": "clause",
          "number": "b",
          "text": "a co-operative society formed for the protection of the mutual interest of co-operative banks or , or",
@@ -8646,21 +8584,21 @@
          ]
         },
         {
-         "id": "banking-regulation-1949/s56/2-4/c",
+         "id": "banking-regulation-1949/s56/2/c",
          "kind": "clause",
          "number": "c",
          "text": "any co-operative society, not being a primary credit society, formed by the employees of—",
          "pdf_page": 82,
          "children": [
           {
-           "id": "banking-regulation-1949/s56/2-4/c/i",
+           "id": "banking-regulation-1949/s56/2/c/i",
            "kind": "subclause",
            "number": "i",
            "text": "a banking company or the State Bank of India or a corresponding new bank or a subsidiary bank of such banking company, State Bank of India or a corresponding new bank, or",
            "pdf_page": 82
           },
           {
-           "id": "banking-regulation-1949/s56/2-4/c/ii",
+           "id": "banking-regulation-1949/s56/2/c/ii",
            "kind": "subclause",
            "number": "ii",
            "text": "a co-operative bank or a primary credit society or a , in so far as the word “bank”, “banker” or “banking” appears as part of the name of the employer bank, or as the case may be, of the bank, whose subsidiary the employer bank is.”;",
@@ -8673,14 +8611,14 @@
          ]
         },
         {
-         "id": "banking-regulation-1949/s56/2-4/h",
+         "id": "banking-regulation-1949/s56/2/h",
          "kind": "clause",
          "number": "h",
          "text": "for section 11, the following section shall be substituted, namely:— ‘11. Requirement as to minimum paid-up capital and reserves.—(1) Notwithstanding any law relating to co-operative societies for the time being in force, no co-operative bank shall commence or carry on the business of banking in India unless the aggregate value of its paid-up capital and reserves is not less than one lakh of rupees:",
          "pdf_page": 82
         },
         {
-         "id": "banking-regulation-1949/s56/2-4/proviso-1",
+         "id": "banking-regulation-1949/s56/2/proviso-1",
          "kind": "proviso",
          "text": "Provided that nothing in this sub-section shall apply to— (a) any such bank which is carrying on such business at the commencement of the Banking Laws (Application to Co-operative Societies) Act, 1965 (23 of 1965), for a period of three years from such commencement; or (b) to a primary credit society which becomes a primary co-operative bank after such commencement, for a period of two years from the date it so becomes a primary co-operative bank or for such further period not exceeding one year as the Reserve Bank, having regard to the interests of the depositors of the primary co-operative bank, may think fit in any particular case to allow.",
          "pdf_page": 82
@@ -8688,98 +8626,100 @@
        ]
       },
       {
-       "id": "banking-regulation-1949/s56/2-5",
+       "id": "banking-regulation-1949/s56/2-2",
        "kind": "subsection",
        "number": "2",
        "text": "For the purposes of this section, “value” means the real of exchangeable value and not the nominal value which may be shown in the books of the co-operative bank concerned.",
        "pdf_page": 82
       },
       {
-       "id": "banking-regulation-1949/s56/3-3",
+       "id": "banking-regulation-1949/s56/3",
        "kind": "subsection",
        "number": "3",
        "text": "If any dispute arises in computing the aggregate value of the paid-up capital and reserves of any such co-operative bank, a determination thereof by the Reserve Bank shall be final for the purposes of this section.’;",
        "pdf_page": 82,
        "children": [
         {
-         "id": "banking-regulation-1949/s56/3-3/i",
+         "id": "banking-regulation-1949/s56/3/i",
          "kind": "subclause",
          "number": "i",
          "text": "for section 12, the following section shall be substituted, namely:— “12. Issue and regulation of paid-up share capital and securities by co-operative banks.—",
          "pdf_page": 82,
          "amendment_notes": [
           "Subs. by s. 4, ibid., for clause (i) (w.e.f. 1-4-2021)."
+         ],
+         "children": [
+          {
+           "id": "banking-regulation-1949/s56/3/i/1",
+           "kind": "paragraph",
+           "number": "1",
+           "text": "A co-operative bank may, with the prior approval of the Reserve Bank, issue, by way of public issue or private placement,—",
+           "pdf_page": 83,
+           "children": [
+            {
+             "id": "banking-regulation-1949/s56/3/i/1/i",
+             "kind": "paragraph",
+             "number": "i",
+             "text": "equity shares or preference shares or special shares, on face value or at premium; and",
+             "pdf_page": 83
+            },
+            {
+             "id": "banking-regulation-1949/s56/3/i/1/ii",
+             "kind": "paragraph",
+             "number": "ii",
+             "text": "unsecured debentures or bonds or other like securities with initial or original maturity of not less than ten years, to any member of such co-operative bank or any other person residing within its area of operation, subject to such conditions and ceiling, limit or restriction on its issue or subscription or transfer, as may be specified by the Reserve Bank in this behalf.",
+             "pdf_page": 83
+            }
+           ]
+          },
+          {
+           "id": "banking-regulation-1949/s56/3/i/2",
+           "kind": "paragraph",
+           "number": "2",
+           "text": "Save as otherwise provided in this Act,—",
+           "pdf_page": 83,
+           "children": [
+            {
+             "id": "banking-regulation-1949/s56/3/i/2/i",
+             "kind": "paragraph",
+             "number": "i",
+             "text": "no person shall be entitled to demand payment towards surrender of shares issued to him by a co-operative bank; and",
+             "pdf_page": 83
+            },
+            {
+             "id": "banking-regulation-1949/s56/3/i/2/ii",
+             "kind": "paragraph",
+             "number": "ii",
+             "text": "a co-operative bank shall not withdraw or reduce its share capital, except to the extent and subject to such conditions as the Reserve Bank may specify in this behalf.”;",
+             "pdf_page": 83
+            },
+            {
+             "id": "banking-regulation-1949/s56/3/i/2/j",
+             "kind": "paragraph",
+             "number": "j",
+             "text": "for section 18, the following section shall be substituted:— “18. Cash reserve.—(1) Every co-operative bank, not being a co-operative bank for the time being included in the Second Schedule to the Reserve Bank of India Act, 1934 (hereinafter referred to as a “scheduled co-operative Bank”), shall maintain in India by way of cash reserve with itself or by way of balance in a current account with the Reserve Bank or the State Co-operative Bank of the State concerned or by way of net balance in current accounts, or, in the case of a primary co-operative bank, with the central co-operative bank of the district concerned, or in one or more of the aforesaid ways, a sum equivalent to such per cent. of the total of its demand and time liabilities in India, as on the last day of the second preceding fortnight as the Reserve Bank may specify, by notification in the official Gazette, from time to time having regard to the needs for securing the monetary stability in the country and shall submit to the Reserve Bank before the fifteenth day of every month a return showing the amount so held on the last day of the fortnight during a month with particulars of its demand and time liabilities in India on the last day of the fortnight or if the last day of any such fortnight is a public holiday under the Negotiable Instruments Act, 1881 (26 of 1881), at the close of business on the preceding working day.",
+             "pdf_page": 83,
+             "amendment_notes": [
+              "Subs. by Act 1 of 1984, s. 42, for clause (j) (w.e.f. 29-3-1985).",
+              "Subs. by Act 4 of 2013, s. 14, for “State Co-operative Bank” (w.e.f. 18-1-2013).",
+              "Subs. by s. 14, ibid., for “(hereinafter referred to as a “scheduled State Co-operative Bank)” (w.e.f. 18-1-2013).",
+              "Subs. by s. 14, ibid., for “at least three per cent.” (w.e.f. 18-1-2013).",
+              "Subs. by Act 16 of 2025, s. 14, for “last Friday” (w.e.f. 15-12-2025).",
+              "Ins. by Act 4 of 2013, s. 14 (w.e.f. 18-1-2013).",
+              "Subs. by Act 16 of 2025, s. 14, for “alternate Friday” (w.e.f. 15-12-2025).",
+              "Subs. by s. 14, ibid., for “such Fridays or if any such Friday” (w.e.f. 15-12-2025)."
+             ]
+            }
+           ]
+          }
          ]
         }
        ]
       },
       {
-       "id": "banking-regulation-1949/s56/1-4",
-       "kind": "subsection",
-       "number": "1",
-       "text": "A co-operative bank may, with the prior approval of the Reserve Bank, issue, by way of public issue or private placement,—",
-       "pdf_page": 83,
-       "children": [
-        {
-         "id": "banking-regulation-1949/s56/1-4/i",
-         "kind": "subclause",
-         "number": "i",
-         "text": "equity shares or preference shares or special shares, on face value or at premium; and",
-         "pdf_page": 83
-        },
-        {
-         "id": "banking-regulation-1949/s56/1-4/ii",
-         "kind": "subclause",
-         "number": "ii",
-         "text": "unsecured debentures or bonds or other like securities with initial or original maturity of not less than ten years, to any member of such co-operative bank or any other person residing within its area of operation, subject to such conditions and ceiling, limit or restriction on its issue or subscription or transfer, as may be specified by the Reserve Bank in this behalf.",
-         "pdf_page": 83
-        }
-       ]
-      },
-      {
-       "id": "banking-regulation-1949/s56/2-6",
-       "kind": "subsection",
-       "number": "2",
-       "text": "Save as otherwise provided in this Act,—",
-       "pdf_page": 83,
-       "children": [
-        {
-         "id": "banking-regulation-1949/s56/2-6/i",
-         "kind": "subclause",
-         "number": "i",
-         "text": "no person shall be entitled to demand payment towards surrender of shares issued to him by a co-operative bank; and",
-         "pdf_page": 83
-        },
-        {
-         "id": "banking-regulation-1949/s56/2-6/ii",
-         "kind": "subclause",
-         "number": "ii",
-         "text": "a co-operative bank shall not withdraw or reduce its share capital, except to the extent and subject to such conditions as the Reserve Bank may specify in this behalf.”;",
-         "pdf_page": 83
-        },
-        {
-         "id": "banking-regulation-1949/s56/2-6/j",
-         "kind": "clause",
-         "number": "j",
-         "text": "for section 18, the following section shall be substituted:— “18. Cash reserve.—(1) Every co-operative bank, not being a co-operative bank for the time being included in the Second Schedule to the Reserve Bank of India Act, 1934 (hereinafter referred to as a “scheduled co-operative Bank”), shall maintain in India by way of cash reserve with itself or by way of balance in a current account with the Reserve Bank or the State Co-operative Bank of the State concerned or by way of net balance in current accounts, or, in the case of a primary co-operative bank, with the central co-operative bank of the district concerned, or in one or more of the aforesaid ways, a sum equivalent to such per cent. of the total of its demand and time liabilities in India, as on the last day of the second preceding fortnight as the Reserve Bank may specify, by notification in the official Gazette, from time to time having regard to the needs for securing the monetary stability in the country and shall submit to the Reserve Bank before the fifteenth day of every month a return showing the amount so held on the last day of the fortnight during a month with particulars of its demand and time liabilities in India on the last day of the fortnight or if the last day of any such fortnight is a public holiday under the Negotiable Instruments Act, 1881 (26 of 1881), at the close of business on the preceding working day.",
-         "pdf_page": 83,
-         "amendment_notes": [
-          "Subs. by Act 1 of 1984, s. 42, for clause (j) (w.e.f. 29-3-1985).",
-          "Subs. by Act 4 of 2013, s. 14, for “State Co-operative Bank” (w.e.f. 18-1-2013).",
-          "Subs. by s. 14, ibid., for “(hereinafter referred to as a “scheduled State Co-operative Bank)” (w.e.f. 18-1-2013).",
-          "Subs. by s. 14, ibid., for “at least three per cent.” (w.e.f. 18-1-2013).",
-          "Subs. by Act 16 of 2025, s. 14, for “last Friday” (w.e.f. 15-12-2025).",
-          "Ins. by Act 4 of 2013, s. 14 (w.e.f. 18-1-2013).",
-          "Subs. by Act 16 of 2025, s. 14, for “alternate Friday” (w.e.f. 15-12-2025).",
-          "Subs. by s. 14, ibid., for “such Fridays or if any such Friday” (w.e.f. 15-12-2025)."
-         ]
-        }
-       ]
-      },
-      {
-       "id": "banking-regulation-1949/s56/explanation-1",
+       "id": "banking-regulation-1949/s56/explanation-2",
        "kind": "explanation",
-       "text": "In this section and in section 24— (a) “liabilities in India” shall not include— (i) the paid-up capital or the reserves or any credit balance in the profit and loss account of the co-operative bank; (ii) any advance taken from a State Government, the Reserve Bank, the Exim Bank, the Reconstruction Bank, the National Housing Bank, the National Bank , the Small Industries Bank, or from the National Co-operative Development Corporation established under section 3 of the National Co-operative Development Corporation Act, 1962 (26 of 1962) by the co-operative bank; (iii) in the case of a State or Central co-operative bank, also any deposit of money with it representing the reserve fund or any part thereof maintained with it by any other co-operative society within its area of operation, and in the case of a central co-operative bank, also an advance taken by it from the State co-operative bank of the State concerned; (iv) in the case of a primary co-operative bank, also any advance taken by it from the co-operative bank of the State concerned or the central co-operative bank of the district concerned; (v) in the case of any co-operative bank, which has granted an advance against any balance maintained with it, such balance to the extent of the amount outstanding in respect of such advance; and (vi) in the case of any co-operative bank, the amount of any advance or other credit arrangement drawn and availed of against approved securities; (b) “fortnight” shall mean the period from the first day to the fifteenth day of each calendar month or sixteenth day to the last day of each calendar month, both days inclusive; (c) “net balance in current accounts” shall, in relation to a co-operative bank, mean the excess, if any, ofthe aggregate of the credit balances in current account maintained by that co-operative bank with the State Bank of India or a subsidiary bank or a corresponding new bank or IDBI Bank Ltd., over the aggregate of the credit balances in current accounts held by the said banks with such co-operative bank; (d) for the purpose of computation of liabilities, the aggregate of the liabilities of a co-operative bank to the State Bank of India, a subsidiary bank, a corresponding new bank, a Regional Rural Bank, a banking company or any other financial institution notified by the Central Government in this behalf shall be reduced by the aggregate of the liabilities of all such banks and institutions to the co-operative bank; (e) any cash with a co-operative bank or any balance held by a co-operative bank with another bank, shall not, to the extend such cash or such balances represents the balance in, or investment of, Agricultural Credit Stabilisation Fund of such co-operative bank, be deemed to be cash maintained in India.",
+       "text": "In this section and in section 24— (a) “liabilities in India” shall not include— (i) the paid-up capital or the reserves or any credit balance in the profit and loss account of the co-operative bank; (ii) any advance taken from a State Government, the Reserve Bank, the Exim Bank, the Reconstruction Bank, the National Housing Bank, the National Bank , the Small Industries Bank, or from the National Co-operative Development Corporation established under section 3 of the National Co-operative Development Corporation Act, 1962 (26 of 1962) by the co-operative bank; (iii) in the case of a State or Central co-operative bank, also any deposit of money with it representing the reserve fund or any part thereof maintained with it by any other co-operative society within its area of operation, and in the case of a central co-operative bank, also an advance taken by it from the State co-operative bank of the State concerned; (iv) in the case of a primary co-operative bank, also any advance taken by it from the co-operative bank of the State concerned or the central co-operative bank of the district concerned; (v) in the case of any co-operative bank, which has granted an advance against any balance maintained with it, such balance to the extent of the amount outstanding in respect of such advance; and (vi) in the case of any co-operative bank, the amount of any advance or other credit arrangement drawn and availed of against approved securities; (b) “fortnight” shall mean the period from the first day to the fifteenth day of each calendar month or sixteenth day to the last day of each calendar month, both days inclusive; (c) “net balance in current accounts” shall, in relation to a co-operative bank, mean the excess, if any, of the aggregate of the credit balances in current account maintained by that co-operative bank with the State Bank of India or a subsidiary bank or a corresponding new bank or IDBI Bank Ltd., over the aggregate of the credit balances in current accounts held by the said banks with such co-operative bank; (d) for the purpose of computation of liabilities, the aggregate of the liabilities of a co-operative bank to the State Bank of India, a subsidiary bank, a corresponding new bank, a Regional Rural Bank, a banking company or any other financial institution notified by the Central Government in this behalf shall be reduced by the aggregate of the liabilities of all such banks and institutions to the co-operative bank; (e) any cash with a co-operative bank or any balance held by a co-operative bank with another bank, shall not, to the extend such cash or such balances represents the balance in, or investment of, Agricultural Credit Stabilisation Fund of such co-operative bank, be deemed to be cash maintained in India.",
        "pdf_page": 83,
        "amendment_notes": [
         "The words “the Development Bank” omitted by Act 4 of 2013, s. 14 (w.e.f. 18-1-2013).",
@@ -8816,27 +8756,27 @@
        "pdf_page": 85
       },
       {
-       "id": "banking-regulation-1949/s56/2-7",
+       "id": "banking-regulation-1949/s56/2-3",
        "kind": "subsection",
        "number": "2",
        "text": "The Reserve Bank may, for the purposes of this section and section 24, specify from time to time, with reference to any transaction or class of transactions, that such transaction or transactions shall be regarded as liability in India of a co-operative bank, and, if any question arises as to whether any transaction or class of transactions shall be regarded for the purposes of this section and section 24, as liability in India of a co-operative bank, the decision of the Reserve Bank thereon, shall be final.”;",
        "pdf_page": 85,
        "children": [
         {
-         "id": "banking-regulation-1949/s56/2-7/k",
+         "id": "banking-regulation-1949/s56/2-3/k",
          "kind": "clause",
          "number": "k",
          "text": "for section 19, the following section shall be substituted, namely:— “19. Restriction on holding shares in other co-operative societies.—No co-operative bank shall hold shares in any other co-operative society except to such extent and subject to such conditions as the Reserve Bank may specify in that behalf:",
          "pdf_page": 85
         },
         {
-         "id": "banking-regulation-1949/s56/2-7/proviso-1",
+         "id": "banking-regulation-1949/s56/2-3/proviso-1",
          "kind": "proviso",
          "text": "Provided that nothing contained in this section shall apply to— (i) shares acquired through funds provided by the State Government for that purpose; (ii) in the case of a Central co-operative bank, the holding of shares in the State co-operative bank to which it is affiliated; (iii) in the case of a primary co-operative bank, the holding of shares in the Central co-operative bank to which it is affiliated or in the State co-operative bank of the State in which it is registered:",
          "pdf_page": 85
         },
         {
-         "id": "banking-regulation-1949/s56/2-7/proviso-2",
+         "id": "banking-regulation-1949/s56/2-3/proviso-2",
          "kind": "proviso",
          "text": "Provided further that where any shares are held by a co-operative bank in contravention of this section at the commencement of the Banking Laws (Application to Co-operative Societies) Act, 1965 (23 of 1965) the co-operative bank shall without delay report the matter to the Reserve Bank and shall, notwithstanding anything contained in this section, be entitled to hold the shares for such period and on such conditions as the Reserve Bank may specify.”; (m) in section 20A, in sub-section (1),— (i) the words and figures “Notwithstanding anything to the contrary contained in section 293 of the Companies Act, 1956 (1 of 1956),” shall be omitted; (ii) in clause (a), for the words “any of its directors” the words “any of its past or present directors” shall be substituted; (o) in section 22,— (i) for sub-sections (1) and (2), the following sub-sections shall be substituted, namely:— “(1) Save as hereinafter provided, no co-operative society shall carry on banking business in India unless— (b) it is a co-operative bank and holds a licence issued in that behalf by the Reserve Bank, subject to such conditions, if any, as the Reserve Bank may deem fit to impose:",
          "pdf_page": 85,
@@ -8848,13 +8788,13 @@
          ]
         },
         {
-         "id": "banking-regulation-1949/s56/2-7/proviso-3",
+         "id": "banking-regulation-1949/s56/2-3/proviso-3",
          "kind": "proviso",
          "text": "Provided that nothing in this sub-section shall apply to a co-operative society, not being a primary credit society or a co-operative bank carrying on banking business at the commencement of the Banking Laws (Application to Co-operative Societies) Act, 1965 (23 of 1965), for a period of one year from such commencement:",
          "pdf_page": 86
         },
         {
-         "id": "banking-regulation-1949/s56/2-7/proviso-4",
+         "id": "banking-regulation-1949/s56/2-3/proviso-4",
          "kind": "proviso",
          "text": "Provided further that nothing in this sub-section shall apply to a primary credit society carrying on banking business on or before the commencement of the Banking Laws (Amendment) Act, 2012 (4 of 2013), for a period of one year or for such further period not exceeding three years, as the Reserve Bank may, after recording the reasons in writing for so doing, extend.",
          "pdf_page": 86,
@@ -8865,7 +8805,7 @@
        ]
       },
       {
-       "id": "banking-regulation-1949/s56/2-8",
+       "id": "banking-regulation-1949/s56/2-4",
        "kind": "subsection",
        "number": "2",
        "text": "Every co-operative society carrying on business as a co-operative bank at the commencement of the Banking Laws (Application to Co-operative Societies) Act, 1965 (23 of 1965), shall before the expiry of three months from such commencement, every co-operative bank which comes into existence as a result of the division of any other co-operative society carrying on business as a co-operative bank, or the amalgamation of two or more co-operative societies carrying on banking business shall, before the expiry of three months from its so coming into existence, every primary credit society which had become a primary co-operative bank on or before the commencement of the Banking Laws (Amendment) Act, 2012 (4 of 2013), shall before the expiry of three months from the date on which it had become a primary co-operative bank and every co-operative society shall before commencing banking business in India, apply in writing to the Reserve Bank for a licence under this section:",
@@ -8877,7 +8817,7 @@
        ],
        "children": [
         {
-         "id": "banking-regulation-1949/s56/2-8/proviso-1",
+         "id": "banking-regulation-1949/s56/2-4/proviso-1",
          "kind": "proviso",
          "text": "Provided that nothing in clause (b) of sub-section (1) shall be deemed to prohibit— (i) a co-operative society carrying on business as a co-operative bank at the commencement of the Banking Laws (Application to Co-operative Societies) Act, 1965 (23 of 1965); or (ii) a co-operative bank which has come into existence as a result of the division of any other co-operative society carrying on business as a co-operative bank, or the amalgamation of two or more co-operative societies carrying on banking business at the commencement of the Banking Laws (Application to Co-operative Societies) Act, 1965 (23 of 1965) or at any time thereafter; from carrying on banking business until it is granted a licence in pursuance of this section or is, by a notice in writing, notified by the Reserve Bank that the licence cannot be granted to it.”; (ii) sub-section (3A) shall be omitted; (iii) in sub-section (4), in clause (iii), the words, brackets, figure and letter “and sub-section (3A)” shall be omitted; 22A. Validation of licences granted by Reserve Bank to multi-State co-operative societies.— Notwithstanding anything contained in any law or, judgment delivered or decree or order of any court made,— (a) no licence, granted to a multi-State co-operative society by the Reserve Bank under section 22, which was subsisting on the date of commencement of the Banking Regulation (Amendment) and Miscellaneous Provisions Act, 2004 (24 of 2004), shall be invalid or be deemed ever to have been invalid merely by the reason of such judgment, decree or order; (b) every licence, granted to a multi-State co-operative society by the Reserve Bank under section 22, which was subsisting on the date of commencement of the Banking Regulation (Amendment) and Miscellaneous Provisions Act, 2004 (24 of 2004), shall be valid and be deemed always to have been validly granted in accordance with law; (c) a multi-State co-operative society whose application for grant of licence for carrying on banking business was pending with the Reserve Bank on the date of commencement of the Banking Regulation (Amendment) and Miscellaneous Provisions Act, 2004 (24 of 2004) shall be eligible to carry on banking business until it is granted a licence in pursuance of section 22 or is, by a notice in writing notified by the Reserve Bank that the licence cannot be granted to it; (q) in section 24,— (iii) in sub-section (3), for the proviso, the following proviso shall be substituted, namely:— “Provided that every co-operative bank, other than a primary co-operative bank, shall also furnish within the said period, a copy of the said return to the National Bank.”; (qq) after section 24, the following section shall be inserted, namely:— “24A. Power to exempt.—Without prejudice to the provisions of section 53, the Reserve Bank may, by notification in the Official Gazette, declare that, for such period and subject to such conditions as may be specified in such notification the whole or any part of the provisions of section 18 or section 24, as may be specified therein, shall not apply to any co-operative bank or class of co-operative banks, with reference to all or any of the offices of such co-operative bank or banks, or with reference to the whole or any part of the assets and liabilities of such co-operative bank or banks; (ri) in the second proviso to section 26, for the expression “regional rural Bank” the expression “co-operative bank, other than a primary cooperative bank” shall be substituted; (rii) in section 27, for sub-section (3), the following sub-section shall be substituted, namely:— “(3) Every co-operative bank, other than a primary co-operative bank, shall submit a copy of the return which it submits to the Reserve Bank, under sub-section (1) also to the National Bank and the powers exercisable by the Reserve Bank under sub-section (2) may also be exercised by the National Bank in relation to co-operative banks, other than primary co-operative banks.”; (s) for section 29, the following section shall be substituted, namely:— “29. Accounts and balance-sheet.—(1) At the expiration of each year ending with the 30th day of June or at the expiration of a period of twelve months ending with such date as the Central Government may, by notification in the Official Gazette, specify in this behalf, every co-operative bank, in respect of all business transacted by it, shall prepare with reference to that year or the period a balance-sheet and profit and loss account as on the last working day of the year or the period in the Forms set out in the Third Schedule or as near thereto as circumstances admit.",
          "pdf_page": 86,
@@ -8904,21 +8844,21 @@
        ]
       },
       {
-       "id": "banking-regulation-1949/s56/2-9",
+       "id": "banking-regulation-1949/s56/2-5",
        "kind": "subsection",
        "number": "2",
        "text": "The balance-sheet and profit and loss account shall be signed by the manager or the principal officer of the bank and where there are more than three directors of the bank, by at least three of those directors, or where there are not more than three directors, by all the directors.",
        "pdf_page": 88
       },
       {
-       "id": "banking-regulation-1949/s56/3-4",
+       "id": "banking-regulation-1949/s56/3-2",
        "kind": "subsection",
        "number": "3",
        "text": "The Central Government, after giving not less than three months’ notice of its intention so to do by a notification in the Official Gazette, may from time to time by a like notification amend the Forms set out in the Third Schedule:",
        "pdf_page": 88,
        "children": [
         {
-         "id": "banking-regulation-1949/s56/3-4/proviso-1",
+         "id": "banking-regulation-1949/s56/3-2/proviso-1",
          "kind": "proviso",
          "text": "Provided that with a view to facilitating the transition from one period of accounting to another period of accounting under this sub-section, the Central Government may, by order published in the Official Gazette, make such provisions as it considers necessary or expedient for the preparation of, or for other matters relating to, the balance-sheet or profit and loss account in respect of the concerned year or period, as the case may be. (t) in section 31,— (ii) for the second proviso, the following proviso shall be substituted, namely:— “Provided further that a co-operative bank, other than a primary co-operative bank shall furnish such returns also to the National Bank.”; (w) in section 35,— (i) in sub-section (1),— (a) for the words and figures “section 235 of the Companies Act, 1956 (1 of 1956)”, the words “any law relating to co-operative societies for the time being in force” shall be substituted; (b) the following proviso shall be inserted at the end, namely:— “Provided that the Reserve Bank may, if it considers it necessary or expedient so to do, cause an inspection to be made of a primary co-operative bank under this sub-section by one or more officers of a State co-operative bank in the State in which such primary co-operative bank is registered.”; (ii) in sub-section (4), clause (b) shall be omitted; (iii) after sub-section (4), the following sub-section shall be inserted, namely:— “(4A) Without prejudice to the provisions of sub-section (4), the Reserve Bank may, if it considers it necessary or expedient so to do supply a copy of the report on any inspection or scrutiny to the State co-operative bank and the Registrar of co-operative societies of the State in which the bank which has been inspected or whose affairs have been scrutinised is registered.”; (iv) in sub-section (6), for the expressions “regional rural banks” and “regional rural bank”, wherever they occur, the expressions “co-operative banks other than primary co-operative banks” and “co-operative bank other than a primary co-operative bank” shall, respectively be substituted; (v) the Explanation shall be omitted; (zaa) after section 36AA of the principal Act, the following sections shall be inserted, namely:— “36AAA.—Supersession of Board of directors of a co-operative bank.—(1) Where the Reserve Bank is satisfied that in the public interest or for preventing the affairs of a co-operative bank being conducted in a manner detrimental to the interest of the depositors or of the co-operative bank or for securing the proper management of the co-operative bank, it is necessary so to do, the Reserve Bank may, for reasons to be recorded in writing, by order, supersede the Board of directors of such co-operative bank for a period not exceeding five years as may be specified in the order, which may be extended from time to time, so, however, that total period shall not exceed five years;",
          "pdf_page": 88,
@@ -8946,7 +8886,7 @@
          ]
         },
         {
-         "id": "banking-regulation-1949/s56/3-4/proviso-2",
+         "id": "banking-regulation-1949/s56/3-2/proviso-2",
          "kind": "proviso",
          "text": "Provided that in the case of a co-operative bank registered with the Registrar of Co-operative Societies of a State, the Reserve Bank shall issue such order in consultation with the concerned State Government seeking its comments, if any, within such period as the Reserve Bank may specify.",
          "pdf_page": 89,
@@ -8957,7 +8897,7 @@
        ]
       },
       {
-       "id": "banking-regulation-1949/s56/2-10",
+       "id": "banking-regulation-1949/s56/2-6",
        "kind": "subsection",
        "number": "2",
        "text": "The Reserve Bank may, on supersession of the Board of directors of the co-operative bank under sub-section (1) appoint an Administrator for such period as it may determine.",
@@ -8967,7 +8907,7 @@
        ]
       },
       {
-       "id": "banking-regulation-1949/s56/3-5",
+       "id": "banking-regulation-1949/s56/3-3",
        "kind": "subsection",
        "number": "3",
        "text": "The Reserve Bank may issue such directions to the Administrator as it may deem appropriate and the Administrator shall be bound to follow such directions.",
@@ -8994,7 +8934,7 @@
          "id": "banking-regulation-1949/s56/4/b",
          "kind": "clause",
          "number": "b",
-         "text": "all the powers, functions and duties which may, by or under the provisions of the Multi-State Co-operative Societies Act, 2002 (39 of 2002) or this Act or any other law for the time being in force, be exercised and discharged by or on behalf of the Board ofdirectors of such a co-operative bank or by a resolution passed in general meeting of such co-operative bank, shall, until the Board of directors of such co-operative bank is reconstituted, be exercised and discharged by the Administrator appointed by the Reserve Bank under sub-section (2):",
+         "text": "all the powers, functions and duties which may, by or under the provisions of the Multi-State Co-operative Societies Act, 2002 (39 of 2002) or this Act or any other law for the time being in force, be exercised and discharged by or on behalf of the Board of directors of such a co-operative bank or by a resolution passed in general meeting of such co-operative bank, shall, until the Board of directors of such co-operative bank is reconstituted, be exercised and discharged by the Administrator appointed by the Reserve Bank under sub-section (2):",
          "pdf_page": 90,
          "amendment_notes": [
           "Subs. by Act 39 of 2020, s. 4, for “multi-State co-operative bank” (w.e.f. 1-4-2021)."
@@ -9150,23 +9090,14 @@
          "id": "banking-regulation-1949/s56/10/zj",
          "kind": "clause",
          "number": "zj",
-         "text": "after section 53, the following section shall be inserted, namely:— “53A. Powers to exempt co-operative banks in certain cases.—Notwithstanding anything contained in any other provisions of this Act, the Reserve Bank may, from time to time, on being satisfied that it is necessary so to do, declare, by notification in the Official Gazette, that the provisions of item (iii) of clause (b) of sub-section (1) and sub-section (2), of section 10, clause (a) of sub-section (2) of section 10A, sub-section",
+         "text": "after section 53, the following section shall be inserted, namely:— “53A. Powers to exempt co-operative banks in certain cases.—Notwithstanding anything contained in any other provisions of this Act, the Reserve Bank may, from time to time, on being satisfied that it is necessary so to do, declare, by notification in the Official Gazette, that the provisions of item (iii) of clause (b) of sub-section (1) and sub-section (2), of section 10, clause (a) of sub-section (2) of section 10A, sub-section (1A) of section 10B and clause (b) of sub-section (1) of section 35B of this Act shall not apply to a co-operative bank or class of co-operative banks, either generally or for such period as may be specified therein, subject to such conditions, limitations or restrictions as it may think fit to impose.”,",
          "pdf_page": 91,
          "amendment_notes": [
           "Subs. by s. 4, ibid., for clause (zj) (w.e.f. 1-4-2021)."
          ]
-        }
-       ]
-      },
-      {
-       "id": "banking-regulation-1949/s56/1a-2",
-       "kind": "subsection",
-       "number": "1A",
-       "text": "of section 10B and clause (b) of sub-section (1) of section 35B of this Act shall not apply to a co-operative bank or class of co-operative banks, either generally or for such period as may be specified therein, subject to such conditions, limitations or restrictions as it may think fit to impose.”,",
-       "pdf_page": 91,
-       "children": [
+        },
         {
-         "id": "banking-regulation-1949/s56/1a-2/zji",
+         "id": "banking-regulation-1949/s56/10/zji",
          "kind": "clause",
          "number": "zji",
          "text": "in section 54, after the expression “Reserve Bank”, wherever it occurs, the expression “or the National Bank” shall be inserted;",
@@ -9176,7 +9107,7 @@
          ]
         },
         {
-         "id": "banking-regulation-1949/s56/1a-2/zk",
+         "id": "banking-regulation-1949/s56/10/zk",
          "kind": "clause",
          "number": "zk",
          "text": "for section 55 and the First Schedule, the following section shall be substituted, namely:— “55. Act 18 of 1891 and Act 46 of 1949 to apply in relation to co-operative banks.—(1) The Bankers’ Books Evidence Act, 1891(18 of 1891) shall apply in relation to a co-operative bank as it applies in relation to a bank as defined in section 2 of that Act.",
@@ -9185,21 +9116,21 @@
        ]
       },
       {
-       "id": "banking-regulation-1949/s56/2-11",
+       "id": "banking-regulation-1949/s56/2-7",
        "kind": "subsection",
        "number": "2",
        "text": "The Banking Companies (Legal Practitioners’ Clients’ Accounts) Act, 1949 (46 of 1949) (shall apply in relation to a co-operative bank as it applies in relation to a banking company as defined in section 2 of that Act.”;",
        "pdf_page": 91,
        "children": [
         {
-         "id": "banking-regulation-1949/s56/2-11/zl",
+         "id": "banking-regulation-1949/s56/2-7/zl",
          "kind": "clause",
          "number": "zl",
          "text": "for the Third Schedule and the Fourth Schedule, the following Schedule shall be substituted, namely:— “THE THIRD SCHEDULE (see section 29) FORM A FORM OF BALANCE-SHEET CAPITAL AND LIABILITIES PROPERTY AND ASSETS Rs. P. Rs. P Rs. .P. Rs. P. CAPITAL AND LIABILITIES PROPERTY AND ASSETS",
          "pdf_page": 92,
          "children": [
           {
-           "id": "banking-regulation-1949/s56/2-11/zl/iii",
+           "id": "banking-regulation-1949/s56/2-7/zl/iii",
            "kind": "subclause",
            "number": "iii",
            "text": "Current deposits……….. (a) Government and other approved",
@@ -9208,35 +9139,35 @@
          ]
         },
         {
-         "id": "banking-regulation-1949/s56/2-11/a",
+         "id": "banking-regulation-1949/s56/2-7/a",
          "kind": "clause",
          "number": "a",
          "text": "Individuals**……………………….. securities",
          "pdf_page": 93
         },
         {
-         "id": "banking-regulation-1949/s56/2-11/b",
+         "id": "banking-regulation-1949/s56/2-7/b",
          "kind": "clause",
          "number": "b",
          "text": "Central co-operative banks………….. (b) Other tangible securities@",
          "pdf_page": 93
         },
         {
-         "id": "banking-regulation-1949/s56/2-11/c",
+         "id": "banking-regulation-1949/s56/2-7/c",
          "kind": "clause",
          "number": "c",
          "text": "Other societies……………………… Of the advances, amount due",
          "pdf_page": 93,
          "children": [
           {
-           "id": "banking-regulation-1949/s56/2-11/c/iv",
+           "id": "banking-regulation-1949/s56/2-7/c/iv",
            "kind": "subclause",
            "number": "iv",
            "text": "Money at call and short notice…………. from individuals †.................... 5. BORROWINGS†: Of the advances, amount Rs. P. Rs. P",
            "pdf_page": 93
           },
           {
-           "id": "banking-regulation-1949/s56/2-11/c/i",
+           "id": "banking-regulation-1949/s56/2-7/c/i",
            "kind": "subclause",
            "number": "i",
            "text": "From the Reserve Bank of India Rs. P. Rs. P overdue:...................................... the National Bank/State/Central Considered bad and doubtful of co-operative bank: recovery....................................",
@@ -9248,21 +9179,21 @@
          ]
         },
         {
-         "id": "banking-regulation-1949/s56/2-11/a-2",
+         "id": "banking-regulation-1949/s56/2-7/a-2",
          "kind": "clause",
          "number": "a",
          "text": "Short-term loans, cash credits and (iii) long-term loans overdrafts……….. Of which secured against: Of which secured against: (a) government and other approved",
          "pdf_page": 93,
          "children": [
           {
-           "id": "banking-regulation-1949/s56/2-11/a-2/a",
+           "id": "banking-regulation-1949/s56/2-7/a-2/a",
            "kind": "paragraph",
            "number": "A",
            "text": "Government and other approved securities………………… securities. (b) other tangible securities@",
            "pdf_page": 93
           },
           {
-           "id": "banking-regulation-1949/s56/2-11/a-2/b",
+           "id": "banking-regulation-1949/s56/2-7/a-2/b",
            "kind": "paragraph",
            "number": "B",
            "text": "Other tangible securities@................... Of the advances, amount due from",
@@ -9271,21 +9202,21 @@
          ]
         },
         {
-         "id": "banking-regulation-1949/s56/2-11/b-2",
+         "id": "banking-regulation-1949/s56/2-7/b-2",
          "kind": "clause",
          "number": "b",
          "text": "Medium-term loans of which secured individuals..................... against: Of the advances, amount overdue:",
          "pdf_page": 93,
          "children": [
           {
-           "id": "banking-regulation-1949/s56/2-11/b-2/a",
+           "id": "banking-regulation-1949/s56/2-7/b-2/a",
            "kind": "paragraph",
            "number": "A",
            "text": "Government and other approved Considered bad and doubtful of securities. recovery………………",
            "pdf_page": 93
           },
           {
-           "id": "banking-regulation-1949/s56/2-11/b-2/b",
+           "id": "banking-regulation-1949/s56/2-7/b-2/b",
            "kind": "paragraph",
            "number": "B",
            "text": "Other tangible securities@....................... 7. INTEREST RECEIVABLE:",
@@ -9294,51 +9225,44 @@
          ]
         },
         {
-         "id": "banking-regulation-1949/s56/2-11/c-2",
+         "id": "banking-regulation-1949/s56/2-7/c-2",
          "kind": "clause",
          "number": "c",
-         "text": "Long-term loans Of which overdue Of which secured against: Considered bad and doubtful of",
+         "text": "Long-term loans Of which overdue Of which secured against: Considered bad and doubtful of (A) Government and other approved recovery securities 8. BILLS RECEIVABLE BEING",
          "pdf_page": 93,
          "children": [
           {
-           "id": "banking-regulation-1949/s56/2-11/c-2/a",
-           "kind": "paragraph",
-           "number": "A",
-           "text": "Government and other approved recovery securities 8. BILLS RECEIVABLE BEING",
-           "pdf_page": 93
-          },
-          {
-           "id": "banking-regulation-1949/s56/2-11/c-2/b",
+           "id": "banking-regulation-1949/s56/2-7/c-2/b",
            "kind": "paragraph",
            "number": "B",
            "text": "Other tangible securities@........................ BILLS FOR COLLECTION AS",
            "pdf_page": 93
           },
           {
-           "id": "banking-regulation-1949/s56/2-11/c-2/ii",
+           "id": "banking-regulation-1949/s56/2-7/c-2/ii",
            "kind": "subclause",
            "number": "ii",
-           "text": "From the State Bank ofIndia per contra………………….",
+           "text": "From the State Bank of India per contra………………….",
            "pdf_page": 93
           }
          ]
         },
         {
-         "id": "banking-regulation-1949/s56/2-11/a-3",
+         "id": "banking-regulation-1949/s56/2-7/a-3",
          "kind": "clause",
          "number": "a",
          "text": "Short-term loans, cash credits and 9. BRANCH ADJUSTMENTS…... overdrafts……………………. 10. PREMISES LESS Of which secured against: DEPRECIATION……...",
          "pdf_page": 93,
          "children": [
           {
-           "id": "banking-regulation-1949/s56/2-11/a-3/a",
+           "id": "banking-regulation-1949/s56/2-7/a-3/a",
            "kind": "paragraph",
            "number": "A",
            "text": "Government and other approved 111. FURNITURE AND FIXTURES securities. LESS DEPRECIATION.",
            "pdf_page": 93
           },
           {
-           "id": "banking-regulation-1949/s56/2-11/a-3/b",
+           "id": "banking-regulation-1949/s56/2-7/a-3/b",
            "kind": "paragraph",
            "number": "B",
            "text": "Other tangible securities@.................... 12. OTHER ASSETS (to be",
@@ -9347,21 +9271,21 @@
          ]
         },
         {
-         "id": "banking-regulation-1949/s56/2-11/b-3",
+         "id": "banking-regulation-1949/s56/2-7/b-3",
          "kind": "clause",
          "number": "b",
          "text": "Medium-term loans Of which secured specified)……………………. against 13. NON-BANKING ASSETS",
          "pdf_page": 93,
          "children": [
           {
-           "id": "banking-regulation-1949/s56/2-11/b-3/a",
+           "id": "banking-regulation-1949/s56/2-7/b-3/a",
            "kind": "paragraph",
            "number": "A",
            "text": "Government and other approved ACQUIRED IN securities SATISFACTION OF CLAIMS",
            "pdf_page": 93
           },
           {
-           "id": "banking-regulation-1949/s56/2-11/b-3/b",
+           "id": "banking-regulation-1949/s56/2-7/b-3/b",
            "kind": "paragraph",
            "number": "B",
            "text": "Other tangible securities@ (stating mode of valuation)…….",
@@ -9370,28 +9294,28 @@
          ]
         },
         {
-         "id": "banking-regulation-1949/s56/2-11/c-3",
+         "id": "banking-regulation-1949/s56/2-7/c-3",
          "kind": "clause",
          "number": "c",
          "text": "Long-term loans Of which secured 14. PROFIT AND LOSS ………… against:",
          "pdf_page": 93,
          "children": [
           {
-           "id": "banking-regulation-1949/s56/2-11/c-3/a",
+           "id": "banking-regulation-1949/s56/2-7/c-3/a",
            "kind": "paragraph",
            "number": "A",
            "text": "Government and other approved securities.",
            "pdf_page": 93
           },
           {
-           "id": "banking-regulation-1949/s56/2-11/c-3/b",
+           "id": "banking-regulation-1949/s56/2-7/c-3/b",
            "kind": "paragraph",
            "number": "B",
            "text": "Other tangible securities@.................... CAPITAL AND LIABILITIES PROPERTY AND ASSETS Rs. P. Rs. P Rs. P. Rs. P",
            "pdf_page": 93
           },
           {
-           "id": "banking-regulation-1949/s56/2-11/c-3/iii",
+           "id": "banking-regulation-1949/s56/2-7/c-3/iii",
            "kind": "subclause",
            "number": "iii",
            "text": "From the State Government",
@@ -9400,21 +9324,21 @@
          ]
         },
         {
-         "id": "banking-regulation-1949/s56/2-11/a-4",
+         "id": "banking-regulation-1949/s56/2-7/a-4",
          "kind": "clause",
          "number": "a",
          "text": "Short-term loans Of which secured against",
          "pdf_page": 94,
          "children": [
           {
-           "id": "banking-regulation-1949/s56/2-11/a-4/a",
+           "id": "banking-regulation-1949/s56/2-7/a-4/a",
            "kind": "paragraph",
            "number": "A",
            "text": "Government and other approved securities.",
            "pdf_page": 94
           },
           {
-           "id": "banking-regulation-1949/s56/2-11/a-4/b",
+           "id": "banking-regulation-1949/s56/2-7/a-4/b",
            "kind": "paragraph",
            "number": "B",
            "text": "Other tangible securities@................",
@@ -9423,21 +9347,21 @@
          ]
         },
         {
-         "id": "banking-regulation-1949/s56/2-11/b-4",
+         "id": "banking-regulation-1949/s56/2-7/b-4",
          "kind": "clause",
          "number": "b",
          "text": "Medium-term loans Of which secured against:",
          "pdf_page": 94,
          "children": [
           {
-           "id": "banking-regulation-1949/s56/2-11/b-4/a",
+           "id": "banking-regulation-1949/s56/2-7/b-4/a",
            "kind": "paragraph",
            "number": "A",
            "text": "Government and other approved securities…..",
            "pdf_page": 94
           },
           {
-           "id": "banking-regulation-1949/s56/2-11/b-4/b",
+           "id": "banking-regulation-1949/s56/2-7/b-4/b",
            "kind": "paragraph",
            "number": "B",
            "text": "Other tangible securities@............",
@@ -9446,70 +9370,70 @@
          ]
         },
         {
-         "id": "banking-regulation-1949/s56/2-11/c-4",
+         "id": "banking-regulation-1949/s56/2-7/c-4",
          "kind": "clause",
          "number": "c",
          "text": "Long-term loans Of which secured against:",
          "pdf_page": 94,
          "children": [
           {
-           "id": "banking-regulation-1949/s56/2-11/c-4/a",
+           "id": "banking-regulation-1949/s56/2-7/c-4/a",
            "kind": "paragraph",
            "number": "A",
            "text": "Government and other approved securities.",
            "pdf_page": 94
           },
           {
-           "id": "banking-regulation-1949/s56/2-11/c-4/b",
+           "id": "banking-regulation-1949/s56/2-7/c-4/b",
            "kind": "paragraph",
            "number": "B",
            "text": "Other tangible securities@...............",
            "pdf_page": 94
           },
           {
-           "id": "banking-regulation-1949/s56/2-11/c-4/iv",
+           "id": "banking-regulation-1949/s56/2-7/c-4/iv",
            "kind": "subclause",
            "number": "iv",
            "text": "Loan from other sources (source and security to be specified) 6.BILLS FOR COLLECTION BEING BILLS RECEIVABLE As per contra ………………… 7. BRANCH ADJUSTMENTS…………….. 8. OVERDUE INTEREST RESERVE……. 9. INTEREST PAYABLE ……………. 10. OTHER LIABILITIES",
            "pdf_page": 94
           },
           {
-           "id": "banking-regulation-1949/s56/2-11/c-4/i",
+           "id": "banking-regulation-1949/s56/2-7/c-4/i",
            "kind": "subclause",
            "number": "i",
            "text": "Bills payable………….",
            "pdf_page": 94
           },
           {
-           "id": "banking-regulation-1949/s56/2-11/c-4/ii",
+           "id": "banking-regulation-1949/s56/2-7/c-4/ii",
            "kind": "subclause",
            "number": "ii",
            "text": "Unclaimed dividends………….",
            "pdf_page": 94
           },
           {
-           "id": "banking-regulation-1949/s56/2-11/c-4/iii",
+           "id": "banking-regulation-1949/s56/2-7/c-4/iii",
            "kind": "subclause",
            "number": "iii",
            "text": "Suspense. . . . . ..",
            "pdf_page": 94
           },
           {
-           "id": "banking-regulation-1949/s56/2-11/c-4/iv-2",
+           "id": "banking-regulation-1949/s56/2-7/c-4/iv-2",
            "kind": "subclause",
            "number": "iv",
            "text": "Sundries . . . . . .. 11. PROFIT AND LOSS Profit as per last balance-sheet Less appropriations Add profit for the year brought from the Profit and Loss Account Total . . . . . . . . CONTINGENT LIABILITIES",
            "pdf_page": 94
           },
           {
-           "id": "banking-regulation-1949/s56/2-11/c-4/i-2",
+           "id": "banking-regulation-1949/s56/2-7/c-4/i-2",
            "kind": "subclause",
            "number": "i",
            "text": "Outstanding liabilities for guarantees Total . . . . . . . issued…………………..",
            "pdf_page": 94
           },
           {
-           "id": "banking-regulation-1949/s56/2-11/c-4/ii-2",
+           "id": "banking-regulation-1949/s56/2-7/c-4/ii-2",
            "kind": "subclause",
            "number": "ii",
            "text": "Others ………….. . Total. . . . . .. NOTES *“Fixed deposits” will include reserve fund deposits of societies, employees provident fund deposits, staff security deposits, recurring deposits, cash certificates, etc. FORM B FORM OF PROFIT AND LOSS ACCOUNT Profit and loss account for the year ended EXPENDITURE INCOME Rs. P. Rs. P. Rs. P. Rs. P. 1. Interest on deposits, borrowings, etc. . . . 1. Interest and discount. . . . 2. Salaries and allowances and provident fund. 2. Commission, exchange and . . . . . . . . . brokerage . . . . . . . . . 3. Directors and local committee members’ 3. Subsidies and donations. . . fees and allowances. 4. Income from non-banking 4. Rent, taxes, insurance, lighting, etc. . . assets and profit from sale of or dealing with such assets. . 5. Law charges. . . . . . . 5. Other receipts. . . . . . . 6. Postage, telegrams and telephone Charges……. 6. Loss (if any). . . . . . . . 7. Auditor’s fees . . . . . . . 8. Depreciation on and repairs in property 9. Stationery, printing and advertisement, etc……….. 10. Loss from sale of or dealing with non-banking assets. . . . . . . 11. Other expenditure . . . . . . 12. Balance of profit . . . . . . Total. . . . . . . . Total . . . . . . . General Instructions.—The corresponding figures (to the nearest rupee, if so desired) for the year immediately preceding the year to which the profit and loss account relates should be shown in separate columns.”.",
@@ -9645,7 +9569,7 @@
    "id": "banking-regulation-1949/sch2",
    "kind": "schedule",
    "number": "2",
-   "text": "THE SECOND SCHEDULE.—[Repeals] Rep. by the Repealing and Amending Act, 1957 (36 of1957), s. 52 and ISch. (w.e.f. 17-9-1957).",
+   "text": "THE SECOND SCHEDULE.—[Repeals] Rep. by the Repealing and Amending Act, 1957 (36 of 1957), s. 52 and ISch. (w.e.f. 17-9-1957).",
    "pdf_page": 98,
    "status": "omitted"
   },
@@ -9850,16 +9774,9 @@
    "id": "banking-regulation-1949/sch8",
    "kind": "schedule",
    "number": "8",
-   "text": "As on 31-3— As on 31-3— (current year) (previous year) I. Investments in India in",
+   "text": "As on 31-3— As on 31-3— (current year) (previous year) I. Investments in India in (i) Government Securities",
    "pdf_page": 103,
    "children": [
-    {
-     "id": "banking-regulation-1949/sch8/i",
-     "kind": "subclause",
-     "number": "i",
-     "text": "Government Securities",
-     "pdf_page": 103
-    },
     {
      "id": "banking-regulation-1949/sch8/ii",
      "kind": "subclause",
@@ -9892,14 +9809,7 @@
      "id": "banking-regulation-1949/sch8/vi",
      "kind": "subclause",
      "number": "vi",
-     "text": "Others (to be specified) ____________ ____________ TOTAL : II. Investments outside India in",
-     "pdf_page": 103
-    },
-    {
-     "id": "banking-regulation-1949/sch8/i-2",
-     "kind": "subclause",
-     "number": "i",
-     "text": "Government securities (Including local authorities)",
+     "text": "Others (to be specified) ____________ ____________ TOTAL : II. Investments outside India in (i) Government securities (Including local authorities)",
      "pdf_page": 103
     },
     {

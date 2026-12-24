@@ -661,14 +661,14 @@
          "id": "bihar-value-added-tax-2005/s2/o/i",
          "kind": "subclause",
          "number": "i",
-         "text": "for the purposes of levy of tax on sales, in respect of sale ofgoods, aggregate of sale prices received or receivable by a dealer on sales and includes sale of goods made outside the State of Bihar or in the course of inter-State trade or commerce or export but does not include sale price of goods which have borne the incidence of tax on purchases under sections 4 and 5;",
+         "text": "for the purposes of levy of tax on sales, in respect of sale of goods, aggregate of sale prices received or receivable by a dealer on sales and includes sale of goods made outside the State of Bihar or in the course of inter-State trade or commerce or export but does not include sale price of goods which have borne the incidence of tax on purchases under sections 4 and 5;",
          "pdf_page": 9
         },
         {
          "id": "bihar-value-added-tax-2005/s2/o/ii",
          "kind": "subclause",
          "number": "ii",
-         "text": "for the purposes of levy of tax on purchase, aggregate of purchase prices paid or payable by a dealer during any given period in respect ofpurchase of goods or class or description of goods which are liable to tax under sections 4 and 5; and",
+         "text": "for the purposes of levy of tax on purchase, aggregate of purchase prices paid or payable by a dealer during any given period in respect of purchase of goods or class or description of goods which are liable to tax under sections 4 and 5; and",
          "pdf_page": 10
         },
         {
@@ -692,7 +692,7 @@
        "id": "bihar-value-added-tax-2005/s2/p",
        "kind": "clause",
        "number": "p",
-       "text": "“importer” means a dealer who brings any goods into the State ofBihar or to whom any goods are despatched from any place outside the State of Bihar;",
+       "text": "“importer” means a dealer who brings any goods into the State of Bihar or to whom any goods are despatched from any place outside the State of Bihar;",
        "pdf_page": 10
       },
       {
@@ -700,28 +700,30 @@
        "kind": "clause",
        "number": "q",
        "text": "“input” means goods (excluding goods specified in Schedule IV) purchased in the course of business—",
-       "pdf_page": 10
-      },
-      {
-       "id": "bihar-value-added-tax-2005/s2/a-2",
-       "kind": "clause",
-       "number": "a",
-       "text": "for re-sale;",
-       "pdf_page": 10
-      },
-      {
-       "id": "bihar-value-added-tax-2005/s2/b-2",
-       "kind": "clause",
-       "number": "b",
-       "text": "for use in manufacture of goods including packing materials;",
-       "pdf_page": 10
-      },
-      {
-       "id": "bihar-value-added-tax-2005/s2/c-2",
-       "kind": "clause",
-       "number": "c",
-       "text": "for use as capital goods as defined in clause (e);",
-       "pdf_page": 10
+       "pdf_page": 10,
+       "children": [
+        {
+         "id": "bihar-value-added-tax-2005/s2/q/a",
+         "kind": "paragraph",
+         "number": "a",
+         "text": "for re-sale;",
+         "pdf_page": 10
+        },
+        {
+         "id": "bihar-value-added-tax-2005/s2/q/b",
+         "kind": "paragraph",
+         "number": "b",
+         "text": "for use in manufacture of goods including packing materials;",
+         "pdf_page": 10
+        },
+        {
+         "id": "bihar-value-added-tax-2005/s2/q/c",
+         "kind": "paragraph",
+         "number": "c",
+         "text": "for use as capital goods as defined in clause (e);",
+         "pdf_page": 10
+        }
+       ]
       },
       {
        "id": "bihar-value-added-tax-2005/s2/r",
@@ -806,7 +808,7 @@
          "id": "bihar-value-added-tax-2005/s2/z/i",
          "kind": "subclause",
          "number": "i",
-         "text": "any amount charged for anything done by the vendor in respect ofthe goods at the time of, or before, the delivery thereof;",
+         "text": "any amount charged for anything done by the vendor in respect of the goods at the time of, or before, the delivery thereof;",
          "pdf_page": 10
         },
         {
@@ -841,7 +843,7 @@
          "id": "bihar-value-added-tax-2005/s2/z/vi",
          "kind": "subclause",
          "number": "vi",
-         "text": "taxes or duties under any law for the time being in force (other than tax paid or payable under this Act) by whatever name called, ifany;",
+         "text": "taxes or duties under any law for the time being in force (other than tax paid or payable under this Act) by whatever name called, if any;",
          "pdf_page": 10
         },
         {
@@ -855,7 +857,7 @@
          "id": "bihar-value-added-tax-2005/s2/z/viii",
          "kind": "subclause",
          "number": "viii",
-         "text": "the amount paid or payable by the purchaser by way of non-refundable deposit, whether by way of a separate agreement or not, in connection with or incidental or ancillary to, the said purchase ofgoods;",
+         "text": "the amount paid or payable by the purchaser by way of non-refundable deposit, whether by way of a separate agreement or not, in connection with or incidental or ancillary to, the said purchase of goods;",
          "pdf_page": 11
         }
        ]
@@ -913,7 +915,7 @@
          "id": "bihar-value-added-tax-2005/s2/zc/v",
          "kind": "subclause",
          "number": "v",
-         "text": "a supply of goods by any unincorporated association or body ofpersons to a member thereof for cash, deferred payment or other valuable consideration;",
+         "text": "a supply of goods by any unincorporated association or body of persons to a member thereof for cash, deferred payment or other valuable consideration;",
          "pdf_page": 11
         },
         {
@@ -936,7 +938,7 @@
          "id": "bihar-value-added-tax-2005/s2/zd/i",
          "kind": "subclause",
          "number": "i",
-         "text": "any amount charged for anything done by the vendor in respect ofthe goods at the time of, or before, the delivery thereof;",
+         "text": "any amount charged for anything done by the vendor in respect of the goods at the time of, or before, the delivery thereof;",
          "pdf_page": 11
         },
         {
@@ -985,14 +987,14 @@
          "id": "bihar-value-added-tax-2005/s2/zd/viii",
          "kind": "subclause",
          "number": "viii",
-         "text": "the amount received or receivable by the seller by way of non-refundable deposit, whether by way of a separate agreement or not, in connection with or incidental to or ancillary to, the said sale ofgoods;",
+         "text": "the amount received or receivable by the seller by way of non-refundable deposit, whether by way of a separate agreement or not, in connection with or incidental to or ancillary to, the said sale of goods;",
          "pdf_page": 11,
          "children": [
           {
            "id": "bihar-value-added-tax-2005/s2/zd/viii/explanation-i",
            "kind": "explanation",
            "number": "I",
-           "text": "Where goods are sold on hire purchase or any system ofpayment by instalments, the sale price of such goods shall be inclusive of insurance charges, interest and hire charges and such other charges related to hire purchase or any system of payment by instalments.",
+           "text": "Where goods are sold on hire purchase or any system of payment by instalments, the sale price of such goods shall be inclusive of insurance charges, interest and hire charges and such other charges related to hire purchase or any system of payment by instalments.",
            "pdf_page": 11
           },
           {
@@ -1024,7 +1026,7 @@
        "id": "bihar-value-added-tax-2005/s2/zg",
        "kind": "clause",
        "number": "zg",
-       "text": "“Tribunal” means the Tribunal constituted under sub-section (1) ofsection 9;",
+       "text": "“Tribunal” means the Tribunal constituted under sub-section (1) of section 9;",
        "pdf_page": 12
       },
       {
@@ -1105,7 +1107,7 @@
          "id": "bihar-value-added-tax-2005/s3/3/d",
          "kind": "clause",
          "number": "d",
-         "text": "being a corporation, constituted under any law for the time being in force or a company incorporated under the Companies Act, 1956 (1 of1956), or, is registered under the Central Sales Tax Act, 1956 (74 of1956); or",
+         "text": "being a corporation, constituted under any law for the time being in force or a company incorporated under the Companies Act, 1956 (1 of 1956), or, is registered under the Central Sales Tax Act, 1956 (74 of 1956); or",
          "pdf_page": 12
         },
         {
@@ -1289,7 +1291,7 @@
         {
          "id": "bihar-value-added-tax-2005/s9/1/proviso-1",
          "kind": "proviso",
-         "text": "Provided that till the Tribunal is constituted under this Act, the Tribunal constituted under the Bihar Finance Act, 1981 (Bihar Act 5 of1981), as it stood before its repeal by section 94, shall be deemed to be the Commercial Tax Tribunal constituted under this Act and shall exercise all the powers and perform all the functions conferred by or under this Act or any other law for the time being in force.",
+         "text": "Provided that till the Tribunal is constituted under this Act, the Tribunal constituted under the Bihar Finance Act, 1981 (Bihar Act 5 of 1981), as it stood before its repeal by section 94, shall be deemed to be the Commercial Tax Tribunal constituted under this Act and shall exercise all the powers and perform all the functions conferred by or under this Act or any other law for the time being in force.",
          "pdf_page": 13
         }
        ]
@@ -1298,7 +1300,7 @@
        "id": "bihar-value-added-tax-2005/s9/2",
        "kind": "subsection",
        "number": "2",
-       "text": "The Chairperson of the Tribunal shall be a retired High Court Judge, not exceeding sixty-five years of age, or a judicial officer ofthe rank of a District Judge.",
+       "text": "The Chairperson of the Tribunal shall be a retired High Court Judge, not exceeding sixty-five years of age, or a judicial officer of the rank of a District Judge.",
        "pdf_page": 13
       },
       {
@@ -1383,7 +1385,7 @@
         {
          "id": "bihar-value-added-tax-2005/s9/7/proviso-1",
          "kind": "proviso",
-         "text": "Provided that in case a retired High Court Judge is appointed as the Chairperson or any other Government servant is appointed as a Member, after his superannuation to the Tribunal, the terms and conditions ofservice (including his pay and allowances) shall be such as may be prescribed.",
+         "text": "Provided that in case a retired High Court Judge is appointed as the Chairperson or any other Government servant is appointed as a Member, after his superannuation to the Tribunal, the terms and conditions of service (including his pay and allowances) shall be such as may be prescribed.",
          "pdf_page": 14
         }
        ]
@@ -1426,7 +1428,7 @@
          "id": "bihar-value-added-tax-2005/s9/9/a",
          "kind": "clause",
          "number": "a",
-         "text": "Where an application is heard by all the three Members of the Tribunal and the Members are divided in opinion on any point or points, such point or points shall be decided in accordance with the opinion ofthe majority:",
+         "text": "Where an application is heard by all the three Members of the Tribunal and the Members are divided in opinion on any point or points, such point or points shall be decided in accordance with the opinion of the majority:",
          "pdf_page": 14,
          "children": [
           {
@@ -1500,7 +1502,7 @@
         {
          "id": "bihar-value-added-tax-2005/s9/13/proviso-1",
          "kind": "proviso",
-         "text": "Provided that the Chairperson or any other Member shall, unless he is permitted by the State Government to relinquish his office sooner, continue to hold office until the expiry of three months from the date of receipt of such notice or until a person duly appointed as his successor enters upon his office or until the expiry of his term ofoffice, whichever is the earliest.",
+         "text": "Provided that the Chairperson or any other Member shall, unless he is permitted by the State Government to relinquish his office sooner, continue to hold office until the expiry of three months from the date of receipt of such notice or until a person duly appointed as his successor enters upon his office or until the expiry of his term of office, whichever is the earliest.",
          "pdf_page": 15
         }
        ]
@@ -1597,7 +1599,7 @@
        "id": "bihar-value-added-tax-2005/s10/3",
        "kind": "subsection",
        "number": "3",
-       "text": "The Commissioner may appoint such number of Inspectors of Commercial Taxes as may be necessary to assist any of the authorities appointed under sub-section (1) and the Inspectors so appointed shall, within such areas exercise powers under sub-sections (1) and (2) ofsection 56 and perform such other functions in the execution of this Act in those areas as may be prescribed or as the Commissioner may, by general or special order, assign to them and such assignment may be subject to such conditions and restrictions as may be specified in the order.",
+       "text": "The Commissioner may appoint such number of Inspectors of Commercial Taxes as may be necessary to assist any of the authorities appointed under sub-section (1) and the Inspectors so appointed shall, within such areas exercise powers under sub-sections (1) and (2) of section 56 and perform such other functions in the execution of this Act in those areas as may be prescribed or as the Commissioner may, by general or special order, assign to them and such assignment may be subject to such conditions and restrictions as may be specified in the order.",
        "pdf_page": 15
       },
       {
@@ -1663,7 +1665,7 @@
        "id": "bihar-value-added-tax-2005/s12/1",
        "kind": "subsection",
        "number": "1",
-       "text": "The Tribunal constituted under section 9, or the Commissioner or any officer or authority appointed under section 10 or section 86 shall, for carrying out the purposes of this Act, have all the powers of a Civil Court under the Code of Civil Procedure, 1908 (5 of 1908) and in particular in respect ofthe following matters, namely:—",
+       "text": "The Tribunal constituted under section 9, or the Commissioner or any officer or authority appointed under section 10 or section 86 shall, for carrying out the purposes of this Act, have all the powers of a Civil Court under the Code of Civil Procedure, 1908 (5 of 1908) and in particular in respect of the following matters, namely:—",
        "pdf_page": 16,
        "children": [
         {
@@ -1753,7 +1755,7 @@
          "id": "bihar-value-added-tax-2005/s13/2/b",
          "kind": "clause",
          "number": "b",
-         "text": "The declaration referred to in clause (a) shall be issued by the selling dealer to the purchasing dealer not later than the 30th day ofSeptember of the year following the year to which such sales relate.",
+         "text": "The declaration referred to in clause (a) shall be issued by the selling dealer to the purchasing dealer not later than the 30th day of September of the year following the year to which such sales relate.",
          "pdf_page": 16
         }
        ]
@@ -1762,14 +1764,7 @@
        "id": "bihar-value-added-tax-2005/s13/3",
        "kind": "subsection",
        "number": "3",
-       "text": "If upon information, the prescribed authority has reasons to believe that the selling dealer has, without reasonable cause, failed to issue to the purchasing dealer the declaration referred to in sub-section",
-       "pdf_page": 16
-      },
-      {
-       "id": "bihar-value-added-tax-2005/s13/2-2",
-       "kind": "subsection",
-       "number": "2",
-       "text": ", he shall, after giving the selling dealer a reasonable opportunity of being heard, direct that the selling dealer shall pay, by way of penalty, a sum of rupees five thousand per month for every month of default or the amount of tax involved, whichever is less.",
+       "text": "If upon information, the prescribed authority has reasons to believe that the selling dealer has, without reasonable cause, failed to issue to the purchasing dealer the declaration referred to in sub-section (2), he shall, after giving the selling dealer a reasonable opportunity of being heard, direct that the selling dealer shall pay, by way of penalty, a sum of rupees five thousand per month for every month of default or the amount of tax involved, whichever is less.",
        "pdf_page": 16
       }
      ]
@@ -1844,7 +1839,7 @@
         {
          "id": "bihar-value-added-tax-2005/s15/1/proviso-1",
          "kind": "proviso",
-         "text": "Provided that no such permission shall be granted to a manufacturer or a person who imports any goods from any place outside the State ofBihar for the purpose of his business:",
+         "text": "Provided that no such permission shall be granted to a manufacturer or a person who imports any goods from any place outside the State of Bihar for the purpose of his business:",
          "pdf_page": 17
         },
         {
@@ -1950,7 +1945,7 @@
          "id": "bihar-value-added-tax-2005/s16/1/c",
          "kind": "clause",
          "number": "c",
-         "text": "when a registered dealer purchases any capital goods within the State from another registered dealer after paying him the tax as specified under section 14, and uses such goods in the manufacture ofany goods mentioned in clauses (a), (b) and (d) of section 14 and sells the manufactured goods within the State of Bihar or in the course ofinter-State trade or commerce, or otherwise, he shall claim and be allowed, in such manner as may be prescribed, credit of the amount ofinput tax;",
+         "text": "when a registered dealer purchases any capital goods within the State from another registered dealer after paying him the tax as specified under section 14, and uses such goods in the manufacture of any goods mentioned in clauses (a), (b) and (d) of section 14 and sells the manufactured goods within the State of Bihar or in the course of inter-State trade or commerce, or otherwise, he shall claim and be allowed, in such manner as may be prescribed, credit of the amount of input tax;",
          "pdf_page": 17
         },
         {
@@ -1971,23 +1966,16 @@
            "id": "bihar-value-added-tax-2005/s16/1/d/ii",
            "kind": "subclause",
            "number": "ii",
-           "text": "he consumes such goods in the manufacture of any goods mentioned in clauses (a), (b) and",
+           "text": "he consumes such goods in the manufacture of any goods mentioned in clauses (a), (b) and (d) of section 14 and the goods so manufactured are sold within the State of Bihar or in the course of inter-State trade and commerce, he shall claim credit of the input tax in the manner prescribed;",
            "pdf_page": 18
           }
          ]
         },
         {
-         "id": "bihar-value-added-tax-2005/s16/1/d-2",
-         "kind": "clause",
-         "number": "d",
-         "text": "of section 14 and the goods so manufactured are sold within the State of Bihar or in the course of inter-State trade and commerce, he shall claim credit of the input tax in the manner prescribed;",
-         "pdf_page": 18
-        },
-        {
          "id": "bihar-value-added-tax-2005/s16/1/e",
          "kind": "clause",
          "number": "e",
-         "text": "when a registered dealer purchases any input within the State ofBihar from another such dealer after paying him the tax as specified under section 14 at a rate higher than four per cent. and transfers such goods or goods manufactured from such goods to another dealer outside the State of Bihar, he shall be allowed credit of such tax in excess of four per cent. in the manner as may be prescribed:",
+         "text": "when a registered dealer purchases any input within the State of Bihar from another such dealer after paying him the tax as specified under section 14 at a rate higher than four per cent. and transfers such goods or goods manufactured from such goods to another dealer outside the State of Bihar, he shall be allowed credit of such tax in excess of four per cent. in the manner as may be prescribed:",
          "pdf_page": 18
         },
         {
@@ -2021,7 +2009,7 @@
          "id": "bihar-value-added-tax-2005/s16/2/a",
          "kind": "clause",
          "number": "a",
-         "text": "he despatches such goods or the goods manufactured by consuming such goods, to a commission agent registered under this Act or transfers such goods to its branch or head office within the State ofBihar for sale, as the case may be; or",
+         "text": "he despatches such goods or the goods manufactured by consuming such goods, to a commission agent registered under this Act or transfers such goods to its branch or head office within the State of Bihar for sale, as the case may be; or",
          "pdf_page": 18
         },
         {
@@ -2204,7 +2192,7 @@
        "id": "bihar-value-added-tax-2005/s19/2",
        "kind": "subsection",
        "number": "2",
-       "text": "Every person, referred to in sub-section (1), shall apply for the grant of certificate of registration to the prescribed authority in the prescribed manner and the prescribed authority, shall, after verifying that the application has been duly filled in, grant certificate ofregistration in the manner as may be prescribed:",
+       "text": "Every person, referred to in sub-section (1), shall apply for the grant of certificate of registration to the prescribed authority in the prescribed manner and the prescribed authority, shall, after verifying that the application has been duly filled in, grant certificate of registration in the manner as may be prescribed:",
        "pdf_page": 19,
        "children": [
         {
@@ -2332,7 +2320,7 @@
        "id": "bihar-value-added-tax-2005/s23/b",
        "kind": "clause",
        "number": "b",
-       "text": "acquires any business or part of any business, whether by way ofpurchase or otherwise, or",
+       "text": "acquires any business or part of any business, whether by way of purchase or otherwise, or",
        "pdf_page": 20
       },
       {
@@ -2420,7 +2408,7 @@
          "id": "bihar-value-added-tax-2005/s24/1/b",
          "kind": "clause",
          "number": "b",
-         "text": "a registered dealer (other than a dealer permitted under section 15 to pay tax at a fixed rate in lieu of the tax payable by him), shall furnish a true and complete return in respect of all his transactions relating to sales, purchases, receipts and despatches ofgoods and any other transactions prescribed specifically for each month, on or before the end of the next following month to the prescribed authority in such form and in such manner as may be prescribed.",
+         "text": "a registered dealer (other than a dealer permitted under section 15 to pay tax at a fixed rate in lieu of the tax payable by him), shall furnish a true and complete return in respect of all his transactions relating to sales, purchases, receipts and despatches of goods and any other transactions prescribed specifically for each month, on or before the end of the next following month to the prescribed authority in such form and in such manner as may be prescribed.",
          "pdf_page": 21
         }
        ]
@@ -2452,7 +2440,7 @@
        "id": "bihar-value-added-tax-2005/s24/3",
        "kind": "subsection",
        "number": "3",
-       "text": "Every registered dealer shall furnish to the prescribed authority, on or before the due date, a true and complete return in respect ofevery financial year in the form and manner prescribed.",
+       "text": "Every registered dealer shall furnish to the prescribed authority, on or before the due date, a true and complete return in respect of every financial year in the form and manner prescribed.",
        "pdf_page": 21,
        "children": [
         {
@@ -2530,7 +2518,7 @@
          "id": "bihar-value-added-tax-2005/s24/9/c",
          "kind": "clause",
          "number": "c",
-         "text": "Subject to the provisions of sub-section (10), if any registered dealer submits a revised return under sub-section (7) and if the amount of tax due from such dealer according to the revised return is higher than the amount which was due according to the original return, such revised return shall be accompanied by a receipt showing the payment ofextra amount of tax in the manner provided in clause (a).",
+         "text": "Subject to the provisions of sub-section (10), if any registered dealer submits a revised return under sub-section (7) and if the amount of tax due from such dealer according to the revised return is higher than the amount which was due according to the original return, such revised return shall be accompanied by a receipt showing the payment of extra amount of tax in the manner provided in clause (a).",
          "pdf_page": 22
         }
        ]
@@ -2719,14 +2707,14 @@
        "id": "bihar-value-added-tax-2005/s27/1",
        "kind": "subsection",
        "number": "1",
-       "text": "If a registered dealer fails to furnish before the due date specified under sub-section (3) ofsection 24—",
+       "text": "If a registered dealer fails to furnish before the due date specified under sub-section (3) of section 24—",
        "pdf_page": 23,
        "children": [
         {
          "id": "bihar-value-added-tax-2005/s27/1/a",
          "kind": "clause",
          "number": "a",
-         "text": "the returns specified under sub-section (1) or sub-section (3) ofsection 24; or",
+         "text": "the returns specified under sub-section (1) or sub-section (3) of section 24; or",
          "pdf_page": 23
         },
         {
@@ -2777,7 +2765,7 @@
         {
          "id": "bihar-value-added-tax-2005/s28/1/proviso-2",
          "kind": "proviso",
-         "text": "Provided further that a proceeding initiated under this sub-section shall be completed within a period of four years from the date ofinitiation.",
+         "text": "Provided further that a proceeding initiated under this sub-section shall be completed within a period of four years from the date of initiation.",
          "pdf_page": 24
         }
        ]
@@ -2796,7 +2784,7 @@
      "kind": "section",
      "number": "29",
      "heading": "Assessment of tax on disputed question",
-     "text": "Notwithstanding anything contained in any other provision of this Act, where the assessment involves a decision on a point which is concluded against any of the authorities specified in sub-section (1) of section 10 by a judgment ofthe Tribunal and an appeal has been filed under section 79, then unless otherwise directed by the High Court, the prescribed authority may complete the assessment as if the point was not so decided against such authority, but shall stay the recovery of such of the dues including tax, penalty, interest or amount forfeited, if any, in so far as they relate to such point, until the decision by the High Court and after such decision, may modify the assessment order, if found necessary, after giving the dealer a reasonable opportunity of being heard.",
+     "text": "Notwithstanding anything contained in any other provision of this Act, where the assessment involves a decision on a point which is concluded against any of the authorities specified in sub-section (1) of section 10 by a judgment of the Tribunal and an appeal has been filed under section 79, then unless otherwise directed by the High Court, the prescribed authority may complete the assessment as if the point was not so decided against such authority, but shall stay the recovery of such of the dues including tax, penalty, interest or amount forfeited, if any, in so far as they relate to such point, until the decision by the High Court and after such decision, may modify the assessment order, if found necessary, after giving the dealer a reasonable opportunity of being heard.",
      "pdf_page": 24
     },
     {
@@ -2833,7 +2821,7 @@
        "id": "bihar-value-added-tax-2005/s31/1",
        "kind": "subsection",
        "number": "1",
-       "text": "If the prescribed authority is satisfied, either on the basis of audit conducted under sub-section (3) of section 26 or otherwise, that reasonable grounds exist to believe that, in respect of any assessment under this Act or under the Bihar Finance Act, 1981 (Bihar Act 5 of1981), as it stood before its repeal by section 94, during any period, any sale or purchases of goods liable to tax under this Act or the said Act, for any reason, has been under-assessed or has escaped assessment, or has been assessed to tax at a lower rate, or any deduction therefrom has been wrongly made, or an input tax credit has incorrectly been claimed, the prescribed authority shall, in such manner as may be prescribed and after serving on the dealer a notice in the form and in the manner prescribed, proceed to assess or re-assess, as the case may be, the tax payable by such dealer within four years from the expiry ofthe year during which the original order of assessment or re-assessment was passed, in a case where the dealer has concealed, omitted or failed to disclose full and correct particulars of such sale or purchase or input tax credit, and the provisions of this Act shall, so far as may be, apply accordingly as if the notice under this sub-section was a notice under section 27:",
+       "text": "If the prescribed authority is satisfied, either on the basis of audit conducted under sub-section (3) of section 26 or otherwise, that reasonable grounds exist to believe that, in respect of any assessment under this Act or under the Bihar Finance Act, 1981 (Bihar Act 5 of 1981), as it stood before its repeal by section 94, during any period, any sale or purchases of goods liable to tax under this Act or the said Act, for any reason, has been under-assessed or has escaped assessment, or has been assessed to tax at a lower rate, or any deduction therefrom has been wrongly made, or an input tax credit has incorrectly been claimed, the prescribed authority shall, in such manner as may be prescribed and after serving on the dealer a notice in the form and in the manner prescribed, proceed to assess or re-assess, as the case may be, the tax payable by such dealer within four years from the expiry of the year during which the original order of assessment or re-assessment was passed, in a case where the dealer has concealed, omitted or failed to disclose full and correct particulars of such sale or purchase or input tax credit, and the provisions of this Act shall, so far as may be, apply accordingly as if the notice under this sub-section was a notice under section 27:",
        "pdf_page": 24,
        "children": [
         {
@@ -2854,7 +2842,7 @@
          "id": "bihar-value-added-tax-2005/s31/2/a",
          "kind": "clause",
          "number": "a",
-         "text": "The prescribed authority shall, in a case where the dealer has concealed, omitted or failed to disclose full and correct particulars of such sale or purchase or input tax credit, direct that the dealer shall, besides the amount of interest payable under sub-section (10) ofsection 24, pay by way of penalty, a sum equal to three times the amount of tax which is or may be assessed on the turnover of sale or purchase which escaped assessment.",
+         "text": "The prescribed authority shall, in a case where the dealer has concealed, omitted or failed to disclose full and correct particulars of such sale or purchase or input tax credit, direct that the dealer shall, besides the amount of interest payable under sub-section (10) of section 24, pay by way of penalty, a sum equal to three times the amount of tax which is or may be assessed on the turnover of sale or purchase which escaped assessment.",
          "pdf_page": 24
         },
         {
@@ -2907,7 +2895,7 @@
          "id": "bihar-value-added-tax-2005/s32/1/c",
          "kind": "clause",
          "number": "c",
-         "text": "has claimed input tax credit in excess of the amount of input tax credit to which he is entitled under this Act, the prescribed authority shall, after giving such a dealer an opportunity of being heard in the prescribed manner, by an order in writing, direct that he shall, besides the amount of interest payable under sub-section (10) of section 24 and in addition to any tax which may be determined to be payable by him under the Act, pay by way ofpenalty, a sum equal to three times the amount of tax on the concealed turnover or on concealed or incorrect particulars or excess input tax credit claimed.",
+         "text": "has claimed input tax credit in excess of the amount of input tax credit to which he is entitled under this Act, the prescribed authority shall, after giving such a dealer an opportunity of being heard in the prescribed manner, by an order in writing, direct that he shall, besides the amount of interest payable under sub-section (10) of section 24 and in addition to any tax which may be determined to be payable by him under the Act, pay by way of penalty, a sum equal to three times the amount of tax on the concealed turnover or on concealed or incorrect particulars or excess input tax credit claimed.",
          "pdf_page": 25
         }
        ]
@@ -2933,7 +2921,7 @@
      "kind": "section",
      "number": "33",
      "heading": "Assessment of tax based on audit objections",
-     "text": "Where an objection has been made by the Comptroller and Auditor-General of India in respect ofan assessment or re-assessment made or scrutiny of any return filed under this Act, the prescribed authority shall proceed to re-assess the dealer with respect to whose assessment or re-assessment or scrutiny, as the case may be, the objection has been made in the manner prescribed:",
+     "text": "Where an objection has been made by the Comptroller and Auditor-General of India in respect of an assessment or re-assessment made or scrutiny of any return filed under this Act, the prescribed authority shall proceed to re-assess the dealer with respect to whose assessment or re-assessment or scrutiny, as the case may be, the objection has been made in the manner prescribed:",
      "pdf_page": 25,
      "children": [
       {
@@ -3063,7 +3051,7 @@
          "id": "bihar-value-added-tax-2005/s35/1/e",
          "kind": "clause",
          "number": "e",
-         "text": "the value of goods sold but returned to the dealer within a period of six months from the date of the original sales and in respect ofwhich the selling dealer has issued to the purchasing dealer a credit note specified in section 53;",
+         "text": "the value of goods sold but returned to the dealer within a period of six months from the date of the original sales and in respect of which the selling dealer has issued to the purchasing dealer a credit note specified in section 53;",
          "pdf_page": 26
         },
         {
@@ -3079,7 +3067,7 @@
        "id": "bihar-value-added-tax-2005/s35/2",
        "kind": "subsection",
        "number": "2",
-       "text": "Where a dealer claims that he is not liable to pay tax on any part of his gross turnover in respect of any goods by reason of transfer ofsuch goods by him to any other dealer or to his agent or to his principal, as the case may be, for sale, the burden of proving such claim shall be on the dealer and for this purpose, along with other evidences as may be prescribed, he shall furnish before the prescribed authority a declaration in a form and in the manner prescribed.",
+       "text": "Where a dealer claims that he is not liable to pay tax on any part of his gross turnover in respect of any goods by reason of transfer of such goods by him to any other dealer or to his agent or to his principal, as the case may be, for sale, the burden of proving such claim shall be on the dealer and for this purpose, along with other evidences as may be prescribed, he shall furnish before the prescribed authority a declaration in a form and in the manner prescribed.",
        "pdf_page": 26
       }
      ]
@@ -3263,7 +3251,7 @@
        "id": "bihar-value-added-tax-2005/s40/1",
        "kind": "subsection",
        "number": "1",
-       "text": "Subject to the provisions of section 6, any person responsible for paying sale price or any amount purporting to be the full or part payment of sale price in respect of sales or supplies oftaxable goods exceeding rupees two lakh fifty thousands during a year made to the State Government or the Central Government or a company, corporation, Board, authority, undertaking or any other body owned, financed or controlled either wholly or partly by the State Government or the Central Government, shall, at the time of payment, subject to such conditions and restrictions as may be prescribed, deduct an amount at the rate as may be specified by the State Government, by a notification, on account of tax on the amount of such payment:",
+       "text": "Subject to the provisions of section 6, any person responsible for paying sale price or any amount purporting to be the full or part payment of sale price in respect of sales or supplies of taxable goods exceeding rupees two lakh fifty thousands during a year made to the State Government or the Central Government or a company, corporation, Board, authority, undertaking or any other body owned, financed or controlled either wholly or partly by the State Government or the Central Government, shall, at the time of payment, subject to such conditions and restrictions as may be prescribed, deduct an amount at the rate as may be specified by the State Government, by a notification, on account of tax on the amount of such payment:",
        "pdf_page": 27,
        "children": [
         {
@@ -3285,7 +3273,7 @@
        "id": "bihar-value-added-tax-2005/s40/3",
        "kind": "subsection",
        "number": "3",
-       "text": "The payment of the amount deducted under sub-section (1) into the Government Treasury in the prescribed manner, shall be the liability ofthe person making such deduction.",
+       "text": "The payment of the amount deducted under sub-section (1) into the Government Treasury in the prescribed manner, shall be the liability of the person making such deduction.",
        "pdf_page": 28
       },
       {
@@ -3374,7 +3362,7 @@
         {
          "id": "bihar-value-added-tax-2005/s41/2/proviso-2",
          "kind": "proviso",
-         "text": "Provided further that no deduction under sub-section (1) shall be made from the payment or any part thereof, where— (a) the payment or any part thereof does not relate to any transfer ofproperty in goods (whether as goods or in some other form) involved in the execution of works contract; (b) the dealer produces a certificate issued by the Deputy Commissioner, Commercial Taxes or the Assistant Commissioner, Commercial Taxes or the Commercial Taxes Officer, in-charge of the concerned Circle to the effect that the payment or any part thereof relates to such transfer of property in goods (whether as goods or in some other form) on which he has no further liability to pay tax in terms of the provisions of section 15 of the Central Sales Tax Act, 1956 (74 of 1956); (c) the dealer produces a certificate issued by the Deputy Commissioner, Commercial Taxes or the Assistant Commissioner, Commercial Taxes or the Commercial Taxes Officer, in charge of the concerned Circle to the effect that the payment or any part thereof relates to such transfer of property in goods (whether as goods or in some other form) on which he has no liability to pay tax in terms of the provisions of section 6.",
+         "text": "Provided further that no deduction under sub-section (1) shall be made from the payment or any part thereof, where— (a) the payment or any part thereof does not relate to any transfer of property in goods (whether as goods or in some other form) involved in the execution of works contract; (b) the dealer produces a certificate issued by the Deputy Commissioner, Commercial Taxes or the Assistant Commissioner, Commercial Taxes or the Commercial Taxes Officer, in-charge of the concerned Circle to the effect that the payment or any part thereof relates to such transfer of property in goods (whether as goods or in some other form) on which he has no further liability to pay tax in terms of the provisions of section 15 of the Central Sales Tax Act, 1956 (74 of 1956); (c) the dealer produces a certificate issued by the Deputy Commissioner, Commercial Taxes or the Assistant Commissioner, Commercial Taxes or the Commercial Taxes Officer, in charge of the concerned Circle to the effect that the payment or any part thereof relates to such transfer of property in goods (whether as goods or in some other form) on which he has no liability to pay tax in terms of the provisions of section 6.",
          "pdf_page": 29
         }
        ]
@@ -3484,7 +3472,7 @@
        "id": "bihar-value-added-tax-2005/s43/3",
        "kind": "subsection",
        "number": "3",
-       "text": "If any person or a registered dealer contravenes the provisions ofsub-section (1) or sub-section (2), the prescribed authority shall, after giving an opportunity of being heard in the manner prescribed, by an order in writing direct that such person or registered dealer shall pay by way of penalty a sum equal to twice the amount collected in contravention of the provisions of sub-sections (1) and (2).",
+       "text": "If any person or a registered dealer contravenes the provisions of sub-section (1) or sub-section (2), the prescribed authority shall, after giving an opportunity of being heard in the manner prescribed, by an order in writing direct that such person or registered dealer shall pay by way of penalty a sum equal to twice the amount collected in contravention of the provisions of sub-sections (1) and (2).",
        "pdf_page": 30
       }
      ]
@@ -3500,14 +3488,14 @@
        "id": "bihar-value-added-tax-2005/s44/1",
        "kind": "subsection",
        "number": "1",
-       "text": "Any amount collected, by any person in contravention of the provisions ofsub-section (1) or sub-section (2) of section 43 or any amount collected by any person by way of tax, by whatever name called, or in any other manner not payable under any provision of this Act, shall be liable to forfeiture to the State Government.",
+       "text": "Any amount collected, by any person in contravention of the provisions of sub-section (1) or sub-section (2) of section 43 or any amount collected by any person by way of tax, by whatever name called, or in any other manner not payable under any provision of this Act, shall be liable to forfeiture to the State Government.",
        "pdf_page": 30
       },
       {
        "id": "bihar-value-added-tax-2005/s44/2",
        "kind": "subsection",
        "number": "2",
-       "text": "If the prescribed authority, in the course of any proceeding under this Act or otherwise, has reason to believe that any amount is liable for forfeiture under sub-section (1), it shall serve, on the person who has collected such amount, a notice in the prescribed form requiring him to show cause why the said amount should not be forfeited to the State Government and on receipt of the reply, if any, and after making such inquiries as may be deemed fit, he shall make an order offorfeiture if the amount is found so liable.",
+       "text": "If the prescribed authority, in the course of any proceeding under this Act or otherwise, has reason to believe that any amount is liable for forfeiture under sub-section (1), it shall serve, on the person who has collected such amount, a notice in the prescribed form requiring him to show cause why the said amount should not be forfeited to the State Government and on receipt of the reply, if any, and after making such inquiries as may be deemed fit, he shall make an order of forfeiture if the amount is found so liable.",
        "pdf_page": 30
       },
       {
@@ -3528,7 +3516,7 @@
        "id": "bihar-value-added-tax-2005/s44/5",
        "kind": "subsection",
        "number": "5",
-       "text": "On the publication of the notice under sub-section (4) a refund ofsuch amount or part thereof may be claimed from the State Government within one year from the date of publication of the said notice by the person from whom it was unauthorisedly realised by way of tax and for this purpose the person claiming the refund shall make an application in the prescribed form.",
+       "text": "On the publication of the notice under sub-section (4) a refund of such amount or part thereof may be claimed from the State Government within one year from the date of publication of the said notice by the person from whom it was unauthorisedly realised by way of tax and for this purpose the person claiming the refund shall make an application in the prescribed form.",
        "pdf_page": 30
       },
       {
@@ -3654,7 +3642,7 @@
        "id": "bihar-value-added-tax-2005/s47/8",
        "kind": "subsection",
        "number": "8",
-       "text": "No action shall be taken under this section in respect of any amount of tax, interest and penalty, if any, the date of payment ofwhich has been extended or the realisation of which has been stayed under this Act during the period of such extension or stay.",
+       "text": "No action shall be taken under this section in respect of any amount of tax, interest and penalty, if any, the date of payment of which has been extended or the realisation of which has been stayed under this Act during the period of such extension or stay.",
        "pdf_page": 31
       },
       {
@@ -3671,7 +3659,7 @@
      "kind": "section",
      "number": "48",
      "heading": "Liability of surety",
-     "text": "The liability of a surety under this Act shall be co-extensive, to the extent of the amount of security, with that ofthe defaulting dealer and all modes of recovery enforceable against the dealer shall be enforceable against the surety by the prescribed authority.",
+     "text": "The liability of a surety under this Act shall be co-extensive, to the extent of the amount of security, with that of the defaulting dealer and all modes of recovery enforceable against the dealer shall be enforceable against the surety by the prescribed authority.",
      "pdf_page": 31
     },
     {
@@ -3679,7 +3667,7 @@
      "kind": "section",
      "number": "49",
      "heading": "Transfers to defraud revenue void",
-     "text": "Where, during the pendency of any proceeding relating to assessment, re-assessment or recovery of any tax, interest or penalty payable under this Act or the Bihar Finance Act, 1981 (Bihar Act 5 of 1981), as it stood before its repeal by section 94, any person or dealer creates a charge on or parts with the possession, by any mode of transfer whatsoever including sale, mortgage, gift or exchange, of any of his assets in favour of any person with the intention of defrauding the revenue, then, notwithstanding anything to the contrary contained in any Act or contract, such charge or transfer shall be void as against any claim inrespect of any tax or any other sum payable by the dealer as a result of the completion of such proceeding or otherwise.",
+     "text": "Where, during the pendency of any proceeding relating to assessment, re-assessment or recovery of any tax, interest or penalty payable under this Act or the Bihar Finance Act, 1981 (Bihar Act 5 of 1981), as it stood before its repeal by section 94, any person or dealer creates a charge on or parts with the possession, by any mode of transfer whatsoever including sale, mortgage, gift or exchange, of any of his assets in favour of any person with the intention of defrauding the revenue, then, notwithstanding anything to the contrary contained in any Act or contract, such charge or transfer shall be void as against any claim in respect of any tax or any other sum payable by the dealer as a result of the completion of such proceeding or otherwise.",
      "pdf_page": 31
     },
     {
@@ -3687,7 +3675,7 @@
      "kind": "section",
      "number": "50",
      "heading": "Period of limitation for recovery of tax",
-     "text": "Notwithstanding anything contained in any other law for the time being in force, no proceeding, for the purposes of sub-section (6) of section 39 or sub-section (7) ofsection 47, shall be initiated under this Act except before the expiry of twelve years from due date within the meaning of sub-section (3) ofsection 24:",
+     "text": "Notwithstanding anything contained in any other law for the time being in force, no proceeding, for the purposes of sub-section (6) of section 39 or sub-section (7) of section 47, shall be initiated under this Act except before the expiry of twelve years from due date within the meaning of sub-section (3) of section 24:",
      "pdf_page": 32,
      "children": [
       {
@@ -3699,7 +3687,7 @@
       {
        "id": "bihar-value-added-tax-2005/s50/proviso-2",
        "kind": "proviso",
-       "text": "Provided further that when an appeal or application for review has been filed, the period of limitation as aforesaid shall run from the date oforder passed on such appeal, application for review or from the date oforder passed in pursuance of or as a result of such order, whichever is later.",
+       "text": "Provided further that when an appeal or application for review has been filed, the period of limitation as aforesaid shall run from the date of order passed on such appeal, application for review or from the date of order passed in pursuance of or as a result of such order, whichever is later.",
        "pdf_page": 32
       }
      ]
@@ -3709,7 +3697,7 @@
      "kind": "section",
      "number": "51",
      "heading": "Tax to be first charge on property",
-     "text": "Notwithstanding anything to the contrary contained in any law for the time being in force, any amount of tax and interest and penalty, if any, payable by a dealer or any other person under this Act shall be a first charge on the property ofthe dealer or such person.",
+     "text": "Notwithstanding anything to the contrary contained in any law for the time being in force, any amount of tax and interest and penalty, if any, payable by a dealer or any other person under this Act shall be a first charge on the property of the dealer or such person.",
      "pdf_page": 32
     }
    ]
@@ -3995,7 +3983,7 @@
        "id": "bihar-value-added-tax-2005/s53/6",
        "kind": "subsection",
        "number": "6",
-       "text": "The retail invoice shall be issued in duplicate, and the original of which shall be issued to the purchaser and the duplicate copy ofwhich shall be retained by the selling dealer.",
+       "text": "The retail invoice shall be issued in duplicate, and the original of which shall be issued to the purchaser and the duplicate copy of which shall be retained by the selling dealer.",
        "pdf_page": 33
       },
       {
@@ -4062,14 +4050,14 @@
        "id": "bihar-value-added-tax-2005/s54/1",
        "kind": "subsection",
        "number": "1",
-       "text": "Every dealer whose gross turnover exceeds forty lakh rupees shall, for the purposes ofthis Act, get his annual accounts audited by an accountant by—",
+       "text": "Every dealer whose gross turnover exceeds forty lakh rupees shall, for the purposes of this Act, get his annual accounts audited by an accountant by—",
        "pdf_page": 34,
        "children": [
         {
          "id": "bihar-value-added-tax-2005/s54/1/i",
          "kind": "subclause",
          "number": "i",
-         "text": "the 30th day of November of the following year, in the case of a company formed and registered under the Companies Act, 1956 (1 of1956); and",
+         "text": "the 30th day of November of the following year, in the case of a company formed and registered under the Companies Act, 1956 (1 of 1956); and",
          "pdf_page": 34
         },
         {
@@ -4101,7 +4089,7 @@
        "id": "bihar-value-added-tax-2005/s54/explanation-2",
        "kind": "explanation",
        "number": "2",
-       "text": "For the purposes of this section, “accountant” means a Chartered Accountant within the meaning of the Chartered Accountants Act, 1949 (38 of 1949) and includes a person who, by virtue of the provisions of sub-section (2) of section 226 of the Companies Act, 1956 (1 of 1956), is entitled to be appointed to act as an auditor ofcompanies registered in any State.",
+       "text": "For the purposes of this section, “accountant” means a Chartered Accountant within the meaning of the Chartered Accountants Act, 1949 (38 of 1949) and includes a person who, by virtue of the provisions of sub-section (2) of section 226 of the Companies Act, 1956 (1 of 1956), is entitled to be appointed to act as an auditor of companies registered in any State.",
        "pdf_page": 34
       },
       {
@@ -4115,7 +4103,7 @@
        "id": "bihar-value-added-tax-2005/s54/4",
        "kind": "subsection",
        "number": "4",
-       "text": "If a dealer contravenes the provisions of sub-section (2) or sub-section (3), the prescribed authority shall, after giving the dealer a reasonable opportunity of being heard, impose on him, in addition to any tax payable, a sum by way of penalty equivalent to two per cent. ofthe tax payable by him under section 36 for every month, or part thereof, of such default.",
+       "text": "If a dealer contravenes the provisions of sub-section (2) or sub-section (3), the prescribed authority shall, after giving the dealer a reasonable opportunity of being heard, impose on him, in addition to any tax payable, a sum by way of penalty equivalent to two per cent. of the tax payable by him under section 36 for every month, or part thereof, of such default.",
        "pdf_page": 34
       }
      ]
@@ -4275,7 +4263,7 @@
         {
          "id": "bihar-value-added-tax-2005/s56/4/proviso-1",
          "kind": "proviso",
-         "text": "Provided that in case evidence or document to the satisfaction of the authority mentioned in clause (a) regarding the proper accounting ofgoods is produced within the said period of thirty days, the security shall be released in the prescribed manner.",
+         "text": "Provided that in case evidence or document to the satisfaction of the authority mentioned in clause (a) regarding the proper accounting of goods is produced within the said period of thirty days, the security shall be released in the prescribed manner.",
          "pdf_page": 36
         }
        ]
@@ -4386,7 +4374,7 @@
        "id": "bihar-value-added-tax-2005/s58/3",
        "kind": "subsection",
        "number": "3",
-       "text": "For the purposes of survey, the prescribed authority may call for, by notice in the prescribed form, details and particulars regarding the services provided by public utilities, financial institutions including banking companies, clearing and forwarding agents, owners ofwarehouses, dalals and persons engaged in the business of transporting goods which such authority is of the opinion, shall be relevant and useful for the purposes of this Act.",
+       "text": "For the purposes of survey, the prescribed authority may call for, by notice in the prescribed form, details and particulars regarding the services provided by public utilities, financial institutions including banking companies, clearing and forwarding agents, owners of warehouses, dalals and persons engaged in the business of transporting goods which such authority is of the opinion, shall be relevant and useful for the purposes of this Act.",
        "pdf_page": 37
       }
      ]
@@ -4402,14 +4390,14 @@
        "id": "bihar-value-added-tax-2005/s59/1",
        "kind": "subsection",
        "number": "1",
-       "text": "Every clearing, forwarding or booking agent or dalal or a person transporting goods, who during course of his business handles the document of title to the goods or transports goods or takes delivery of goods for or on behalf of a dealer and having his place ofbusiness in the State of Bihar, shall furnish true and complete particulars and information relating to his place of business to the prescribed authority, within such time and in such manner as may be prescribed.",
+       "text": "Every clearing, forwarding or booking agent or dalal or a person transporting goods, who during course of his business handles the document of title to the goods or transports goods or takes delivery of goods for or on behalf of a dealer and having his place of business in the State of Bihar, shall furnish true and complete particulars and information relating to his place of business to the prescribed authority, within such time and in such manner as may be prescribed.",
        "pdf_page": 37
       },
       {
        "id": "bihar-value-added-tax-2005/s59/2",
        "kind": "subsection",
        "number": "2",
-       "text": "Every agent or person referred to in sub-section (1), shall maintain true and complete accounts, registers and documents, as may be prescribed, in respect of the goods handled by him and the documents oftitle relating thereto and shall produce the said accounts, registers and documents before the prescribed authority as and when required by him.",
+       "text": "Every agent or person referred to in sub-section (1), shall maintain true and complete accounts, registers and documents, as may be prescribed, in respect of the goods handled by him and the documents of title relating thereto and shall produce the said accounts, registers and documents before the prescribed authority as and when required by him.",
        "pdf_page": 37
       },
       {
@@ -4545,7 +4533,7 @@
        "id": "bihar-value-added-tax-2005/s61/2",
        "kind": "subsection",
        "number": "2",
-       "text": "Any authority or officer who may be authorised by the State Government in this behalf may, for the purpose of verifying whether any goods are being transported in contravention of the provisions of sub-section (1) intercept, detain and search any goods carrier, vehicle or vessel and may also search the warehouse or godown or any other such place of transit storage, where goods are kept in course of transportation and if the said authority is satisfied on such verification and search that transportation of goods is being made in contravention of the provision of sub-section (1), he may seize any such goods together with any container or material for the packing ofsuch goods:",
+       "text": "Any authority or officer who may be authorised by the State Government in this behalf may, for the purpose of verifying whether any goods are being transported in contravention of the provisions of sub-section (1) intercept, detain and search any goods carrier, vehicle or vessel and may also search the warehouse or godown or any other such place of transit storage, where goods are kept in course of transportation and if the said authority is satisfied on such verification and search that transportation of goods is being made in contravention of the provision of sub-section (1), he may seize any such goods together with any container or material for the packing of such goods:",
        "pdf_page": 38,
        "children": [
         {
@@ -4582,7 +4570,7 @@
        "id": "bihar-value-added-tax-2005/s62/1",
        "kind": "subsection",
        "number": "1",
-       "text": "If any consignment of goods is being transported by road from a place outside the State of Bihar to another such place and the vehicle carrying the consignment passes through the territory of the State, the driver or any other person in-charge of the vehicle shall obtain transit permission in the prescribed manner from the authority of the first check-post falling en route after entry into the State and shall surrender the same transit permission to the authority of the last check-post before leaving the State and in the event of failure to do so within seventy-two hours of leaving the first check-post falling en route, it shall be deemed that goods so transported have been sold by the owner or the person in-charge of the vehicle within the State ofBihar.",
+       "text": "If any consignment of goods is being transported by road from a place outside the State of Bihar to another such place and the vehicle carrying the consignment passes through the territory of the State, the driver or any other person in-charge of the vehicle shall obtain transit permission in the prescribed manner from the authority of the first check-post falling en route after entry into the State and shall surrender the same transit permission to the authority of the last check-post before leaving the State and in the event of failure to do so within seventy-two hours of leaving the first check-post falling en route, it shall be deemed that goods so transported have been sold by the owner or the person in-charge of the vehicle within the State of Bihar.",
        "pdf_page": 39
       },
       {
@@ -4628,14 +4616,14 @@
        "id": "bihar-value-added-tax-2005/s63/1",
        "kind": "subsection",
        "number": "1",
-       "text": "When the ownership of the business of a dealer liable to pay tax under this Act is entirely transferred, the transferor and the transferee, shalljointly and severally be liable to pay any tax, interest and penalty, if any, payable in respect of such business and remaining unpaid at the time of the transfer and the transferee shall also be liable to pay tax on sales or purchases made by the transferee on and from the date of such transfer and shall forthwith apply for the grant of a registration certificate unless such certificate is already possessed by him.",
+       "text": "When the ownership of the business of a dealer liable to pay tax under this Act is entirely transferred, the transferor and the transferee, shall jointly and severally be liable to pay any tax, interest and penalty, if any, payable in respect of such business and remaining unpaid at the time of the transfer and the transferee shall also be liable to pay tax on sales or purchases made by the transferee on and from the date of such transfer and shall forthwith apply for the grant of a registration certificate unless such certificate is already possessed by him.",
        "pdf_page": 39
       },
       {
        "id": "bihar-value-added-tax-2005/s63/2",
        "kind": "subsection",
        "number": "2",
-       "text": "Where a dealer liable to pay tax under this Act transfers the ownership or a part of his business, the transferor shall be liable to pay tax in respect of the stock of goods transferred with that part ofthe business.",
+       "text": "Where a dealer liable to pay tax under this Act transfers the ownership or a part of his business, the transferor shall be liable to pay tax in respect of the stock of goods transferred with that part of the business.",
        "pdf_page": 39
       }
      ]
@@ -4668,7 +4656,7 @@
      "kind": "section",
      "number": "65",
      "heading": "Tax-liability of guardian and trustee, etc",
-     "text": "Where the business in respect of which tax is payable under this Act is carried on by, or is in charge of, any guardian, trustee or agent of a minor or other incapacitated person on behalf of and for the benefit of, such minor or other incapacitated person, the tax shall be assessed upon and recoverable from such guardian, trustee or agent, as the case may be, in the manner and to the same extent as it would be leviable upon and recoverable from any such minor or incapacitated person, if he were offull age and sound mind, and if he were conducting the business himself and all the provisions of this Act shall apply accordingly.",
+     "text": "Where the business in respect of which tax is payable under this Act is carried on by, or is in charge of, any guardian, trustee or agent of a minor or other incapacitated person on behalf of and for the benefit of, such minor or other incapacitated person, the tax shall be assessed upon and recoverable from such guardian, trustee or agent, as the case may be, in the manner and to the same extent as it would be leviable upon and recoverable from any such minor or incapacitated person, if he were of full age and sound mind, and if he were conducting the business himself and all the provisions of this Act shall apply accordingly.",
      "pdf_page": 39
     },
     {
@@ -4691,7 +4679,7 @@
        "id": "bihar-value-added-tax-2005/s67/a",
        "kind": "clause",
        "number": "a",
-       "text": "the tax, interest and penalty payable under this Act by such family, firm or association of persons for the period up to the date ofsuch partition, dissolution or disruption may be assessed as if no partition, dissolution or disruption had taken place and all the provisions of this Act shall apply accordingly; and",
+       "text": "the tax, interest and penalty payable under this Act by such family, firm or association of persons for the period up to the date of such partition, dissolution or disruption may be assessed as if no partition, dissolution or disruption had taken place and all the provisions of this Act shall apply accordingly; and",
        "pdf_page": 40
       },
       {
@@ -4761,7 +4749,7 @@
        "id": "bihar-value-added-tax-2005/s69/2",
        "kind": "subsection",
        "number": "2",
-       "text": "The prescribed authority may require the said dealer to furnish such security as may be prescribed for an amount equal to the amount ofrefund and on receipt of such security, the prescribed authority shall, subject to rules, grant the dealer a provisional refund of the amount claimed refundable as aforesaid.",
+       "text": "The prescribed authority may require the said dealer to furnish such security as may be prescribed for an amount equal to the amount of refund and on receipt of such security, the prescribed authority shall, subject to rules, grant the dealer a provisional refund of the amount claimed refundable as aforesaid.",
        "pdf_page": 40
       },
       {
@@ -4812,7 +4800,7 @@
         {
          "id": "bihar-value-added-tax-2005/s70/1/proviso-1",
          "kind": "proviso",
-         "text": "Provided that where the amount becomes refundable by virtue of an order of the Tribunal or the High Court or the Supreme Court, the interest under the provisions of this section shall be payable from the date immediately following the expiry of the period of ninety days from the date of receipt of the order of the Tribunal, the High Court or the Supreme Court, by the officer whose order forms the subject matter ofthe proceedings before the Tribunal, the High Court or the Supreme Court, to the date of refund.",
+         "text": "Provided that where the amount becomes refundable by virtue of an order of the Tribunal or the High Court or the Supreme Court, the interest under the provisions of this section shall be payable from the date immediately following the expiry of the period of ninety days from the date of receipt of the order of the Tribunal, the High Court or the Supreme Court, by the officer whose order forms the subject matter of the proceedings before the Tribunal, the High Court or the Supreme Court, to the date of refund.",
          "pdf_page": 41
         }
        ]
@@ -4876,7 +4864,7 @@
        "id": "bihar-value-added-tax-2005/s72/2",
        "kind": "subsection",
        "number": "2",
-       "text": "No appeal under sub-section (1) shall be admitted unless the dealer objecting to an order of assessment has paid twenty-five per cent. ofthe tax assessed or full amount of admitted tax, whichever is higher.",
+       "text": "No appeal under sub-section (1) shall be admitted unless the dealer objecting to an order of assessment has paid twenty-five per cent. of the tax assessed or full amount of admitted tax, whichever is higher.",
        "pdf_page": 41
       },
       {
@@ -5004,7 +4992,7 @@
      "kind": "section",
      "number": "74",
      "heading": "Revisionary powers of Commissioner",
-     "text": "The Commissioner may, suo motu, call for and examine the record of any proceeding recorded by any authority, officer or person subordinate to him under this Act and ifhe considers that any order passed therein is erroneous in so far as it is prejudicial to the interest of revenue, pass such order as he deems fit after giving the dealer or the person concerned an opportunity of being heard.",
+     "text": "The Commissioner may, suo motu, call for and examine the record of any proceeding recorded by any authority, officer or person subordinate to him under this Act and if he considers that any order passed therein is erroneous in so far as it is prejudicial to the interest of revenue, pass such order as he deems fit after giving the dealer or the person concerned an opportunity of being heard.",
      "pdf_page": 42
     },
     {
@@ -5084,7 +5072,7 @@
          "id": "bihar-value-added-tax-2005/s77/1/f",
          "kind": "clause",
          "number": "f",
-         "text": "input tax credit can be claimed on any particular transaction ofpurchase and if it can be claimed, what are the conditions and restrictions subject to which such input tax credit can be claimed, or",
+         "text": "input tax credit can be claimed on any particular transaction of purchase and if it can be claimed, what are the conditions and restrictions subject to which such input tax credit can be claimed, or",
          "pdf_page": 43
         },
         {
@@ -5098,7 +5086,7 @@
          "id": "bihar-value-added-tax-2005/s77/1/h",
          "kind": "clause",
          "number": "h",
-         "text": "any other question involving interpretation of any provisions ofthis Act, the Commissioner shall, subject to such rules as may be made, make an order determining such question.",
+         "text": "any other question involving interpretation of any provisions of this Act, the Commissioner shall, subject to such rules as may be made, make an order determining such question.",
          "pdf_page": 43
         },
         {
@@ -5136,7 +5124,7 @@
        "id": "bihar-value-added-tax-2005/s78/1",
        "kind": "subsection",
        "number": "1",
-       "text": "The Commissioner may, after giving the parties a reasonable opportunity of being heard in the matter, by order in writing after recording his reason for so doing, transfer any proceedings or class of proceedings under any provision ofthis Act, from himself to any other officer and he may likewise transfer any such proceeding, including a proceeding pending with any officer or already transferred under this section, from any officer to any other officer.",
+       "text": "The Commissioner may, after giving the parties a reasonable opportunity of being heard in the matter, by order in writing after recording his reason for so doing, transfer any proceedings or class of proceedings under any provision of this Act, from himself to any other officer and he may likewise transfer any such proceeding, including a proceeding pending with any officer or already transferred under this section, from any officer to any other officer.",
        "pdf_page": 43
       },
       {
@@ -5186,7 +5174,7 @@
          "id": "bihar-value-added-tax-2005/s79/2/i",
          "kind": "subclause",
          "number": "i",
-         "text": "under the Bihar Finance Act, 1981 (Bihar Act 5 of 1981), as it stood before its repeal by section 94, on or after the date ofcommencement of this Act; or",
+         "text": "under the Bihar Finance Act, 1981 (Bihar Act 5 of 1981), as it stood before its repeal by section 94, on or after the date of commencement of this Act; or",
          "pdf_page": 43
         },
         {
@@ -5202,7 +5190,7 @@
        "id": "bihar-value-added-tax-2005/s79/3",
        "kind": "subsection",
        "number": "3",
-       "text": "Where the High Court is satisfied that a substantial question oflaw is involved in any case, it shall formulate the question.",
+       "text": "Where the High Court is satisfied that a substantial question of law is involved in any case, it shall formulate the question.",
        "pdf_page": 43
       },
       {
@@ -5285,7 +5273,7 @@
        "id": "bihar-value-added-tax-2005/s80/2",
        "kind": "subsection",
        "number": "2",
-       "text": "Where there is no such majority, the Judges shall state the point of law upon which they differ and the case shall then be heard upon that point only by one or more of other Judges of the High Court and such point shall be decided according to the opinion of the majority ofJudges who have heard the case including those who first heard it.",
+       "text": "Where there is no such majority, the Judges shall state the point of law upon which they differ and the case shall then be heard upon that point only by one or more of other Judges of the High Court and such point shall be decided according to the opinion of the majority of Judges who have heard the case including those who first heard it.",
        "pdf_page": 44
       }
      ]
@@ -5555,7 +5543,7 @@
        "id": "bihar-value-added-tax-2005/s85/1",
        "kind": "subsection",
        "number": "1",
-       "text": "The Commissioner may, either before or after the institution of proceedings under section 81, accept from any person charged with an offence under sub-section (1) or sub-section (2) or sub-section (3) or sub-section (4) of the said section by way ofcomposition of the offence, a sum not exceeding ten thousand rupees and where the offence charged was likely to cause or caused evasion of any amount of tax payable under this Act, a sum not exceeding three times of such amount, whichever is higher.",
+       "text": "The Commissioner may, either before or after the institution of proceedings under section 81, accept from any person charged with an offence under sub-section (1) or sub-section (2) or sub-section (3) or sub-section (4) of the said section by way of composition of the offence, a sum not exceeding ten thousand rupees and where the offence charged was likely to cause or caused evasion of any amount of tax payable under this Act, a sum not exceeding three times of such amount, whichever is higher.",
        "pdf_page": 46
       },
       {
@@ -5693,7 +5681,7 @@
       {
        "id": "bihar-value-added-tax-2005/s88/proviso-1",
        "kind": "proviso",
-       "text": "Provided that the dealer concerned may demand that before the proceeding is so continued, the previous proceeding or any part thereofbe reopened or that before any order is passed against him, he be heard.",
+       "text": "Provided that the dealer concerned may demand that before the proceeding is so continued, the previous proceeding or any part thereof be reopened or that before any order is passed against him, he be heard.",
        "pdf_page": 47
       }
      ]
@@ -5717,7 +5705,7 @@
        "id": "bihar-value-added-tax-2005/s90/1",
        "kind": "subsection",
        "number": "1",
-       "text": "All particulars contained in any statement made, return furnished or accounts or documents produced in accordance with this Act, or in any record of evidence given in the course of any proceedings under this Act (other than proceeding before a criminal court), or in any record of any assessment proceeding, or any proceeding relating to the recovery of a demand, prepared for the purposes of this Act, shall, save as provided in sub-section (3), be treated as confidential; and notwithstanding anything contained in the Indian Evidence Act, 1872 (1 of 1872), no court shall save as aforesaid, be entitled to require any servant ofthe Government to produce before it any such statement, return, account, document or record or any part thereof, or to give evidence before it in respect thereof.",
+       "text": "All particulars contained in any statement made, return furnished or accounts or documents produced in accordance with this Act, or in any record of evidence given in the course of any proceedings under this Act (other than proceeding before a criminal court), or in any record of any assessment proceeding, or any proceeding relating to the recovery of a demand, prepared for the purposes of this Act, shall, save as provided in sub-section (3), be treated as confidential; and notwithstanding anything contained in the Indian Evidence Act, 1872 (1 of 1872), no court shall save as aforesaid, be entitled to require any servant of the Government to produce before it any such statement, return, account, document or record or any part thereof, or to give evidence before it in respect thereof.",
        "pdf_page": 47
       },
       {
@@ -5820,28 +5808,30 @@
          "kind": "subclause",
          "number": "ii",
          "text": "“tax advantage” includes,—",
-         "pdf_page": 48
-        },
-        {
-         "id": "bihar-value-added-tax-2005/s91/2/a",
-         "kind": "clause",
-         "number": "a",
-         "text": "any reduction in the liability of any dealer to pay tax,",
-         "pdf_page": 48
-        },
-        {
-         "id": "bihar-value-added-tax-2005/s91/2/b",
-         "kind": "clause",
-         "number": "b",
-         "text": "any increase in the entitlement of any dealer to claim input tax credit or refund,",
-         "pdf_page": 48
-        },
-        {
-         "id": "bihar-value-added-tax-2005/s91/2/c",
-         "kind": "clause",
-         "number": "c",
-         "text": "any reduction in the sale price or purchase price receivable or payable by any dealer.",
-         "pdf_page": 48
+         "pdf_page": 48,
+         "children": [
+          {
+           "id": "bihar-value-added-tax-2005/s91/2/ii/a",
+           "kind": "paragraph",
+           "number": "a",
+           "text": "any reduction in the liability of any dealer to pay tax,",
+           "pdf_page": 48
+          },
+          {
+           "id": "bihar-value-added-tax-2005/s91/2/ii/b",
+           "kind": "paragraph",
+           "number": "b",
+           "text": "any increase in the entitlement of any dealer to claim input tax credit or refund,",
+           "pdf_page": 48
+          },
+          {
+           "id": "bihar-value-added-tax-2005/s91/2/ii/c",
+           "kind": "paragraph",
+           "number": "c",
+           "text": "any reduction in the sale price or purchase price receivable or payable by any dealer.",
+           "pdf_page": 48
+          }
+         ]
         }
        ]
       },
@@ -5908,7 +5898,7 @@
          "id": "bihar-value-added-tax-2005/s93/2/d",
          "kind": "clause",
          "number": "d",
-         "text": "the areas and functions of inspectors under sub-section (3) ofsection 10;",
+         "text": "the areas and functions of inspectors under sub-section (3) of section 10;",
          "pdf_page": 48
         },
         {
@@ -5922,7 +5912,7 @@
          "id": "bihar-value-added-tax-2005/s93/2/f",
          "kind": "clause",
          "number": "f",
-         "text": "the conditions and restrictions subject to which the registered dealers may be permitted to pay an amount under sub-section (1) ofsection 15;",
+         "text": "the conditions and restrictions subject to which the registered dealers may be permitted to pay an amount under sub-section (1) of section 15;",
          "pdf_page": 48
         },
         {
@@ -5943,7 +5933,7 @@
          "id": "bihar-value-added-tax-2005/s93/2/i",
          "kind": "clause",
          "number": "i",
-         "text": "the manner in which the input tax credit on the sale or supply of goods shall be claimed by the registered dealer selling the goods or using them in the execution of sub-contract under sub-section (2) ofsection 16;",
+         "text": "the manner in which the input tax credit on the sale or supply of goods shall be claimed by the registered dealer selling the goods or using them in the execution of sub-contract under sub-section (2) of section 16;",
          "pdf_page": 48
         },
         {
@@ -5978,7 +5968,7 @@
          "id": "bihar-value-added-tax-2005/s93/2/n",
          "kind": "clause",
          "number": "n",
-         "text": "the manner of application for and the grant of certificate ofregistration under sub-section (2) of section 19;",
+         "text": "the manner of application for and the grant of certificate of registration under sub-section (2) of section 19;",
          "pdf_page": 49
         },
         {
@@ -6006,7 +5996,7 @@
          "id": "bihar-value-added-tax-2005/s93/2/r",
          "kind": "clause",
          "number": "r",
-         "text": "the form and manner in which the returns or statements or notice, as the case may be, under sub-sections (1), (2), (3), (4) and (7) ofsection 24 shall be furnished;",
+         "text": "the form and manner in which the returns or statements or notice, as the case may be, under sub-sections (1), (2), (3), (4) and (7) of section 24 shall be furnished;",
          "pdf_page": 49
         },
         {
@@ -6027,21 +6017,21 @@
          "id": "bihar-value-added-tax-2005/s93/2/u",
          "kind": "clause",
          "number": "u",
-         "text": "the time and manner of scrutiny of return under sub-section (1) ofsection 25;",
+         "text": "the time and manner of scrutiny of return under sub-section (1) of section 25;",
          "pdf_page": 49
         },
         {
          "id": "bihar-value-added-tax-2005/s93/2/v",
          "kind": "clause",
          "number": "v",
-         "text": "the form of notice to the concerned dealer under sub-section (2) ofsection 25;",
+         "text": "the form of notice to the concerned dealer under sub-section (2) of section 25;",
          "pdf_page": 49
         },
         {
          "id": "bihar-value-added-tax-2005/s93/2/w",
          "kind": "clause",
          "number": "w",
-         "text": "the form and manner of serving a notice and the time within which the dealer is required to pay the tax and interest under clause (b) ofsub-section (3) of section 25;",
+         "text": "the form and manner of serving a notice and the time within which the dealer is required to pay the tax and interest under clause (b) of sub-section (3) of section 25;",
          "pdf_page": 49
         },
         {
@@ -6160,7 +6150,7 @@
          "id": "bihar-value-added-tax-2005/s93/2/zn",
          "kind": "clause",
          "number": "zn",
-         "text": "the form of notice by the prescribed authority under sub-section (2) ofsection 44;",
+         "text": "the form of notice by the prescribed authority under sub-section (2) of section 44;",
          "pdf_page": 50
         },
         {
@@ -6265,7 +6255,7 @@
          "id": "bihar-value-added-tax-2005/s93/2/zzc",
          "kind": "clause",
          "number": "zzc",
-         "text": "the manner of seizure of goods under clause (a) of sub-section (4) ofsection 56;",
+         "text": "the manner of seizure of goods under clause (a) of sub-section (4) of section 56;",
          "pdf_page": 50
         },
         {
@@ -6279,7 +6269,7 @@
          "id": "bihar-value-added-tax-2005/s93/2/zze",
          "kind": "clause",
          "number": "zze",
-         "text": "the manner of auction of goods and the manner in which the sale proceeds shall be refunded under clause (e) of sub-section (4) ofsection 56;",
+         "text": "the manner of auction of goods and the manner in which the sale proceeds shall be refunded under clause (e) of sub-section (4) of section 56;",
          "pdf_page": 50
         },
         {
@@ -6349,7 +6339,7 @@
          "id": "bihar-value-added-tax-2005/s93/2/zzo",
          "kind": "clause",
          "number": "zzo",
-         "text": "the manner of obtaining transit permission under sub-section (1) ofsection 62;",
+         "text": "the manner of obtaining transit permission under sub-section (1) of section 62;",
          "pdf_page": 51
         },
         {
@@ -6377,7 +6367,7 @@
          "id": "bihar-value-added-tax-2005/s93/2/zzs",
          "kind": "clause",
          "number": "zzs",
-         "text": "the security to be furnished by the dealer under sub-section (2) ofsection 69;",
+         "text": "the security to be furnished by the dealer under sub-section (2) of section 69;",
          "pdf_page": 51
         },
         {
@@ -6449,7 +6439,7 @@
        "id": "bihar-value-added-tax-2005/s93/3",
        "kind": "subsection",
        "number": "3",
-       "text": "Every rule made under this section shall be laid, as soon as may be after it is made, before each House of the State Legislature while it is in session for a total period of fourteen days, which may be comprised in one session or in two successive sessions, and if, before the expiry of the session in which it is so laid or the session immediately following, both Houses agree in making any modification in the rule or both Houses agree that the rule should not be made, the rule shall thereafter have effect only in such modified form or be ofno effect, as the case may be; so, however, that any such modification or annulment shall be without prejudice to the validity of anything previously done under that rule.",
+       "text": "Every rule made under this section shall be laid, as soon as may be after it is made, before each House of the State Legislature while it is in session for a total period of fourteen days, which may be comprised in one session or in two successive sessions, and if, before the expiry of the session in which it is so laid or the session immediately following, both Houses agree in making any modification in the rule or both Houses agree that the rule should not be made, the rule shall thereafter have effect only in such modified form or be of no effect, as the case may be; so, however, that any such modification or annulment shall be without prejudice to the validity of anything previously done under that rule.",
        "pdf_page": 51
       },
       {
@@ -6472,7 +6462,7 @@
        "id": "bihar-value-added-tax-2005/s94/1",
        "kind": "subsection",
        "number": "1",
-       "text": "The Bihar Finance Act, 1981 (Bihar Act 5 of1981) (hereinafter referred to as “the repealed Act”) is hereby repealed from the date of commencement of this Act.",
+       "text": "The Bihar Finance Act, 1981 (Bihar Act 5 of 1981) (hereinafter referred to as “the repealed Act”) is hereby repealed from the date of commencement of this Act.",
        "pdf_page": 51
       },
       {
@@ -6532,7 +6522,7 @@
      "kind": "section",
      "number": "95",
      "heading": "Declaration of stock of goods held on 1st April, 2005",
-     "text": "Every dealer who was registered under the Bihar Finance Act, 1981 (Bihar Act 5 of1981), as it stood before its repeal by section 94, or who makes an application for registration as a dealer on the 1st day of April, 2005 shall declare such details regarding the stock of goods held by him on the 31st March, 2005 in such manner and with such particulars and within such time and to such authority, as may be prescribed.",
+     "text": "Every dealer who was registered under the Bihar Finance Act, 1981 (Bihar Act 5 of 1981), as it stood before its repeal by section 94, or who makes an application for registration as a dealer on the 1st day of April, 2005 shall declare such details regarding the stock of goods held by him on the 31st March, 2005 in such manner and with such particulars and within such time and to such authority, as may be prescribed.",
      "pdf_page": 52
     },
     {
@@ -6546,7 +6536,7 @@
        "id": "bihar-value-added-tax-2005/s96/1",
        "kind": "subsection",
        "number": "1",
-       "text": "Where any goods, other than those specified under sub-section (2) of section 13 of this Act, held in stock by a registered dealer on the date of commencement of this Act, are goods which have already suffered tax on the first point of their sale within the meaning of the Bihar Finance Act, 1981 (Bihar Act 5 of1981), as it stood before its repeal by section 94, are sold by him or are consumed in manufacture of other goods on or after the date of commencement of this Act, he shall claim and be allowed, in such manner as may be prescribed, an input tax credit under sections 16 and 17 ofthis Act.",
+       "text": "Where any goods, other than those specified under sub-section (2) of section 13 of this Act, held in stock by a registered dealer on the date of commencement of this Act, are goods which have already suffered tax on the first point of their sale within the meaning of the Bihar Finance Act, 1981 (Bihar Act 5 of 1981), as it stood before its repeal by section 94, are sold by him or are consumed in manufacture of other goods on or after the date of commencement of this Act, he shall claim and be allowed, in such manner as may be prescribed, an input tax credit under sections 16 and 17 of this Act.",
        "pdf_page": 52
       },
       {
@@ -6959,7 +6949,7 @@
      "id": "bihar-value-added-tax-2005/sch1/38",
      "kind": "entry",
      "number": "38",
-     "text": "Goods mentioned in clauses (iia), (vii), (viii), (ix) and (x) ofsection 14 of the Central Sales Tax Act, 1956 (74 of 1956).",
+     "text": "Goods mentioned in clauses (iia), (vii), (viii), (ix) and (x) of section 14 of the Central Sales Tax Act, 1956 (74 of 1956).",
      "pdf_page": 56
     }
    ]
@@ -7373,7 +7363,7 @@
      "id": "bihar-value-added-tax-2005/sch3/50",
      "kind": "entry",
      "number": "50",
-     "text": "Metals, alloys, metal powders, metal pastes of all types and grades and metal scraps other than those declared under section 14 ofthe Central Sales Tax Act, 1956.",
+     "text": "Metals, alloys, metal powders, metal pastes of all types and grades and metal scraps other than those declared under section 14 of the Central Sales Tax Act, 1956.",
      "pdf_page": 60
     },
     {
@@ -7640,7 +7630,7 @@
        "id": "bihar-value-added-tax-2005/sch3/85/ii",
        "kind": "subclause",
        "number": "ii",
-       "text": "Parts of goods specified at serial number 14 and 15 above. 18. LCD Panels, LED Panels and parts thereof. 19. Electrical capacitors, fixed, variable or adjustable (Pre-set) and parts thereof. 20. Electrical resistors (including rheostats and potentiometers), other than heating resistors. 21. Printed circuits. 22. Switches, connectors and Relays for up to 5 Amps at voltage not exceeding 250 volts, electronic fuses. 23. Data/Graphic display tubes, other than TV picture tubes and parts thereof. 24. Diodes, transistors and similar semi-conductor devices, Photosensitive semi-conductor devices, including Photovoltaic cells whether or not assembled in modules or made up into panels; Light emitting diodes; Mounted piezo-electric crystals. 25. Electronic Integrated Circuits and Micro-assemblies. 26. Signal generators and parts thereof. 27. Optical fibre cables. 28. Optical fibre and optical fibre bundles and cables. 29. Liquid Crystal Devices, Flat Panel Display Devices and parts thereof. 30. Cathode ray oscilloscopes, Spectrum Analyzers, Cross-talk meters, Gain measuring instruments, Distortion factor meters, Psophometers, Network and Logic Analyzer and Signal Analyzer. PART III 1. Animal (including fish) fats and oils, crude, refined or purified. 2. Glycerol, crude, glycerol waters and glycerol lyes. 3. Vegetable waxes (other than triglycerides), beeswax, other insect waxes and spermacell, whether or not refined or coloured; degras; residues resulting from the treatment of tall substances or animal or vegetable waxes. 4. Animal or vegetable fats boiled, oxidized, dehydrated, sulphurised, blown, polymerized by heat in vacuum or in inert gas or otherwise chemically modified inedible mixtures or preparations of fats and oils. 5. Liquid glucose (non-medicinal). 6. Denatured ethyl alcohol of any strength. 7. Manganese ores and concentrates, including ferruginous manganese ores and concentrates with a manganese content of 20% or more, calculate on dry weight. 8. Copper ores and concentrates. 9. Nickel ores and concentrates. 10. Cobalt ores and concentrates. 11. Aluminium ores and concentrates. 12. Lead ores and concentrates. 13. Zinc ores and concentrates. Serial Goods Number 14. Tin ores and concentrates. 15. Chromium ores and concentrates. 16. Tungsten ores and concentrates. 17. Uranium or thorium ores and concentrates. 18. Molybdenum ores and concentrates. 19. Titanium ores and concentrates. 20. Niobium, tantalum, vanadium or zirconium ores and concentrates. 21. Precious metal ores and concentrates. 22. Other ores and concentrates. 23. Granulate slag (slag sand) for the manufacture of iron or steel. 24. Benzole. 25. Toluole. 26. Xylole. 27. Naphthalene. 28. Phenols. 29. Creosote oils. 30. Fluorine, chlorine, bromine and iodine. 31. Sulphur, sublimed or precipitated; colloidal sulphur. 32. Carbon (carbon blacks and other forms of carbon not elsewhere specified or included). 33. Hydrogen, rare gases and other non-metals. 34. Alkali or alkaline-earth metals; rare-earth metals, scandium and yttrium, whether or not intermixed or inter alloyed; mercury. 35. Hydrogen chloride (hydrochloric acid); chlorosulphuric acids. 36. Sulphuric acid and anhydrides thereof; oleum. 37. Nitric acid; sulphonitric acids. 38. Diphosphorus pentaoxide; phosphoric acid and polyphosphoric acids. 39. Oxides of boron: boric acids. 40. Halides and halide oxides of non-metals. 41. Sulphides of non-metals; commercial phosphorus trisulphide. 42. Ammonia, anhydrous or in aqueous solution. 43. Sodium hydroxide (caustic soda); potassium hydroxide (caustic potash); peroxides of sodium or potassium. 44. Hydroxide and peroxide of magnesium; oxides, hydroxides and peroxides of strontium or barium. 45. Aluminium hydroxide. 46. Chromium oxides and hydroxides. 47. Manganese oxides. Serial Goods Number 48. Iron oxides and hydroxides. 49. Cobalt oxides and hydroxides; commercial cobalt oxides. 50. Tatanium oxide. 51. Hydrazine and hydroxylamine and their inorganic salts; other inorganic bases; other metal oxides, hydroxides and peroxides. 52. Fluorides; fluorosilicates, fluoroaluminates and other complex fluorine salts. 53. Chlorides, chloride oxides and chloride hydroxides, bromides and bromide oxides; iodides and iodide oxides. 54. Chlorates and perchlorates; bromates and perbromates; lodates and periodates. 55. Sulphides; polysulphides. 56. Dithionites and sulphoxylates. 57. Sulphides; thiosulphates. 58. Copper sulphate. 59. Nitrites; nitrates. 60. Phosphinates (hypophosphites), phosphonates (phosphates), phosphates and polyphosphates. 61. Carbonates; peroxocarbonates (percarbonates); commercial ammonium. 62. Cyanides, cyanide oxides and complex cyanides. 63. Fulminates, cyanates and thiocyanates. 64. Borates; peroxoborates (perborates). 65. Sodium dichromate. 66. Potassium dichromate. 67. Radioactive chemical elements and radioactive isotopes (including the fissile chemical elements and isotopes) and their compounds; mixtures and residues containing these products. 68. Isotopes compounds, inorganic or organic of such isotopes, whether or not chemically defined. 69. Compounds, inorganic or organic, of rare earth metals, of yttrium or of scandium or of mixtures of these metals. 70. Phosphides, whether or not chemically defined excluding ferrophosphours. 71. Calcium carbide. 72. Cyclic hydrocarbons. 73. Halogenated derivatives of hydrocarbons. 74. Sulphonated, nitrated or nitrosated derivatives of hydrocarbons, whether or nor halogenated. 75. Cyclic alcohols and their halogenated, sulphonated nitrated or nitrosated derivatives. 76. Halogenated, sulphonated, nitrated or nitrosated derivatives ofphenols or phenol-alcohols. 77. Ethers, ether-alcohols, ether-phenols, ether-alcoholphenols, alcohol peroxides, ether peroxides, ketone peroxides (whether or not chemically defined) and their halogenated, sulphonated, nitrated or nitrosated, derivatives. Serial Goods Number 78. Epoxidees, epoxyalcohols, epoxyphenols and epoxyethers, with a three-membered ring and their halogenated, sulphonated, nitrated or nitrosated derivatives. 79. Acetals and hemiacetals, whether or not with other oxygen function and their halogenated, sulphonated, nitrated or nitorsated derivatives. 80. Aldehydes, whether or not with other oxygen function; cyclic polymers of aldehydes; paraformaldehyde. 81. Halogenated, sulphonated, nitrated or nitrosated derivatives. 82. Saturated acyclic monocarboxylic acids and their anhydrides, halides, peroxides and peroxyacides; their halogenated, sulphonated, nitrated or nitrosated derivatives. 83. Unsaturated acyclic monocarboxylic acid, cyclic monocarboxylic acid, their anhydrides, halides, peroxides and peroxyacids; their halogenated, sulphonated, nitrated or nitrosated derivatives. 84. Polycarboxylic acids, their anhydrides, halides, peroxides and peroxyacids; their halogenated sulphonated, nitrated or nitrosated derivatives. 85. Carboxylic acids with additional oxygenfunction and their anhydrides, halides, peroxides and peroxyacids; their halogenated, sulphonated, nitrated or nitrosated derivatives.",
+       "text": "Parts of goods specified at serial number 14 and 15 above. 18. LCD Panels, LED Panels and parts thereof. 19. Electrical capacitors, fixed, variable or adjustable (Pre-set) and parts thereof. 20. Electrical resistors (including rheostats and potentiometers), other than heating resistors. 21. Printed circuits. 22. Switches, connectors and Relays for up to 5 Amps at voltage not exceeding 250 volts, electronic fuses. 23. Data/Graphic display tubes, other than TV picture tubes and parts thereof. 24. Diodes, transistors and similar semi-conductor devices, Photosensitive semi-conductor devices, including Photovoltaic cells whether or not assembled in modules or made up into panels; Light emitting diodes; Mounted piezo-electric crystals. 25. Electronic Integrated Circuits and Micro-assemblies. 26. Signal generators and parts thereof. 27. Optical fibre cables. 28. Optical fibre and optical fibre bundles and cables. 29. Liquid Crystal Devices, Flat Panel Display Devices and parts thereof. 30. Cathode ray oscilloscopes, Spectrum Analyzers, Cross-talk meters, Gain measuring instruments, Distortion factor meters, Psophometers, Network and Logic Analyzer and Signal Analyzer. PART III 1. Animal (including fish) fats and oils, crude, refined or purified. 2. Glycerol, crude, glycerol waters and glycerol lyes. 3. Vegetable waxes (other than triglycerides), beeswax, other insect waxes and spermacell, whether or not refined or coloured; degras; residues resulting from the treatment of tall substances or animal or vegetable waxes. 4. Animal or vegetable fats boiled, oxidized, dehydrated, sulphurised, blown, polymerized by heat in vacuum or in inert gas or otherwise chemically modified inedible mixtures or preparations of fats and oils. 5. Liquid glucose (non-medicinal). 6. Denatured ethyl alcohol of any strength. 7. Manganese ores and concentrates, including ferruginous manganese ores and concentrates with a manganese content of 20% or more, calculate on dry weight. 8. Copper ores and concentrates. 9. Nickel ores and concentrates. 10. Cobalt ores and concentrates. 11. Aluminium ores and concentrates. 12. Lead ores and concentrates. 13. Zinc ores and concentrates. Serial Goods Number 14. Tin ores and concentrates. 15. Chromium ores and concentrates. 16. Tungsten ores and concentrates. 17. Uranium or thorium ores and concentrates. 18. Molybdenum ores and concentrates. 19. Titanium ores and concentrates. 20. Niobium, tantalum, vanadium or zirconium ores and concentrates. 21. Precious metal ores and concentrates. 22. Other ores and concentrates. 23. Granulate slag (slag sand) for the manufacture of iron or steel. 24. Benzole. 25. Toluole. 26. Xylole. 27. Naphthalene. 28. Phenols. 29. Creosote oils. 30. Fluorine, chlorine, bromine and iodine. 31. Sulphur, sublimed or precipitated; colloidal sulphur. 32. Carbon (carbon blacks and other forms of carbon not elsewhere specified or included). 33. Hydrogen, rare gases and other non-metals. 34. Alkali or alkaline-earth metals; rare-earth metals, scandium and yttrium, whether or not intermixed or inter alloyed; mercury. 35. Hydrogen chloride (hydrochloric acid); chlorosulphuric acids. 36. Sulphuric acid and anhydrides thereof; oleum. 37. Nitric acid; sulphonitric acids. 38. Diphosphorus pentaoxide; phosphoric acid and polyphosphoric acids. 39. Oxides of boron: boric acids. 40. Halides and halide oxides of non-metals. 41. Sulphides of non-metals; commercial phosphorus trisulphide. 42. Ammonia, anhydrous or in aqueous solution. 43. Sodium hydroxide (caustic soda); potassium hydroxide (caustic potash); peroxides of sodium or potassium. 44. Hydroxide and peroxide of magnesium; oxides, hydroxides and peroxides of strontium or barium. 45. Aluminium hydroxide. 46. Chromium oxides and hydroxides. 47. Manganese oxides. Serial Goods Number 48. Iron oxides and hydroxides. 49. Cobalt oxides and hydroxides; commercial cobalt oxides. 50. Tatanium oxide. 51. Hydrazine and hydroxylamine and their inorganic salts; other inorganic bases; other metal oxides, hydroxides and peroxides. 52. Fluorides; fluorosilicates, fluoroaluminates and other complex fluorine salts. 53. Chlorides, chloride oxides and chloride hydroxides, bromides and bromide oxides; iodides and iodide oxides. 54. Chlorates and perchlorates; bromates and perbromates; lodates and periodates. 55. Sulphides; polysulphides. 56. Dithionites and sulphoxylates. 57. Sulphides; thiosulphates. 58. Copper sulphate. 59. Nitrites; nitrates. 60. Phosphinates (hypophosphites), phosphonates (phosphates), phosphates and polyphosphates. 61. Carbonates; peroxocarbonates (percarbonates); commercial ammonium. 62. Cyanides, cyanide oxides and complex cyanides. 63. Fulminates, cyanates and thiocyanates. 64. Borates; peroxoborates (perborates). 65. Sodium dichromate. 66. Potassium dichromate. 67. Radioactive chemical elements and radioactive isotopes (including the fissile chemical elements and isotopes) and their compounds; mixtures and residues containing these products. 68. Isotopes compounds, inorganic or organic of such isotopes, whether or not chemically defined. 69. Compounds, inorganic or organic, of rare earth metals, of yttrium or of scandium or of mixtures of these metals. 70. Phosphides, whether or not chemically defined excluding ferrophosphours. 71. Calcium carbide. 72. Cyclic hydrocarbons. 73. Halogenated derivatives of hydrocarbons. 74. Sulphonated, nitrated or nitrosated derivatives of hydrocarbons, whether or nor halogenated. 75. Cyclic alcohols and their halogenated, sulphonated nitrated or nitrosated derivatives. 76. Halogenated, sulphonated, nitrated or nitrosated derivatives of phenols or phenol-alcohols. 77. Ethers, ether-alcohols, ether-phenols, ether-alcoholphenols, alcohol peroxides, ether peroxides, ketone peroxides (whether or not chemically defined) and their halogenated, sulphonated, nitrated or nitrosated, derivatives. Serial Goods Number 78. Epoxidees, epoxyalcohols, epoxyphenols and epoxyethers, with a three-membered ring and their halogenated, sulphonated, nitrated or nitrosated derivatives. 79. Acetals and hemiacetals, whether or not with other oxygen function and their halogenated, sulphonated, nitrated or nitorsated derivatives. 80. Aldehydes, whether or not with other oxygen function; cyclic polymers of aldehydes; paraformaldehyde. 81. Halogenated, sulphonated, nitrated or nitrosated derivatives. 82. Saturated acyclic monocarboxylic acids and their anhydrides, halides, peroxides and peroxyacides; their halogenated, sulphonated, nitrated or nitrosated derivatives. 83. Unsaturated acyclic monocarboxylic acid, cyclic monocarboxylic acid, their anhydrides, halides, peroxides and peroxyacids; their halogenated, sulphonated, nitrated or nitrosated derivatives. 84. Polycarboxylic acids, their anhydrides, halides, peroxides and peroxyacids; their halogenated sulphonated, nitrated or nitrosated derivatives. 85. Carboxylic acids with additional oxygenfunction and their anhydrides, halides, peroxides and peroxyacids; their halogenated, sulphonated, nitrated or nitrosated derivatives.",
        "pdf_page": 62
       }
      ]
@@ -7684,7 +7674,7 @@
      "id": "bihar-value-added-tax-2005/sch3/91",
      "kind": "entry",
      "number": "91",
-     "text": "Carboxyamind-function compounds: amide-function compounds ofcarbonic acid.",
+     "text": "Carboxyamind-function compounds: amide-function compounds of carbonic acid.",
      "pdf_page": 65
     },
     {
@@ -7922,7 +7912,7 @@
      "id": "bihar-value-added-tax-2005/sch3/125",
      "kind": "entry",
      "number": "125",
-     "text": "Chemical elements doped for use in electronics, in the form ofdises, wafers or similar forms: chemical compounds doped for use in electronic.",
+     "text": "Chemical elements doped for use in electronics, in the form of dises, wafers or similar forms: chemical compounds doped for use in electronic.",
      "pdf_page": 66
     },
     {
@@ -8269,7 +8259,7 @@
      "id": "bihar-value-added-tax-2005/sch5/15",
      "kind": "entry",
      "number": "15",
-     "text": "BHUTAN. The Royal Bhutan Mission for sales intended for official use ofMission. The Representative of Bhutan for sales intended for personal use. The Diplomatic Officers of the Royal Bhutan Mission for sales intended for personal use.",
+     "text": "BHUTAN. The Royal Bhutan Mission for sales intended for official use of Mission. The Representative of Bhutan for sales intended for personal use. The Diplomatic Officers of the Royal Bhutan Mission for sales intended for personal use.",
      "pdf_page": 70
     },
     {
@@ -9163,7 +9153,7 @@
      "id": "bihar-value-added-tax-2005/sch5/130",
      "kind": "entry",
      "number": "130",
-     "text": "VIETNAM (REPUBLIC). The Counsel General of the Republic of Vietnam in India. The Consulate General of the Republic of Vietnam in India. The Consular Officer of the Consulate General of the Republic ofVietnam in India.",
+     "text": "VIETNAM (REPUBLIC). The Counsel General of the Republic of Vietnam in India. The Consulate General of the Republic of Vietnam in India. The Consular Officer of the Consulate General of the Republic of Vietnam in India.",
      "pdf_page": 80
     },
     {

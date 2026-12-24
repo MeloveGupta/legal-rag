@@ -747,7 +747,7 @@
          "id": "indo-tibetan-border-police-force-1992/s2/1/e",
          "kind": "clause",
          "number": "e",
-         "text": "“commanding officer”, used in relation to a person subject to this Act, means an officer for the time being in command ofthe unit or any separate portion of the Force to which such person belongs or is attached;",
+         "text": "“commanding officer”, used in relation to a person subject to this Act, means an officer for the time being in command of the unit or any separate portion of the Force to which such person belongs or is attached;",
          "pdf_page": 7
         },
         {
@@ -887,7 +887,7 @@
            "id": "indo-tibetan-border-police-force-1992/s2/1/w/ii",
            "kind": "subclause",
            "number": "ii",
-           "text": "any officer of a higher rank or class or of a higher grade in the same class, and includes, when such person is not an officer, a subordinate officer or an under-officer ofa higher rank, class or grade;",
+           "text": "any officer of a higher rank or class or of a higher grade in the same class, and includes, when such person is not an officer, a subordinate officer or an under-officer of a higher rank, class or grade;",
            "pdf_page": 8
           }
          ]
@@ -904,28 +904,30 @@
          "kind": "clause",
          "number": "y",
          "text": "“unit” includes—",
-         "pdf_page": 8
-        },
-        {
-         "id": "indo-tibetan-border-police-force-1992/s2/1/a-2",
-         "kind": "clause",
-         "number": "a",
-         "text": "any body of officers and other members of the Force for which a separate authorised establishment exists;",
-         "pdf_page": 8
-        },
-        {
-         "id": "indo-tibetan-border-police-force-1992/s2/1/b-2",
-         "kind": "clause",
-         "number": "b",
-         "text": "any separate body of persons subject to this Act employed on any service and not attached to a unit as aforesaid;",
-         "pdf_page": 8
-        },
-        {
-         "id": "indo-tibetan-border-police-force-1992/s2/1/c-2",
-         "kind": "clause",
-         "number": "c",
-         "text": "any other separate body of persons composed wholly or partly of persons subject to this Act and specified as a unit by the Central Government;",
-         "pdf_page": 8
+         "pdf_page": 8,
+         "children": [
+          {
+           "id": "indo-tibetan-border-police-force-1992/s2/1/y/a",
+           "kind": "paragraph",
+           "number": "a",
+           "text": "any body of officers and other members of the Force for which a separate authorised establishment exists;",
+           "pdf_page": 8
+          },
+          {
+           "id": "indo-tibetan-border-police-force-1992/s2/1/y/b",
+           "kind": "paragraph",
+           "number": "b",
+           "text": "any separate body of persons subject to this Act employed on any service and not attached to a unit as aforesaid;",
+           "pdf_page": 8
+          },
+          {
+           "id": "indo-tibetan-border-police-force-1992/s2/1/y/c",
+           "kind": "paragraph",
+           "number": "c",
+           "text": "any other separate body of persons composed wholly or partly of persons subject to this Act and specified as a unit by the Central Government;",
+           "pdf_page": 8
+          }
+         ]
         },
         {
          "id": "indo-tibetan-border-police-force-1992/s2/1/z",
@@ -1746,7 +1748,7 @@
        "id": "indo-tibetan-border-police-force-1992/s24/d",
        "kind": "clause",
        "number": "d",
-       "text": "breaks out ofbarracks, camp or quarters; or",
+       "text": "breaks out of barracks, camp or quarters; or",
        "pdf_page": 13
       },
       {
@@ -2807,7 +2809,7 @@
        "id": "indo-tibetan-border-police-force-1992/s60/2",
        "kind": "subsection",
        "number": "2",
-       "text": "Such fine shall be assessed as a percentage ofthe pay of the individuals on whom it falls.",
+       "text": "Such fine shall be assessed as a percentage of the pay of the individuals on whom it falls.",
        "pdf_page": 21
       }
      ]
@@ -3635,7 +3637,7 @@
      "kind": "section",
      "number": "95",
      "heading": "Judge Attorneys",
-     "text": "Every General Force Court shall, and every Petty Force Court may, be attended by a Judge Attorney or a Deputy Judge Attorney-General or an Additional Judge Attorney-General, or, if no such officer is available, an officer approved by the Judge Attorney-General or by any officer authorised in this behalfby the Judge Attorney-General.",
+     "text": "Every General Force Court shall, and every Petty Force Court may, be attended by a Judge Attorney or a Deputy Judge Attorney-General or an Additional Judge Attorney-General, or, if no such officer is available, an officer approved by the Judge Attorney-General or by any officer authorised in this behalf by the Judge Attorney-General.",
      "pdf_page": 27
     },
     {
@@ -4101,7 +4103,7 @@
        "id": "indo-tibetan-border-police-force-1992/s109/2",
        "kind": "subsection",
        "number": "2",
-       "text": "The written reply of any officer so referred to shall, if signed by him, be received in evidence and have the same effect as ifmade on oath before the Court.",
+       "text": "The written reply of any officer so referred to shall, if signed by him, be received in evidence and have the same effect as if made on oath before the Court.",
        "pdf_page": 30
       },
       {

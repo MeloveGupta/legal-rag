@@ -730,104 +730,106 @@
            "kind": "paragraph",
            "number": "A",
            "text": "if it is purported, or is represented to be, or is being—",
-           "pdf_page": 9
-          },
-          {
-           "id": "food-safety-standards-2006/s3/1/zf/i",
-           "kind": "subclause",
-           "number": "i",
-           "text": "offered or promoted for sale with false, misleading or deceptive claims either—",
-           "pdf_page": 9
-          }
-         ]
-        },
-        {
-         "id": "food-safety-standards-2006/s3/1/a-2",
-         "kind": "clause",
-         "number": "a",
-         "text": "upon the label of the package, or",
-         "pdf_page": 9
-        },
-        {
-         "id": "food-safety-standards-2006/s3/1/b-2",
-         "kind": "clause",
-         "number": "b",
-         "text": "through advertisement, or",
-         "pdf_page": 9,
-         "children": [
-          {
-           "id": "food-safety-standards-2006/s3/1/b-2/ii",
-           "kind": "subclause",
-           "number": "ii",
-           "text": "sold by a name which belongs to another article of food; or",
-           "pdf_page": 9
-          },
-          {
-           "id": "food-safety-standards-2006/s3/1/b-2/iii",
-           "kind": "subclause",
-           "number": "iii",
-           "text": "offered or promoted for sale under the name of a fictitious individual or company as the manufacturer or producer of the article as borne on the package or containing the article or the label on such package; or",
            "pdf_page": 9,
            "children": [
             {
-             "id": "food-safety-standards-2006/s3/1/b-2/iii/b",
+             "id": "food-safety-standards-2006/s3/1/zf/a/i",
              "kind": "paragraph",
-             "number": "B",
-             "text": "if the article is sold in packages which have been sealed or prepared by or at the instance of the manufacturer or producer bearing his name and address but—",
+             "number": "i",
+             "text": "offered or promoted for sale with false, misleading or deceptive claims either—",
+             "pdf_page": 9,
+             "children": [
+              {
+               "id": "food-safety-standards-2006/s3/1/zf/a/i/a",
+               "kind": "paragraph",
+               "number": "a",
+               "text": "upon the label of the package, or",
+               "pdf_page": 9
+              },
+              {
+               "id": "food-safety-standards-2006/s3/1/zf/a/i/b",
+               "kind": "paragraph",
+               "number": "b",
+               "text": "through advertisement, or",
+               "pdf_page": 9
+              }
+             ]
+            },
+            {
+             "id": "food-safety-standards-2006/s3/1/zf/a/ii",
+             "kind": "paragraph",
+             "number": "ii",
+             "text": "sold by a name which belongs to another article of food; or",
+             "pdf_page": 9
+            },
+            {
+             "id": "food-safety-standards-2006/s3/1/zf/a/iii",
+             "kind": "paragraph",
+             "number": "iii",
+             "text": "offered or promoted for sale under the name of a fictitious individual or company as the manufacturer or producer of the article as borne on the package or containing the article or the label on such package; or",
              "pdf_page": 9
             }
            ]
           },
           {
-           "id": "food-safety-standards-2006/s3/1/b-2/i",
-           "kind": "subclause",
-           "number": "i",
-           "text": "the article is an imitation of, or is a substitute for, or resembles in a manner likely to deceive, another article of food under the name of which it is sold, and is not plainly and conspicuously labelled so as to indicate its true character; or",
-           "pdf_page": 9
-          },
-          {
-           "id": "food-safety-standards-2006/s3/1/b-2/ii-2",
-           "kind": "subclause",
-           "number": "ii",
-           "text": "the package containing the article or the label on the package bears any statement, design or device regarding the ingredients or the substances contained therein, which is false or misleading in any material particular, or if the package is otherwise deceptive with respect to its contents; or",
-           "pdf_page": 9
-          },
-          {
-           "id": "food-safety-standards-2006/s3/1/b-2/iii-2",
-           "kind": "subclause",
-           "number": "iii",
-           "text": "the article is offered for sale as the product of any place or country which is false; or",
+           "id": "food-safety-standards-2006/s3/1/zf/b",
+           "kind": "paragraph",
+           "number": "B",
+           "text": "if the article is sold in packages which have been sealed or prepared by or at the instance of the manufacturer or producer bearing his name and address but—",
            "pdf_page": 9,
            "children": [
             {
-             "id": "food-safety-standards-2006/s3/1/b-2/iii-2/c",
+             "id": "food-safety-standards-2006/s3/1/zf/b/i",
              "kind": "paragraph",
-             "number": "C",
-             "text": "if the article contained in the package—",
+             "number": "i",
+             "text": "the article is an imitation of, or is a substitute for, or resembles in a manner likely to deceive, another article of food under the name of which it is sold, and is not plainly and conspicuously labelled so as to indicate its true character; or",
+             "pdf_page": 9
+            },
+            {
+             "id": "food-safety-standards-2006/s3/1/zf/b/ii",
+             "kind": "paragraph",
+             "number": "ii",
+             "text": "the package containing the article or the label on the package bears any statement, design or device regarding the ingredients or the substances contained therein, which is false or misleading in any material particular, or if the package is otherwise deceptive with respect to its contents; or",
+             "pdf_page": 9
+            },
+            {
+             "id": "food-safety-standards-2006/s3/1/zf/b/iii",
+             "kind": "paragraph",
+             "number": "iii",
+             "text": "the article is offered for sale as the product of any place or country which is false; or",
              "pdf_page": 9
             }
            ]
           },
           {
-           "id": "food-safety-standards-2006/s3/1/b-2/i-2",
-           "kind": "subclause",
-           "number": "i",
-           "text": "contains any artificial flavouring, colouring or chemical preservative and the package is without a declaratory label stating that fact or is not labelled in accordance with the requirements of this Act or regulations made thereunder or is in contravention thereof; or",
-           "pdf_page": 9
-          },
-          {
-           "id": "food-safety-standards-2006/s3/1/b-2/ii-3",
-           "kind": "subclause",
-           "number": "ii",
-           "text": "is offered for sale for special dietary uses, unless its label bears such information as may be specified by regulation, concerning its vitamins, minerals or other dietary properties in order sufficiently to inform its purchaser as to its value for such use; or",
-           "pdf_page": 9
-          },
-          {
-           "id": "food-safety-standards-2006/s3/1/b-2/iii-3",
-           "kind": "subclause",
-           "number": "iii",
-           "text": "is not conspicuously or correctly stated on the outside thereof within the limits of variability laid down under this Act.",
-           "pdf_page": 9
+           "id": "food-safety-standards-2006/s3/1/zf/c",
+           "kind": "paragraph",
+           "number": "C",
+           "text": "if the article contained in the package—",
+           "pdf_page": 9,
+           "children": [
+            {
+             "id": "food-safety-standards-2006/s3/1/zf/c/i",
+             "kind": "paragraph",
+             "number": "i",
+             "text": "contains any artificial flavouring, colouring or chemical preservative and the package is without a declaratory label stating that fact or is not labelled in accordance with the requirements of this Act or regulations made thereunder or is in contravention thereof; or",
+             "pdf_page": 9
+            },
+            {
+             "id": "food-safety-standards-2006/s3/1/zf/c/ii",
+             "kind": "paragraph",
+             "number": "ii",
+             "text": "is offered for sale for special dietary uses, unless its label bears such information as may be specified by regulation, concerning its vitamins, minerals or other dietary properties in order sufficiently to inform its purchaser as to its value for such use; or",
+             "pdf_page": 9
+            },
+            {
+             "id": "food-safety-standards-2006/s3/1/zf/c/iii",
+             "kind": "paragraph",
+             "number": "iii",
+             "text": "is not conspicuously or correctly stated on the outside thereof within the limits of variability laid down under this Act.",
+             "pdf_page": 9
+            }
+           ]
           }
          ]
         },
@@ -2597,21 +2599,7 @@
       {
        "id": "food-safety-standards-2006/s21/explanation-1",
        "kind": "explanation",
-       "text": "For the purposes of this section,—",
-       "pdf_page": 20
-      },
-      {
-       "id": "food-safety-standards-2006/s21/1-2",
-       "kind": "subsection",
-       "number": "1",
-       "text": "“pesticide residue” means any specified substance in food resulting from the use of a pesticide and includes any derivatives of a pesticide, such as conversion products, metabolites, reaction products and impurities considered to be of toxicological significance and also includes such residues coming into food from environment;",
-       "pdf_page": 20
-      },
-      {
-       "id": "food-safety-standards-2006/s21/2-2",
-       "kind": "subsection",
-       "number": "2",
-       "text": "“residues of veterinary drugs” include the parent compounds or their metabolites or both in any edible portion of any animal product and include residues of associated impurities of the veterinary drugs concerned.",
+       "text": "For the purposes of this section,— (1) “pesticide residue” means any specified substance in food resulting from the use of a pesticide and includes any derivatives of a pesticide, such as conversion products, metabolites, reaction products and impurities considered to be of toxicological significance and also includes such residues coming into food from environment; (2) “residues of veterinary drugs” include the parent compounds or their metabolites or both in any edible portion of any animal product and include residues of associated impurities of the veterinary drugs concerned.",
        "pdf_page": 20
       }
      ]
@@ -2627,90 +2615,8 @@
       {
        "id": "food-safety-standards-2006/s22/explanation-1",
        "kind": "explanation",
-       "text": "For the purposes of this section,—",
+       "text": "For the purposes of this section,— (1) “foods for special dietary uses or functional foods or nutraceuticals or health supplements” means: (a) foods which are specially processed or formulated to satisfy particular dietary requirements which exist because of a particular physical or physiological condition or specific diseases and disorders and which are presented as such, wherein the composition of these foodstuffs must differ significantly from the composition of ordinary foods of comparable nature, if such ordinary foods exist, and may contain one or more of the following ingredients, namely:— (i) plants or botanicals or their parts in the form of powder, concentrate or extract in water, ethyl alcohol or hydro alcoholic extract, single or in combination; (ii) minerals or vitamins or proteins or metals or their compounds or amino acids (in amounts not exceeding the Recommended Daily Allowance for Indians) or enzymes (within permissible limits); (iii) substances from animal origin; (iv) a dietary substance for use by human beings to supplement the diet by increasing the total dietary intake; (b) (i) a product that is labelled as a “Food for special dietary uses or functional foods or nutraceuticals or health supplements or similar such foods” which is not represented for use as a conventional food and whereby such products may be formulated in the form of powders, granules, tablets, capsules, liquids, jelly and other dosage forms but not parenterals, and are meant for oral administration; (ii) such product does not include a drug as defined in clause (b) and ayurvedic, sidha and unani drugs as defined in clauses (a) and (h) of section 3 of the Drugs and Cosmetics Act, 1940 (23 of 1940) and rules made thereunder; (iii) does not claim to cure or mitigate any specific disease, disorder or condition (except for certain health benefit or such promotion claims) as may be permitted by the regulations made under this Act; (iv) does not include a narcotic drug or a psychotropic substance as defined in the Schedule of the Narcotic Drugs and Psychotropic Substances Act, 1985 (61 of 1985) and rules made thereunder and substances listed in Schedules E and EI of the Drugs and Cosmetics Rules, 1945;",
        "pdf_page": 20
-      },
-      {
-       "id": "food-safety-standards-2006/s22/1",
-       "kind": "subsection",
-       "number": "1",
-       "text": "“foods for special dietary uses or functional foods or nutraceuticals or health supplements” means:",
-       "pdf_page": 20,
-       "children": [
-        {
-         "id": "food-safety-standards-2006/s22/1/a",
-         "kind": "clause",
-         "number": "a",
-         "text": "foods which are specially processed or formulated to satisfy particular dietary requirements which exist because of a particular physical or physiological condition or specific diseases and disorders and which are presented as such, wherein the composition of these foodstuffs must differ significantly from the composition of ordinary foods of comparable nature, if such ordinary foods exist, and may contain one or more of the following ingredients, namely:—",
-         "pdf_page": 20,
-         "children": [
-          {
-           "id": "food-safety-standards-2006/s22/1/a/i",
-           "kind": "subclause",
-           "number": "i",
-           "text": "plants or botanicals or their parts in the form of powder, concentrate or extract in water, ethyl alcohol or hydro alcoholic extract, single or in combination;",
-           "pdf_page": 20
-          },
-          {
-           "id": "food-safety-standards-2006/s22/1/a/ii",
-           "kind": "subclause",
-           "number": "ii",
-           "text": "minerals or vitamins or proteins or metals or their compounds or amino acids (in amounts not exceeding the Recommended Daily Allowance for Indians) or enzymes (within permissible limits);",
-           "pdf_page": 20
-          },
-          {
-           "id": "food-safety-standards-2006/s22/1/a/iii",
-           "kind": "subclause",
-           "number": "iii",
-           "text": "substances from animal origin;",
-           "pdf_page": 20
-          },
-          {
-           "id": "food-safety-standards-2006/s22/1/a/iv",
-           "kind": "subclause",
-           "number": "iv",
-           "text": "a dietary substance for use by human beings to supplement the diet by increasing the total dietary intake;",
-           "pdf_page": 21
-          }
-         ]
-        },
-        {
-         "id": "food-safety-standards-2006/s22/1/b",
-         "kind": "clause",
-         "number": "b",
-         "pdf_page": 21,
-         "children": [
-          {
-           "id": "food-safety-standards-2006/s22/1/b/i",
-           "kind": "subclause",
-           "number": "i",
-           "text": "a product that is labelled as a “Food for special dietary uses or functional foods or nutraceuticals or health supplements or similar such foods” which is not represented for use as a conventional food and whereby such products may be formulated in the form of powders, granules, tablets, capsules, liquids, jelly and other dosage forms but not parenterals, and are meant for oral administration;",
-           "pdf_page": 21
-          },
-          {
-           "id": "food-safety-standards-2006/s22/1/b/ii",
-           "kind": "subclause",
-           "number": "ii",
-           "text": "such product does not include a drug as defined in clause (b) and ayurvedic, sidha and unani drugs as defined in clauses (a) and (h) of section 3 of the Drugs and Cosmetics Act, 1940 (23 of 1940) and rules made thereunder;",
-           "pdf_page": 21
-          },
-          {
-           "id": "food-safety-standards-2006/s22/1/b/iii",
-           "kind": "subclause",
-           "number": "iii",
-           "text": "does not claim to cure or mitigate any specific disease, disorder or condition (except for certain health benefit or such promotion claims) as may be permitted by the regulations made under this Act;",
-           "pdf_page": 21
-          },
-          {
-           "id": "food-safety-standards-2006/s22/1/b/iv",
-           "kind": "subclause",
-           "number": "iv",
-           "text": "does not include a narcotic drug or a psychotropic substance as defined in the Schedule of the Narcotic Drugs and Psychotropic Substances Act, 1985 (61 of 1985) and rules made thereunder and substances listed in Schedules E and EI of the Drugs and Cosmetics Rules, 1945;",
-           "pdf_page": 21
-          }
-         ]
-        }
-       ]
       },
       {
        "id": "food-safety-standards-2006/s22/2",
@@ -5386,7 +5292,7 @@
      "text": "Where, after taking cognizance of any offence, a Special Court is of the opinion that the offence is not triable by it, it shall, notwithstanding that it has no jurisdiction to try such offence, transfer the case for the trial of such offence to any court having jurisdiction under the Bharatiya Nagarik Suraksha Sanhita, 2023 (46 of 2023) and the court to which the case is transferred may proceed with the trial of the offence as if it had taken cognizance of the offence.",
      "pdf_page": 38,
      "amendment_notes": [
-      "Subs. by s. 2 and Sch., ibid., for “Code ofCriminal Procedure, 1973 (2 of 1974)” (w.e.f. 1-10-2026)."
+      "Subs. by s. 2 and Sch., ibid., for “Code of Criminal Procedure, 1973 (2 of 1974)” (w.e.f. 1-10-2026)."
      ]
     },
     {
@@ -5470,48 +5376,41 @@
        "kind": "paragraph",
        "number": "A",
        "text": "Defence relating to publication of advertisements—",
-       "pdf_page": 39
-      },
-      {
-       "id": "food-safety-standards-2006/s80/1",
-       "kind": "subsection",
-       "number": "1",
-       "text": "In any proceeding for an offence under this Act in relation to the publication of an advertisement, it is a defence for a person to prove that the person carried on the business of publishing or arranging for the publication of advertisements and that the person published or arranged for the publication of the advertisement in question in the ordinary course of that business.",
-       "pdf_page": 39
-      },
-      {
-       "id": "food-safety-standards-2006/s80/2",
-       "kind": "subsection",
-       "number": "2",
-       "text": "Clause (1) does not apply if the person—",
        "pdf_page": 39,
        "children": [
         {
-         "id": "food-safety-standards-2006/s80/2/a",
-         "kind": "clause",
-         "number": "a",
-         "text": "should reasonably have known that the publication of the advertisement was an offence; or",
+         "id": "food-safety-standards-2006/s80/a/1",
+         "kind": "paragraph",
+         "number": "1",
+         "text": "In any proceeding for an offence under this Act in relation to the publication of an advertisement, it is a defence for a person to prove that the person carried on the business of publishing or arranging for the publication of advertisements and that the person published or arranged for the publication of the advertisement in question in the ordinary course of that business.",
          "pdf_page": 39
         },
         {
-         "id": "food-safety-standards-2006/s80/2/b",
-         "kind": "clause",
-         "number": "b",
-         "text": "had previously been informed in writing by the relevant authority that publication of such an advertisement would constitute an offence; or",
-         "pdf_page": 39
-        },
-        {
-         "id": "food-safety-standards-2006/s80/2/c",
-         "kind": "clause",
-         "number": "c",
-         "text": "is the food business operator or is otherwise engaged in the conduct of a food business for which the advertisements concerned were published.",
+         "id": "food-safety-standards-2006/s80/a/2",
+         "kind": "paragraph",
+         "number": "2",
+         "text": "Clause (1) does not apply if the person—",
          "pdf_page": 39,
          "children": [
           {
-           "id": "food-safety-standards-2006/s80/2/c/b",
+           "id": "food-safety-standards-2006/s80/a/2/a",
            "kind": "paragraph",
-           "number": "B",
-           "text": "Defence of due diligence—",
+           "number": "a",
+           "text": "should reasonably have known that the publication of the advertisement was an offence; or",
+           "pdf_page": 39
+          },
+          {
+           "id": "food-safety-standards-2006/s80/a/2/b",
+           "kind": "paragraph",
+           "number": "b",
+           "text": "had previously been informed in writing by the relevant authority that publication of such an advertisement would constitute an offence; or",
+           "pdf_page": 39
+          },
+          {
+           "id": "food-safety-standards-2006/s80/a/2/c",
+           "kind": "paragraph",
+           "number": "c",
+           "text": "is the food business operator or is otherwise engaged in the conduct of a food business for which the advertisements concerned were published.",
            "pdf_page": 39
           }
          ]
@@ -5519,102 +5418,109 @@
        ]
       },
       {
-       "id": "food-safety-standards-2006/s80/1-2",
-       "kind": "subsection",
-       "number": "1",
-       "text": "In any proceedings for an offence, it is a defence if it is proved that the person took all reasonable precautions and exercised all due diligence to prevent the commission of the offence by such person or by another person under the person’s control.",
-       "pdf_page": 39
-      },
-      {
-       "id": "food-safety-standards-2006/s80/2-2",
-       "kind": "subsection",
-       "number": "2",
-       "text": "Without limiting the ways in which a person may satisfy the requirements of clause (1), a person satisfies those requirements if it is proved—",
+       "id": "food-safety-standards-2006/s80/b",
+       "kind": "paragraph",
+       "number": "B",
+       "text": "Defence of due diligence—",
        "pdf_page": 39,
        "children": [
         {
-         "id": "food-safety-standards-2006/s80/2-2/a",
-         "kind": "clause",
-         "number": "a",
-         "text": "that the commission of the offence was due to—",
+         "id": "food-safety-standards-2006/s80/b/1",
+         "kind": "paragraph",
+         "number": "1",
+         "text": "In any proceedings for an offence, it is a defence if it is proved that the person took all reasonable precautions and exercised all due diligence to prevent the commission of the offence by such person or by another person under the person’s control.",
+         "pdf_page": 39
+        },
+        {
+         "id": "food-safety-standards-2006/s80/b/2",
+         "kind": "paragraph",
+         "number": "2",
+         "text": "Without limiting the ways in which a person may satisfy the requirements of clause (1), a person satisfies those requirements if it is proved—",
          "pdf_page": 39,
          "children": [
           {
-           "id": "food-safety-standards-2006/s80/2-2/a/i",
-           "kind": "subclause",
-           "number": "i",
-           "text": "an act or default of another person; or",
-           "pdf_page": 39
+           "id": "food-safety-standards-2006/s80/b/2/a",
+           "kind": "paragraph",
+           "number": "a",
+           "text": "that the commission of the offence was due to—",
+           "pdf_page": 39,
+           "children": [
+            {
+             "id": "food-safety-standards-2006/s80/b/2/a/i",
+             "kind": "paragraph",
+             "number": "i",
+             "text": "an act or default of another person; or",
+             "pdf_page": 39
+            },
+            {
+             "id": "food-safety-standards-2006/s80/b/2/a/ii",
+             "kind": "paragraph",
+             "number": "ii",
+             "text": "reliance on information supplied by another person; and",
+             "pdf_page": 39
+            }
+           ]
           },
           {
-           "id": "food-safety-standards-2006/s80/2-2/a/ii",
-           "kind": "subclause",
-           "number": "ii",
-           "text": "reliance on information supplied by another person; and",
-           "pdf_page": 39
-          }
-         ]
-        },
-        {
-         "id": "food-safety-standards-2006/s80/2-2/b",
-         "kind": "clause",
-         "number": "b",
-         "pdf_page": 40,
-         "children": [
-          {
-           "id": "food-safety-standards-2006/s80/2-2/b/i",
-           "kind": "subclause",
-           "number": "i",
-           "text": "the person carried out all such checks of the food concerned as were reasonable in all the circumstances; or",
-           "pdf_page": 40
-          },
-          {
-           "id": "food-safety-standards-2006/s80/2-2/b/ii",
-           "kind": "subclause",
-           "number": "ii",
-           "text": "it was reasonable in all the circumstances to rely on checks carried out by the person who supplied such food to the person; and",
+           "id": "food-safety-standards-2006/s80/b/2/b",
+           "kind": "paragraph",
+           "number": "b",
            "pdf_page": 40
           }
          ]
-        },
+        }
+       ]
+      },
+      {
+       "id": "food-safety-standards-2006/s80/i",
+       "kind": "subclause",
+       "number": "i",
+       "text": "the person carried out all such checks of the food concerned as were reasonable in all the circumstances; or",
+       "pdf_page": 40
+      },
+      {
+       "id": "food-safety-standards-2006/s80/ii",
+       "kind": "subclause",
+       "number": "ii",
+       "text": "it was reasonable in all the circumstances to rely on checks carried out by the person who supplied such food to the person; and",
+       "pdf_page": 40
+      },
+      {
+       "id": "food-safety-standards-2006/s80/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "that the person did not import the food into the jurisdiction from another country; and",
+       "pdf_page": 40
+      },
+      {
+       "id": "food-safety-standards-2006/s80/d",
+       "kind": "clause",
+       "number": "d",
+       "text": "in the case of an offence involving the sale of food, that—",
+       "pdf_page": 40,
+       "children": [
         {
-         "id": "food-safety-standards-2006/s80/2-2/c",
-         "kind": "clause",
-         "number": "c",
-         "text": "that the person did not import the food into the jurisdiction from another country; and",
+         "id": "food-safety-standards-2006/s80/d/i",
+         "kind": "subclause",
+         "number": "i",
+         "text": "the person sold the food in the same condition as and when the person purchased it; or",
          "pdf_page": 40
         },
         {
-         "id": "food-safety-standards-2006/s80/2-2/d",
-         "kind": "clause",
-         "number": "d",
-         "text": "in the case of an offence involving the sale of food, that—",
-         "pdf_page": 40,
-         "children": [
-          {
-           "id": "food-safety-standards-2006/s80/2-2/d/i",
-           "kind": "subclause",
-           "number": "i",
-           "text": "the person sold the food in the same condition as and when the person purchased it; or",
-           "pdf_page": 40
-          },
-          {
-           "id": "food-safety-standards-2006/s80/2-2/d/ii",
-           "kind": "subclause",
-           "number": "ii",
-           "text": "the person sold the food in a different condition to that in which the person purchased it, but that the difference did not result in any contravention of this Act or the rules and regulations made thereunder; and",
-           "pdf_page": 40
-          }
-         ]
-        },
-        {
-         "id": "food-safety-standards-2006/s80/2-2/e",
-         "kind": "clause",
-         "number": "e",
-         "text": "that the person did not know and had no reason to suspect at the time of commission of the alleged offence that the person’s act or omission would constitute an offence under the relevant section.",
+         "id": "food-safety-standards-2006/s80/d/ii",
+         "kind": "subclause",
+         "number": "ii",
+         "text": "the person sold the food in a different condition to that in which the person purchased it, but that the difference did not result in any contravention of this Act or the rules and regulations made thereunder; and",
          "pdf_page": 40
         }
        ]
+      },
+      {
+       "id": "food-safety-standards-2006/s80/e",
+       "kind": "clause",
+       "number": "e",
+       "text": "that the person did not know and had no reason to suspect at the time of commission of the alleged offence that the person’s act or omission would constitute an offence under the relevant section.",
+       "pdf_page": 40
       },
       {
        "id": "food-safety-standards-2006/s80/3",
@@ -6042,7 +5948,7 @@
        "id": "food-safety-standards-2006/s92/2",
        "kind": "subsection",
        "number": "2",
-       "text": "In particular, and without prejudice to the generality of the foregoing power, such regulations may provide for all or any ofthe following matters, namely:—",
+       "text": "In particular, and without prejudice to the generality of the foregoing power, such regulations may provide for all or any of the following matters, namely:—",
        "pdf_page": 43,
        "children": [
         {

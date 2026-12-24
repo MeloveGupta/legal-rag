@@ -190,7 +190,7 @@
   },
   {
    "number": "28M",
-   "heading": "Finality oforders"
+   "heading": "Finality of orders"
   },
   {
    "number": "28N",
@@ -289,7 +289,7 @@
   {
    "id": "airports-authority-india-1994/preamble",
    "kind": "preamble",
-   "text": "An Act to provide for the constitution of the Airports Authority of India and for the transfer and vesting of the undertakings of the International Airports Authority of India and the National Airports Authority to and in the Airports Authority of India so constituted for the better administration and cohesive management of airports and civil enclaves whereat air transport services are operated or are intended to be operated and of all aeronautical communication stations for the purposes of establishing or assisting in the establishment of airports and for matters connected therewith or incidental thereto. BE it enacted by Parliament in the Forty-fifth Year of the Republic of India as follows:—",
+   "text": "An Act to provide for the constitution of the Airports Authority of India and for the transfer and vesting of the undertakings of the International Airports Authority of India and the National Airports Authority to and in the Airports Authority of India so constituted for the better administration and cohesive management of airports and civil enclaves where at air transport services are operated or are intended to be operated and of all aeronautical communication stations for the purposes of establishing or assisting in the establishment of airports and for matters connected therewith or incidental thereto. BE it enacted by Parliament in the Forty-fifth Year of the Republic of India as follows:—",
    "pdf_page": 5,
    "amendment_notes": [
     "Ins. by Act of 43 of 2003, s. 2 (w.e.f. 1-7-2004). 2.1st April, 1995, vide notifn. No. S.O. 285(E), dated 30th March, 1995, see Gazette of India, Extraordinary, Part II, sec. 3(ii)."
@@ -334,7 +334,7 @@
          "id": "airports-authority-india-1994/s1/3/a",
          "kind": "clause",
          "number": "a",
-         "text": "all airports whereat air transport services are operated or are intended to be operated, other than airports and airfields belonging to, or subject to the control of, any armed force of the Union;",
+         "text": "all airports where at air transport services are operated or are intended to be operated, other than airports and airfields belonging to, or subject to the control of, any armed force of the Union;",
          "pdf_page": 5
         },
         {
@@ -1199,7 +1199,7 @@
      "kind": "section",
      "number": "17",
      "heading": "Guarantee to be operative",
-     "text": "Any guarantee given for or in favour of the International Airports Authority or the National Airports Authority with respect to any loan or lease finance shall continue to be operative in relation to the Authority in which the undertakings of the International Airports Authority and the National Airports Authority have vested by virtue ofthis Act.",
+     "text": "Any guarantee given for or in favour of the International Airports Authority or the National Airports Authority with respect to any loan or lease finance shall continue to be operative in relation to the Authority in which the undertakings of the International Airports Authority and the National Airports Authority have vested by virtue of this Act.",
      "pdf_page": 11
     },
     {
@@ -1365,52 +1365,52 @@
        "kind": "subclause",
        "number": "i",
        "text": "with the previous approval of the Central Government, charge fees or rent—",
-       "pdf_page": 12
-      },
-      {
-       "id": "airports-authority-india-1994/s22/a",
-       "kind": "clause",
-       "number": "a",
-       "text": "for the landing, housing or parking of aircraft or for any other service or facility offered in connection with aircraft operations at any airport, heliport or airstrip.",
        "pdf_page": 12,
        "children": [
         {
-         "id": "airports-authority-india-1994/s22/a/explanation-1",
-         "kind": "explanation",
-         "text": "In this sub-clause “aircraft” does not include an aircraft belonging to any armed force of the Union and “aircraft operations” does not include operations of any aircraft belonging to the said force;",
-         "pdf_page": 12
-        }
-       ]
-      },
-      {
-       "id": "airports-authority-india-1994/s22/b",
-       "kind": "clause",
-       "number": "b",
-       "text": "for providing air traffic services, ground safety services, aeronautical communications and navigational aids and meteorological services at any airport and at any aeronautical communication station;",
-       "pdf_page": 12
-      },
-      {
-       "id": "airports-authority-india-1994/s22/c",
-       "kind": "clause",
-       "number": "c",
-       "text": "for the amenities given to the passengers and visitors at any airport, civil enclave, heliport or airstrip;",
-       "pdf_page": 13
-      },
-      {
-       "id": "airports-authority-india-1994/s22/d",
-       "kind": "clause",
-       "number": "d",
-       "text": "for the use and employment by persons of facilities and other services provided by the Authority at any airport, civil enclave, heliport or airstrip;",
-       "pdf_page": 13,
-       "children": [
+         "id": "airports-authority-india-1994/s22/i/a",
+         "kind": "paragraph",
+         "number": "a",
+         "text": "for the landing, housing or parking of aircraft or for any other service or facility offered in connection with aircraft operations at any airport, heliport or airstrip.",
+         "pdf_page": 12,
+         "children": [
+          {
+           "id": "airports-authority-india-1994/s22/i/a/explanation-1",
+           "kind": "explanation",
+           "text": "In this sub-clause “aircraft” does not include an aircraft belonging to any armed force of the Union and “aircraft operations” does not include operations of any aircraft belonging to the said force;",
+           "pdf_page": 12
+          }
+         ]
+        },
         {
-         "id": "airports-authority-india-1994/s22/d/ii",
-         "kind": "subclause",
-         "number": "ii",
-         "text": "with due regard to the instructions that the Central Government may give to the Authority, from time to time, charge fees or rent from persons who are given by the Authority any facility for carrying on any trade or business at any airport, heliport or airstrip.",
+         "id": "airports-authority-india-1994/s22/i/b",
+         "kind": "paragraph",
+         "number": "b",
+         "text": "for providing air traffic services, ground safety services, aeronautical communications and navigational aids and meteorological services at any airport and at any aeronautical communication station;",
+         "pdf_page": 12
+        },
+        {
+         "id": "airports-authority-india-1994/s22/i/c",
+         "kind": "paragraph",
+         "number": "c",
+         "text": "for the amenities given to the passengers and visitors at any airport, civil enclave, heliport or airstrip;",
+         "pdf_page": 13
+        },
+        {
+         "id": "airports-authority-india-1994/s22/i/d",
+         "kind": "paragraph",
+         "number": "d",
+         "text": "for the use and employment by persons of facilities and other services provided by the Authority at any airport, civil enclave, heliport or airstrip;",
          "pdf_page": 13
         }
        ]
+      },
+      {
+       "id": "airports-authority-india-1994/s22/ii",
+       "kind": "subclause",
+       "number": "ii",
+       "text": "with due regard to the instructions that the Central Government may give to the Authority, from time to time, charge fees or rent from persons who are given by the Authority any facility for carrying on any trade or business at any airport, heliport or airstrip.",
+       "pdf_page": 13
       }
      ]
     },
@@ -1438,28 +1438,30 @@
        "kind": "subclause",
        "number": "ii",
        "text": "levy, on, and collect from, the embarking passengers at major airport referred to in clause (h) of section 2 of the Airports Economic Regulatory Authority of India Act, 2008 (27 of 2008) the development fees at the rate as may be determined under clause (b) of sub-section (1) of section 13 of the Airports Economic Regulatory Authority of India Act, 2008, and such fees shall be credited to the Authority and shall be regulated and utilised in the prescribed manner, for the purposes of—",
-       "pdf_page": 13
-      },
-      {
-       "id": "airports-authority-india-1994/s22a/a",
-       "kind": "clause",
-       "number": "a",
-       "text": "funding or financing the costs of upgradation, expansion or development of the airport at which the fee is collected; or",
-       "pdf_page": 13
-      },
-      {
-       "id": "airports-authority-india-1994/s22a/b",
-       "kind": "clause",
-       "number": "b",
-       "text": "establishment or development of a new airport in lieu of the airport referred to in clause (a); or",
-       "pdf_page": 13
-      },
-      {
-       "id": "airports-authority-india-1994/s22a/c",
-       "kind": "clause",
-       "number": "c",
-       "text": "investment in the equity in respect of shares to be subscribed by the Authority in companies engaged in establishing, owning, developing, operating or maintaining a private airport in lieu of the airport referred to in clause (a) or advancement of loans to such companies or other persons engaged in such activities.",
-       "pdf_page": 13
+       "pdf_page": 13,
+       "children": [
+        {
+         "id": "airports-authority-india-1994/s22a/ii/a",
+         "kind": "paragraph",
+         "number": "a",
+         "text": "funding or financing the costs of upgradation, expansion or development of the airport at which the fee is collected; or",
+         "pdf_page": 13
+        },
+        {
+         "id": "airports-authority-india-1994/s22a/ii/b",
+         "kind": "paragraph",
+         "number": "b",
+         "text": "establishment or development of a new airport in lieu of the airport referred to in clause (a); or",
+         "pdf_page": 13
+        },
+        {
+         "id": "airports-authority-india-1994/s22a/ii/c",
+         "kind": "paragraph",
+         "number": "c",
+         "text": "investment in the equity in respect of shares to be subscribed by the Authority in companies engaged in establishing, owning, developing, operating or maintaining a private airport in lieu of the airport referred to in clause (a) or advancement of loans to such companies or other persons engaged in such activities.",
+         "pdf_page": 13
+        }
+       ]
       }
      ]
     },
@@ -2054,7 +2056,7 @@
      "kind": "section",
      "number": "28I",
      "heading": "Establishment of Tribunal",
-     "text": "Omitted by The Tribunals Reforms Act, 2021 (33 of2021), s. 19 (w.e.f. 4-4-2021).",
+     "text": "Omitted by The Tribunals Reforms Act, 2021 (33 of 2021), s. 19 (w.e.f. 4-4-2021).",
      "pdf_page": 17,
      "status": "omitted"
     },
@@ -2115,7 +2117,7 @@
      "kind": "section",
      "number": "28L",
      "heading": "Procedure and powers of Tribunal",
-     "text": "Omitted by The Tribunals Reforms Act, 2021 (33 of2021), s. 19 (w.e.f. 4-4-2021).",
+     "text": "Omitted by The Tribunals Reforms Act, 2021 (33 of 2021), s. 19 (w.e.f. 4-4-2021).",
      "pdf_page": 18,
      "status": "omitted"
     },
@@ -2685,7 +2687,7 @@
          "id": "airports-authority-india-1994/s41/2/giii",
          "kind": "clause",
          "number": "giii",
-         "text": "the principles ofassessment of damages under sub-section (2) of section 28G;",
+         "text": "the principles of assessment of damages under sub-section (2) of section 28G;",
          "pdf_page": 22
         },
         {

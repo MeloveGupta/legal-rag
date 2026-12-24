@@ -1066,35 +1066,37 @@
          "kind": "clause",
          "number": "h",
          "text": "persons, not being officials, appointed by the Government of the State of Punjab from amongst the following categories of persons, namely:—",
-         "pdf_page": 8
-        },
-        {
-         "id": "haryana-punjab-agricultural-universities-1970/s13/3/i",
-         "kind": "clause",
-         "number": "i",
-         "text": "two from amongst persons who are, in the opinion of that Government, eminent agricultural scientists with a background of agricultural research or education;",
-         "pdf_page": 8
-        },
-        {
-         "id": "haryana-punjab-agricultural-universities-1970/s13/3/ii",
-         "kind": "clause",
-         "number": "ii",
-         "text": "two from amongst persons who are, in the opinion of that Government, progressive farmers or live-stock breeders having experience of, and interest in, scientific farming and live-stock improvement;",
-         "pdf_page": 8
-        },
-        {
-         "id": "haryana-punjab-agricultural-universities-1970/s13/3/iii",
-         "kind": "clause",
-         "number": "iii",
-         "text": "one from amongst persons who are, in the opinion of that Government, distinguished industrialists, businessmen, manufacturers or live-stock breeders, associated with agricultural development; and",
-         "pdf_page": 8
-        },
-        {
-         "id": "haryana-punjab-agricultural-universities-1970/s13/3/iv",
-         "kind": "clause",
-         "number": "iv",
-         "text": "one from amongst women who are, in the opinion of that Government, outstanding social workers, preferably with a background of rural advancement.",
-         "pdf_page": 8
+         "pdf_page": 8,
+         "children": [
+          {
+           "id": "haryana-punjab-agricultural-universities-1970/s13/3/h/i",
+           "kind": "subclause",
+           "number": "i",
+           "text": "two from amongst persons who are, in the opinion of that Government, eminent agricultural scientists with a background of agricultural research or education;",
+           "pdf_page": 8
+          },
+          {
+           "id": "haryana-punjab-agricultural-universities-1970/s13/3/h/ii",
+           "kind": "subclause",
+           "number": "ii",
+           "text": "two from amongst persons who are, in the opinion of that Government, progressive farmers or live-stock breeders having experience of, and interest in, scientific farming and live-stock improvement;",
+           "pdf_page": 8
+          },
+          {
+           "id": "haryana-punjab-agricultural-universities-1970/s13/3/h/iii",
+           "kind": "subclause",
+           "number": "iii",
+           "text": "one from amongst persons who are, in the opinion of that Government, distinguished industrialists, businessmen, manufacturers or live-stock breeders, associated with agricultural development; and",
+           "pdf_page": 8
+          },
+          {
+           "id": "haryana-punjab-agricultural-universities-1970/s13/3/h/iv",
+           "kind": "subclause",
+           "number": "iv",
+           "text": "one from amongst women who are, in the opinion of that Government, outstanding social workers, preferably with a background of rural advancement.",
+           "pdf_page": 8
+          }
+         ]
         }
        ]
       },

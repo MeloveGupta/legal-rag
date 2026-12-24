@@ -337,52 +337,91 @@
          "kind": "subclause",
          "number": "ii",
          "text": "a place established as an independent entity or part of an establishment referred to in sub-clause (i), in connection with the diagnosis or treatment of diseases where pathological, bacteriological, genetic, radiological, chemical, biological investigations or other diagnostic or investigative services with the aid of laboratory or other medical equipment, are usually carried on, established and administered or maintained by any person or body of persons, whether incorporated or not, and shall include a clinical establishment owned, controlled or managed by—",
-         "pdf_page": 6
+         "pdf_page": 6,
+         "children": [
+          {
+           "id": "clinical-establishments-registration-regulation-2010/s2/c/ii/a",
+           "kind": "paragraph",
+           "number": "a",
+           "text": "the Government or a department of the Government;",
+           "pdf_page": 6
+          },
+          {
+           "id": "clinical-establishments-registration-regulation-2010/s2/c/ii/b",
+           "kind": "paragraph",
+           "number": "b",
+           "text": "a trust, whether public or private;",
+           "pdf_page": 6
+          },
+          {
+           "id": "clinical-establishments-registration-regulation-2010/s2/c/ii/c",
+           "kind": "paragraph",
+           "number": "c",
+           "text": "a corporation (including a society) registered under a Central, Provincial or State Act, whether or not owned by the Government;",
+           "pdf_page": 6
+          },
+          {
+           "id": "clinical-establishments-registration-regulation-2010/s2/c/ii/d",
+           "kind": "paragraph",
+           "number": "d",
+           "text": "a local authority; and",
+           "pdf_page": 6
+          },
+          {
+           "id": "clinical-establishments-registration-regulation-2010/s2/c/ii/e",
+           "kind": "paragraph",
+           "number": "e",
+           "text": "a single doctor, but does not include the clinical establishments owned, controlled or managed by the Armed Forces.",
+           "pdf_page": 6,
+           "children": [
+            {
+             "id": "clinical-establishments-registration-regulation-2010/s2/c/ii/e/explanation-1",
+             "kind": "explanation",
+             "text": "For the purpose of this clause “Armed Forces” means the forces constituted under the Army Act, 1950 (46 of 1950), the Air Force Act, 1950 (45 of 1950) and the Navy Act, 1957 (62 of 1957);",
+             "pdf_page": 6
+            }
+           ]
+          }
+         ]
         }
        ]
-      },
-      {
-       "id": "clinical-establishments-registration-regulation-2010/s2/a-2",
-       "kind": "clause",
-       "number": "a",
-       "text": "the Government or a department of the Government;",
-       "pdf_page": 6
-      },
-      {
-       "id": "clinical-establishments-registration-regulation-2010/s2/b-2",
-       "kind": "clause",
-       "number": "b",
-       "text": "a trust, whether public or private;",
-       "pdf_page": 6
-      },
-      {
-       "id": "clinical-establishments-registration-regulation-2010/s2/c-2",
-       "kind": "clause",
-       "number": "c",
-       "text": "a corporation (including a society) registered under a Central, Provincial or State Act, whether or not owned by the Government;",
-       "pdf_page": 6
       },
       {
        "id": "clinical-establishments-registration-regulation-2010/s2/d",
        "kind": "clause",
        "number": "d",
-       "text": "a local authority; and",
-       "pdf_page": 6
+       "text": "“emergency medical condition” means a medical condition manifesting itself by acute symptoms of sufficient severity (including severe pain) of such a nature that the absence of immediate medical attention could reasonably be expected to result in—",
+       "pdf_page": 6,
+       "children": [
+        {
+         "id": "clinical-establishments-registration-regulation-2010/s2/d/i",
+         "kind": "subclause",
+         "number": "i",
+         "text": "placing the health of the individual or, with respect to a pregnant women, the health of the woman or her unborn child, in serious jeopardy; or",
+         "pdf_page": 6
+        },
+        {
+         "id": "clinical-establishments-registration-regulation-2010/s2/d/ii",
+         "kind": "subclause",
+         "number": "ii",
+         "text": "serious impairment to bodily functions; or",
+         "pdf_page": 6
+        },
+        {
+         "id": "clinical-establishments-registration-regulation-2010/s2/d/iii",
+         "kind": "subclause",
+         "number": "iii",
+         "text": "serious dysfunction of any organ or part of a body;",
+         "pdf_page": 6
+        }
+       ]
       },
       {
        "id": "clinical-establishments-registration-regulation-2010/s2/e",
        "kind": "clause",
        "number": "e",
-       "text": "a single doctor, but does not include the clinical establishments owned, controlled or managed by the Armed Forces.",
-       "pdf_page": 6,
-       "children": [
-        {
-         "id": "clinical-establishments-registration-regulation-2010/s2/e/explanation-1",
-         "kind": "explanation",
-         "text": "For the purpose of this clause “Armed Forces” means the forces constituted under the Army Act, 1950 (46 of 1950), the Air Force Act, 1950 (45 of 1950) and the Navy Act, 1957 (62 of 1957); (d) “emergency medical condition” means a medical condition manifesting itself by acute symptoms of sufficient severity (including severe pain) of such a nature that the absence of immediate medical attention could reasonably be expected to result in— (i) placing the health of the individual or, with respect to a pregnant women, the health of the woman or her unborn child, in serious jeopardy; or (ii) serious impairment to bodily functions; or (iii) serious dysfunction of any organ or part of a body; (e) “National Council” means the National Council for clinical establishments established under section 3;",
-         "pdf_page": 6
-        }
-       ]
+       "text": "“National Council” means the National Council for clinical establishments established under section 3;",
+       "pdf_page": 6
       },
       {
        "id": "clinical-establishments-registration-regulation-2010/s2/f",

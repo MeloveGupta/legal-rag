@@ -704,35 +704,37 @@
          "kind": "subclause",
          "number": "ii",
          "text": "such activity is carried on with a motive to make any gain or profit, but does not include —",
-         "pdf_page": 9
-        },
-        {
-         "id": "industrial-relations-code-2020/s2/p/i-2",
-         "kind": "subclause",
-         "number": "i",
-         "text": "institutions owned or managed by organisations wholly or substantially engaged in any charitable, social or philanthropic service; or",
-         "pdf_page": 9
-        },
-        {
-         "id": "industrial-relations-code-2020/s2/p/ii-2",
-         "kind": "subclause",
-         "number": "ii",
-         "text": "any activity of the appropriate Government relatable to the sovereign functions of the appropriate Government including all the activities carried on by the departments of the Central Government dealing with defence research, atomic energy and space; or",
-         "pdf_page": 9
-        },
-        {
-         "id": "industrial-relations-code-2020/s2/p/iii",
-         "kind": "subclause",
-         "number": "iii",
-         "text": "any domestic service; or",
-         "pdf_page": 9
-        },
-        {
-         "id": "industrial-relations-code-2020/s2/p/iv",
-         "kind": "subclause",
-         "number": "iv",
-         "text": "any other activity as may be notified by the Central Government;",
-         "pdf_page": 9
+         "pdf_page": 9,
+         "children": [
+          {
+           "id": "industrial-relations-code-2020/s2/p/ii/i",
+           "kind": "paragraph",
+           "number": "i",
+           "text": "institutions owned or managed by organisations wholly or substantially engaged in any charitable, social or philanthropic service; or",
+           "pdf_page": 9
+          },
+          {
+           "id": "industrial-relations-code-2020/s2/p/ii/ii",
+           "kind": "paragraph",
+           "number": "ii",
+           "text": "any activity of the appropriate Government relatable to the sovereign functions of the appropriate Government including all the activities carried on by the departments of the Central Government dealing with defence research, atomic energy and space; or",
+           "pdf_page": 9
+          },
+          {
+           "id": "industrial-relations-code-2020/s2/p/ii/iii",
+           "kind": "paragraph",
+           "number": "iii",
+           "text": "any domestic service; or",
+           "pdf_page": 9
+          },
+          {
+           "id": "industrial-relations-code-2020/s2/p/ii/iv",
+           "kind": "paragraph",
+           "number": "iv",
+           "text": "any other activity as may be notified by the Central Government;",
+           "pdf_page": 9
+          }
+         ]
         }
        ]
       },
@@ -1017,104 +1019,106 @@
          "kind": "subclause",
          "number": "iii",
          "text": "retaining allowance, if any, but does not include—",
-         "pdf_page": 12
-        }
-       ]
-      },
-      {
-       "id": "industrial-relations-code-2020/s2/a-2",
-       "kind": "clause",
-       "number": "a",
-       "text": "any bonus payable under any law for the time being in force, which does not form part of the remuneration payable under the terms of employment;",
-       "pdf_page": 12
-      },
-      {
-       "id": "industrial-relations-code-2020/s2/b-2",
-       "kind": "clause",
-       "number": "b",
-       "text": "the value of any house-accommodation, or of the supply of light, water, medical attendance or other amenity or of any service excluded from the computation of wages by a general or special order of the appropriate Government;",
-       "pdf_page": 12
-      },
-      {
-       "id": "industrial-relations-code-2020/s2/c-2",
-       "kind": "clause",
-       "number": "c",
-       "text": "any contribution paid by the employer to any pension or provident fund, and the interest which may have accrued thereon;",
-       "pdf_page": 12
-      },
-      {
-       "id": "industrial-relations-code-2020/s2/d-2",
-       "kind": "clause",
-       "number": "d",
-       "text": "any conveyance allowance or the value of any travelling concession;",
-       "pdf_page": 12
-      },
-      {
-       "id": "industrial-relations-code-2020/s2/e-2",
-       "kind": "clause",
-       "number": "e",
-       "text": "any sum paid to the employed person to defray special expenses entailed on him by the nature of his employment;",
-       "pdf_page": 12
-      },
-      {
-       "id": "industrial-relations-code-2020/s2/f-2",
-       "kind": "clause",
-       "number": "f",
-       "text": "house rent allowance;",
-       "pdf_page": 12
-      },
-      {
-       "id": "industrial-relations-code-2020/s2/g-2",
-       "kind": "clause",
-       "number": "g",
-       "text": "remuneration payable under any award or settlement between the parties or order of a court or Tribunal;",
-       "pdf_page": 13
-      },
-      {
-       "id": "industrial-relations-code-2020/s2/h-2",
-       "kind": "clause",
-       "number": "h",
-       "text": "any overtime allowance;",
-       "pdf_page": 13
-      },
-      {
-       "id": "industrial-relations-code-2020/s2/i-2",
-       "kind": "clause",
-       "number": "i",
-       "text": "any commission payable to the employee;",
-       "pdf_page": 13
-      },
-      {
-       "id": "industrial-relations-code-2020/s2/j-2",
-       "kind": "clause",
-       "number": "j",
-       "text": "any gratuity payable on the termination of employment; or",
-       "pdf_page": 13
-      },
-      {
-       "id": "industrial-relations-code-2020/s2/k-2",
-       "kind": "clause",
-       "number": "k",
-       "text": "any retrenchment compensation or other retirement benefit payable to the employee or any ex gratia payment made to him on the termination of employment:",
-       "pdf_page": 13,
-       "children": [
-        {
-         "id": "industrial-relations-code-2020/s2/k-2/proviso-1",
-         "kind": "proviso",
-         "text": "Provided that, for calculating the wage under this clause, if any payments made by the employer to the employee under sub-clauses (a) to (i) exceeds one-half, or such other per cent. as may be notified by the Central Government, of all remuneration calculated under this clause, the amount which exceeds such one-half, or the per cent. so notified, shall be deemed to be remuneration and shall be accordingly added in wages under this clause:",
-         "pdf_page": 13
-        },
-        {
-         "id": "industrial-relations-code-2020/s2/k-2/proviso-2",
-         "kind": "proviso",
-         "text": "Provided further that for the purpose of equal wages to all genders and for the purpose of payment of wages the emoluments specified in sub-clauses (d), (f), (g) and (h) shall be taken for computation of wage.",
-         "pdf_page": 13
-        },
-        {
-         "id": "industrial-relations-code-2020/s2/k-2/explanation-1",
-         "kind": "explanation",
-         "text": "Where an employee is given in lieu of the whole or part of the wages payable to him, any remuneration in kind by his employer, the value of such remuneration in kind which does not exceed fifteen per cent. of the total wages payable to him, shall be deemed to form part of the wages of such employee;",
-         "pdf_page": 13
+         "pdf_page": 12,
+         "children": [
+          {
+           "id": "industrial-relations-code-2020/s2/zq/iii/a",
+           "kind": "paragraph",
+           "number": "a",
+           "text": "any bonus payable under any law for the time being in force, which does not form part of the remuneration payable under the terms of employment;",
+           "pdf_page": 12
+          },
+          {
+           "id": "industrial-relations-code-2020/s2/zq/iii/b",
+           "kind": "paragraph",
+           "number": "b",
+           "text": "the value of any house-accommodation, or of the supply of light, water, medical attendance or other amenity or of any service excluded from the computation of wages by a general or special order of the appropriate Government;",
+           "pdf_page": 12
+          },
+          {
+           "id": "industrial-relations-code-2020/s2/zq/iii/c",
+           "kind": "paragraph",
+           "number": "c",
+           "text": "any contribution paid by the employer to any pension or provident fund, and the interest which may have accrued thereon;",
+           "pdf_page": 12
+          },
+          {
+           "id": "industrial-relations-code-2020/s2/zq/iii/d",
+           "kind": "paragraph",
+           "number": "d",
+           "text": "any conveyance allowance or the value of any travelling concession;",
+           "pdf_page": 12
+          },
+          {
+           "id": "industrial-relations-code-2020/s2/zq/iii/e",
+           "kind": "paragraph",
+           "number": "e",
+           "text": "any sum paid to the employed person to defray special expenses entailed on him by the nature of his employment;",
+           "pdf_page": 12
+          },
+          {
+           "id": "industrial-relations-code-2020/s2/zq/iii/f",
+           "kind": "paragraph",
+           "number": "f",
+           "text": "house rent allowance;",
+           "pdf_page": 12
+          },
+          {
+           "id": "industrial-relations-code-2020/s2/zq/iii/g",
+           "kind": "paragraph",
+           "number": "g",
+           "text": "remuneration payable under any award or settlement between the parties or order of a court or Tribunal;",
+           "pdf_page": 13
+          },
+          {
+           "id": "industrial-relations-code-2020/s2/zq/iii/h",
+           "kind": "paragraph",
+           "number": "h",
+           "text": "any overtime allowance;",
+           "pdf_page": 13
+          },
+          {
+           "id": "industrial-relations-code-2020/s2/zq/iii/i",
+           "kind": "paragraph",
+           "number": "i",
+           "text": "any commission payable to the employee;",
+           "pdf_page": 13
+          },
+          {
+           "id": "industrial-relations-code-2020/s2/zq/iii/j",
+           "kind": "paragraph",
+           "number": "j",
+           "text": "any gratuity payable on the termination of employment; or",
+           "pdf_page": 13
+          },
+          {
+           "id": "industrial-relations-code-2020/s2/zq/iii/k",
+           "kind": "paragraph",
+           "number": "k",
+           "text": "any retrenchment compensation or other retirement benefit payable to the employee or any ex gratia payment made to him on the termination of employment:",
+           "pdf_page": 13,
+           "children": [
+            {
+             "id": "industrial-relations-code-2020/s2/zq/iii/k/proviso-1",
+             "kind": "proviso",
+             "text": "Provided that, for calculating the wage under this clause, if any payments made by the employer to the employee under sub-clauses (a) to (i) exceeds one-half, or such other per cent. as may be notified by the Central Government, of all remuneration calculated under this clause, the amount which exceeds such one-half, or the per cent. so notified, shall be deemed to be remuneration and shall be accordingly added in wages under this clause:",
+             "pdf_page": 13
+            },
+            {
+             "id": "industrial-relations-code-2020/s2/zq/iii/k/proviso-2",
+             "kind": "proviso",
+             "text": "Provided further that for the purpose of equal wages to all genders and for the purpose of payment of wages the emoluments specified in sub-clauses (d), (f), (g) and (h) shall be taken for computation of wage.",
+             "pdf_page": 13
+            },
+            {
+             "id": "industrial-relations-code-2020/s2/zq/iii/k/explanation-1",
+             "kind": "explanation",
+             "text": "Where an employee is given in lieu of the whole or part of the wages payable to him, any remuneration in kind by his employer, the value of such remuneration in kind which does not exceed fifteen per cent. of the total wages payable to him, shall be deemed to form part of the wages of such employee;",
+             "pdf_page": 13
+            }
+           ]
+          }
+         ]
         }
        ]
       },

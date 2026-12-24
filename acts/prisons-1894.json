@@ -526,244 +526,268 @@
      "kind": "section",
      "number": "10",
      "heading": "Officers not to be interested in prison-contracts",
-     "text": "No officer of a prison shall, nor shall any person in trust for or employed by him, have any interest, direct or indirect, in any contract for the supply of the prison: nor shall he derive any benefit, directly or indirectly, from the sale or purchase of any article on behalf of the prison or belonging to a prisoner. Superintendent",
+     "text": "No officer of a prison shall, nor shall any person in trust for or employed by him, have any interest, direct or indirect, in any contract for the supply of the prison: nor shall he derive any benefit, directly or indirectly, from the sale or purchase of any article on behalf of the prison or belonging to a prisoner.",
      "pdf_page": 7
     },
     {
-     "id": "prisons-1894/s11",
-     "kind": "section",
-     "number": "11",
+     "id": "prisons-1894/heading-1",
+     "kind": "heading",
      "heading": "Superintendent",
      "pdf_page": 7,
      "children": [
       {
-       "id": "prisons-1894/s11/1",
-       "kind": "subsection",
-       "number": "1",
-       "text": "Subject to the orders of the Inspector General, the Superintendent shall manage the prison in all matters relating to discipline, labour, expenditure, punishment and control.",
-       "pdf_page": 7
+       "id": "prisons-1894/s11",
+       "kind": "section",
+       "number": "11",
+       "heading": "Superintendent",
+       "pdf_page": 7,
+       "children": [
+        {
+         "id": "prisons-1894/s11/1",
+         "kind": "subsection",
+         "number": "1",
+         "text": "Subject to the orders of the Inspector General, the Superintendent shall manage the prison in all matters relating to discipline, labour, expenditure, punishment and control.",
+         "pdf_page": 7
+        },
+        {
+         "id": "prisons-1894/s11/2",
+         "kind": "subsection",
+         "number": "2",
+         "text": "Subject to such general or special directions as may be given by the State Government, the Superintendent of a prison other than a central prison or a prison situated in a presidency-town shall obey all orders not inconsistent with this Act or any rule thereunder which may be given respecting the prison by the District Magistrate, and shall report to the Inspector General all such orders and the action taken thereon.",
+         "pdf_page": 7
+        }
+       ]
       },
       {
-       "id": "prisons-1894/s11/2",
-       "kind": "subsection",
-       "number": "2",
-       "text": "Subject to such general or special directions as may be given by the State Government, the Superintendent of a prison other than a central prison or a prison situated in a presidency-town shall obey all orders not inconsistent with this Act or any rule thereunder which may be given respecting the prison by the District Magistrate, and shall report to the Inspector General all such orders and the action taken thereon.",
-       "pdf_page": 7
+       "id": "prisons-1894/s12",
+       "kind": "section",
+       "number": "12",
+       "heading": "Records to be kept by Superintendent",
+       "text": "The Superintendent shall keep, or cause to be kept, the following records :—",
+       "pdf_page": 7,
+       "children": [
+        {
+         "id": "prisons-1894/s12/1",
+         "kind": "subsection",
+         "number": "1",
+         "text": "a register of prisoners admitted;",
+         "pdf_page": 7
+        },
+        {
+         "id": "prisons-1894/s12/2",
+         "kind": "subsection",
+         "number": "2",
+         "text": "a book showing when each prisoner is to be released;",
+         "pdf_page": 7
+        },
+        {
+         "id": "prisons-1894/s12/3",
+         "kind": "subsection",
+         "number": "3",
+         "text": "a punishment-book for the entry of the punishments inflicted on prisoners for prison-offences;",
+         "pdf_page": 7
+        },
+        {
+         "id": "prisons-1894/s12/4",
+         "kind": "subsection",
+         "number": "4",
+         "text": "a visitors book for the entry of any observation made by the visitors touching any matters connected with the administration of the prison;",
+         "pdf_page": 7
+        },
+        {
+         "id": "prisons-1894/s12/5",
+         "kind": "subsection",
+         "number": "5",
+         "text": "a record of the money and other articles taken from prisoners; and all such other records as may be prescribed by rules under section 59 .",
+         "pdf_page": 7
+        }
+       ]
       }
      ]
     },
     {
-     "id": "prisons-1894/s12",
-     "kind": "section",
-     "number": "12",
-     "heading": "Records to be kept by Superintendent",
-     "text": "The Superintendent shall keep, or cause to be kept, the following records :—",
-     "pdf_page": 7,
-     "children": [
-      {
-       "id": "prisons-1894/s12/1",
-       "kind": "subsection",
-       "number": "1",
-       "text": "a register of prisoners admitted;",
-       "pdf_page": 7
-      },
-      {
-       "id": "prisons-1894/s12/2",
-       "kind": "subsection",
-       "number": "2",
-       "text": "a book showing when each prisoner is to be released;",
-       "pdf_page": 7
-      },
-      {
-       "id": "prisons-1894/s12/3",
-       "kind": "subsection",
-       "number": "3",
-       "text": "a punishment-book for the entry of the punishments inflicted on prisoners for prison-offences;",
-       "pdf_page": 7
-      },
-      {
-       "id": "prisons-1894/s12/4",
-       "kind": "subsection",
-       "number": "4",
-       "text": "a visitors book for the entry of any observation made by the visitors touching any matters connected with the administration of the prison;",
-       "pdf_page": 7
-      },
-      {
-       "id": "prisons-1894/s12/5",
-       "kind": "subsection",
-       "number": "5",
-       "text": "a record of the money and other articles taken from prisoners; and all such other records as may be prescribed by rules under section 59 . Medical Officer",
-       "pdf_page": 7
-      }
-     ]
-    },
-    {
-     "id": "prisons-1894/s13",
-     "kind": "section",
-     "number": "13",
-     "heading": "Duties of Medical Officer",
-     "text": "Subject to the control of the Superintendent, the Medical Officer shall have charge of the sanitary administration of the prison, and shall perform such duties as may be prescribed by rules made by the State Government under section 59.",
-     "pdf_page": 8
-    },
-    {
-     "id": "prisons-1894/s14",
-     "kind": "section",
-     "number": "14",
-     "heading": "Medical Officer to report in certain cases",
-     "text": "Whenever the Medical Officer has reason to believe that the mind of a prisoner is, or is likely to be, injuriously affected by the discipline or treatment to which he is subjected, the Medical Officer shall report the case in writing to the Superintendent, together with such observations as he may think proper. This report, with the orders of the Superintendent thereon, shall forthwith be sent to the Inspector General for information.",
-     "pdf_page": 8
-    },
-    {
-     "id": "prisons-1894/s15",
-     "kind": "section",
-     "number": "15",
-     "heading": "Report on death of prisoner",
-     "text": "On the death of any prisoner, the Medical Officer shall forthwith record in a register the following particulars, so far as they can be ascertained, namely :—",
+     "id": "prisons-1894/heading-2",
+     "kind": "heading",
+     "heading": "Medical Officer",
      "pdf_page": 8,
      "children": [
       {
-       "id": "prisons-1894/s15/1",
-       "kind": "subsection",
-       "number": "1",
-       "text": "the day on which the deceased first complained of illness or was observed to be ill,",
+       "id": "prisons-1894/s13",
+       "kind": "section",
+       "number": "13",
+       "heading": "Duties of Medical Officer",
+       "text": "Subject to the control of the Superintendent, the Medical Officer shall have charge of the sanitary administration of the prison, and shall perform such duties as may be prescribed by rules made by the State Government under section 59.",
        "pdf_page": 8
       },
       {
-       "id": "prisons-1894/s15/2",
-       "kind": "subsection",
-       "number": "2",
-       "text": "the labour, if any, on which he was engaged on that day,",
+       "id": "prisons-1894/s14",
+       "kind": "section",
+       "number": "14",
+       "heading": "Medical Officer to report in certain cases",
+       "text": "Whenever the Medical Officer has reason to believe that the mind of a prisoner is, or is likely to be, injuriously affected by the discipline or treatment to which he is subjected, the Medical Officer shall report the case in writing to the Superintendent, together with such observations as he may think proper. This report, with the orders of the Superintendent thereon, shall forthwith be sent to the Inspector General for information.",
        "pdf_page": 8
       },
       {
-       "id": "prisons-1894/s15/3",
-       "kind": "subsection",
-       "number": "3",
-       "text": "the scale of his diet on that day,",
+       "id": "prisons-1894/s15",
+       "kind": "section",
+       "number": "15",
+       "heading": "Report on death of prisoner",
+       "text": "On the death of any prisoner, the Medical Officer shall forthwith record in a register the following particulars, so far as they can be ascertained, namely :—",
+       "pdf_page": 8,
+       "children": [
+        {
+         "id": "prisons-1894/s15/1",
+         "kind": "subsection",
+         "number": "1",
+         "text": "the day on which the deceased first complained of illness or was observed to be ill,",
+         "pdf_page": 8
+        },
+        {
+         "id": "prisons-1894/s15/2",
+         "kind": "subsection",
+         "number": "2",
+         "text": "the labour, if any, on which he was engaged on that day,",
+         "pdf_page": 8
+        },
+        {
+         "id": "prisons-1894/s15/3",
+         "kind": "subsection",
+         "number": "3",
+         "text": "the scale of his diet on that day,",
+         "pdf_page": 8
+        },
+        {
+         "id": "prisons-1894/s15/4",
+         "kind": "subsection",
+         "number": "4",
+         "text": "the day on which he was admitted to hospital,",
+         "pdf_page": 8
+        },
+        {
+         "id": "prisons-1894/s15/5",
+         "kind": "subsection",
+         "number": "5",
+         "text": "the day on which the Medical Officer was first informed of the illness,",
+         "pdf_page": 8
+        },
+        {
+         "id": "prisons-1894/s15/6",
+         "kind": "subsection",
+         "number": "6",
+         "text": "the nature of the disease,",
+         "pdf_page": 8
+        },
+        {
+         "id": "prisons-1894/s15/7",
+         "kind": "subsection",
+         "number": "7",
+         "text": "when the deceased was last seen before his death by the Medical Officer or Medical Subordinate,",
+         "pdf_page": 8
+        },
+        {
+         "id": "prisons-1894/s15/8",
+         "kind": "subsection",
+         "number": "8",
+         "text": "when the prisoner died, and",
+         "pdf_page": 8
+        },
+        {
+         "id": "prisons-1894/s15/9",
+         "kind": "subsection",
+         "number": "9",
+         "text": "(in cases where a post-mortem examination is made) an account of the appearances after death, together with any special remarks that appear to the Medical Officer to be required.",
+         "pdf_page": 8
+        }
+       ]
+      },
+      {
+       "id": "prisons-1894/s16",
+       "kind": "section",
+       "number": "16",
+       "heading": "Jailer",
+       "pdf_page": 8,
+       "children": [
+        {
+         "id": "prisons-1894/s16/1",
+         "kind": "subsection",
+         "number": "1",
+         "text": "The Jailer shall reside in the prison, unless the Superintendent permits him in writing to reside elsewhere.",
+         "pdf_page": 8
+        },
+        {
+         "id": "prisons-1894/s16/2",
+         "kind": "subsection",
+         "number": "2",
+         "text": "The Jailer shall not, without the Inspector General’s sanction in writing, be concerned in any other employment.",
+         "pdf_page": 8
+        }
+       ]
+      },
+      {
+       "id": "prisons-1894/s17",
+       "kind": "section",
+       "number": "17",
+       "heading": "Jailer to give notice of death of prisoner",
+       "text": "Upon the death of a prisoner, the Jailer shall give immediate notice thereof to the Superintendent and the Medical Subordinate.",
        "pdf_page": 8
       },
       {
-       "id": "prisons-1894/s15/4",
-       "kind": "subsection",
-       "number": "4",
-       "text": "the day on which he was admitted to hospital,",
-       "pdf_page": 8
+       "id": "prisons-1894/s18",
+       "kind": "section",
+       "number": "18",
+       "heading": "Responsibility of Jailer",
+       "text": "The Jailer shall be responsible for the safe custody of the records to be kept under section 12, for the commitment warrants and all other documents confided to his care, and for the money and other articles taken from prisoners.",
+       "pdf_page": 9
       },
       {
-       "id": "prisons-1894/s15/5",
-       "kind": "subsection",
-       "number": "5",
-       "text": "the day on which the Medical Officer was first informed of the illness,",
-       "pdf_page": 8
+       "id": "prisons-1894/s19",
+       "kind": "section",
+       "number": "19",
+       "heading": "Jailer to be present at night",
+       "text": "The Jailer shall not be absent from the prison for a night without permission in writing from the Superintendent but, if absent without leave for a night from unavoidable necessity, he shall immediately report the fact and the cause of it to the Superintendent.",
+       "pdf_page": 9
       },
       {
-       "id": "prisons-1894/s15/6",
-       "kind": "subsection",
-       "number": "6",
-       "text": "the nature of the disease,",
-       "pdf_page": 8
-      },
-      {
-       "id": "prisons-1894/s15/7",
-       "kind": "subsection",
-       "number": "7",
-       "text": "when the deceased was last seen before his death by the Medical Officer or Medical Subordinate,",
-       "pdf_page": 8
-      },
-      {
-       "id": "prisons-1894/s15/8",
-       "kind": "subsection",
-       "number": "8",
-       "text": "when the prisoner died, and",
-       "pdf_page": 8
-      },
-      {
-       "id": "prisons-1894/s15/9",
-       "kind": "subsection",
-       "number": "9",
-       "text": "(in cases where a post-mortem examination is made) an account of the appearances after death, together with any special remarks that appear to the Medical Officer to be required.",
-       "pdf_page": 8
+       "id": "prisons-1894/s20",
+       "kind": "section",
+       "number": "20",
+       "heading": "Powers of Deputy and Assistant Jailers",
+       "text": "Where a Deputy Jailer or Assistant Jailer is appointed to a prison, he shall, subject to the orders of the Superintendent, be competent to perform any of the duties, and be subject to all the responsibilities, of a Jailer under this Act or any rule thereunder.",
+       "pdf_page": 9
       }
      ]
     },
     {
-     "id": "prisons-1894/s16",
-     "kind": "section",
-     "number": "16",
-     "heading": "Jailer",
-     "pdf_page": 8,
+     "id": "prisons-1894/heading-3",
+     "kind": "heading",
+     "heading": "Subordinate Officers",
+     "pdf_page": 9,
      "children": [
       {
-       "id": "prisons-1894/s16/1",
-       "kind": "subsection",
-       "number": "1",
-       "text": "The Jailer shall reside in the prison, unless the Superintendent permits him in writing to reside elsewhere.",
-       "pdf_page": 8
+       "id": "prisons-1894/s21",
+       "kind": "section",
+       "number": "21",
+       "heading": "Duties of gate keeper",
+       "text": "The officer acting as gate-keeper, or any other officer of the prison, may examine anything carried in or out of the prison, and may stop and search or cause to be searched any person suspected of bringing any prohibited article into or out of the prison, or of carrying out any property belonging to the prison, and, if any such article or property be found, shall give immediate notice thereof to the Jailer.",
+       "pdf_page": 9
       },
       {
-       "id": "prisons-1894/s16/2",
-       "kind": "subsection",
-       "number": "2",
-       "text": "The Jailer shall not, without the Inspector General’s sanction in writing, be concerned in any other employment.",
-       "pdf_page": 8
+       "id": "prisons-1894/s22",
+       "kind": "section",
+       "number": "22",
+       "heading": "Subordinate officers not to be absent without leave",
+       "text": "Officers subordinate to the Jailer shall not be absent from the prison without leave from the Superintendent or from the Jailer.",
+       "pdf_page": 9
+      },
+      {
+       "id": "prisons-1894/s23",
+       "kind": "section",
+       "number": "23",
+       "heading": "Convict officers",
+       "text": "Prisoners who have been appointed as officers of prisons shall be deemed to be public servants within the meaning of the Indian Penal Code (45 of 1860).",
+       "pdf_page": 9
       }
      ]
-    },
-    {
-     "id": "prisons-1894/s17",
-     "kind": "section",
-     "number": "17",
-     "heading": "Jailer to give notice of death of prisoner",
-     "text": "Upon the death of a prisoner, the Jailer shall give immediate notice thereof to the Superintendent and the Medical Subordinate.",
-     "pdf_page": 8
-    },
-    {
-     "id": "prisons-1894/s18",
-     "kind": "section",
-     "number": "18",
-     "heading": "Responsibility of Jailer",
-     "text": "The Jailer shall be responsible for the safe custody of the records to be kept under section 12, for the commitment warrants and all other documents confided to his care, and for the money and other articles taken from prisoners.",
-     "pdf_page": 9
-    },
-    {
-     "id": "prisons-1894/s19",
-     "kind": "section",
-     "number": "19",
-     "heading": "Jailer to be present at night",
-     "text": "The Jailer shall not be absent from the prison for a night without permission in writing from the Superintendent but, if absent without leave for a night from unavoidable necessity, he shall immediately report the fact and the cause of it to the Superintendent.",
-     "pdf_page": 9
-    },
-    {
-     "id": "prisons-1894/s20",
-     "kind": "section",
-     "number": "20",
-     "heading": "Powers of Deputy and Assistant Jailers",
-     "text": "Where a Deputy Jailer or Assistant Jailer is appointed to a prison, he shall, subject to the orders of the Superintendent, be competent to perform any of the duties, and be subject to all the responsibilities, of a Jailer under this Act or any rule thereunder. Subordinate Officers",
-     "pdf_page": 9
-    },
-    {
-     "id": "prisons-1894/s21",
-     "kind": "section",
-     "number": "21",
-     "heading": "Duties of gate keeper",
-     "text": "The officer acting as gate-keeper, or any other officer of the prison, may examine anything carried in or out of the prison, and may stop and search or cause to be searched any person suspected of bringing any prohibited article into or out of the prison, or of carrying out any property belonging to the prison, and, if any such article or property be found, shall give immediate notice thereof to the Jailer.",
-     "pdf_page": 9
-    },
-    {
-     "id": "prisons-1894/s22",
-     "kind": "section",
-     "number": "22",
-     "heading": "Subordinate officers not to be absent without leave",
-     "text": "Officers subordinate to the Jailer shall not be absent from the prison without leave from the Superintendent or from the Jailer.",
-     "pdf_page": 9
-    },
-    {
-     "id": "prisons-1894/s23",
-     "kind": "section",
-     "number": "23",
-     "heading": "Convict officers",
-     "text": "Prisoners who have been appointed as officers of prisons shall be deemed to be public servants within the meaning of the Indian Penal Code (45 of 1860).",
-     "pdf_page": 9
     }
    ]
   },
@@ -1482,58 +1506,60 @@
        "pdf_page": 15,
        "amendment_notes": [
         "Section 47 re-numbered as sub-section (1) of section 47 by Act 17 of 1925, s. 3."
+       ],
+       "children": [
+        {
+         "id": "prisons-1894/s47/1/1",
+         "kind": "paragraph",
+         "number": "1",
+         "text": "formal warning shall not be combined with any other punishment except loss of privileges under clause (4) of that section ;",
+         "pdf_page": 15
+        },
+        {
+         "id": "prisons-1894/s47/1/2",
+         "kind": "paragraph",
+         "number": "2",
+         "text": "penal diet shall not be combined with change of labour under clause (2) of that section, nor shall any additional period of penal diet awarded singly be combined with any period of penal diet awarded in combination with cellular confinement ;",
+         "pdf_page": 15,
+         "amendment_notes": [
+          "Subs. by s. 3, ibid., for “solitary”."
+         ]
+        },
+        {
+         "id": "prisons-1894/s47/1/3",
+         "kind": "paragraph",
+         "number": "3",
+         "text": "cellular confinement shall not he combined with separate confinement, so as to prolong the total period of seclusion to which the prisoner shall be liable ;",
+         "pdf_page": 15,
+         "amendment_notes": [
+          "Subs. by s. 3, ibid., for exception (3)."
+         ]
+        },
+        {
+         "id": "prisons-1894/s47/1/4",
+         "kind": "paragraph",
+         "number": "4",
+         "text": "whipping shall not be combined with any other form of punishment except cellular and separate confinement and loss of privileges admissible under the remission system ;",
+         "pdf_page": 15,
+         "amendment_notes": [
+          "Subs. by Act 10 of 1914, s. 2 and the First Schedule, for “or”."
+         ]
+        },
+        {
+         "id": "prisons-1894/s47/1/5",
+         "kind": "paragraph",
+         "number": "5",
+         "text": "no punishment will be combined with any other punishment in contravention of rules made by the State Government",
+         "pdf_page": 15,
+         "amendment_notes": [
+          "Added by Act 17 of 1925, s. 3.",
+          "Subs. by the A.O. 1937, for “G.G. in C.”."
+         ]
+        }
        ]
-      },
-      {
-       "id": "prisons-1894/s47/1-2",
-       "kind": "subsection",
-       "number": "1",
-       "text": "formal warning shall not be combined with any other punishment except loss of privileges under clause (4) of that section ;",
-       "pdf_page": 15
       },
       {
        "id": "prisons-1894/s47/2",
-       "kind": "subsection",
-       "number": "2",
-       "text": "penal diet shall not be combined with change of labour under clause (2) of that section, nor shall any additional period of penal diet awarded singly be combined with any period of penal diet awarded in combination with cellular confinement ;",
-       "pdf_page": 15,
-       "amendment_notes": [
-        "Subs. by s. 3, ibid., for “solitary”."
-       ]
-      },
-      {
-       "id": "prisons-1894/s47/3",
-       "kind": "subsection",
-       "number": "3",
-       "text": "cellular confinement shall not he combined with separate confinement, so as to prolong the total period of seclusion to which the prisoner shall be liable ;",
-       "pdf_page": 15,
-       "amendment_notes": [
-        "Subs. by s. 3, ibid., for exception (3)."
-       ]
-      },
-      {
-       "id": "prisons-1894/s47/4",
-       "kind": "subsection",
-       "number": "4",
-       "text": "whipping shall not be combined with any other form of punishment except cellular and separate confinement and loss of privileges admissible under the remission system ;",
-       "pdf_page": 15,
-       "amendment_notes": [
-        "Subs. by Act 10 of 1914, s. 2 and the First Schedule, for “or”."
-       ]
-      },
-      {
-       "id": "prisons-1894/s47/5",
-       "kind": "subsection",
-       "number": "5",
-       "text": "no punishment will be combined with any other punishment in contravention of rules made by the State Government",
-       "pdf_page": 15,
-       "amendment_notes": [
-        "Added by Act 17 of 1925, s. 3.",
-        "Subs. by the A.O. 1937, for “G.G. in C.”."
-       ]
-      },
-      {
-       "id": "prisons-1894/s47/2-2",
        "kind": "subsection",
        "number": "2",
        "text": "No punishment shall be awarded for any such offence so as to combine, with the punishment awarded for any other such offence two of the punishment which may not be awarded in combination for any such offence.",
@@ -1785,73 +1811,75 @@
         "Section 59 renumbered as sub-section (1) by the Act 4 of 1986, s. 2 and the Schedule (w.e.f. 15-5-1986).",
         "Subs. by the A.O. 1937, for “The G.G. in C. may for any part of British India, and each L.G. with the previous sanction of the G.G in C. may for the territories under its administration”.",
         "Ins. by Act 4 of 1986, s. 2 and the Schedule (w.e.f. 15-5-1986)."
+       ],
+       "children": [
+        {
+         "id": "prisons-1894/s59/1/1",
+         "kind": "paragraph",
+         "number": "1",
+         "text": "defining the acts which shall constitute prison-offences ;",
+         "pdf_page": 19
+        },
+        {
+         "id": "prisons-1894/s59/1/2",
+         "kind": "paragraph",
+         "number": "2",
+         "text": "determining the classification of prison-offences into serious and minor offences;",
+         "pdf_page": 19
+        },
+        {
+         "id": "prisons-1894/s59/1/3",
+         "kind": "paragraph",
+         "number": "3",
+         "text": "fixing the punishments admissible under this Act which shall be awardable for commission of prison-offences or classes thereof ;",
+         "pdf_page": 19
+        },
+        {
+         "id": "prisons-1894/s59/1/4",
+         "kind": "paragraph",
+         "number": "4",
+         "text": "declaring the circumstances in which acts constituting both a prison-offence and an offence under the Indian Penal Code (45 of 1860) may or may not be dealt with as a prison-offence ;",
+         "pdf_page": 19
+        },
+        {
+         "id": "prisons-1894/s59/1/5",
+         "kind": "paragraph",
+         "number": "5",
+         "text": "for the award of marks and the shortening of sentences ;",
+         "pdf_page": 19
+        },
+        {
+         "id": "prisons-1894/s59/1/6",
+         "kind": "paragraph",
+         "number": "6",
+         "text": "regulating the use of arms against any prisoner or body of prisoners in the case of an outbreak or attempt to escape ;",
+         "pdf_page": 19
+        },
+        {
+         "id": "prisons-1894/s59/1/7",
+         "kind": "paragraph",
+         "number": "7",
+         "text": "defining the circumstances and regulating the conditions under which prisoners in danger of death may be released ;",
+         "pdf_page": 19
+        },
+        {
+         "id": "prisons-1894/s59/1/8",
+         "kind": "paragraph",
+         "number": "8",
+         "text": "for the classification of prisons, and description and construction of wards, cells and other places of detention;",
+         "pdf_page": 19,
+         "amendment_notes": [
+          "Subs. by the A.O. 1937, for clauses (8) and (9)."
+         ]
+        },
+        {
+         "id": "prisons-1894/s59/1/9",
+         "kind": "paragraph",
+         "number": "9",
+         "text": "for the regulation by numbers, length or character of sentences, or otherwise, of the prisoners to be confined in each class of prisons;",
+         "pdf_page": 19
+        }
        ]
-      },
-      {
-       "id": "prisons-1894/s59/1-2",
-       "kind": "subsection",
-       "number": "1",
-       "text": "defining the acts which shall constitute prison-offences ;",
-       "pdf_page": 19
-      },
-      {
-       "id": "prisons-1894/s59/2",
-       "kind": "subsection",
-       "number": "2",
-       "text": "determining the classification of prison-offences into serious and minor offences;",
-       "pdf_page": 19
-      },
-      {
-       "id": "prisons-1894/s59/3",
-       "kind": "subsection",
-       "number": "3",
-       "text": "fixing the punishments admissible under this Act which shall be awardable for commission of prison-offences or classes thereof ;",
-       "pdf_page": 19
-      },
-      {
-       "id": "prisons-1894/s59/4",
-       "kind": "subsection",
-       "number": "4",
-       "text": "declaring the circumstances in which acts constituting both a prison-offence and an offence under the Indian Penal Code (45 of 1860) may or may not be dealt with as a prison-offence ;",
-       "pdf_page": 19
-      },
-      {
-       "id": "prisons-1894/s59/5",
-       "kind": "subsection",
-       "number": "5",
-       "text": "for the award of marks and the shortening of sentences ;",
-       "pdf_page": 19
-      },
-      {
-       "id": "prisons-1894/s59/6",
-       "kind": "subsection",
-       "number": "6",
-       "text": "regulating the use of arms against any prisoner or body of prisoners in the case of an outbreak or attempt to escape ;",
-       "pdf_page": 19
-      },
-      {
-       "id": "prisons-1894/s59/7",
-       "kind": "subsection",
-       "number": "7",
-       "text": "defining the circumstances and regulating the conditions under which prisoners in danger of death may be released ;",
-       "pdf_page": 19
-      },
-      {
-       "id": "prisons-1894/s59/8",
-       "kind": "subsection",
-       "number": "8",
-       "text": "for the classification of prisons, and description and construction of wards, cells and other places of detention;",
-       "pdf_page": 19,
-       "amendment_notes": [
-        "Subs. by the A.O. 1937, for clauses (8) and (9)."
-       ]
-      },
-      {
-       "id": "prisons-1894/s59/9",
-       "kind": "subsection",
-       "number": "9",
-       "text": "for the regulation by numbers, length or character of sentences, or otherwise, of the prisoners to be confined in each class of prisons;",
-       "pdf_page": 19
       },
       {
        "id": "prisons-1894/s59/10",
@@ -1990,7 +2018,7 @@
        "pdf_page": 20
       },
       {
-       "id": "prisons-1894/s59/2-2",
+       "id": "prisons-1894/s59/2",
        "kind": "subsection",
        "number": "2",
        "text": "Every rule made under this section shall be laid, as soon as may be after it is made, before the State Legislature.",

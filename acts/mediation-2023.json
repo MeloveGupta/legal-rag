@@ -390,7 +390,7 @@
        "id": "mediation-2023/s3/a",
        "kind": "clause",
        "number": "a",
-       "text": "“commercial dispute” means a dispute defined in clause (c) of sub-section (1) ofsection 2 of the Commercial Courts Act, 2015 (4 of 2016);",
+       "text": "“commercial dispute” means a dispute defined in clause (c) of sub-section (1) of section 2 of the Commercial Courts Act, 2015 (4 of 2016);",
        "pdf_page": 6
       },
       {
@@ -585,28 +585,30 @@
        "kind": "clause",
        "number": "t",
        "text": "“place of business” includes—",
-       "pdf_page": 8
-      },
-      {
-       "id": "mediation-2023/s3/a-2",
-       "kind": "clause",
-       "number": "a",
-       "text": "a place from where the business is ordinarily carried on, and includes a warehouse, a godown or any other place where a party stores it's goods, supplies or receives goods or services or both; or",
-       "pdf_page": 8
-      },
-      {
-       "id": "mediation-2023/s3/b-2",
-       "kind": "clause",
-       "number": "b",
-       "text": "a place where a party maintains its books of account; or",
-       "pdf_page": 8
-      },
-      {
-       "id": "mediation-2023/s3/c-2",
-       "kind": "clause",
-       "number": "c",
-       "text": "a place where a party is engaged in business through an agent, by whatever name called;",
-       "pdf_page": 8
+       "pdf_page": 8,
+       "children": [
+        {
+         "id": "mediation-2023/s3/t/a",
+         "kind": "paragraph",
+         "number": "a",
+         "text": "a place from where the business is ordinarily carried on, and includes a warehouse, a godown or any other place where a party stores it's goods, supplies or receives goods or services or both; or",
+         "pdf_page": 8
+        },
+        {
+         "id": "mediation-2023/s3/t/b",
+         "kind": "paragraph",
+         "number": "b",
+         "text": "a place where a party maintains its books of account; or",
+         "pdf_page": 8
+        },
+        {
+         "id": "mediation-2023/s3/t/c",
+         "kind": "paragraph",
+         "number": "c",
+         "text": "a place where a party is engaged in business through an agent, by whatever name called;",
+         "pdf_page": 8
+        }
+       ]
       },
       {
        "id": "mediation-2023/s3/u",
@@ -745,7 +747,7 @@
         {
          "id": "mediation-2023/s5/1/proviso-1",
          "kind": "proviso",
-         "text": "Provided that pre-litigation mediation in matters of commercial disputes of Specified Value shall be undertaken in accordance with the provisions ofsection 12A of the Commercial Courts Act, 2015 (4 of 2016), and the rules made thereunder.",
+         "text": "Provided that pre-litigation mediation in matters of commercial disputes of Specified Value shall be undertaken in accordance with the provisions of section 12A of the Commercial Courts Act, 2015 (4 of 2016), and the rules made thereunder.",
          "pdf_page": 9
         }
        ]
@@ -3078,17 +3080,8 @@
      "id": "mediation-2023/sch1/2",
      "kind": "entry",
      "number": "2",
-     "text": "Disputes relating to claims against minors, deities; persons with intellectual disabilities under paragraph 2 of the Schedule and person with disability having high support needs as defined in clause",
-     "pdf_page": 22,
-     "children": [
-      {
-       "id": "mediation-2023/sch1/2/t",
-       "kind": "clause",
-       "number": "t",
-       "text": "of section 2 of the Rights of Persons with Disabilities Act, 2016 (49 of 2016); persons with mental illness as defined in clause (s) of sub-section (1) of section 2 of the Mental Healthcare Act, 2017 (10 of 2017); persons of unsound mind, in relation to whom proceedings are to be conducted under Order XXXII of the Code of Civil Procedure, 1908 (5 of 1908); and suits for declaration of title against Government; declaration having effect of right in rem.",
-       "pdf_page": 22
-      }
-     ]
+     "text": "Disputes relating to claims against minors, deities; persons with intellectual disabilities under paragraph 2 of the Schedule and person with disability having high support needs as defined in clause (t) of section 2 of the Rights of Persons with Disabilities Act, 2016 (49 of 2016); persons with mental illness as defined in clause (s) of sub-section (1) of section 2 of the Mental Healthcare Act, 2017 (10 of 2017); persons of unsound mind, in relation to whom proceedings are to be conducted under Order XXXII of the Code of Civil Procedure, 1908 (5 of 1908); and suits for declaration of title against Government; declaration having effect of right in rem.",
+     "pdf_page": 22
     },
     {
      "id": "mediation-2023/sch1/3",
@@ -3276,35 +3269,37 @@
      "kind": "subclause",
      "number": "ii",
      "text": "for section 89, the following section shall be substituted, namely:— 89. Settlement of disputes outside the Court.—Where it appears to the Court that the dispute between the parties may be settled and there exists elements of settlement which may be acceptable to the parties, the Court may—",
-     "pdf_page": 26
-    },
-    {
-     "id": "mediation-2023/sch4/a",
-     "kind": "clause",
-     "number": "a",
-     "text": "refer the dispute to arbitration, and thereafter, the provisions of the Arbitration and Conciliation Act, 1996 (26 of 1996) shall apply as if the proceedings for arbitration were referred for settlement under the provisions of that Act; or",
-     "pdf_page": 26
-    },
-    {
-     "id": "mediation-2023/sch4/b",
-     "kind": "clause",
-     "number": "b",
-     "text": "refer the parties to mediation, to the court-annexed mediation centre or any other mediation service provider or any mediator, as per the option of the parties, and thereafter the provisions of the Mediation Act, 2023 shall apply as if the proceedings for mediation were referred for settlement under the provisions of that Act; or",
-     "pdf_page": 26
-    },
-    {
-     "id": "mediation-2023/sch4/c",
-     "kind": "clause",
-     "number": "c",
-     "text": "refer the dispute to Lok Adalat, in accordance with the provisions of sub-section (1) of section 20 of the Legal Services Authorities Act, 1987 (39 of 1987) and thereafter, all other provisions of that Act shall apply in respect of the dispute;",
-     "pdf_page": 26
-    },
-    {
-     "id": "mediation-2023/sch4/d",
-     "kind": "clause",
-     "number": "d",
-     "text": "effect compromise between the parties and shall follow such procedure as deemed fit for judicial settlement.",
-     "pdf_page": 26
+     "pdf_page": 26,
+     "children": [
+      {
+       "id": "mediation-2023/sch4/ii/a",
+       "kind": "paragraph",
+       "number": "a",
+       "text": "refer the dispute to arbitration, and thereafter, the provisions of the Arbitration and Conciliation Act, 1996 (26 of 1996) shall apply as if the proceedings for arbitration were referred for settlement under the provisions of that Act; or",
+       "pdf_page": 26
+      },
+      {
+       "id": "mediation-2023/sch4/ii/b",
+       "kind": "paragraph",
+       "number": "b",
+       "text": "refer the parties to mediation, to the court-annexed mediation centre or any other mediation service provider or any mediator, as per the option of the parties, and thereafter the provisions of the Mediation Act, 2023 shall apply as if the proceedings for mediation were referred for settlement under the provisions of that Act; or",
+       "pdf_page": 26
+      },
+      {
+       "id": "mediation-2023/sch4/ii/c",
+       "kind": "paragraph",
+       "number": "c",
+       "text": "refer the dispute to Lok Adalat, in accordance with the provisions of sub-section (1) of section 20 of the Legal Services Authorities Act, 1987 (39 of 1987) and thereafter, all other provisions of that Act shall apply in respect of the dispute;",
+       "pdf_page": 26
+      },
+      {
+       "id": "mediation-2023/sch4/ii/d",
+       "kind": "paragraph",
+       "number": "d",
+       "text": "effect compromise between the parties and shall follow such procedure as deemed fit for judicial settlement.",
+       "pdf_page": 26
+      }
+     ]
     }
    ]
   },

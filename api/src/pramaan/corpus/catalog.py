@@ -139,6 +139,17 @@ EXTRA = (
         "item": "b62073e0-4d33-4348-8eda-d92af40af24b",
         "file": "4a3677bf",
     },
+    {
+        "id": "constitution-1950",
+        "title": "The Constitution of India",
+        "cite_as": "Constitution",
+        "aliases": ["Indian Constitution", "COI"],
+        "year": 1950,
+        "status": "in_force",
+        "in_force_from": "1950-01-26",
+        "item": "544213ec-4072-44b2-a6fc-69fb84df2001",
+        "file": "2bd776ff",
+    },
 )
 
 _SMALL_WORDS = {"the", "act", "and", "of", "for", "in", "to", "on", "a", "by", "etc"}

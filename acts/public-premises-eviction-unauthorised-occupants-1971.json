@@ -218,112 +218,112 @@
      "pdf_page": 4,
      "amendment_notes": [
       "Subs. by s. 2, ibid., for cl. (e) (w.e.f. 20-12-1980)."
-     ]
-    },
-    {
-     "id": "public-premises-eviction-unauthorised-occupants-1971/s2/1",
-     "kind": "subsection",
-     "number": "1",
-     "text": "any premises belonging to, or taken on lease or requisitioned by, or on behalf of the Central Government, and includes any such premises which have been placed by that Government, whether before or after the commencement of the Public Premises (Eviction of Unauthorised Occupants) Amendment Act, 1980 (61 of 1980) under the control of the Secretariat of either House of Parliament for providing residential accommodation to any member of the staff of that Secretariat;",
-     "pdf_page": 4
-    },
-    {
-     "id": "public-premises-eviction-unauthorised-occupants-1971/s2/2",
-     "kind": "subsection",
-     "number": "2",
-     "text": "any premises belonging to, or taken on lease by, or on behalf of,—",
-     "pdf_page": 4,
+     ],
      "children": [
       {
-       "id": "public-premises-eviction-unauthorised-occupants-1971/s2/2/i",
-       "kind": "subclause",
-       "number": "i",
-       "text": "any company as defined in section 3 of the the Companies Act, 2013 (18 of 2013), in which not less than fifty-one per cent. of the paid-up share capital is held by the Central Government or any company which is a subsidiary (within the meaning of that Act) of the first-mentioned company,",
-       "pdf_page": 4,
-       "amendment_notes": [
-        "Subs. by Act 2 of 2015, s. 2, for “the Companies Act, 1956 (1 of 1956)” (w.e.f. 22-6-2015)."
-       ]
+       "id": "public-premises-eviction-unauthorised-occupants-1971/s2/e/1",
+       "kind": "paragraph",
+       "number": "1",
+       "text": "any premises belonging to, or taken on lease or requisitioned by, or on behalf of the Central Government, and includes any such premises which have been placed by that Government, whether before or after the commencement of the Public Premises (Eviction of Unauthorised Occupants) Amendment Act, 1980 (61 of 1980) under the control of the Secretariat of either House of Parliament for providing residential accommodation to any member of the staff of that Secretariat;",
+       "pdf_page": 4
       },
       {
-       "id": "public-premises-eviction-unauthorised-occupants-1971/s2/2/ii",
-       "kind": "subclause",
-       "number": "ii",
-       "text": "any corporation (not being a company as defined in section 3 of the the Companies Act, 2013 (18 of 2013), or a local authority) established by or under a Central Act and owned or controlled by the Central Government,",
+       "id": "public-premises-eviction-unauthorised-occupants-1971/s2/e/2",
+       "kind": "paragraph",
+       "number": "2",
+       "text": "any premises belonging to, or taken on lease by, or on behalf of,—",
        "pdf_page": 4,
-       "amendment_notes": [
-        "Subs. by Act 2 of 2015, s. 2, for “the Companies Act, 1956 (1 of 1956)” (w.e.f. 22-6-2015)."
-       ]
-      },
-      {
-       "id": "public-premises-eviction-unauthorised-occupants-1971/s2/2/iii",
-       "kind": "subclause",
-       "number": "iii",
-       "text": "any company as defined in clause (20) of section 2 of the Companies Act, 2013 (18 of 2013) in which not less than fifty-one per cent. of the paid up capital is held partly by the Central Government and partly by one or more State Governments and includes a company which is a subsidiary (within the meaning of that Act) of the first-mentioned company and which carries on the business of public transport including metro railway.",
-       "pdf_page": 4,
-       "amendment_notes": [
-        "Subs. by s. 2, ibid., for item (iii) (w.e.f. 22-6-2015)."
-       ],
        "children": [
         {
-         "id": "public-premises-eviction-unauthorised-occupants-1971/s2/2/iii/explanation-1",
-         "kind": "explanation",
-         "text": "For the purposes of this item, “metro railway” shall have the same meaning as assigned to it in clause (i) of sub-section (1) of section 2 of the Metro Railway (Operation and Maintenance) Act, 2002 (60 of 2002);",
+         "id": "public-premises-eviction-unauthorised-occupants-1971/s2/e/2/i",
+         "kind": "paragraph",
+         "number": "i",
+         "text": "any company as defined in section 3 of the the Companies Act, 2013 (18 of 2013), in which not less than fifty-one per cent. of the paid-up share capital is held by the Central Government or any company which is a subsidiary (within the meaning of that Act) of the first-mentioned company,",
+         "pdf_page": 4,
+         "amendment_notes": [
+          "Subs. by Act 2 of 2015, s. 2, for “the Companies Act, 1956 (1 of 1956)” (w.e.f. 22-6-2015)."
+         ]
+        },
+        {
+         "id": "public-premises-eviction-unauthorised-occupants-1971/s2/e/2/ii",
+         "kind": "paragraph",
+         "number": "ii",
+         "text": "any corporation (not being a company as defined in section 3 of the the Companies Act, 2013 (18 of 2013), or a local authority) established by or under a Central Act and owned or controlled by the Central Government,",
+         "pdf_page": 4,
+         "amendment_notes": [
+          "Subs. by Act 2 of 2015, s. 2, for “the Companies Act, 1956 (1 of 1956)” (w.e.f. 22-6-2015)."
+         ]
+        },
+        {
+         "id": "public-premises-eviction-unauthorised-occupants-1971/s2/e/2/iii",
+         "kind": "paragraph",
+         "number": "iii",
+         "text": "any company as defined in clause (20) of section 2 of the Companies Act, 2013 (18 of 2013) in which not less than fifty-one per cent. of the paid up capital is held partly by the Central Government and partly by one or more State Governments and includes a company which is a subsidiary (within the meaning of that Act) of the first-mentioned company and which carries on the business of public transport including metro railway.",
+         "pdf_page": 4,
+         "amendment_notes": [
+          "Subs. by s. 2, ibid., for item (iii) (w.e.f. 22-6-2015)."
+         ],
+         "children": [
+          {
+           "id": "public-premises-eviction-unauthorised-occupants-1971/s2/e/2/iii/explanation-1",
+           "kind": "explanation",
+           "text": "For the purposes of this item, “metro railway” shall have the same meaning as assigned to it in clause (i) of sub-section (1) of section 2 of the Metro Railway (Operation and Maintenance) Act, 2002 (60 of 2002);",
+           "pdf_page": 5
+          }
+         ]
+        },
+        {
+         "id": "public-premises-eviction-unauthorised-occupants-1971/s2/e/2/iiia",
+         "kind": "paragraph",
+         "number": "iiia",
+         "text": "any University established or incorporated by any Central Act,",
          "pdf_page": 5
         }
        ]
       },
       {
-       "id": "public-premises-eviction-unauthorised-occupants-1971/s2/2/iiia",
-       "kind": "clause",
-       "number": "iiia",
-       "text": "any University established or incorporated by any Central Act,",
+       "id": "public-premises-eviction-unauthorised-occupants-1971/s2/e/iv",
+       "kind": "subclause",
+       "number": "iv",
+       "text": "any Institute incorporated by the Institutes of Technology Act, 1961 (59 of 1961);",
+       "pdf_page": 5
+      },
+      {
+       "id": "public-premises-eviction-unauthorised-occupants-1971/s2/e/v",
+       "kind": "subclause",
+       "number": "v",
+       "text": "any Board of Trustees or any successor company constituted under or referred to in the Major Port Trusts Act, 1963 (38 of 1963);",
        "pdf_page": 5,
-       "children": [
-        {
-         "id": "public-premises-eviction-unauthorised-occupants-1971/s2/2/iiia/iv",
-         "kind": "subclause",
-         "number": "iv",
-         "text": "any Institute incorporated by the Institutes of Technology Act, 1961 (59 of 1961);",
-         "pdf_page": 5
-        },
-        {
-         "id": "public-premises-eviction-unauthorised-occupants-1971/s2/2/iiia/v",
-         "kind": "subclause",
-         "number": "v",
-         "text": "any Board of Trustees or any successor company constituted under or referred to in the Major Port Trusts Act, 1963 (38 of 1963);",
-         "pdf_page": 5,
-         "amendment_notes": [
-          "Subs. by Act 2 of 2015, s. 2, for item (v) (w.e.f. 22-6-2015)."
-         ]
-        },
-        {
-         "id": "public-premises-eviction-unauthorised-occupants-1971/s2/2/iiia/vi",
-         "kind": "subclause",
-         "number": "vi",
-         "text": "the Bhakra Management Board constituted under section 79 of the Punjab Reorganisation Act, 1966 (31 of 1966), and that Board as and when re-named as the Bhakra-Beas Management Board under sub-section (6) of section 80 of that Act, .",
-         "pdf_page": 5,
-         "amendment_notes": [
-          "The word “and” omitted by Act 7 of 1994, s. 2 (w.e.f. 1-6-1994)."
-         ]
-        },
-        {
-         "id": "public-premises-eviction-unauthorised-occupants-1971/s2/2/iiia/vii",
-         "kind": "subclause",
-         "number": "vii",
-         "text": "any State Government or the Government of any Union territory situated in the National Capital Territory of Delhi or in any other Union territory,",
-         "pdf_page": 5,
-         "amendment_notes": [
-          "Ins. by s. 2, ibid. (w.e.f. 1-6-1994)."
-         ]
-        },
-        {
-         "id": "public-premises-eviction-unauthorised-occupants-1971/s2/2/iiia/viii",
-         "kind": "subclause",
-         "number": "viii",
-         "text": "any Cantonment Board constituted under the Cantonments Act, 1924 (2 of 1924); and",
-         "pdf_page": 5
-        }
+       "amendment_notes": [
+        "Subs. by Act 2 of 2015, s. 2, for item (v) (w.e.f. 22-6-2015)."
        ]
+      },
+      {
+       "id": "public-premises-eviction-unauthorised-occupants-1971/s2/e/vi",
+       "kind": "subclause",
+       "number": "vi",
+       "text": "the Bhakra Management Board constituted under section 79 of the Punjab Reorganisation Act, 1966 (31 of 1966), and that Board as and when re-named as the Bhakra-Beas Management Board under sub-section (6) of section 80 of that Act, .",
+       "pdf_page": 5,
+       "amendment_notes": [
+        "The word “and” omitted by Act 7 of 1994, s. 2 (w.e.f. 1-6-1994)."
+       ]
+      },
+      {
+       "id": "public-premises-eviction-unauthorised-occupants-1971/s2/e/vii",
+       "kind": "subclause",
+       "number": "vii",
+       "text": "any State Government or the Government of any Union territory situated in the National Capital Territory of Delhi or in any other Union territory,",
+       "pdf_page": 5,
+       "amendment_notes": [
+        "Ins. by s. 2, ibid. (w.e.f. 1-6-1994)."
+       ]
+      },
+      {
+       "id": "public-premises-eviction-unauthorised-occupants-1971/s2/e/viii",
+       "kind": "subclause",
+       "number": "viii",
+       "text": "any Cantonment Board constituted under the Cantonments Act, 1924 (2 of 1924); and",
+       "pdf_page": 5
       }
      ]
     },
@@ -392,7 +392,7 @@
      "id": "public-premises-eviction-unauthorised-occupants-1971/s2/4",
      "kind": "subsection",
      "number": "4",
-     "text": "any premises of the enemy property as defined in clause (c) ofsection 2 of the Enemy Property Act, 1968 (34 of 1968).",
+     "text": "any premises of the enemy property as defined in clause (c) of section 2 of the Enemy Property Act, 1968 (34 of 1968).",
      "pdf_page": 5,
      "amendment_notes": [
       "Ins. by Act 3 of 2017, s. 20 (w.e.f. 7-1-2016)."
@@ -551,7 +551,7 @@
       {
        "id": "public-premises-eviction-unauthorised-occupants-1971/s3/a/proviso-3",
        "kind": "proviso",
-       "text": "Provided also that the Custodian, Deputy Custodian and Assistant Custodian of the enemy property appointed under section 3 of the Enemy Property Act, 1968 (34 of 1968), shall be deemed to have been appointed as the Estate Officer in respect of those enemy property, being the public premises, referred to in sub-clause (4) of clause (e) ofsection 2 of this Act for which they had been appointed as the Custodian, Deputy Custodian and Assistant Custodian under section 3 of the Enemy Property Act, 1968.",
+       "text": "Provided also that the Custodian, Deputy Custodian and Assistant Custodian of the enemy property appointed under section 3 of the Enemy Property Act, 1968 (34 of 1968), shall be deemed to have been appointed as the Estate Officer in respect of those enemy property, being the public premises, referred to in sub-clause (4) of clause (e) of section 2 of this Act for which they had been appointed as the Custodian, Deputy Custodian and Assistant Custodian under section 3 of the Enemy Property Act, 1968.",
        "pdf_page": 7,
        "amendment_notes": [
         "Ins. by Act 3 of 2017, s. 20 (w.e.f. 7-1-2016)."
@@ -1273,11 +1273,11 @@
    "kind": "section",
    "number": "11A",
    "heading": "Offences under section 11 to be cognizable",
-   "text": "The Bharatiya Nagarik Suraksha Sanhita, 2023 (46 of 2023), shall apply to offences under sub-sections (1) and (3) ofsection 11 as if it were a cognizable offence—",
+   "text": "The Bharatiya Nagarik Suraksha Sanhita, 2023 (46 of 2023), shall apply to offences under sub-sections (1) and (3) of section 11 as if it were a cognizable offence—",
    "pdf_page": 12,
    "amendment_notes": [
     "Ins. by Act 35 of 1984, s. 7 (w.e.f. 13-11-1984).",
-    "Subs. by Act 8 of 2026, s. 2 and Sch., for “The Code of Criminal Procedure, 1973 (2 of1974) shall apply to an offence under section 11” (w.e.f. 1-7-2026)."
+    "Subs. by Act 8 of 2026, s. 2 and Sch., for “The Code of Criminal Procedure, 1973 (2 of 1974) shall apply to an offence under section 11” (w.e.f. 1-7-2026)."
    ],
    "children": [
     {
@@ -1292,66 +1292,68 @@
      "kind": "subclause",
      "number": "ii",
      "text": "for the purposes of matters, other than—",
-     "pdf_page": 12
-    },
-    {
-     "id": "public-premises-eviction-unauthorised-occupants-1971/s11a/1",
-     "kind": "subsection",
-     "number": "1",
-     "text": "matters referred to in section 39 of the Sanhita, and",
      "pdf_page": 12,
-     "amendment_notes": [
-      "Subs. by s. 2 and Sch., ibid., for “section 42 of the Code” (w.e.f. 1-7-2026)."
-     ]
-    },
-    {
-     "id": "public-premises-eviction-unauthorised-occupants-1971/s11a/2",
-     "kind": "subsection",
-     "number": "2",
-     "text": "arrest of a person except on the complaint of, or upon information received from,—",
-     "pdf_page": 13,
      "children": [
       {
-       "id": "public-premises-eviction-unauthorised-occupants-1971/s11a/2/a",
-       "kind": "clause",
-       "number": "a",
-       "text": "a Group A officer as may be appointed by the Central Government, in the case of an offence in relation to the public premises specified in sub-clause (1) of clause (e) of section 2;",
-       "pdf_page": 13
+       "id": "public-premises-eviction-unauthorised-occupants-1971/s11a/ii/1",
+       "kind": "paragraph",
+       "number": "1",
+       "text": "matters referred to in section 39 of the Sanhita, and",
+       "pdf_page": 12,
+       "amendment_notes": [
+        "Subs. by s. 2 and Sch., ibid., for “section 42 of the Code” (w.e.f. 1-7-2026)."
+       ]
       },
       {
-       "id": "public-premises-eviction-unauthorised-occupants-1971/s11a/2/b",
-       "kind": "clause",
-       "number": "b",
-       "text": "an officer equivalent to the rank of a Group A officer of the Central Government or where it is not possible to specify an officer of such equivalent rank, such executive officer as may be appointed by the statutory authority in the case of an offence in relation to the public premises specified in sub-clause (2) ofclause (e) of section 2;",
-       "pdf_page": 13
-      },
-      {
-       "id": "public-premises-eviction-unauthorised-occupants-1971/s11a/2/c",
-       "kind": "clause",
-       "number": "c",
-       "text": "such Deputy Commissioner, in the case of an offence in relation to the public premises belonging to the Municipal Corporation of Delhi, as may be appointed by the Administrator of the Union territory of Delhi;",
-       "pdf_page": 13
-      },
-      {
-       "id": "public-premises-eviction-unauthorised-occupants-1971/s11a/2/d",
-       "kind": "clause",
-       "number": "d",
-       "text": "the Secretary, New Delhi Municipal Committee, in the case of an offence in relation to the public premises belonging to the New Delhi Municipal Committee;",
-       "pdf_page": 13
-      },
-      {
-       "id": "public-premises-eviction-unauthorised-occupants-1971/s11a/2/e",
-       "kind": "clause",
-       "number": "e",
-       "text": "the Secretary of a notified area committee, in the case of an offence in relation to the public premises belonging to that committee;",
-       "pdf_page": 13
-      },
-      {
-       "id": "public-premises-eviction-unauthorised-occupants-1971/s11a/2/f",
-       "kind": "clause",
-       "number": "f",
-       "text": "such Director, in the case of an offence in relation to the public premises belonging to the Delhi Development Authority, as may be appointed by the Administrator of the Union territory of Delhi.",
-       "pdf_page": 13
+       "id": "public-premises-eviction-unauthorised-occupants-1971/s11a/ii/2",
+       "kind": "paragraph",
+       "number": "2",
+       "text": "arrest of a person except on the complaint of, or upon information received from,—",
+       "pdf_page": 13,
+       "children": [
+        {
+         "id": "public-premises-eviction-unauthorised-occupants-1971/s11a/ii/2/a",
+         "kind": "paragraph",
+         "number": "a",
+         "text": "a Group A officer as may be appointed by the Central Government, in the case of an offence in relation to the public premises specified in sub-clause (1) of clause (e) of section 2;",
+         "pdf_page": 13
+        },
+        {
+         "id": "public-premises-eviction-unauthorised-occupants-1971/s11a/ii/2/b",
+         "kind": "paragraph",
+         "number": "b",
+         "text": "an officer equivalent to the rank of a Group A officer of the Central Government or where it is not possible to specify an officer of such equivalent rank, such executive officer as may be appointed by the statutory authority in the case of an offence in relation to the public premises specified in sub-clause (2) of clause (e) of section 2;",
+         "pdf_page": 13
+        },
+        {
+         "id": "public-premises-eviction-unauthorised-occupants-1971/s11a/ii/2/c",
+         "kind": "paragraph",
+         "number": "c",
+         "text": "such Deputy Commissioner, in the case of an offence in relation to the public premises belonging to the Municipal Corporation of Delhi, as may be appointed by the Administrator of the Union territory of Delhi;",
+         "pdf_page": 13
+        },
+        {
+         "id": "public-premises-eviction-unauthorised-occupants-1971/s11a/ii/2/d",
+         "kind": "paragraph",
+         "number": "d",
+         "text": "the Secretary, New Delhi Municipal Committee, in the case of an offence in relation to the public premises belonging to the New Delhi Municipal Committee;",
+         "pdf_page": 13
+        },
+        {
+         "id": "public-premises-eviction-unauthorised-occupants-1971/s11a/ii/2/e",
+         "kind": "paragraph",
+         "number": "e",
+         "text": "the Secretary of a notified area committee, in the case of an offence in relation to the public premises belonging to that committee;",
+         "pdf_page": 13
+        },
+        {
+         "id": "public-premises-eviction-unauthorised-occupants-1971/s11a/ii/2/f",
+         "kind": "paragraph",
+         "number": "f",
+         "text": "such Director, in the case of an offence in relation to the public premises belonging to the Delhi Development Authority, as may be appointed by the Administrator of the Union territory of Delhi.",
+         "pdf_page": 13
+        }
+       ]
       }
      ]
     }
@@ -1368,24 +1370,17 @@
      "id": "public-premises-eviction-unauthorised-occupants-1971/s11b/1",
      "kind": "subsection",
      "number": "1",
-     "text": "For the purpose of adjudicating penalties under sub-sections",
-     "pdf_page": 13
-    },
-    {
-     "id": "public-premises-eviction-unauthorised-occupants-1971/s11b/2",
-     "kind": "subsection",
-     "number": "2",
-     "text": "and (4) of section 11, the Central Government shall appoint an officer at least one rank higher than the Estate Officer as an adjudicating officer for holding an inquiry and imposing penalties in such manner as may be prescribed:",
+     "text": "For the purpose of adjudicating penalties under sub-sections (2) and (4) of section 11, the Central Government shall appoint an officer at least one rank higher than the Estate Officer as an adjudicating officer for holding an inquiry and imposing penalties in such manner as may be prescribed:",
      "pdf_page": 13,
      "children": [
       {
-       "id": "public-premises-eviction-unauthorised-occupants-1971/s11b/2/proviso-1",
+       "id": "public-premises-eviction-unauthorised-occupants-1971/s11b/1/proviso-1",
        "kind": "proviso",
        "text": "Provided that the Central Government may appoint as many adjudicating officers as may be required:",
        "pdf_page": 13
       },
       {
-       "id": "public-premises-eviction-unauthorised-occupants-1971/s11b/2/proviso-2",
+       "id": "public-premises-eviction-unauthorised-occupants-1971/s11b/1/proviso-2",
        "kind": "proviso",
        "text": "Provided further that no such penalty shall be imposed without giving the person concerned a reasonable opportunity of being heard.",
        "pdf_page": 13
@@ -1393,7 +1388,7 @@
      ]
     },
     {
-     "id": "public-premises-eviction-unauthorised-occupants-1971/s11b/2-2",
+     "id": "public-premises-eviction-unauthorised-occupants-1971/s11b/2",
      "kind": "subsection",
      "number": "2",
      "text": "Any person aggrieved by an order of the adjudicating officer under sub-section (1) may, within thirty days from the date of receipt of such order, prefer an appeal to such officer, at least one rank higher than the adjudicating officer, as may be appointed by the Central Government as an appellate authority, in such form and manner as may be prescribed.",
@@ -1522,18 +1517,16 @@
      "kind": "clause",
      "number": "c",
      "text": "the demolition of any building or other structure made, or ordered to be made, under section 5B, or",
+     "pdf_page": 14
+    },
+    {
+     "id": "public-premises-eviction-unauthorised-occupants-1971/s15/cc",
+     "kind": "clause",
+     "number": "cc",
+     "text": "the sealing of any erection or work or of any public premises under section 5C, or",
      "pdf_page": 14,
-     "children": [
-      {
-       "id": "public-premises-eviction-unauthorised-occupants-1971/s15/c/cc",
-       "kind": "subclause",
-       "number": "cc",
-       "text": "the sealing of any erection or work or of any public premises under section 5C, or",
-       "pdf_page": 14,
-       "amendment_notes": [
-        "Ins. by Act 35 of 1984, s. 9 (w.e.f. 13-11-1984)."
-       ]
-      }
+     "amendment_notes": [
+      "Ins. by Act 35 of 1984, s. 9 (w.e.f. 13-11-1984)."
      ]
     },
     {

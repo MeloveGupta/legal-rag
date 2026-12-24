@@ -222,7 +222,7 @@
        "id": "slum-areas-improvement-clearance-1956/s1/1",
        "kind": "subsection",
        "number": "1",
-       "text": "This Act may becalled the Slum Areas (Improvement and Clearance) Act, 1956.",
+       "text": "This Act may be called the Slum Areas (Improvement and Clearance) Act, 1956.",
        "pdf_page": 5
       },
       {
@@ -295,42 +295,44 @@
        "kind": "clause",
        "number": "f",
        "text": "“occupier” includes―",
-       "pdf_page": 5
-      },
-      {
-       "id": "slum-areas-improvement-clearance-1956/s2/a-2",
-       "kind": "clause",
-       "number": "a",
-       "text": "any person who for the time being is paying or is liable to pay to the owner the rent or any portion of the rent of the land or building in respect of which such rent is paid or is payable;",
-       "pdf_page": 5
-      },
-      {
-       "id": "slum-areas-improvement-clearance-1956/s2/b-2",
-       "kind": "clause",
-       "number": "b",
-       "text": "an owner in occupation of, or otherwise using his land or building;",
-       "pdf_page": 5
-      },
-      {
-       "id": "slum-areas-improvement-clearance-1956/s2/c-2",
-       "kind": "clause",
-       "number": "c",
-       "text": "a rent-free tenant of any land or building;",
-       "pdf_page": 5
-      },
-      {
-       "id": "slum-areas-improvement-clearance-1956/s2/d-2",
-       "kind": "clause",
-       "number": "d",
-       "text": "a licensee in occupation of any land or building; and",
-       "pdf_page": 5
-      },
-      {
-       "id": "slum-areas-improvement-clearance-1956/s2/e-2",
-       "kind": "clause",
-       "number": "e",
-       "text": "any person who is liable to pay to the owner damages for the use and occupation of any land or building;",
-       "pdf_page": 5
+       "pdf_page": 5,
+       "children": [
+        {
+         "id": "slum-areas-improvement-clearance-1956/s2/f/a",
+         "kind": "paragraph",
+         "number": "a",
+         "text": "any person who for the time being is paying or is liable to pay to the owner the rent or any portion of the rent of the land or building in respect of which such rent is paid or is payable;",
+         "pdf_page": 5
+        },
+        {
+         "id": "slum-areas-improvement-clearance-1956/s2/f/b",
+         "kind": "paragraph",
+         "number": "b",
+         "text": "an owner in occupation of, or otherwise using his land or building;",
+         "pdf_page": 5
+        },
+        {
+         "id": "slum-areas-improvement-clearance-1956/s2/f/c",
+         "kind": "paragraph",
+         "number": "c",
+         "text": "a rent-free tenant of any land or building;",
+         "pdf_page": 5
+        },
+        {
+         "id": "slum-areas-improvement-clearance-1956/s2/f/d",
+         "kind": "paragraph",
+         "number": "d",
+         "text": "a licensee in occupation of any land or building; and",
+         "pdf_page": 5
+        },
+        {
+         "id": "slum-areas-improvement-clearance-1956/s2/f/e",
+         "kind": "paragraph",
+         "number": "e",
+         "text": "any person who is liable to pay to the owner damages for the use and occupation of any land or building;",
+         "pdf_page": 5
+        }
+       ]
       },
       {
        "id": "slum-areas-improvement-clearance-1956/s2/g",
@@ -841,14 +843,7 @@
        "id": "slum-areas-improvement-clearance-1956/s10/5",
        "kind": "subsection",
        "number": "5",
-       "text": "If the buildings are not demolished before the expiration of the period mentioned in sub-section",
-       "pdf_page": 9
-      },
-      {
-       "id": "slum-areas-improvement-clearance-1956/s10/4-2",
-       "kind": "subsection",
-       "number": "4",
-       "text": "the competent authority shall enter and demolish the buildings and sell the materials thereof.",
+       "text": "If the buildings are not demolished before the expiration of the period mentioned in sub-section (4) the competent authority shall enter and demolish the buildings and sell the materials thereof.",
        "pdf_page": 9
       },
       {
@@ -1067,7 +1062,7 @@
        "id": "slum-areas-improvement-clearance-1956/s16/2",
        "kind": "subsection",
        "number": "2",
-       "text": "If any dispute arises as to the apportionment of compensation or any part thereof, or as to the persons to whom the same or any part thereof is payable, the competent authority may refer the dispute to the decision of the Administrator; and the Administrator in deciding any such dispute shall follow, as far as may be, the provisions of Part III ofthe Land Acquisition Act, 1894 (1 of 1894).",
+       "text": "If any dispute arises as to the apportionment of compensation or any part thereof, or as to the persons to whom the same or any part thereof is payable, the competent authority may refer the dispute to the decision of the Administrator; and the Administrator in deciding any such dispute shall follow, as far as may be, the provisions of Part III of the Land Acquisition Act, 1894 (1 of 1894).",
        "pdf_page": 11
       }
      ]
@@ -1820,24 +1815,17 @@
        "id": "slum-areas-improvement-clearance-1956/s32a/1",
        "kind": "subsection",
        "number": "1",
-       "text": "For the purpose of adjudicating penalties under sub-sections",
-       "pdf_page": 17
-      },
-      {
-       "id": "slum-areas-improvement-clearance-1956/s32a/1-2",
-       "kind": "subsection",
-       "number": "1",
-       "text": ", (2) and (3) of section 32, the Administrator may appoint an officer as an adjudicating officer for holding an inquiry and imposing penalties in such manner as may be prescribed:",
+       "text": "For the purpose of adjudicating penalties under sub-sections (1), (2) and (3) of section 32, the Administrator may appoint an officer as an adjudicating officer for holding an inquiry and imposing penalties in such manner as may be prescribed:",
        "pdf_page": 17,
        "children": [
         {
-         "id": "slum-areas-improvement-clearance-1956/s32a/1-2/proviso-1",
+         "id": "slum-areas-improvement-clearance-1956/s32a/1/proviso-1",
          "kind": "proviso",
          "text": "Provided that the Administrator concerned may appoint as many adjudicating officers as may be required:",
          "pdf_page": 17
         },
         {
-         "id": "slum-areas-improvement-clearance-1956/s32a/1-2/proviso-2",
+         "id": "slum-areas-improvement-clearance-1956/s32a/1/proviso-2",
          "kind": "proviso",
          "text": "Provided further that no such penalty shall be imposed without giving the person concerned a reasonable opportunity of being heard.",
          "pdf_page": 17
@@ -1987,20 +1975,11 @@
      "kind": "section",
      "number": "38",
      "heading": "Competent authority, etc., to be public servants",
-     "text": "The competent authority and any person authorised by it under this Act shall be deemed to be public servants within the meaning of clause",
+     "text": "The competent authority and any person authorised by it under this Act shall be deemed to be public servants within the meaning of clause (28) of section 2 of the Bharatiya Nyaya Sanhita, 2023 (45 of 2023).",
      "pdf_page": 18,
      "amendment_notes": [
       "Subs. by Act 58 of 1960, s. 3 and Sch. II, for “him” (w.e.f. 26-12-1960).",
       "Subs. by Act 8 of 2026, s. 2 and Sch., for “section 21 of the Indian Penal Code (45 of 1860)” (w.e.f. 1-8-2026)."
-     ],
-     "children": [
-      {
-       "id": "slum-areas-improvement-clearance-1956/s38/28",
-       "kind": "subsection",
-       "number": "28",
-       "text": "of section 2 ofthe Bharatiya Nyaya Sanhita, 2023 (45 of 2023).",
-       "pdf_page": 18
-      }
      ]
     },
     {
@@ -2061,16 +2040,14 @@
          "kind": "clause",
          "number": "bbb",
          "text": "the manner in which inquiries may be held under sections 15 and 19;",
-         "pdf_page": 18,
-         "children": [
-          {
-           "id": "slum-areas-improvement-clearance-1956/s40/2/bbb/c",
-           "kind": "subclause",
-           "number": "c",
-           "text": "the form and manner in which applications for permission under sub-section (2) of section 19 shall be made and the fees to be levied in respect of such applications;",
-           "pdf_page": 18
-          }
-         ]
+         "pdf_page": 18
+        },
+        {
+         "id": "slum-areas-improvement-clearance-1956/s40/2/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "the form and manner in which applications for permission under sub-section (2) of section 19 shall be made and the fees to be levied in respect of such applications;",
+         "pdf_page": 18
         },
         {
          "id": "slum-areas-improvement-clearance-1956/s40/2/d",
@@ -2113,14 +2090,14 @@
          "id": "slum-areas-improvement-clearance-1956/s40/2/eeee",
          "kind": "clause",
          "number": "eeee",
-         "text": "the procedure to be followed by the competent authority for fixing the provisional rent under sub-section (2) ofsection 20A;",
+         "text": "the procedure to be followed by the competent authority for fixing the provisional rent under sub-section (2) of section 20A;",
          "pdf_page": 18
         },
         {
          "id": "slum-areas-improvement-clearance-1956/s40/2/eeeee",
          "kind": "clause",
          "number": "eeeee",
-         "text": "the manner in which the rent provisionally determined under section 20A shall be communicated to the tenants and owners; (eeeeee) the matters in respect of which provision may be made under sub-section (5) of section 20B; (eeeeeea) the manner of holding an inquiry and imposing penalties under sub-section (1) of section 32A; (eeeeeeb) the form and manner of preferring appeal to the appellate authority against the order of adjudicating officer under sub-section (2) ofsection 32A.",
+         "text": "the manner in which the rent provisionally determined under section 20A shall be communicated to the tenants and owners; (eeeeee) the matters in respect of which provision may be made under sub-section (5) of section 20B; (eeeeeea) the manner of holding an inquiry and imposing penalties under sub-section (1) of section 32A; (eeeeeeb) the form and manner of preferring appeal to the appellate authority against the order of adjudicating officer under sub-section (2) of section 32A.",
          "pdf_page": 19,
          "amendment_notes": [
           "Ins. by Act 8 of 2026, s. 2 and Sch. (w.e.f. 1-8-2026)."
@@ -2174,7 +2151,7 @@
      "id": "slum-areas-improvement-clearance-1956/sch1/2",
      "kind": "entry",
      "number": "2",
-     "text": "For such determination the competent authority may hold any local inquiry and obtain, if necessary, certified copies of extracts from the property tax assessment books of the municipal or other local authority concerned showing the rental value ofsuch land.",
+     "text": "For such determination the competent authority may hold any local inquiry and obtain, if necessary, certified copies of extracts from the property tax assessment books of the municipal or other local authority concerned showing the rental value of such land.",
      "pdf_page": 20
     },
     {

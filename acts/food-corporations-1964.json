@@ -521,14 +521,7 @@
        "id": "food-corporations-1964/s7/2",
        "kind": "subsection",
        "number": "2",
-       "text": "All the directors of the Corporation other than the director referred to in clause (c) of sub-section",
-       "pdf_page": 4
-      },
-      {
-       "id": "food-corporations-1964/s7/1-2",
-       "kind": "subsection",
-       "number": "1",
-       "text": "shall be appointed by the Central Government.",
+       "text": "All the directors of the Corporation other than the director referred to in clause (c) of sub-section (1) shall be appointed by the Central Government.",
        "pdf_page": 4
       },
       {
@@ -1256,21 +1249,23 @@
          "kind": "subclause",
          "number": "ii",
          "text": "for two or more States, then such Board shall stand dissolved-",
-         "pdf_page": 10
-        },
-        {
-         "id": "food-corporations-1964/s16/10/a",
-         "kind": "clause",
-         "number": "a",
-         "text": "in the case referred to in clause (i), on the establishment of a Food Corporation for that State, and",
-         "pdf_page": 10
-        },
-        {
-         "id": "food-corporations-1964/s16/10/b",
-         "kind": "clause",
-         "number": "b",
-         "text": "in the case referred to in clause (ii), on the establishment of such Corporation for any one or more of such States.",
-         "pdf_page": 10
+         "pdf_page": 10,
+         "children": [
+          {
+           "id": "food-corporations-1964/s16/10/ii/a",
+           "kind": "paragraph",
+           "number": "a",
+           "text": "in the case referred to in clause (i), on the establishment of a Food Corporation for that State, and",
+           "pdf_page": 10
+          },
+          {
+           "id": "food-corporations-1964/s16/10/ii/b",
+           "kind": "paragraph",
+           "number": "b",
+           "text": "in the case referred to in clause (ii), on the establishment of such Corporation for any one or more of such States.",
+           "pdf_page": 10
+          }
+         ]
         }
        ]
       },
@@ -2207,7 +2202,7 @@
        "id": "food-corporations-1964/s44/3",
        "kind": "subsection",
        "number": "3",
-       "text": "Every rule made by the Central Government under this section shall be laid as soon as may be after it is made, before each House of Parliament while it is in session for a total period of thirty dayswhich may be comprised in one session or in two or more successive sessions, and if, before the expiry of the session immediately following the session or the successive sessions aforesaid, both Houses agree in making any modification in the rule or both Houses agree that the rule should not be made, the rule shall thereafter have effect only in such modified form or be of no effect, as the case may be; so however that any such modification or annulment shall be without prejudice to the validity of anything previously done under that rule.",
+       "text": "Every rule made by the Central Government under this section shall be laid as soon as may be after it is made, before each House of Parliament while it is in session for a total period of thirty days which may be comprised in one session or in two or more successive sessions, and if, before the expiry of the session immediately following the session or the successive sessions aforesaid, both Houses agree in making any modification in the rule or both Houses agree that the rule should not be made, the rule shall thereafter have effect only in such modified form or be of no effect, as the case may be; so however that any such modification or annulment shall be without prejudice to the validity of anything previously done under that rule.",
        "pdf_page": 16,
        "amendment_notes": [
         "Subs. by Act 53 of 1982, s. 3, for certain words (w.e.f. 21-10-1982)."

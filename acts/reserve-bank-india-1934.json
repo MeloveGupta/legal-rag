@@ -146,7 +146,7 @@
   },
   {
    "number": "27",
-   "heading": "Re-issue ofnotes"
+   "heading": "Re-issue of notes"
   },
   {
    "number": "28",
@@ -712,17 +712,17 @@
        "pdf_page": 10,
        "amendment_notes": [
         "Subs. by Act 24 of 1978, s. 3, for clause (c) (w.e.f. 21-7-1978)."
-       ],
+       ]
+      },
+      {
+       "id": "reserve-bank-india-1934/s2/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "“Industrial Finance Corporation” means the Industrial Finance Corporation of India established under the Industrial Finance Corporation Act, 1948 (15 of 1948);",
+       "pdf_page": 10,
        "children": [
         {
-         "id": "reserve-bank-india-1934/s2/bix/c",
-         "kind": "subclause",
-         "number": "c",
-         "text": "“Industrial Finance Corporation” means the Industrial Finance Corporation of India established under the Industrial Finance Corporation Act, 1948 (15 of 1948);",
-         "pdf_page": 10
-        },
-        {
-         "id": "reserve-bank-india-1934/s2/bix/ci",
+         "id": "reserve-bank-india-1934/s2/c/ci",
          "kind": "subclause",
          "number": "ci",
          "text": "“inflation” means the year wise change in monthly Consumer Price Index expressed in terms of percentage;",
@@ -732,7 +732,7 @@
          ]
         },
         {
-         "id": "reserve-bank-india-1934/s2/bix/cii",
+         "id": "reserve-bank-india-1934/s2/c/cii",
          "kind": "subclause",
          "number": "cii",
          "text": "“inflation target” means the inflation target determined in accordance with sub-section (1) of section 45ZA;",
@@ -755,17 +755,17 @@
        "kind": "clause",
        "number": "cb",
        "text": "“International Finance Corporation” means the “Corporation” referred to in the International Finance Corporation (Status, Immunities and Privileges) Act, 1958 (42 of 1958);",
+       "pdf_page": 10
+      },
+      {
+       "id": "reserve-bank-india-1934/s2/cc",
+       "kind": "clause",
+       "number": "cc",
+       "text": "“International Monetary Fund” and “International Bank for Reconstruction and Development” means respectively the “International Fund” and the “International Bank”, referred to in the International Monetary Fund and Bank Act, 1945 (47 of 1945);",
        "pdf_page": 10,
        "children": [
         {
-         "id": "reserve-bank-india-1934/s2/cb/cc",
-         "kind": "subclause",
-         "number": "cc",
-         "text": "“International Monetary Fund” and “International Bank for Reconstruction and Development” means respectively the “International Fund” and the “International Bank”, referred to in the International Monetary Fund and Bank Act, 1945 (47 of 1945);",
-         "pdf_page": 10
-        },
-        {
-         "id": "reserve-bank-india-1934/s2/cb/cci",
+         "id": "reserve-bank-india-1934/s2/cc/cci",
          "kind": "subclause",
          "number": "cci",
          "text": "“Monetary Policy Committee” means the Committee constituted under sub-section (1) of section 45ZB; ccc) “National Bank” means the National Bank for Agriculture and Rural Development established under section 3 of the National Bank for Agriculture and Rural Development Act, 1981 (61 of 1981);",
@@ -776,7 +776,7 @@
          ]
         },
         {
-         "id": "reserve-bank-india-1934/s2/cb/ccci",
+         "id": "reserve-bank-india-1934/s2/cc/ccci",
          "kind": "subclause",
          "number": "ccci",
          "text": "“National Bank for Financing Infrastructure and Development” means the Institution established under section 3 of the National Bank for Financing Infrastructure and Development Act, 2021 (17 of 2021);",
@@ -786,7 +786,7 @@
          ]
         },
         {
-         "id": "reserve-bank-india-1934/s2/cb/cccii",
+         "id": "reserve-bank-india-1934/s2/cc/cccii",
          "kind": "subclause",
          "number": "cccii",
          "text": "“other development financial institution” means a development financial institution licensed under section 29 of the National Bank for Financing Infrastructure and Development Act, 2021(17 of 2021);",
@@ -824,29 +824,29 @@
          "amendment_notes": [
           "Ins. by Act 62 of 1984, s. 71 and Sch. III (w.e.f. 20-3-1985)."
          ]
+        },
+        {
+         "id": "reserve-bank-india-1934/s2/cccci/d",
+         "kind": "subclause",
+         "number": "d",
+         "text": "“rupee coin” means rupees which are legal tender in India under the provisions of the Indian Coinage Act, 2011;",
+         "pdf_page": 11,
+         "amendment_notes": [
+          "The word “silver” omitted by Act 62 of 1948, s. 7 and Sch. (w.e.f. 1-1-1949).",
+          "Ins. by the M.O. 1937.",
+          "Subs. by Act 32 of 1951, s. 2, for “the States” (w.e.f. 1-11-1951).",
+          "The word “and” omitted by the M.O. 1937.",
+          "Ins. by Act 39 of 1989, s. 53 and Sch. II (w.e.f. 7-3-1990)."
+         ]
+        },
+        {
+         "id": "reserve-bank-india-1934/s2/cccci/e",
+         "kind": "subclause",
+         "number": "e",
+         "text": "“scheduled bank” means a bank included in the Second Schedule;",
+         "pdf_page": 11
         }
        ]
-      },
-      {
-       "id": "reserve-bank-india-1934/s2/d",
-       "kind": "clause",
-       "number": "d",
-       "text": "“rupee coin” means rupees which are legal tender in India under the provisions of the Indian Coinage Act, 2011;",
-       "pdf_page": 11,
-       "amendment_notes": [
-        "The word “silver” omitted by Act 62 of 1948, s. 7 and Sch. (w.e.f. 1-1-1949).",
-        "Ins. by the M.O. 1937.",
-        "Subs. by Act 32 of 1951, s. 2, for “the States” (w.e.f. 1-11-1951).",
-        "The word “and” omitted by the M.O. 1937.",
-        "Ins. by Act 39 of 1989, s. 53 and Sch. II (w.e.f. 7-3-1990)."
-       ]
-      },
-      {
-       "id": "reserve-bank-india-1934/s2/e",
-       "kind": "clause",
-       "number": "e",
-       "text": "“scheduled bank” means a bank included in the Second Schedule;",
-       "pdf_page": 11
       },
       {
        "id": "reserve-bank-india-1934/s2/el",
@@ -968,7 +968,7 @@
      "kind": "section",
      "number": "5",
      "heading": "Increase and reduction of share capital",
-     "text": "Omitted by the Reserve Bank (Transfer to Public Ownership) Act,1948 (62 of1948), s. 7 and the Schedule (w.e.f. 1-1-1949).",
+     "text": "Omitted by the Reserve Bank (Transfer to Public Ownership) Act,1948 (62 of 1948), s. 7 and the Schedule (w.e.f. 1-1-1949).",
      "pdf_page": 12,
      "status": "omitted"
     },
@@ -1466,7 +1466,7 @@
      "kind": "section",
      "number": "14",
      "heading": "General meetings",
-     "text": "Omitted by the Reserve Bank (Transfer to Public Ownership) Act, 1948 (62 of1948), s. 7 and the Schedule (w.e.f. 1-1-1949).",
+     "text": "Omitted by the Reserve Bank (Transfer to Public Ownership) Act, 1948 (62 of 1948), s. 7 and the Schedule (w.e.f. 1-1-1949).",
      "pdf_page": 15,
      "status": "omitted"
     },
@@ -3296,46 +3296,46 @@
          "kind": "subclause",
          "number": "i",
          "text": "securities of the following kinds payable in the currency of any foreign country which is a member of the International Monetary Fund, namely:—",
-         "pdf_page": 31
-        },
-        {
-         "id": "reserve-bank-india-1934/s33/6/a",
-         "kind": "clause",
-         "number": "a",
-         "text": "balances with the bank which is the principal currency authority of that foreign country and any other balances or securities in foreign currency maintained with or issued by the International Monetary Fund, the International Bank for Reconstruction and Development, the International Development Association or the International Finance Corporation or Asian Development Bank or the Bank for International Settlements or any banking or financial institution approved by the Central Government in this behalf provided that they are repayable within a period of ten years;",
          "pdf_page": 31,
-         "amendment_notes": [
-          "Ins. by Act 24 of 1978, s. 6 (w.e.f. 21-7-1978).",
-          "Subs. by s. 6, ibid., for “any commercial bank notified by the Central Government” (w.e.f. 21-7-1978).",
-          "Subs. by Act 1 of 1984, s. 4, for “notified” (w.e.f. 15-2-1984).",
-          "Subs. by Act 24 of 1978, s. 6, for “period of five years” (w.e.f. 21-7-1978)."
-         ]
-        },
-        {
-         "id": "reserve-bank-india-1934/s33/6/b",
-         "kind": "clause",
-         "number": "b",
-         "text": "bills of exchange bearing two or more good signatures and drawn on and payable at any place in that foreign country and having a maturity not exceeding ninety days; and",
-         "pdf_page": 31
-        },
-        {
-         "id": "reserve-bank-india-1934/s33/6/c",
-         "kind": "clause",
-         "number": "c",
-         "text": "Government securities of that foreign country maturing within ten years;",
-         "pdf_page": 31,
-         "amendment_notes": [
-          "Subs. by s. 6, ibid., for “within five years” (w.e.f. 21-7-19708)."
-         ],
          "children": [
           {
-           "id": "reserve-bank-india-1934/s33/6/c/ii",
-           "kind": "subclause",
-           "number": "ii",
-           "text": "any drawing rights representing a liability of the International Monetary Fund.",
+           "id": "reserve-bank-india-1934/s33/6/i/a",
+           "kind": "paragraph",
+           "number": "a",
+           "text": "balances with the bank which is the principal currency authority of that foreign country and any other balances or securities in foreign currency maintained with or issued by the International Monetary Fund, the International Bank for Reconstruction and Development, the International Development Association or the International Finance Corporation or Asian Development Bank or the Bank for International Settlements or any banking or financial institution approved by the Central Government in this behalf provided that they are repayable within a period of ten years;",
+           "pdf_page": 31,
+           "amendment_notes": [
+            "Ins. by Act 24 of 1978, s. 6 (w.e.f. 21-7-1978).",
+            "Subs. by s. 6, ibid., for “any commercial bank notified by the Central Government” (w.e.f. 21-7-1978).",
+            "Subs. by Act 1 of 1984, s. 4, for “notified” (w.e.f. 15-2-1984).",
+            "Subs. by Act 24 of 1978, s. 6, for “period of five years” (w.e.f. 21-7-1978)."
+           ]
+          },
+          {
+           "id": "reserve-bank-india-1934/s33/6/i/b",
+           "kind": "paragraph",
+           "number": "b",
+           "text": "bills of exchange bearing two or more good signatures and drawn on and payable at any place in that foreign country and having a maturity not exceeding ninety days; and",
            "pdf_page": 31
+          },
+          {
+           "id": "reserve-bank-india-1934/s33/6/i/c",
+           "kind": "paragraph",
+           "number": "c",
+           "text": "Government securities of that foreign country maturing within ten years;",
+           "pdf_page": 31,
+           "amendment_notes": [
+            "Subs. by s. 6, ibid., for “within five years” (w.e.f. 21-7-19708)."
+           ]
           }
          ]
+        },
+        {
+         "id": "reserve-bank-india-1934/s33/6/ii",
+         "kind": "subclause",
+         "number": "ii",
+         "text": "any drawing rights representing a liability of the International Monetary Fund.",
+         "pdf_page": 31
         }
        ]
       }
@@ -3366,7 +3366,7 @@
      "kind": "section",
      "number": "35",
      "heading": "Initial assets and liabilities",
-     "text": "Omitted by the Reserve Bank (Transfer to Public Ownership) Act, 1948 (62 of1948), s. 7 and Sch. (w.e.f. 1-1-1949).",
+     "text": "Omitted by the Reserve Bank (Transfer to Public Ownership) Act, 1948 (62 of 1948), s. 7 and Sch. (w.e.f. 1-1-1949).",
      "pdf_page": 31,
      "status": "omitted"
     },
@@ -3375,7 +3375,7 @@
      "kind": "section",
      "number": "36",
      "heading": "Method of dealing with fluctuations in rupee coin assets",
-     "text": "Omitted by the Banking Laws (Miscellaneous Provisions) Act, 1963 (55 of1963), s. 3 (w.e.f. 1-2-1964).",
+     "text": "Omitted by the Banking Laws (Miscellaneous Provisions) Act, 1963 (55 of 1963), s. 3 (w.e.f. 1-2-1964).",
      "pdf_page": 32,
      "status": "omitted"
     },
@@ -3471,7 +3471,7 @@
      "kind": "section",
      "number": "41A",
      "heading": "Obligation to provide remittance between India and Burma",
-     "text": "Omitted by the Reserve Bank of India (Amendment) Act, 1947 (11 of1947), s. 22 (w.e.f. 1-4-1947). Earlier it was inserted by the M.O. 1937.",
+     "text": "Omitted by the Reserve Bank of India (Amendment) Act, 1947 (11 of 1947), s. 22 (w.e.f. 1-4-1947). Earlier it was inserted by the M.O. 1937.",
      "pdf_page": 32,
      "status": "omitted"
     },
@@ -3636,20 +3636,11 @@
        "id": "reserve-bank-india-1934/s42/3",
        "kind": "subsection",
        "number": "3",
-       "text": "If the average daily balance held at the Bank by a scheduled bank during any fortnight is below the minimum prescribed by or under sub-section (1) or sub-section",
+       "text": "If the average daily balance held at the Bank by a scheduled bank during any fortnight is below the minimum prescribed by or under sub-section (1) or sub-section (1A), such scheduled bank shall be liable to pay to the Bank in respect of that fortnight penal interest at a rate of three per cent. above the bank rate on the amount by which such balance with the Bank falls short of the prescribed minimum, and if during the next succeeding fortnight, such average daily balance is still below the prescribed minimum, the rates of penal interest shall be increased to a rate of five per cent, above the bank rate in respect of that fortnight and each subsequent fortnight during which the default continues on the amount by which such balance at the Bank falls short of the prescribed minimum.",
        "pdf_page": 35,
        "amendment_notes": [
         "Subs. by Act 38 of 1956, s. 5, for sub-section (3) (w.e.f. 6-10-1956).",
-        "Subs. by Act 1 of 1984, s. 6, for “week” (w.e.f. 29-3-1985)."
-       ]
-      },
-      {
-       "id": "reserve-bank-india-1934/s42/1a-2",
-       "kind": "subsection",
-       "number": "1A",
-       "text": ", such scheduled bank shall be liable to pay to the Bank in respect of that fortnight penal interest at a rate of three per cent. above the bank rate on the amount by which such balance with the Bank falls short of the prescribed minimum, and if during the next succeeding fortnight, such average daily balance is still below the prescribed minimum, the rates of penal interest shall be increased to a rate of five per cent, above the bank rate in respect of that fortnight and each subsequent fortnight during which the default continues on the amount by which such balance at the Bank falls short of the prescribed minimum.",
-       "pdf_page": 35,
-       "amendment_notes": [
+        "Subs. by Act 1 of 1984, s. 6, for “week” (w.e.f. 29-3-1985).",
         "Subs. by Act 1 of 1984, s. 6, for “week” (w.e.f. 29-3-1985).",
         "Subs. by Act 1 of 1984, s. 6, for “week” (w.e.f. 29-3-1985).",
         "Subs. by Act 1 of 1984, s. 6, for “week” (w.e.f. 29-3-1985).",
@@ -3903,7 +3894,7 @@
      "kind": "section",
      "number": "44",
      "heading": "Power to require returns from co-operative banks",
-     "text": "Omitted by the Banking Laws (Application to Co-operative Societies) Act, 1965 (23 of1965), s. 7 (w.e.f. 1-3-1966).]",
+     "text": "Omitted by the Banking Laws (Application to Co-operative Societies) Act, 1965 (23 of 1965), s. 7 (w.e.f. 1-3-1966).]",
      "pdf_page": 38,
      "status": "omitted"
     },
@@ -4224,7 +4215,7 @@
      "kind": "section",
      "number": "45G",
      "heading": "Penalties",
-     "text": "Omitted by the Reserve Bank of India (Amendment) Act, 1974 (51 ofl974), s. 15 (w.e.f. 13-12-1974).]",
+     "text": "Omitted by the Reserve Bank of India (Amendment) Act, 1974 (51 of l974), s. 15 (w.e.f. 13-12-1974).]",
      "pdf_page": 40,
      "status": "omitted"
     }
@@ -4283,7 +4274,7 @@
        "id": "reserve-bank-india-1934/s45i/aa",
        "kind": "clause",
        "number": "aa",
-       "text": "“company” means a company as defined in section 3 of the Companies Act, 1956 (1 of 1956), and includes a foreign company within the meaning ofsection 591 of that Act;",
+       "text": "“company” means a company as defined in section 3 of the Companies Act, 1956 (1 of 1956), and includes a foreign company within the meaning of section 591 of that Act;",
        "pdf_page": 40,
        "amendment_notes": [
         "Clause (a) re-numbered as clause (aa) thereof by s. 2, ibid. (w.e.f. 9-1-1997)."
@@ -4324,7 +4315,7 @@
          "id": "reserve-bank-india-1934/s45i/bb/iii",
          "kind": "subclause",
          "number": "iii",
-         "text": "amounts received from a scheduled bank or a co-operative bank or any other banking company as defined in clause (c) ofsection 5 of a Banking Regulation Act, 1949 (10 of 1949);",
+         "text": "amounts received from a scheduled bank or a co-operative bank or any other banking company as defined in clause (c) of section 5 of a Banking Regulation Act, 1949 (10 of 1949);",
          "pdf_page": 40
         },
         {
@@ -4358,139 +4349,96 @@
        "kind": "clause",
        "number": "d",
        "text": "any other institution that may be specified by the Bank in this behalf;",
+       "pdf_page": 41
+      },
+      {
+       "id": "reserve-bank-india-1934/s45i/v",
+       "kind": "clause",
+       "number": "v",
+       "text": "amounts received in the ordinary course of business, by way of—",
        "pdf_page": 41,
        "children": [
         {
-         "id": "reserve-bank-india-1934/s45i/d/v",
-         "kind": "subclause",
-         "number": "v",
-         "text": "amounts received in the ordinary course of business, by way of—",
+         "id": "reserve-bank-india-1934/s45i/v/a",
+         "kind": "paragraph",
+         "number": "a",
+         "text": "security deposit,",
+         "pdf_page": 41
+        },
+        {
+         "id": "reserve-bank-india-1934/s45i/v/b",
+         "kind": "paragraph",
+         "number": "b",
+         "text": "dealership deposit,",
+         "pdf_page": 41
+        },
+        {
+         "id": "reserve-bank-india-1934/s45i/v/c",
+         "kind": "paragraph",
+         "number": "c",
+         "text": "earnest money, or",
+         "pdf_page": 41
+        },
+        {
+         "id": "reserve-bank-india-1934/s45i/v/d",
+         "kind": "paragraph",
+         "number": "d",
+         "text": "advance against orders for goods, properties or services;",
          "pdf_page": 41
         }
        ]
       },
       {
-       "id": "reserve-bank-india-1934/s45i/a-2",
+       "id": "reserve-bank-india-1934/s45i/vi",
        "kind": "clause",
-       "number": "a",
-       "text": "security deposit,",
+       "number": "vi",
+       "text": "any amount received from an individual or a firm or an association of individuals not being a body corporate, registered under any enactment relating to money lending which is for the time being in force in any State; and",
        "pdf_page": 41
       },
       {
-       "id": "reserve-bank-india-1934/s45i/b-3",
+       "id": "reserve-bank-india-1934/s45i/vii",
        "kind": "clause",
-       "number": "b",
-       "text": "dealership deposit,",
-       "pdf_page": 41
-      },
-      {
-       "id": "reserve-bank-india-1934/s45i/c-2",
-       "kind": "clause",
-       "number": "c",
-       "text": "earnest money, or",
-       "pdf_page": 41
-      },
-      {
-       "id": "reserve-bank-india-1934/s45i/d-2",
-       "kind": "clause",
-       "number": "d",
-       "text": "advance against orders for goods, properties or services;",
+       "number": "vii",
+       "text": "any amount received by way of subscriptions in respect of a chit.",
        "pdf_page": 41,
        "children": [
         {
-         "id": "reserve-bank-india-1934/s45i/d-2/vi",
-         "kind": "subclause",
-         "number": "vi",
-         "text": "any amount received from an individual or a firm or an association of individuals not being a body corporate, registered under any enactment relating to money lending which is for the time being in force in any State; and",
+         "id": "reserve-bank-india-1934/s45i/vii/explanation-i",
+         "kind": "explanation",
+         "number": "I",
+         "text": "“Chit” has the meaning assigned to it in clause (b) of section 2 of the Chit Funds Act, 1982 (40 of 1982).",
          "pdf_page": 41
         },
         {
-         "id": "reserve-bank-india-1934/s45i/d-2/vii",
-         "kind": "subclause",
-         "number": "vii",
-         "text": "any amount received by way of subscriptions in respect of a chit.",
+         "id": "reserve-bank-india-1934/s45i/vii/explanation-ii",
+         "kind": "explanation",
+         "number": "II",
+         "text": "Any credit given by a seller to a buyer on the sale of any property (whether movable or immovable) shall not be deemed to be deposit for the purposes of this clause;",
+         "pdf_page": 41
+        },
+        {
+         "id": "reserve-bank-india-1934/s45i/vii/explanation-iii",
+         "kind": "explanation",
+         "number": "III",
+         "text": "The amounts accepted by a co-operative society from the members or shareholders, by whatever name called, but excluding the amounts received as share capital, shall be deemed to be deposits for the purposes of this clause, if such members or shareholders are nominal or associate members, by whatever name called, who do not have full voting rights in the meetings of such co-operative society. (c) “financial institution” means any non-banking institution which carries on as its business or part of its business any of the following activities, namely:— (i) the financing, whether by way of making loans or advances or otherwise, of any activity other than its own; (ii) the acquisition of shares, stock, bonds, debentures or securities issued by a Government or local authority or other marketable securities of a like nature; (iii) letting or delivering of any goods to a hirer under a hire-purchase agreement as defined in clause (c) of section 2 of the Hire-Purchase Act, 1972 (26 of 1972); (iv) the carrying on of any class of insurance business; (v) managing, conducting or supervising, as foreman, agent or in any other capacity, of chits or kuries as defined in any law which is for the time being in force in any State, or any business, which is similar thereto; (vi) collecting, for any purpose or under any scheme or arrangement by whatever name called, monies in lump sum or otherwise, by way of subscriptions or by sale of units, or other instruments or in any other manner and awarding prizes or gifts, whether in cash or kind, or disbursing monies in any other way, to persons from whom monies are collected or to any other person, but does not include any institution, which carries on as its principal business,— (a) agricultural operations; or (aa) industrial activity; or (b) the purchase, or sale of any goods (other than securities) or the providing of any services; or (c) the purchase, construction or sale of immovable property, so, however, that no portion of the income of the institution is derived from the financing of purchases, constructions or sales of immovable property by other persons;",
          "pdf_page": 41,
-         "children": [
-          {
-           "id": "reserve-bank-india-1934/s45i/d-2/vii/explanation-i",
-           "kind": "explanation",
-           "number": "I",
-           "text": "“Chit” has the meaning assigned to it in clause (b) ofsection 2 of the Chit Funds Act, 1982 (40 of 1982).",
-           "pdf_page": 41
-          },
-          {
-           "id": "reserve-bank-india-1934/s45i/d-2/vii/explanation-ii",
-           "kind": "explanation",
-           "number": "II",
-           "text": "Any credit given by a seller to a buyer on the sale of any property (whether movable or immovable) shall not be deemed to be deposit for the purposes of this clause;",
-           "pdf_page": 41
-          },
-          {
-           "id": "reserve-bank-india-1934/s45i/d-2/vii/explanation-iii",
-           "kind": "explanation",
-           "number": "III",
-           "text": "The amounts accepted by a co-operative society from the members or shareholders, by whatever name called, but excluding the amounts received as share capital, shall be deemed to be deposits for the purposes of this clause, if such members or shareholders are nominal or associate members, by whatever name called, who do not have full voting rights in the meetings of such co-operative society. (c) “financial institution” means any non-banking institution which carries on as its business or part of its business any of the following activities, namely:— (i) the financing, whether by way of making loans or advances or otherwise, of any activity other than its own; (ii) the acquisition of shares, stock, bonds, debentures or securities issued by a Government or local authority or other marketable securities of a like nature; (iii) letting or delivering of any goods to a hirer under a hire-purchase agreement as defined in clause (c) ofsection 2 of the Hire-Purchase Act, 1972 (26 of 1972); (iv) the carrying on of any class of insurance business; (v) managing, conducting or supervising, as foreman, agent or in any other capacity, of chits or kuries as defined in any law which is for the time being in force in any State, or any business, which is similar thereto; (vi) collecting, for any purpose or under any scheme or arrangement by whatever name called, monies in lump sum or otherwise, by way of subscriptions or by sale of units, or other instruments or in any other manner and awarding prizes or gifts, whether in cash or kind, or disbursing monies in any other way, to persons from whom monies are collected or to any other person, but does not include any institution, which carries on as its principal business,— (a) agricultural operations; or (aa) industrial activity; or (b) the purchase, or sale of any goods (other than securities) or the providing of any services; or (c) the purchase, construction or sale of immovable property, so, however, that no portion of the income of the institution is derived from the financing of purchases, constructions or sales of immovable property by other persons;",
-           "pdf_page": 41,
-           "amendment_notes": [
-            "Ins. by Act 21 of 2019, s. 42 and Sch. II (w.e.f. 21-2-2019).",
-            "Subs. by Act 51 of 1974, s. 17, for clause (c) (w.e.f. 13-12-1974).",
-            "Subs. by Act 23 of 1997, s. 2, for certain words (w.e.f. 9-1-1997)."
-           ]
-          },
-          {
-           "id": "reserve-bank-india-1934/s45i/d-2/vii/explanation-1",
-           "kind": "explanation",
-           "text": "For the purposes of this clause, “industrial activity” means any activity specified in sub-clauses (i) to (xviii) of clause (c) ofsection 2 of the Industrial Development Bank of India Act, 1964 (18 of 1964); (d) “firm” means a firm as defined in the Indian Partnership Act, 1932 (9 of 1932) ;",
-           "pdf_page": 42,
-           "amendment_notes": [
-            "Ins. by Act 23 of 1997, s. 2 (w.e.f. 9-1-1997).",
-            "The words “, of which the capital subscribed by its partners exceeds one lakh of rupees” omitted by Act 1 of 1984, s. 9 (w.e.f. 15-2-1984)."
-           ]
-          }
+         "amendment_notes": [
+          "Ins. by Act 21 of 2019, s. 42 and Sch. II (w.e.f. 21-2-2019).",
+          "Subs. by Act 51 of 1974, s. 17, for clause (c) (w.e.f. 13-12-1974).",
+          "Subs. by Act 23 of 1997, s. 2, for certain words (w.e.f. 9-1-1997)."
          ]
-        }
-       ]
-      },
-      {
-       "id": "reserve-bank-india-1934/s45i/e",
-       "kind": "clause",
-       "number": "e",
-       "text": "“non-banking institution” means a company, corporation or co-operative society;",
-       "pdf_page": 42,
-       "amendment_notes": [
-        "Subs. by s. 9, ibid., for “, co-operative society or firm” (w.e.f. 15-2-1984)."
-       ]
-      },
-      {
-       "id": "reserve-bank-india-1934/s45i/f",
-       "kind": "clause",
-       "number": "f",
-       "text": "“non-banking financial company” means—",
-       "pdf_page": 42,
-       "amendment_notes": [
-        "Ins. by Act 23 of 1997, s. 2 (w.e.f. 9-1-1997)."
-       ],
-       "children": [
-        {
-         "id": "reserve-bank-india-1934/s45i/f/i",
-         "kind": "subclause",
-         "number": "i",
-         "text": "a financial institution which is a company;",
-         "pdf_page": 42
         },
         {
-         "id": "reserve-bank-india-1934/s45i/f/ii",
-         "kind": "subclause",
-         "number": "ii",
-         "text": "a non-banking institution which is a company and which has as its principal business the receiving of deposits, under any scheme or arrangement or in any other manner, or lending in any manner;",
-         "pdf_page": 42
-        },
-        {
-         "id": "reserve-bank-india-1934/s45i/f/iii",
-         "kind": "subclause",
-         "number": "iii",
-         "text": "such other non-banking institution or class of such institutions, as the Bank may, with the previous approval of the Central Government and by notification in the Official Gazette, specify.",
-         "pdf_page": 42
+         "id": "reserve-bank-india-1934/s45i/vii/explanation-1",
+         "kind": "explanation",
+         "text": "For the purposes of this clause, “industrial activity” means any activity specified in sub-clauses (i) to (xviii) of clause (c) of section 2 of the Industrial Development Bank of India Act, 1964 (18 of 1964); (d) “firm” means a firm as defined in the Indian Partnership Act, 1932 (9 of 1932) ; (e) “non-banking institution” means a company, corporation or co-operative society; (f) “non-banking financial company” means— (i) a financial institution which is a company; (ii) a non-banking institution which is a company and which has as its principal business the receiving of deposits, under any scheme or arrangement or in any other manner, or lending in any manner; (iii) such other non-banking institution or class of such institutions, as the Bank may, with the previous approval of the Central Government and by notification in the Official Gazette, specify.",
+         "pdf_page": 42,
+         "amendment_notes": [
+          "Ins. by Act 23 of 1997, s. 2 (w.e.f. 9-1-1997).",
+          "The words “, of which the capital subscribed by its partners exceeds one lakh of rupees” omitted by Act 1 of 1984, s. 9 (w.e.f. 15-2-1984).",
+          "Subs. by s. 9, ibid., for “, co-operative society or firm” (w.e.f. 15-2-1984).",
+          "Ins. by Act 23 of 1997, s. 2 (w.e.f. 9-1-1997)."
+         ]
         }
        ]
       }
@@ -4672,63 +4620,54 @@
          "id": "reserve-bank-india-1934/s45ia/6/iii",
          "kind": "subclause",
          "number": "iii",
-         "text": "at any time fails to fulfil any of the conditions referred to in clauses (a) to (g) of sub-section",
+         "text": "at any time fails to fulfil any of the conditions referred to in clauses (a) to (g) of sub-section (4); or",
          "pdf_page": 43
-        }
-       ]
-      },
-      {
-       "id": "reserve-bank-india-1934/s45ia/4-2",
-       "kind": "subsection",
-       "number": "4",
-       "text": "; or",
-       "pdf_page": 43,
-       "children": [
+        },
         {
-         "id": "reserve-bank-india-1934/s45ia/4-2/iv",
+         "id": "reserve-bank-india-1934/s45ia/6/iv",
          "kind": "subclause",
          "number": "iv",
          "text": "fails—",
-         "pdf_page": 43
-        },
-        {
-         "id": "reserve-bank-india-1934/s45ia/4-2/a",
-         "kind": "clause",
-         "number": "a",
-         "text": "to comply with any direction issued by the Bank under the provisions of this Chapter; or",
-         "pdf_page": 43
-        },
-        {
-         "id": "reserve-bank-india-1934/s45ia/4-2/b",
-         "kind": "clause",
-         "number": "b",
-         "text": "to maintain accounts in accordance with the requirements of any law or any direction or order issued by the Bank under the provisions of this Chapter; or",
-         "pdf_page": 43
-        },
-        {
-         "id": "reserve-bank-india-1934/s45ia/4-2/c",
-         "kind": "clause",
-         "number": "c",
-         "text": "to submit or offer for inspection its books of account and other relevant documents when so demanded by an inspecting authority of the Bank; or",
          "pdf_page": 43,
          "children": [
           {
-           "id": "reserve-bank-india-1934/s45ia/4-2/c/v",
-           "kind": "subclause",
-           "number": "v",
-           "text": "has been prohibited from accepting deposit by an order made by the Bank under the provisions of this Chapter and such order has been in force for a period of not less than three months:",
+           "id": "reserve-bank-india-1934/s45ia/6/iv/a",
+           "kind": "paragraph",
+           "number": "a",
+           "text": "to comply with any direction issued by the Bank under the provisions of this Chapter; or",
+           "pdf_page": 43
+          },
+          {
+           "id": "reserve-bank-india-1934/s45ia/6/iv/b",
+           "kind": "paragraph",
+           "number": "b",
+           "text": "to maintain accounts in accordance with the requirements of any law or any direction or order issued by the Bank under the provisions of this Chapter; or",
+           "pdf_page": 43
+          },
+          {
+           "id": "reserve-bank-india-1934/s45ia/6/iv/c",
+           "kind": "paragraph",
+           "number": "c",
+           "text": "to submit or offer for inspection its books of account and other relevant documents when so demanded by an inspecting authority of the Bank; or",
            "pdf_page": 43
           }
          ]
         },
         {
-         "id": "reserve-bank-india-1934/s45ia/4-2/proviso-1",
+         "id": "reserve-bank-india-1934/s45ia/6/v",
+         "kind": "subclause",
+         "number": "v",
+         "text": "has been prohibited from accepting deposit by an order made by the Bank under the provisions of this Chapter and such order has been in force for a period of not less than three months:",
+         "pdf_page": 43
+        },
+        {
+         "id": "reserve-bank-india-1934/s45ia/6/proviso-1",
          "kind": "proviso",
          "text": "Provided that before cancelling a certificate of registration on the ground that the non-banking financial company has failed to company with the provisions of clause (ii) or has failed to fulfil any of the conditions referred to in clause (iii) the Bank, unless it is of the opinion that the delay in cancelling the certificate of registration shall be prejudicial to public interest or the interest of the depositors or the non-banking financial company, shall give an opportunity to such company on such term as the Bank may specify for taking necessary steps to comply with such provision or fulfilment of such condition:",
          "pdf_page": 43
         },
         {
-         "id": "reserve-bank-india-1934/s45ia/4-2/proviso-2",
+         "id": "reserve-bank-india-1934/s45ia/6/proviso-2",
          "kind": "proviso",
          "text": "Provided further that before making any order of cancellation of certificate of registration, such company shall be given a reasonable opportunity of being heard.",
          "pdf_page": 43
@@ -4745,37 +4684,7 @@
         {
          "id": "reserve-bank-india-1934/s45ia/7/proviso-1",
          "kind": "proviso",
-         "text": "Provided that before making any order of rejection of appeal, such company shall be given a reasonable opportunity of being heard. Explanations.—For the purposes of this section,— (I) “net owned fund” means— (a) the aggregate of the paid-up equity capital and free reserves as disclosed in the latest balance-sheet of the company after deducting there from— (i) accumulated balance of loss; (ii) deferred revenue expenditure; and (iii) other intangible assets; and (b) further reduced by the amounts representing—",
-         "pdf_page": 44
-        }
-       ]
-      },
-      {
-       "id": "reserve-bank-india-1934/s45ia/1-2",
-       "kind": "subsection",
-       "number": "1",
-       "text": "investments of such company in shares of—",
-       "pdf_page": 44,
-       "children": [
-        {
-         "id": "reserve-bank-india-1934/s45ia/1-2/i",
-         "kind": "subclause",
-         "number": "i",
-         "text": "its subsidiaries;",
-         "pdf_page": 44
-        },
-        {
-         "id": "reserve-bank-india-1934/s45ia/1-2/ii",
-         "kind": "subclause",
-         "number": "ii",
-         "text": "companies in the same group;",
-         "pdf_page": 44
-        },
-        {
-         "id": "reserve-bank-india-1934/s45ia/1-2/iii",
-         "kind": "subclause",
-         "number": "iii",
-         "text": "all other non-banking financial companies; and",
+         "text": "Provided that before making any order of rejection of appeal, such company shall be given a reasonable opportunity of being heard. Explanations.—For the purposes of this section,— (I) “net owned fund” means— (a) the aggregate of the paid-up equity capital and free reserves as disclosed in the latest balance-sheet of the company after deducting there from— (i) accumulated balance of loss; (ii) deferred revenue expenditure; and (iii) other intangible assets; and (b) further reduced by the amounts representing— (1) investments of such company in shares of— (i) its subsidiaries; (ii) companies in the same group; (iii) all other non-banking financial companies; and",
          "pdf_page": 44
         }
        ]
@@ -5629,7 +5538,7 @@
       {
        "id": "reserve-bank-india-1934/s45naa/explanation-1",
        "kind": "explanation",
-       "text": "For the purposes of this section, — (a) “group company” shall mean an arrangement involving two or more entities related to each other through any of the following relationships, namely: — (i) subsidiary—parent (as may be notified by the Bank in accordance with Accounting Standards); (ii) joint venture (as may be notified by the Bank in accordance with Accounting Standards); (iii) associate (as may be notified by the Bank in accordance with Accounting Standards); (iv) promoter-promotee (under the Securities and Exchange Board of India Act, 1992 (15 of 1992) or the rules or regulations made there under for listed companies); (v) related party; (vi) common brand name (that is usage of a registered brand name of an entity by another entity for business purposes); and (vii) investment in equity shares of twenty per cent. and above in the entity; (b) “Accounting Standards” means the Accounting Standards notified by the Central Government under section 133, read with section 469 of the Companies Act, 2013 (18 of 2013) and sub-section (1) ofsection 210A of the Companies Act, 1956 (1 of 1956).",
+       "text": "For the purposes of this section, — (a) “group company” shall mean an arrangement involving two or more entities related to each other through any of the following relationships, namely: — (i) subsidiary—parent (as may be notified by the Bank in accordance with Accounting Standards); (ii) joint venture (as may be notified by the Bank in accordance with Accounting Standards); (iii) associate (as may be notified by the Bank in accordance with Accounting Standards); (iv) promoter-promotee (under the Securities and Exchange Board of India Act, 1992 (15 of 1992) or the rules or regulations made there under for listed companies); (v) related party; (vi) common brand name (that is usage of a registered brand name of an entity by another entity for business purposes); and (vii) investment in equity shares of twenty per cent. and above in the entity; (b) “Accounting Standards” means the Accounting Standards notified by the Central Government under section 133, read with section 469 of the Companies Act, 2013 (18 of 2013) and sub-section (1) of section 210A of the Companies Act, 1956 (1 of 1956).",
        "pdf_page": 51
       }
      ]
@@ -6106,64 +6015,59 @@
          "id": "reserve-bank-india-1934/s45y/1/ii",
          "kind": "subclause",
          "number": "ii",
-         "text": "any instrument, being policy of life insurance under the Insurance Act, 1938 (4 of 1938), or the rules or regulations made thereunder, or, scrips or any other securities referred to in sub-clauses",
-         "pdf_page": 56
-        },
-        {
-         "id": "reserve-bank-india-1934/s45y/1/i-2",
-         "kind": "subclause",
-         "number": "i",
-         "text": ", (ia), (ib), (ic), (id), (ie), (ii), (iia) and (iii) of clause (h) of section 2 of the Securities Contracts (Regulation) Act, 1956 (42 of 1956), is hybrid or composite instrument, having a component of money market investment or securities market instrument or a component of insurance or any other instrument referred to in clause (i) or clause (ii) and falls within the jurisdiction of the Reserve Bank of India or the Securities and Exchange Board of India established under section 3 of the Securities and Exchange Board of India Act, 1992 (15 of 1992) or the Insurance Regulatory and Development Authority established under section 3 of the Insurance Regulatory and Development Authority Act, 1999(41 of 1999) or the Pension Fund Regulatory and Development Authority constituted by the Resolution of the Government of India number F.No. 1(6) 2007-PR, dated the 14th November, 2008, such difference of opinion shall be referred to a Joint Committee consisting of the following, namely:—",
-         "pdf_page": 56
-        },
-        {
-         "id": "reserve-bank-india-1934/s45y/1/a",
-         "kind": "clause",
-         "number": "a",
-         "text": "the Union Finance Minister—ex officio Chairperson;",
-         "pdf_page": 56
-        },
-        {
-         "id": "reserve-bank-india-1934/s45y/1/b",
-         "kind": "clause",
-         "number": "b",
-         "text": "the Governor, Reserve Bank of India—ex officio Vice-Chairperson;",
-         "pdf_page": 56
-        },
-        {
-         "id": "reserve-bank-india-1934/s45y/1/c",
-         "kind": "clause",
-         "number": "c",
-         "text": "the Secretary, Department of Economic Affairs in the Ministry of Finance, Government of India—ex officio Member;",
-         "pdf_page": 56
-        },
-        {
-         "id": "reserve-bank-india-1934/s45y/1/d",
-         "kind": "clause",
-         "number": "d",
-         "text": "the Secretary, Department of Financial Services in the Ministry of Finance, Government of India—ex officio Member;",
-         "pdf_page": 56
-        },
-        {
-         "id": "reserve-bank-india-1934/s45y/1/e",
-         "kind": "clause",
-         "number": "e",
-         "text": "the Chairperson, Insurance Regulatory and Development Authority—ex officio Member;",
-         "pdf_page": 56
-        },
-        {
-         "id": "reserve-bank-india-1934/s45y/1/f",
-         "kind": "clause",
-         "number": "f",
-         "text": "the Chairman, Securities and Exchange Board of India—ex officio Member;",
-         "pdf_page": 56
-        },
-        {
-         "id": "reserve-bank-india-1934/s45y/1/g",
-         "kind": "clause",
-         "number": "g",
-         "text": "the Chairperson, Pension Fund Regulatory and Development Authority—ex officio Member.",
-         "pdf_page": 56
+         "text": "any instrument, being policy of life insurance under the Insurance Act, 1938 (4 of 1938), or the rules or regulations made thereunder, or, scrips or any other securities referred to in sub-clauses (i), (ia), (ib), (ic), (id), (ie), (ii), (iia) and (iii) of clause (h) of section 2 of the Securities Contracts (Regulation) Act, 1956 (42 of 1956), is hybrid or composite instrument, having a component of money market investment or securities market instrument or a component of insurance or any other instrument referred to in clause (i) or clause (ii) and falls within the jurisdiction of the Reserve Bank of India or the Securities and Exchange Board of India established under section 3 of the Securities and Exchange Board of India Act, 1992 (15 of 1992) or the Insurance Regulatory and Development Authority established under section 3 of the Insurance Regulatory and Development Authority Act, 1999(41 of 1999) or the Pension Fund Regulatory and Development Authority constituted by the Resolution of the Government of India number F.No. 1(6) 2007-PR, dated the 14th November, 2008, such difference of opinion shall be referred to a Joint Committee consisting of the following, namely:—",
+         "pdf_page": 56,
+         "children": [
+          {
+           "id": "reserve-bank-india-1934/s45y/1/ii/a",
+           "kind": "paragraph",
+           "number": "a",
+           "text": "the Union Finance Minister—ex officio Chairperson;",
+           "pdf_page": 56
+          },
+          {
+           "id": "reserve-bank-india-1934/s45y/1/ii/b",
+           "kind": "paragraph",
+           "number": "b",
+           "text": "the Governor, Reserve Bank of India—ex officio Vice-Chairperson;",
+           "pdf_page": 56
+          },
+          {
+           "id": "reserve-bank-india-1934/s45y/1/ii/c",
+           "kind": "paragraph",
+           "number": "c",
+           "text": "the Secretary, Department of Economic Affairs in the Ministry of Finance, Government of India—ex officio Member;",
+           "pdf_page": 56
+          },
+          {
+           "id": "reserve-bank-india-1934/s45y/1/ii/d",
+           "kind": "paragraph",
+           "number": "d",
+           "text": "the Secretary, Department of Financial Services in the Ministry of Finance, Government of India—ex officio Member;",
+           "pdf_page": 56
+          },
+          {
+           "id": "reserve-bank-india-1934/s45y/1/ii/e",
+           "kind": "paragraph",
+           "number": "e",
+           "text": "the Chairperson, Insurance Regulatory and Development Authority—ex officio Member;",
+           "pdf_page": 56
+          },
+          {
+           "id": "reserve-bank-india-1934/s45y/1/ii/f",
+           "kind": "paragraph",
+           "number": "f",
+           "text": "the Chairman, Securities and Exchange Board of India—ex officio Member;",
+           "pdf_page": 56
+          },
+          {
+           "id": "reserve-bank-india-1934/s45y/1/ii/g",
+           "kind": "paragraph",
+           "number": "g",
+           "text": "the Chairperson, Pension Fund Regulatory and Development Authority—ex officio Member.",
+           "pdf_page": 56
+          }
+         ]
         }
        ]
       },
@@ -7313,7 +7217,7 @@
      "kind": "section",
      "number": "55",
      "heading": "Reports by the Bank",
-     "text": "Omitted by the Reserve Bank (Transfer to Public Ownership) Act, 1948 (62 of1948), s. 7 and the Schedule (w.e.f. 1-1-1949).",
+     "text": "Omitted by the Reserve Bank (Transfer to Public Ownership) Act, 1948 (62 of 1948), s. 7 and the Schedule (w.e.f. 1-1-1949).",
      "pdf_page": 63,
      "status": "omitted"
     },
@@ -7397,7 +7301,7 @@
        "id": "reserve-bank-india-1934/s58/2",
        "kind": "subsection",
        "number": "2",
-       "text": "In particular without prejudice to the generality of the foregoing provision, such regulations may provide for all or any ofthe following matters, namely:—",
+       "text": "In particular without prejudice to the generality of the foregoing provision, such regulations may provide for all or any of the following matters, namely:—",
        "pdf_page": 64,
        "amendment_notes": [
         "Clauses (a) to (e) omitted by Act 62 of 1948, s. 7 and Sch. (w.e.f. 1-1-1949)."
@@ -7953,7 +7857,7 @@
      "kind": "section",
      "number": "59",
      "heading": "Amendment of Act 3 of 1906 (Repealed)",
-     "text": "Rep. by the Repealing and Amending Act, 1937 (20 of1937), s. 3 and the Second Schedule (w.e.f. 14-4-1937).",
+     "text": "Rep. by the Repealing and Amending Act, 1937 (20 of 1937), s. 3 and the Second Schedule (w.e.f. 14-4-1937).",
      "pdf_page": 68,
      "status": "repealed"
     },
@@ -8033,7 +7937,7 @@
    "id": "reserve-bank-india-1934/sch2",
    "kind": "schedule",
    "number": "2",
-   "text": "[See section 42 and section 2(e)] SCHEDULED BANKS AbhyudayaCo-operativeBankLtd.,Bombay. . AhmednagarSahakari Bank Ltd., Mumbai (1998) Ajodhia Bank, Fyzabad. . Akola Janta Commercial Co-operative Bank Ltd., Akola (Maharashtra). (w.e.f. 22-5-1999). Akola Urban Co-operative Bank Ltd., Akola (Maharashtra). Algemene Bank Nederland N.V. Allahabad Bank. . Allahabad UP Gramin Bank Uttar Pradesh. Amahath Co-operative Bank Ltd., Bangalore (Karnataka) (w.e.f. 29-1-2002). American Express Banking Corp. American Express International Banking Corporation. ANZ Grindlays Bank Limited (6-8-1996). Andhra Bank. Andhra Pradesh GrameenaVikas Bank, Warangal (Andhra Pradesh) Andhra Pradesh State Co-operative Bank Ltd., Hyderabad. Andhra PragathiGrameena Bank, Kadape (Andhra Pradesh) Arab Bangladesh Bank Limited (10-6-1996). Arunachal Pradesh Rural Bank, Pasighat (Arunachal Pradesh). Assam GraminVikash Bank, Guwahati, Assam Australia and New Zealand Banking Group Limited AvaroliKshetriyaGramin Bank SawaiMadhopur (Rajasthan) (1981) Axis Bank Ltd. Bandhan Bank Limited BangiyaGraminVikasBank, Berhampore (West Bengal) Bank International, Indonesia (18-4-1996). Bank of America National Association. Bank of Bahrain and Kuwait BSC (1986). Bank of Baroda. Bank of China, Calcutta. Bank of Cochin Ltd., Ernakulam. Bank of Credit and Commerce International (Overseas) Ltd. Bank of Cylon (30-12-1995). Bank of India Bank of Karad Ltd., Karad. Bank of Karnataka,Hubli. Bank of Kerala Ltd. Bank of Madura Ltd., Madurai. Bank of Maharashtra. Bank of Nova Scotia. Bank of Oman Ltd. Bank of Tamilnadu Ltd. Bank of Thanjavur Ltd. Bank of Tokyo Mitsubishi UFG Ltd. Banque Indosuez. BanqueNationale de Paris. Bareilly Corporation Bank Ltd., Bareilly. Baroda Gujarat Gramin Bank, Bharuch (Gujarat). Baroda Rajasthan Kshetriya Gramin Bank, Ajmer, Rajasthan. Baroda Uttar Pradesh Gramin Bank, Raebareli, Uttar Pradesh. Bharat Co-operative Bank (Mumbai) Ltd., Mumbai. Bharat Overseas Bank Ltd., Madras. BharatiSahakari Bank Ltd., Pune- 411030 (Maharashtra) (w.e.f. 1-6-2002). BidurGramin Bank, Bijnor (U.P.) (1983). Bihar Gramin Bank, Bagusarai, Bihar. Bihar State Co-operative Bank Ltd., Patna. Bombay Mercantile Co-operative Bank Ltd., Bombay. Canara Bank. Canara Industrial and Banking Syndicate, Udipi. Catholic Syrian Bank Ltd., Trichur. Central Bank of India. Central Madhya Pradesh Gramin Bank, Chhindwara, Madhya Pradesh. Centurion Bank of Punjab Limited*. Chaitanya Godavari Grameena Bank, Guntur, (Andhra Pradesh). Chase Manhattan Bank (17-8-1996). ChattisgarhRajyaSahakari Bank Maryadit, Raipur. Chhattisgarh RajyaGramin Bank, Raipur, Chhattisgarh. Chinatrust Commercial Bank (22-6-1996). Citi Bank N.A. City Union Bank Ltd. Commerce Bank AG (1996). Commercial Bank of Korea Ltd. (10-5-1997). Commonwealth Bank of Australia. Comptoir National D’ Escompte de Paris. Corporation Bank. Credit Agricale Corporate Investment Bank. Credit Suisee A.G. DBS Bank Limited. Deccan Grameena Bank, Rangareddy (Andhra Pradesh). Dena Bank, Bombay. Dena Gujarat Gramin Bank, Gandhi Nagar (Gujarat). Deutsche Bank A.G. (1988). Development Co-operative Bank Ltd., Bombay (1995). Development Credit Bank Limited (1995). Dhanalakshmi Bank Ltd.; Trichur. Eastern Bank. EllaquaiDehati Bank, Srinagar (Jammu & Kashmir). Emirates Commercial Bank Ltd. European Asian Bank. FaridkotBhatindaKshetriyaGramin Bank, Bhatinda (Punjab). Federal Bank Ltd.,Alwaye. Fuji Bank Limited (20-7-1996). Gadodia Bank, Bombay. General Bank of Netherlands. Goa State Co-operative Bank Ltd. (1994). Gramin Bank of Aryavart, Lucknow, Uttar Pradesh. Grindlays Bank P.L.C. Gujarat State Co-operative Bank Ltd., Ahmedabad. Gurgaon Gramin Bank, Gurgaon (Haryana). HDFC Bank Ltd. (1995). Habib Bank Ltd. Hardoi-UnnaoGramin Bank, Hardoi (Uttar Pradesh). Haryana Gramin Bank, Rohtak (Haryana). Haryana State Co-operative Bank Ltd., Ambala City, with Headquarters at Chandigarh. Himachal Pradesh Gramin Bank Mandi, Himachal Pradesh. Hindustan Commercial Bank Ltd., Cawnpore. Hongkong and Shanghai Banking Corporation. HSBC Bank Oman S.A.O.G. ICICI Bank Ltd. IDBI Bank Limited. Indian Bank, Madras. Indian Mercantile Co-operative Bank Ltd., 26-A, Cantonment Road, Lucknow-226001 (Uttar Pradesh) (w.e.f. 3-11-2001). Indian Overseas Bank, Madras. ING Vyasa Bank Ltd., Bangalore City. IndusInd Bank Limited (1994). International Nederlanden Bank N.V. (1994). JalgaonJantaSahakari Bank Ltd., Jalgaon (Maharashtra) (w.e.f. 29-1-2000). Jammu and Kashmir Bank Ltd., Srinagar. J & K Grameen Bank, Jammu & Kashmir. JanakalvanSahakari Bank Ltd., Chembur, Mumbai (1998). Janalaxmi Co-operative Bank Ltd., Nashik (Maharashtra) (w.e.f. 29-1-2000) JanataSahakari Bank Ltd., Pune. Jharkhand Gramin Bank, Ranchi (Jharkhand). JP Morgan Chase Bank National Association. JSC VTB Bank. Ka Bank NongkyndongRiKhasiJaintia (Meghalaya) (1981). KallappannaAwadeIchalkaranjiJanataSahakari Bank Ltd., Ichalkaranji. Kalupur Commercial Co-operative Bank Ltd., Ahmedabad. KalyanJantaSahakari Bank Ltd., Kalyan (Maharashtra) (w.e.f. 29-1-2000). Kamani Industrial Bank. Kapol Co-operative Bank Ltd., Mumbai (1998). Karad Urban Co-operative Bank Ltd., Karad (Maharashtra) (w.e.f. 29-1-2000). Karbi N.C. Rural Bank, Diphu (Assam) (1982). Karnataka Bank Ltd., Mangalore. Karnataka State Co-operative Bank Ltd., Bangalore. Karnataka VikasGrameena Bank, Dharwad (Karnataka). KarurVysya Bank Ltd. KashiGomtiSamyutGramin Bank, Varanasi (Uttar Pradesh). KaveriGrameen Bank, Mysore, Karnataka. Kerala Gramin Bank, Malappuram, Kerala. Kerala State Co-operative Bank Ltd., Trivandrum. Khamgaon Urban Co-operative Bank Ltd., Khamgaon (Maharashtra) (w.e.f.22-5-1999). KhasiJaintia Rural Bank, Shillong (Meghalaya). KrishnaramBaldeo Bank (Private) Ltd., Gwalior. Krung Thai Bank Public Company Limited (25-1-1997). Kumbakonam City Union Bank Ltd. Lakshmi Commercial Bank Ltd. Lakshmi Vilas Bank Ltd., Karur. LangpiDehangi Rural Bank, Diphu (Assam). Madhya Bihar Gramin Bank, Patna (Bihar). Madhya Pradesh RajyaSahakari Bank Maryadit, Jabalpur. MadhyanchalGramin Bank, Sagar, Madhya Pradesh. Maharashtra Gramin Bank, Maharashtra. Maharashtra State Co-operative Bank Ltd., Bombay. MalwaGramin Bank, Sangrur (Punjab). Manipur Rural Bank, Imphal (Manipur). Mapusa Urban Co-operative Bank of Goa Ltd., Mapusa (Goa). MarudharaGramin Bank, Jodhpur, Rajasthan. Mehasana Urban Co-operative Bank Ltd., Mahsana (Gujarat) (w.e.f. 29-1-2000). MellabhumGramin Bank, Bankura (1976). MewarAnchalikGramin Bank, Udaipur (Rajasthan). Miraj State Bank Ltd. Mitsui Bank Ltd. Mizoram Rural Bank (Mizoram). Nadar Bank, Tuticorin. Nagaland Rural Bank, Kohima (Nagaland). Nagar Urban Co-operative Bank Ltd., Ahmednagar (Maharashtra) (w.e.f. 29-1-2000). Nagpur NagrikSahakari Bank Ltd., Nagpur (Maharashtra) (w.e.f. 22-5-1999). Nainital Bank Ltd. Narmada JhabuaGramin Bank, Indore, Madhya Pradesh. National Bank of Abu Dhabi PJSC National Bank of Pakistan. NKGSB Co-operative Bank Ltd., Mumbai. NutanNagarikShakari Bank Ltd., Ahmedabad (Gujrat) (w.e.f. 29-1-2000). OdishaGramya Bank, Bhubaneswar, Odisha. Oriental Bank of Commerce. Orissa State Co-operative Bank Ltd., Cuttack. PalamauKshetriyaGramin Bank, Daltonganj (Bihar). PallavanGrama Bank, Salem (Tamil Nadu). Pandyan Bank PandyanGrama Bank, Sattur (Tamil Nadu). ParsikJanataSahakari Bank Ltd., Thane (1998). Parur Central Bank Ltd. PaschimBangaGramin Bank, Howrah, West Bengal. Pondicherry State Cooperative Bank Ltd. (w.e.f. 20-7-1995). Pragthi Krishna Gramin Bank, Bellary, Karnataka. PraharaSahakari Bank Ltd., Loni Dist., Ahmednagar (Maharashtra). Prathama Bank, Moradabad (Uttar Pradesh). Punjab and Maharashtra Co-operative Bank Ltd., Mumbai (Maharashtra) (w.e.f.29-1-2000). Punjab and Sind Bank, Amritsar. Punjab Co-operative Bank Ltd., Amritsar. Punjab Gramin Bank, Kapurthala (Punjab). Punjab National Bank. Punjab State Co-operative Bank Ltd., Chandigarh. Purbanchal Bank Ltd., Gauhati. Purvanchal Bank, Gorakhpur, Uttar Pradesh. Rajasthan State Co-operative Bank Ltd., Jaipur. Rajkot NagrikSahakari Bank Ltd., Bombay. 1 2 3 4 Ratnakar Bank Ltd., Kolhapur. 5 6 7 [Royal Bank of Scotland N.V.] Rupee Co-operative Bank Ltd., Pune. 8 9 Sakma Bank Limited (1992). 10 11 12 13 14 15 Sangli Urban Co-operative Bank Ltd., Sangli.",
+   "text": "[See section 42 and section 2(e)] SCHEDULED BANKS AbhyudayaCo-operative Bank Ltd.,Bombay. . Ahmednagar Sahakari Bank Ltd., Mumbai (1998) Ajodhia Bank, Fyzabad. . Akola Janta Commercial Co-operative Bank Ltd., Akola (Maharashtra). (w.e.f. 22-5-1999). Akola Urban Co-operative Bank Ltd., Akola (Maharashtra). Algemene Bank Nederland N.V. Allahabad Bank. . Allahabad UP Gramin Bank Uttar Pradesh. Amahath Co-operative Bank Ltd., Bangalore (Karnataka) (w.e.f. 29-1-2002). American Express Banking Corp. American Express International Banking Corporation. ANZ Grindlays Bank Limited (6-8-1996). Andhra Bank. Andhra Pradesh Grameena Vikas Bank, Warangal (Andhra Pradesh) Andhra Pradesh State Co-operative Bank Ltd., Hyderabad. Andhra Pragathi Grameena Bank, Kadape (Andhra Pradesh) Arab Bangladesh Bank Limited (10-6-1996). Arunachal Pradesh Rural Bank, Pasighat (Arunachal Pradesh). Assam Gramin Vikash Bank, Guwahati, Assam Australia and New Zealand Banking Group Limited Avaroli Kshetriya Gramin Bank Sawai Madhopur (Rajasthan) (1981) Axis Bank Ltd. Bandhan Bank Limited Bangiya Gramin Vikas Bank, Berhampore (West Bengal) Bank International, Indonesia (18-4-1996). Bank of America National Association. Bank of Bahrain and Kuwait BSC (1986). Bank of Baroda. Bank of China, Calcutta. Bank of Cochin Ltd., Ernakulam. Bank of Credit and Commerce International (Overseas) Ltd. Bank of Cylon (30-12-1995). Bank of India Bank of Karad Ltd., Karad. Bank of Karnataka,Hubli. Bank of Kerala Ltd. Bank of Madura Ltd., Madurai. Bank of Maharashtra. Bank of Nova Scotia. Bank of Oman Ltd. Bank of Tamilnadu Ltd. Bank of Thanjavur Ltd. Bank of Tokyo Mitsubishi UFG Ltd. Banque Indosuez. Banque Nationale de Paris. Bareilly Corporation Bank Ltd., Bareilly. Baroda Gujarat Gramin Bank, Bharuch (Gujarat). Baroda Rajasthan Kshetriya Gramin Bank, Ajmer, Rajasthan. Baroda Uttar Pradesh Gramin Bank, Raebareli, Uttar Pradesh. Bharat Co-operative Bank (Mumbai) Ltd., Mumbai. Bharat Overseas Bank Ltd., Madras. Bharati Sahakari Bank Ltd., Pune- 411030 (Maharashtra) (w.e.f. 1-6-2002). Bidur Gramin Bank, Bijnor (U.P.) (1983). Bihar Gramin Bank, Bagusarai, Bihar. Bihar State Co-operative Bank Ltd., Patna. Bombay Mercantile Co-operative Bank Ltd., Bombay. Canara Bank. Canara Industrial and Banking Syndicate, Udipi. Catholic Syrian Bank Ltd., Trichur. Central Bank of India. Central Madhya Pradesh Gramin Bank, Chhindwara, Madhya Pradesh. Centurion Bank of Punjab Limited*. Chaitanya Godavari Grameena Bank, Guntur, (Andhra Pradesh). Chase Manhattan Bank (17-8-1996). Chattisgarh Rajya Sahakari Bank Maryadit, Raipur. Chhattisgarh Rajya Gramin Bank, Raipur, Chhattisgarh. Chinatrust Commercial Bank (22-6-1996). Citi Bank N.A. City Union Bank Ltd. Commerce Bank AG (1996). Commercial Bank of Korea Ltd. (10-5-1997). Commonwealth Bank of Australia. Comptoir National D’ Escompte de Paris. Corporation Bank. Credit Agricale Corporate Investment Bank. Credit Suisee A.G. DBS Bank Limited. Deccan Grameena Bank, Rangareddy (Andhra Pradesh). Dena Bank, Bombay. Dena Gujarat Gramin Bank, Gandhi Nagar (Gujarat). Deutsche Bank A.G. (1988). Development Co-operative Bank Ltd., Bombay (1995). Development Credit Bank Limited (1995). Dhanalakshmi Bank Ltd.; Trichur. Eastern Bank. Ellaquai Dehati Bank, Srinagar (Jammu & Kashmir). Emirates Commercial Bank Ltd. European Asian Bank. Faridkot Bhatinda Kshetriya Gramin Bank, Bhatinda (Punjab). Federal Bank Ltd.,Alwaye. Fuji Bank Limited (20-7-1996). Gadodia Bank, Bombay. General Bank of Netherlands. Goa State Co-operative Bank Ltd. (1994). Gramin Bank of Aryavart, Lucknow, Uttar Pradesh. Grindlays Bank P.L.C. Gujarat State Co-operative Bank Ltd., Ahmedabad. Gurgaon Gramin Bank, Gurgaon (Haryana). HDFC Bank Ltd. (1995). Habib Bank Ltd. Hardoi-Unnao Gramin Bank, Hardoi (Uttar Pradesh). Haryana Gramin Bank, Rohtak (Haryana). Haryana State Co-operative Bank Ltd., Ambala City, with Headquarters at Chandigarh. Himachal Pradesh Gramin Bank Mandi, Himachal Pradesh. Hindustan Commercial Bank Ltd., Cawnpore. Hongkong and Shanghai Banking Corporation. HSBC Bank Oman S.A.O.G. ICICI Bank Ltd. IDBI Bank Limited. Indian Bank, Madras. Indian Mercantile Co-operative Bank Ltd., 26-A, Cantonment Road, Lucknow-226001 (Uttar Pradesh) (w.e.f. 3-11-2001). Indian Overseas Bank, Madras. ING Vyasa Bank Ltd., Bangalore City. Indus Ind Bank Limited (1994). International Nederlanden Bank N.V. (1994). Jalgaon Janta Sahakari Bank Ltd., Jalgaon (Maharashtra) (w.e.f. 29-1-2000). Jammu and Kashmir Bank Ltd., Srinagar. J & K Grameen Bank, Jammu & Kashmir. Janakalvan Sahakari Bank Ltd., Chembur, Mumbai (1998). Janalaxmi Co-operative Bank Ltd., Nashik (Maharashtra) (w.e.f. 29-1-2000) Janata Sahakari Bank Ltd., Pune. Jharkhand Gramin Bank, Ranchi (Jharkhand). JP Morgan Chase Bank National Association. JSC VTB Bank. Ka Bank NongkyndongRiKhasiJaintia (Meghalaya) (1981). Kallappanna Awade Ichalkaranji Janata Sahakari Bank Ltd., Ichalkaranji. Kalupur Commercial Co-operative Bank Ltd., Ahmedabad. Kalyan Janta Sahakari Bank Ltd., Kalyan (Maharashtra) (w.e.f. 29-1-2000). Kamani Industrial Bank. Kapol Co-operative Bank Ltd., Mumbai (1998). Karad Urban Co-operative Bank Ltd., Karad (Maharashtra) (w.e.f. 29-1-2000). Karbi N.C. Rural Bank, Diphu (Assam) (1982). Karnataka Bank Ltd., Mangalore. Karnataka State Co-operative Bank Ltd., Bangalore. Karnataka Vikas Grameena Bank, Dharwad (Karnataka). Karur Vysya Bank Ltd. Kashi Gomti Samyut Gramin Bank, Varanasi (Uttar Pradesh). Kaveri Grameen Bank, Mysore, Karnataka. Kerala Gramin Bank, Malappuram, Kerala. Kerala State Co-operative Bank Ltd., Trivandrum. Khamgaon Urban Co-operative Bank Ltd., Khamgaon (Maharashtra) (w.e.f.22-5-1999). Khasi Jaintia Rural Bank, Shillong (Meghalaya). Krishnaram Baldeo Bank (Private) Ltd., Gwalior. Krung Thai Bank Public Company Limited (25-1-1997). Kumbakonam City Union Bank Ltd. Lakshmi Commercial Bank Ltd. Lakshmi Vilas Bank Ltd., Karur. Langpi Dehangi Rural Bank, Diphu (Assam). Madhya Bihar Gramin Bank, Patna (Bihar). Madhya Pradesh Rajya Sahakari Bank Maryadit, Jabalpur. Madhyanchal Gramin Bank, Sagar, Madhya Pradesh. Maharashtra Gramin Bank, Maharashtra. Maharashtra State Co-operative Bank Ltd., Bombay. Malwa Gramin Bank, Sangrur (Punjab). Manipur Rural Bank, Imphal (Manipur). Mapusa Urban Co-operative Bank of Goa Ltd., Mapusa (Goa). Marudhara Gramin Bank, Jodhpur, Rajasthan. Mehasana Urban Co-operative Bank Ltd., Mahsana (Gujarat) (w.e.f. 29-1-2000). Mellabhum Gramin Bank, Bankura (1976). Mewar Anchalik Gramin Bank, Udaipur (Rajasthan). Miraj State Bank Ltd. Mitsui Bank Ltd. Mizoram Rural Bank (Mizoram). Nadar Bank, Tuticorin. Nagaland Rural Bank, Kohima (Nagaland). Nagar Urban Co-operative Bank Ltd., Ahmednagar (Maharashtra) (w.e.f. 29-1-2000). Nagpur Nagrik Sahakari Bank Ltd., Nagpur (Maharashtra) (w.e.f. 22-5-1999). Nainital Bank Ltd. Narmada Jhabua Gramin Bank, Indore, Madhya Pradesh. National Bank of Abu Dhabi PJSC National Bank of Pakistan. NKGSB Co-operative Bank Ltd., Mumbai. Nutan Nagarik Shakari Bank Ltd., Ahmedabad (Gujrat) (w.e.f. 29-1-2000). Odisha Gramya Bank, Bhubaneswar, Odisha. Oriental Bank of Commerce. Orissa State Co-operative Bank Ltd., Cuttack. Palamau Kshetriya Gramin Bank, Daltonganj (Bihar). Pallavan Grama Bank, Salem (Tamil Nadu). Pandyan Bank Pandyan Grama Bank, Sattur (Tamil Nadu). Parsik Janata Sahakari Bank Ltd., Thane (1998). Parur Central Bank Ltd. Paschim Banga Gramin Bank, Howrah, West Bengal. Pondicherry State Cooperative Bank Ltd. (w.e.f. 20-7-1995). Pragthi Krishna Gramin Bank, Bellary, Karnataka. Prahara Sahakari Bank Ltd., Loni Dist., Ahmednagar (Maharashtra). Prathama Bank, Moradabad (Uttar Pradesh). Punjab and Maharashtra Co-operative Bank Ltd., Mumbai (Maharashtra) (w.e.f.29-1-2000). Punjab and Sind Bank, Amritsar. Punjab Co-operative Bank Ltd., Amritsar. Punjab Gramin Bank, Kapurthala (Punjab). Punjab National Bank. Punjab State Co-operative Bank Ltd., Chandigarh. Purbanchal Bank Ltd., Gauhati. Purvanchal Bank, Gorakhpur, Uttar Pradesh. Rajasthan State Co-operative Bank Ltd., Jaipur. Rajkot Nagrik Sahakari Bank Ltd., Bombay. 1 2 3 4 Ratnakar Bank Ltd., Kolhapur. 5 6 7 [Royal Bank of Scotland N.V.] Rupee Co-operative Bank Ltd., Pune. 8 9 Sakma Bank Limited (1992). 10 11 12 13 14 15 Sangli Urban Co-operative Bank Ltd., Sangli.",
    "pdf_page": 70,
    "amendment_notes": [
     "“AdhiyamanGrama Bank, Dharampuri, Tamil Nadu” excluded by RBI Notification No. RPCD.CO. RRB. No. 3230/03.05100/2008-09, dated 22nd September, 2008.",
@@ -8264,42 +8168,42 @@
      "id": "reserve-bank-india-1934/sch2/1",
      "kind": "entry",
      "number": "1",
-     "text": "“Ranchi KshetriyaGramin Bank, Ranchi (Bihar)” excluded by RBI Notification No. RPCD.CO. RRB. No. 7812-B/03- 05.100/2009-10, dated 21st January, 2010.",
+     "text": "“Ranchi Kshetriya Gramin Bank, Ranchi (Bihar)” excluded by RBI Notification No. RPCD.CO. RRB. No. 7812-B/03- 05.100/2009-10, dated 21st January, 2010.",
      "pdf_page": 86
     },
     {
      "id": "reserve-bank-india-1934/sch2/2",
      "kind": "entry",
      "number": "2",
-     "text": "“Rani LaxmiBaiKshetriyaGramin Bank, Jhansi, Uttar Pradesh” excluded by RBI Notification No. RPCD.CO. RRB. No. 7431/03.05.100/2008-09, dated 27th January, 2009.",
+     "text": "“Rani Laxmi Bai Kshetriya Gramin Bank, Jhansi, Uttar Pradesh” excluded by RBI Notification No. RPCD.CO. RRB. No. 7431/03.05.100/2008-09, dated 27th January, 2009.",
      "pdf_page": 86
     },
     {
      "id": "reserve-bank-india-1934/sch2/3",
      "kind": "entry",
      "number": "3",
-     "text": "“RatlamMandsaurKshetriyaGramin Bank, Mandsaur (Madhya Pradesh)” excluded by RBI Notification No. RPCD.CO. RRB. No. 7812-B/03-05.100/2009-10, dated 21st January, 2010.",
+     "text": "“Ratlam Mandsaur Kshetriya Gramin Bank, Mandsaur (Madhya Pradesh)” excluded by RBI Notification No. RPCD.CO. RRB. No. 7812-B/03-05.100/2009-10, dated 21st January, 2010.",
      "pdf_page": 86
     },
     {
      "id": "reserve-bank-india-1934/sch2/4",
      "kind": "entry",
      "number": "4",
-     "text": "“RatnagiriSindhudurgGramin Bank, Ratnagiri (Maharashtra)” excluded by RBI Notification No. RPCD.CO. RRB. No. 7812- B/03-05.100/2009-10, dated 21st January, 2010.",
+     "text": "“Ratnagiri Sindhudurg Gramin Bank, Ratnagiri (Maharashtra)” excluded by RBI Notification No. RPCD.CO. RRB. No. 7812- B/03-05.100/2009-10, dated 21st January, 2010.",
      "pdf_page": 86
     },
     {
      "id": "reserve-bank-india-1934/sch2/5",
      "kind": "entry",
      "number": "5",
-     "text": "“RayalaseemaGrameena Bank, Cuddapah (Andhra Pradesh)” excluded by RBI Notification No. RPCD.CO. RRB. No. 3230/03.05.100/2008-09, dated 22nd September, 2008.",
+     "text": "“Rayalaseema Grameena Bank, Cuddapah (Andhra Pradesh)” excluded by RBI Notification No. RPCD.CO. RRB. No. 3230/03.05.100/2008-09, dated 22nd September, 2008.",
      "pdf_page": 86
     },
     {
      "id": "reserve-bank-india-1934/sch2/6",
      "kind": "entry",
      "number": "6",
-     "text": "“RewaSidhiGramin Bank, Rewa Madhya Pradesh” excluded by RBI Notification No. RPCD.CO. RRB. No. 56/03.05.100/2013-14, dated 14th November, 2013. SaptagiriGrameena Bank, Chitoor (Andhra Pradesh). Saraswat Co-operative Bank Ltd., Bombay. SardarBhiladwallaPardi People’s Co-operative Bank Ltd., KillaPardi, District Valsad (Gujarat) (w.e.f.29-1-2000). Sarva Uttar Pradesh Gramin Bank, Meerut, Uttar Pradesh. SaurashtraGramin Bank, Rajkot (Gujarat). Sber Bank] ShamraoVithal Co-operative Bank Ltd., Bombay. ShikshakSahakari Bank Ltd., Nagpur (Maharashtra) (w.e.f. 22-5-1999). Shinhan Bank Siam Commercial Bank Public Company Limited (1996). SolapurJantaSahakari Bank Ltd., Solapur- 413007 (Maharashtra) (w.e.f. 1-6-2002). Sonali Bank Limited. South Indian Bank Ltd. South Malabar Gramin Bank, Cannonore (1976). Standard Chartered Bank. State Bank of Bikaner & Jaipur. State Bank of Hyderabad. State Bank of India. State Bank of Jaipur State Bank of Mysore. State Bank of Patiala. State Bank of Travancore. Sumitomo Mitsui Banking Corporation. Surat Peoples Co-operative Bank Ltd., Surat. Syndicate Bank. Sberbank. Tamil Nadu State Co-operative Bank Ltd., Madras. Tamilnad Mercantile Bank Ltd. Tanjore Permanent Bank Ltd., Tanjore. Thane Bharat Sahakari Bank Ltd. Thane Maharashtra. Times Bank Limited (1995). TJSB Sahakari Bank Ltd. Traders’ Bank Ltd. Travancore Bank Ltd., Trivandrum Taluk. Tripura Gramin Bank, Agartala (Tripura). Union Bank of India. United Bank of India. United Commercial Bank. United Industrial Bank Ltd., Calcutta. United Overseas Bank Ltd. UtkalGrameen Bank, Bolangir. Uttar BangaKshetriyaGramin Bank, Cooch Behar (West Bengal). Uttar Pradesh Gramin Bank, Muzaffarpur (Bihar). Uttar Pradesh State Co-operative Bank Ltd., Lucknow. UttarakhandGramin Bank, Dehradun, Uttarakhand. VananchalGramin Bank, Dumka (Jharkhand). Vasavi Co-operative Urban Bank Ltd., Hyderabad (Andhra Pradesh) (w.e.f. 22-5-1999). Vasai VikasSahakari Bank Ltd., Vasai, Thane VidharbhaKonkanGramin Bank, Nagpur, Maharashtra. Vijaya Bank, Mangalore. VisakhaGrameena Bank, Srikakulam (1976). Visa Nagar NagrikSahakari Bank Ltd., Visanagar, District Mehsana (Guajarat) (w.e.f. 29-1-2000). Vysya Bank Ltd., Bangalore City. West Bengal State Co-operative Bank Ltd., Calcutta. Westpac Banking Corporation. Yes Bank Limited. Zoroastrain Co-operative Bank Ltd. Mumbai-400023, Maharashtra. THE THIRD SCHEDULE.—Omitted by the State Bank of India Act, 1955 (23 of1955), s. 52 and the Third Schedule (w.e.f. 1-7-1955). THE FOURTH SCHEDULE.—Omitted by the Reserve Bank (Transfer to Public Ownership) Act, 1948 (62 of1948), s. 7 and the Schedule (w.e.f1-1-1949). THE FIFTH SCHEDULE.—Rep. by the India and Burma (Burma Monetary Arrangements) Order, 1937. —————",
+     "text": "“Rewa Sidhi Gramin Bank, Rewa Madhya Pradesh” excluded by RBI Notification No. RPCD.CO. RRB. No. 56/03.05.100/2013-14, dated 14th November, 2013. Saptagiri Grameena Bank, Chitoor (Andhra Pradesh). Saraswat Co-operative Bank Ltd., Bombay. Sardar Bhiladwalla Pardi People’s Co-operative Bank Ltd., Killa Pardi, District Valsad (Gujarat) (w.e.f.29-1-2000). Sarva Uttar Pradesh Gramin Bank, Meerut, Uttar Pradesh. Saurashtra Gramin Bank, Rajkot (Gujarat). Sber Bank] Shamrao Vithal Co-operative Bank Ltd., Bombay. Shikshak Sahakari Bank Ltd., Nagpur (Maharashtra) (w.e.f. 22-5-1999). Shinhan Bank Siam Commercial Bank Public Company Limited (1996). Solapur Janta Sahakari Bank Ltd., Solapur- 413007 (Maharashtra) (w.e.f. 1-6-2002). Sonali Bank Limited. South Indian Bank Ltd. South Malabar Gramin Bank, Cannonore (1976). Standard Chartered Bank. State Bank of Bikaner & Jaipur. State Bank of Hyderabad. State Bank of India. State Bank of Jaipur State Bank of Mysore. State Bank of Patiala. State Bank of Travancore. Sumitomo Mitsui Banking Corporation. Surat Peoples Co-operative Bank Ltd., Surat. Syndicate Bank. Sberbank. Tamil Nadu State Co-operative Bank Ltd., Madras. Tamilnad Mercantile Bank Ltd. Tanjore Permanent Bank Ltd., Tanjore. Thane Bharat Sahakari Bank Ltd. Thane Maharashtra. Times Bank Limited (1995). TJSB Sahakari Bank Ltd. Traders’ Bank Ltd. Travancore Bank Ltd., Trivandrum Taluk. Tripura Gramin Bank, Agartala (Tripura). Union Bank of India. United Bank of India. United Commercial Bank. United Industrial Bank Ltd., Calcutta. United Overseas Bank Ltd. Utkal Grameen Bank, Bolangir. Uttar Banga Kshetriya Gramin Bank, Cooch Behar (West Bengal). Uttar Pradesh Gramin Bank, Muzaffarpur (Bihar). Uttar Pradesh State Co-operative Bank Ltd., Lucknow. Uttarakhand Gramin Bank, Dehradun, Uttarakhand. Vananchal Gramin Bank, Dumka (Jharkhand). Vasavi Co-operative Urban Bank Ltd., Hyderabad (Andhra Pradesh) (w.e.f. 22-5-1999). Vasai Vikas Sahakari Bank Ltd., Vasai, Thane Vidharbha Konkan Gramin Bank, Nagpur, Maharashtra. Vijaya Bank, Mangalore. Visakha Grameena Bank, Srikakulam (1976). Visa Nagar Nagrik Sahakari Bank Ltd., Visanagar, District Mehsana (Guajarat) (w.e.f. 29-1-2000). Vysya Bank Ltd., Bangalore City. West Bengal State Co-operative Bank Ltd., Calcutta. Westpac Banking Corporation. Yes Bank Limited. Zoroastrain Co-operative Bank Ltd. Mumbai-400023, Maharashtra. THE THIRD SCHEDULE.—Omitted by the State Bank of India Act, 1955 (23 of 1955), s. 52 and the Third Schedule (w.e.f. 1-7-1955). THE FOURTH SCHEDULE.—Omitted by the Reserve Bank (Transfer to Public Ownership) Act, 1948 (62 of 1948), s. 7 and the Schedule (w.e.f 1-1-1949). THE FIFTH SCHEDULE.—Rep. by the India and Burma (Burma Monetary Arrangements) Order, 1937. —————",
      "pdf_page": 86,
      "amendment_notes": [
       "“SanthalParganasGramin Bank, Dumka (Jharkhand)” excluded by RBI Notification No. RPCD. CO. RRB. No. 7812-B/03- 05.100/2009-10, dated 21st January, 2010.",

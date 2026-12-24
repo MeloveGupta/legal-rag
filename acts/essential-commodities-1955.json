@@ -201,18 +201,16 @@
      "kind": "clause",
      "number": "c",
      "text": "“notified order” means an order notified in the Official Gazette;",
+     "pdf_page": 4
+    },
+    {
+     "id": "essential-commodities-1955/s2/cc",
+     "kind": "clause",
+     "number": "cc",
+     "text": "“order” includes a direction issued thereunder;",
      "pdf_page": 4,
-     "children": [
-      {
-       "id": "essential-commodities-1955/s2/c/cc",
-       "kind": "subclause",
-       "number": "cc",
-       "text": "“order” includes a direction issued thereunder;",
-       "pdf_page": 4,
-       "amendment_notes": [
-        "Ins. by Act 36 of 1967, s. 2 (w.e.f. 30-12-1967)."
-       ]
-      }
+     "amendment_notes": [
+      "Ins. by Act 36 of 1967, s. 2 (w.e.f. 30-12-1967)."
      ]
     },
     {
@@ -399,40 +397,108 @@
        "pdf_page": 6,
        "amendment_notes": [
         "Subs. by Act 92 of 1976, s. 3, for cl. (f)."
+       ],
+       "children": [
+        {
+         "id": "essential-commodities-1955/s3/2/f/a",
+         "kind": "paragraph",
+         "number": "a",
+         "text": "to sell the whole or a specified part of the quantity held in stock or produced or received by him, or",
+         "pdf_page": 6
+        },
+        {
+         "id": "essential-commodities-1955/s3/2/f/b",
+         "kind": "paragraph",
+         "number": "b",
+         "text": "in the case of any such commodity which is likely to be produced or received by him, to sell the whole or a specified part of such commodity when produced or received by him, to the Central Government or a State Government or to an officer or agent of such Government or to a Corporation owned or controlled by such Government or to such other person or class of persons and in such circumstances as may be specified in the order.",
+         "pdf_page": 6
+        },
+        {
+         "id": "essential-commodities-1955/s3/2/f/explanation-1",
+         "kind": "explanation",
+         "number": "1",
+         "text": "An order made under this clause in relation to foodgrains, edible oilseeds or edible oils, may, having regard to the estimated production, in the concerned area, of such foodgrains, edible oilseeds and edible oils, fix the quantity to be sold by the producers in such area and may also fix, or provide for the fixation of, such quantity on a graded basis, having regard to the aggregate of the area held by, or under the cultivation of, the producers.",
+         "pdf_page": 6
+        },
+        {
+         "id": "essential-commodities-1955/s3/2/f/explanation-2",
+         "kind": "explanation",
+         "number": "2",
+         "text": "For the purpose of this clause, “production” with its grammatical variations and cognate expressions includes manufacture of edible oils and sugar;",
+         "pdf_page": 6
+        }
        ]
       },
       {
-       "id": "essential-commodities-1955/s3/2/a-2",
+       "id": "essential-commodities-1955/s3/2/g",
        "kind": "clause",
-       "number": "a",
-       "text": "to sell the whole or a specified part of the quantity held in stock or produced or received by him, or",
-       "pdf_page": 6
-      },
-      {
-       "id": "essential-commodities-1955/s3/2/b-2",
-       "kind": "clause",
-       "number": "b",
-       "text": "in the case of any such commodity which is likely to be produced or received by him, to sell the whole or a specified part of such commodity when produced or received by him, to the Central Government or a State Government or to an officer or agent of such Government or to a Corporation owned or controlled by such Government or to such other person or class of persons and in such circumstances as may be specified in the order.",
-       "pdf_page": 6
-      },
-      {
-       "id": "essential-commodities-1955/s3/2/explanation-1",
-       "kind": "explanation",
-       "number": "1",
-       "text": "An order made under this clause in relation to foodgrains, edible oilseeds or edible oils, may, having regard to the estimated production, in the concerned area, of such foodgrains, edible oilseeds and edible oils, fix the quantity to be sold by the producers in such area and may also fix, or provide for the fixation of, such quantity on a graded basis, having regard to the aggregate of the area held by, or under the cultivation of, the producers.",
-       "pdf_page": 6
-      },
-      {
-       "id": "essential-commodities-1955/s3/2/explanation-2",
-       "kind": "explanation",
-       "number": "2",
-       "text": "For the purpose of this clause, “production” with its grammatical variations and cognate expressions includes manufacture of edible oils and sugar; (g) for regulating or prohibiting any class of commercial or financial transactions relating to foodstuffs which, in the opinion of the authority making the order, are, or, if unregulated, are likely to be, detrimental to the public interest; (h) for collecting any information or statistics with a view to regulating or prohibiting any of the aforesaid matters; (i) for requiring persons engaged in the production, supply or distribution of or trade and commerce in, any essential commodity to maintain and produce for inspection such books, accounts and records relating to their business and to furnish such information relating thereto, as may be specified in the order; (ii) for the grant or issue of licences, permits or other documents, the charging of fees therefore, the deposit of such sum, if any, as may be specified in the order as security for the due performance of the conditions of any such licence, permit or other document, the forfeiture of the sum so deposited or any part thereof for contravention of any such conditions, and the adjudication of such forfeiture by such authority as may be specified in the order; (j) for any incidental and supplementary matters, including, in particular, the entry, search or examination of premises, aircraft, vessels, vehicles or other conveyances and animals, and the seizure by a person authorised to make such entry, search or examination,— (i) of any articles in respect of which such person has reason to believe that a contravention of the order has been, is being, or is about to be, committed and any packages, coverings or receptacles in which such articles are found; (ii) of any aircraft, vessel, vehicle or other conveyance or animal used in carrying such articles, if such person has reason to believe that such aircraft, vessel, vehicle or other conveyance or animal is liable to be forfeited under the provisions of this Act; (iii) of any books of accounts and documents which in the opinion of such person, may be useful for, or relevant to, any proceeding under this Act and the person from whose custody such books of accounts or documents are seized shall be entitled to make copies thereof or to take extracts therefrom in the presence of an officer having the custody of such books of accounts or documents.",
+       "number": "g",
+       "text": "for regulating or prohibiting any class of commercial or financial transactions relating to foodstuffs which, in the opinion of the authority making the order, are, or, if unregulated, are likely to be, detrimental to the public interest;",
        "pdf_page": 6,
        "amendment_notes": [
-        "The words “or cotton textiles” omitted by Act 54 of 2006, s. 4 (w.e.f. 12-2-2007).",
-        "Ins. by Act 17 of 1961, s. 2.",
-        "Subs. by Act 66 of 1971, s. 2, for cl. (j) (w.e.f. 23-12-1971).",
-        "Subs. by Act 92 of 1976, s. 3, for sub-clause (iii)."
+        "The words “or cotton textiles” omitted by Act 54 of 2006, s. 4 (w.e.f. 12-2-2007)."
+       ]
+      },
+      {
+       "id": "essential-commodities-1955/s3/2/h",
+       "kind": "clause",
+       "number": "h",
+       "text": "for collecting any information or statistics with a view to regulating or prohibiting any of the aforesaid matters;",
+       "pdf_page": 6
+      },
+      {
+       "id": "essential-commodities-1955/s3/2/i",
+       "kind": "clause",
+       "number": "i",
+       "text": "for requiring persons engaged in the production, supply or distribution of or trade and commerce in, any essential commodity to maintain and produce for inspection such books, accounts and records relating to their business and to furnish such information relating thereto, as may be specified in the order;",
+       "pdf_page": 6,
+       "children": [
+        {
+         "id": "essential-commodities-1955/s3/2/i/ii",
+         "kind": "subclause",
+         "number": "ii",
+         "text": "for the grant or issue of licences, permits or other documents, the charging of fees therefore, the deposit of such sum, if any, as may be specified in the order as security for the due performance of the conditions of any such licence, permit or other document, the forfeiture of the sum so deposited or any part thereof for contravention of any such conditions, and the adjudication of such forfeiture by such authority as may be specified in the order;",
+         "pdf_page": 7,
+         "amendment_notes": [
+          "Ins. by Act 17 of 1961, s. 2."
+         ]
+        },
+        {
+         "id": "essential-commodities-1955/s3/2/i/j",
+         "kind": "subclause",
+         "number": "j",
+         "text": "for any incidental and supplementary matters, including, in particular, the entry, search or examination of premises, aircraft, vessels, vehicles or other conveyances and animals, and the seizure by a person authorised to make such entry, search or examination,—",
+         "pdf_page": 7,
+         "amendment_notes": [
+          "Subs. by Act 66 of 1971, s. 2, for cl. (j) (w.e.f. 23-12-1971)."
+         ],
+         "children": [
+          {
+           "id": "essential-commodities-1955/s3/2/i/j/i",
+           "kind": "paragraph",
+           "number": "i",
+           "text": "of any articles in respect of which such person has reason to believe that a contravention of the order has been, is being, or is about to be, committed and any packages, coverings or receptacles in which such articles are found;",
+           "pdf_page": 7
+          },
+          {
+           "id": "essential-commodities-1955/s3/2/i/j/ii",
+           "kind": "paragraph",
+           "number": "ii",
+           "text": "of any aircraft, vessel, vehicle or other conveyance or animal used in carrying such articles, if such person has reason to believe that such aircraft, vessel, vehicle or other conveyance or animal is liable to be forfeited under the provisions of this Act;",
+           "pdf_page": 7
+          },
+          {
+           "id": "essential-commodities-1955/s3/2/i/j/iii",
+           "kind": "paragraph",
+           "number": "iii",
+           "text": "of any books of accounts and documents which in the opinion of such person, may be useful for, or relevant to, any proceeding under this Act and the person from whose custody such books of accounts or documents are seized shall be entitled to make copies thereof or to take extracts therefrom in the presence of an officer having the custody of such books of accounts or documents.",
+           "pdf_page": 7,
+           "amendment_notes": [
+            "Subs. by Act 92 of 1976, s. 3, for sub-clause (iii)."
+           ]
+          }
+         ]
+        }
        ]
       }
      ]
@@ -495,37 +561,37 @@
        "kind": "subclause",
        "number": "iii",
        "text": "Where, after the issue of a notification under this sub-section, any person sells foodstuff of the kind specified therein and in the locality so specified, in compliance with an order made with reference to clause (f) of sub-section (2), there shall be paid to the seller as the price therefor―",
-       "pdf_page": 7
-      },
-      {
-       "id": "essential-commodities-1955/s3/3a/a",
-       "kind": "clause",
-       "number": "a",
-       "text": "where the price can, consistently with the controlled price of the foodstuff, if any, fixed under this section, be agreed upon, the agreed price;",
-       "pdf_page": 7
-      },
-      {
-       "id": "essential-commodities-1955/s3/3a/b",
-       "kind": "clause",
-       "number": "b",
-       "text": "where no such agreement can be reached, the price calculated with reference to the controlled price, if any;",
-       "pdf_page": 7
-      },
-      {
-       "id": "essential-commodities-1955/s3/3a/c",
-       "kind": "clause",
-       "number": "c",
-       "text": "where neither clause (a) nor clause (b) applies, the price calculated with reference to average market rate prevailing in the locality during the period of three months immediately preceding the date of the notification.",
-       "pdf_page": 8,
+       "pdf_page": 7,
        "children": [
         {
-         "id": "essential-commodities-1955/s3/3a/c/iv",
-         "kind": "subclause",
-         "number": "iv",
-         "text": "For the purposes of sub-clause (c) of clause (iii), the average market rate prevailing in the locality shall be determined by an officer authorised by the Central Government in this behalf, with reference to the prevailing market rates for which published figures are available in respect of that locality or of a neighbouring locality; and the average market rate so determined shall be final and shall not be called in question in any court.",
+         "id": "essential-commodities-1955/s3/3a/iii/a",
+         "kind": "paragraph",
+         "number": "a",
+         "text": "where the price can, consistently with the controlled price of the foodstuff, if any, fixed under this section, be agreed upon, the agreed price;",
+         "pdf_page": 7
+        },
+        {
+         "id": "essential-commodities-1955/s3/3a/iii/b",
+         "kind": "paragraph",
+         "number": "b",
+         "text": "where no such agreement can be reached, the price calculated with reference to the controlled price, if any;",
+         "pdf_page": 7
+        },
+        {
+         "id": "essential-commodities-1955/s3/3a/iii/c",
+         "kind": "paragraph",
+         "number": "c",
+         "text": "where neither clause (a) nor clause (b) applies, the price calculated with reference to average market rate prevailing in the locality during the period of three months immediately preceding the date of the notification.",
          "pdf_page": 8
         }
        ]
+      },
+      {
+       "id": "essential-commodities-1955/s3/3a/iv",
+       "kind": "subclause",
+       "number": "iv",
+       "text": "For the purposes of sub-clause (c) of clause (iii), the average market rate prevailing in the locality shall be determined by an officer authorised by the Central Government in this behalf, with reference to the prevailing market rates for which published figures are available in respect of that locality or of a neighbouring locality; and the average market rate so determined shall be final and shall not be called in question in any court.",
+       "pdf_page": 8
       }
      ]
     },

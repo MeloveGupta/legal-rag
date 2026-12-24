@@ -439,21 +439,19 @@
            "amendment_notes": [
             "The word “and” omitted by s. 2, ibid. (w.e.f. 30-8-1978)."
            ]
-          }
-         ]
-        },
-        {
-         "id": "tobacco-board-1975/s4/4/via",
-         "kind": "clause",
-         "number": "via",
-         "text": "the Government of Gujarat; and",
-         "pdf_page": 6,
-         "amendment_notes": [
-          "Ins. by s. 2, ibid. (w.e.f. 30-8-1978)."
-         ],
-         "children": [
+          },
           {
-           "id": "tobacco-board-1975/s4/4/via/vii",
+           "id": "tobacco-board-1975/s4/4/c/via",
+           "kind": "subclause",
+           "number": "via",
+           "text": "the Government of Gujarat; and",
+           "pdf_page": 6,
+           "amendment_notes": [
+            "Ins. by s. 2, ibid. (w.e.f. 30-8-1978)."
+           ]
+          },
+          {
+           "id": "tobacco-board-1975/s4/4/c/vii",
            "kind": "subclause",
            "number": "vii",
            "text": "the Government of Karnataka;",
@@ -746,18 +744,16 @@
          "kind": "clause",
          "number": "c",
          "text": "maintenance and improvement of existing markets, and development of new markets outside India for Indian virginia tobacco and its products and devising of marketing strategy in consonance with demand for the commodity outside India, including group marketing under limited brand names;",
+         "pdf_page": 8
+        },
+        {
+         "id": "tobacco-board-1975/s8/2/cc",
+         "kind": "clause",
+         "number": "cc",
+         "text": "establishment by the Board of auction platforms, with the previous approval of the Central Government, for the sale of virginia tobacco by registered growers or curers, and functioning of the Board as an auctioneer at auction platforms established by or registered with it subject to such conditions as may be specified by the Central Government;",
          "pdf_page": 8,
-         "children": [
-          {
-           "id": "tobacco-board-1975/s8/2/c/cc",
-           "kind": "subclause",
-           "number": "cc",
-           "text": "establishment by the Board of auction platforms, with the previous approval of the Central Government, for the sale of virginia tobacco by registered growers or curers, and functioning of the Board as an auctioneer at auction platforms established by or registered with it subject to such conditions as may be specified by the Central Government;",
-           "pdf_page": 8,
-           "amendment_notes": [
-            "Ins. by Act 36 of 1978, s. 3 (w.e.f. 30-8-1978)."
-           ]
-          }
+         "amendment_notes": [
+          "Ins. by Act 36 of 1978, s. 3 (w.e.f. 30-8-1978)."
          ]
         },
         {
@@ -1773,7 +1769,7 @@
        "id": "tobacco-board-1975/s33/2",
        "kind": "subsection",
        "number": "2",
-       "text": "Without prejudice to the generality of the foregoing power, such regulations may provide for all or any ofthe following matters, namely:—",
+       "text": "Without prejudice to the generality of the foregoing power, such regulations may provide for all or any of the following matters, namely:—",
        "pdf_page": 15,
        "children": [
         {

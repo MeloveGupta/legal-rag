@@ -21,6 +21,26 @@
    "reason": "The contents list leaves it out, but the Act prints it."
   }
  ],
+ "constitution-1950": [
+  {
+   "number": "238",
+   "heading": "Omitted.]",
+   "remove": true,
+   "reason": "Part VII is printed only as omitted, without its article 238."
+  },
+  {
+   "number": "243ZI",
+   "heading": "Incorporation of co-operative societies",
+   "after": "243ZH",
+   "reason": "Left out of the contents list."
+  },
+  {
+   "number": "243ZO",
+   "heading": "Right of a member to get information",
+   "after": "243ZN",
+   "reason": "Left out of the contents list."
+  }
+ ],
  "dam-safety-2021": [
   {
    "number": "52",
@@ -132,7 +152,7 @@
  "insurance-1938": [
   {
    "number": "42D",
-   "heading": "Issue ofregistration to insurance intermediary",
+   "heading": "Issue of registration to insurance intermediary",
    "remove": true,
    "reason": "Listed twice."
   }

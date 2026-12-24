@@ -115,111 +115,113 @@
      "kind": "clause",
      "number": "c",
      "text": "“direct tax” means—",
-     "pdf_page": 4
-    },
-    {
-     "id": "central-boards-revenue-1963/s2/1",
-     "kind": "subsection",
-     "number": "1",
-     "text": "any duty leviable or tax chargeable under—",
      "pdf_page": 4,
      "children": [
       {
-       "id": "central-boards-revenue-1963/s2/1/i",
-       "kind": "subclause",
-       "number": "i",
-       "text": "the Estate Duty Act, 1953 (34 of 1953);",
-       "pdf_page": 4
-      },
-      {
-       "id": "central-boards-revenue-1963/s2/1/ii",
-       "kind": "subclause",
-       "number": "ii",
-       "text": "the Wealth-tax Act, 1957 (27 of 1957);",
-       "pdf_page": 4
-      },
-      {
-       "id": "central-boards-revenue-1963/s2/1/iii",
-       "kind": "subclause",
-       "number": "iii",
-       "text": "the Expenditure-tax Act, 1957 (29 of 1957);",
-       "pdf_page": 4
-      },
-      {
-       "id": "central-boards-revenue-1963/s2/1/iv",
-       "kind": "subclause",
-       "number": "iv",
-       "text": "the Gift-tax Act, 1958 (18 of 1958);",
-       "pdf_page": 4
-      },
-      {
-       "id": "central-boards-revenue-1963/s2/1/v",
-       "kind": "subclause",
-       "number": "v",
-       "text": "the Income-tax Act, 1961 (43 of 1961);",
-       "pdf_page": 4
-      },
-      {
-       "id": "central-boards-revenue-1963/s2/1/vi",
-       "kind": "subclause",
-       "number": "vi",
-       "text": "the Super Profits Tax Act, 1963 (14 of 1963);",
+       "id": "central-boards-revenue-1963/s2/c/1",
+       "kind": "paragraph",
+       "number": "1",
+       "text": "any duty leviable or tax chargeable under—",
        "pdf_page": 4,
-       "amendment_notes": [
-        "The word “and” omitted by Act 45 of 1974, s. 30 (w.e.f. 23-9-1974)."
+       "children": [
+        {
+         "id": "central-boards-revenue-1963/s2/c/1/i",
+         "kind": "paragraph",
+         "number": "i",
+         "text": "the Estate Duty Act, 1953 (34 of 1953);",
+         "pdf_page": 4
+        },
+        {
+         "id": "central-boards-revenue-1963/s2/c/1/ii",
+         "kind": "paragraph",
+         "number": "ii",
+         "text": "the Wealth-tax Act, 1957 (27 of 1957);",
+         "pdf_page": 4
+        },
+        {
+         "id": "central-boards-revenue-1963/s2/c/1/iii",
+         "kind": "paragraph",
+         "number": "iii",
+         "text": "the Expenditure-tax Act, 1957 (29 of 1957);",
+         "pdf_page": 4
+        },
+        {
+         "id": "central-boards-revenue-1963/s2/c/1/iv",
+         "kind": "paragraph",
+         "number": "iv",
+         "text": "the Gift-tax Act, 1958 (18 of 1958);",
+         "pdf_page": 4
+        },
+        {
+         "id": "central-boards-revenue-1963/s2/c/1/v",
+         "kind": "paragraph",
+         "number": "v",
+         "text": "the Income-tax Act, 1961 (43 of 1961);",
+         "pdf_page": 4
+        },
+        {
+         "id": "central-boards-revenue-1963/s2/c/1/vi",
+         "kind": "paragraph",
+         "number": "vi",
+         "text": "the Super Profits Tax Act, 1963 (14 of 1963);",
+         "pdf_page": 4,
+         "amendment_notes": [
+          "The word “and” omitted by Act 45 of 1974, s. 30 (w.e.f. 23-9-1974)."
+         ]
+        },
+        {
+         "id": "central-boards-revenue-1963/s2/c/1/vii",
+         "kind": "paragraph",
+         "number": "vii",
+         "text": "the Interest-tax Act, 1974 (45 of 1974);",
+         "pdf_page": 4,
+         "amendment_notes": [
+          "Ins. by s. 30, ibid. (w.e.f. 23-9-1974).",
+          "The word “and” omitted by Act 54 of 1980, s. 37 (w.e.f. 9-12-1980)."
+         ]
+        },
+        {
+         "id": "central-boards-revenue-1963/s2/c/1/viii",
+         "kind": "paragraph",
+         "number": "viii",
+         "text": "the Hotel-Receipts Tax Act, 1980 (54 of 1980);",
+         "pdf_page": 4,
+         "amendment_notes": [
+          "Ins. by s. 37, ibid. (w.e.f. 9-12-1980).",
+          "The word “and” omitted by Act 35 of 1987, s. 33 (w.e.f. 1-11-1987)."
+         ]
+        },
+        {
+         "id": "central-boards-revenue-1963/s2/c/1/ix",
+         "kind": "paragraph",
+         "number": "ix",
+         "text": "the Expenditure-tax Act, 1987 (35 of 1987);",
+         "pdf_page": 4,
+         "amendment_notes": [
+          "Ins. by s. 33, ibid. (w.e.f. 1-11-1987).",
+          "The word “and” omitted by Act 22 of 2015, s. 87 (w.e.f. 1-4-2016)."
+         ]
+        },
+        {
+         "id": "central-boards-revenue-1963/s2/c/1/x",
+         "kind": "paragraph",
+         "number": "x",
+         "text": "the Black Money (Undisclosed Foreign Income and Assets) and Imposition of Tax Act, 2015 (22 of 2015); and",
+         "pdf_page": 4,
+         "amendment_notes": [
+          "Ins. by s. 87, ibid. (w.e.f. 1-4-2016)."
+         ]
+        }
        ]
       },
       {
-       "id": "central-boards-revenue-1963/s2/1/vii",
-       "kind": "subclause",
-       "number": "vii",
-       "text": "the Interest-tax Act, 1974 (45 of 1974);",
-       "pdf_page": 4,
-       "amendment_notes": [
-        "Ins. by s. 30, ibid. (w.e.f. 23-9-1974).",
-        "The word “and” omitted by Act 54 of 1980, s. 37 (w.e.f. 9-12-1980)."
-       ]
-      },
-      {
-       "id": "central-boards-revenue-1963/s2/1/viii",
-       "kind": "subclause",
-       "number": "viii",
-       "text": "the Hotel-Receipts Tax Act, 1980 (54 of 1980);",
-       "pdf_page": 4,
-       "amendment_notes": [
-        "Ins. by s. 37, ibid. (w.e.f. 9-12-1980).",
-        "The word “and” omitted by Act 35 of 1987, s. 33 (w.e.f. 1-11-1987)."
-       ]
-      },
-      {
-       "id": "central-boards-revenue-1963/s2/1/ix",
-       "kind": "subclause",
-       "number": "ix",
-       "text": "the Expenditure-tax Act, 1987 (35 of 1987);",
-       "pdf_page": 4,
-       "amendment_notes": [
-        "Ins. by s. 33, ibid. (w.e.f. 1-11-1987).",
-        "The word “and” omitted by Act 22 of 2015, s. 87 (w.e.f. 1-4-2016)."
-       ]
-      },
-      {
-       "id": "central-boards-revenue-1963/s2/1/x",
-       "kind": "subclause",
-       "number": "x",
-       "text": "the Black Money (Undisclosed Foreign Income and Assets) and Imposition of Tax Act, 2015 (22 of 2015); and",
-       "pdf_page": 4,
-       "amendment_notes": [
-        "Ins. by s. 87, ibid. (w.e.f. 1-4-2016)."
-       ]
+       "id": "central-boards-revenue-1963/s2/c/2",
+       "kind": "paragraph",
+       "number": "2",
+       "text": "any other duty or tax which, having regard to its nature or incidence, may be declared by the Central Government, by notification in the Official Gazette, to be a direct tax.",
+       "pdf_page": 4
       }
      ]
-    },
-    {
-     "id": "central-boards-revenue-1963/s2/2",
-     "kind": "subsection",
-     "number": "2",
-     "text": "any other duty or tax which, having regard to its nature or incidence, may be declared by the Central Government, by notification in the Official Gazette, to be a direct tax.",
-     "pdf_page": 4
     }
    ]
   },

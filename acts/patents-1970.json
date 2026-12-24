@@ -42,7 +42,7 @@
   },
   {
    "number": "7",
-   "heading": "Form ofapplication"
+   "heading": "Form of application"
   },
   {
    "number": "8",
@@ -858,53 +858,53 @@
          "kind": "clause",
          "number": "h",
          "text": "“Government undertaking” means any industrial undertaking carried on—",
-         "pdf_page": 10
+         "pdf_page": 10,
+         "children": [
+          {
+           "id": "patents-1970/s2/1/h/i",
+           "kind": "subclause",
+           "number": "i",
+           "text": "by a department of the Government, or",
+           "pdf_page": 10
+          },
+          {
+           "id": "patents-1970/s2/1/h/ii",
+           "kind": "subclause",
+           "number": "ii",
+           "text": "by a corporation established by a Central, Provincial or State Act, which is owned or controlled by the Government, or",
+           "pdf_page": 10
+          },
+          {
+           "id": "patents-1970/s2/1/h/iii",
+           "kind": "subclause",
+           "number": "iii",
+           "text": "by a Government company as defined in section 617 of the Companies Act, 1956 (1 of 1956), or",
+           "pdf_page": 10,
+           "amendment_notes": [
+            "Ins. by Act 15 of 2005, s. 2 (w.e.f. 1-1-2005)."
+           ]
+          },
+          {
+           "id": "patents-1970/s2/1/h/iv",
+           "kind": "subclause",
+           "number": "iv",
+           "text": "by an institution wholly or substantially financed by the Government;",
+           "pdf_page": 10,
+           "amendment_notes": [
+            "Ins. by Act 15 of 2005, s. 2 (w.e.f. 1-1-2005).",
+            "Certain words omitted by s. 2, ibid. (w.e.f. 1-1-2005)"
+           ]
+          }
+         ]
         },
         {
          "id": "patents-1970/s2/1/i",
          "kind": "clause",
          "number": "i",
-         "text": "by a department of the Government, or",
-         "pdf_page": 10
-        },
-        {
-         "id": "patents-1970/s2/1/ii",
-         "kind": "clause",
-         "number": "ii",
-         "text": "by a corporation established by a Central, Provincial or State Act, which is owned or controlled by the Government, or",
-         "pdf_page": 10
-        },
-        {
-         "id": "patents-1970/s2/1/iii",
-         "kind": "clause",
-         "number": "iii",
-         "text": "by a Government company as defined in section 617 of the Companies Act, 1956 (1 of 1956), or",
+         "text": "“High Court”, in relation to a State or Union territory, means the High Court having territorial jurisdiction in that State or Union territory, as the case may be;",
          "pdf_page": 10,
          "amendment_notes": [
-          "Ins. by Act 15 of 2005, s. 2 (w.e.f. 1-1-2005)."
-         ]
-        },
-        {
-         "id": "patents-1970/s2/1/iv",
-         "kind": "clause",
-         "number": "iv",
-         "text": "by an institution wholly or substantially financed by the Government;",
-         "pdf_page": 10,
-         "amendment_notes": [
-          "Ins. by Act 15 of 2005, s. 2 (w.e.f. 1-1-2005).",
-          "Certain words omitted by s. 2, ibid. (w.e.f. 1-1-2005)"
-         ],
-         "children": [
-          {
-           "id": "patents-1970/s2/1/iv/i",
-           "kind": "subclause",
-           "number": "i",
-           "text": "“High Court”, in relation to a State or Union territory, means the High Court having territorial jurisdiction in that State or Union territory, as the case may be;",
-           "pdf_page": 10,
-           "amendment_notes": [
-            "Subs. by s. 2, ibid., for clause (i) (w.e.f. 1-1-2005)."
-           ]
-          }
+          "Subs. by s. 2, ibid., for clause (i) (w.e.f. 1-1-2005)."
          ]
         },
         {
@@ -1285,7 +1285,7 @@
      "kind": "section",
      "number": "5",
      "heading": "Inventions where only methods or processes of manufacture patentable",
-     "text": "Omitted by the Patents (Amendment) Act, 2005 (15 of2005), s. 4 (w.e.f. 1-1-2005).",
+     "text": "Omitted by the Patents (Amendment) Act, 2005 (15 of 2005), s. 4 (w.e.f. 1-1-2005).",
      "pdf_page": 12,
      "status": "omitted"
     }
@@ -1589,7 +1589,7 @@
         {
          "id": "patents-1970/s10/4/proviso-1",
          "kind": "proviso",
-         "text": "Provided that— (i) the Controller may amend the abstract for providing better information to third parties; and (ii) if the applicant mentions a biological material in the specification which may not be described in such a way as to satisfy clauses (a) and (b), and if such material is not available to the public, the application shall be completed by depositing the material to an international depository authority under the Budapest Treaty and by fulfilling the following conditions, namely:— (A) the deposit of the material shall be made not later than the date of filing the patent application in India and a reference thereof shall be made in the specification within the prescribed period; (B) all the available characteristics of the material required for it to be correctly identified or indicated are included in the specification including the name, address of the depository institution and the date and number of the deposit of the material at the institution; (C) access to the material is available in the depository institution only after the date of the application for patent in India or ifpriority is claimed after the date of the priority; (D) disclose the source and geographical origin of the biological material in the specification, when used in an invention.",
+         "text": "Provided that— (i) the Controller may amend the abstract for providing better information to third parties; and (ii) if the applicant mentions a biological material in the specification which may not be described in such a way as to satisfy clauses (a) and (b), and if such material is not available to the public, the application shall be completed by depositing the material to an international depository authority under the Budapest Treaty and by fulfilling the following conditions, namely:— (A) the deposit of the material shall be made not later than the date of filing the patent application in India and a reference thereof shall be made in the specification within the prescribed period; (B) all the available characteristics of the material required for it to be correctly identified or indicated are included in the specification including the name, address of the depository institution and the date and number of the deposit of the material at the institution; (C) access to the material is available in the depository institution only after the date of the application for patent in India or if priority is claimed after the date of the priority; (D) disclose the source and geographical origin of the biological material in the specification, when used in an invention.",
          "pdf_page": 14,
          "amendment_notes": [
           "Subs. by Act 15 of 2005, s. 8, for certain words (w.e.f. 1-1-2005).",
@@ -2465,7 +2465,7 @@
      "kind": "section",
      "number": "22",
      "heading": "Acceptance of complete specification",
-     "text": "Omitted by the Patents (Amendment) Act, 2005 (15 of2005), s. 20 (w.e.f. 1-1-2005).",
+     "text": "Omitted by the Patents (Amendment) Act, 2005 (15 of 2005), s. 20 (w.e.f. 1-1-2005).",
      "pdf_page": 22,
      "status": "omitted"
     },
@@ -6112,7 +6112,7 @@
        "id": "patents-1970/s101/1",
        "kind": "subsection",
        "number": "1",
-       "text": "In relation to any use ofa patented invention, or an invention in respect of which an application for a patent is pending, made for the purposes of Government—",
+       "text": "In relation to any use of a patented invention, or an invention in respect of which an application for a patent is pending, made for the purposes of Government—",
        "pdf_page": 50,
        "children": [
         {
@@ -6827,7 +6827,7 @@
      "kind": "section",
      "number": "117B",
      "heading": "Procedure and powers of Appellate Board",
-     "text": "Omitted by the Tribunals Reforms Act, 2021 (33 of2021), s. 13 (w.e.f. 4-4-2021).",
+     "text": "Omitted by the Tribunals Reforms Act, 2021 (33 of 2021), s. 13 (w.e.f. 4-4-2021).",
      "pdf_page": 56,
      "status": "omitted"
     },
@@ -6877,7 +6877,7 @@
          "id": "patents-1970/s117e/1/b",
          "kind": "clause",
          "number": "b",
-         "text": "in any appeal to the High Court from an order of the Controller on an application for grant ofa patent—",
+         "text": "in any appeal to the High Court from an order of the Controller on an application for grant of a patent—",
          "pdf_page": 56,
          "amendment_notes": [
           "Subs. by Act 33 of 2021, s. 13, for “Appellate Board” (w.e.f. 4-4-2021)."
@@ -6979,7 +6979,7 @@
      "kind": "section",
      "number": "119",
      "heading": "Falsification of entries in register, etc",
-     "text": "Omitted by the Jan Vishwas (Amendment of Provision) Act, 2026 (8 of2026), s. 2 and Sch. (w.e.f. 1-6-2026).",
+     "text": "Omitted by the Jan Vishwas (Amendment of Provision) Act, 2026 (8 of 2026), s. 2 and Sch. (w.e.f. 1-6-2026).",
      "pdf_page": 56,
      "status": "omitted"
     },
@@ -7019,7 +7019,7 @@
      "kind": "section",
      "number": "121",
      "heading": "Wrongful use of words “patent office”",
-     "text": "Omitted by the Jan Vishwas (Amendment of Provisions) Act, 2023 (18 of2023), s. 2 and Sch. (w.e.f. 01-08-2024).",
+     "text": "Omitted by the Jan Vishwas (Amendment of Provisions) Act, 2023 (18 of 2023), s. 2 and Sch. (w.e.f. 01-08-2024).",
      "pdf_page": 57,
      "status": "omitted"
     },
@@ -7791,37 +7791,39 @@
          "kind": "subclause",
          "number": "iii",
          "text": "in a licence to work any process protected by a patent, a condition the effect of which may be—",
-         "pdf_page": 63
-        },
-        {
-         "id": "patents-1970/s140/1/a",
-         "kind": "clause",
-         "number": "a",
-         "text": "to require the purchaser, lessee, or licensee to acquire from the vendor, lessor, or licensor, or his nominees, or to prohibit him from acquiring or to restrict in any manner or to any extent his right to acquire from any person or to prohibit him from acquiring except from the vendor, lessor, or licensor or his nominees, any article other than the patented article or an article other than that made by the patented process; or",
-         "pdf_page": 63
-        },
-        {
-         "id": "patents-1970/s140/1/b",
-         "kind": "clause",
-         "number": "b",
-         "text": "to prohibit the purchaser, lessee or licensee from using, or to restrict in any manner or to any extent the right of the purchaser, lessee or licensee, to use an article other than the patented article or an article other than that made by the patented process, which is not supplied by the vendor, lessor or licensor or his nominee; or",
-         "pdf_page": 63
-        },
-        {
-         "id": "patents-1970/s140/1/c",
-         "kind": "clause",
-         "number": "c",
-         "text": "to prohibit the purchaser, lessee or licensee from using or to restrict in any manner or to any extent the right of the purchaser, lessee or licensee to use any process other than the patented process, and any such condition shall be void.",
-         "pdf_page": 63
-        },
-        {
-         "id": "patents-1970/s140/1/d",
-         "kind": "clause",
-         "number": "d",
-         "text": "to provide exclusive grant back, prevention to challenges to validity of patent and coercive package licensing,",
          "pdf_page": 63,
-         "amendment_notes": [
-          "Ins. by Act 38 of 2002, s. 59 (w.e.f. 20-5-2003)."
+         "children": [
+          {
+           "id": "patents-1970/s140/1/iii/a",
+           "kind": "paragraph",
+           "number": "a",
+           "text": "to require the purchaser, lessee, or licensee to acquire from the vendor, lessor, or licensor, or his nominees, or to prohibit him from acquiring or to restrict in any manner or to any extent his right to acquire from any person or to prohibit him from acquiring except from the vendor, lessor, or licensor or his nominees, any article other than the patented article or an article other than that made by the patented process; or",
+           "pdf_page": 63
+          },
+          {
+           "id": "patents-1970/s140/1/iii/b",
+           "kind": "paragraph",
+           "number": "b",
+           "text": "to prohibit the purchaser, lessee or licensee from using, or to restrict in any manner or to any extent the right of the purchaser, lessee or licensee, to use an article other than the patented article or an article other than that made by the patented process, which is not supplied by the vendor, lessor or licensor or his nominee; or",
+           "pdf_page": 63
+          },
+          {
+           "id": "patents-1970/s140/1/iii/c",
+           "kind": "paragraph",
+           "number": "c",
+           "text": "to prohibit the purchaser, lessee or licensee from using or to restrict in any manner or to any extent the right of the purchaser, lessee or licensee to use any process other than the patented process, and any such condition shall be void.",
+           "pdf_page": 63
+          },
+          {
+           "id": "patents-1970/s140/1/iii/d",
+           "kind": "paragraph",
+           "number": "d",
+           "text": "to provide exclusive grant back, prevention to challenges to validity of patent and coercive package licensing,",
+           "pdf_page": 63,
+           "amendment_notes": [
+            "Ins. by Act 38 of 2002, s. 59 (w.e.f. 20-5-2003)."
+           ]
+          }
          ]
         }
        ]
@@ -8126,7 +8128,7 @@
      "kind": "section",
      "number": "152",
      "heading": "Transmission of copies of specification, etc., and inspection thereof",
-     "text": "Omitted by the Patents (Amendment) Act, 2005 (15 of2005), s. 75 (w.e.f. 1-1-2005).",
+     "text": "Omitted by the Patents (Amendment) Act, 2005 (15 of 2005), s. 75 (w.e.f. 1-1-2005).",
      "pdf_page": 65,
      "status": "omitted"
     },
@@ -8241,7 +8243,7 @@
         },
         {
          "id": "patents-1970/s159/2/ia",
-         "kind": "clause",
+         "kind": "subclause",
          "number": "ia",
          "text": "the period which the Controller may allow for filing of statement and undertaking for in respect of applications under sub-section (1), the period within which the details relating to processing of applications may be filed before the Controller and the details to be furnished by the applicant to the Controller under sub-section (2) of section 8;",
          "pdf_page": 66,
@@ -8313,39 +8315,37 @@
            "amendment_notes": [
             "Subs. by Act 15 of 2005, s. 76, for clause (v) (w.e.f. 1-1-2005)."
            ]
-          }
-         ]
-        },
-        {
-         "id": "patents-1970/s159/2/va",
-         "kind": "clause",
-         "number": "va",
-         "text": "the period within which the Controller is required to dispose of an application under section 39;",
-         "pdf_page": 67,
-         "children": [
+          },
           {
-           "id": "patents-1970/s159/2/va/vi",
+           "id": "patents-1970/s159/2/ie/va",
+           "kind": "subclause",
+           "number": "va",
+           "text": "the period within which the Controller is required to dispose of an application under section 39;",
+           "pdf_page": 67
+          },
+          {
+           "id": "patents-1970/s159/2/ie/vi",
            "kind": "subclause",
            "number": "vi",
            "text": "the form and manner in which and the time within which any notice may be given under this Act;",
            "pdf_page": 67
           },
           {
-           "id": "patents-1970/s159/2/va/vii",
+           "id": "patents-1970/s159/2/ie/vii",
            "kind": "subclause",
            "number": "vii",
            "text": "the provisions which may be inserted in an order for restoration of a patent for the protection of persons who may have availed themselves of the subject-matter of the patent after the patent had ceased;",
            "pdf_page": 67
           },
           {
-           "id": "patents-1970/s159/2/va/viii",
+           "id": "patents-1970/s159/2/ie/viii",
            "kind": "subclause",
            "number": "viii",
            "text": "the establishment of branch offices of the patent office and the regulation generally of the business of the patent office, including its branch offices;",
            "pdf_page": 67
           },
           {
-           "id": "patents-1970/s159/2/va/ix",
+           "id": "patents-1970/s159/2/ie/ix",
            "kind": "subclause",
            "number": "ix",
            "text": "the maintenance of the register of patents and the safeguards to be observed in the maintenance of such register in computer floppies, diskettes or any other electronic form and the matters to be entered therein;",
@@ -8355,21 +8355,21 @@
            ]
           },
           {
-           "id": "patents-1970/s159/2/va/x",
+           "id": "patents-1970/s159/2/ie/x",
            "kind": "subclause",
            "number": "x",
            "text": "the matters in respect of which the Controller shall have powers of a civil court;",
            "pdf_page": 67
           },
           {
-           "id": "patents-1970/s159/2/va/xi",
+           "id": "patents-1970/s159/2/ie/xi",
            "kind": "subclause",
            "number": "xi",
            "text": "the time when and the manner in which the register and any other document open to inspection may be inspected under this Act;",
            "pdf_page": 67
           },
           {
-           "id": "patents-1970/s159/2/va/xii",
+           "id": "patents-1970/s159/2/ie/xii",
            "kind": "subclause",
            "number": "xii",
            "text": "the qualifications of, and the preparation of a roll of, scientific advisers for the purpose of section 115;",
@@ -8379,22 +8379,22 @@
            ]
           },
           {
-           "id": "patents-1970/s159/2/va/xiii",
+           "id": "patents-1970/s159/2/ie/xiii",
            "kind": "subclause",
            "number": "xiii",
            "text": "the manner in which any compensation for acquisition by Government of an invention may be paid;",
            "pdf_page": 67
+          },
+          {
+           "id": "patents-1970/s159/2/ie/xiiia",
+           "kind": "subclause",
+           "number": "xiiia",
+           "text": "the manner of holding inquiry and imposing penalty under section 124A;",
+           "pdf_page": 67,
+           "amendment_notes": [
+            "Ins. by Act 18 of 2023, s. 2 and Sch. (w.e.f. 01-08-2024)."
+           ]
           }
-         ]
-        },
-        {
-         "id": "patents-1970/s159/2/xiiia",
-         "kind": "clause",
-         "number": "xiiia",
-         "text": "the manner of holding inquiry and imposing penalty under section 124A;",
-         "pdf_page": 67,
-         "amendment_notes": [
-          "Ins. by Act 18 of 2023, s. 2 and Sch. (w.e.f. 01-08-2024)."
          ]
         },
         {
@@ -8510,7 +8510,7 @@
      "kind": "section",
      "number": "163",
      "heading": "Amendment of Act 43 of 1958",
-     "text": "Omitted by The Patents (Amendment) Act, 2005 (15 of2005), s. 77 (w.e.f. 1-1-2005).",
+     "text": "Omitted by The Patents (Amendment) Act, 2005 (15 of 2005), s. 77 (w.e.f. 1-1-2005).",
      "pdf_page": 68,
      "status": "omitted"
     }

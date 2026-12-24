@@ -320,43 +320,43 @@
            "number": "ix",
            "text": "any agency, office or branch owned or controlled by any of the above persons mentioned in the preceding sub-clauses;",
            "pdf_page": 4
+          },
+          {
+           "id": "fugitive-economic-offenders-2018/s2/1/i/j",
+           "kind": "subclause",
+           "number": "j",
+           "text": "“prescribed” means prescribed by rules made under this Act;",
+           "pdf_page": 4
+          },
+          {
+           "id": "fugitive-economic-offenders-2018/s2/1/i/k",
+           "kind": "subclause",
+           "number": "k",
+           "text": "“proceeds of crime” means any property derived or obtained, directly or indirectly, by any person as a result of criminal activity relating to a Scheduled Offence, or the value of any such property, or where such property is taken or held outside the country, then the property equivalent in value held within the country or abroad;",
+           "pdf_page": 4
+          },
+          {
+           "id": "fugitive-economic-offenders-2018/s2/1/i/l",
+           "kind": "subclause",
+           "number": "l",
+           "text": "“Schedule” means the Schedule appended to this Act;",
+           "pdf_page": 4
+          },
+          {
+           "id": "fugitive-economic-offenders-2018/s2/1/i/m",
+           "kind": "subclause",
+           "number": "m",
+           "text": "“Scheduled Offence” means an offence specified in the Schedule, if the total value involved in such offence or offences is one hundred crore rupees or more;",
+           "pdf_page": 4
+          },
+          {
+           "id": "fugitive-economic-offenders-2018/s2/1/i/n",
+           "kind": "subclause",
+           "number": "n",
+           "text": "“Special Court” means a Court of Session designated as a Special Court under sub-section (1) of section 43 of the Prevention of Money-laundering Act, 2002 (15 of 2003).",
+           "pdf_page": 4
           }
          ]
-        },
-        {
-         "id": "fugitive-economic-offenders-2018/s2/1/j",
-         "kind": "clause",
-         "number": "j",
-         "text": "“prescribed” means prescribed by rules made under this Act;",
-         "pdf_page": 4
-        },
-        {
-         "id": "fugitive-economic-offenders-2018/s2/1/k",
-         "kind": "clause",
-         "number": "k",
-         "text": "“proceeds of crime” means any property derived or obtained, directly or indirectly, by any person as a result of criminal activity relating to a Scheduled Offence, or the value of any such property, or where such property is taken or held outside the country, then the property equivalent in value held within the country or abroad;",
-         "pdf_page": 4
-        },
-        {
-         "id": "fugitive-economic-offenders-2018/s2/1/l",
-         "kind": "clause",
-         "number": "l",
-         "text": "“Schedule” means the Schedule appended to this Act;",
-         "pdf_page": 4
-        },
-        {
-         "id": "fugitive-economic-offenders-2018/s2/1/m",
-         "kind": "clause",
-         "number": "m",
-         "text": "“Scheduled Offence” means an offence specified in the Schedule, if the total value involved in such offence or offences is one hundred crore rupees or more;",
-         "pdf_page": 4
-        },
-        {
-         "id": "fugitive-economic-offenders-2018/s2/1/n",
-         "kind": "clause",
-         "number": "n",
-         "text": "“Special Court” means a Court of Session designated as a Special Court under sub-section (1) of section 43 of the Prevention of Money-laundering Act, 2002 (15 of 2003).",
-         "pdf_page": 4
         }
        ]
       },
@@ -704,49 +704,51 @@
          "kind": "subclause",
          "number": "iv",
          "text": "is in possession of any property related to proceeds of crime, then, subject to any rules made in this behalf, he may authorise any officer subordinate to him to—",
-         "pdf_page": 6
-        },
-        {
-         "id": "fugitive-economic-offenders-2018/s8/1/a",
-         "kind": "clause",
-         "number": "a",
-         "text": "enter and search any building, place, vessel, vehicle or aircraft where he has reason to suspect that such records or proceeds of crime are kept;",
-         "pdf_page": 6
-        },
-        {
-         "id": "fugitive-economic-offenders-2018/s8/1/b",
-         "kind": "clause",
-         "number": "b",
-         "text": "break open the lock of any door, box, locker, safe, almirah or other receptacle for exercising the powers conferred by clause (a) where the keys thereof are not available;",
-         "pdf_page": 6
-        },
-        {
-         "id": "fugitive-economic-offenders-2018/s8/1/c",
-         "kind": "clause",
-         "number": "c",
-         "text": "seize any record or property found as a result of such search;",
-         "pdf_page": 6
-        },
-        {
-         "id": "fugitive-economic-offenders-2018/s8/1/d",
-         "kind": "clause",
-         "number": "d",
-         "text": "place marks of identification on such record or property, if required or make or cause to be made extracts or copies therefrom;",
-         "pdf_page": 6
-        },
-        {
-         "id": "fugitive-economic-offenders-2018/s8/1/e",
-         "kind": "clause",
-         "number": "e",
-         "text": "make a note or an inventory of such record or property; and",
-         "pdf_page": 6
-        },
-        {
-         "id": "fugitive-economic-offenders-2018/s8/1/f",
-         "kind": "clause",
-         "number": "f",
-         "text": "examine on oath any person, who is found to be in possession or control of any record or property, in respect of all matters relevant for the purposes of any investigation under this Act.",
-         "pdf_page": 6
+         "pdf_page": 6,
+         "children": [
+          {
+           "id": "fugitive-economic-offenders-2018/s8/1/iv/a",
+           "kind": "paragraph",
+           "number": "a",
+           "text": "enter and search any building, place, vessel, vehicle or aircraft where he has reason to suspect that such records or proceeds of crime are kept;",
+           "pdf_page": 6
+          },
+          {
+           "id": "fugitive-economic-offenders-2018/s8/1/iv/b",
+           "kind": "paragraph",
+           "number": "b",
+           "text": "break open the lock of any door, box, locker, safe, almirah or other receptacle for exercising the powers conferred by clause (a) where the keys thereof are not available;",
+           "pdf_page": 6
+          },
+          {
+           "id": "fugitive-economic-offenders-2018/s8/1/iv/c",
+           "kind": "paragraph",
+           "number": "c",
+           "text": "seize any record or property found as a result of such search;",
+           "pdf_page": 6
+          },
+          {
+           "id": "fugitive-economic-offenders-2018/s8/1/iv/d",
+           "kind": "paragraph",
+           "number": "d",
+           "text": "place marks of identification on such record or property, if required or make or cause to be made extracts or copies therefrom;",
+           "pdf_page": 6
+          },
+          {
+           "id": "fugitive-economic-offenders-2018/s8/1/iv/e",
+           "kind": "paragraph",
+           "number": "e",
+           "text": "make a note or an inventory of such record or property; and",
+           "pdf_page": 6
+          },
+          {
+           "id": "fugitive-economic-offenders-2018/s8/1/iv/f",
+           "kind": "paragraph",
+           "number": "f",
+           "text": "examine on oath any person, who is found to be in possession or control of any record or property, in respect of all matters relevant for the purposes of any investigation under this Act.",
+           "pdf_page": 6
+          }
+         ]
         }
        ]
       },

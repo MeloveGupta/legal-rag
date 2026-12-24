@@ -317,7 +317,7 @@
   {
    "id": "indian-partnership-1932/preamble",
    "kind": "preamble",
-   "text": "An Act to define and amend the law relating to partnership. WHEREAS it is expedient to define and amend the law relating to partnership; it ishereby enacted as follows:—",
+   "text": "An Act to define and amend the law relating to partnership. WHEREAS it is expedient to define and amend the law relating to partnership; it is hereby enacted as follows:—",
    "pdf_page": 6
   },
   {
@@ -1692,23 +1692,21 @@
          "kind": "clause",
          "number": "a",
          "text": "use the firm name,",
-         "pdf_page": 16,
-         "children": [
-          {
-           "id": "indian-partnership-1932/s55/2/a/c",
-           "kind": "subclause",
-           "number": "c",
-           "text": "represent himself as carrying on the business of the firm, or",
-           "pdf_page": 16
-          },
-          {
-           "id": "indian-partnership-1932/s55/2/a/c-2",
-           "kind": "subclause",
-           "number": "c",
-           "text": "solicit the custom of persons who were dealing with the firm before its dissolution.",
-           "pdf_page": 16
-          }
-         ]
+         "pdf_page": 16
+        },
+        {
+         "id": "indian-partnership-1932/s55/2/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "represent himself as carrying on the business of the firm, or",
+         "pdf_page": 16
+        },
+        {
+         "id": "indian-partnership-1932/s55/2/c-2",
+         "kind": "clause",
+         "number": "c",
+         "text": "solicit the custom of persons who were dealing with the firm before its dissolution.",
+         "pdf_page": 16
         }
        ]
       },
@@ -1735,7 +1733,7 @@
      "kind": "section",
      "number": "56",
      "heading": "Power to exempt from application of this Chapter",
-     "text": "TheState Government of any State may, by notification in the Official Gazette, direct that the provisions of this Chapter shall not apply to that State or to any part thereof specified in the notification.",
+     "text": "The State Government of any State may, by notification in the Official Gazette, direct that the provisions of this Chapter shall not apply to that State or to any part thereof specified in the notification.",
      "pdf_page": 16,
      "amendment_notes": [
       "Subs. by the A.O. 1937, for “G. G. in C.”.",
@@ -1834,7 +1832,7 @@
        "id": "indian-partnership-1932/s58/3",
        "kind": "subsection",
        "number": "3",
-       "text": "A firm name shall not contain any of the following words, namely:— “Crown”, “Emperor”, “Empress”, “Empire”, “Imperial”, “King”, “Queen”, “Royal”, orwords expressing or implying the sanction, approval or patronage of Government ,except when the State Government signifies its consent to the use of such words as part of the firm name by order in writing .",
+       "text": "A firm name shall not contain any of the following words, namely:— “Crown”, “Emperor”, “Empress”, “Empire”, “Imperial”, “King”, “Queen”, “Royal”, or words expressing or implying the sanction, approval or patronage of Government ,except when the State Government signifies its consent to the use of such words as part of the firm name by order in writing .",
        "pdf_page": 17,
        "amendment_notes": [
         "The words “the Crown or the Central Government or any Provincial” omitted by the A. O. 1950. The words “the CentralGovernment or any Provincial Government or the Crown Representative” were subs. by the A. O. 1937 for “the G. of I. or a L. G.”",
@@ -1890,7 +1888,7 @@
      "kind": "section",
      "number": "62",
      "heading": "Noting of changes in names and addresses of partners",
-     "text": "When anypartner in a registered firm alters his name or permanent address, an intimation of the alteration may be sent by any partner or agent of the firm to the Registrar, who shall deal with it in the manner provided in section 61.",
+     "text": "When any partner in a registered firm alters his name or permanent address, an intimation of the alteration may be sent by any partner or agent of the firm to the Registrar, who shall deal with it in the manner provided in section 61.",
      "pdf_page": 21
     },
     {
@@ -1904,7 +1902,7 @@
        "id": "indian-partnership-1932/s63/1",
        "kind": "subsection",
        "number": "1",
-       "text": "When a change occurs in the constitution of a registered firm any incoming, continuing or outgoingpartner, and when a registered firm is dissolved any person who was a partner immediately before the dissolution, or the agent of any such partner or person specially authorised in this behalf, may give notice to the Registrar of such change or dissolution, specifying the date thereof; and the Registrar shall make a record of the notice in theentry relating to the firm in the Register of Firms, and shall file the notice along with the statement relating to the firm filed under section 59.",
+       "text": "When a change occurs in the constitution of a registered firm any incoming, continuing or outgoingpartner, and when a registered firm is dissolved any person who was a partner immediately before the dissolution, or the agent of any such partner or person specially authorised in this behalf, may give notice to the Registrar of such change or dissolution, specifying the date thereof; and the Registrar shall make a record of the notice in the entry relating to the firm in the Register of Firms, and shall file the notice along with the statement relating to the firm filed under section 59.",
        "pdf_page": 21
       },
       {
@@ -2248,7 +2246,7 @@
      "kind": "section",
      "number": "73",
      "heading": "Repeals",
-     "text": "Rep. by the Repealing Act, 1938 (1 of1938), s. 2 and Sch.",
+     "text": "Rep. by the Repealing Act, 1938 (1 of 1938), s. 2 and Sch.",
      "pdf_page": 26,
      "status": "repealed"
     },

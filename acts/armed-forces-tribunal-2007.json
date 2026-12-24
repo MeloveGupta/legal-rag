@@ -395,35 +395,37 @@
          "kind": "subclause",
          "number": "iv",
          "text": "any other matter, whatsoever, but shall not include matters relating to—",
-         "pdf_page": 6
-        },
-        {
-         "id": "armed-forces-tribunal-2007/s3/o/i-2",
-         "kind": "subclause",
-         "number": "i",
-         "text": "orders issued under section 18 of the Army Act, 1950 (46 of 1950), sub-section (1) of section 15 of the Navy Act, 1957 (62 of 1957) and section 18 of the Air Force Act, 1950 (45 of 1950); and",
-         "pdf_page": 6
-        },
-        {
-         "id": "armed-forces-tribunal-2007/s3/o/ii-2",
-         "kind": "subclause",
-         "number": "ii",
-         "text": "transfers and postings including the change of place or unit on posting whether individually or as a part of unit, formation or ship in relation to the persons subject to the Army Act, 1950 (46 of 1950), the Navy Act, 1957 (62 of 1957) and the Air Force Act, 1950 (45 of 1950);",
-         "pdf_page": 6
-        },
-        {
-         "id": "armed-forces-tribunal-2007/s3/o/iii-2",
-         "kind": "subclause",
-         "number": "iii",
-         "text": "leave of any kind;",
-         "pdf_page": 6
-        },
-        {
-         "id": "armed-forces-tribunal-2007/s3/o/iv-2",
-         "kind": "subclause",
-         "number": "iv",
-         "text": "summary court-martial except where the punishment is of dismissal or imprisonment for more than three months;",
-         "pdf_page": 6
+         "pdf_page": 6,
+         "children": [
+          {
+           "id": "armed-forces-tribunal-2007/s3/o/iv/i",
+           "kind": "paragraph",
+           "number": "i",
+           "text": "orders issued under section 18 of the Army Act, 1950 (46 of 1950), sub-section (1) of section 15 of the Navy Act, 1957 (62 of 1957) and section 18 of the Air Force Act, 1950 (45 of 1950); and",
+           "pdf_page": 6
+          },
+          {
+           "id": "armed-forces-tribunal-2007/s3/o/iv/ii",
+           "kind": "paragraph",
+           "number": "ii",
+           "text": "transfers and postings including the change of place or unit on posting whether individually or as a part of unit, formation or ship in relation to the persons subject to the Army Act, 1950 (46 of 1950), the Navy Act, 1957 (62 of 1957) and the Air Force Act, 1950 (45 of 1950);",
+           "pdf_page": 6
+          },
+          {
+           "id": "armed-forces-tribunal-2007/s3/o/iv/iii",
+           "kind": "paragraph",
+           "number": "iii",
+           "text": "leave of any kind;",
+           "pdf_page": 6
+          },
+          {
+           "id": "armed-forces-tribunal-2007/s3/o/iv/iv",
+           "kind": "paragraph",
+           "number": "iv",
+           "text": "summary court-martial except where the punishment is of dismissal or imprisonment for more than three months;",
+           "pdf_page": 6
+          }
+         ]
         }
        ]
       },
@@ -953,7 +955,7 @@
          "id": "armed-forces-tribunal-2007/s15/4/c",
          "kind": "clause",
          "number": "c",
-         "text": "there was a material irregularity in the course of the trial resulting in miscarriage ofjustice, but, in any other case, may dismiss the appeal where the Tribunal considers that no miscarriage of justice is likely to be caused or has actually resulted to the appellant:",
+         "text": "there was a material irregularity in the course of the trial resulting in miscarriage of justice, but, in any other case, may dismiss the appeal where the Tribunal considers that no miscarriage of justice is likely to be caused or has actually resulted to the appellant:",
          "pdf_page": 9
         },
         {

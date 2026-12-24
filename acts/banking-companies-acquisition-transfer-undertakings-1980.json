@@ -525,44 +525,44 @@
          "kind": "subclause",
          "number": "i",
          "text": "The corresponding new bank shall, if so required by the Reserve Bank, act as agent of the Reserve Bank at all places in India where it has a branch, for—",
-         "pdf_page": 7
-        },
-        {
-         "id": "banking-companies-acquisition-transfer-undertakings-1980/s3/7/a",
-         "kind": "clause",
-         "number": "a",
-         "text": "paying, receiving, collecting and remitting money, bullion and securities on behalf of any Government in India; and",
-         "pdf_page": 7
-        },
-        {
-         "id": "banking-companies-acquisition-transfer-undertakings-1980/s3/7/b",
-         "kind": "clause",
-         "number": "b",
-         "text": "undertaking and transacting any other business which the Reserve Bank may from time to time entrust to it.",
          "pdf_page": 7,
          "children": [
           {
-           "id": "banking-companies-acquisition-transfer-undertakings-1980/s3/7/b/ii",
-           "kind": "subclause",
-           "number": "ii",
-           "text": "The terms and conditions on which any such agency business shall be carried on by the corresponding new bank on behalf of the Reserve Bank shall be such as may be agreed upon.",
+           "id": "banking-companies-acquisition-transfer-undertakings-1980/s3/7/i/a",
+           "kind": "paragraph",
+           "number": "a",
+           "text": "paying, receiving, collecting and remitting money, bullion and securities on behalf of any Government in India; and",
            "pdf_page": 7
           },
           {
-           "id": "banking-companies-acquisition-transfer-undertakings-1980/s3/7/b/iii",
-           "kind": "subclause",
-           "number": "iii",
-           "text": "If no agreement can be reached on any matter referred to in clause (ii), or if a dispute arises between the corresponding new bank and the Reserve Bank as to the interpretation of any agreement between them, the matter shall be referred to the Central Government and the decision of the Central Government thereon shall be final.",
-           "pdf_page": 7
-          },
-          {
-           "id": "banking-companies-acquisition-transfer-undertakings-1980/s3/7/b/iv",
-           "kind": "subclause",
-           "number": "iv",
-           "text": "The corresponding new bank may transact any business or perform any functions entrusted to it under clause (i), by itself or through any agent approved by the Reserve Bank.",
+           "id": "banking-companies-acquisition-transfer-undertakings-1980/s3/7/i/b",
+           "kind": "paragraph",
+           "number": "b",
+           "text": "undertaking and transacting any other business which the Reserve Bank may from time to time entrust to it.",
            "pdf_page": 7
           }
          ]
+        },
+        {
+         "id": "banking-companies-acquisition-transfer-undertakings-1980/s3/7/ii",
+         "kind": "subclause",
+         "number": "ii",
+         "text": "The terms and conditions on which any such agency business shall be carried on by the corresponding new bank on behalf of the Reserve Bank shall be such as may be agreed upon.",
+         "pdf_page": 7
+        },
+        {
+         "id": "banking-companies-acquisition-transfer-undertakings-1980/s3/7/iii",
+         "kind": "subclause",
+         "number": "iii",
+         "text": "If no agreement can be reached on any matter referred to in clause (ii), or if a dispute arises between the corresponding new bank and the Reserve Bank as to the interpretation of any agreement between them, the matter shall be referred to the Central Government and the decision of the Central Government thereon shall be final.",
+         "pdf_page": 7
+        },
+        {
+         "id": "banking-companies-acquisition-transfer-undertakings-1980/s3/7/iv",
+         "kind": "subclause",
+         "number": "iv",
+         "text": "The corresponding new bank may transact any business or perform any functions entrusted to it under clause (i), by itself or through any agent approved by the Reserve Bank.",
+         "pdf_page": 7
         }
        ]
       }
@@ -582,7 +582,7 @@
       {
        "id": "banking-companies-acquisition-transfer-undertakings-1980/s3a/proviso-1",
        "kind": "proviso",
-       "text": "Provided that nothing in this section shall apply to a depository in respect of shares held by it as a registered owner on behalfof the beneficial owners.",
+       "text": "Provided that nothing in this section shall apply to a depository in respect of shares held by it as a registered owner on behalf of the beneficial owners.",
        "pdf_page": 7,
        "amendment_notes": [
         "Ins. by Act 8 of 1997, s. 20 (w.e.f. 15-1-1997)."
@@ -762,7 +762,7 @@
        "id": "banking-companies-acquisition-transfer-undertakings-1980/s6/5",
        "kind": "subsection",
        "number": "5",
-       "text": "Any existing bank which omits or fails to exercise the option referred to in sub-section (2), within the time specified in sub- section (4), shall be deemed to have opted for payment in securities specified in sub-clause (i) ofclause (b) of sub-section (2).",
+       "text": "Any existing bank which omits or fails to exercise the option referred to in sub-section (2), within the time specified in sub- section (4), shall be deemed to have opted for payment in securities specified in sub-clause (i) of clause (b) of sub-section (2).",
        "pdf_page": 9
       },
       {
@@ -1052,7 +1052,7 @@
         {
          "id": "banking-companies-acquisition-transfer-undertakings-1980/s9/3/proviso-2",
          "kind": "proviso",
-         "text": "Provided further that in case the number of directors elected, on or before the commencement of the Banking Companies (Acquisition and Transfer of Undertakings) and Financial Institutions Laws (Amendment) Act, 2006, in a corresponding new bank exceed the number of directors specified in sub-clause (I) or sub-clause (II) or sub-clause (III), as the case may be, such excess number of directors elected before such commencement shall retire in such manner as may be specified in the scheme and such directors shall not be entitled to claim any compensation for the premature retirement of their term ofoffice.",
+         "text": "Provided further that in case the number of directors elected, on or before the commencement of the Banking Companies (Acquisition and Transfer of Undertakings) and Financial Institutions Laws (Amendment) Act, 2006, in a corresponding new bank exceed the number of directors specified in sub-clause (I) or sub-clause (II) or sub-clause (III), as the case may be, such excess number of directors elected before such commencement shall retire in such manner as may be specified in the scheme and such directors shall not be entitled to claim any compensation for the premature retirement of their term of office.",
          "pdf_page": 12
         }
        ]
@@ -1069,79 +1069,79 @@
          "kind": "paragraph",
          "number": "A",
          "text": "have special knowledge or practical experience in respect of one or more of the following matters, namely:—",
-         "pdf_page": 12
-        },
-        {
-         "id": "banking-companies-acquisition-transfer-undertakings-1980/s9/3a/i",
-         "kind": "subclause",
-         "number": "i",
-         "text": "agricultural and rural economy,",
-         "pdf_page": 12
-        },
-        {
-         "id": "banking-companies-acquisition-transfer-undertakings-1980/s9/3a/ii",
-         "kind": "subclause",
-         "number": "ii",
-         "text": "banking,",
-         "pdf_page": 12
-        },
-        {
-         "id": "banking-companies-acquisition-transfer-undertakings-1980/s9/3a/iii",
-         "kind": "subclause",
-         "number": "iii",
-         "text": "co-operation,",
-         "pdf_page": 12
-        },
-        {
-         "id": "banking-companies-acquisition-transfer-undertakings-1980/s9/3a/iv",
-         "kind": "subclause",
-         "number": "iv",
-         "text": "economics,",
-         "pdf_page": 12
-        },
-        {
-         "id": "banking-companies-acquisition-transfer-undertakings-1980/s9/3a/v",
-         "kind": "subclause",
-         "number": "v",
-         "text": "finance,",
-         "pdf_page": 12
-        },
-        {
-         "id": "banking-companies-acquisition-transfer-undertakings-1980/s9/3a/vi",
-         "kind": "subclause",
-         "number": "vi",
-         "text": "law,",
-         "pdf_page": 12
-        },
-        {
-         "id": "banking-companies-acquisition-transfer-undertakings-1980/s9/3a/vii",
-         "kind": "subclause",
-         "number": "vii",
-         "text": "small-scale industry,",
-         "pdf_page": 12
-        },
-        {
-         "id": "banking-companies-acquisition-transfer-undertakings-1980/s9/3a/viii",
-         "kind": "subclause",
-         "number": "viii",
-         "text": "any other matter the special knowledge of, and practical experience in, which would, in the opinion of the Reserve Bank, be useful to the corresponding new bank;",
          "pdf_page": 12,
          "children": [
           {
-           "id": "banking-companies-acquisition-transfer-undertakings-1980/s9/3a/viii/b",
+           "id": "banking-companies-acquisition-transfer-undertakings-1980/s9/3a/a/i",
            "kind": "paragraph",
-           "number": "B",
-           "text": "represent the interests of depositors; or",
+           "number": "i",
+           "text": "agricultural and rural economy,",
            "pdf_page": 12
           },
           {
-           "id": "banking-companies-acquisition-transfer-undertakings-1980/s9/3a/viii/c",
+           "id": "banking-companies-acquisition-transfer-undertakings-1980/s9/3a/a/ii",
            "kind": "paragraph",
-           "number": "C",
-           "text": "represent the interests of farmers, workers and artisans.",
+           "number": "ii",
+           "text": "banking,",
+           "pdf_page": 12
+          },
+          {
+           "id": "banking-companies-acquisition-transfer-undertakings-1980/s9/3a/a/iii",
+           "kind": "paragraph",
+           "number": "iii",
+           "text": "co-operation,",
+           "pdf_page": 12
+          },
+          {
+           "id": "banking-companies-acquisition-transfer-undertakings-1980/s9/3a/a/iv",
+           "kind": "paragraph",
+           "number": "iv",
+           "text": "economics,",
+           "pdf_page": 12
+          },
+          {
+           "id": "banking-companies-acquisition-transfer-undertakings-1980/s9/3a/a/v",
+           "kind": "paragraph",
+           "number": "v",
+           "text": "finance,",
+           "pdf_page": 12
+          },
+          {
+           "id": "banking-companies-acquisition-transfer-undertakings-1980/s9/3a/a/vi",
+           "kind": "paragraph",
+           "number": "vi",
+           "text": "law,",
+           "pdf_page": 12
+          },
+          {
+           "id": "banking-companies-acquisition-transfer-undertakings-1980/s9/3a/a/vii",
+           "kind": "paragraph",
+           "number": "vii",
+           "text": "small-scale industry,",
+           "pdf_page": 12
+          },
+          {
+           "id": "banking-companies-acquisition-transfer-undertakings-1980/s9/3a/a/viii",
+           "kind": "paragraph",
+           "number": "viii",
+           "text": "any other matter the special knowledge of, and practical experience in, which would, in the opinion of the Reserve Bank, be useful to the corresponding new bank;",
            "pdf_page": 12
           }
          ]
+        },
+        {
+         "id": "banking-companies-acquisition-transfer-undertakings-1980/s9/3a/b",
+         "kind": "paragraph",
+         "number": "B",
+         "text": "represent the interests of depositors; or",
+         "pdf_page": 12
+        },
+        {
+         "id": "banking-companies-acquisition-transfer-undertakings-1980/s9/3a/c",
+         "kind": "paragraph",
+         "number": "C",
+         "text": "represent the interests of farmers, workers and artisans.",
+         "pdf_page": 12
         }
        ]
       },
@@ -2174,7 +2174,7 @@
      "kind": "section",
      "number": "20",
      "heading": "Amendment of certain enactment",
-     "text": "Rep. by the Repealing and Amending Act, 1988 (19 of1988), s. 2 and the First Schedule (w.e.f. 31-3-1988).",
+     "text": "Rep. by the Repealing and Amending Act, 1988 (19 of 1988), s. 2 and the First Schedule (w.e.f. 31-3-1988).",
      "pdf_page": 21,
      "status": "repealed"
     },

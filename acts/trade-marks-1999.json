@@ -222,7 +222,7 @@
   },
   {
    "number": "45",
-   "heading": "Registration ofassignments and transmissions"
+   "heading": "Registration of assignments and transmissions"
   },
   {
    "number": "46",
@@ -796,7 +796,7 @@
          "id": "trade-marks-1999/s2/1/g",
          "kind": "clause",
          "number": "g",
-         "text": "“collective mark” means a trade mark distinguishing the goods or services of members of an association of persons (not being a partnership within the meaning of the Indian Partnership Act, 1932 (9 of 1932) which is the proprietor ofthe mark from those of others;",
+         "text": "“collective mark” means a trade mark distinguishing the goods or services of members of an association of persons (not being a partnership within the meaning of the Indian Partnership Act, 1932 (9 of 1932) which is the proprietor of the mark from those of others;",
          "pdf_page": 8
         },
         {
@@ -839,53 +839,55 @@
            "kind": "paragraph",
            "number": "IV",
            "text": "any marks or arrangement or combination thereof when applied—",
-           "pdf_page": 9
-          }
-         ]
-        },
-        {
-         "id": "trade-marks-1999/s2/1/a",
-         "kind": "clause",
-         "number": "a",
-         "text": "to goods in such a manner as to be likely to lead persons to believe that the goods are the manufacture or merchandise of some person other than the person whose merchandise or manufacture they really are;",
-         "pdf_page": 9
-        },
-        {
-         "id": "trade-marks-1999/s2/1/b-2",
-         "kind": "clause",
-         "number": "b",
-         "text": "in relation to services in such a manner as to be likely to lead persons to believe that the services are provided or rendered by some person other than the person whose services they really are; or",
-         "pdf_page": 9,
-         "children": [
+           "pdf_page": 9,
+           "children": [
+            {
+             "id": "trade-marks-1999/s2/1/i/iv/a",
+             "kind": "paragraph",
+             "number": "a",
+             "text": "to goods in such a manner as to be likely to lead persons to believe that the goods are the manufacture or merchandise of some person other than the person whose merchandise or manufacture they really are;",
+             "pdf_page": 9
+            },
+            {
+             "id": "trade-marks-1999/s2/1/i/iv/b",
+             "kind": "paragraph",
+             "number": "b",
+             "text": "in relation to services in such a manner as to be likely to lead persons to believe that the services are provided or rendered by some person other than the person whose services they really are; or",
+             "pdf_page": 9
+            }
+           ]
+          },
           {
-           "id": "trade-marks-1999/s2/1/b-2/v",
+           "id": "trade-marks-1999/s2/1/i/v",
            "kind": "paragraph",
            "number": "V",
            "text": "any false name or initials of a person applied to goods or services in such manner as if such name or initials were a trade description in any case where the name or initials—",
-           "pdf_page": 9
+           "pdf_page": 9,
+           "children": [
+            {
+             "id": "trade-marks-1999/s2/1/i/v/a",
+             "kind": "paragraph",
+             "number": "a",
+             "text": "is or are not a trade mark or part of a trade mark; and",
+             "pdf_page": 9
+            },
+            {
+             "id": "trade-marks-1999/s2/1/i/v/b",
+             "kind": "paragraph",
+             "number": "b",
+             "text": "is or are identical with or deceptively similar to the name or initials of a person carrying on business in connection with goods or services of the same description or both and who has not authorised the use of such name or initials; and",
+             "pdf_page": 9
+            },
+            {
+             "id": "trade-marks-1999/s2/1/i/v/c",
+             "kind": "paragraph",
+             "number": "c",
+             "text": "is or are either the name or initials of a fictitious person or some person not bona fide carrying on business in connection with such goods or services, and the fact that a trade description is a trade mark or part of a trade mark shall not prevent such trade description being a false trade description within the meaning of this Act;",
+             "pdf_page": 9
+            }
+           ]
           }
          ]
-        },
-        {
-         "id": "trade-marks-1999/s2/1/a-2",
-         "kind": "clause",
-         "number": "a",
-         "text": "is or are not a trade mark or part of a trade mark; and",
-         "pdf_page": 9
-        },
-        {
-         "id": "trade-marks-1999/s2/1/b-3",
-         "kind": "clause",
-         "number": "b",
-         "text": "is or are identical with or deceptively similar to the name or initials of a person carrying on business in connection with goods or services of the same description or both and who has not authorised the use of such name or initials; and",
-         "pdf_page": 9
-        },
-        {
-         "id": "trade-marks-1999/s2/1/c-2",
-         "kind": "clause",
-         "number": "c",
-         "text": "is or are either the name or initials of a fictitious person or some person not bona fide carrying on business in connection with such goods or services, and the fact that a trade description is a trade mark or part of a trade mark shall not prevent such trade description being a false trade description within the meaning of this Act;",
-         "pdf_page": 9
         },
         {
          "id": "trade-marks-1999/s2/1/j",
@@ -895,16 +897,14 @@
          "pdf_page": 9,
          "amendment_notes": [
           "Cls. (k) and (n) omitted by Act 33 of 2021, s. 21 (w.e.f. 4-4-2021)."
-         ],
-         "children": [
-          {
-           "id": "trade-marks-1999/s2/1/j/l",
-           "kind": "subclause",
-           "number": "l",
-           "text": "“limitations” (with its grammatical variations) means any limitation of the exclusive right to the use of a trade mark given by the registration of a person as proprietor thereof, including limitations of that right as to mode or area of use within India or outside India;",
-           "pdf_page": 9
-          }
          ]
+        },
+        {
+         "id": "trade-marks-1999/s2/1/l",
+         "kind": "clause",
+         "number": "l",
+         "text": "“limitations” (with its grammatical variations) means any limitation of the exclusive right to the use of a trade mark given by the registration of a person as proprietor thereof, including limitations of that right as to mode or area of use within India or outside India;",
+         "pdf_page": 9
         },
         {
          "id": "trade-marks-1999/s2/1/m",
@@ -949,74 +949,76 @@
            "kind": "subclause",
            "number": "i",
            "text": "by a registered user of the trade mark in relation to goods or services—",
-           "pdf_page": 9
-          }
-         ]
-        },
-        {
-         "id": "trade-marks-1999/s2/1/a-3",
-         "kind": "clause",
-         "number": "a",
-         "text": "with which he is connected in the course of trade; and",
-         "pdf_page": 9
-        },
-        {
-         "id": "trade-marks-1999/s2/1/b-4",
-         "kind": "clause",
-         "number": "b",
-         "text": "in respect of which the trade mark remains registered for the time being; and",
-         "pdf_page": 9
-        },
-        {
-         "id": "trade-marks-1999/s2/1/c-3",
-         "kind": "clause",
-         "number": "c",
-         "text": "for which he is registered as registered user; and",
-         "pdf_page": 9
-        },
-        {
-         "id": "trade-marks-1999/s2/1/d",
-         "kind": "clause",
-         "number": "d",
-         "text": "which complies with any conditions or limitations to which the registration of registered user is subject; or",
-         "pdf_page": 9,
-         "children": [
+           "pdf_page": 9,
+           "children": [
+            {
+             "id": "trade-marks-1999/s2/1/r/i/a",
+             "kind": "paragraph",
+             "number": "a",
+             "text": "with which he is connected in the course of trade; and",
+             "pdf_page": 9
+            },
+            {
+             "id": "trade-marks-1999/s2/1/r/i/b",
+             "kind": "paragraph",
+             "number": "b",
+             "text": "in respect of which the trade mark remains registered for the time being; and",
+             "pdf_page": 9
+            },
+            {
+             "id": "trade-marks-1999/s2/1/r/i/c",
+             "kind": "paragraph",
+             "number": "c",
+             "text": "for which he is registered as registered user; and",
+             "pdf_page": 9
+            },
+            {
+             "id": "trade-marks-1999/s2/1/r/i/d",
+             "kind": "paragraph",
+             "number": "d",
+             "text": "which complies with any conditions or limitations to which the registration of registered user is subject; or",
+             "pdf_page": 9
+            }
+           ]
+          },
           {
-           "id": "trade-marks-1999/s2/1/d/ii",
+           "id": "trade-marks-1999/s2/1/r/ii",
            "kind": "subclause",
            "number": "ii",
            "text": "by a person other than the registered proprietor and registered user in relation to goods or services—",
-           "pdf_page": 9
+           "pdf_page": 9,
+           "children": [
+            {
+             "id": "trade-marks-1999/s2/1/r/ii/a",
+             "kind": "paragraph",
+             "number": "a",
+             "text": "with which he is connected in the course of trade; and",
+             "pdf_page": 9
+            },
+            {
+             "id": "trade-marks-1999/s2/1/r/ii/b",
+             "kind": "paragraph",
+             "number": "b",
+             "text": "in respect of which the trade mark remains registered for the time being; and",
+             "pdf_page": 10
+            },
+            {
+             "id": "trade-marks-1999/s2/1/r/ii/c",
+             "kind": "paragraph",
+             "number": "c",
+             "text": "by consent of such registered proprietor in a written agreement; and",
+             "pdf_page": 10
+            },
+            {
+             "id": "trade-marks-1999/s2/1/r/ii/d",
+             "kind": "paragraph",
+             "number": "d",
+             "text": "which complies with any conditions or limitations to which such user is subject and to which the registration of the trade mark is subject;",
+             "pdf_page": 10
+            }
+           ]
           }
          ]
-        },
-        {
-         "id": "trade-marks-1999/s2/1/a-4",
-         "kind": "clause",
-         "number": "a",
-         "text": "with which he is connected in the course of trade; and",
-         "pdf_page": 9
-        },
-        {
-         "id": "trade-marks-1999/s2/1/b-5",
-         "kind": "clause",
-         "number": "b",
-         "text": "in respect of which the trade mark remains registered for the time being; and",
-         "pdf_page": 10
-        },
-        {
-         "id": "trade-marks-1999/s2/1/c-4",
-         "kind": "clause",
-         "number": "c",
-         "text": "by consent of such registered proprietor in a written agreement; and",
-         "pdf_page": 10
-        },
-        {
-         "id": "trade-marks-1999/s2/1/d-2",
-         "kind": "clause",
-         "number": "d",
-         "text": "which complies with any conditions or limitations to which such user is subject and to which the registration of the trade mark is subject;",
-         "pdf_page": 10
         },
         {
          "id": "trade-marks-1999/s2/1/s",
@@ -1154,30 +1156,32 @@
            "kind": "subclause",
            "number": "viii",
            "text": "as to any goods being the subject of an existing patent, privilege or copyright, and includes—",
-           "pdf_page": 10
+           "pdf_page": 10,
+           "children": [
+            {
+             "id": "trade-marks-1999/s2/1/za/viii/a",
+             "kind": "paragraph",
+             "number": "a",
+             "text": "any description as to the use of any mark which according to the custom of the trade is commonly taken to be an indication of any of the above matters;",
+             "pdf_page": 10
+            },
+            {
+             "id": "trade-marks-1999/s2/1/za/viii/b",
+             "kind": "paragraph",
+             "number": "b",
+             "text": "the description as to any imported goods contained in any bill of entry or shipping bill;",
+             "pdf_page": 10
+            },
+            {
+             "id": "trade-marks-1999/s2/1/za/viii/c",
+             "kind": "paragraph",
+             "number": "c",
+             "text": "any other description which is likely to be misunderstood or mistaken for all or any of the said matters;",
+             "pdf_page": 11
+            }
+           ]
           }
          ]
-        },
-        {
-         "id": "trade-marks-1999/s2/1/a-5",
-         "kind": "clause",
-         "number": "a",
-         "text": "any description as to the use of any mark which according to the custom of the trade is commonly taken to be an indication of any of the above matters;",
-         "pdf_page": 10
-        },
-        {
-         "id": "trade-marks-1999/s2/1/b-6",
-         "kind": "clause",
-         "number": "b",
-         "text": "the description as to any imported goods contained in any bill of entry or shipping bill;",
-         "pdf_page": 10
-        },
-        {
-         "id": "trade-marks-1999/s2/1/c-5",
-         "kind": "clause",
-         "number": "c",
-         "text": "any other description which is likely to be misunderstood or mistaken for all or any of the said matters;",
-         "pdf_page": 11
         },
         {
          "id": "trade-marks-1999/s2/1/zb",
@@ -1842,37 +1846,37 @@
          "kind": "subclause",
          "number": "iv",
          "text": "that the trade mark—",
-         "pdf_page": 15
-        },
-        {
-         "id": "trade-marks-1999/s11/9/a",
-         "kind": "clause",
-         "number": "a",
-         "text": "is well-known in; or",
-         "pdf_page": 15
-        },
-        {
-         "id": "trade-marks-1999/s11/9/b",
-         "kind": "clause",
-         "number": "b",
-         "text": "has been registered in; or",
-         "pdf_page": 15
-        },
-        {
-         "id": "trade-marks-1999/s11/9/c",
-         "kind": "clause",
-         "number": "c",
-         "text": "in respect of which an application for registration has been filed in, any jurisdiction other than India; or",
          "pdf_page": 15,
          "children": [
           {
-           "id": "trade-marks-1999/s11/9/c/v",
-           "kind": "subclause",
-           "number": "v",
-           "text": "that the trade mark is well-known to the public at large in India.",
+           "id": "trade-marks-1999/s11/9/iv/a",
+           "kind": "paragraph",
+           "number": "a",
+           "text": "is well-known in; or",
+           "pdf_page": 15
+          },
+          {
+           "id": "trade-marks-1999/s11/9/iv/b",
+           "kind": "paragraph",
+           "number": "b",
+           "text": "has been registered in; or",
+           "pdf_page": 15
+          },
+          {
+           "id": "trade-marks-1999/s11/9/iv/c",
+           "kind": "paragraph",
+           "number": "c",
+           "text": "in respect of which an application for registration has been filed in, any jurisdiction other than India; or",
            "pdf_page": 15
           }
          ]
+        },
+        {
+         "id": "trade-marks-1999/s11/9/v",
+         "kind": "subclause",
+         "number": "v",
+         "text": "that the trade mark is well-known to the public at large in India.",
+         "pdf_page": 15
         }
        ]
       },
@@ -2141,7 +2145,7 @@
        "id": "trade-marks-1999/s18/3",
        "kind": "subsection",
        "number": "3",
-       "text": "Every application under sub-section (1) shall be filed in the office of the Trade Marks Registry within whose territorial limits the principal place of business in India of the applicant or in the case of joint applicants the principal place of business in India of the applicant whose name is first mentioned in the application as having a place ofbusiness in India, is situate:",
+       "text": "Every application under sub-section (1) shall be filed in the office of the Trade Marks Registry within whose territorial limits the principal place of business in India of the applicant or in the case of joint applicants the principal place of business in India of the applicant whose name is first mentioned in the application as having a place of business in India, is situate:",
        "pdf_page": 17,
        "children": [
         {
@@ -2943,7 +2947,7 @@
        "id": "trade-marks-1999/s34/b",
        "kind": "clause",
        "number": "b",
-       "text": "to the date of registration of the first-mentioned trade mark in respect of those goods or services in the name of the proprietor ofa predecessor in title of his; whichever is the earlier, and the Registrar shall not refuse (on such use being proved) to register the second mentioned trade mark by reason only of the registration of the first-mentioned trade mark.",
+       "text": "to the date of registration of the first-mentioned trade mark in respect of those goods or services in the name of the proprietor of a predecessor in title of his; whichever is the earlier, and the Registrar shall not refuse (on such use being proved) to register the second mentioned trade mark by reason only of the registration of the first-mentioned trade mark.",
        "pdf_page": 23
       }
      ]
@@ -3288,7 +3292,7 @@
        "id": "trade-marks-1999/s36f/1",
        "kind": "subsection",
        "number": "1",
-       "text": "From the date of the international registration of a trade mark where India has been designated or the date of the recording in the register of the International Bureau about the extension ofthe protection resulting from an international registration of a trade mark to India, the protection of the trade mark in India shall be the same as if the trade mark had been registered in India.",
+       "text": "From the date of the international registration of a trade mark where India has been designated or the date of the recording in the register of the International Bureau about the extension of the protection resulting from an international registration of a trade mark to India, the protection of the trade mark in India shall be the same as if the trade mark had been registered in India.",
        "pdf_page": 26
       },
       {
@@ -4000,14 +4004,7 @@
        "id": "trade-marks-1999/s55/3",
        "kind": "subsection",
        "number": "3",
-       "text": "Notwithstanding anything in section 32, the use of part of the registered trade mark in sub-section",
-       "pdf_page": 32
-      },
-      {
-       "id": "trade-marks-1999/s55/2-2",
-       "kind": "subsection",
-       "number": "2",
-       "text": "shall not be conclusive as to its evidence of distinctiveness for any purpose under this Act.",
+       "text": "Notwithstanding anything in section 32, the use of part of the registered trade mark in sub-section (2) shall not be conclusive as to its evidence of distinctiveness for any purpose under this Act.",
        "pdf_page": 32
       }
      ]
@@ -4657,7 +4654,7 @@
        "id": "trade-marks-1999/s78/2",
        "kind": "subsection",
        "number": "2",
-       "text": "The exclusive right to the use of a certification trade mark given under sub-section (1) shall be subject to any conditions and limitations to which the registration is subject. [CHAPTER X.—SPECIAL PROVISIONS FOR TEXTILE GOODS.]—Omitted by the Trade Marks (Amendment) Act, 2010 (40 of2010), s. 7 (w.e.f. 8-7-2013).",
+       "text": "The exclusive right to the use of a certification trade mark given under sub-section (1) shall be subject to any conditions and limitations to which the registration is subject. [CHAPTER X.—SPECIAL PROVISIONS FOR TEXTILE GOODS.]—Omitted by the Trade Marks (Amendment) Act, 2010 (40 of 2010), s. 7 (w.e.f. 8-7-2013).",
        "pdf_page": 36
       }
      ]
@@ -4712,7 +4709,7 @@
      "kind": "section",
      "number": "83",
      "heading": "Establishment of Appellate Board",
-     "text": "Omitted by The Tribunal Reforms Act, 2021 (33 of2021), s. 21 (w.e.f. 4-4-2021).",
+     "text": "Omitted by The Tribunal Reforms Act, 2021 (33 of 2021), s. 21 (w.e.f. 4-4-2021).",
      "pdf_page": 37,
      "status": "omitted"
     },
@@ -4843,7 +4840,7 @@
      "kind": "section",
      "number": "92",
      "heading": "Procedure and powers of Appellate Board",
-     "text": "Omitted by The Tribunal Reforms Act, 2021 (33 of2021), s. 21 (w.e.f. 4-4-2021).",
+     "text": "Omitted by The Tribunal Reforms Act, 2021 (33 of 2021), s. 21 (w.e.f. 4-4-2021).",
      "pdf_page": 37,
      "status": "omitted"
     },
@@ -4872,7 +4869,7 @@
      "kind": "section",
      "number": "95",
      "heading": "Conditions as to making of interim orders",
-     "text": "Omitted by The Tribunal Reforms Act, 2021 (33 of2021), s. 21 (w.e.f. 4-4-2021).",
+     "text": "Omitted by The Tribunal Reforms Act, 2021 (33 of 2021), s. 21 (w.e.f. 4-4-2021).",
      "pdf_page": 37,
      "status": "omitted"
     },
@@ -4880,7 +4877,7 @@
      "id": "trade-marks-1999/s96",
      "kind": "section",
      "number": "96",
-     "heading": "Power ofChairperson to transfer cases from one Bench to another",
+     "heading": "Power of Chairperson to transfer cases from one Bench to another",
      "text": "Omitted by s. 21, ibid. (w.e.f. 4-4-2021).",
      "pdf_page": 37,
      "status": "omitted"
@@ -4989,7 +4986,7 @@
      "kind": "section",
      "number": "99",
      "heading": "Costs of Registrar in proceedings before Appellate Board",
-     "text": "Omitted by The Tribunals Reforms Act, 2021 (33 of2021), s. 21 (w.e.f. 4-4-2021).",
+     "text": "Omitted by The Tribunals Reforms Act, 2021 (33 of 2021), s. 21 (w.e.f. 4-4-2021).",
      "pdf_page": 38,
      "status": "omitted"
     },
@@ -5269,7 +5266,7 @@
      "kind": "section",
      "number": "106",
      "heading": "Penalty for removing piece goods, etc., contrary to section 81",
-     "text": "Omitted by The Jan Vishwas (Amendment of Provisions) Act, 2023 (18 of2023), s. 2 and Sch., (w.e.f. 1-8-2024).",
+     "text": "Omitted by The Jan Vishwas (Amendment of Provisions) Act, 2023 (18 of 2023), s. 2 and Sch., (w.e.f. 1-8-2024).",
      "pdf_page": 40,
      "status": "omitted"
     },
@@ -5364,7 +5361,7 @@
      "kind": "section",
      "number": "108",
      "heading": "Penalty for improperly describing a place of business as connected with the Trade Marks Office",
-     "text": "Omitted by The Jan Vishwas (Amendment of Provisions) Act, 2023 (18 of2023), s. 2 and Sch., (w.e.f. 1-8-2024).",
+     "text": "Omitted by The Jan Vishwas (Amendment of Provisions) Act, 2023 (18 of 2023), s. 2 and Sch., (w.e.f. 1-8-2024).",
      "pdf_page": 41,
      "status": "omitted"
     },
@@ -5412,7 +5409,7 @@
        "id": "trade-marks-1999/s111/1",
        "kind": "subsection",
        "number": "1",
-       "text": "Where a person is convicted of an offence under section 103 or section 104 or section 105 or is acquitted of an offence under section 103 or section 104 on proof that he acted without intent to defraud, or under section 104 on proof of the matters specified in clause (a), clause (b) or clause (c) of that section, the court convicting or acquitting him may direct the forfeiture to Government of all goods and things by means of, or in relation to, which the offence has been committed, or but for such proofas aforesaid would have been committed.",
+       "text": "Where a person is convicted of an offence under section 103 or section 104 or section 105 or is acquitted of an offence under section 103 or section 104 on proof that he acted without intent to defraud, or under section 104 on proof of the matters specified in clause (a), clause (b) or clause (c) of that section, the court convicting or acquitting him may direct the forfeiture to Government of all goods and things by means of, or in relation to, which the offence has been committed, or but for such proof as aforesaid would have been committed.",
        "pdf_page": 41
       },
       {
@@ -6472,7 +6469,7 @@
        "id": "trade-marks-1999/s147/d",
        "kind": "clause",
        "number": "d",
-       "text": "an index ofthe names of registered users.",
+       "text": "an index of the names of registered users.",
        "pdf_page": 49
       }
      ]
@@ -6694,7 +6691,7 @@
        "id": "trade-marks-1999/s155/c",
        "kind": "clause",
        "number": "c",
-       "text": "to apply for registration or be registered as a registered user ofa trade mark under section 49.",
+       "text": "to apply for registration or be registered as a registered user of a trade mark under section 49.",
        "pdf_page": 51
       }
      ]
@@ -6819,7 +6816,7 @@
         },
         {
          "id": "trade-marks-1999/s157/2/ixa",
-         "kind": "clause",
+         "kind": "subclause",
          "number": "ixa",
          "text": "the time within which the international application is to be forwarded to the International Bureau and the manner of certifying the particulars by the Registrar under sub-section (4) of section 36D;",
          "pdf_page": 52,
@@ -6846,37 +6843,35 @@
          "kind": "clause",
          "number": "ixd",
          "text": "the manner of advertising the international registration and the time within which the international registration shall be advertised under sub-section (3) of section 36E;",
-         "pdf_page": 52,
-         "children": [
-          {
-           "id": "trade-marks-1999/s157/2/ixd/x",
-           "kind": "subclause",
-           "number": "x",
-           "text": "the manner of submitting statement of cases under sub-section (2) of section 40;",
-           "pdf_page": 52
-          },
-          {
-           "id": "trade-marks-1999/s157/2/ixd/xi",
-           "kind": "subclause",
-           "number": "xi",
-           "text": "the manner of making an application by the proprietor ofa trade mark under section 41;",
-           "pdf_page": 52
-          },
-          {
-           "id": "trade-marks-1999/s157/2/ixd/xii",
-           "kind": "subclause",
-           "number": "xii",
-           "text": "the manner of making an application for assignment or transmission of a certification trade mark under section 43;",
-           "pdf_page": 52
-          },
-          {
-           "id": "trade-marks-1999/s157/2/ixd/xiii",
-           "kind": "subclause",
-           "number": "xiii",
-           "text": "the manner of making an application to the Registrar to register title under sub-section (1) of section 45;",
-           "pdf_page": 52
-          }
-         ]
+         "pdf_page": 52
+        },
+        {
+         "id": "trade-marks-1999/s157/2/x",
+         "kind": "clause",
+         "number": "x",
+         "text": "the manner of submitting statement of cases under sub-section (2) of section 40;",
+         "pdf_page": 52
+        },
+        {
+         "id": "trade-marks-1999/s157/2/xi",
+         "kind": "clause",
+         "number": "xi",
+         "text": "the manner of making an application by the proprietor of a trade mark under section 41;",
+         "pdf_page": 52
+        },
+        {
+         "id": "trade-marks-1999/s157/2/xii",
+         "kind": "clause",
+         "number": "xii",
+         "text": "the manner of making an application for assignment or transmission of a certification trade mark under section 43;",
+         "pdf_page": 52
+        },
+        {
+         "id": "trade-marks-1999/s157/2/xiii",
+         "kind": "clause",
+         "number": "xiii",
+         "text": "the manner of making an application to the Registrar to register title under sub-section (1) of section 45;",
+         "pdf_page": 52
         },
         {
          "id": "trade-marks-1999/s157/2/xiiia",
@@ -7163,35 +7158,39 @@
        "kind": "paragraph",
        "number": "II",
        "text": "In section 22, in sub-section (1),—",
-       "pdf_page": 55
-      },
-      {
-       "id": "trade-marks-1999/sch1/3/i",
-       "kind": "subclause",
-       "number": "i",
-       "text": "for the portion beginning with “if, through” and ending with “the first-mentioned company—” the following shall be substituted, namely:— “If, through inadvertence or otherwise, a company on its first registration or on its registration by a new name, is registered by a name which,—",
-       "pdf_page": 55
-      },
-      {
-       "id": "trade-marks-1999/sch1/3/i-2",
-       "kind": "subclause",
-       "number": "i",
-       "text": "in the opinion of the Central Government, is identical with, or too nearly resembles, the name by which a company in existence has been previously registered, whether under this Act or any previous companies law, the first mentioned company, or",
-       "pdf_page": 55
-      },
-      {
-       "id": "trade-marks-1999/sch1/3/ii-2",
-       "kind": "subclause",
-       "number": "ii",
-       "text": "on an application by a registered proprietor of a trade mark, is in the opinion of the Central Government identical with, or too nearly resembles, a registered trade mark of such proprietor under the Trade Marks Act, 1999, such company,—”;",
-       "pdf_page": 55
-      },
-      {
-       "id": "trade-marks-1999/sch1/3/ii-3",
-       "kind": "subclause",
-       "number": "ii",
-       "text": "the following proviso shall be added, namely:— “Provided that no application under clause (ii) made by a registered proprietor of a trade mark after five years of coming to notice of registration of the company shall be considered by the Central Government.”.",
-       "pdf_page": 55
+       "pdf_page": 55,
+       "children": [
+        {
+         "id": "trade-marks-1999/sch1/3/ii/i",
+         "kind": "paragraph",
+         "number": "i",
+         "text": "for the portion beginning with “if, through” and ending with “the first-mentioned company—” the following shall be substituted, namely:— “If, through inadvertence or otherwise, a company on its first registration or on its registration by a new name, is registered by a name which,—",
+         "pdf_page": 55,
+         "children": [
+          {
+           "id": "trade-marks-1999/sch1/3/ii/i/i",
+           "kind": "paragraph",
+           "number": "i",
+           "text": "in the opinion of the Central Government, is identical with, or too nearly resembles, the name by which a company in existence has been previously registered, whether under this Act or any previous companies law, the first mentioned company, or",
+           "pdf_page": 55
+          },
+          {
+           "id": "trade-marks-1999/sch1/3/ii/i/ii",
+           "kind": "paragraph",
+           "number": "ii",
+           "text": "on an application by a registered proprietor of a trade mark, is in the opinion of the Central Government identical with, or too nearly resembles, a registered trade mark of such proprietor under the Trade Marks Act, 1999, such company,—”;",
+           "pdf_page": 55
+          }
+         ]
+        },
+        {
+         "id": "trade-marks-1999/sch1/3/ii/ii",
+         "kind": "paragraph",
+         "number": "ii",
+         "text": "the following proviso shall be added, namely:— “Provided that no application under clause (ii) made by a registered proprietor of a trade mark after five years of coming to notice of registration of the company shall be considered by the Central Government.”.",
+         "pdf_page": 55
+        }
+       ]
       }
      ]
     }

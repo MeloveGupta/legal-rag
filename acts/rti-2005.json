@@ -303,86 +303,90 @@
        "kind": "clause",
        "number": "h",
        "text": "“public authority” means any authority or body or institution of self- government established or constituted—",
-       "pdf_page": 6
-      },
-      {
-       "id": "rti-2005/s2/a-2",
-       "kind": "clause",
-       "number": "a",
-       "text": "by or under the Constitution;",
-       "pdf_page": 6
-      },
-      {
-       "id": "rti-2005/s2/b-2",
-       "kind": "clause",
-       "number": "b",
-       "text": "by any other law made by Parliament;",
-       "pdf_page": 6
-      },
-      {
-       "id": "rti-2005/s2/c-2",
-       "kind": "clause",
-       "number": "c",
-       "text": "by any other law made by State Legislature;",
-       "pdf_page": 6
-      },
-      {
-       "id": "rti-2005/s2/d-2",
-       "kind": "clause",
-       "number": "d",
-       "text": "by notification issued or order made by the appropriate Government, and includes any—",
        "pdf_page": 6,
        "children": [
         {
-         "id": "rti-2005/s2/d-2/i",
-         "kind": "subclause",
-         "number": "i",
-         "text": "body owned, controlled or substantially financed;",
+         "id": "rti-2005/s2/h/a",
+         "kind": "paragraph",
+         "number": "a",
+         "text": "by or under the Constitution;",
          "pdf_page": 6
         },
         {
-         "id": "rti-2005/s2/d-2/ii",
-         "kind": "subclause",
-         "number": "ii",
-         "text": "non-Government organisation substantially financed, directly or indirectly by funds provided by the appropriate Government;",
+         "id": "rti-2005/s2/h/b",
+         "kind": "paragraph",
+         "number": "b",
+         "text": "by any other law made by Parliament;",
          "pdf_page": 6
         },
         {
-         "id": "rti-2005/s2/d-2/i-2",
-         "kind": "subclause",
-         "number": "i",
-         "text": "“record” includes—",
+         "id": "rti-2005/s2/h/c",
+         "kind": "paragraph",
+         "number": "c",
+         "text": "by any other law made by State Legislature;",
          "pdf_page": 6
+        },
+        {
+         "id": "rti-2005/s2/h/d",
+         "kind": "paragraph",
+         "number": "d",
+         "text": "by notification issued or order made by the appropriate Government, and includes any—",
+         "pdf_page": 6,
+         "children": [
+          {
+           "id": "rti-2005/s2/h/d/i",
+           "kind": "paragraph",
+           "number": "i",
+           "text": "body owned, controlled or substantially financed;",
+           "pdf_page": 6
+          },
+          {
+           "id": "rti-2005/s2/h/d/ii",
+           "kind": "paragraph",
+           "number": "ii",
+           "text": "non-Government organisation substantially financed, directly or indirectly by funds provided by the appropriate Government;",
+           "pdf_page": 6
+          }
+         ]
         }
        ]
       },
       {
-       "id": "rti-2005/s2/a-3",
+       "id": "rti-2005/s2/i",
        "kind": "clause",
-       "number": "a",
-       "text": "any document, manuscript and file;",
-       "pdf_page": 6
-      },
-      {
-       "id": "rti-2005/s2/b-3",
-       "kind": "clause",
-       "number": "b",
-       "text": "any microfilm, microfiche and facsimile copy of a document;",
-       "pdf_page": 6
-      },
-      {
-       "id": "rti-2005/s2/c-3",
-       "kind": "clause",
-       "number": "c",
-       "text": "any reproduction of image or images embodied in such microfilm (whether enlarged or not); and",
-       "pdf_page": 6
-      },
-      {
-       "id": "rti-2005/s2/d-3",
-       "kind": "clause",
-       "number": "d",
-       "text": "any other material produced by a computer or any other device;",
-       "pdf_page": 6
+       "number": "i",
+       "text": "“record” includes—",
+       "pdf_page": 6,
+       "children": [
+        {
+         "id": "rti-2005/s2/i/a",
+         "kind": "paragraph",
+         "number": "a",
+         "text": "any document, manuscript and file;",
+         "pdf_page": 6
+        },
+        {
+         "id": "rti-2005/s2/i/b",
+         "kind": "paragraph",
+         "number": "b",
+         "text": "any microfilm, microfiche and facsimile copy of a document;",
+         "pdf_page": 6
+        },
+        {
+         "id": "rti-2005/s2/i/c",
+         "kind": "paragraph",
+         "number": "c",
+         "text": "any reproduction of image or images embodied in such microfilm (whether enlarged or not); and",
+         "pdf_page": 6
+        },
+        {
+         "id": "rti-2005/s2/i/d",
+         "kind": "paragraph",
+         "number": "d",
+         "text": "any other material produced by a computer or any other device;",
+         "pdf_page": 6
+        }
+       ]
       },
       {
        "id": "rti-2005/s2/j",
@@ -2427,7 +2431,7 @@
        "id": "rti-2005/s27/2",
        "kind": "subsection",
        "number": "2",
-       "text": "In particular, and without prejudice to the generality of the foregoing power, such rules may provide for all or any ofthe following matters, namely:—",
+       "text": "In particular, and without prejudice to the generality of the foregoing power, such rules may provide for all or any of the following matters, namely:—",
        "pdf_page": 21,
        "children": [
         {
@@ -2511,7 +2515,7 @@
        "id": "rti-2005/s28/2",
        "kind": "subsection",
        "number": "2",
-       "text": "In particular, and without prejudice to the generality of the foregoing power, such rules may provide for all or any ofthe following matters, namely:—",
+       "text": "In particular, and without prejudice to the generality of the foregoing power, such rules may provide for all or any of the following matters, namely:—",
        "pdf_page": 22,
        "children": [
         {
