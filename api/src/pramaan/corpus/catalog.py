@@ -97,6 +97,12 @@ KNOWN: dict[str, tuple[str, str, tuple[str, ...]]] = {
     ),
 }
 
+# On India Code's list of Acts in force, but another Act on that list repealed it.
+REPEALED = {
+    # Repealing and Amending Act, 2016 (23 of 2016), First Schedule.
+    "state-associated-banks-miscellaneous-provisions-1962": date(2016, 5, 6),
+}
+
 # Not in the central "Acts" collection. The CrPC there is a scan of the 1974 original, so this
 # is India Code's amended copy, which it files under a State.
 EXTRA = (
@@ -269,8 +275,9 @@ def _entry(item: dict[str, Any], status: ActStatus) -> CatalogEntry:
         aliases=aliases,
         act_number=f"{number} of {value('dc.date.act_year')}" if number else None,
         year=year,
-        status=status,
+        status=ActStatus.REPEALED if slug in REPEALED else status,
         in_force_from=_date(value("dc.date.enforcement_date")),
+        repealed_on=REPEALED.get(slug),
         item=item["uuid"],
         files=_english_files(item["uuid"]),
     )
