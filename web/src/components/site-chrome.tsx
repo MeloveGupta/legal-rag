@@ -4,6 +4,7 @@ import { getStats } from "@/api/law";
 import { REPOSITORY } from "@/lib/site";
 
 const PAGES = [
+  ["/search", "Search"],
   ["/acts", "Acts"],
   ["/old-to-new", "Old to new"],
   ["/results", "Results"],

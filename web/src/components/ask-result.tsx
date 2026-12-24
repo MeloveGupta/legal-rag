@@ -5,13 +5,22 @@ import { useEffect, useState } from "react";
 
 import { browserApi } from "@/api/browser";
 import { keepSlashes } from "@/api/paths";
-import { citedPages, lawHref, type Answer, type ProvisionPage } from "@/lib/law";
+import { citedPages, lawHref, searchHref, type Answer, type ProvisionPage } from "@/lib/law";
 
 import { AnswerTrace } from "./answer-trace";
 import { AnswerWithSources, SectionSheets } from "./answer-with-sources";
 
 type Result = { answer: Answer; pages: ProvisionPage[] };
-class AskError extends Error {}
+
+/** A failure the API explained in words meant for the visitor. */
+class AskError extends Error {
+  constructor(
+    message: string,
+    readonly canRetry: boolean,
+  ) {
+    super(message);
+  }
+}
 
 /** Answers from this visit. Free answers are few, so going back must not ask again. */
 const asked = new Map<string, Promise<Result>>();
@@ -27,13 +36,16 @@ function askOnce(question: string) {
 }
 
 async function ask(question: string): Promise<Result> {
-  const { data: answer, response } = await browserApi.POST("/api/v1/ask", { body: { question } });
-  if (response.status === 503) throw new AskError("AI answers are not switched on yet.");
-  if (response.status === 429) {
-    throw new AskError("You are asking faster than this free site allows. Wait a minute and try again.");
+  const {
+    data: answer,
+    error,
+    response,
+  } = await browserApi.POST("/api/v1/ask", { body: { question } });
+  if (typeof error?.detail === "string") {
+    throw new AskError(error.detail, response.status !== 429);
   }
   if (response.status === 422) {
-    throw new AskError("Please ask in at least 3 and at most 1,000 characters.");
+    throw new AskError("Please ask in at least 3 and at most 1,000 characters.", false);
   }
   if (!answer) throw new Error(`Asking failed with status ${response.status}.`);
   return { answer, pages: await citedPages(answer, getPage) };
@@ -50,7 +62,7 @@ async function getPage(id: string) {
 
 export function AskResult({ question }: { question: string }) {
   const [result, setResult] = useState<Result>();
-  const [error, setError] = useState<string>();
+  const [error, setError] = useState<AskError>();
   const [attempt, setAttempt] = useState(0);
 
   useEffect(() => {
@@ -61,8 +73,8 @@ export function AskResult({ question }: { question: string }) {
         current &&
         setError(
           reason instanceof AskError
-            ? reason.message
-            : "The answer did not arrive. Check your connection and try again.",
+            ? reason
+            : new AskError("The answer did not arrive. Check your connection and try again.", true),
         ),
     );
     return () => {
@@ -82,13 +94,15 @@ export function AskResult({ question }: { question: string }) {
       </p>
       {error && (
         <div role="alert">
-          <p className="text-xl">{error}</p>
+          <p className="text-xl">{error.message}</p>
           <p className="mt-5 flex flex-wrap items-center gap-6">
-            <button type="button" className="button" onClick={retry}>
-              Try again
-            </button>
-            <Link className="link" href="/acts">
-              Read the Acts instead
+            {error.canRetry && (
+              <button type="button" className="button" onClick={retry}>
+                Try again
+              </button>
+            )}
+            <Link className="link" href={searchHref(question)}>
+              Search the Acts instead
             </Link>
           </p>
         </div>
@@ -129,6 +143,11 @@ function Unanswered({ answer, pages }: Result) {
           {limited
             ? `${returns ? `They return on ${TIME.format(new Date(returns))}. ` : ""}Search still works, and it found the text shown here for your question.`
             : "Pramaan answers only when it can quote the law. These are the closest sections it found. They may be about something else."}
+        </p>
+        <p className="mt-4">
+          <Link className="link" href={searchHref(answer.question)}>
+            Search the Acts for more
+          </Link>
         </p>
       </div>
       {pages.length > 0 && (
