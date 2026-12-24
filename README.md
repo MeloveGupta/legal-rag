@@ -39,6 +39,9 @@ uv run pramaan check path/to/acts/*.json   # reports sections lost or invented b
 uv run pramaan load path/to/acts/*.json    # loads the files that pass the check
 ```
 
+To fill the live database, run **Load the Acts** in the repository's Actions tab. It needs the
+`DATABASE_URL` Actions secret, and loads `acts/*.json` and `mappings/old-to-new.json`.
+
 ## Check it
 
 ```sh

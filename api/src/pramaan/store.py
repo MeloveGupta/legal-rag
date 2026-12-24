@@ -215,12 +215,9 @@ class PostgresStore:
     def acts(self) -> list[ActSummary]:
         rows = self._rows(
             """
-            select a.id, a.title, a.cite_as, a.aliases, a.year, a.status, a.is_sample,
-                   count(p.id) filter (where p.kind = any(%(units)s)) as units
-            from acts a left join provisions p on p.act_id = a.id
-            group by a.id order by a.title
-            """,
-            {"units": sorted(UNITS)},
+            select id, title, cite_as, aliases, year, status, is_sample, units
+            from acts order by title
+            """
         )
         return [ActSummary(**row) for row in rows]
 
@@ -391,8 +388,8 @@ def save_act(pool: Pool, act: Act) -> None:
     with pool.connection() as conn, conn.cursor() as cursor:
         cursor.execute("delete from acts where id = %s", (act.id,))
         cursor.execute(
-            f"insert into acts ({_ACT_COLUMNS}) "
-            "values (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)",
+            f"insert into acts ({_ACT_COLUMNS}, units) "
+            "values (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)",
             (
                 act.id,
                 act.title,
@@ -405,6 +402,7 @@ def save_act(pool: Pool, act: Act) -> None:
                 act.repealed_on,
                 Jsonb(act.source.model_dump(mode="json")),
                 act.is_sample,
+                summarise(act).units,
             ),
         )
         cursor.executemany(

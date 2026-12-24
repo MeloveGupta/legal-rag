@@ -2,6 +2,7 @@
 
 import re
 from collections.abc import Iterable
+from functools import cache
 from typing import NamedTuple
 
 from pramaan.contract import ActSummary
@@ -55,24 +56,40 @@ class References(NamedTuple):
     units: tuple[NamedUnit, ...]
 
 
-def _names(act: ActSummary) -> set[str]:
+class _Name(NamedTuple):
+    words: frozenset[str]
+    pattern: re.Pattern[str]
+
+
+@cache
+def _names(act: ActSummary) -> tuple[_Name, ...]:
     title = act.title.removeprefix("The ")
     without_year = re.sub(r",?\s*\d{4}$", "", title)
     names = {title, without_year, act.cite_as, *act.aliases}
-    return names | {f"{name} {act.year}" for name in names}
+    names |= {f"{name} {act.year}" for name in names}
+    found = []
+    for name in names:
+        # "IT" is an Act and "it" is a word, so a very short name must match exactly.
+        flags = re.IGNORECASE if len(name) > 2 else re.NOFLAG
+        pattern = r"[\s,]+".join(re.escape(word) for word in re.split(r"[\s,]+", name))
+        found.append(_Name(_words(name), re.compile(rf"(?<!\w){pattern}(?!\w)", flags)))
+    return tuple(found)
+
+
+def _words(text: str) -> frozenset[str]:
+    return frozenset(re.findall(r"\w+", text.lower()))
 
 
 def _named_acts(question: str, acts: Iterable[ActSummary]) -> list[NamedAct]:
-    found = []
-    for act in acts:
-        for name in _names(act):
-            # "IT" is an Act and "it" is a word, so a very short name must match exactly.
-            flags = re.IGNORECASE if len(name) > 2 else re.NOFLAG
-            pattern = r"[\s,]+".join(re.escape(word) for word in re.split(r"[\s,]+", name))
-            found += [
-                NamedAct(act, *match.span())
-                for match in re.finditer(rf"(?<!\w){pattern}(?!\w)", question, flags)
-            ]
+    asked = _words(question)
+    found = [
+        NamedAct(act, *match.span())
+        for act in acts
+        for name in _names(act)
+        # Comparing words first is quick, and rules out nearly all of the 800 or so Acts.
+        if name.words <= asked
+        for match in name.pattern.finditer(question)
+    ]
     # The longest name wins: "Evidence Act, 1872" also contains "Evidence Act". When Acts share
     # a name, prefer the ones in force, unless the question gives the year.
     found.sort(key=lambda n: (n.start - n.end, n.act.status == ActStatus.REPEALED, -n.act.year))

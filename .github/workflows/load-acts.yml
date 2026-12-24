@@ -1,0 +1,32 @@
+# Puts the Acts in this repository into the live database. Run it by hand from the Actions tab
+# after Acts or mappings change. It can be run again safely: each Act replaces its old version.
+name: Load the Acts
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency: load-acts
+
+jobs:
+  load:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    defaults:
+      run:
+        working-directory: api
+    env:
+      DATABASE_URL: ${{ secrets.DATABASE_URL }}
+    steps:
+      - name: The database secret is set
+        working-directory: .
+        run: test -n "$DATABASE_URL" || { echo "::error::Add DATABASE_URL to the Actions secrets."; exit 1; }
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@v7
+      - run: uv sync --locked --no-default-groups
+      - run: uv run --no-default-groups pramaan migrate
+      - run: uv run --no-default-groups pramaan load ../acts/*.json
+      - if: hashFiles('mappings/old-to-new.json') != ''
+        run: uv run --no-default-groups pramaan load-mappings ../mappings/old-to-new.json
