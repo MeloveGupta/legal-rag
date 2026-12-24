@@ -1,0 +1,75 @@
+{
+  "id": "sample-libraries-1951",
+  "title": "The Sample Libraries Act, 1951",
+  "cite_as": "SLA 1951",
+  "aliases": [
+    "Old Sample Libraries Act"
+  ],
+  "act_number": "7 of 1951",
+  "year": 1951,
+  "status": "repealed",
+  "in_force_from": "1951-04-01",
+  "repealed_on": "2024-07-01",
+  "source": {
+    "url": "https://example.com/sample-libraries-1951.pdf",
+    "publisher": "Invented for development",
+    "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+    "retrieved_on": "2026-12-24"
+  },
+  "printed_contents": [
+    {
+      "number": "1",
+      "heading": "Short title"
+    },
+    {
+      "number": "8",
+      "heading": "Time for returning books"
+    },
+    {
+      "number": "9",
+      "heading": "Fines"
+    },
+    {
+      "number": "9A",
+      "heading": "Reading rooms"
+    }
+  ],
+  "provisions": [
+    {
+      "id": "sample-libraries-1951/s1",
+      "kind": "section",
+      "number": "1",
+      "heading": "Short title",
+      "text": "This Act may be called the Sample Libraries Act, 1951.",
+      "pdf_page": 1
+    },
+    {
+      "id": "sample-libraries-1951/s8",
+      "kind": "section",
+      "number": "8",
+      "heading": "Time for returning books",
+      "text": "Every borrower shall return a book within fourteen days.",
+      "pdf_page": 2
+    },
+    {
+      "id": "sample-libraries-1951/s9",
+      "kind": "section",
+      "number": "9",
+      "heading": "Fines",
+      "text": "A borrower who returns a book late shall be liable to a fine of one anna for each day.",
+      "pdf_page": 2
+    },
+    {
+      "id": "sample-libraries-1951/s9a",
+      "kind": "section",
+      "number": "9A",
+      "heading": "Reading rooms",
+      "pdf_page": 3,
+      "status": "omitted",
+      "amendment_notes": [
+        "Omitted by Act 4 of 1978, s. 3."
+      ]
+    }
+  ],
+  "is_sample": true
+}

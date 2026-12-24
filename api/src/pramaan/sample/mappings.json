@@ -1,0 +1,23 @@
+[
+  {
+    "old_id": "sample-libraries-1951/s8",
+    "new_id": "sample-libraries-2024/s4/1",
+    "relation": "changed",
+    "note": "The loan period rises from fourteen days to twenty-one.",
+    "source_url": "https://example.com/sample-correspondence-table.pdf"
+  },
+  {
+    "old_id": "sample-libraries-1951/s9",
+    "new_id": "sample-libraries-2024/s5",
+    "relation": "changed",
+    "note": "The fine becomes a daily charge, which cannot exceed the price of the book.",
+    "source_url": "https://example.com/sample-correspondence-table.pdf"
+  },
+  {
+    "old_id": null,
+    "new_id": "sample-libraries-2024/s7",
+    "relation": "new",
+    "note": "The 1951 Act gave no right of appeal.",
+    "source_url": "https://example.com/sample-correspondence-table.pdf"
+  }
+]

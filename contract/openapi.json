@@ -1,0 +1,1151 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Pramaan API",
+    "version": "2.0.0"
+  },
+  "paths": {
+    "/api/health": {
+      "get": {
+        "summary": "Health",
+        "operationId": "health",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Health"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/stats": {
+      "get": {
+        "summary": "Stats",
+        "operationId": "stats",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Stats"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/acts": {
+      "get": {
+        "summary": "List Acts",
+        "operationId": "list_acts",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "items": {
+                    "$ref": "#/components/schemas/ActSummary"
+                  },
+                  "type": "array",
+                  "title": "Response List Acts"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/acts/{act_id}": {
+      "get": {
+        "summary": "Get Act",
+        "operationId": "get_act",
+        "parameters": [
+          {
+            "name": "act_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Act Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ActOutline"
+                }
+              }
+            }
+          },
+          "404": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Problem"
+                }
+              }
+            },
+            "description": "Not Found"
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/provisions/{provision_id}": {
+      "get": {
+        "summary": "Get Provision",
+        "operationId": "get_provision",
+        "parameters": [
+          {
+            "name": "provision_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Provision Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProvisionPage"
+                }
+              }
+            }
+          },
+          "404": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Problem"
+                }
+              }
+            },
+            "description": "Not Found"
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/mappings": {
+      "get": {
+        "summary": "Get Mappings",
+        "operationId": "get_mappings",
+        "parameters": [
+          {
+            "name": "provision_id",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Provision Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/MappingResult"
+                  },
+                  "title": "Response Get Mappings"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/ask": {
+      "post": {
+        "summary": "Ask",
+        "operationId": "ask",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Question"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Answer"
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "Service Unavailable",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Problem"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "ActOutline": {
+        "properties": {
+          "act": {
+            "$ref": "#/components/schemas/ActSummary"
+          },
+          "aliases": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Aliases"
+          },
+          "act_number": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Act Number"
+          },
+          "source": {
+            "$ref": "#/components/schemas/Source"
+          },
+          "contents": {
+            "items": {
+              "$ref": "#/components/schemas/OutlineItem"
+            },
+            "type": "array",
+            "title": "Contents"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "act",
+          "aliases",
+          "act_number",
+          "source",
+          "contents"
+        ],
+        "title": "ActOutline"
+      },
+      "ActStatus": {
+        "type": "string",
+        "enum": [
+          "in_force",
+          "partly_in_force",
+          "not_yet_in_force",
+          "repealed"
+        ],
+        "title": "ActStatus"
+      },
+      "ActSummary": {
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*-\\d{4}$",
+            "title": "Id"
+          },
+          "title": {
+            "type": "string",
+            "title": "Title"
+          },
+          "cite_as": {
+            "type": "string",
+            "title": "Cite As"
+          },
+          "year": {
+            "type": "integer",
+            "title": "Year"
+          },
+          "status": {
+            "$ref": "#/components/schemas/ActStatus"
+          },
+          "units": {
+            "type": "integer",
+            "title": "Units"
+          },
+          "is_sample": {
+            "type": "boolean",
+            "title": "Is Sample"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "id",
+          "title",
+          "cite_as",
+          "year",
+          "status",
+          "units",
+          "is_sample"
+        ],
+        "title": "ActSummary"
+      },
+      "Answer": {
+        "properties": {
+          "id": {
+            "type": "string",
+            "format": "uuid",
+            "title": "Id"
+          },
+          "question": {
+            "type": "string",
+            "title": "Question"
+          },
+          "status": {
+            "$ref": "#/components/schemas/AnswerStatus"
+          },
+          "claims": {
+            "items": {
+              "$ref": "#/components/schemas/Claim"
+            },
+            "type": "array",
+            "title": "Claims"
+          },
+          "related": {
+            "items": {
+              "$ref": "#/components/schemas/ProvisionRef"
+            },
+            "type": "array",
+            "title": "Related",
+            "description": "Closest sections, also on a refusal."
+          },
+          "answers_return_at": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date-time"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Answers Return At",
+            "description": "Set when the day's AI answers have run out."
+          },
+          "trace": {
+            "$ref": "#/components/schemas/Trace"
+          },
+          "is_sample": {
+            "type": "boolean",
+            "title": "Is Sample",
+            "default": false
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "id",
+          "question",
+          "status",
+          "claims",
+          "related",
+          "trace"
+        ],
+        "title": "Answer"
+      },
+      "AnswerStatus": {
+        "type": "string",
+        "enum": [
+          "answered",
+          "not_covered",
+          "limit_reached"
+        ],
+        "title": "AnswerStatus"
+      },
+      "Candidate": {
+        "properties": {
+          "provision": {
+            "$ref": "#/components/schemas/ProvisionRef"
+          },
+          "found_by": {
+            "items": {
+              "type": "string",
+              "enum": [
+                "direct",
+                "keyword",
+                "vector",
+                "cross_reference"
+              ]
+            },
+            "type": "array",
+            "title": "Found By"
+          },
+          "score": {
+            "type": "number",
+            "title": "Score"
+          },
+          "used": {
+            "type": "boolean",
+            "title": "Used"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "provision",
+          "found_by",
+          "score",
+          "used"
+        ],
+        "title": "Candidate",
+        "description": "A provision that search considered."
+      },
+      "Citation": {
+        "properties": {
+          "provision": {
+            "$ref": "#/components/schemas/ProvisionRef"
+          },
+          "act_title": {
+            "type": "string",
+            "title": "Act Title"
+          },
+          "quote": {
+            "type": "string",
+            "minLength": 1,
+            "title": "Quote"
+          },
+          "start": {
+            "type": "integer",
+            "minimum": 0.0,
+            "title": "Start",
+            "description": "Where the quote starts in the provision's text."
+          },
+          "end": {
+            "type": "integer",
+            "title": "End",
+            "description": "Where the quote ends, exclusive."
+          },
+          "pdf_page": {
+            "type": "integer",
+            "minimum": 1.0,
+            "title": "Pdf Page"
+          },
+          "source_url": {
+            "type": "string",
+            "title": "Source Url"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "provision",
+          "act_title",
+          "quote",
+          "start",
+          "end",
+          "pdf_page",
+          "source_url"
+        ],
+        "title": "Citation",
+        "description": "A quote that code has found, word for word, in the cited provision's own text."
+      },
+      "Claim": {
+        "properties": {
+          "text": {
+            "type": "string",
+            "minLength": 1,
+            "title": "Text"
+          },
+          "citations": {
+            "items": {
+              "$ref": "#/components/schemas/Citation"
+            },
+            "type": "array",
+            "minItems": 1,
+            "title": "Citations"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "text",
+          "citations"
+        ],
+        "title": "Claim"
+      },
+      "DataSource": {
+        "type": "string",
+        "enum": [
+          "sample",
+          "database"
+        ],
+        "title": "DataSource"
+      },
+      "HTTPValidationError": {
+        "properties": {
+          "detail": {
+            "items": {
+              "$ref": "#/components/schemas/ValidationError"
+            },
+            "type": "array",
+            "title": "Detail"
+          }
+        },
+        "type": "object",
+        "title": "HTTPValidationError"
+      },
+      "Health": {
+        "properties": {
+          "status": {
+            "type": "string",
+            "const": "ok",
+            "title": "Status",
+            "default": "ok"
+          },
+          "data": {
+            "$ref": "#/components/schemas/DataSource"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "data"
+        ],
+        "title": "Health"
+      },
+      "Mapping": {
+        "properties": {
+          "old_id": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^[a-z0-9]+(-[a-z0-9]+)*-\\d{4}(/[a-z0-9]+(-[a-z0-9]+)*)+$"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Old Id"
+          },
+          "new_id": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^[a-z0-9]+(-[a-z0-9]+)*-\\d{4}(/[a-z0-9]+(-[a-z0-9]+)*)+$"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "New Id"
+          },
+          "relation": {
+            "$ref": "#/components/schemas/MappingRelation"
+          },
+          "note": {
+            "type": "string",
+            "title": "Note",
+            "description": "What changed, in plain words.",
+            "default": ""
+          },
+          "source_url": {
+            "type": "string",
+            "maxLength": 2083,
+            "minLength": 1,
+            "format": "uri",
+            "title": "Source Url"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "old_id",
+          "new_id",
+          "relation",
+          "source_url"
+        ],
+        "title": "Mapping",
+        "description": "Links a provision of a repealed Act to its successor. Splits and merges use several rows."
+      },
+      "MappingRelation": {
+        "type": "string",
+        "enum": [
+          "same",
+          "changed",
+          "dropped",
+          "new"
+        ],
+        "title": "MappingRelation"
+      },
+      "MappingResult": {
+        "properties": {
+          "mapping": {
+            "$ref": "#/components/schemas/Mapping"
+          },
+          "old": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/ProvisionRef"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "new": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/ProvisionRef"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "mapping",
+          "old",
+          "new"
+        ],
+        "title": "MappingResult"
+      },
+      "OutlineItem": {
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*-\\d{4}(/[a-z0-9]+(-[a-z0-9]+)*)+$",
+            "title": "Id"
+          },
+          "kind": {
+            "$ref": "#/components/schemas/ProvisionKind"
+          },
+          "number": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Number"
+          },
+          "heading": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Heading"
+          },
+          "status": {
+            "$ref": "#/components/schemas/ProvisionStatus"
+          },
+          "children": {
+            "items": {
+              "$ref": "#/components/schemas/OutlineItem"
+            },
+            "type": "array",
+            "title": "Children",
+            "default": []
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "id",
+          "kind",
+          "number",
+          "heading",
+          "status"
+        ],
+        "title": "OutlineItem",
+        "description": "A container or a unit in an Act's table of contents."
+      },
+      "Problem": {
+        "properties": {
+          "detail": {
+            "type": "string",
+            "title": "Detail"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "detail"
+        ],
+        "title": "Problem"
+      },
+      "ProvisionKind": {
+        "type": "string",
+        "enum": [
+          "part",
+          "chapter",
+          "heading",
+          "schedule",
+          "order",
+          "preamble",
+          "section",
+          "article",
+          "rule",
+          "entry",
+          "subsection",
+          "clause",
+          "subclause",
+          "paragraph",
+          "proviso",
+          "explanation",
+          "exception",
+          "illustration",
+          "table"
+        ],
+        "title": "ProvisionKind"
+      },
+      "ProvisionNode": {
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*-\\d{4}(/[a-z0-9]+(-[a-z0-9]+)*)+$",
+            "title": "Id"
+          },
+          "kind": {
+            "$ref": "#/components/schemas/ProvisionKind"
+          },
+          "number": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Number"
+          },
+          "heading": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Heading"
+          },
+          "label": {
+            "type": "string",
+            "title": "Label"
+          },
+          "text": {
+            "type": "string",
+            "title": "Text"
+          },
+          "pdf_page": {
+            "type": "integer",
+            "title": "Pdf Page"
+          },
+          "status": {
+            "$ref": "#/components/schemas/ProvisionStatus"
+          },
+          "amendment_notes": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Amendment Notes"
+          },
+          "children": {
+            "items": {
+              "$ref": "#/components/schemas/ProvisionNode"
+            },
+            "type": "array",
+            "title": "Children",
+            "default": []
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "id",
+          "kind",
+          "number",
+          "heading",
+          "label",
+          "text",
+          "pdf_page",
+          "status",
+          "amendment_notes"
+        ],
+        "title": "ProvisionNode"
+      },
+      "ProvisionPage": {
+        "properties": {
+          "act": {
+            "$ref": "#/components/schemas/ActSummary"
+          },
+          "source": {
+            "$ref": "#/components/schemas/Source"
+          },
+          "breadcrumbs": {
+            "items": {
+              "$ref": "#/components/schemas/ProvisionRef"
+            },
+            "type": "array",
+            "title": "Breadcrumbs"
+          },
+          "provision": {
+            "$ref": "#/components/schemas/ProvisionNode"
+          },
+          "previous": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/ProvisionRef"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "next": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/ProvisionRef"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "act",
+          "source",
+          "breadcrumbs",
+          "provision",
+          "previous",
+          "next"
+        ],
+        "title": "ProvisionPage"
+      },
+      "ProvisionRef": {
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*-\\d{4}(/[a-z0-9]+(-[a-z0-9]+)*)+$",
+            "title": "Id"
+          },
+          "label": {
+            "type": "string",
+            "title": "Label",
+            "description": "\"BNS s. 103(1)\"."
+          },
+          "heading": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Heading"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "id",
+          "label",
+          "heading"
+        ],
+        "title": "ProvisionRef"
+      },
+      "ProvisionStatus": {
+        "type": "string",
+        "enum": [
+          "in_force",
+          "not_yet_in_force",
+          "omitted",
+          "repealed"
+        ],
+        "title": "ProvisionStatus"
+      },
+      "Question": {
+        "properties": {
+          "question": {
+            "type": "string",
+            "maxLength": 1000,
+            "minLength": 3,
+            "title": "Question"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "question"
+        ],
+        "title": "Question"
+      },
+      "Source": {
+        "properties": {
+          "url": {
+            "type": "string",
+            "maxLength": 2083,
+            "minLength": 1,
+            "format": "uri",
+            "title": "Url"
+          },
+          "publisher": {
+            "type": "string",
+            "title": "Publisher"
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$",
+            "title": "Sha256"
+          },
+          "retrieved_on": {
+            "type": "string",
+            "format": "date",
+            "title": "Retrieved On"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "url",
+          "publisher",
+          "sha256",
+          "retrieved_on"
+        ],
+        "title": "Source"
+      },
+      "Stage": {
+        "properties": {
+          "name": {
+            "type": "string",
+            "title": "Name"
+          },
+          "milliseconds": {
+            "type": "integer",
+            "minimum": 0.0,
+            "title": "Milliseconds"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "name",
+          "milliseconds"
+        ],
+        "title": "Stage"
+      },
+      "Stats": {
+        "properties": {
+          "data": {
+            "$ref": "#/components/schemas/DataSource"
+          },
+          "acts": {
+            "type": "integer",
+            "title": "Acts"
+          },
+          "units": {
+            "type": "integer",
+            "title": "Units",
+            "description": "Sections, articles, rules and other units cited by number."
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "data",
+          "acts",
+          "units"
+        ],
+        "title": "Stats"
+      },
+      "Trace": {
+        "properties": {
+          "understood_as": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Understood As",
+            "description": "The parts the question was split into."
+          },
+          "recognised": {
+            "items": {
+              "$ref": "#/components/schemas/ProvisionRef"
+            },
+            "type": "array",
+            "title": "Recognised",
+            "description": "Provisions named in the question."
+          },
+          "candidates": {
+            "items": {
+              "$ref": "#/components/schemas/Candidate"
+            },
+            "type": "array",
+            "title": "Candidates"
+          },
+          "stages": {
+            "items": {
+              "$ref": "#/components/schemas/Stage"
+            },
+            "type": "array",
+            "title": "Stages"
+          },
+          "model": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Model",
+            "description": "None when no LLM was called."
+          },
+          "claims_dropped": {
+            "type": "integer",
+            "minimum": 0.0,
+            "title": "Claims Dropped",
+            "description": "Claims removed because a quote was not found."
+          },
+          "from_cache": {
+            "type": "boolean",
+            "title": "From Cache",
+            "default": false
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "understood_as",
+          "recognised",
+          "candidates",
+          "stages",
+          "model",
+          "claims_dropped"
+        ],
+        "title": "Trace",
+        "description": "Shown on the \"How this was answered\" page."
+      },
+      "ValidationError": {
+        "properties": {
+          "loc": {
+            "items": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "integer"
+                }
+              ]
+            },
+            "type": "array",
+            "title": "Location"
+          },
+          "msg": {
+            "type": "string",
+            "title": "Message"
+          },
+          "type": {
+            "type": "string",
+            "title": "Error Type"
+          },
+          "input": {
+            "title": "Input"
+          },
+          "ctx": {
+            "type": "object",
+            "title": "Context"
+          }
+        },
+        "type": "object",
+        "required": [
+          "loc",
+          "msg",
+          "type"
+        ],
+        "title": "ValidationError"
+      }
+    }
+  }
+}

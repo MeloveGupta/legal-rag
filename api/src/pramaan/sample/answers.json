@@ -1,0 +1,295 @@
+[
+  {
+    "id": "00000000-0000-4000-8000-000000000001",
+    "question": "What happens if I return a library book late?",
+    "status": "answered",
+    "claims": [
+      {
+        "text": "You pay two rupees for each day the book is late.",
+        "citations": [
+          {
+            "provision": {
+              "id": "sample-libraries-2024/s5/1",
+              "label": "SLLA s. 5(1)",
+              "heading": null
+            },
+            "act_title": "The Sample Lending Libraries Act, 2024",
+            "quote": "shall pay a charge of two rupees for each day of delay",
+            "start": 52,
+            "end": 106,
+            "pdf_page": 3,
+            "source_url": "https://example.com/sample-libraries-2024.pdf"
+          }
+        ]
+      },
+      {
+        "text": "The total charge can never be more than the price of the book.",
+        "citations": [
+          {
+            "provision": {
+              "id": "sample-libraries-2024/s5/2",
+              "label": "SLLA s. 5(2)",
+              "heading": null
+            },
+            "act_title": "The Sample Lending Libraries Act, 2024",
+            "quote": "shall not exceed the price of the book",
+            "start": 33,
+            "end": 71,
+            "pdf_page": 3,
+            "source_url": "https://example.com/sample-libraries-2024.pdf"
+          }
+        ]
+      },
+      {
+        "text": "You pay nothing if you are under fourteen, or if illness stopped you from returning it.",
+        "citations": [
+          {
+            "provision": {
+              "id": "sample-libraries-2024/s5/3",
+              "label": "SLLA s. 5(3)",
+              "heading": null
+            },
+            "act_title": "The Sample Lending Libraries Act, 2024",
+            "quote": "No charge is payable",
+            "start": 0,
+            "end": 20,
+            "pdf_page": 3,
+            "source_url": "https://example.com/sample-libraries-2024.pdf"
+          },
+          {
+            "provision": {
+              "id": "sample-libraries-2024/s5/3/a",
+              "label": "SLLA s. 5(3)(a)",
+              "heading": null
+            },
+            "act_title": "The Sample Lending Libraries Act, 2024",
+            "quote": "is under the age of fourteen years",
+            "start": 0,
+            "end": 34,
+            "pdf_page": 3,
+            "source_url": "https://example.com/sample-libraries-2024.pdf"
+          },
+          {
+            "provision": {
+              "id": "sample-libraries-2024/s5/3/b",
+              "label": "SLLA s. 5(3)(b)",
+              "heading": null
+            },
+            "act_title": "The Sample Lending Libraries Act, 2024",
+            "quote": "could not return the book because of illness",
+            "start": 0,
+            "end": 44,
+            "pdf_page": 3,
+            "source_url": "https://example.com/sample-libraries-2024.pdf"
+          }
+        ]
+      }
+    ],
+    "related": [
+      {
+        "id": "sample-libraries-2024/s4",
+        "label": "SLLA s. 4",
+        "heading": "Loan period"
+      },
+      {
+        "id": "sample-libraries-2024/s7",
+        "label": "SLLA s. 7",
+        "heading": "Appeals"
+      }
+    ],
+    "answers_return_at": null,
+    "is_sample": true,
+    "trace": {
+      "understood_as": [
+        "What is the penalty for returning a borrowed book after the due date?"
+      ],
+      "recognised": [],
+      "candidates": [
+        {
+          "provision": {
+            "id": "sample-libraries-2024/s5",
+            "label": "SLLA s. 5",
+            "heading": "Late return"
+          },
+          "found_by": [
+            "keyword",
+            "vector"
+          ],
+          "score": 0.94,
+          "used": true
+        },
+        {
+          "provision": {
+            "id": "sample-libraries-2024/s4",
+            "label": "SLLA s. 4",
+            "heading": "Loan period"
+          },
+          "found_by": [
+            "vector"
+          ],
+          "score": 0.61,
+          "used": false
+        },
+        {
+          "provision": {
+            "id": "sample-libraries-2024/s7",
+            "label": "SLLA s. 7",
+            "heading": "Appeals"
+          },
+          "found_by": [
+            "cross_reference"
+          ],
+          "score": 0.22,
+          "used": false
+        }
+      ],
+      "stages": [
+        {
+          "name": "understand",
+          "milliseconds": 210
+        },
+        {
+          "name": "search",
+          "milliseconds": 85
+        },
+        {
+          "name": "rerank",
+          "milliseconds": 120
+        },
+        {
+          "name": "write",
+          "milliseconds": 2400
+        },
+        {
+          "name": "check",
+          "milliseconds": 3
+        }
+      ],
+      "model": "sample-model",
+      "claims_dropped": 1,
+      "from_cache": false
+    }
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000000002",
+    "question": "What is the penalty for stealing a library book?",
+    "status": "not_covered",
+    "claims": [],
+    "related": [
+      {
+        "id": "sample-libraries-2024/s5",
+        "label": "SLLA s. 5",
+        "heading": "Late return"
+      },
+      {
+        "id": "sample-libraries-2024/s6",
+        "label": "SLLA s. 6",
+        "heading": "Damage to a book"
+      }
+    ],
+    "answers_return_at": null,
+    "is_sample": true,
+    "trace": {
+      "understood_as": [
+        "What is the penalty for theft of a library book?"
+      ],
+      "recognised": [],
+      "candidates": [
+        {
+          "provision": {
+            "id": "sample-libraries-2024/s6",
+            "label": "SLLA s. 6",
+            "heading": "Damage to a book"
+          },
+          "found_by": [
+            "vector"
+          ],
+          "score": 0.18,
+          "used": false
+        },
+        {
+          "provision": {
+            "id": "sample-libraries-2024/s5",
+            "label": "SLLA s. 5",
+            "heading": "Late return"
+          },
+          "found_by": [
+            "keyword"
+          ],
+          "score": 0.15,
+          "used": false
+        }
+      ],
+      "stages": [
+        {
+          "name": "understand",
+          "milliseconds": 190
+        },
+        {
+          "name": "search",
+          "milliseconds": 80
+        },
+        {
+          "name": "rerank",
+          "milliseconds": 115
+        }
+      ],
+      "model": null,
+      "claims_dropped": 0,
+      "from_cache": false
+    }
+  },
+  {
+    "id": "00000000-0000-4000-8000-000000000003",
+    "question": "How long can I keep a library book?",
+    "status": "limit_reached",
+    "claims": [],
+    "related": [
+      {
+        "id": "sample-libraries-2024/s4",
+        "label": "SLLA s. 4",
+        "heading": "Loan period"
+      }
+    ],
+    "answers_return_at": "2026-12-25T00:00:00Z",
+    "is_sample": true,
+    "trace": {
+      "understood_as": [
+        "What is the loan period for a book?"
+      ],
+      "recognised": [],
+      "candidates": [
+        {
+          "provision": {
+            "id": "sample-libraries-2024/s4",
+            "label": "SLLA s. 4",
+            "heading": "Loan period"
+          },
+          "found_by": [
+            "keyword",
+            "vector"
+          ],
+          "score": 0.91,
+          "used": true
+        }
+      ],
+      "stages": [
+        {
+          "name": "understand",
+          "milliseconds": 5
+        },
+        {
+          "name": "search",
+          "milliseconds": 82
+        },
+        {
+          "name": "rerank",
+          "milliseconds": 118
+        }
+      ],
+      "model": null,
+      "claims_dropped": 0,
+      "from_cache": false
+    }
+  }
+]
