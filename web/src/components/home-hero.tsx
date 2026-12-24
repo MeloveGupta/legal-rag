@@ -7,14 +7,17 @@ import { RTI_SECTION_7 } from "@/content/rti-section-7";
 import { AskBox } from "./ask-box";
 import { usePrintStage } from "./use-print-stage";
 
+const GAP = 24;
+
+/** The whole print, always: beside the question on a wide screen, and under it on a narrow one. */
 function place(width: number, height: number) {
-  if (width < 700) {
-    const size = width * 1.06;
-    return { x: width * 0.06, y: height * 0.4, width: size, height: size * 1.3 };
+  if (width < 1024) {
+    const size = Math.min(width * 0.94, 440);
+    return { x: (width - size) / 2, y: height - size * 1.3 - GAP, width: size, height: size * 1.3 };
   }
-  const size = Math.min(760, width * 0.54);
-  const margin = Math.max(24, (width - 1384) / 2 + 22);
-  return { x: width - size - margin, y: 0, width: size, height: size * 1.3 };
+  const size = Math.min(width * 0.54, (height - GAP * 1.5) / 1.3);
+  const margin = Math.max(GAP, (width - 1384) / 2 + 22);
+  return { x: width - size - margin, y: GAP / 2, width: size, height: size * 1.3 };
 }
 
 /** The question box over a print made of the law. An empty question plays a worked example. */
@@ -35,12 +38,13 @@ export function HomeHero({ more }: { more: ReactNode }) {
 
   return (
     <section
+      data-home
       className="relative overflow-hidden"
       onPointerMove={(event) => stage.current?.point(event)}
       onPointerLeave={() => stage.current?.point()}
     >
       <canvas ref={canvas} aria-hidden className="absolute inset-0 size-full text-ink" />
-      <div className="wrap relative flex min-h-[54rem] flex-col justify-between gap-10 pt-6 pb-10 sm:pt-14">
+      <div className="wrap relative flex flex-col pt-6 pb-[21rem] sm:pt-10 sm:pb-[27rem] lg:min-h-[clamp(40rem,100svh-var(--header),64rem)] lg:justify-center lg:py-6">
         {playing ? (
           <div className="my-auto flex flex-col items-start gap-7">
             <p className="arrive font-semibold text-ink [animation-delay:2.5s]">
@@ -70,27 +74,23 @@ export function HomeHero({ more }: { more: ReactNode }) {
           </div>
         ) : (
           <>
-            <div className="flex flex-col items-start gap-6 max-sm:gap-4">
+            <div className="flex flex-col items-start gap-7 max-sm:gap-5">
               <h1 className="display">
                 Pramaan
                 <br />
-                means
-                <br />
-                proof.
+                means proof.
               </h1>
-              <p className="mt-4 max-w-[24rem] text-[1.3rem] leading-snug max-sm:mt-3 max-sm:max-w-[19rem] max-sm:text-lg">
+              <p className="max-w-[30rem] text-[1.3rem] lg:max-xl:max-w-[24rem] leading-snug max-sm:text-lg">
                 Ask about Indian law. Every answer shows you the exact line it came from.
               </p>
+              <AskBox label="Type your question" start onEmpty={() => setPlaying(true)} />
               <button
                 type="button"
-                className="link min-h-11 font-semibold text-ink"
+                className="link min-h-11 font-semibold text-ink max-lg:rounded-full max-lg:bg-paper max-lg:px-5"
                 onClick={() => setPlaying(true)}
               >
-                Watch it find one
+                Watch it find an answer
               </button>
-            </div>
-            <div className="max-w-[72rem]">
-              <AskBox onEmpty={() => setPlaying(true)} />
             </div>
           </>
         )}

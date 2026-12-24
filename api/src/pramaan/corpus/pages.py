@@ -36,16 +36,18 @@ class Line:
     text: str
     bold: bool = False
     centered: bool = False
+    row: bool = False  # a whole row of a table
 
 
 @dataclass(frozen=True)
 class Document:
     lines: tuple[Line, ...]
     footnotes: dict[tuple[int, str], str]
+    titled: bool = False  # whether each section's heading was printed on a line above it
 
 
 @dataclass(frozen=True, slots=True)
-class _Char:
+class Char:
     text: str
     size: float
     bold: bool
@@ -55,49 +57,64 @@ class _Char:
     spaced: bool = False  # whether PDFium sees a space before it
 
 
-_Row = list[_Char]
+CharRow = list[Char]
 
 
 def read_pdf(path: Path) -> Document:
     lines: list[Line] = []
     footnotes: dict[tuple[int, str], str] = {}
     with pdfium.PdfDocument(path) as pdf:
-        pages = [(page.get_width(), _rows(list(_chars(page)))) for page in pdf]
-    body_size = _body_size([rows for _, rows in pages])
+        pages = [(page.get_width(), rows_of(list(chars_of(page)))) for page in pdf]
+    body_size = body_size_of([rows for _, rows in pages])
     for number, (width, rows) in enumerate(pages, start=1):
-        body, notes = _split_footnotes(rows, body_size)
-        for row in body:
-            line = _line(row, number, width, body_size)
-            if line.text and not (line.centered and _PAGE_NUMBER.match(line.text)):
-                lines.append(line)
-        footnotes.update({(number, mark): text for mark, text in _footnotes(notes).items()})
+        body, notes = _read_page(rows, number, width, body_size)
+        lines += [line for _, line in body]
+        footnotes.update(notes)
     return Document(tuple(lines), footnotes)
+
+
+def _read_page(
+    rows: list[CharRow], number: int, width: float, body_size: float
+) -> tuple[list[tuple[float, Line]], dict[tuple[int, str], str]]:
+    """The lines on a page, each with its height on the page, and the footnotes."""
+    body, notes = _split_footnotes(rows, body_size)
+    kept = list(lines_of(body, number, width, body_size))
+    return kept, {(number, mark): text for mark, text in _footnotes(notes).items()}
+
+
+def lines_of(
+    rows: list[CharRow], number: int, width: float, body_size: float
+) -> Iterator[tuple[float, Line]]:
+    for row in rows:
+        line = _line(row, number, width, body_size)
+        if line.text and not (line.centered and _PAGE_NUMBER.match(line.text)):
+            yield row[0].baseline, line
 
 
 def table_cells(
     page: pdfium.PdfPage, columns: list[int], spans: list[tuple[int, int]]
 ) -> Iterator[list[str]]:
     """The text in each cell of a ruled table, given where its lines are."""
-    chars = list(_chars(page))
+    chars = list(chars_of(page))
     for top, bottom in spans:
         row = [c for c in chars if bottom - 1 < c.baseline < top]
         yield [
             " ".join(
-                _text(line, None).strip()
-                for line in _rows([c for c in row if left - 1 <= c.left < right - 1])
+                text_of(line, None).strip()
+                for line in rows_of([c for c in row if left - 1 <= c.left < right - 1])
             )
             for left, right in pairwise(columns)
         ]
 
 
-def _chars(page: pdfium.PdfPage) -> Iterator[_Char]:
+def chars_of(page: pdfium.PdfPage) -> Iterator[Char]:
     text = page.get_textpage()
     matrix, box = raw.FS_MATRIX(), raw.FS_RECTF()
     x, y, flags = ctypes.c_double(), ctypes.c_double(), ctypes.c_int()
     font = ctypes.create_string_buffer(128)
     spaced = False
     for index in range(text.count_chars()):
-        # Spaces and line breaks that PDFium guesses are left out, because _text adds its own.
+        # Spaces and line breaks that PDFium guesses are left out, because text_of adds its own.
         if raw.FPDFText_IsGenerated(text, index) == 1:
             spaced = True
             continue
@@ -112,7 +129,7 @@ def _chars(page: pdfium.PdfPage) -> Iterator[_Char]:
         raw.FPDFText_GetLooseCharBox(text, index, box)
         raw.FPDFText_GetCharOrigin(text, index, x, y)
         raw.FPDFText_GetFontInfo(text, index, font, 128, flags)
-        yield _Char(
+        yield Char(
             text=character,
             size=raw.FPDFText_GetFontSize(text, index) * math.hypot(matrix.c, matrix.d),
             bold=b"bold" in font.value.lower(),
@@ -124,7 +141,7 @@ def _chars(page: pdfium.PdfPage) -> Iterator[_Char]:
         spaced = False
 
 
-def _body_size(pages: list[list[_Row]]) -> float:
+def body_size_of(pages: list[list[CharRow]]) -> float:
     sizes = Counter(
         round(c.size, 1) for rows in pages for row in rows for c in row if c.text.strip()
     )
@@ -133,12 +150,12 @@ def _body_size(pages: list[list[_Row]]) -> float:
     return sizes.most_common(1)[0][0]
 
 
-def _rows(chars: list[_Char]) -> list[_Row]:
+def rows_of(chars: list[Char]) -> list[CharRow]:
     """Groups characters into printed lines, top to bottom. A raised mark joins its line."""
     if not chars:
         return []
     normal = _largest_common_size(chars)
-    rows: list[_Row] = []
+    rows: list[CharRow] = []
     baselines: list[float] = []
     # Small characters last, so that each raised mark finds its line already there.
     for char in sorted(chars, key=lambda c: (c.size < normal * 0.75, -c.baseline, c.left)):
@@ -162,24 +179,24 @@ def _rows(chars: list[_Char]) -> list[_Row]:
     return [sorted(row, key=lambda c: c.left) for row in inked]
 
 
-def _split_footnotes(rows: list[_Row], body_size: float) -> tuple[list[_Row], list[_Row]]:
+def _split_footnotes(rows: list[CharRow], body_size: float) -> tuple[list[CharRow], list[CharRow]]:
     """Footnotes start at the first small line that is a note, if most lines below are small too.
 
     Some pages set the Act itself in small type, so a note's mark must also appear, raised, in
     the text above it, or the note must read like one ("Ins. by Act ...").
     """
     end = len(rows)
-    if end and _PAGE_NUMBER.match(_text(rows[-1], None).strip()):
+    if end and _PAGE_NUMBER.match(text_of(rows[-1], None).strip()):
         end -= 1
     # A page set a point smaller than the rest has smaller footnotes too.
     page_size = _largest_common_size([c for row in rows[:end] for c in row])
     text_size = min(body_size, page_size) if page_size > body_size * 0.85 else body_size
     small = [_main_size(row) < text_size * 0.93 for row in rows[:end]]
-    marks = {m for row in rows[:end] for m in _RAISED.findall(_text(row, body_size))}
+    marks = {m for row in rows[:end] for m in _RAISED.findall(text_of(row, body_size))}
     for start in range(end):
         if not small[start] or sum(small[start:]) < 0.6 * (end - start):
             continue
-        text = _text(rows[start], None)
+        text = text_of(rows[start], None)
         match = _FOOTNOTE.match(text)
         if match and (match[1] in marks or match[1].startswith("*") or _reads_like_a_note(text)):
             return rows[:start], rows[start:end]
@@ -191,21 +208,21 @@ def _reads_like_a_note(text: str) -> bool:
     return bool(_NOTE_WORDS.search(text)) and not re.match(r"\S+\s*\[", text)
 
 
-def _largest_common_size(chars: list[_Char]) -> float:
+def _largest_common_size(chars: list[Char]) -> float:
     """The size of the text, not the footnotes, even on a page where the footnotes are longer."""
     sizes = Counter(round(c.size, 1) for c in chars if c.text.strip())
     return max((s for s, n in sizes.items() if n > 0.1 * sizes.total()), default=1.0)
 
 
-def _main_size(row: _Row) -> float:
+def _main_size(row: CharRow) -> float:
     return Counter(c.size for c in row if c.text.strip()).most_common(1)[0][0]
 
 
-def _footnotes(rows: list[_Row]) -> dict[str, str]:
+def _footnotes(rows: list[CharRow]) -> dict[str, str]:
     notes: dict[str, str] = {}
     mark = ""
     for row in rows:
-        text = _text(row, None).strip()
+        text = text_of(row, None).strip()
         if match := _FOOTNOTE.match(text):
             mark, text = match[1], text[match.end() :]
             notes[mark] = text
@@ -214,30 +231,30 @@ def _footnotes(rows: list[_Row]) -> dict[str, str]:
     return notes
 
 
-def _line(row: _Row, page: int, width: float, body_size: float) -> Line:
+def _line(row: CharRow, page: int, width: float, body_size: float) -> Line:
     ink = [c for c in row if c.text.strip()]
     left, right = ink[0].left, width - ink[-1].right
     first = [c for c in ink if c.size > body_size * 0.75 and c.text != "["][:4]
     return Line(
         page=page,
-        text=_text(row, body_size).strip(),
+        text=text_of(row, body_size).strip(),
         bold=bool(first) and all(c.bold for c in first),
         centered=abs(left - right) < width * 0.04 and left > width * 0.17,
     )
 
 
-def _text(row: _Row, body_size: float | None) -> str:
+def text_of(row: CharRow, body_size: float | None) -> str:
     """Joins characters, adding the spaces that a PDF leaves out. Marks footnotes if asked."""
     if body_size is not None:  # a page may be set smaller than the rest
         body_size = _main_size(row)
     out: list[str] = []
-    previous: _Char | None = None
+    previous: Char | None = None
     in_mark = False
     for char in row:
         raised = (
             body_size is not None
             and char.size < body_size * 0.75
-            and (char.text.isdigit() or char.text == "*")
+            and (char.text.isdigit() or char.text == "*" or (in_mark and char.text in "abcdef"))
         )
         if in_mark and not raised:
             out.append(MARK_CLOSE)

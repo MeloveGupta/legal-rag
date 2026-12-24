@@ -15,10 +15,12 @@ from itertools import count
 from pathlib import Path
 
 from pramaan.corpus.pages import MARK_CLOSE, MARK_OPEN, Document, Line
+from pramaan.corpus.tables import CELL, ROW
 from pramaan.law import ContentsEntry, Provision, ProvisionKind, ProvisionStatus
 
 _DASH = "\u2012\u2013\u2014\u2015-"  # every dash that printers have used
 _MARK = re.compile(f"{MARK_OPEN}([^{MARK_CLOSE}]*){MARK_CLOSE}")
+_BARE_MARK = re.compile(f"{MARK_OPEN}([^:{MARK_CLOSE}]*){MARK_CLOSE}")  # its page is not in it
 _LEAD = rf"(?:{MARK_OPEN}[^{MARK_CLOSE}]*{MARK_CLOSE}\s*|\[\s*|[.*])*"
 _CONTENTS_TITLE = re.compile(
     r"^\W*(ARR\w*MENTS?\s*(OF)?\s*(THE\s*)?(SECTI?ONS?|ARTICLES|CLAUSES|RULES)|CONTENTS\W*$)", re.I
@@ -65,6 +67,10 @@ _RUNNING_HEAD = re.compile(
 )
 # The Constitution's lists number their omitted entries without a dot: "36* * * * *".
 _OMITTED_ENTRY = re.compile(rf"^{_LEAD}(\d{{1,3}})\s*(?=\*)")
+_PART = re.compile(r"^PART ([A-Z])$")  # of a schedule
+# "B.\u2014Salaries" and, below it, "1.\u2014Legal representatives".
+_LETTERED_HEADING = re.compile(r"^(?:\d{1,2}|[A-Z])\. ?\u2014\s*(?=[A-Z])")
+_TABLE_NOTE = re.compile(rf"^({_LEAD})Notes?\s*(\d+)?\s*[.:]\s*\u2014?\s*")
 _LIST = re.compile(rf"^{_LEAD}(?:List ([IVX]+)\s*[{_DASH}]\s*\S|([IVX]+)\. THE [A-Z ]+$)")
 # Paragraph numbers with a footnote mark run into them: "{214}. Appointment", "1[20.] Meghalaya".
 _RAISED_NUMBER = re.compile(rf"^({MARK_OPEN}\d)(\d{{1,2}}){MARK_CLOSE}\. (?=[A-Z])")
@@ -79,6 +85,7 @@ _REFERENCE = re.compile(
     r"( ?\(\w+\),?( and| or| to)?)*[\s\]]*$",
     re.I,
 )
+_MORE_REFERENCES = re.compile(r"(\(\w+\))*([,;.)\]]|(and|or)\b|to (\(|\d)|$)")
 _BRACKETED = re.compile(rf"^{_LEAD}\((\d{{1,3}}[A-Z]{{0,2}}|[a-z]{{1,5}}|[A-Z]{{1,4}})\)\s*")
 _PROVISO = re.compile(rf"^{_LEAD}Provided\b")
 _EXPLANATION = re.compile(rf"^{_LEAD}Explanation\s*(\d+|[IVX]+)?\s*\.?\s*[:{_DASH}]+\s*", re.I)
@@ -102,6 +109,7 @@ _ORDINALS = [
 _JOINED_WORDS: dict[str, str] = json.loads(
     Path(__file__).with_name("joined_words.json").read_text("utf-8")
 )
+_ROW_NUMBER = re.compile(rf"^{_LEAD}(\d{{1,3}}[A-Z]{{0,2}})\s*\.?[\]\s]*$")
 _ROMAN = re.compile(r"^(?=[ivxlc])(c{0,3})(xc|xl|l?x{0,3})(ix|iv|v?i{0,3})$")
 _LEVELS = (
     ProvisionKind.SUBSECTION,
@@ -148,7 +156,7 @@ def parse_act(
     outline = _outline(contents)
     if not outline.entries:
         raise ParseError("The contents list has no sections.")
-    root = _Builder(document.footnotes, outline, articles).build(body)
+    root = _Builder(document.footnotes, outline, articles, document.titled).build(body)
     taken: set[str] = set()
     return outline.entries, tuple(_freeze(node, act_id, act_id, taken) for node in root)
 
@@ -286,10 +294,15 @@ def _outline(lines: list[Line]) -> _Outline:
 
 class _Builder:
     def __init__(
-        self, footnotes: dict[tuple[int, str], str], outline: _Outline, articles: bool = False
+        self,
+        footnotes: dict[tuple[int, str], str],
+        outline: _Outline,
+        articles: bool = False,
+        titled: bool = False,
     ) -> None:
         # The Constitution has articles, and calls "(1)" a clause and "(a)" a sub-clause.
         self.unit_kind = ProvisionKind.ARTICLE if articles else ProvisionKind.SECTION
+        self.titled = titled  # paragraphs in schedules have headings, and parts of their own
         self.levels = _LEVELS[1:] + _LEVELS[-1:] if articles else _LEVELS
         self.footnotes = footnotes
         self.entries = outline.entries
@@ -316,6 +329,9 @@ class _Builder:
         self.illustration: str | None = None  # number of the last one, "" before the first
         self.asides: list[_Node] = []  # provisos and the like since the last clause
         self.brackets: list[bool] = []
+        self.tables: list[tuple[_Node, _Node, _Node]] = []  # with the sub-section and the clause
+        self.table: _Node | None = None  # the table being read, unless it is a whole schedule
+        self.in_table = False  # whether the last line was a row of a table
 
     def build(self, lines: list[Line]) -> list[_Node]:
         for index, line in enumerate(lines):
@@ -323,10 +339,16 @@ class _Builder:
             if finished and _stands_alone(line) and _APPENDED.search(line.text):
                 break
             following = " ".join(x.text for x in lines[index : index + 5])
-            text = _MARK.sub(rf"{MARK_OPEN}{line.page}:\1{MARK_CLOSE}", line.text)
+            text = _BARE_MARK.sub(rf"{MARK_OPEN}{line.page}:\1{MARK_CLOSE}", line.text)
             reach = 4 if line.centered else 2
             self.before_section = self._section_is_near(lines[index + 1 : index + reach])
             self._take(line, text, following)
+            self.in_table = line.row
+        for table, parent, inner in self.tables:
+            place = parent.children.index(table)
+            if any(node.order > table.order for node in _walk(parent.children[:place])):
+                parent.children.remove(table)  # the clause went on after its table
+                inner.children.insert(sum(n.order < table.order for n in inner.children), table)
         for node in _walk(self.top):
             self._finish(node)
         return self.top
@@ -341,6 +363,12 @@ class _Builder:
         return False
 
     def _take(self, line: Line, text: str, following: str) -> None:
+        if line.row:
+            self._take_row(line, text)
+            return
+        self.table = None
+        if (self.titled and line.text == "TABLE") or self._take_note(line, text):
+            return
         in_section = self.unit is not None and self.schedule is None
         if _STATE_AMENDMENT.match(text) or (
             line.bold and in_section and _STATE_NAME.match(line.text)
@@ -441,6 +469,8 @@ class _Builder:
         # The contents can word a heading differently, so its place in the text also counts.
         words = _plain_marks(text).strip("[] ")
         placed = self.before_section and words[:1].isupper() and words[-1] not in ".:;,"
+        if self.titled and _LETTERED_HEADING.match(words):
+            placed = True
         if not placed and plain not in self.headings:
             return False
         # The last words of a sentence can match too: "... the Data Protection Board of India."
@@ -478,9 +508,12 @@ class _Builder:
         """Text outside any section: a chapter's title, or the words before section 1."""
         if self.group:
             heading = _plain_marks(text).strip("[] ")
+            if self.titled and _LETTERED_HEADING.match(heading):
+                self._add_heading(line, heading)
+                return
             # "PART III", "FUNDAMENTAL RIGHTS" and then "General", which heads the first articles.
-            articles = self.unit_kind == ProvisionKind.ARTICLE
-            if articles and (self.group.heading or "").isupper() and not heading.isupper():
+            split = self.titled or self.unit_kind == ProvisionKind.ARTICLE
+            if split and (self.group.heading or "").isupper() and not heading.isupper():
                 self._add_heading(line, heading)
                 return
             self.group.heading = " ".join(filter(None, [self.group.heading, heading]))
@@ -614,6 +647,52 @@ class _Builder:
         near = _order_key(number) <= (last[0] + 1, "ZZ")
         return near and line.bold and not self.skipping and _heading_end(rest) is not None
 
+    def _take_row(self, line: Line, text: str) -> None:
+        """A row of a table. When a schedule is a table, "2. | ..." is its entry 2."""
+        assert self.unit
+        holder = self.list or self.schedule
+        if holder is not self.unit:
+            if not self.table:
+                # Cited as "section 393(1) [Table: Sl. No. 3]", even after clause (d).
+                parent = self.stack[0][1] if self.stack and self.stack[0][0] == 0 else self.unit
+                self.table = self._child(parent, ProvisionKind.TABLE, line.page, None, "table", "")
+                inner = self.stack[-1][1] if self.stack else self.unit
+                self.tables.append((self.table, parent, inner))
+            self.table.words += [ROW.strip(), text] if self.in_table else [text]
+            return
+        number, _, rest = text.partition(CELL)
+        entries = [n for n in holder.children if n.kind == ProvisionKind.ENTRY]
+        if match := _ROW_NUMBER.match(number):
+            entry = _Node(ProvisionKind.ENTRY, line.page, match[1].lower(), match[1])
+            entry.words = [_lead_only(number), rest]
+            holder.children.append(entry)
+            self.entry = match[1]
+        elif entries:
+            entries[-1].words += [ROW.strip(), rest]
+        else:
+            holder.words += [ROW.strip(), text] if self.in_table else [text]
+
+    def _take_note(self, line: Line, text: str) -> bool:
+        """Notes under a table, such as "Note 2.\u2014For the purposes of Sl. No. 7, ..."."""
+        match = _TABLE_NOTE.match(text)
+        if not self.titled or not match or not self.unit:
+            return False
+        number = " ".join(filter(None, ["Note", match[2]]))
+        slug = number.lower().replace(" ", "-")
+        rest = match[1] + text[match.end() :]
+        holder = self.list or self.schedule
+        if holder:
+            note = _Node(ProvisionKind.ENTRY, line.page, slug, number, words=[rest])
+            holder.children.append(note)
+            self._open(note)
+        else:
+            above = self.stack[0][1] if self.stack and self.stack[0][0] == 0 else self.unit
+            kind = ProvisionKind.EXPLANATION
+            self.aside = self._child(above, kind, line.page, number, "", rest)
+            self.aside.slug = slug
+            self.listed = ""
+        return True
+
     def _in_schedule(self, line: Line, text: str, following: str) -> None:
         assert self.schedule
         if match := _ORDER.match(text):
@@ -631,6 +710,15 @@ class _Builder:
             self.list.heading = _plain_marks(text)
             self.schedule.children.append(self.list)
             self.entry = ""
+            return
+        if self.titled and line.centered and (match := _PART.match(text)):
+            self.list = _Node(ProvisionKind.PART, line.page, f"part{match[1].lower()}", match[1])
+            self.schedule.children.append(self.list)
+            self.entry = ""
+            self._open(self.list)
+            return
+        if self.titled and line.centered and _LETTERED_HEADING.match(text):
+            self.schedule.words.append(text)
             return
         unit = _UNIT.match(text)
         number = _tidy(unit[1]) if unit and unit[2] else ""
@@ -657,7 +745,12 @@ class _Builder:
             (self.list or self.schedule).children.append(entry)
             self.entry = number
             self._open(entry)
-            self._place(text[: unit.start(1)] + text[unit.end() :], line.page)
+            words = text[: unit.start(1)] + text[unit.end() :]
+            if self.titled and _heading_end(words):
+                entry.words.append(words)
+                self._split_heading(line.page)
+            else:
+                self._place(words, line.page)
             return
         if self.unit is None:
             assert self.order
@@ -692,6 +785,8 @@ class _Builder:
         last = self.aside or (self.stack[-1][1] if self.stack else self.unit)
         if match and _REFERENCE.search(_plain_marks(_join(last.words[-2:]))):
             match = None  # "... under sub-section" wrapped before its "(2)"
+        if match and self.titled and _MORE_REFERENCES.match(text[match.end() :]):
+            match = None  # "... in section 92(2)(c)," wrapped before "(d), (e) or (f)"
         if self.illustration is not None:
             if match and not _follows(self.illustration, match[1]):
                 self.illustration, self.aside = None, None
@@ -754,6 +849,8 @@ class _Builder:
         """After a proviso to clause (b), "(c)" carries on the list that the proviso broke."""
         assert self.aside
         number = match[1]
+        if (self.aside.number or "").startswith("Note"):  # under a table, with its own list
+            return number[0].isdigit()
         clauses = [n.number for level, n in self.stack if level > 0 and n.number]
         if self._defines() and text[match.end() :].startswith(_QUOTES):
             # Definitions are in alphabetical order. An explanation can hold a few of its own.
@@ -793,8 +890,9 @@ class _Builder:
         round, as in "(c) imprisonment of two descriptions, namely:— (1) rigorous; (2) simple".
         """
         words = _plain_marks(_join(self.stack[-1][1].words[-6:])).rstrip(" ]") if self.stack else ""
-        if number in {"a", "i", "A", "1"} and _opens_list(words):
-            usual = {"1": 0, "a": 1, "i": 2, "A": 3}[number]
+        starts = {"1": 0, "a": 1, "i": 2, "A": 3} | ({"I": 4} if self.titled else {})
+        if number in starts and _opens_list(words):
+            usual = starts[number]
             return len(self.stack), usual if usual > self.stack[-1][0] else self.stack[-1][0] + 4
         open_lists = [i for i in range(len(self.stack)) if self._goes_on(i, number)]
         if open_lists:
@@ -882,7 +980,7 @@ class _Builder:
         if node.kind == self.unit_kind and gone and len(text) < 400:
             repealed = gone[1].lower().startswith("rep")
             node.status = ProvisionStatus.REPEALED if repealed else ProvisionStatus.OMITTED
-        elif node.kind == ProvisionKind.ENTRY and not text and "*" in raw:
+        elif (node.kind == ProvisionKind.ENTRY or self.titled) and not text and "*" in raw:
             node.status = ProvisionStatus.OMITTED
         node.words = [text] if text else []
 

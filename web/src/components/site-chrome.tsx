@@ -1,7 +1,7 @@
 import Link from "next/link";
 
 import { getStats } from "@/api/law";
-import { REPOSITORY } from "@/lib/site";
+import { MAKER, REPOSITORY } from "@/lib/site";
 
 import { Logo } from "./logo";
 
@@ -27,12 +27,15 @@ export function Header() {
           <Logo className="h-6" />
           Pramaan
         </Link>
-        <nav aria-label="Main" className="-mx-2 flex flex-wrap">
+        <Link href="/ask" className="ask-link button min-h-11 sm:order-last">
+          Ask
+        </Link>
+        <nav aria-label="Main" className="-mx-1.5 flex flex-wrap max-sm:w-full sm:ml-auto">
           {PAGES.map(([href, name]) => (
             <Link
               key={href}
               href={href}
-              className="flex min-h-11 items-center px-2 text-base font-medium hover:underline sm:px-3.5"
+              className="flex min-h-11 items-center px-1.5 text-base font-medium hover:underline sm:px-3.5"
             >
               {name}
             </Link>
@@ -65,7 +68,13 @@ export function Footer() {
           Pramaan gives information, not legal advice. For a decision that matters, read the Act and
           ask a lawyer.
         </p>
-        <p className="flex flex-wrap gap-x-7">
+        <p className="flex flex-wrap gap-x-7 gap-y-2">
+          <span className="font-semibold text-text">
+            Made by{" "}
+            <a className="link" href={MAKER.url}>
+              {MAKER.name}
+            </a>
+          </span>
           <Link className="link" href="/about">
             How it works
           </Link>

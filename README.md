@@ -16,7 +16,7 @@ the answer is shown. When the Acts do not cover the question, Pramaan says so.
 | `api/` | Python and FastAPI: the law's data format, checks, database and HTTP API |
 | `web/` | Next.js site |
 | `contract/` | The API's OpenAPI file, exported from `api/`. The site's TypeScript types come from it |
-| `acts/`, `mappings/` | 824 central Acts and the Constitution, and links from the old criminal laws to the new |
+| `acts/`, `mappings/` | 825 central Acts and the Constitution, and links from the old criminal laws to the new |
 | `docs/decisions/` | Why things are the way they are |
 
 An Act is stored as a tree of chapters, sections, sub-sections and provisos, each with a stable
@@ -50,6 +50,9 @@ uv run python -m pramaan.corpus.catalog                                  # refre
 uv run python -m pramaan.corpus.build ../acts --cache /tmp/pdfs          # add ids to build only some
 uv run python -m pramaan.corpus.mappings ../acts ../mappings/old-to-new.json --cache /tmp/pdfs
 ```
+
+The Income-tax Act, 2025 comes from the Income Tax Department instead, whose site refuses programs.
+Open the link in `INCOME_TAX` in `catalog.py`, and save the PDF as `/tmp/pdfs/income-tax-2025.pdf`.
 
 [How the Acts are read and checked](docs/decisions/0009-acts-from-india-code.md), and what is
 missing.

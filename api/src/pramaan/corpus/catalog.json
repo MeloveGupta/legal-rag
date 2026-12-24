@@ -5543,6 +5543,23 @@
   ]
  },
  {
+  "id": "income-tax-2025",
+  "title": "The Income-tax Act, 2025",
+  "cite_as": "Income-tax Act",
+  "aliases": [
+   "Income Tax Act",
+   "ITA"
+  ],
+  "act_number": "30 of 2025",
+  "year": 2025,
+  "status": "in_force",
+  "in_force_from": "2026-04-01",
+  "files": [
+   "income-tax-2025"
+  ],
+  "url": "https://www.incometaxindia.gov.in/documents/d/guest/income_tax_act_2025_as_amended_by_fa_act_2026-pdf"
+ },
+ {
   "id": "indecent-representation-women-prohibition-1986",
   "title": "The Indecent Representation of Women (Prohibition) Act, 1986",
   "cite_as": "Indecent Representation of Women (Prohibition) Act, 1986",
@@ -12266,8 +12283,9 @@
   ],
   "act_number": "56 of 1962",
   "year": 1962,
-  "status": "in_force",
+  "status": "repealed",
   "in_force_from": "1963-01-01",
+  "repealed_on": "2016-05-06",
   "item": "c1b65e5a-e0a8-46cc-921a-7ac64f0d1f0d",
   "files": [
    "47f9eaef-5e0b-4374-8315-b2f1c30f8330"

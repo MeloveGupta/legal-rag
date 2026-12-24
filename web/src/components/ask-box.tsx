@@ -1,20 +1,28 @@
 "use client";
 
 import Form from "next/form";
-import { useState, type KeyboardEvent } from "react";
+import { useEffect, useRef, useState, type KeyboardEvent } from "react";
 
 import { WELL_KNOWN_ACTS } from "@/lib/site";
 
 import { Arrow } from "./arrow";
 
-const LABEL = "text-sm leading-tight font-bold";
+const NARROW =
+  "flex min-h-11 min-w-0 items-center gap-2 rounded-full bg-[#f1effa] px-4 text-base max-sm:px-3";
 
 /**
- * The question, and two ways to narrow it. Without a question the homepage plays its example, so
- * ``onEmpty`` takes the place of the browser's complaint about an empty box.
+ * The question, and two quieter ways to narrow it. Without a question the homepage plays its
+ * example, so ``onEmpty`` takes the place of the browser's complaint about an empty box.
  */
-export function AskBox({ question = "", onEmpty }: { question?: string; onEmpty?: () => void }) {
-  const [text, setText] = useState(question);
+export function AskBox({ label, onEmpty, start = false }: Props) {
+  const box = useRef<HTMLTextAreaElement>(null);
+  const [text, setText] = useState("");
+
+  // A blinking cursor says "type here". On a touch screen it would only raise the keyboard.
+  useEffect(() => {
+    if (start && matchMedia("(hover: hover) and (pointer: fine)").matches)
+      box.current?.focus({ preventScroll: true });
+  }, [start]);
 
   function submitOnEnter(event: KeyboardEvent<HTMLTextAreaElement>) {
     if (event.key !== "Enter" || event.shiftKey || event.nativeEvent.isComposing) return;
@@ -23,68 +31,71 @@ export function AskBox({ question = "", onEmpty }: { question?: string; onEmpty?
   }
 
   return (
-    <div>
+    <div className="w-full max-w-[46rem]">
       <Form
         action="/ask"
-        className="bar flex-wrap"
+        className="question"
         onSubmit={(event) => {
           if (text.trim() || !onEmpty) return;
           event.preventDefault();
           onEmpty();
         }}
       >
-        <div className="flex min-h-16 min-w-0 flex-[1_1_24rem] flex-col justify-center px-5 max-sm:basis-full">
-          <label htmlFor="question" className={LABEL}>
-            What happened?
+        <label htmlFor="question" className="label block cursor-text px-6 pt-5 max-sm:px-5">
+          {label}
+        </label>
+        <textarea
+          ref={box}
+          id="question"
+          name="q"
+          placeholder="For example, how long does an office have to answer my RTI request?"
+          className="field-sizing-content block max-h-60 min-h-24 w-full resize-none px-6 pt-2 pb-3 text-xl leading-snug max-sm:px-5"
+          rows={2}
+          minLength={3}
+          maxLength={800}
+          required={!onEmpty}
+          value={text}
+          onChange={(event) => setText(event.target.value)}
+          onKeyDown={submitOnEnter}
+        />
+        <div className="flex flex-wrap items-center gap-2 p-3">
+          <label className={`${NARROW} max-sm:flex-1`}>
+            <span className="sr-only">When it happened</span>
+            <select name="when" className="h-11 w-full min-w-0">
+              <option value="now">Today’s law</option>
+              <option value="old">A crime before July 2024</option>
+            </select>
           </label>
-          <textarea
-            id="question"
-            name="q"
-            placeholder="An office won’t answer my RTI request"
-            className="field-sizing-content max-h-40 w-full resize-none text-lg leading-snug"
-            rows={1}
-            minLength={3}
-            maxLength={800}
-            required={!onEmpty}
-            value={text}
-            onChange={(event) => setText(event.target.value)}
-            onKeyDown={submitOnEnter}
-          />
-        </div>
-        <div className="flex min-h-14 min-w-0 flex-col justify-center border-[#dedce8] px-5 max-sm:flex-1 sm:border-l">
-          <label htmlFor="when" className={LABEL}>
-            When?
+          <label className={`${NARROW} max-sm:flex-1 sm:w-40`}>
+            <span className="sr-only">Which Act, if you know it</span>
+            <input
+              name="law"
+              list="well-known-acts"
+              placeholder="Any Act"
+              maxLength={120}
+              className="h-11 w-full min-w-0"
+            />
           </label>
-          <select id="when" name="when" className="-ml-1 h-7 max-w-full text-base">
-            <option value="now">Today’s law</option>
-            <option value="old">A crime before July 2024</option>
-          </select>
-        </div>
-        <div className="flex min-h-14 min-w-0 flex-col justify-center border-[#dedce8] px-5 max-sm:flex-1 sm:w-48 sm:border-l">
-          <label htmlFor="law" className={LABEL}>
-            Which law?
-          </label>
-          <input
-            id="law"
-            name="law"
-            list="well-known-acts"
-            placeholder="Any Act"
-            maxLength={120}
-            className="h-7 w-full text-base"
-          />
           <datalist id="well-known-acts">
             {WELL_KNOWN_ACTS.map((name) => (
               <option key={name} value={name} />
             ))}
           </datalist>
+          <button className="button px-9 text-xl max-sm:w-full sm:ml-auto">
+            Ask <Arrow />
+          </button>
         </div>
-        <button className="button min-h-16 px-7 max-sm:w-full">
-          Find the line <Arrow />
-        </button>
+        <p className="px-6 pb-4 text-[0.9375rem] leading-snug text-[#5b5870] max-sm:px-5">
+          Questions are saved with their answers, so leave out names and private details.
+        </p>
       </Form>
-      <p className="mt-3 pl-6 text-base">
-        Questions are saved with their answers, so leave out names and private details.
-      </p>
     </div>
   );
 }
+
+type Props = {
+  label: string;
+  onEmpty?: () => void;
+  /** Whether asking is what the page is for, so that the cursor starts in the box. */
+  start?: boolean;
+};
