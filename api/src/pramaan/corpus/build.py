@@ -18,9 +18,12 @@ from pydantic import TypeAdapter
 from pramaan.checks import find_problems
 from pramaan.corpus.catalog import CatalogEntry, fetch, file_url, read_catalog
 from pramaan.corpus.pages import Document, read_pdf
+from pramaan.corpus.titled import note_later_changes, read_titled_pdf
 from pramaan.corpus.tree import ParseError, names_act, parse_act
 from pramaan.law import Act, ContentsEntry, Model, Source
 
+INDIA_CODE = "India Code, Legislative Department, Government of India"
+INCOME_TAX_DEPARTMENT = "Income Tax Department, Government of India"
 CORRECTIONS = Path(__file__).with_name("corrections.json")
 
 
@@ -53,8 +56,10 @@ def correct(
     return tuple(entries)
 
 
-def download(file: str, cache: Path) -> Path:
+def download(file: str, cache: Path, page: str | None = None) -> Path:
     path = cache / f"{file}.pdf"
+    if not path.exists() and page:
+        raise ValueError(f"Save {page} as {path}. The site refuses downloads by programs.")
     if not path.exists():
         part = path.with_suffix(".part")
         part.write_bytes(fetch(file_url(file)))
@@ -72,9 +77,9 @@ def build(
 ) -> tuple[Act | None, list[str]]:
     problems = ["India Code has no English PDF."]
     for file in entry.files:
-        path = download(file, cache)
         try:
-            document = read_pdf(path)
+            path = download(file, cache, entry.url)
+            document = read_titled_pdf(path) if entry.url else read_pdf(path)
             if not is_english(document):
                 continue
             if not names_act(document, entry.title):
@@ -82,16 +87,18 @@ def build(
                 continue
             contents, provisions = parse_act(document, entry.id)
             contents = correct(contents, corrections)
+            if document.titled:
+                provisions = tuple(note_later_changes(p) for p in provisions)
         except (ParseError, ValueError) as error:
             problems = [str(error)]
             continue
         retrieved = datetime.fromtimestamp(path.stat().st_mtime, UTC).date()
         act = Act(
-            **entry.model_dump(exclude={"item", "files"}),
+            **entry.model_dump(exclude={"item", "files", "url"}),
             source=Source.model_validate(
                 {
-                    "url": file_url(file),
-                    "publisher": "India Code, Legislative Department, Government of India",
+                    "url": entry.url or file_url(file),
+                    "publisher": INCOME_TAX_DEPARTMENT if entry.url else INDIA_CODE,
                     "sha256": hashlib.sha256(path.read_bytes()).hexdigest(),
                     "retrieved_on": retrieved,
                 }

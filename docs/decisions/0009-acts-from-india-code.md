@@ -1,8 +1,9 @@
 # 9. The Acts come from India Code's PDFs
 
-**Decision.** `acts/` holds 824 central Acts and the Constitution as JSON, built by
+**Decision.** `acts/` holds 825 central Acts and the Constitution as JSON, built by
 `pramaan.corpus` from the PDFs on [India Code](https://indiacode.gov.in), the government's own
-collection. Each file records its PDF, the PDF's checksum and the date it was read.
+collection. One Act, the Income-tax Act, 2025, is not there, so it comes from the Income Tax
+Department's PDF. Each file records its PDF, the PDF's checksum and the date it was read.
 `mappings/old-to-new.json` links the IPC, CrPC and Evidence Act to the laws that replaced them.
 
 **Why PDFs.** India Code also has web text, but it is often behind the PDF by an amendment or
@@ -25,6 +26,18 @@ found, in order, and no others. Beyond that:
 Police Training, Bhopal. We take only the numbers. Whether a pair is "same" or "changed" is decided
 by comparing the two texts, because the tables were sometimes wrong about that.
 
+**The Income-tax Act, 2025.** The Department's PDF is as amended by the Finance Act, 2026. Its site
+refuses downloads by programs, so it was saved from a browser in December 2026. It has no list
+of sections, so the check above is weaker here: the list is made from the bold headings in the text.
+The numbers run from 1 to 536 without a gap, plus 354A. Outside tables, 99.4% of the text matches a
+second program's reading of the PDF, in stretches of 60 characters, and the mismatches we looked
+at were footnote marks or page breaks.
+
+**Tables.** Much of that Act is in tables. Each is read cell by cell, and a row is written as
+"2. | Any sum received | Nil.", with "||" between rows. A table inside a section is a provision of
+its own, such as `s393/1/table-1`. Where a whole schedule is a table, each row is an entry, such as
+`sch2/2`. Other Acts are not read this way yet.
+
 **Repealed Acts.** We compared the list with India Code's 4,634 repealed Acts, and with the repeal
 sections of the Acts we hold. One Act listed as in force had been repealed, the State-Associated
 Banks (Miscellaneous Provisions) Act, 1962, so we mark it as repealed. The Telegraph Act, the
@@ -35,12 +48,15 @@ for their repeal, but we found no notice that the repeal has started.
 
 - 30 Acts on India Code's list. Most are from the 1800s and have no contents list to check
   against. For four, India Code has filed another Act's PDF.
-- Both income tax laws. The 2025 Act was not on the list when we read it, and the list no longer
-  has the 1961 Act, which the 2025 Act repealed.
+- The Income-tax Act, 1961, which India Code no longer lists because the 2025 Act repealed it.
+- Changes to the Income-tax Act, 2025 after 31 March 2026. The Taxation and Other Laws
+  (Amendment) Act, 2026 changed Schedules I, IV and V, and the Tribunals Reforms Act, 2026 provides
+  for a new section 361(2). Those provisions carry a note that says so.
 - Amendments made by a State to a central Act. They are left out on purpose.
 - Order VII, rules 3 to 10, of the Civil Procedure Code, and section 17 of the Environment
   (Protection) Act. The official PDFs leave them out.
-- The layout of tables in schedules. Their words are there, read row by row, so columns can mix.
+- The layout of tables, except in the Income-tax Act, 2025. Their words are there, read row by row,
+  so columns can mix.
 
 **Limit.** The Constitution is as printed on 10 September 2026. Other Acts are as current as India
 Code's PDF was in December 2026.
