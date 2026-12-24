@@ -161,6 +161,59 @@
         }
       }
     },
+    "/api/v1/search": {
+      "get": {
+        "summary": "Get Search",
+        "operationId": "get_search",
+        "parameters": [
+          {
+            "name": "q",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 2,
+              "maxLength": 1000,
+              "title": "Q"
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "maximum": 50,
+              "minimum": 1,
+              "default": 20,
+              "title": "Limit"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/SearchResults"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
     "/api/v1/mappings": {
       "get": {
         "summary": "Get Mappings",
@@ -172,6 +225,7 @@
             "required": true,
             "schema": {
               "type": "string",
+              "pattern": "^[a-z0-9]+(-[a-z0-9]+)*-\\d{4}(/[a-z0-9]+(-[a-z0-9]+)*)+$",
               "title": "Provision Id"
             }
           }
@@ -229,6 +283,16 @@
               }
             }
           },
+          "429": {
+            "description": "Too Many Requests",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Problem"
+                }
+              }
+            }
+          },
           "503": {
             "description": "Service Unavailable",
             "content": {
@@ -260,13 +324,6 @@
           "act": {
             "$ref": "#/components/schemas/ActSummary"
           },
-          "aliases": {
-            "items": {
-              "type": "string"
-            },
-            "type": "array",
-            "title": "Aliases"
-          },
           "act_number": {
             "anyOf": [
               {
@@ -293,7 +350,6 @@
         "type": "object",
         "required": [
           "act",
-          "aliases",
           "act_number",
           "source",
           "contents"
@@ -325,6 +381,14 @@
             "type": "string",
             "title": "Cite As"
           },
+          "aliases": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Aliases",
+            "description": "Other names people use, such as \"Evidence Act\"."
+          },
           "year": {
             "type": "integer",
             "title": "Year"
@@ -347,6 +411,7 @@
           "id",
           "title",
           "cite_as",
+          "aliases",
           "year",
           "status",
           "units",
@@ -436,6 +501,7 @@
               "type": "string",
               "enum": [
                 "direct",
+                "mapping",
                 "keyword",
                 "vector",
                 "cross_reference"
@@ -708,6 +774,18 @@
             ],
             "title": "Heading"
           },
+          "opening": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Opening",
+            "description": "The first words, for a unit that has no heading."
+          },
           "status": {
             "$ref": "#/components/schemas/ProvisionStatus"
           },
@@ -727,6 +805,7 @@
           "kind",
           "number",
           "heading",
+          "opening",
           "status"
         ],
         "title": "OutlineItem",
@@ -958,6 +1037,51 @@
           "question"
         ],
         "title": "Question"
+      },
+      "SearchHit": {
+        "properties": {
+          "provision": {
+            "$ref": "#/components/schemas/ProvisionRef"
+          },
+          "act_title": {
+            "type": "string",
+            "title": "Act Title"
+          },
+          "snippet": {
+            "type": "string",
+            "title": "Snippet"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "provision",
+          "act_title",
+          "snippet"
+        ],
+        "title": "SearchHit"
+      },
+      "SearchResults": {
+        "properties": {
+          "query": {
+            "type": "string",
+            "title": "Query"
+          },
+          "hits": {
+            "items": {
+              "$ref": "#/components/schemas/SearchHit"
+            },
+            "type": "array",
+            "title": "Hits"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "query",
+          "hits"
+        ],
+        "title": "SearchResults"
       },
       "Source": {
         "properties": {

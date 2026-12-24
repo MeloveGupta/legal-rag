@@ -1,9 +1,10 @@
 """Where the API reads the law from: Postgres, or Acts held in memory."""
 
+import re
 from collections import defaultdict
 from collections.abc import Iterable, Sequence
 from importlib import resources
-from typing import Any, Protocol
+from typing import Any, NamedTuple, Protocol
 
 from psycopg.rows import dict_row
 from psycopg.types.json import Jsonb
@@ -11,10 +12,22 @@ from psycopg_pool import ConnectionPool
 from pydantic import TypeAdapter
 
 from pramaan.contract import ActSummary, DataSource
-from pramaan.law import UNITS, Act, Mapping, Provision
+from pramaan.law import UNITS, Act, ActStatus, Mapping, Provision
+from pramaan.passages import Passage, passages
+from pramaan.references import NamedUnit
 
 Pool = ConnectionPool[Any]
 Row = dict[str, Any]
+SKELETON_TEXT_LENGTH = 200
+
+
+class Found(NamedTuple):
+    """A section that a search found, with the passage that matched best."""
+
+    passage: Passage
+    act_id: str
+    act_title: str
+    score: float
 
 
 class Store(Protocol):
@@ -23,7 +36,10 @@ class Store(Protocol):
     def acts(self) -> list[ActSummary]: ...
 
     def skeleton(self, act_id: str) -> Act | None:
-        """The Act down to its units, without any text. Small enough to load on every page."""
+        """The Act down to its units. Small enough to load on every page.
+
+        The only text kept is the start of units that have no heading.
+        """
         ...
 
     def provision(self, provision_id: str) -> Provision | None:
@@ -31,7 +47,22 @@ class Store(Protocol):
         ...
 
     def mappings(self, provision_id: str) -> list[Mapping]:
-        """Mappings that have this provision on either side."""
+        """Mappings that have this provision, or anything under it, on either side."""
+        ...
+
+    def units(self, unit: NamedUnit) -> list[Found]:
+        """The sections that a question names. Several when the name is not exact."""
+        ...
+
+    def enclosing_unit(self, provision_id: str) -> list[Found]:
+        """The section that a provision is, or sits in. Empty when it is not loaded."""
+        ...
+
+    def keyword_search(self, query: str, act_ids: Sequence[str], limit: int) -> list[Found]:
+        """The best sections for a query, best first.
+
+        Looks in the given Acts, or in every Act that is not repealed when there are none.
+        """
         ...
 
 
@@ -40,6 +71,7 @@ def summarise(act: Act) -> ActSummary:
         id=act.id,
         title=act.title,
         cite_as=act.cite_as,
+        aliases=act.aliases,
         year=act.year,
         status=act.status,
         units=sum(p.kind in UNITS for p in act.walk()),
@@ -47,13 +79,14 @@ def summarise(act: Act) -> ActSummary:
     )
 
 
-def _without_text(provision: Provision) -> Provision:
+def _outlined(provision: Provision) -> Provision:
+    keeps_text = provision.kind in UNITS and not provision.heading
     children = () if provision.kind in UNITS else provision.children
     return provision.model_copy(
         update={
-            "text": "",
+            "text": provision.text[:SKELETON_TEXT_LENGTH] if keeps_text else "",
             "amendment_notes": (),
-            "children": tuple(_without_text(child) for child in children),
+            "children": tuple(_outlined(child) for child in children),
         }
     )
 
@@ -84,9 +117,7 @@ class MemoryStore:
         act = self._acts.get(act_id)
         if act is None:
             return None
-        return act.model_copy(
-            update={"provisions": tuple(_without_text(p) for p in act.provisions)}
-        )
+        return act.model_copy(update={"provisions": tuple(_outlined(p) for p in act.provisions)})
 
     def provision(self, provision_id: str) -> Provision | None:
         act = self._acts.get(provision_id.split("/")[0])
@@ -95,7 +126,56 @@ class MemoryStore:
         return next((p for p in act.walk() if p.id == provision_id), None)
 
     def mappings(self, provision_id: str) -> list[Mapping]:
-        return [m for m in self._mappings if provision_id in (m.old_id, m.new_id)]
+        def within(id_: str | None) -> bool:
+            return id_ is not None and f"{id_}/".startswith(f"{provision_id}/")
+
+        return [m for m in self._mappings if within(m.old_id) or within(m.new_id)]
+
+    def _passages(self) -> list[tuple[Act, Passage]]:
+        return [(act, passage) for act in self._acts.values() for passage in passages(act)]
+
+    def units(self, unit: NamedUnit) -> list[Found]:
+        act = self._acts.get(unit.act_id)
+        if act is None:
+            return []
+        wanted = {
+            p.id
+            for p in act.walk()
+            if p.kind in UNITS
+            and (unit.kind is None or p.kind == unit.kind)
+            and (p.number or "").lower() == unit.number.lower()
+        }
+        return [
+            Found(p, act.id, act.title, 1.0)
+            for p in passages(act)
+            if p.unit_id in wanted
+            and p.position == 0
+            and (unit.order is None or f"Order {unit.order}, " in p.label)
+        ]
+
+    def enclosing_unit(self, provision_id: str) -> list[Found]:
+        return [
+            Found(passage, act.id, act.title, 1.0)
+            for act, passage in self._passages()
+            if passage.position == 0 and f"{provision_id}/".startswith(f"{passage.unit_id}/")
+        ]
+
+    def keyword_search(self, query: str, act_ids: Sequence[str], limit: int) -> list[Found]:
+        """Counts shared words. Good enough for the sample, which is all this store holds."""
+
+        def words(text: str) -> set[str]:
+            return {w[:5] for w in re.findall(r"\w+", text.lower()) if len(w) > 3}
+
+        best: dict[str, Found] = {}
+        for act, passage in self._passages():
+            if act.id not in act_ids and (act_ids or act.status == ActStatus.REPEALED):
+                continue
+            heading = words(passage.heading or "")
+            shared = words(query) & (heading | words(passage.body))
+            score = float(len(shared) + len(shared & heading))
+            if score and (passage.unit_id not in best or score > best[passage.unit_id].score):
+                best[passage.unit_id] = Found(passage, act.id, act.title, score)
+        return sorted(best.values(), key=lambda f: -f.score)[:limit]
 
 
 _ACT_COLUMNS = (
@@ -135,12 +215,9 @@ class PostgresStore:
     def acts(self) -> list[ActSummary]:
         rows = self._rows(
             """
-            select a.id, a.title, a.cite_as, a.year, a.status, a.is_sample,
-                   count(p.id) filter (where p.kind = any(%(units)s)) as units
-            from acts a left join provisions p on p.act_id = a.id
-            group by a.id order by a.title
-            """,
-            {"units": sorted(UNITS)},
+            select id, title, cite_as, aliases, year, status, is_sample, units
+            from acts order by title
+            """
         )
         return [ActSummary(**row) for row in rows]
 
@@ -157,11 +234,13 @@ class PostgresStore:
                 join outline o on p.parent_id = o.id
                 where o.kind <> all(%(units)s)
             )
-            select id, parent_id, kind, number, heading, '' as text, pdf_page, status,
+            select id, parent_id, kind, number, heading, pdf_page, status,
+                   case when kind = any(%(units)s) and coalesce(heading, '') = ''
+                        then left(text, %(length)s) else '' end as text,
                    '{}'::text[] as amendment_notes
             from outline order by position
             """,
-            {"id": act_id, "units": sorted(UNITS)},
+            {"id": act_id, "units": sorted(UNITS), "length": SKELETON_TEXT_LENGTH},
         )
         return Act(**acts[0], provisions=_build_tree(rows, None))
 
@@ -183,11 +262,101 @@ class PostgresStore:
         rows = self._rows(
             """
             select old_id, new_id, relation, note, source_url from mappings
-            where old_id = %(id)s or new_id = %(id)s order by id
+            where old_id = %(id)s or starts_with(old_id, %(id)s || '/')
+               or new_id = %(id)s or starts_with(new_id, %(id)s || '/')
+            order by id
             """,
             {"id": provision_id},
         )
         return [Mapping(**row) for row in rows]
+
+    def units(self, unit: NamedUnit) -> list[Found]:
+        rows = self._rows(
+            """
+            select s.unit_id, s.position, s.label, s.heading, s.body,
+                   s.act_id, a.title as act_title, 1.0::float as score
+            from provisions p
+            join passages s on s.unit_id = p.id and s.position = 0
+            join acts a on a.id = p.act_id
+            where p.act_id = %(act_id)s and lower(p.number) = lower(%(number)s)
+              and p.kind = any(%(kinds)s)
+              and (%(order)s::text is null or strpos(s.label, 'Order ' || %(order)s || ', ') > 0)
+            order by p.position
+            """,
+            {
+                "act_id": unit.act_id,
+                "number": unit.number,
+                "kinds": [unit.kind] if unit.kind else sorted(UNITS),
+                "order": unit.order,
+            },
+        )
+        return [_found(row) for row in rows]
+
+    def enclosing_unit(self, provision_id: str) -> list[Found]:
+        parts = provision_id.split("/")
+        rows = self._rows(
+            """
+            select s.unit_id, s.position, s.label, s.heading, s.body,
+                   s.act_id, a.title as act_title, 1.0::float as score
+            from passages s join acts a on a.id = s.act_id
+            where s.position = 0 and s.unit_id = any(%(ids)s)
+            """,
+            {"ids": ["/".join(parts[:end]) for end in range(2, len(parts) + 1)]},
+        )
+        return [_found(row) for row in rows]
+
+    def keyword_search(self, query: str, act_ids: Sequence[str], limit: int) -> list[Found]:
+        rows = self._rows(
+            _KEYWORD_SEARCH,
+            {
+                "query": query,
+                "act_ids": list(act_ids),
+                "repealed": ActStatus.REPEALED,
+                "limit": limit,
+            },
+        )
+        return [_found(row) for row in rows]
+
+
+# Each query word that a passage contains adds its rarity times how prominent it is there, with
+# headings counting most. Words found in over a tenth of all passages are only used when there
+# is nothing better: they are slow to look up and say little.
+_KEYWORD_SEARCH = """
+with total as (
+    select count(*)::float as size from passages
+), query_words as (
+    select q.lexeme, coalesce(w.passages, 0) as passages
+    from unnest(to_tsvector('english', %(query)s)) q
+    left join words w on w.word = q.lexeme
+), useful as (
+    select lexeme, quote_literal(lexeme)::tsquery as query,
+           ln(1 + total.size / (passages + 0.5)) as rarity
+    from query_words, total
+    where passages > 0 and (
+        passages < greatest(total.size / 10, 50)
+        or passages = (select min(passages) from query_words where passages > 0)
+    )
+), any_word as (
+    select string_agg(query::text, ' | ')::tsquery as query from useful
+), scored as (
+    select s.unit_id, s.position, s.label, s.heading, s.body, s.act_id, a.title as act_title,
+           (select sum(u.rarity * ts_rank(s.words, u.query)) from useful u) as score
+    from any_word
+    join passages s on s.words @@ any_word.query
+    join acts a on a.id = s.act_id
+    where case when cardinality(%(act_ids)s::text[]) > 0
+               then s.act_id = any(%(act_ids)s) else a.status <> %(repealed)s end
+), best as (
+    select distinct on (unit_id) * from scored order by unit_id, score desc, position
+)
+select * from best order by score desc, unit_id limit %(limit)s
+"""
+
+
+def _found(row: Row) -> Found:
+    fields = ("unit_id", "position", "label", "heading", "body")
+    passage = Passage(**{field: row[field] for field in fields})
+    return Found(passage, row["act_id"], row["act_title"], row["score"])
 
 
 def save_act(pool: Pool, act: Act) -> None:
@@ -219,8 +388,8 @@ def save_act(pool: Pool, act: Act) -> None:
     with pool.connection() as conn, conn.cursor() as cursor:
         cursor.execute("delete from acts where id = %s", (act.id,))
         cursor.execute(
-            f"insert into acts ({_ACT_COLUMNS}) "
-            "values (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)",
+            f"insert into acts ({_ACT_COLUMNS}, units) "
+            "values (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)",
             (
                 act.id,
                 act.title,
@@ -233,6 +402,7 @@ def save_act(pool: Pool, act: Act) -> None:
                 act.repealed_on,
                 Jsonb(act.source.model_dump(mode="json")),
                 act.is_sample,
+                summarise(act).units,
             ),
         )
         cursor.executemany(
@@ -240,6 +410,20 @@ def save_act(pool: Pool, act: Act) -> None:
             "text, pdf_page, status, amendment_notes) "
             "values (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)",
             rows,
+        )
+        cursor.executemany(
+            "insert into passages (unit_id, position, act_id, label, heading, body) "
+            "values (%s, %s, %s, %s, %s, %s)",
+            [(p.unit_id, p.position, act.id, p.label, p.heading, p.body) for p in passages(act)],
+        )
+
+
+def count_words(pool: Pool) -> None:
+    """Counts the passages that contain each word. Run it after loading Acts."""
+    with pool.connection() as conn, conn.cursor() as cursor:
+        cursor.execute("delete from words")
+        cursor.execute(
+            "insert into words select word, ndoc from ts_stat('select words from passages')"
         )
 
 

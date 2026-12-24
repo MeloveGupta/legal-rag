@@ -9,7 +9,7 @@
     "api": {
       "root": "api",
       "framework": "fastapi",
-      "entrypoint": "pramaan.app:app"
+      "entrypoint": "src.pramaan.app:app"
     }
   },
   "rewrites": [

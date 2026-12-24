@@ -1,5 +1,7 @@
 """Builds the pages people read from what the store returns."""
 
+from textwrap import shorten
+
 from pramaan.contract import (
     ActOutline,
     MappingResult,
@@ -12,6 +14,7 @@ from pramaan.law import UNITS, Act, Provision, citation_label
 from pramaan.store import Store, summarise
 
 Path = tuple[Provision, ...]
+OPENING_LENGTH = 80
 
 
 def _paths(provisions: tuple[Provision, ...], above: Path = ()) -> list[Path]:
@@ -28,12 +31,19 @@ def _ref(act: Act, path: Path) -> ProvisionRef:
     )
 
 
+def _opening(provision: Provision) -> str | None:
+    if provision.heading or provision.kind not in UNITS or not provision.text:
+        return None
+    return shorten(provision.text, OPENING_LENGTH, placeholder="…")
+
+
 def _outline_item(provision: Provision) -> OutlineItem:
     return OutlineItem(
         id=provision.id,
         kind=provision.kind,
         number=provision.number,
         heading=provision.heading,
+        opening=_opening(provision),
         status=provision.status,
         children=tuple(_outline_item(child) for child in provision.children),
     )
@@ -45,7 +55,6 @@ def outline(store: Store, act_id: str) -> ActOutline | None:
         return None
     return ActOutline(
         act=summarise(act),
-        aliases=act.aliases,
         act_number=act.act_number,
         source=act.source,
         contents=tuple(_outline_item(p) for p in act.provisions),
