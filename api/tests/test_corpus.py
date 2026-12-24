@@ -3,6 +3,8 @@ import pytest
 from pramaan.corpus.build import Correction, correct
 from pramaan.corpus.mappings import Sections, says_the_same
 from pramaan.corpus.pages import MARK_CLOSE, MARK_OPEN, Document, Line
+from pramaan.corpus.tables import Cell, Row, Table
+from pramaan.corpus.titled import rearrange
 from pramaan.corpus.tree import parse_act
 from pramaan.law import ContentsEntry, Provision, ProvisionKind, ProvisionStatus
 
@@ -297,3 +299,50 @@ def test_the_constitution_has_articles_and_numbered_lists() -> None:
     assert act["sch7/list1/2"].text == "Oars."
     assert act["sch7/list2/2"].status is ProvisionStatus.OMITTED
     assert act["sch7/list2/3"].text == "Lakes."
+
+
+def table(page: int, *rows: str) -> Table:
+    cells = [[Cell(i, [text]) for i, text in enumerate(row.split("|"))] for row in rows]
+    return Table(page, 0, [0, 10, 20, 30], [Row(row) for row in cells])
+
+
+def test_a_table_goes_on_over_the_page() -> None:
+    first = table(1, "Sl. No.|Boat|Fee", "1.|Raft|Ten", "2.|A canoe, or any")
+    assert first.absorb(table(2, "Sl. No.|Boat|Fee", "|other boat|Five", "3.|Ship|Nil"))
+    assert first.text() == (
+        "Sl. No. | Boat | Fee || 1. | Raft | Ten || 2. | A canoe, or any other boat | Five"
+        " || 3. | Ship | Nil"
+    )
+
+
+def test_the_income_tax_layout_is_read() -> None:
+    parts = [
+        *lines(
+            """
+*=CHAPTER I
+*=PRELIMINARY
+*Charge of tax.
+*1. (1) Every boat, and every sub-
+section of a fleet, pays the bro-
+ken fee.
+(2) A sub-section is a group, and a broken boat pays as below:—
+(a) at the rate in column C.
+""",
+            1,
+        ),
+        table(1, "Sl. No.|Boat|Fee", "1.|Raft|` 10"),
+        *lines("Note 1.—Rafts are boats.\n*=SCHEDULE I\n*=FREE BOATS", 2),
+        table(2, "Sl. No.|Boat|Until", "1.|Canoes|1950", "2.|Ships|1960"),
+        *lines("Note 1.—A canoe has no sail.", 2),
+    ]
+    document = Document(rearrange(parts), {}, titled=True)
+    contents, provisions = parse_act(document, "invented-fleet-1950")
+    found = {p.id.partition("/")[2]: p for top in provisions for p in top.walk()}
+    assert contents == (ContentsEntry(number="1", heading="Charge of tax"),)
+    assert (
+        found["s1/1"].text == "Every boat, and every sub-section of a fleet, pays the broken fee."
+    )
+    assert found["s1/2/table-1"].text == "Sl. No. | Boat | Fee || 1. | Raft | ₹ 10"
+    assert found["s1/2/note-1"].text == "Rafts are boats."
+    assert found["sch1/2"].text == "Ships | 1960"
+    assert found["sch1/note-1"].text == "A canoe has no sail."

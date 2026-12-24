@@ -15,7 +15,7 @@ from datetime import date, datetime
 from pathlib import Path
 from typing import Any
 
-from pydantic import TypeAdapter
+from pydantic import Field, TypeAdapter
 
 from pramaan.law import ActId, ActStatus, Model
 
@@ -97,6 +97,12 @@ KNOWN: dict[str, tuple[str, str, tuple[str, ...]]] = {
     ),
 }
 
+# On India Code's list of Acts in force, but another Act on that list repealed it.
+REPEALED = {
+    # Repealing and Amending Act, 2016 (23 of 2016), First Schedule.
+    "state-associated-banks-miscellaneous-provisions-1962": date(2016, 5, 6),
+}
+
 # Not in the central "Acts" collection. The CrPC there is a scan of the 1974 original, so this
 # is India Code's amended copy, which it files under a State.
 EXTRA = (
@@ -165,13 +171,28 @@ class CatalogEntry(Model):
     status: ActStatus
     in_force_from: date | None = None
     repealed_on: date | None = None
-    item: str
+    item: str = ""
     files: tuple[str, ...]
+    url: str | None = Field(None, description="Set when the PDF is not from India Code.")
 
     @property
     def page_url(self) -> str:
         return f"https://indiacode.gov.in/items/{self.item}"
 
+
+# Only on the Income Tax Department's site, which has to be opened in a browser.
+INCOME_TAX = CatalogEntry(
+    id="income-tax-2025",
+    title="The Income-tax Act, 2025",
+    cite_as="Income-tax Act",
+    aliases=("Income Tax Act", "ITA"),
+    act_number="30 of 2025",
+    year=2025,
+    status=ActStatus.IN_FORCE,
+    in_force_from=date(2026, 4, 1),
+    files=("income-tax-2025",),
+    url="https://www.incometaxindia.gov.in/documents/d/guest/income_tax_act_2025_as_amended_by_fa_act_2026-pdf",
+)
 
 Catalog = TypeAdapter(tuple[CatalogEntry, ...])
 
@@ -269,8 +290,9 @@ def _entry(item: dict[str, Any], status: ActStatus) -> CatalogEntry:
         aliases=aliases,
         act_number=f"{number} of {value('dc.date.act_year')}" if number else None,
         year=year,
-        status=status,
+        status=ActStatus.REPEALED if slug in REPEALED else status,
         in_force_from=_date(value("dc.date.enforcement_date")),
+        repealed_on=REPEALED.get(slug),
         item=item["uuid"],
         files=_english_files(item["uuid"]),
     )
@@ -298,6 +320,7 @@ def main() -> None:
     todo += [(item, ActStatus.NOT_YET_IN_FORCE) for item in _items(NOT_ENFORCED)]
     with ThreadPoolExecutor(4) as pool:
         entries = list(pool.map(lambda pair: _entry(*pair), todo))
+    entries.append(INCOME_TAX)
     for extra in EXTRA:
         prefix = str(extra["file"])
         files = tuple(f for f in _english_files(str(extra["item"])) if f.startswith(prefix))
