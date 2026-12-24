@@ -18,7 +18,12 @@ import pypdfium2.raw as raw
 MARK_OPEN = "\ue000"
 MARK_CLOSE = "\ue001"
 
-_FOOTNOTE = re.compile(r"^(\d{1,2}|\*+)\s*\.?\s+(?=\S)")
+_NOTE_WORDS = re.compile(
+    r"\b(Ins|Subs|Added|Omitted|Rep)\.? by|\bw\.\s?e\.\s?f|\bvide\b|\bibid|Gazette of India"
+    r"|Short title given|has been (extended|applied|declared)|^\S+ \d+\w* \w+,? \d{4}\b"
+)
+_FOOTNOTE = re.compile(r"^\*?(\d{1,2}|\*+)\s*\.?\s+(?=\S)")
+_RAISED = re.compile(f"{MARK_OPEN}(.*?){MARK_CLOSE}")
 _PAGE_NUMBER = re.compile(r"^\d{1,4}$")
 
 
@@ -108,8 +113,7 @@ def _rows(chars: list[_Char]) -> list[_Row]:
     """Groups characters into printed lines, top to bottom. A raised mark joins its line."""
     if not chars:
         return []
-    usual = Counter(round(c.size, 1) for c in chars if c.text.strip())
-    normal = usual.most_common(1)[0][0] if usual else 1.0
+    normal = _largest_common_size(chars)
     rows: list[_Row] = []
     baselines: list[float] = []
     # Small characters last, so that each raised mark finds its line already there.
@@ -135,16 +139,42 @@ def _rows(chars: list[_Char]) -> list[_Row]:
 
 
 def _split_footnotes(rows: list[_Row], body_size: float) -> tuple[list[_Row], list[_Row]]:
-    """Footnotes are the last run of small lines on a page that starts with a footnote mark."""
+    """Footnotes start at the first small line that is a note, if most lines below are small too.
+
+    Some pages set the Act itself in small type, so a note's mark must also appear, raised, in
+    the text above it, or the note must read like one ("Ins. by Act ...").
+    """
     end = len(rows)
     if end and _PAGE_NUMBER.match(_text(rows[-1], None).strip()):
         end -= 1
-    start = end
-    while start > 0 and max(c.size for c in rows[start - 1] if c.text.strip()) < body_size * 0.93:
-        start -= 1
-    while start < end and not _FOOTNOTE.match(_text(rows[start], None)):
-        start += 1
-    return rows[:start], rows[start:end]
+    # A page set a point smaller than the rest has smaller footnotes too.
+    page_size = _largest_common_size([c for row in rows[:end] for c in row])
+    text_size = min(body_size, page_size) if page_size > body_size * 0.85 else body_size
+    small = [_main_size(row) < text_size * 0.93 for row in rows[:end]]
+    marks = {m for row in rows[:end] for m in _RAISED.findall(_text(row, body_size))}
+    for start in range(end):
+        if not small[start] or sum(small[start:]) < 0.6 * (end - start):
+            continue
+        text = _text(rows[start], None)
+        match = _FOOTNOTE.match(text)
+        if match and (match[1] in marks or match[1].startswith("*") or _reads_like_a_note(text)):
+            return rows[:start], rows[start:end]
+    return rows[:end], []
+
+
+def _reads_like_a_note(text: str) -> bool:
+    # "48. [Execution barred.] Rep. by ..." is a repealed section, not a note.
+    return bool(_NOTE_WORDS.search(text)) and not re.match(r"\S+\s*\[", text)
+
+
+def _largest_common_size(chars: list[_Char]) -> float:
+    """The size of the text, not the footnotes, even on a page where the footnotes are longer."""
+    sizes = Counter(round(c.size, 1) for c in chars if c.text.strip())
+    return max((s for s, n in sizes.items() if n > 0.1 * sizes.total()), default=1.0)
+
+
+def _main_size(row: _Row) -> float:
+    return Counter(c.size for c in row if c.text.strip()).most_common(1)[0][0]
 
 
 def _footnotes(rows: list[_Row]) -> dict[str, str]:
@@ -175,7 +205,7 @@ def _line(row: _Row, page: int, width: float, body_size: float) -> Line:
 def _text(row: _Row, body_size: float | None) -> str:
     """Joins characters, adding the spaces that a PDF leaves out. Marks footnotes if asked."""
     if body_size is not None:  # a page may be set smaller than the rest
-        body_size = Counter(c.size for c in row if c.text.strip()).most_common(1)[0][0]
+        body_size = _main_size(row)
     out: list[str] = []
     previous: _Char | None = None
     in_mark = False
@@ -196,4 +226,6 @@ def _text(row: _Row, body_size: float | None) -> str:
         previous = char
     if in_mark:
         out.append(MARK_CLOSE)
-    return re.sub(r"\s+", " ", "".join(out))
+    # PDFium gives rare characters as two halves, which only mean something together.
+    whole = "".join(out).encode("utf-16", "surrogatepass").decode("utf-16", "replace")
+    return re.sub(r"\s+", " ", whole)

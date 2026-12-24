@@ -1,0 +1,2858 @@
+{
+ "id": "rti-2005",
+ "title": "The Right to Information Act, 2005",
+ "cite_as": "RTI Act",
+ "aliases": [
+  "RTI",
+  "Right to Information Act"
+ ],
+ "act_number": "22 of 2005",
+ "year": 2005,
+ "status": "in_force",
+ "source": {
+  "url": "https://indiacode.gov.in/server/api/core/bitstreams/78f68a27-8902-4081-8d53-a3932264ca52/content",
+  "publisher": "India Code, Legislative Department, Government of India",
+  "sha256": "c1ef189ec4f34d4f346886d6c2fc4a6e8aec2da0eedcfeff9c10401ec9cfb2f5",
+  "retrieved_on": "2026-12-24"
+ },
+ "printed_contents": [
+  {
+   "number": "1",
+   "heading": "Short title, extent and commencement"
+  },
+  {
+   "number": "2",
+   "heading": "Definitions"
+  },
+  {
+   "number": "3",
+   "heading": "Right to information"
+  },
+  {
+   "number": "4",
+   "heading": "Obligations of public authorities"
+  },
+  {
+   "number": "5",
+   "heading": "Designation of Public Information Officers"
+  },
+  {
+   "number": "6",
+   "heading": "Request for obtaining information"
+  },
+  {
+   "number": "7",
+   "heading": "Disposal of request"
+  },
+  {
+   "number": "8",
+   "heading": "Exemption from disclosure of information"
+  },
+  {
+   "number": "9",
+   "heading": "Grounds for rejection to access in certain cases"
+  },
+  {
+   "number": "10",
+   "heading": "Severability"
+  },
+  {
+   "number": "11",
+   "heading": "Third party information"
+  },
+  {
+   "number": "12",
+   "heading": "Constitution of Central Information Commission"
+  },
+  {
+   "number": "13",
+   "heading": "Terms of office and conditions of service"
+  },
+  {
+   "number": "14",
+   "heading": "Removal of Chief Information Commissioner or Information Commissioner"
+  },
+  {
+   "number": "15",
+   "heading": "Constitution of State Information Commission"
+  },
+  {
+   "number": "16",
+   "heading": "Term of office and conditions of service"
+  },
+  {
+   "number": "17",
+   "heading": "Removal of State Chief Information Commissioner or State Information Commissioner"
+  },
+  {
+   "number": "18",
+   "heading": "Powers and functions of Information Commissions"
+  },
+  {
+   "number": "19",
+   "heading": "Appeal"
+  },
+  {
+   "number": "20",
+   "heading": "Penalties"
+  },
+  {
+   "number": "21",
+   "heading": "Protection of action taken in good faith"
+  },
+  {
+   "number": "22",
+   "heading": "Act to have overriding effect"
+  },
+  {
+   "number": "23",
+   "heading": "Bar of jurisdiction of courts"
+  },
+  {
+   "number": "24",
+   "heading": "Act not to apply to certain organisations"
+  },
+  {
+   "number": "25",
+   "heading": "Monitoring and reporting"
+  },
+  {
+   "number": "26",
+   "heading": "Appropriate Government to prepare programmes"
+  },
+  {
+   "number": "27",
+   "heading": "Power to make rules by appropriate Government"
+  },
+  {
+   "number": "28",
+   "heading": "Power to make rules by competent authority"
+  },
+  {
+   "number": "29",
+   "heading": "Laying of rules"
+  },
+  {
+   "number": "30",
+   "heading": "Power to remove difficulties"
+  },
+  {
+   "number": "31",
+   "heading": "Repeal"
+  }
+ ],
+ "provisions": [
+  {
+   "id": "rti-2005/preamble",
+   "kind": "preamble",
+   "text": "An Act to provide for setting out the practical regime of right to information for citizens to secure access to information under the control of public authorities, in order to promote transparency and accountability in the working of every public authority, the constitution of a Central Information Commission and State Information Commissions and for matters connected therewith or incidental thereto. WHEREAS the Constitution of India has established democratic Republic; AND WHEREAS democracy requires an informed citizenry and transparency of information which are vital to its functioning and also to contain corruption and to hold Governments and their instrumentalities accountable to the governed; AND WHEREAS revelation of information in actual practice is likely to conflict with other public interests including efficient operations of the Governments, optimum use of limited fiscal resources and the preservation of confidentiality of sensitive information; AND WHEREAS it is necessary to harmonise these conflicting interests while preserving the paramountcy of the democratic ideal; Now, THEREFORE, it is expendient to provide for furnishing certain information to citizens who desire to have it. BE it enacted by Parliament in the Fifty-sixth Year of the Republic of India as follows:—",
+   "pdf_page": 5
+  },
+  {
+   "id": "rti-2005/ch1",
+   "kind": "chapter",
+   "number": "I",
+   "heading": "PRELIMINARY",
+   "pdf_page": 5,
+   "children": [
+    {
+     "id": "rti-2005/s1",
+     "kind": "section",
+     "number": "1",
+     "heading": "Short title, extent and commencement",
+     "pdf_page": 5,
+     "children": [
+      {
+       "id": "rti-2005/s1/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "This Act may be called the Right to Information Act, 2005.",
+       "pdf_page": 5
+      },
+      {
+       "id": "rti-2005/s1/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "It extends to the whole of India .",
+       "pdf_page": 5,
+       "amendment_notes": [
+        "The words “except the State of Jammu and Kashmir” omitted by Act 34 of 2019, s. 95 and the Fifth Schedule (w.e.f. 31-10-2019)."
+       ]
+      },
+      {
+       "id": "rti-2005/s1/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "The provisions of sub-section (1) of section 4, sub-sections (1) and (2) of section 5, sections 12, 13, 15,16, 24, 27 and 28 shall come into force at once, and the remaining provisions of this Act shall come into force on the one hundred and twentieth day of its enactment.",
+       "pdf_page": 5
+      }
+     ]
+    },
+    {
+     "id": "rti-2005/s2",
+     "kind": "section",
+     "number": "2",
+     "heading": "Definitions",
+     "text": "In this Act, unless the context otherwise requires,—",
+     "pdf_page": 5,
+     "children": [
+      {
+       "id": "rti-2005/s2/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "“appropriate Government” means in relation to a public authority which is established, constituted, owned, controlled or substantially financed by funds provided directly or indirectly—",
+       "pdf_page": 5,
+       "children": [
+        {
+         "id": "rti-2005/s2/a/i",
+         "kind": "subclause",
+         "number": "i",
+         "text": "by the Central Government or the Union territory administration, the Central Government;",
+         "pdf_page": 5
+        },
+        {
+         "id": "rti-2005/s2/a/ii",
+         "kind": "subclause",
+         "number": "ii",
+         "text": "by the State Government, the State Government;",
+         "pdf_page": 5
+        }
+       ]
+      },
+      {
+       "id": "rti-2005/s2/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "“Central Information Commission” means the Central Information Commission constituted under sub-section (1) of section 12;",
+       "pdf_page": 5
+      },
+      {
+       "id": "rti-2005/s2/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "“Central Public Information Officer” means the Central Public Information Officer designated under sub-section (1) and includes a Central Assistant Public Information Officer designated as such under sub-section (2) of section 5;",
+       "pdf_page": 5
+      },
+      {
+       "id": "rti-2005/s2/d",
+       "kind": "clause",
+       "number": "d",
+       "text": "“Chief Information Commissioner” and “Information Commissioner” mean the Chief Information Commissioner and Information Commissioner appointed under sub-section (3) of section 12;",
+       "pdf_page": 5
+      },
+      {
+       "id": "rti-2005/s2/e",
+       "kind": "clause",
+       "number": "e",
+       "text": "“competent authority” means—",
+       "pdf_page": 6,
+       "children": [
+        {
+         "id": "rti-2005/s2/e/i",
+         "kind": "subclause",
+         "number": "i",
+         "text": "the Speaker in the case of the House of the People or the Legislative Assembly of a State or a Union territory having such Assembly and the Chairman in the case of the Council of States or Legislative Council of a State;",
+         "pdf_page": 6
+        },
+        {
+         "id": "rti-2005/s2/e/ii",
+         "kind": "subclause",
+         "number": "ii",
+         "text": "the Chief Justice of India in the case of the Supreme Court;",
+         "pdf_page": 6
+        },
+        {
+         "id": "rti-2005/s2/e/iii",
+         "kind": "subclause",
+         "number": "iii",
+         "text": "the Chief Justice of the High Court in the case of a High Court;",
+         "pdf_page": 6
+        },
+        {
+         "id": "rti-2005/s2/e/iv",
+         "kind": "subclause",
+         "number": "iv",
+         "text": "the President or the Governor, as the case may be, in the case of other authorities established or constituted by or under the Constitution;",
+         "pdf_page": 6
+        },
+        {
+         "id": "rti-2005/s2/e/v",
+         "kind": "subclause",
+         "number": "v",
+         "text": "the administrator appointed under article 239 of the Constitution;",
+         "pdf_page": 6
+        }
+       ]
+      },
+      {
+       "id": "rti-2005/s2/f",
+       "kind": "clause",
+       "number": "f",
+       "text": "“information” means any material in any form, including records, documents, memos, e-mails, opinions, advices, press releases, circulars, orders, logbooks, contracts, reports, papers, samples, models, data material held in any electronic form and information relating to any private body which can be accessed by a public authority under any other law for the time being in force;",
+       "pdf_page": 6
+      },
+      {
+       "id": "rti-2005/s2/g",
+       "kind": "clause",
+       "number": "g",
+       "text": "“prescribed” means prescribed by rules made under this Act by the appropriate Government or the competent authority, as the case may be;",
+       "pdf_page": 6
+      },
+      {
+       "id": "rti-2005/s2/h",
+       "kind": "clause",
+       "number": "h",
+       "text": "“public authority” means any authority or body or institution of self- government established or constituted—",
+       "pdf_page": 6
+      },
+      {
+       "id": "rti-2005/s2/a-2",
+       "kind": "clause",
+       "number": "a",
+       "text": "by or under the Constitution;",
+       "pdf_page": 6
+      },
+      {
+       "id": "rti-2005/s2/b-2",
+       "kind": "clause",
+       "number": "b",
+       "text": "by any other law made by Parliament;",
+       "pdf_page": 6
+      },
+      {
+       "id": "rti-2005/s2/c-2",
+       "kind": "clause",
+       "number": "c",
+       "text": "by any other law made by State Legislature;",
+       "pdf_page": 6
+      },
+      {
+       "id": "rti-2005/s2/d-2",
+       "kind": "clause",
+       "number": "d",
+       "text": "by notification issued or order made by the appropriate Government, and includes any—",
+       "pdf_page": 6,
+       "children": [
+        {
+         "id": "rti-2005/s2/d-2/i",
+         "kind": "subclause",
+         "number": "i",
+         "text": "body owned, controlled or substantially financed;",
+         "pdf_page": 6
+        },
+        {
+         "id": "rti-2005/s2/d-2/ii",
+         "kind": "subclause",
+         "number": "ii",
+         "text": "non-Government organisation substantially financed, directly or indirectly by funds provided by the appropriate Government;",
+         "pdf_page": 6
+        },
+        {
+         "id": "rti-2005/s2/d-2/i-2",
+         "kind": "subclause",
+         "number": "i",
+         "text": "“record” includes—",
+         "pdf_page": 6
+        }
+       ]
+      },
+      {
+       "id": "rti-2005/s2/a-3",
+       "kind": "clause",
+       "number": "a",
+       "text": "any document, manuscript and file;",
+       "pdf_page": 6
+      },
+      {
+       "id": "rti-2005/s2/b-3",
+       "kind": "clause",
+       "number": "b",
+       "text": "any microfilm, microfiche and facsimile copy of a document;",
+       "pdf_page": 6
+      },
+      {
+       "id": "rti-2005/s2/c-3",
+       "kind": "clause",
+       "number": "c",
+       "text": "any reproduction of image or images embodied in such microfilm (whether enlarged or not); and",
+       "pdf_page": 6
+      },
+      {
+       "id": "rti-2005/s2/d-3",
+       "kind": "clause",
+       "number": "d",
+       "text": "any other material produced by a computer or any other device;",
+       "pdf_page": 6
+      },
+      {
+       "id": "rti-2005/s2/j",
+       "kind": "clause",
+       "number": "j",
+       "text": "“right to information” means the right to information accessible under this Act which is held by or under the control of any public authority and includes the right to—",
+       "pdf_page": 6,
+       "children": [
+        {
+         "id": "rti-2005/s2/j/i",
+         "kind": "subclause",
+         "number": "i",
+         "text": "inspection of work, documents, records;",
+         "pdf_page": 6
+        },
+        {
+         "id": "rti-2005/s2/j/ii",
+         "kind": "subclause",
+         "number": "ii",
+         "text": "taking notes, extracts or certified copies of documents or records;",
+         "pdf_page": 6
+        },
+        {
+         "id": "rti-2005/s2/j/iii",
+         "kind": "subclause",
+         "number": "iii",
+         "text": "taking certified samples of material;",
+         "pdf_page": 6
+        },
+        {
+         "id": "rti-2005/s2/j/iv",
+         "kind": "subclause",
+         "number": "iv",
+         "text": "obtaining information in the form of diskettes, floppies, tapes, video cassettes or in any other electronic mode or through printouts where such information is stored in a computer or in any other device;",
+         "pdf_page": 6
+        }
+       ]
+      },
+      {
+       "id": "rti-2005/s2/k",
+       "kind": "clause",
+       "number": "k",
+       "text": "“State Information Commission” means the State Information Commission constituted under sub-section (1) of section 15;",
+       "pdf_page": 6
+      },
+      {
+       "id": "rti-2005/s2/l",
+       "kind": "clause",
+       "number": "l",
+       "text": "“State Chief Information Commissioner” and “State Information Commissioner” mean the State Chief Information Commissioner and the State Information Commissioner appointed under sub-section (3) of section 15;",
+       "pdf_page": 7
+      },
+      {
+       "id": "rti-2005/s2/m",
+       "kind": "clause",
+       "number": "m",
+       "text": "“State Public Information Officer” means the State Public Information Officer designated under sub-section (1) and includes a State Assistant Public Information Officer designated as such under sub-section (2) of section 5;",
+       "pdf_page": 7
+      },
+      {
+       "id": "rti-2005/s2/n",
+       "kind": "clause",
+       "number": "n",
+       "text": "“third party” means a person other than the citizen making a request for information and includes a public authority.",
+       "pdf_page": 7
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rti-2005/ch2",
+   "kind": "chapter",
+   "number": "II",
+   "heading": "RIGHT TO INFORMATION AND OBLIGATIONS OF PUBLIC AUTHORITIES",
+   "pdf_page": 7,
+   "children": [
+    {
+     "id": "rti-2005/s3",
+     "kind": "section",
+     "number": "3",
+     "heading": "Right to information",
+     "text": "Subject to the provisions of this Act, all citizens shall have the right to information.",
+     "pdf_page": 7
+    },
+    {
+     "id": "rti-2005/s4",
+     "kind": "section",
+     "number": "4",
+     "heading": "Obligations of public authorities",
+     "pdf_page": 7,
+     "children": [
+      {
+       "id": "rti-2005/s4/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "Every public authority shall—",
+       "pdf_page": 7,
+       "children": [
+        {
+         "id": "rti-2005/s4/1/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "maintain all its records duly catalogued and indexed in a manner and the form which facilitates the right to information under this Act and ensure that all records that are appropriate to be computerised are, within a reasonable time and subject to availability of resources, computerised and connected through a network all over the country on different systems so that access to such records is facilitated;",
+         "pdf_page": 7
+        },
+        {
+         "id": "rti-2005/s4/1/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "publish within one hundred and twenty days from the enactment of this Act,—",
+         "pdf_page": 7,
+         "children": [
+          {
+           "id": "rti-2005/s4/1/b/i",
+           "kind": "subclause",
+           "number": "i",
+           "text": "the particulars of its organisation, functions and duties;",
+           "pdf_page": 7
+          },
+          {
+           "id": "rti-2005/s4/1/b/ii",
+           "kind": "subclause",
+           "number": "ii",
+           "text": "the powers and duties of its officers and employees;",
+           "pdf_page": 7
+          },
+          {
+           "id": "rti-2005/s4/1/b/iii",
+           "kind": "subclause",
+           "number": "iii",
+           "text": "the procedure followed in the decision making process, including channels of supervision and accountability;",
+           "pdf_page": 7
+          },
+          {
+           "id": "rti-2005/s4/1/b/iv",
+           "kind": "subclause",
+           "number": "iv",
+           "text": "the norms set by it for the discharge of its functions;",
+           "pdf_page": 7
+          },
+          {
+           "id": "rti-2005/s4/1/b/v",
+           "kind": "subclause",
+           "number": "v",
+           "text": "the rules, regulations, instructions, manuals and records, held by it or under its control or used by its employees for discharging its functions;",
+           "pdf_page": 7
+          },
+          {
+           "id": "rti-2005/s4/1/b/vi",
+           "kind": "subclause",
+           "number": "vi",
+           "text": "a statement of the categories of documents that are held by it or under its control;",
+           "pdf_page": 7
+          },
+          {
+           "id": "rti-2005/s4/1/b/vii",
+           "kind": "subclause",
+           "number": "vii",
+           "text": "the particulars of any arrangement that exists for consultation with, or representation by, the members of the public in relation to the formulation of its policy or implementation thereof;",
+           "pdf_page": 7
+          },
+          {
+           "id": "rti-2005/s4/1/b/viii",
+           "kind": "subclause",
+           "number": "viii",
+           "text": "a statement of the boards, councils, committees and other bodies consisting of two or more persons constituted as its part or for the purpose of its advice, and as to whether meetings of those boards, councils, committees and other bodies are open to the public, or the minutes of such meetings are accessible for public;",
+           "pdf_page": 7
+          },
+          {
+           "id": "rti-2005/s4/1/b/ix",
+           "kind": "subclause",
+           "number": "ix",
+           "text": "a directory of its officers and employees;",
+           "pdf_page": 7
+          },
+          {
+           "id": "rti-2005/s4/1/b/x",
+           "kind": "subclause",
+           "number": "x",
+           "text": "the monthly remuneration received by each of its officers and employees, including the system of compensation as provided in its regulations;",
+           "pdf_page": 7
+          },
+          {
+           "id": "rti-2005/s4/1/b/xi",
+           "kind": "subclause",
+           "number": "xi",
+           "text": "the budget allocated to each of its agency, indicating the particulars of all plans, proposed expenditures and reports on disbursements made;",
+           "pdf_page": 7
+          },
+          {
+           "id": "rti-2005/s4/1/b/xii",
+           "kind": "subclause",
+           "number": "xii",
+           "text": "the manner of execution of subsidy programmes, including the amounts allocated and the details of beneficiaries of such programmes;",
+           "pdf_page": 7
+          },
+          {
+           "id": "rti-2005/s4/1/b/xiii",
+           "kind": "subclause",
+           "number": "xiii",
+           "text": "particulars of recipients of concessions, permits or authorisations granted by it;",
+           "pdf_page": 7
+          },
+          {
+           "id": "rti-2005/s4/1/b/xiv",
+           "kind": "subclause",
+           "number": "xiv",
+           "text": "details in respect of the information, available to or held by it, reduced in an electronic form;",
+           "pdf_page": 7
+          },
+          {
+           "id": "rti-2005/s4/1/b/xv",
+           "kind": "subclause",
+           "number": "xv",
+           "text": "the particulars of facilities available to citizens for obtaining information, including the working hours of a library or reading room, if maintained for public use;",
+           "pdf_page": 8
+          },
+          {
+           "id": "rti-2005/s4/1/b/xvi",
+           "kind": "subclause",
+           "number": "xvi",
+           "text": "the names, designations and other particulars of the Public Information Officers;",
+           "pdf_page": 8
+          },
+          {
+           "id": "rti-2005/s4/1/b/xvii",
+           "kind": "subclause",
+           "number": "xvii",
+           "text": "such other information as may be prescribed; and thereafter update these publications every year;",
+           "pdf_page": 8
+          }
+         ]
+        },
+        {
+         "id": "rti-2005/s4/1/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "publish all relevant facts while formulating important policies or announcing the decisions which affect public;",
+         "pdf_page": 8
+        },
+        {
+         "id": "rti-2005/s4/1/d",
+         "kind": "clause",
+         "number": "d",
+         "text": "provide reasons for its administrative or quasi-judicial decisions to affected persons.",
+         "pdf_page": 8
+        }
+       ]
+      },
+      {
+       "id": "rti-2005/s4/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "It shall be a constant endeavour of every public authority to take steps in accordance with the requirements of clause (b) of sub-section (1) to provide as much information suomotu to the public at regular intervals through various means of communications, including internet, so that the public have minimum resort to the use of this Act to obtain information.",
+       "pdf_page": 8
+      },
+      {
+       "id": "rti-2005/s4/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "For the purposes of sub-section (1), every information shall be disseminated widely and in such form and manner which is easily accessible to the public.",
+       "pdf_page": 8
+      },
+      {
+       "id": "rti-2005/s4/4",
+       "kind": "subsection",
+       "number": "4",
+       "text": "All materials shall be disseminated taking into consideration the cost effectiveness, local language and the most effective method of communication in that local area and the information should be easily accessible, to the extent possible in electronic format with the Central Public Information Officer or State Public Information Officer, as the case may be, available free or at such cost of the medium or the print cost price as may be prescribed.",
+       "pdf_page": 8,
+       "children": [
+        {
+         "id": "rti-2005/s4/4/explanation-1",
+         "kind": "explanation",
+         "text": "For the purposes of sub-sections (3) and (4), “disseminated” means making known or communicated the information to the public through notice boards, newspapers, public announcements, media broadcasts, the internet or any other means, including inspection of offices of any public authority.",
+         "pdf_page": 8
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "rti-2005/s5",
+     "kind": "section",
+     "number": "5",
+     "heading": "Designation of Public Information Officers",
+     "pdf_page": 8,
+     "children": [
+      {
+       "id": "rti-2005/s5/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "Every public authority shall, within one hundred days of the enactment of this Act, designate as many officers as the Central Public Information Officers or State Public Information Officers, as the case may be, in all administrative units or offices under it as may be necessary to provide information to persons requesting for the information under this Act.",
+       "pdf_page": 8
+      },
+      {
+       "id": "rti-2005/s5/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Without prejudice to the provisions of sub-section (1), every public authority shall designate an officer, within one hundred days of the enactment of this Act, at each sub-divisional level or other sub-district level as a Central Assistant Public Information Officer or a State Assistant Public Information Officer, as the case may be, to receive the applications for information or appeals under this Act for forwarding the same forthwith to the Central Public Information Officer or the State Public Information Officer or senior officer specified under sub-section (1) of section 19 or the Central Information Commission or the State Information Commission, as the case may be:",
+       "pdf_page": 8,
+       "children": [
+        {
+         "id": "rti-2005/s5/2/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that where an application for information or appeal is given to a Central Assistant Public Information Officer or a State Assistant Public Information Officer, as the case may be, a period of five days shall be added in computing the period for response specified under sub-section (1) of section 7.",
+         "pdf_page": 8
+        }
+       ]
+      },
+      {
+       "id": "rti-2005/s5/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "Every Central Public Information Officer or State Public Information Officer, as the case may be, shall deal with requests from persons seeking information and render reasonable assistance to the persons seeking such information.",
+       "pdf_page": 8
+      },
+      {
+       "id": "rti-2005/s5/4",
+       "kind": "subsection",
+       "number": "4",
+       "text": "The Central Public Information Officer or State Public Information Officer, as the case may be, may seek the assistance of any other officer as he or she considers it necessary for the proper discharge of his or her duties.",
+       "pdf_page": 8
+      },
+      {
+       "id": "rti-2005/s5/5",
+       "kind": "subsection",
+       "number": "5",
+       "text": "Any officer, whose assistance has been sought under sub-section (4), shall render all assistance to the Central Public Information Officer or State Public Information Officer, as the case may be, seeking his or her assistance and for the purposes of any contravention of the provisions of this Act, such other officer shall be treated as a Central Public Information Officer or State Public Information Officer, as the case may be.",
+       "pdf_page": 8
+      }
+     ]
+    },
+    {
+     "id": "rti-2005/s6",
+     "kind": "section",
+     "number": "6",
+     "heading": "Request for obtaining information",
+     "pdf_page": 9,
+     "children": [
+      {
+       "id": "rti-2005/s6/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "A person, who desires to obtain any information under this Act, shall make a request in writing or through electronic means in English or Hindi or in the official language of the area in which the application is being made, accompanying such fee as may be prescribed, to—",
+       "pdf_page": 9,
+       "children": [
+        {
+         "id": "rti-2005/s6/1/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "the Central Public Information Officer or State Public Information Officer, as the case may be, of the concerned public authority;",
+         "pdf_page": 9
+        },
+        {
+         "id": "rti-2005/s6/1/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "the Central Assistant Public Information Officer or State Assistant Public Information Officer, as the case may be, specifying the particulars of the information sought by him or her:",
+         "pdf_page": 9
+        },
+        {
+         "id": "rti-2005/s6/1/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that where such request cannot be made in writing, the Central Public Information Officer or State Public Information Officer, as the case may be, shall render all reasonable assistance to the person making the request orally to reduce the same in writing.",
+         "pdf_page": 9
+        }
+       ]
+      },
+      {
+       "id": "rti-2005/s6/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "An applicant making request for information shall not be required to give any reason for requesting the information or any other personal details except those that may be necessary for contacting him.",
+       "pdf_page": 9
+      },
+      {
+       "id": "rti-2005/s6/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "Where an application is made to a public authority requesting for an information,—",
+       "pdf_page": 9,
+       "children": [
+        {
+         "id": "rti-2005/s6/3/i",
+         "kind": "subclause",
+         "number": "i",
+         "text": "which is held by another public authority; or",
+         "pdf_page": 9
+        },
+        {
+         "id": "rti-2005/s6/3/ii",
+         "kind": "subclause",
+         "number": "ii",
+         "text": "the subject matter of which is more closely connected with the functions of another public authority, the public authority, to which such application is made, shall transfer the application or such part of it as may be appropriate to that other public authority and inform the applicant immediately about such transfer:",
+         "pdf_page": 9
+        },
+        {
+         "id": "rti-2005/s6/3/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that the transfer of an application pursuant to this sub-section shall be made as soon as practicable but in no case later than five days from the date of receipt of the application.",
+         "pdf_page": 9
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "rti-2005/s7",
+     "kind": "section",
+     "number": "7",
+     "heading": "Disposal of request",
+     "pdf_page": 9,
+     "children": [
+      {
+       "id": "rti-2005/s7/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "Subject to the proviso to sub-section (2) of section 5 or the proviso to sub-section (3) of section 6, the Central Public Information Officer or State Public Information Officer, as the case may be, on receipt of a request under section 6 shall, as expeditiously as possible, and in any case within thirty days of the receipt of the request, either provide the information on payment of such fee as may be prescribed or reject the request for any of the reasons specified in sections 8 and 9:",
+       "pdf_page": 9,
+       "children": [
+        {
+         "id": "rti-2005/s7/1/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that where the information sought for concerns the life or liberty of a person, the same shall be provided within forty-eight hours of the receipt of the request.",
+         "pdf_page": 9
+        }
+       ]
+      },
+      {
+       "id": "rti-2005/s7/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "If the Central Public Information Officer or State Public Information Officer, as the case may be, fails to give decision on the request for information within the period specified under sub-section (1), the Central Public Information Officer or State Public Information Officer, as the case may be, shall be deemed to have refused the request.",
+       "pdf_page": 9
+      },
+      {
+       "id": "rti-2005/s7/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "Where a decision is taken to provide the information on payment of any further fee representing the cost of providing the information, the Central Public Information Officer or State Public Information Officer, as the case may be, shall send an intimation to the person making the request, giving—",
+       "pdf_page": 9,
+       "children": [
+        {
+         "id": "rti-2005/s7/3/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "the details of further fees representing the cost of providing the information as determined by him, together with the calculations made to arrive at the amount in accordance with fee prescribed under sub-section (1), requesting him to deposit that fees, and the period intervening between the despatch of the said intimation and payment of fees shall be excluded for the purpose of calculating the period of thirty days referred to in that sub-section;",
+         "pdf_page": 9
+        },
+        {
+         "id": "rti-2005/s7/3/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "information concerning his or her right with respect to review the decision as to the amount of fees charged or the form of access provided, including the particulars of the appellate authority, time limit, process and any other forms.",
+         "pdf_page": 9
+        }
+       ]
+      },
+      {
+       "id": "rti-2005/s7/4",
+       "kind": "subsection",
+       "number": "4",
+       "text": "Where access to the record or a part thereof is required to be provided under this Act and the person to whom access is to be provided is sensorily disabled, the Central Public Information Officer or State Public Information Officer, as the case may be, shall provide assistance to enable access to the information, including providing such assistance as may be appropriate for the inspection.",
+       "pdf_page": 10
+      },
+      {
+       "id": "rti-2005/s7/5",
+       "kind": "subsection",
+       "number": "5",
+       "text": "Where access to information is to be provided in the printed or in any electronic format, the applicant shall, subject to the provisions of sub-section (6), pay such fee as may be prescribed:",
+       "pdf_page": 10,
+       "children": [
+        {
+         "id": "rti-2005/s7/5/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that the fee prescribed under sub-section (1) of section 6 and sub-sections (1) and (5) of section 7 shall be reasonable and no such fee shall be charged from the persons who are of below poverty line as may be determined by the appropriate Government.",
+         "pdf_page": 10
+        }
+       ]
+      },
+      {
+       "id": "rti-2005/s7/6",
+       "kind": "subsection",
+       "number": "6",
+       "text": "Notwithstanding anything contained in sub-section (5), the person making request for the information shall be provided the information free of charge where a public authority fails to comply with the time limits specified in sub-section (1).",
+       "pdf_page": 10
+      },
+      {
+       "id": "rti-2005/s7/7",
+       "kind": "subsection",
+       "number": "7",
+       "text": "Before taking any decision under sub-section (1), the Central Public Information Officer or State Public Information Officer, as the case may be, shall take into consideration the representation made by a third party under section 11.",
+       "pdf_page": 10
+      },
+      {
+       "id": "rti-2005/s7/8",
+       "kind": "subsection",
+       "number": "8",
+       "text": "Where a request has been rejected under sub-section (1), the Central Public Information Officer or State Public Information Officer, as the case may be, shall communicate to the person making the request,—",
+       "pdf_page": 10,
+       "children": [
+        {
+         "id": "rti-2005/s7/8/i",
+         "kind": "subclause",
+         "number": "i",
+         "text": "the reasons for such rejection;",
+         "pdf_page": 10
+        },
+        {
+         "id": "rti-2005/s7/8/ii",
+         "kind": "subclause",
+         "number": "ii",
+         "text": "the period within which an appeal against such rejection may be preferred; and",
+         "pdf_page": 10
+        },
+        {
+         "id": "rti-2005/s7/8/iii",
+         "kind": "subclause",
+         "number": "iii",
+         "text": "the particulars of the appellate authority.",
+         "pdf_page": 10
+        }
+       ]
+      },
+      {
+       "id": "rti-2005/s7/9",
+       "kind": "subsection",
+       "number": "9",
+       "text": "An information shall ordinarily be provided in the form in which it is sought unless it would disproportionately divert the resources of the public authority or would be detrimental to the safety or preservation of the record in question.",
+       "pdf_page": 10
+      }
+     ]
+    },
+    {
+     "id": "rti-2005/s8",
+     "kind": "section",
+     "number": "8",
+     "heading": "Exemption from disclosure of information",
+     "pdf_page": 10,
+     "children": [
+      {
+       "id": "rti-2005/s8/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "Notwithstanding anything contained in this Act, there shall be no obligation to give any citizen,—",
+       "pdf_page": 10,
+       "children": [
+        {
+         "id": "rti-2005/s8/1/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "information, disclosure of which would prejudicially affect the sovereignty and integrity of India, the security, strategic, scientific or economic interests of the State, relation with foreign State or lead to incitement of an offence;",
+         "pdf_page": 10
+        },
+        {
+         "id": "rti-2005/s8/1/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "information which has been expressly forbidden to be published by any court of law or tribunal or the disclosure of which may constitute contempt of court;",
+         "pdf_page": 10
+        },
+        {
+         "id": "rti-2005/s8/1/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "information, the disclosure of which would cause a breach of privilege of Parliament or the State Legislature;",
+         "pdf_page": 10
+        },
+        {
+         "id": "rti-2005/s8/1/d",
+         "kind": "clause",
+         "number": "d",
+         "text": "information including commercial confidence, trade secrets or intellectual property, the disclosure of which would harm the competitive position of a third party, unless the competent authority is satisfied that larger public interest warrants the disclosure of such information;",
+         "pdf_page": 10
+        },
+        {
+         "id": "rti-2005/s8/1/e",
+         "kind": "clause",
+         "number": "e",
+         "text": "information available to a person in his fiduciary relationship, unless the competent authority is satisfied that the larger public interest warrants the disclosure of such information;",
+         "pdf_page": 10
+        },
+        {
+         "id": "rti-2005/s8/1/f",
+         "kind": "clause",
+         "number": "f",
+         "text": "information received in confidence from foreign Government;",
+         "pdf_page": 10
+        },
+        {
+         "id": "rti-2005/s8/1/g",
+         "kind": "clause",
+         "number": "g",
+         "text": "information, the disclosure of which would endanger the life or physical safety of any person or identify the source of information or assistance given in confidence for law enforcement or security purposes;",
+         "pdf_page": 10
+        },
+        {
+         "id": "rti-2005/s8/1/h",
+         "kind": "clause",
+         "number": "h",
+         "text": "information which would impede the process of investigation or apprehension or prosecution of offenders;",
+         "pdf_page": 10
+        },
+        {
+         "id": "rti-2005/s8/1/i",
+         "kind": "clause",
+         "number": "i",
+         "text": "cabinet papers including records of deliberations of the Council of Ministers, Secretaries and other officers:",
+         "pdf_page": 10,
+         "children": [
+          {
+           "id": "rti-2005/s8/1/i/proviso-1",
+           "kind": "proviso",
+           "text": "Provided that the decisions of Council of Ministers, the reasons thereof, and the material on the basis of which the decisions were taken shall be made public after the decision has been taken, and the matter is complete, or over:",
+           "pdf_page": 11
+          },
+          {
+           "id": "rti-2005/s8/1/i/proviso-2",
+           "kind": "proviso",
+           "text": "Provided further that those matters which come under the exemptions specified in this section shall not be disclosed;",
+           "pdf_page": 11
+          }
+         ]
+        },
+        {
+         "id": "rti-2005/s8/1/j",
+         "kind": "clause",
+         "number": "j",
+         "text": "information which relates to personal information;",
+         "pdf_page": 11,
+         "amendment_notes": [
+          "Subs. by Act 22 of 2023, s. 44 for clause (j) (w.e.f. 13-11-2025)."
+         ]
+        }
+       ]
+      },
+      {
+       "id": "rti-2005/s8/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Notwithstanding anything in the Official Secrets Act, 1923 (19 of 1923) nor any of the exemptions permissible in accordance with sub-section (1), a public authority may allow access to information, if public interest in disclosure outweighs the harm to the protected interests.",
+       "pdf_page": 11
+      },
+      {
+       "id": "rti-2005/s8/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "Subject to the provisions of clauses (a), (c) and (i) of sub-section (1), any information relating to any occurrence, event or matter which has taken place, occurred or happened twenty years before the date on which any request is made under section 6 shall be provided to any person making a request under that section:",
+       "pdf_page": 11,
+       "children": [
+        {
+         "id": "rti-2005/s8/3/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that where any question arises as to the date from which the said period of twenty years has to be computed, the decision of the Central Government shall be final, subject to the usual appeals provided for in this Act.",
+         "pdf_page": 11
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "rti-2005/s9",
+     "kind": "section",
+     "number": "9",
+     "heading": "Grounds for rejection to access in certain cases",
+     "text": "Without prejudice to the provisions of section 8, a Central Public Information Officer or a State Public Information Officer, as the case may be, may reject a request for information where such a request for providing access would involve an infringement of copyright subsisting in a person other than the State.",
+     "pdf_page": 11
+    },
+    {
+     "id": "rti-2005/s10",
+     "kind": "section",
+     "number": "10",
+     "heading": "Severability",
+     "pdf_page": 11,
+     "children": [
+      {
+       "id": "rti-2005/s10/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "Where a request for access to information is rejected on the ground that it is in relation to information which is exempt from disclosure, then, notwithstanding anything contained in this Act, access may be provided to that part of the record which does not contain any information which is exempt from disclosure under this Act and which can reasonably be severed from any part that contains exempt information.",
+       "pdf_page": 11
+      },
+      {
+       "id": "rti-2005/s10/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Where access is granted to a part of the record under sub-section (1), the Central Public Information Officer or State Public Information Officer, as the case may be, shall give a notice to the applicant, informing—",
+       "pdf_page": 11,
+       "children": [
+        {
+         "id": "rti-2005/s10/2/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "that only part of the record requested, after severance of the record containing information which is exempt from disclosure, is being provided;",
+         "pdf_page": 11
+        },
+        {
+         "id": "rti-2005/s10/2/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "the reasons for the decision, including any findings on any material question of fact, referring to the material on which those findings were based;",
+         "pdf_page": 11
+        },
+        {
+         "id": "rti-2005/s10/2/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "the name and designation of the person giving the decision;",
+         "pdf_page": 11
+        },
+        {
+         "id": "rti-2005/s10/2/d",
+         "kind": "clause",
+         "number": "d",
+         "text": "the details of the fees calculated by him or her and the amount of fee which the applicant is required to deposit; and",
+         "pdf_page": 11
+        },
+        {
+         "id": "rti-2005/s10/2/e",
+         "kind": "clause",
+         "number": "e",
+         "text": "his or her rights with respect to review of the decision regarding non-disclosure of part of the information, the amount of fee charged or the form of access provided, including the particulars of the senior officer specified under sub-section (1) of section 19 or the Central Information Commission or the State Information Commission, as the case may be, time limit, process and any other form of access.",
+         "pdf_page": 11
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "rti-2005/s11",
+     "kind": "section",
+     "number": "11",
+     "heading": "Third party information",
+     "pdf_page": 11,
+     "children": [
+      {
+       "id": "rti-2005/s11/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "Where a Central Public Information Officer or a State Public Information Officer, as the case may be, intends to disclose any information or record, or part thereof on a request made under this Act, which relates to or has been supplied by a third party and has been treated as confidential by that third party, the Central Public Information Officer or State Public Information Officer, as the case may be, shall, within five days from the receipt of the request, give a written notice to such third party of the request and of the fact that the Central Public Information Officer or State Public Information Officer, as the case may be, intends to disclose the information or record, or part thereof, and invite the third party to make a submission in writing or orally, regarding whether the information should be disclosed, and such submission of the third party shall be kept in view while taking a decision about disclosure of information:",
+       "pdf_page": 11,
+       "children": [
+        {
+         "id": "rti-2005/s11/1/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that except in the case of trade or commercial secrets protected by law, disclosure may be allowed if the public interest in disclosure outweighs in importance any possible harm or injury to the interests of such third party.",
+         "pdf_page": 12
+        }
+       ]
+      },
+      {
+       "id": "rti-2005/s11/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Where a notice is served by the Central Public Information Officer or State Public Information Officer, as the case may be, under sub-section (1) to a third party in respect of any information or record or part thereof, the third party shall, within ten days from the date of receipt of such notice, be given the opportunity to make representation against the proposed disclosure.",
+       "pdf_page": 12
+      },
+      {
+       "id": "rti-2005/s11/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "Notwithstanding anything contained in section 7, the Central Public Information Officer or State Public Information Officer, as the case may be, shall, within forty days after receipt of the request under section 6, if the third party has been given an opportunity to make representation under sub-section (2), make a decision as to whether or not to disclose the information or record or part thereof and give in writing the notice of his decision to the third party.",
+       "pdf_page": 12
+      },
+      {
+       "id": "rti-2005/s11/4",
+       "kind": "subsection",
+       "number": "4",
+       "text": "A notice given under sub-section (3) shall include a statement that the third party to whom the notice is given is entitled to prefer an appeal under section 19 against the decision.",
+       "pdf_page": 12
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rti-2005/ch3",
+   "kind": "chapter",
+   "number": "III",
+   "heading": "THE CENTRAL INFORMATION COMMISSION",
+   "pdf_page": 12,
+   "children": [
+    {
+     "id": "rti-2005/s12",
+     "kind": "section",
+     "number": "12",
+     "heading": "Constitution of Central Information Commission",
+     "pdf_page": 12,
+     "children": [
+      {
+       "id": "rti-2005/s12/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The Central Government shall, by notification in the Official Gazette, constitute a body to be known as the Central Information Commission to exercise the powers conferred on, and to perform the functions assigned to, it under this Act.",
+       "pdf_page": 12
+      },
+      {
+       "id": "rti-2005/s12/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The Central Information Commission shall consist of—",
+       "pdf_page": 12,
+       "children": [
+        {
+         "id": "rti-2005/s12/2/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "the Chief Information Commissioner; and",
+         "pdf_page": 12
+        },
+        {
+         "id": "rti-2005/s12/2/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "such number of Central Information Commissioners, not exceeding ten, as may be deemed necessary.",
+         "pdf_page": 12
+        }
+       ]
+      },
+      {
+       "id": "rti-2005/s12/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "The Chief Information Commissioner and Information Commissioners shall be appointed by the President on the recommendation of a committee consisting of—",
+       "pdf_page": 12,
+       "children": [
+        {
+         "id": "rti-2005/s12/3/i",
+         "kind": "subclause",
+         "number": "i",
+         "text": "the Prime Minister, who shall be the Chairperson of the committee;",
+         "pdf_page": 12
+        },
+        {
+         "id": "rti-2005/s12/3/ii",
+         "kind": "subclause",
+         "number": "ii",
+         "text": "the Leader of Opposition in the Lok Sabha; and",
+         "pdf_page": 12
+        },
+        {
+         "id": "rti-2005/s12/3/iii",
+         "kind": "subclause",
+         "number": "iii",
+         "text": "a Union Cabinet Minister to be nominated by the Prime Minister.",
+         "pdf_page": 12
+        },
+        {
+         "id": "rti-2005/s12/3/explanation-1",
+         "kind": "explanation",
+         "text": "For the purposes of removal of doubts, it is hereby declared that where the Leader of Opposition in the House of the People has not been recognised as such, the Leader of the single largest group in opposition of the Government in the House of the People shall be deemed to be the Leader of Opposition.",
+         "pdf_page": 12
+        }
+       ]
+      },
+      {
+       "id": "rti-2005/s12/4",
+       "kind": "subsection",
+       "number": "4",
+       "text": "The general superintendence, direction and management of the affairs of the Central Information Commission shall vest in the Chief Information Commissioner who shall be assisted by the Information Commissioners and may exercise all such powers and do all such acts and things which may be exercised or done by the Central Information Commission autonomously without being subjected to directions by any other authority under this Act.",
+       "pdf_page": 12
+      },
+      {
+       "id": "rti-2005/s12/5",
+       "kind": "subsection",
+       "number": "5",
+       "text": "The Chief Information Commissioner and Information Commissioners shall be persons of eminence in public life with wide knowledge and experience in law, science and technology, social service, management, journalism, mass media or administration and governance.",
+       "pdf_page": 12
+      },
+      {
+       "id": "rti-2005/s12/6",
+       "kind": "subsection",
+       "number": "6",
+       "text": "The Chief Information Commissioner or an Information Commissioner shall not be a Member of Parliament or Member of the Legislature of any State or Union territory, as the case may be, or hold any other office of profit or connected with any political party or carrying on any business or pursuing any profession.",
+       "pdf_page": 13
+      },
+      {
+       "id": "rti-2005/s12/7",
+       "kind": "subsection",
+       "number": "7",
+       "text": "The headquarters of the Central Information Commission shall be at Delhi and the Central Information Commission may, with the previous approval of the Central Government, establish offices at other places in India.",
+       "pdf_page": 13
+      }
+     ]
+    },
+    {
+     "id": "rti-2005/s13",
+     "kind": "section",
+     "number": "13",
+     "heading": "Term of office and conditions of service",
+     "pdf_page": 13,
+     "children": [
+      {
+       "id": "rti-2005/s13/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The Chief Information Commissioner shall hold office for such term as may be prescribed by the Central Government and shall not be eligible for reappointment:",
+       "pdf_page": 13,
+       "amendment_notes": [
+        "Subs. by Act 24 of 2019, s. 2, for “for a term of five years from the date on which he enters upon his office” (w.e.f. 24-10- 2019)."
+       ],
+       "children": [
+        {
+         "id": "rti-2005/s13/1/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that no Chief Information Commissioner shall hold office as such after he has attained the age of sixty-five years.",
+         "pdf_page": 13
+        }
+       ]
+      },
+      {
+       "id": "rti-2005/s13/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Every Information Commissioner shall hold office for such term as may be prescribed by the Central Government or till he attains the age of sixty-five years, whichever is earlier, and shall not be eligible for reappointment as such Information Commissioner:",
+       "pdf_page": 13,
+       "amendment_notes": [
+        "Subs. by Act 24 of 2019, s. 2, for “for a term of five years from the date on which he enters upon his office” (w.e.f. 24-10- 2019)."
+       ],
+       "children": [
+        {
+         "id": "rti-2005/s13/2/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that every Information Commissioner shall, on vacating his office under this sub-section be eligible for appointment as the Chief Information Commissioner in the manner specified in sub-section (3) of section 12:",
+         "pdf_page": 13
+        },
+        {
+         "id": "rti-2005/s13/2/proviso-2",
+         "kind": "proviso",
+         "text": "Provided further that where the Information Commissioner is appointed as the Chief Information Commissioner, his term of office shall not be more than five years in aggregate as the Information Commissioner and the Chief Information Commissioner.",
+         "pdf_page": 13
+        }
+       ]
+      },
+      {
+       "id": "rti-2005/s13/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "The Chief Information Commissioner or an Information Commissioner shall before he enters upon his office make and subscribe before the President or some other person appointed by him in that behalf, an oath or affirmation according to the form set out for the purpose in the First Schedule.",
+       "pdf_page": 13
+      },
+      {
+       "id": "rti-2005/s13/4",
+       "kind": "subsection",
+       "number": "4",
+       "text": "The Chief Information Commissioner or an Information Commissioner may, at any time, by writing under his hand addressed to the President, resign from his office:",
+       "pdf_page": 13,
+       "children": [
+        {
+         "id": "rti-2005/s13/4/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that the Chief Information Commissioner or an Information Commissioner may be removed in the manner specified under section 14.",
+         "pdf_page": 13
+        }
+       ]
+      },
+      {
+       "id": "rti-2005/s13/5",
+       "kind": "subsection",
+       "number": "5",
+       "text": "The salaries and allowances payable to and other terms and conditions of service of the Chief Information Commissioner and the Information Commissioners shall be such as may be prescribed by the Central Government:",
+       "pdf_page": 13,
+       "amendment_notes": [
+        "Subs. by, s. 2, ibid., for sub-section (5) (w.e.f. 24-10-2019)."
+       ],
+       "children": [
+        {
+         "id": "rti-2005/s13/5/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that the salaries, allowances and other conditions of service of the Chief Information Commissioner or the Information Commissioners shall not be varied to their disadvantage after their appointment:",
+         "pdf_page": 13
+        },
+        {
+         "id": "rti-2005/s13/5/proviso-2",
+         "kind": "proviso",
+         "text": "Provided further that the Chief Information Commissioner and the Information Commissioners appointed before the commencement of the Right to Information (Amendment) Act, 2019 (24 of 2019) shall continue to be governed by the provisions of this Act and the rules made thereunder as if the Right to Information (Amendment) Act, 2019 (24 of 2019) had not come into force.",
+         "pdf_page": 13
+        }
+       ]
+      },
+      {
+       "id": "rti-2005/s13/6",
+       "kind": "subsection",
+       "number": "6",
+       "text": "The Central Government shall provide the Chief Information Commissioner and the Information Commissioners with such officers and employees as may be necessary for the efficient performance of their functions under this Act, and the salaries and allowances payable to, and the terms and conditions of service of the officers and other employees appointed for the purpose of this Act shall be such as may be prescribed.",
+       "pdf_page": 14
+      }
+     ]
+    },
+    {
+     "id": "rti-2005/s14",
+     "kind": "section",
+     "number": "14",
+     "heading": "Removal of Chief Information Commissioner or Information Commissioner",
+     "pdf_page": 14,
+     "children": [
+      {
+       "id": "rti-2005/s14/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "Subject to the provisions of sub-section (3), the Chief Information Commissioner or any Information Commissioner shall be removed from his office only by order of the President on the ground of proved misbehaviour or incapacity after the Supreme Court, on a reference made to it by the President, has, on inquiry, reported that the Chief Information Commissioner or any Information Commissioner, as the case may be, ought on such ground be removed.",
+       "pdf_page": 14
+      },
+      {
+       "id": "rti-2005/s14/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The President may suspend from office, and if deem necessary prohibit also from attending the office during inquiry, the Chief Information Commissioner or Information Commissioner in respect of whom a reference has been made to the Supreme Court under sub-section (1) until the President has passed orders on receipt of the report of the Supreme Court on such reference.",
+       "pdf_page": 14
+      },
+      {
+       "id": "rti-2005/s14/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "Notwithstanding anything contained in sub-section (1), the President may by order remove from office the Chief Information Commissioner or any Information Commissioner if the Chief Information Commissioner or a Information Commissioner, as the case may be,—",
+       "pdf_page": 14,
+       "children": [
+        {
+         "id": "rti-2005/s14/3/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "is adjudged an insolvent; or",
+         "pdf_page": 14
+        },
+        {
+         "id": "rti-2005/s14/3/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "has been convicted of an offence which, in the opinion of the President, involves moral turpitude; or",
+         "pdf_page": 14
+        },
+        {
+         "id": "rti-2005/s14/3/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "engages during his term of office in any paid employment outside the duties of his office; or",
+         "pdf_page": 14
+        },
+        {
+         "id": "rti-2005/s14/3/d",
+         "kind": "clause",
+         "number": "d",
+         "text": "is, in the opinion of the President, unfit to continue in office by reason of infirmity of mind or body; or",
+         "pdf_page": 14
+        },
+        {
+         "id": "rti-2005/s14/3/e",
+         "kind": "clause",
+         "number": "e",
+         "text": "has acquired such financial or other interest as is likely to affect prejudicially his functions as the Chief Information Commissioner or a Information Commissioner.",
+         "pdf_page": 14
+        }
+       ]
+      },
+      {
+       "id": "rti-2005/s14/4",
+       "kind": "subsection",
+       "number": "4",
+       "text": "If the Chief Information Commissioner or a Information Commissioner in any way, concerned or interested in any contract or agreement made by or on behalf of the Government of India or participates in any way in the profit thereof or in any benefit or emolument arising therefrom otherwise than as a member and in common with the other members of an incorporated company, he shall, for the purposes of sub-section (1), be deemed to be guilty of misbehaviour.",
+       "pdf_page": 14
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rti-2005/ch4",
+   "kind": "chapter",
+   "number": "IV",
+   "heading": "THE STATE INFORMATION COMMISSION",
+   "pdf_page": 14,
+   "children": [
+    {
+     "id": "rti-2005/s15",
+     "kind": "section",
+     "number": "15",
+     "heading": "Constitution of State Information Commission",
+     "pdf_page": 14,
+     "children": [
+      {
+       "id": "rti-2005/s15/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "Every State Government shall, by notification in the Official Gazette, constitute a body to be known as the ......... (name of the State) Information Commission to exercise the powers conferred on, and to perform the functions assigned to, it under this Act.",
+       "pdf_page": 14
+      },
+      {
+       "id": "rti-2005/s15/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The State Information Commission shall consist of—",
+       "pdf_page": 14,
+       "children": [
+        {
+         "id": "rti-2005/s15/2/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "the State Chief Information Commissioner, and",
+         "pdf_page": 14
+        },
+        {
+         "id": "rti-2005/s15/2/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "such number of State Information Commissioners, not exceeding ten, as may be deemed necessary.",
+         "pdf_page": 14
+        }
+       ]
+      },
+      {
+       "id": "rti-2005/s15/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "The State Chief Information Commissioner and the State Information Commissioners shall be appointed by the Governor on the recommendation of a committee consisting of—",
+       "pdf_page": 14,
+       "children": [
+        {
+         "id": "rti-2005/s15/3/i",
+         "kind": "subclause",
+         "number": "i",
+         "text": "the Chief Minister, who shall be the Chairperson of the committee;",
+         "pdf_page": 14
+        },
+        {
+         "id": "rti-2005/s15/3/ii",
+         "kind": "subclause",
+         "number": "ii",
+         "text": "the Leader of Opposition in the Legislative Assembly; and",
+         "pdf_page": 15
+        },
+        {
+         "id": "rti-2005/s15/3/iii",
+         "kind": "subclause",
+         "number": "iii",
+         "text": "a Cabinet Minister to be nominated by the Chief Minister.",
+         "pdf_page": 15
+        },
+        {
+         "id": "rti-2005/s15/3/explanation-1",
+         "kind": "explanation",
+         "text": "For the purposes of removal of doubts, it is hereby declared that where the Leader of Opposition in the Legislative Assembly has not been recognised as such, the Leader of the single largest group in opposition of the Government in the Legislative Assembly shall be deemed to be the Leader of Opposition.",
+         "pdf_page": 15
+        }
+       ]
+      },
+      {
+       "id": "rti-2005/s15/4",
+       "kind": "subsection",
+       "number": "4",
+       "text": "The general superintendence, direction and management of the affairs of the State Information Commission shall vest in the State Chief Information Commissioner who shall be assisted by the State Information Commissioners and may exercise all such powers and do all such acts and things which may be exercised or done by the State Information Commission autonomously without being subjected to directions by any other authority under this Act.",
+       "pdf_page": 15
+      },
+      {
+       "id": "rti-2005/s15/5",
+       "kind": "subsection",
+       "number": "5",
+       "text": "The State Chief Information Commissioner and the State Information Commissioners shall be persons of eminence in public life with wide knowledge and experience in law, science and technology, social service, management, journalism, mass media or administration and governance.",
+       "pdf_page": 15
+      },
+      {
+       "id": "rti-2005/s15/6",
+       "kind": "subsection",
+       "number": "6",
+       "text": "The State Chief Information Commissioner or a State Information Commissioner shall not be a Member of Parliament or Member of the Legislature of any State or Union territory, as the case may be, or hold any other office of profit or connected with any political party or carrying on any business or pursuing any profession.",
+       "pdf_page": 15
+      },
+      {
+       "id": "rti-2005/s15/7",
+       "kind": "subsection",
+       "number": "7",
+       "text": "The headquarters of the State Information Commission shall be at such place in the State as the State Government may, by notification in the Official Gazette, specify and the State Information Commission may, with the previous approval of the State Government, establish offices at other places in the State.",
+       "pdf_page": 15
+      }
+     ]
+    },
+    {
+     "id": "rti-2005/s16",
+     "kind": "section",
+     "number": "16",
+     "heading": "Term of office and conditions of service",
+     "pdf_page": 15,
+     "children": [
+      {
+       "id": "rti-2005/s16/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The State Chief Information Commissioner shall hold office for such term as may be prescribed by the Central Government and shall not be eligible for reappointment:",
+       "pdf_page": 15,
+       "amendment_notes": [
+        "Subs. by Act 24 of 2019, s. 3, for, “for a term of five years from the date on which he enters upon his office” (w.e.f. 24-10- 2019)."
+       ],
+       "children": [
+        {
+         "id": "rti-2005/s16/1/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that no State Chief Information Commissioner shall hold office as such after he has attained the age of sixty-five years.",
+         "pdf_page": 15
+        }
+       ]
+      },
+      {
+       "id": "rti-2005/s16/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Every State Information Commissioner shall hold office for such term as may be prescribed by the Central Government or till he attains the age of sixty-five years, whichever is earlier, and shall not be eligible for reappointment as such State Information Commissioner:",
+       "pdf_page": 15,
+       "amendment_notes": [
+        "Subs. by Act 24 of 2019, s. 3, for, “for a term of five years from the date on which he enters upon his office” (w.e.f. 24-10- 2019)."
+       ],
+       "children": [
+        {
+         "id": "rti-2005/s16/2/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that every State Information Commissioner shall, on vacating his office under this sub-section, be eligible for appointment as the State Chief Information Commissioner in the manner specified in sub-section (3) of section 15:",
+         "pdf_page": 15
+        },
+        {
+         "id": "rti-2005/s16/2/proviso-2",
+         "kind": "proviso",
+         "text": "Provided further that where the State Information Commissioner is appointed as the State Chief Information Commissioner, his term of office shall not be more than five years in aggregate as the State Information Commissioner and the State Chief Information Commissioner.",
+         "pdf_page": 15
+        }
+       ]
+      },
+      {
+       "id": "rti-2005/s16/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "The State Chief Information Commissioner or a State Information Commissioner, shall before he enters upon his office make and subscribe before the Governor or some other person appointed by him in that behalf, an oath or affirmation according to the form set out for the purpose in the First Schedule.",
+       "pdf_page": 15
+      },
+      {
+       "id": "rti-2005/s16/4",
+       "kind": "subsection",
+       "number": "4",
+       "text": "The State Chief Information Commissioner or a State Information Commissioner may, at any time, by writing under his hand addressed to the Governor, resign from his office:",
+       "pdf_page": 15,
+       "children": [
+        {
+         "id": "rti-2005/s16/4/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that the State Chief Information Commissioner or a State Information Commissioner may be removed in the manner specified under section 17.",
+         "pdf_page": 15
+        }
+       ]
+      },
+      {
+       "id": "rti-2005/s16/5",
+       "kind": "subsection",
+       "number": "5",
+       "text": "The salaries and allowances payable to and other terms and conditions of service of the State Chief Information Commissioner and the State Information Commissioners shall be such as may be prescribed by the Central Government:",
+       "pdf_page": 16,
+       "amendment_notes": [
+        "Subs. by Act 24 of 2019, s. 3, for sub-section (5), (w.e.f. 24-10-2019)."
+       ],
+       "children": [
+        {
+         "id": "rti-2005/s16/5/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that the salaries, allowances and other conditions of service of the State Chief Information Commissioner and the State Information Commissioners shall not be varied to their disadvantage after their appointment:",
+         "pdf_page": 16
+        },
+        {
+         "id": "rti-2005/s16/5/proviso-2",
+         "kind": "proviso",
+         "text": "Provided further that the State Chief Information Commissioner and the State Information Commissioners appointed before the commencement of the Right to Information (Amendment) Act, 2019 shall continue to be governed by the provisions of this Act and the rules made there under as if the Right to Information (Amendment) Act, 2019 had not come into force.",
+         "pdf_page": 16
+        }
+       ]
+      },
+      {
+       "id": "rti-2005/s16/6",
+       "kind": "subsection",
+       "number": "6",
+       "text": "The State Government shall provide the State Chief Information Commissioner and the State Information Commissioners with such officers and employees as may be necessary for the efficient performance of their functions under this Act, and the salaries and allowances payable to and the terms and conditions of service of the officers and other employees appointed for the purpose of this Act shall be such as may be prescribed.",
+       "pdf_page": 16
+      }
+     ]
+    },
+    {
+     "id": "rti-2005/s17",
+     "kind": "section",
+     "number": "17",
+     "heading": "Removal of State Chief Information Commissioner or State Information Commissioner",
+     "pdf_page": 16,
+     "children": [
+      {
+       "id": "rti-2005/s17/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "Subject to the provisions of sub-section (3), the State Chief Information Commissioner or a State Information Commissioner shall be removed from his office only by order of the Governor on the ground of proved misbehaviour or incapacity after the Supreme Court, on a reference made to it by the Governor, has on inquiry, reported that the State Chief Information Commissioner or a State Information Commissioner, as the case may be, ought on such ground be removed.",
+       "pdf_page": 16
+      },
+      {
+       "id": "rti-2005/s17/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The Governor may suspend from office, and if deem necessary prohibit also from attending the office during inquiry, the State Chief Information Commissioner or a State Information Commissioner in respect of whom a reference has been made to the Supreme Court under sub-section (1) until the Governor has passed orders on receipt of the report of the Supreme Court on such reference.",
+       "pdf_page": 16
+      },
+      {
+       "id": "rti-2005/s17/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "Notwithstanding anything contained in sub-section (1), the Governor may by order remove from office the State Chief Information Commissioner or a State Information Commissioner if a State Chief Information Commissioner or a State Information Commissioner, as the case may be,—",
+       "pdf_page": 16,
+       "children": [
+        {
+         "id": "rti-2005/s17/3/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "is adjudged an insolvent; or",
+         "pdf_page": 16
+        },
+        {
+         "id": "rti-2005/s17/3/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "has been convicted of an offence which, in the opinion of the Governor, involves moral turpitude; or",
+         "pdf_page": 16
+        },
+        {
+         "id": "rti-2005/s17/3/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "engages during his term of office in any paid employment outside the duties of his office; or",
+         "pdf_page": 16
+        },
+        {
+         "id": "rti-2005/s17/3/d",
+         "kind": "clause",
+         "number": "d",
+         "text": "is, in the opinion of the Governor, unfit to continue in office by reason of infirmity of mind or body; or",
+         "pdf_page": 16
+        },
+        {
+         "id": "rti-2005/s17/3/e",
+         "kind": "clause",
+         "number": "e",
+         "text": "has acquired such financial or other interest as is likely to affect prejudicially his functions as the State Chief Information Commissioner or a State Information Commissioner.",
+         "pdf_page": 16
+        }
+       ]
+      },
+      {
+       "id": "rti-2005/s17/4",
+       "kind": "subsection",
+       "number": "4",
+       "text": "If the State Chief Information Commissioner or a State Information Commissioner in any way, concerned or interested in any contract or agreement made by or on behalf of the Government of the State or participates in any way in the profit thereof or in any benefit or emoluments arising therefrom otherwise than as a member and in common with the other members of an incorporated company, he shall, for the purposes of sub-section (1), be deemed to be guilty of misbehaviour.",
+       "pdf_page": 16
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rti-2005/ch5",
+   "kind": "chapter",
+   "number": "V",
+   "heading": "POWERS AND FUNCTIONS OF THE INFORMATION COMMISSIONS, APPEAL AND PENALTIES",
+   "pdf_page": 16,
+   "children": [
+    {
+     "id": "rti-2005/s18",
+     "kind": "section",
+     "number": "18",
+     "heading": "Powers and functions of Information Commissions",
+     "pdf_page": 16,
+     "children": [
+      {
+       "id": "rti-2005/s18/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "Subject to the provisions of this Act, it shall be the duty of the Central Information Commission or State Information Commission, as the case may be, to receive and inquire into a complaint from any person,—",
+       "pdf_page": 16,
+       "children": [
+        {
+         "id": "rti-2005/s18/1/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "who has been unable to submit a request to a Central Public Information Officer or State Public Information Officer, as the case may be, either by reason that no such officer has been appointed under this Act, or because the Central Assistant Public Information Officer or State Assistant Public Information Officer, as the case may be, has refused to accept his or her application for information or appeal under this Act for forwarding the same to the Central Public Information Officer or State Public Information Officer or senior officer specified in sub-section (1) of section 19 or the Central Information Commission or the State Information Commission, as the case may be;",
+         "pdf_page": 17
+        },
+        {
+         "id": "rti-2005/s18/1/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "who has been refused access to any information requested under this Act;",
+         "pdf_page": 17
+        },
+        {
+         "id": "rti-2005/s18/1/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "who has not been given a response to a request for information or access to information within the time limit specified under this Act;",
+         "pdf_page": 17
+        },
+        {
+         "id": "rti-2005/s18/1/d",
+         "kind": "clause",
+         "number": "d",
+         "text": "who has been required to pay an amount of fee which he or she considers unreasonable;",
+         "pdf_page": 17
+        },
+        {
+         "id": "rti-2005/s18/1/e",
+         "kind": "clause",
+         "number": "e",
+         "text": "who believes that he or she has been given incomplete, misleading or false information under this Act; and",
+         "pdf_page": 17
+        },
+        {
+         "id": "rti-2005/s18/1/f",
+         "kind": "clause",
+         "number": "f",
+         "text": "in respect of any other matter relating to requesting or obtaining access to records under this Act.",
+         "pdf_page": 17
+        }
+       ]
+      },
+      {
+       "id": "rti-2005/s18/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Where the Central Information Commission or State Information Commission, as the case may be, is satisfied that there are reasonable grounds to inquire into the matter, it may initiate an inquiry in respect thereof.",
+       "pdf_page": 17
+      },
+      {
+       "id": "rti-2005/s18/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "The Central Information Commission or State Information Commission, as the case may be, shall, while inquiring into any matter under this section, have the same powers as are vested in a civil court while trying a suit under the Code of Civil Procedure, 1908 (5 of 1908), in respect of the following matters, namely:—",
+       "pdf_page": 17,
+       "children": [
+        {
+         "id": "rti-2005/s18/3/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "summoning and enforcing the attendance of persons and compel them to give oral or written evidence on oath and to produce the documents or things;",
+         "pdf_page": 17
+        },
+        {
+         "id": "rti-2005/s18/3/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "requiring the discovery and inspection of documents;",
+         "pdf_page": 17
+        },
+        {
+         "id": "rti-2005/s18/3/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "receiving evidence on affidavit;",
+         "pdf_page": 17
+        },
+        {
+         "id": "rti-2005/s18/3/d",
+         "kind": "clause",
+         "number": "d",
+         "text": "requisitioning any public record or copies thereof from any court or office;",
+         "pdf_page": 17
+        },
+        {
+         "id": "rti-2005/s18/3/e",
+         "kind": "clause",
+         "number": "e",
+         "text": "issuing summons for examination of witnesses or documents; and",
+         "pdf_page": 17
+        },
+        {
+         "id": "rti-2005/s18/3/f",
+         "kind": "clause",
+         "number": "f",
+         "text": "any other matter which may be prescribed.",
+         "pdf_page": 17
+        }
+       ]
+      },
+      {
+       "id": "rti-2005/s18/4",
+       "kind": "subsection",
+       "number": "4",
+       "text": "Notwithstanding anything inconsistent contained in any other Act of Parliament or State Legislature, as the case may be, the Central Information Commission or the State Information Commission, as the case may be, may, during the inquiry of any complaint under this Act, examine any record to which this Act applies which is under the control of the public authority, and no such record may be withheld from it on any grounds.",
+       "pdf_page": 17
+      }
+     ]
+    },
+    {
+     "id": "rti-2005/s19",
+     "kind": "section",
+     "number": "19",
+     "heading": "Appeal",
+     "pdf_page": 17,
+     "children": [
+      {
+       "id": "rti-2005/s19/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "Any person who, does not receive a decision within the time specified in sub-section (1) or clause (a) of sub-section (3) of section 7, or is aggrieved by a decision of the Central Public Information Officer or State Public Information Officer, as the case may be, may within thirty days from the expiry of such period or from the receipt of such a decision prefer an appeal to such officer who is senior in rank to the Central Public Information Officer or State Public Information Officer as the case may be, in each public authority:",
+       "pdf_page": 17,
+       "children": [
+        {
+         "id": "rti-2005/s19/1/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that such officer may admit the appeal after the expiry of the period of thirty days if he or she is satisfied that the appellant was prevented by sufficient cause from filing the appeal in time.",
+         "pdf_page": 17
+        }
+       ]
+      },
+      {
+       "id": "rti-2005/s19/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Where an appeal is preferred against an order made by a Central Public Information Officer or a State Public Information Officer, as the case may be, under section 11 to disclose third party information, the appeal by the concerned third party shall be made within thirty days from the date of the order.",
+       "pdf_page": 17
+      },
+      {
+       "id": "rti-2005/s19/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "A second appeal against the decision under sub-section (1) shall lie within ninety days from the date on which the decision should have been made or was actually received, with the Central Information Commission or the State Information Commission:",
+       "pdf_page": 18,
+       "children": [
+        {
+         "id": "rti-2005/s19/3/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that the Central Information Commission or the State Information Commission, as the case may be, may admit the appeal after the expiry of the period of ninety days if it is satisfied that the appellant was prevented by sufficient cause from filing the appeal in time.",
+         "pdf_page": 18
+        }
+       ]
+      },
+      {
+       "id": "rti-2005/s19/4",
+       "kind": "subsection",
+       "number": "4",
+       "text": "If the decision of the Central Public Information Officer or State Public Information Officer, as the case may be, against which an appeal is preferred relates to information of a third party, the Central Information Commission or State Information Commission, as the case may be, shall give a reasonable opportunity of being heard to that third party.",
+       "pdf_page": 18
+      },
+      {
+       "id": "rti-2005/s19/5",
+       "kind": "subsection",
+       "number": "5",
+       "text": "In any appeal proceedings, the onus to prove that a denial of a request was justified shall be on the Central Public Information Officer or State Public Information Officer, as the case may be, who denied the request.",
+       "pdf_page": 18
+      },
+      {
+       "id": "rti-2005/s19/6",
+       "kind": "subsection",
+       "number": "6",
+       "text": "An appeal under sub-section (1) or sub-section (2) shall be disposed of within thirty days of the receipt of the appeal or within such extended period not exceeding a total of forty-five days from the date of filing thereof, as the case may be, for reasons to be recorded in writing.",
+       "pdf_page": 18
+      },
+      {
+       "id": "rti-2005/s19/7",
+       "kind": "subsection",
+       "number": "7",
+       "text": "The decision of the Central Information Commission or State Information Commission, as the case may be, shall be binding.",
+       "pdf_page": 18
+      },
+      {
+       "id": "rti-2005/s19/8",
+       "kind": "subsection",
+       "number": "8",
+       "text": "In its decision, the Central Information Commission or State Information Commission, as the case may be, has the power to—",
+       "pdf_page": 18,
+       "children": [
+        {
+         "id": "rti-2005/s19/8/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "require the public authority to take any such steps as may be necessary to secure compliance with the provisions of this Act, including—",
+         "pdf_page": 18,
+         "children": [
+          {
+           "id": "rti-2005/s19/8/a/i",
+           "kind": "subclause",
+           "number": "i",
+           "text": "by providing access to information, if so requested, in a particular form;",
+           "pdf_page": 18
+          },
+          {
+           "id": "rti-2005/s19/8/a/ii",
+           "kind": "subclause",
+           "number": "ii",
+           "text": "by appointing a Central Public Information Officer or State Public Information Officer, as the case may be;",
+           "pdf_page": 18
+          },
+          {
+           "id": "rti-2005/s19/8/a/iii",
+           "kind": "subclause",
+           "number": "iii",
+           "text": "by publishing certain information or categories of information;",
+           "pdf_page": 18
+          },
+          {
+           "id": "rti-2005/s19/8/a/iv",
+           "kind": "subclause",
+           "number": "iv",
+           "text": "by making necessary changes to its practices in relation to the maintenance, management and destruction of records;",
+           "pdf_page": 18
+          },
+          {
+           "id": "rti-2005/s19/8/a/v",
+           "kind": "subclause",
+           "number": "v",
+           "text": "by enhancing the provision of training on the right to information for its officials;",
+           "pdf_page": 18
+          },
+          {
+           "id": "rti-2005/s19/8/a/vi",
+           "kind": "subclause",
+           "number": "vi",
+           "text": "by providing it with an annual report in compliance with clause (b) of sub-section (1) of section 4;",
+           "pdf_page": 18
+          }
+         ]
+        },
+        {
+         "id": "rti-2005/s19/8/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "require the public authority to compensate the complainant for any loss or other detriment suffered;",
+         "pdf_page": 18
+        },
+        {
+         "id": "rti-2005/s19/8/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "impose any of the penalties provided under this Act;",
+         "pdf_page": 18
+        },
+        {
+         "id": "rti-2005/s19/8/d",
+         "kind": "clause",
+         "number": "d",
+         "text": "reject the application.",
+         "pdf_page": 18
+        }
+       ]
+      },
+      {
+       "id": "rti-2005/s19/9",
+       "kind": "subsection",
+       "number": "9",
+       "text": "The Central Information Commission or State Information Commission, as the case may be, shall give notice of its decision, including any right of appeal, to the complainant and the public authority.",
+       "pdf_page": 18
+      },
+      {
+       "id": "rti-2005/s19/10",
+       "kind": "subsection",
+       "number": "10",
+       "text": "The Central Information Commission or State Information Commission, as the case may be, shall decide the appeal in accordance with such procedure as may be prescribed.",
+       "pdf_page": 18
+      }
+     ]
+    },
+    {
+     "id": "rti-2005/s20",
+     "kind": "section",
+     "number": "20",
+     "heading": "Penalties",
+     "pdf_page": 18,
+     "children": [
+      {
+       "id": "rti-2005/s20/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "Where the Central Information Commission or the State Information Commission, as the case may be, at the time of deciding any complaint or appeal is of the opinion that the Central Public Information Officer or the State Public Information Officer, as the case may be, has, without any reasonable cause, refused to receive an application for information or has not furnished information within the time specified under sub-section (1) of section 7 or malafidely denied the request for information or knowingly given incorrect, incomplete or misleading information or destroyed information which was the subject of the request or obstructed in any manner in furnishing the information, it shall impose a penalty of two hundred and fifty rupees each day till application is received or information is furnished, so however, the total amount of such penalty shall not exceed twenty-five thousand rupees:",
+       "pdf_page": 18,
+       "children": [
+        {
+         "id": "rti-2005/s20/1/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that the Central Public Information Officer or the State Public Information Officer, as the case may be, shall be given a reasonable opportunity of being heard before any penalty is imposed on him:",
+         "pdf_page": 19
+        },
+        {
+         "id": "rti-2005/s20/1/proviso-2",
+         "kind": "proviso",
+         "text": "Provided further that the burden of proving that he acted reasonably and diligently shall be on the Central Public Information Officer or the State Public Information Officer, as the case may be.",
+         "pdf_page": 19
+        }
+       ]
+      },
+      {
+       "id": "rti-2005/s20/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Where the Central Information Commission or the State Information Commission, as the case may be, at the time of deciding any complaint or appeal is of the opinion that the Central Public Information Officer or the State Public Information Officer, as the case may be, has, without any reasonable cause and persistently, failed to receive an application for information or has not furnished information within the time specified under sub-section (1) of section 7 or malafidely denied the request for information or knowingly given incorrect, incomplete or misleading information or destroyed information which was the subject of the request or obstructed in any manner in furnishing the information, it shall recommend for disciplinary action against the Central Public Information Officer or the State Public Information Officer, as the case may be, under the service rules applicable to him.",
+       "pdf_page": 19
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rti-2005/ch6",
+   "kind": "chapter",
+   "number": "VI",
+   "heading": "MISCELLANEOUS",
+   "pdf_page": 19,
+   "children": [
+    {
+     "id": "rti-2005/s21",
+     "kind": "section",
+     "number": "21",
+     "heading": "Protection of action taken in good faith",
+     "text": "No suit, prosecution or other legal proceeding shall lie against any person for anything which is in good faith done or intended to be done under this Act or any rule made thereunder.",
+     "pdf_page": 19
+    },
+    {
+     "id": "rti-2005/s22",
+     "kind": "section",
+     "number": "22",
+     "heading": "Act to have overriding effect",
+     "text": "The provisions of this Act shall have effect notwithstanding anything inconsistent therewith contained in the Official Secrets Act, 1923 (19 of 1923), and any other law for the time being in force or in any instrument having effect by virtue of any law other than this Act.",
+     "pdf_page": 19
+    },
+    {
+     "id": "rti-2005/s23",
+     "kind": "section",
+     "number": "23",
+     "heading": "Bar of jurisdiction of courts",
+     "text": "No court shall entertain any suit, application or other proceeding in respect of any order made under this Act and no such order shall be called in question otherwise than by way of an appeal under this Act.",
+     "pdf_page": 19
+    },
+    {
+     "id": "rti-2005/s24",
+     "kind": "section",
+     "number": "24",
+     "heading": "Act not to apply to certain organisations",
+     "pdf_page": 19,
+     "children": [
+      {
+       "id": "rti-2005/s24/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "Nothing contained in this Act shall apply to the intelligence and security organisations specified in the Second Schedule, being organisations established by the Central Government or any information furnished by such organisations to that Government:",
+       "pdf_page": 19,
+       "children": [
+        {
+         "id": "rti-2005/s24/1/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that the information pertaining to the allegations of corruption and human rights violations shall not be excluded under this sub-section:",
+         "pdf_page": 19
+        },
+        {
+         "id": "rti-2005/s24/1/proviso-2",
+         "kind": "proviso",
+         "text": "Provided further that in the case of information sought for is in respect of allegations of violation of human rights, the information shall only be provided after the approval of the Central Information Commission, and notwithstanding anything contained in section 7, such information shall be provided within forty-five days from the date of the receipt of request.",
+         "pdf_page": 19
+        }
+       ]
+      },
+      {
+       "id": "rti-2005/s24/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The Central Government may, by notification in the Official Gazette, amend the Schedule by including therein any other intelligence or security organisation established by that Government or omitting therefrom any organisation already specified therein and on the publication of such notification, such organisation shall be deemed to be included in or, as the case may be, omitted from the Schedule.",
+       "pdf_page": 19
+      },
+      {
+       "id": "rti-2005/s24/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "Every notification issued under sub-section (2) shall be laid before each House of Parliament.",
+       "pdf_page": 19
+      },
+      {
+       "id": "rti-2005/s24/4",
+       "kind": "subsection",
+       "number": "4",
+       "text": "Nothing contained in this Act shall apply to such intelligence and security organisation being organisations established by the State Government, as that Government may, from time to time, by notification in the Official Gazette, specify:",
+       "pdf_page": 19,
+       "children": [
+        {
+         "id": "rti-2005/s24/4/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that the information pertaining to the allegations of corruption and human rights violations shall not be excluded under this sub-section:",
+         "pdf_page": 19
+        },
+        {
+         "id": "rti-2005/s24/4/proviso-2",
+         "kind": "proviso",
+         "text": "Provided further that in the case of information sought for is in respect of allegations of violation of human rights, the information shall only be provided after the approval of the State Information Commission and, notwithstanding anything contained in section 7, such information shall be provided within forty-five days from the date of the receipt of request.",
+         "pdf_page": 20
+        }
+       ]
+      },
+      {
+       "id": "rti-2005/s24/5",
+       "kind": "subsection",
+       "number": "5",
+       "text": "Every notification issued under sub-section (4) shall be laid before the State Legislature.",
+       "pdf_page": 20
+      }
+     ]
+    },
+    {
+     "id": "rti-2005/s25",
+     "kind": "section",
+     "number": "25",
+     "heading": "Monitoring and reporting",
+     "pdf_page": 20,
+     "children": [
+      {
+       "id": "rti-2005/s25/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The Central Information Commission or State Information Commission, as the case may be, shall, as soon as practicable after the end of each year, prepare a report on the implementation of the provisions of this Act during that year and forward a copy thereof to the appropriate Government.",
+       "pdf_page": 20
+      },
+      {
+       "id": "rti-2005/s25/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Each Ministry or Department shall, in relation to the public authorities within their jurisdiction, collect and provide such information to the Central Information Commission or State Information Commission, as the case may be, as is required to prepare the report under this section and comply with the requirements concerning the furnishing of that information and keeping of records for the purposes of this section.",
+       "pdf_page": 20
+      },
+      {
+       "id": "rti-2005/s25/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "Each report shall state in respect of the year to which the report relates,—",
+       "pdf_page": 20,
+       "children": [
+        {
+         "id": "rti-2005/s25/3/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "the number of requests made to each public authority;",
+         "pdf_page": 20
+        },
+        {
+         "id": "rti-2005/s25/3/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "the number of decisions where applicants were not entitled to access to the documents pursuant to the requests, the provisions of this Act under which these decisions were made and the number of times such provisions were invoked;",
+         "pdf_page": 20
+        },
+        {
+         "id": "rti-2005/s25/3/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "the number of appeals referred to the Central Information Commission or State Information Commission, as the case may be, for review, the nature of the appeals and the outcome of the appeals;",
+         "pdf_page": 20
+        },
+        {
+         "id": "rti-2005/s25/3/d",
+         "kind": "clause",
+         "number": "d",
+         "text": "particulars of any disciplinary action taken against any officer in respect of the administration of this Act;",
+         "pdf_page": 20
+        },
+        {
+         "id": "rti-2005/s25/3/e",
+         "kind": "clause",
+         "number": "e",
+         "text": "the amount of charges collected by each public authority under this Act;",
+         "pdf_page": 20
+        },
+        {
+         "id": "rti-2005/s25/3/f",
+         "kind": "clause",
+         "number": "f",
+         "text": "any facts which indicate an effort by the public authorities to administer and implement the spirit and intention of this Act;",
+         "pdf_page": 20
+        },
+        {
+         "id": "rti-2005/s25/3/g",
+         "kind": "clause",
+         "number": "g",
+         "text": "recommendations for reform, including recommendations in respect of the particular public authorities, for the development, improvement, modernisation, reform or amendment to this Act or other legislation or common law or any other matter relevant for operationalising the right to access information.",
+         "pdf_page": 20
+        }
+       ]
+      },
+      {
+       "id": "rti-2005/s25/4",
+       "kind": "subsection",
+       "number": "4",
+       "text": "The Central Government or the State Government, as the case may be, may, as soon as practicable after the end of each year, cause a copy of the report of the Central Information Commission or the State Information Commission, as the case may be, referred to in sub-section (1) to be laid before each House of Parliament or, as the case may be, before each House of the State Legislature, where there are two Houses, and where there is one House of the State Legislature before that House.",
+       "pdf_page": 20
+      },
+      {
+       "id": "rti-2005/s25/5",
+       "kind": "subsection",
+       "number": "5",
+       "text": "If it appears to the Central Information Commission or State Information Commission, as the case may be, that the practice of a public authority in relation to the exercise of its functions under this Act does not conform with the provisions or spirit of this Act, it may give to the authority a recommendation specifying the steps which ought in its opinion to be taken for promoting such conformity.",
+       "pdf_page": 20
+      }
+     ]
+    },
+    {
+     "id": "rti-2005/s26",
+     "kind": "section",
+     "number": "26",
+     "heading": "Appropriate Government to prepare programmes",
+     "pdf_page": 20,
+     "children": [
+      {
+       "id": "rti-2005/s26/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The appropriate Government may, to the extent of availability of financial and other resources,—",
+       "pdf_page": 20,
+       "children": [
+        {
+         "id": "rti-2005/s26/1/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "develop and organise educational programmes to advance the understanding of the public, in particular of disadvantaged communities as to how to exercise the rights contemplated under this Act;",
+         "pdf_page": 20
+        },
+        {
+         "id": "rti-2005/s26/1/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "encourage public authorities to participate in the development and organisation of programmes referred to in clause (a) and to undertake such programmes themselves;",
+         "pdf_page": 20
+        },
+        {
+         "id": "rti-2005/s26/1/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "promote timely and effective dissemination of accurate information by public authorities about their activities; and",
+         "pdf_page": 20
+        },
+        {
+         "id": "rti-2005/s26/1/d",
+         "kind": "clause",
+         "number": "d",
+         "text": "train Central Public Information Officers or State Public Information Officers, as the case may be, of public authorities and produce relevant training materials for use by the public authorities themselves.",
+         "pdf_page": 21
+        }
+       ]
+      },
+      {
+       "id": "rti-2005/s26/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The appropriate Government shall, within eighteen months from the commencement of this Act, compile in its official language a guide containing such information, in an easily comprehensible form and manner, as may reasonably be required by a person who wishes to exercise any right specified in this Act.",
+       "pdf_page": 21
+      },
+      {
+       "id": "rti-2005/s26/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "The appropriate Government shall, if necessary, update and publish the guidelines referred to in sub-section (2) at regular intervals which shall, in particular and without prejudice to the generality of sub-section (2), include—",
+       "pdf_page": 21,
+       "children": [
+        {
+         "id": "rti-2005/s26/3/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "the objects of this Act;",
+         "pdf_page": 21
+        },
+        {
+         "id": "rti-2005/s26/3/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "the postal and street address, the phone and fax number and, if available, electronic mail address of the Central Public Information Officer or State Public Information Officer, as the case may be, of every public authority appointed under sub-section (1) of section 5;",
+         "pdf_page": 21
+        },
+        {
+         "id": "rti-2005/s26/3/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "the manner and the form in which request for access to an information shall be made to a Central Public Information Officer or State Public Information Officer, as the case may be;",
+         "pdf_page": 21
+        },
+        {
+         "id": "rti-2005/s26/3/d",
+         "kind": "clause",
+         "number": "d",
+         "text": "the assistance available from and the duties of the Central Public Information Officer or State Public Information Officer, as the case may be, of a public authority under this Act;",
+         "pdf_page": 21
+        },
+        {
+         "id": "rti-2005/s26/3/e",
+         "kind": "clause",
+         "number": "e",
+         "text": "the assistance available from the Central Information Commission or State Information Commission, as the case may be;",
+         "pdf_page": 21
+        },
+        {
+         "id": "rti-2005/s26/3/f",
+         "kind": "clause",
+         "number": "f",
+         "text": "all remedies in law available regarding an act or failure to act in respect of a right or duty conferred or imposed by this Act including the manner of filing an appeal to the Commission;",
+         "pdf_page": 21
+        },
+        {
+         "id": "rti-2005/s26/3/g",
+         "kind": "clause",
+         "number": "g",
+         "text": "the provisions providing for the voluntary disclosure of categories of records in accordance with section 4;",
+         "pdf_page": 21
+        },
+        {
+         "id": "rti-2005/s26/3/h",
+         "kind": "clause",
+         "number": "h",
+         "text": "the notices regarding fees to be paid in relation to requests for access to an information; and",
+         "pdf_page": 21
+        },
+        {
+         "id": "rti-2005/s26/3/i",
+         "kind": "clause",
+         "number": "i",
+         "text": "any additional regulations or circulars made or issued in relation to obtaining access to an information in accordance with this Act.",
+         "pdf_page": 21
+        }
+       ]
+      },
+      {
+       "id": "rti-2005/s26/4",
+       "kind": "subsection",
+       "number": "4",
+       "text": "The appropriate Government must, if necessary, update and publish the guidelines at regular intervals.",
+       "pdf_page": 21
+      }
+     ]
+    },
+    {
+     "id": "rti-2005/s27",
+     "kind": "section",
+     "number": "27",
+     "heading": "Power to make rules by appropriate Government",
+     "pdf_page": 21,
+     "children": [
+      {
+       "id": "rti-2005/s27/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The appropriate Government may, by notification in the Official Gazette, make rules to carry out the provisions of this Act.",
+       "pdf_page": 21
+      },
+      {
+       "id": "rti-2005/s27/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "In particular, and without prejudice to the generality of the foregoing power, such rules may provide for all or any ofthe following matters, namely:—",
+       "pdf_page": 21,
+       "children": [
+        {
+         "id": "rti-2005/s27/2/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "the cost of the medium or print cost price of the materials to be disseminated under sub-section (4) of section 4;",
+         "pdf_page": 21
+        },
+        {
+         "id": "rti-2005/s27/2/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "the fee payable under sub-section (1) of section 6;",
+         "pdf_page": 21
+        },
+        {
+         "id": "rti-2005/s27/2/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "the fee payable under sub-sections (1) and (5) of section 7;",
+         "pdf_page": 21
+        },
+        {
+         "id": "rti-2005/s27/2/ca",
+         "kind": "clause",
+         "number": "ca",
+         "text": "the term of office of the Chief Information Commissioner and Information Commissioners under sub-sections (1) and (2) of section 13 and the State Chief Information Commissioner and State Information Commissioners under sub-sections (1) and (2) of section 16;",
+         "pdf_page": 21,
+         "amendment_notes": [
+          "Ins. by Act 24 of 2019, s. 4 (w.e.f. 24-10-2019)."
+         ]
+        },
+        {
+         "id": "rti-2005/s27/2/cb",
+         "kind": "clause",
+         "number": "cb",
+         "text": "the salaries, allowances and other terms and conditions of service of the Chief Information Commissioner and the Information Commissioners under sub-section (5) of section 13 and the State Chief Information Commissioner and the State Information Commissioners under sub-section (5) of section 16;",
+         "pdf_page": 21
+        },
+        {
+         "id": "rti-2005/s27/2/d",
+         "kind": "clause",
+         "number": "d",
+         "text": "the salaries and allowances payable to and the terms and conditions of service of the officers and other employees under sub-section (6) of section 13 and sub-section (6) of section 16;",
+         "pdf_page": 22
+        },
+        {
+         "id": "rti-2005/s27/2/e",
+         "kind": "clause",
+         "number": "e",
+         "text": "the procedure to be adopted by the Central Information Commission or State Information Commission, as the case may be, in deciding the appeals under sub-section (10) of section 19; and",
+         "pdf_page": 22
+        },
+        {
+         "id": "rti-2005/s27/2/f",
+         "kind": "clause",
+         "number": "f",
+         "text": "any other matter which is required to be, or may be, prescribed.",
+         "pdf_page": 22
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "rti-2005/s28",
+     "kind": "section",
+     "number": "28",
+     "heading": "Power to make rules by competent authority",
+     "pdf_page": 22,
+     "children": [
+      {
+       "id": "rti-2005/s28/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The competent authority may, by notification in the Official Gazette, make rules to carry out the provisions of this Act.",
+       "pdf_page": 22
+      },
+      {
+       "id": "rti-2005/s28/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "In particular, and without prejudice to the generality of the foregoing power, such rules may provide for all or any ofthe following matters, namely:—",
+       "pdf_page": 22,
+       "children": [
+        {
+         "id": "rti-2005/s28/2/i",
+         "kind": "subclause",
+         "number": "i",
+         "text": "the cost of the medium or print cost price of the materials to be disseminated under sub-section (4) of section 4;",
+         "pdf_page": 22
+        },
+        {
+         "id": "rti-2005/s28/2/ii",
+         "kind": "subclause",
+         "number": "ii",
+         "text": "the fee payable under sub-section (1) of section 6;",
+         "pdf_page": 22
+        },
+        {
+         "id": "rti-2005/s28/2/iii",
+         "kind": "subclause",
+         "number": "iii",
+         "text": "the fee payable under sub-section (1) of section 7; and",
+         "pdf_page": 22
+        },
+        {
+         "id": "rti-2005/s28/2/iv",
+         "kind": "subclause",
+         "number": "iv",
+         "text": "any other matter which is required to be, or may be, prescribed.",
+         "pdf_page": 22
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "rti-2005/s29",
+     "kind": "section",
+     "number": "29",
+     "heading": "Laying of rules",
+     "pdf_page": 22,
+     "children": [
+      {
+       "id": "rti-2005/s29/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "Every rule made by the Central Government under this Act shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty days which may be comprised in one session or in two or more successive sessions, and if, before the expiry of the session immediately following the session or the successive sessions aforesaid, both Houses agree in making any modification in the rule or both Houses agree that the rule should not be made, the rule shall thereafter have effect only in such modified form or be of no effect, as the case may be; so, however, that any such modification or annulment shall be without prejudice to the validity of anything previously done under that rule.",
+       "pdf_page": 22
+      },
+      {
+       "id": "rti-2005/s29/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Every rule made under this Act by a State Government shall be laid, as soon as may be after it is notified, before the State Legislature.",
+       "pdf_page": 22
+      }
+     ]
+    },
+    {
+     "id": "rti-2005/s30",
+     "kind": "section",
+     "number": "30",
+     "heading": "Power to remove difficulties",
+     "pdf_page": 22,
+     "children": [
+      {
+       "id": "rti-2005/s30/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "If any difficulty arises in giving effect to the provisions of this Act, the Central Government may, by order published in the Official Gazette, make such provisions not inconsistent with the provisions of this Act as appear to it to be necessary or expedient for removal of the difficulty:",
+       "pdf_page": 22,
+       "children": [
+        {
+         "id": "rti-2005/s30/1/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that no such order shall be made after the expiry of a period of two years from the date of the commencement of this Act.",
+         "pdf_page": 22
+        }
+       ]
+      },
+      {
+       "id": "rti-2005/s30/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Every order made under this section shall, as soon as may be after it is made, be laid before each House of Parliament.",
+       "pdf_page": 22
+      }
+     ]
+    },
+    {
+     "id": "rti-2005/s31",
+     "kind": "section",
+     "number": "31",
+     "heading": "Repeal",
+     "text": "The Freedom of Information Act, 2002 (5 of 2003) is hereby repealed.",
+     "pdf_page": 22
+    }
+   ]
+  },
+  {
+   "id": "rti-2005/sch1",
+   "kind": "schedule",
+   "number": "1",
+   "text": "[See sections 13 (3) and 16(3)] FORM OF OATH OR AFFIRMATION TO BE MADE BY THE CHIEF INFORMATION COMMISSIONER/THE INFORMATION COMMISSIONER/THE STATE CHIEF INFORMATION COMMISSIONER/THE STATE INFORMATION COMMISSIONER “I, ....................., having been appointed Chief Information Commissioner/Information Commissioner/State Chief Information Commissioner/State Information Commissioner swear in the name of God that I will bear true faith and allegiance to the solemnly affirm Constitution of India as by law established, that I will uphold the sovereignty and integrity of India, that I will duly and faithfully and to the best of my ability, knowledge and judgment perform the duties of my office without fear or favour, affection or ill-will and that I will uphold the Constitution and the laws.”.",
+   "pdf_page": 23
+  },
+  {
+   "id": "rti-2005/sch2",
+   "kind": "schedule",
+   "number": "2",
+   "text": "(See section 24) INTELLIGENCE AND SECURITY ORGANISATION ESTABLISHED BY THE CENTRAL GOVERNMENT",
+   "pdf_page": 24,
+   "children": [
+    {
+     "id": "rti-2005/sch2/1",
+     "kind": "entry",
+     "number": "1",
+     "text": "Intelligence Bureau.",
+     "pdf_page": 24
+    },
+    {
+     "id": "rti-2005/sch2/2",
+     "kind": "entry",
+     "number": "2",
+     "text": "Research and Analysis Wing including its technical wing namely, the Aviation Research Centre of the Cabinet Secretariat.",
+     "pdf_page": 24,
+     "amendment_notes": [
+      "Subs. by notification No. G.S.R. 319(E), dated 4-5-2021."
+     ]
+    },
+    {
+     "id": "rti-2005/sch2/3",
+     "kind": "entry",
+     "number": "3",
+     "text": "Directorate of Revenue Intelligence.",
+     "pdf_page": 24
+    },
+    {
+     "id": "rti-2005/sch2/4",
+     "kind": "entry",
+     "number": "4",
+     "text": "Central Economic Intelligence Bureau.",
+     "pdf_page": 24
+    },
+    {
+     "id": "rti-2005/sch2/5",
+     "kind": "entry",
+     "number": "5",
+     "text": "Directorate of Enforcement.",
+     "pdf_page": 24
+    },
+    {
+     "id": "rti-2005/sch2/6",
+     "kind": "entry",
+     "number": "6",
+     "text": "Narcotics Control Bureau.",
+     "pdf_page": 24
+    },
+    {
+     "id": "rti-2005/sch2/7",
+     "kind": "entry",
+     "number": "7",
+     "text": ".",
+     "pdf_page": 24,
+     "amendment_notes": [
+      "Serial Number 7 omitted by notification No. G.S.R. 319(E), dated 4-5-2021."
+     ]
+    },
+    {
+     "id": "rti-2005/sch2/8",
+     "kind": "entry",
+     "number": "8",
+     "text": "Special Frontier Force of the Cabinet Secretariat.",
+     "pdf_page": 24,
+     "amendment_notes": [
+      "Subs. by notification No. G.S.R. 319(E), dated 4-5-2021."
+     ]
+    },
+    {
+     "id": "rti-2005/sch2/9",
+     "kind": "entry",
+     "number": "9",
+     "text": "Border Security Force.",
+     "pdf_page": 24
+    },
+    {
+     "id": "rti-2005/sch2/10",
+     "kind": "entry",
+     "number": "10",
+     "text": "Central Reserve Police Force.",
+     "pdf_page": 24
+    },
+    {
+     "id": "rti-2005/sch2/11",
+     "kind": "entry",
+     "number": "11",
+     "text": "Indo-Tibetan Border Police.",
+     "pdf_page": 24
+    },
+    {
+     "id": "rti-2005/sch2/12",
+     "kind": "entry",
+     "number": "12",
+     "text": "Central Industrial Security Force.",
+     "pdf_page": 24
+    },
+    {
+     "id": "rti-2005/sch2/13",
+     "kind": "entry",
+     "number": "13",
+     "text": "National Security Guards.",
+     "pdf_page": 24
+    },
+    {
+     "id": "rti-2005/sch2/14",
+     "kind": "entry",
+     "number": "14",
+     "text": "Assam Rifles.",
+     "pdf_page": 24
+    },
+    {
+     "id": "rti-2005/sch2/15",
+     "kind": "entry",
+     "number": "15",
+     "text": "Sashtra Seema Bal.",
+     "pdf_page": 24,
+     "amendment_notes": [
+      "Subs. by notification No. G.S.R. 347, dated 28-9-2005."
+     ]
+    },
+    {
+     "id": "rti-2005/sch2/16",
+     "kind": "entry",
+     "number": "16",
+     "text": "Directorate General of Income-tax (Investigation).",
+     "pdf_page": 24,
+     "amendment_notes": [
+      "Subs. by notification No. G.S.R. 235(E) dated 27-3-2008."
+     ]
+    },
+    {
+     "id": "rti-2005/sch2/17",
+     "kind": "entry",
+     "number": "17",
+     "text": "National Technical Research Organisation.",
+     "pdf_page": 24,
+     "amendment_notes": [
+      "Subs. by notification No. G.S.R. 235(E) dated 27-3-2008."
+     ]
+    },
+    {
+     "id": "rti-2005/sch2/18",
+     "kind": "entry",
+     "number": "18",
+     "text": "Financial Intelligence Unit, India.",
+     "pdf_page": 24,
+     "amendment_notes": [
+      "Subs. by notification No. G.S.R. 235(E) dated 27-3-2008."
+     ]
+    },
+    {
+     "id": "rti-2005/sch2/19",
+     "kind": "entry",
+     "number": "19",
+     "text": "Special Protection Group.",
+     "pdf_page": 24,
+     "amendment_notes": [
+      "Ins. by notification No. G.S.R. 347, dated 28-9-2005."
+     ]
+    },
+    {
+     "id": "rti-2005/sch2/20",
+     "kind": "entry",
+     "number": "20",
+     "text": "Defence Research and Development Organisation.",
+     "pdf_page": 24
+    },
+    {
+     "id": "rti-2005/sch2/21",
+     "kind": "entry",
+     "number": "21",
+     "text": "Border Road Development Board.",
+     "pdf_page": 24,
+     "amendment_notes": [
+      "Omitted by G.S.R. 235(E) dated 27-3-2008."
+     ]
+    },
+    {
+     "id": "rti-2005/sch2/22",
+     "kind": "entry",
+     "number": "22",
+     "text": "National Security Council Secretariat.",
+     "pdf_page": 24,
+     "amendment_notes": [
+      "Added by notification No. G.S.R. 726(E), dated 8-10-2008."
+     ]
+    },
+    {
+     "id": "rti-2005/sch2/23",
+     "kind": "entry",
+     "number": "23",
+     "text": "Central Bureau of Investigation.",
+     "pdf_page": 24,
+     "amendment_notes": [
+      "Added by notification No. G.S.R. 442(E), dated 9-6-2011."
+     ]
+    },
+    {
+     "id": "rti-2005/sch2/24",
+     "kind": "entry",
+     "number": "24",
+     "text": "National Investigation Agency.",
+     "pdf_page": 24
+    },
+    {
+     "id": "rti-2005/sch2/25",
+     "kind": "entry",
+     "number": "25",
+     "text": "National Intelligence Grid.",
+     "pdf_page": 24
+    },
+    {
+     "id": "rti-2005/sch2/26",
+     "kind": "entry",
+     "number": "26",
+     "text": "Strategic Forces Command.",
+     "pdf_page": 24,
+     "amendment_notes": [
+      "Ins. by notification No. G.S.R. 673(E) dated 8-7-2016."
+     ]
+    },
+    {
+     "id": "rti-2005/sch2/27",
+     "kind": "entry",
+     "number": "27",
+     "text": "Indian Computer Emergency Response Team.",
+     "pdf_page": 24,
+     "amendment_notes": [
+      "Ins. by notification No. G.S.R. 864(E) dated 23-11-2023."
+     ]
+    }
+   ]
+  }
+ ]
+}

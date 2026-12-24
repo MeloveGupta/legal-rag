@@ -9,15 +9,19 @@ import re
 from collections.abc import Iterator
 from dataclasses import dataclass, field
 from difflib import SequenceMatcher
+from itertools import count
 
 from pramaan.corpus.pages import MARK_CLOSE, MARK_OPEN, Document, Line
 from pramaan.law import ContentsEntry, Provision, ProvisionKind, ProvisionStatus
 
 _DASH = "\u2012\u2013\u2014\u2015-"  # every dash that printers have used
 _MARK = re.compile(f"{MARK_OPEN}([^{MARK_CLOSE}]*){MARK_CLOSE}")
-_LEAD = rf"(?:{MARK_OPEN}[^{MARK_CLOSE}]*{MARK_CLOSE}\s*|\[\s*|\.)*"
-_CONTENTS_TITLE = re.compile(r"^ARRANGEMENT OF (SECTIONS?|ARTICLES|CLAUSES|RULES)", re.I)
+_LEAD = rf"(?:{MARK_OPEN}[^{MARK_CLOSE}]*{MARK_CLOSE}\s*|\[\s*|[.*])*"
+_CONTENTS_TITLE = re.compile(
+    r"^\W*(ARR\w*MENTS?\s*(OF)?\s*(THE\s*)?(SECTI?ONS?|ARTICLES|CLAUSES|RULES)|CONTENTS\W*$)", re.I
+)
 _UNIT = re.compile(rf"^{_LEAD}(\d{{1,3}}(?:-?[A-Z]{{1,3}})?)(?![\w)])\s*(\.?)\s*(?=\S)")
+_ODD_UNIT = re.compile(rf"^{_LEAD}(?:\((\d{{1,3}}[A-Z]{{0,2}})\)|([IVXLC]+)\.)\s*(?=\S)")
 _RANGE = re.compile(
     rf"^{_LEAD}(\d{{1,3}}[A-Z]{{0,2}})\s*(?:to|and|[{_DASH}])\s*(\d{{1,3}}[A-Z]{{0,2}})\s*\."
 )
@@ -25,20 +29,31 @@ _GROUP = re.compile(
     rf"^{_LEAD}(PART|CHAPTER)[\s.]+([IVXLC]+(?:-?[A-Z]{{1,2}})?|\d+[A-Z]?)\b[\s.\]]*(.*)$"
 )
 _SCHEDULE = re.compile(
-    rf"^{_LEAD}(?:THE\s+)?(?:([A-Z]+)\s+)?(?:SCHEDULE|APPENDIX)"
-    rf"(?:\s*[{_DASH}]?\s*([IVXLC]+|\d+|[A-Z]))?[\s.\]]*$"
+    rf"^{_LEAD}(?:THE\s+)?(?:([A-Z]+)\s+)?(?:SCH[EU]DULE|APPENDIX)"
+    rf"(?:\s*[{_DASH}]?\s*([IVXLC]+|\d+|[A-Z]))?[\s.\]]*(?: TO THE .*|{_LEAD}[{_DASH}][A-Z ]+)?$"
 )
 _GONE_SCHEDULE = re.compile(
     rf"^{_LEAD}(?:THE\s+)?(?:([A-Z]+)\s+)?SCHEDULE\b[^\]]*\]\W*(?:Omitted|Rep)", re.I
 )
 _ORDER = re.compile(rf"^{_LEAD}ORDER\s+([IVXLC]+[A-Z]?)\b[\s.\]]*(.*)$")
-_STATE_AMENDMENT = re.compile(rf"^{_LEAD}STATE AMENDMENTS?\W*$", re.I)
+_STATE_AMENDMENT = re.compile(rf"^{_LEAD}STATE AME\w+\W*$", re.I)  # misspelt in a few Acts
+# Some State amendments are printed under the State's name alone.
+_STATE_NAME = re.compile(
+    rf"^{_LEAD}(?:(?:and|&|,|Andhra Pradesh|Arunachal Pradesh|Assam|Bihar|Chhattisgarh|Delhi|Goa"
+    r"|Gujarat|Haryana|Himachal Pradesh|Jammu|Kashmir|Ladakh|Jharkhand|Karnataka|Kerala"
+    r"|Madhya Pradesh|Maharashtra|Manipur|Meghalaya|Mizoram|Nagaland|Orissa|Odisha|Puducherry"
+    r"|Pondicherry|Punjab|Rajasthan|Sikkim|Tamil Nadu|Telangana|Tripura|Union territory of"
+    r"|Uttar Pradesh|Uttarakhand|Uttaranchal|West Bengal)\s*)+(?:\(UTs?\))?[\W_]*$",
+    re.I,
+)
+# Notes on the original Bill, or the rules made under the Act, are printed after some Acts.
+_APPENDED = re.compile(r"^[\W_]*(THE )?STATEMENTS?( OF)? OBJECT|\bRULES, \d{4}\W*$", re.I)
 _HEADING_END = re.compile(rf"\.\s*[\u201d\"\u2019\])]*\s*[{_DASH[:4]}]+\s*|\.\s*-+\s*(?=[A-Z(\[])")
 # An omitted section reads "3. [Licences.] Omitted by ...", often without a dash.
 _GONE_HEADING_END = re.compile(
-    rf"\.?\s*\]\s*\.?\s*[{_DASH}]*\s*(?=[\[(]?\s*(?:Omitted|Repealed|Rep\.)\s*(?:by|ibid))"
+    rf"\.?\s*\]\s*\.?\s*[{_DASH}]*\s*(?=[\[(]?\s*(?i:Omitted|Repealed|Rep\.),?\s*(?:by|ibid))"
 )
-_GONE = re.compile(r"\b(Omitted|Repealed|Rep\.)\s*(by|ibid)", re.I)
+_GONE = re.compile(r"\b(Omitted|Repealed|Rep\.),?\s*(by|ibid)", re.I)
 _ENACTING = re.compile(r"^(BE it enacted|WHEREAS|Preamble|An Act )", re.I)
 _BRACKETED = re.compile(rf"^{_LEAD}\((\d{{1,3}}[A-Z]{{0,2}}|[a-z]{{1,5}}|[A-Z]{{1,4}})\)\s*")
 _PROVISO = re.compile(rf"^{_LEAD}Provided\b")
@@ -77,13 +92,14 @@ class ParseError(Exception):
 class _Node:
     kind: ProvisionKind
     page: int
-    path: str
+    slug: str
     number: str | None = None
     heading: str | None = None
     words: list[str] = field(default_factory=list)
     notes: list[str] = field(default_factory=list)
     status: ProvisionStatus = ProvisionStatus.IN_FORCE
     children: list["_Node"] = field(default_factory=list)
+    order: int = field(default_factory=count().__next__)  # the order of reading
 
 
 @dataclass(frozen=True)
@@ -103,7 +119,19 @@ def parse_act(
     if not outline.entries:
         raise ParseError("The contents list has no sections.")
     root = _Builder(document.footnotes, outline).build(body)
-    return outline.entries, tuple(_freeze(node, act_id) for node in root)
+    taken: set[str] = set()
+    return outline.entries, tuple(_freeze(node, act_id, act_id, taken) for node in root)
+
+
+def names_act(document: Document, title: str) -> bool:
+    """Whether the first pages carry the Act's name. India Code has a few PDFs filed wrongly."""
+    wanted = _plain(re.sub(r"^The |,? \d{4}$", "", title))
+    printed = _plain(" ".join(line.text for line in document.lines if line.page <= 8))
+    if wanted in printed:
+        return True
+    size = len(wanted)
+    windows = (printed[i : i + size] for i in range(0, min(len(printed), 1500), 3))
+    return any(SequenceMatcher(None, w, wanted, autojunk=False).ratio() > 0.8 for w in windows)
 
 
 def _split(lines: tuple[Line, ...]) -> tuple[list[Line], list[Line]]:
@@ -115,9 +143,20 @@ def _split(lines: tuple[Line, ...]) -> tuple[list[Line], list[Line]]:
     heading = ""
     for index in range(start + 1, len(lines)):
         match = _UNIT.match(lines[index].text)
+        odd = _ODD_UNIT.match(lines[index].text) if first == "1" and heading else None
+        if (
+            odd
+            and (odd[1] or odd[2]) in {"1", "I"}
+            and _similar(lines[index].text[odd.end() :], heading)
+        ):
+            begin = _opening(lines, start, index)
+            return list(lines[start + 1 : begin]), list(lines[begin:])
         if match and match[1] == first:
             rest = " ".join(x.text for x in lines[index : index + 5])[match.end() :]
-            if heading and _heading_end(rest) and _similar(rest, heading):
+            opens = _similar(rest, heading) or (
+                lines[index].bold and _plain(rest)[:10] == _plain(heading)[:10] == "shorttitle"
+            )
+            if heading and ((opens and _heading_end(rest)) or _GONE.search(rest[:250])):
                 begin = _opening(lines, start, index)
                 return list(lines[start + 1 : begin]), list(lines[begin:])
             heading = heading or lines[index].text[match.end() :]
@@ -150,7 +189,9 @@ def _outline(lines: list[Line]) -> _Outline:
         nonlocal number, words
         if number:
             heading = " ".join(words).replace("].", "]").strip(" .")
-            entries.append(ContentsEntry(number=number, heading=heading))
+            entry = ContentsEntry(number=number, heading=heading)
+            if entry not in entries[-1:]:  # a few lists print the same line twice
+                entries.append(entry)
         number, words = "", []
 
     for line in lines:
@@ -190,7 +231,6 @@ class _Builder:
         self.current = "0"
         self.skipping = False  # inside a State amendment, which is not part of the central Act
         self.top: list[_Node] = []
-        self.paths: set[str] = set()
         self.outer_group: _Node | None = None
         self.group: _Node | None = None
         self.schedule: _Node | None = None
@@ -200,10 +240,14 @@ class _Builder:
         self.stack: list[tuple[int, _Node]] = []
         self.aside: _Node | None = None
         self.illustration: str | None = None  # number of the last one, "" before the first
+        self.asides: list[_Node] = []  # provisos and the like since the last clause
         self.brackets: list[bool] = []
 
     def build(self, lines: list[Line]) -> list[_Node]:
         for index, line in enumerate(lines):
+            finished = self.at == len(self.entries) - 1
+            if finished and _stands_alone(line) and _APPENDED.search(line.text):
+                break
             following = " ".join(x.text for x in lines[index : index + 5])
             text = _MARK.sub(rf"{MARK_OPEN}{line.page}:\1{MARK_CLOSE}", line.text)
             self._take(line, text, following)
@@ -212,12 +256,28 @@ class _Builder:
         return self.top
 
     def _take(self, line: Line, text: str, following: str) -> None:
-        if _STATE_AMENDMENT.match(text):
+        in_section = self.unit is not None and self.schedule is None
+        if _STATE_AMENDMENT.match(text) or (
+            line.bold and in_section and _STATE_NAME.match(line.text)
+        ):
             self.skipping = True
             return
         if self._start_schedule(line, text):
             return
         if self.schedule:
+            # A few Acts print a schedule in the middle, before their last sections.
+            ahead = self.entries[self.at + 1 : self.at + 2]
+            unit = _UNIT.match(line.text)
+            if (
+                ahead
+                and unit
+                and line.bold
+                and _tidy(unit[1]) == ahead[0].number
+                and _similar(following[unit.end() :], ahead[0].heading)
+            ):
+                self.schedule = None
+                self._start_section(line, text, following)
+                return
             if not self.skipping:
                 self._in_schedule(line, text, following)
             return
@@ -234,17 +294,11 @@ class _Builder:
 
     # Containers
 
-    def _node(self, kind: ProvisionKind, page: int, path: str, number: str | None = None) -> _Node:
-        unique, extra = path, 2
-        while unique in self.paths:
-            unique, extra = f"{path}-{extra}", extra + 1
-        self.paths.add(unique)
-        return _Node(kind, page, unique, number)
-
     def _start_schedule(self, line: Line, text: str) -> bool:
         if self.at < len(self.entries) - 3:
             return False
-        match, gone = _SCHEDULE.match(text), _GONE_SCHEDULE.match(text)
+        match = _SCHEDULE.match(text.upper() if line.centered else text)
+        gone = _GONE_SCHEDULE.match(text)
         found = match or gone
         if not found:
             return False
@@ -253,9 +307,10 @@ class _Builder:
         tail = match[2] if match else None
         if word and not ordinal:
             return False
-        count = sum(n.kind == ProvisionKind.SCHEDULE for n in self.top) + 1
-        slug = str(ordinal or (_group_slug(tail) if tail else count))
-        self.schedule = self._node(ProvisionKind.SCHEDULE, line.page, f"sch{slug}")
+        slug = f"sch{ordinal or (_group_slug(tail) if tail else 1)}"
+        if any(n.slug == slug for n in self.top):
+            return True  # a running header, or a State's version of the schedule
+        self.schedule = _Node(ProvisionKind.SCHEDULE, line.page, slug)
         self.schedule.number = tail or (str(ordinal) if ordinal else None)
         self.top.append(self.schedule)
         self.order, self.entry, self.skipping = None, "", False
@@ -278,7 +333,7 @@ class _Builder:
         kind = ProvisionKind.PART if is_part else ProvisionKind.CHAPTER
         slug = f"{'part' if is_part else 'ch'}{key[1]}"
         inner = self.outer_group if match[1] != self.outer else None
-        node = self._node(kind, line.page, f"{inner.path}/{slug}" if inner else slug, match[2])
+        node = _Node(kind, line.page, slug, match[2])
         node.heading = _plain_marks(match[3]).strip(" .[]" + _DASH) or None
         (inner.children if inner else self.top).append(node)
         if match[1] == self.outer:
@@ -293,19 +348,29 @@ class _Builder:
         plain = _plain(text)
         if self.unit is None or plain not in self.headings or _BRACKETED.match(text):
             return False
+        # The last words of a sentence can match too: "... the Data Protection Board of India."
+        # A side note inside a section also matches, but its text follows: "Compensation.— ...".
+        if text[-1] in _DASH or not (line.centered or line.bold) or not self._sentence_is_over():
+            return False
         parent = self.group
         if parent and parent.kind == ProvisionKind.HEADING:
             parent = self.outer_group
         number = 1 + sum(n.kind == ProvisionKind.HEADING for n in _walk(self.top))
-        node = self._node(ProvisionKind.HEADING, line.page, f"heading-{number}")
+        node = _Node(ProvisionKind.HEADING, line.page, f"heading-{number}")
         node.heading = _plain_marks(text).strip("[] ")
         (parent.children if parent else self.top).append(node)
         self.group = node
         self._open(None)
         return True
 
+    def _sentence_is_over(self) -> bool:
+        node = self.aside or (self.stack[-1][1] if self.stack else self.unit)
+        words = _plain_marks(_join(node.words)).strip(" ]*") if node else ""
+        return not words or words[-1] in ".:;\u201d" or words.endswith("ibid")
+
     def _open(self, unit: _Node | None) -> None:
         self.unit, self.stack, self.aside, self.illustration = unit, [], None, None
+        self.asides = []
 
     def _loose(self, line: Line, text: str) -> None:
         """Text outside any section: a chapter's title, or the words before section 1."""
@@ -315,7 +380,7 @@ class _Builder:
             return
         preamble = next((n for n in self.top if n.kind == ProvisionKind.PREAMBLE), None)
         if preamble is None:
-            preamble = self._node(ProvisionKind.PREAMBLE, line.page, "preamble")
+            preamble = _Node(ProvisionKind.PREAMBLE, line.page, "preamble")
             self.top.append(preamble)
         preamble.words.append(text)
 
@@ -332,7 +397,7 @@ class _Builder:
                 return True
         unit = _UNIT.match(text)
         if not unit:
-            return False
+            return self._start_oddly_numbered(line, text, following)
         rest = following[_after_number(line.text) :]
         found = self._section_number(_tidy(unit[1]), bool(unit[2]), line.bold, rest)
         if found is None:
@@ -344,8 +409,25 @@ class _Builder:
         self._split_heading(line.page)
         return True
 
+    def _start_oddly_numbered(self, line: Line, text: str, following: str) -> bool:
+        """Old Acts number their sections "IV.", and a few newer ones print "(121A)"."""
+        match = _ODD_UNIT.match(text)
+        ahead = self.entries[self.at + 1 : self.at + 2]
+        if not match or not ahead:
+            return False
+        number = match[1] or str(_roman_value(match[2].lower()))
+        opening = _ODD_UNIT.match(_plain_marks(following))
+        heading = _plain_marks(following)[opening.end() if opening else 0 :]
+        if number != ahead[0].number or not _similar(heading, ahead[0].heading):
+            return False
+        self._add_section(line, number)
+        assert self.unit
+        self.unit.words.append(text[: match.start()] + text[match.end() :])
+        self._split_heading(line.page)
+        return True
+
     def _add_section(self, line: Line, number: str) -> None:
-        node = self._node(ProvisionKind.SECTION, line.page, f"s{number.lower()}", number)
+        node = _Node(ProvisionKind.SECTION, line.page, f"s{number.lower()}", number)
         (self.group.children if self.group else self.top).append(node)
         ahead = [e.number for e in self.entries[self.at + 1 :]]
         if number in ahead:
@@ -360,15 +442,20 @@ class _Builder:
         ahead = self.entries[self.at + 1 :]
         index = next((i for i, e in enumerate(ahead) if e.number == number), None)
         if index is not None:
-            if _similar(printed, ahead[index].heading):
+            if (dot or not index) and _similar(printed, ahead[index].heading):
+                return number
+            if dot and index < 4 and _GONE.search(rest[:250]) and not (index and self.skipping):
                 return number
             if not dot or not end:
                 return None
-            if index == 0 and (_GONE.search(rest[end.start() :][:200]) or not self.skipping):
+            if index == 0 and not self.skipping:
                 return number
             return number if bold and not self.skipping and index < 5 else None
+        if ahead and dot and _GONE.search(rest[:250]) and ahead[0].number.endswith(number):
+            return ahead[0].number  # the first digit is missing
         # The number may be misprinted. The heading then still matches the next section's.
-        if bold and ahead and end and _similar(printed, ahead[0].heading):
+        exact = dot and bool(ahead) and _plain(printed) == _plain(ahead[0].heading)
+        if ahead and end and (exact or (bold and _similar(printed, ahead[0].heading))):
             return ahead[0].number
         if not (dot and bold and end) or self.skipping:
             return None
@@ -406,8 +493,8 @@ class _Builder:
     def _in_schedule(self, line: Line, text: str, following: str) -> None:
         assert self.schedule
         if match := _ORDER.match(text):
-            path = f"{self.schedule.path}/o{_group_slug(match[1])}"
-            self.order = self._node(ProvisionKind.ORDER, line.page, path, match[1])
+            slug = f"o{_group_slug(match[1])}"
+            self.order = _Node(ProvisionKind.ORDER, line.page, slug, match[1])
             self.order.heading = _plain_marks(match[2]).strip(" []") or None
             self.schedule.children.append(self.order)
             self.entry = ""
@@ -420,8 +507,7 @@ class _Builder:
             rest = following[_after_number(line.text) :]
             if self.order:
                 if line.bold and _heading_end(rest):
-                    path = f"{self.order.path}/r{number.lower()}"
-                    rule = self._node(ProvisionKind.RULE, line.page, path, number)
+                    rule = _Node(ProvisionKind.RULE, line.page, f"r{number.lower()}", number)
                     self.order.children.append(rule)
                     self.entry = number
                     self._open(rule)
@@ -429,8 +515,7 @@ class _Builder:
                     self._split_heading(line.page)
                     return
             else:
-                path = f"{self.schedule.path}/{number.lower()}"
-                entry = self._node(ProvisionKind.ENTRY, line.page, path, number)
+                entry = _Node(ProvisionKind.ENTRY, line.page, number.lower(), number)
                 self.schedule.children.append(entry)
                 self.entry = number
                 self._open(entry)
@@ -455,11 +540,11 @@ class _Builder:
         ):
             if match := pattern.match(text):
                 number = match[1] if match.lastindex else None
-                parent = self.stack[-1][1] if self.stack else self.unit
                 rest = text
                 if kind != ProvisionKind.PROVISO:
                     rest = _lead_only(match[0]) + text[match.end() :]
-                self.aside = self._child(parent, kind, page, number, kind.value, rest)
+                self.aside = self._child(self._base(rest), kind, page, number, kind.value, rest)
+                self.asides.append(self.aside)
                 self.illustration = None
                 return
         if _ILLUSTRATION.match(text):
@@ -482,8 +567,6 @@ class _Builder:
 
     def _illustrate(self, match: re.Match[str] | None, text: str, page: int) -> None:
         assert self.unit
-        defining = (self.unit.heading or "").lower().startswith(("definition", "interpretation"))
-        parent = self.stack[-1][1] if defining and self.stack else self.unit
         if match:
             self.illustration = match[1]
             rest = _lead_only(match[0]) + text[match.end() :]
@@ -494,7 +577,34 @@ class _Builder:
             rest = text
         kind = ProvisionKind.ILLUSTRATION
         number = match[1] if match else None
-        self.aside = self._child(parent, kind, page, number, kind.value, rest)
+        self.aside = self._child(self._base(rest), kind, page, number, kind.value, rest)
+        self.asides.append(self.aside)
+
+    def _base(self, words: str) -> _Node:
+        """What a proviso, explanation or illustration qualifies: the sub-section or section.
+
+        If the list of clauses then goes on, _settle_asides moves it to the clause before.
+        """
+        assert self.unit
+        defining = (self.unit.heading or "").lower().startswith(("definition", "interpretation"))
+        if defining and self.stack:
+            return self.stack[-1][1]
+        # Notes in a row stay together. "Provided" is never a note on a whole section.
+        if self.asides and self.asides[-1] in self.unit.children:
+            return self.unit
+        if re.search(r"\bthis (section|rule)\b", words[:150]) and not _PROVISO.match(words):
+            return self.unit
+        return self.stack[0][1] if self.stack and self.stack[0][0] == 0 else self.unit
+
+    def _settle_asides(self, parent: _Node) -> None:
+        """A new clause under ``parent`` shows that the asides before it belong to the last one."""
+        above = [self.unit, *(n for _, n in self.stack)]
+        clause = next((c for c in reversed(parent.children) if c.kind in _LEVELS), None)
+        for aside in self.asides if clause else []:
+            for holder in above:
+                if holder and clause and aside in holder.children:
+                    holder.children.remove(aside)
+                    clause.children.append(aside)
 
     def _resumes(self, number: str) -> bool:
         """After a proviso to clause (b), "(c)" carries on the list that the proviso broke."""
@@ -507,6 +617,9 @@ class _Builder:
         while self.stack and self.stack[-1][0] >= level:
             self.stack.pop()
         parent = self.stack[-1][1] if self.stack else self.unit
+        if level > 0:
+            self._settle_asides(parent)
+        self.asides = []
         rest = text[match.end() :]
         node = self._child(parent, _LEVELS[level], page, match[1], "", _lead_only(match[0]))
         self.stack.append((level, node))
@@ -543,8 +656,8 @@ class _Builder:
     ) -> _Node:
         slug = "-".join(filter(None, [word, (number or "").lower()]))
         if number is None:
-            slug = f"{word}-{sum(c.kind == kind for c in parent.children) + 1}"
-        node = self._node(kind, page, f"{parent.path}/{slug}", number)
+            slug = f"{word}-"  # numbered at the end, because it can still move
+        node = _Node(kind, page, slug, number)
         node.words.append(text)
         parent.children.append(node)
         return node
@@ -623,11 +736,16 @@ def _plain(text: str) -> str:
     return re.sub(r"[^a-z0-9]", "", _plain_marks(text).lower())
 
 
+def _stands_alone(line: Line) -> bool:
+    letters = [c for c in line.text if c.isalpha()]
+    return line.centered or sum(c.isupper() for c in letters) > 0.8 * len(letters)
+
+
 def _similar(printed: str, expected: str) -> bool:
     a, b = _plain(printed), _plain(expected)
     if len(b) < 4 or b in {"omitted", "repealed"}:
         return False
-    if a.startswith(b[:25]) or (len(a) > 12 and b.startswith(a)):
+    if a.startswith(b[:25]) or (len(a) > 9 and b.startswith(a)):
         return True
     return SequenceMatcher(None, a[: len(b) + 5], b, autojunk=False).ratio() > 0.8
 
@@ -688,9 +806,39 @@ def _group_slug(number: str) -> str:
     return number
 
 
-def _freeze(node: _Node, act_id: str) -> Provision:
+def _untangle(item: _Node) -> None:
+    """Makes one flat text of a schedule item whose parts ended up out of page order.
+
+    It happens in schedules that amend other Acts, where whole sections are quoted inside an item.
+    """
+    parts = list(_walk([item]))
+    pages = [part.page for part in parts]
+    if pages == sorted(pages):
+        return
+    for part in sorted(parts[1:], key=lambda part: part.order):
+        if part.kind in {ProvisionKind.EXPLANATION, ProvisionKind.ILLUSTRATION}:
+            item.words.append(f"{part.kind.value.capitalize()}.\u2014")
+        elif part.number:
+            item.words.append(f"({part.number})")
+        item.words += [*filter(None, [part.heading]), *part.words]
+        item.notes += part.notes
+    item.children = []
+
+
+def _freeze(node: _Node, act_id: str, parent: str, taken: set[str]) -> Provision:
+    # Sections are unique in an Act, so their ids leave the chapter out.
+    alone = node.kind in {ProvisionKind.SECTION, ProvisionKind.HEADING}
+    base = f"{act_id if alone else parent}/{node.slug}"
+    identity, extra = f"{base}1" if base.endswith("-") else base, 2
+    while identity in taken:
+        identity = f"{base}{extra}" if base.endswith("-") else f"{base}-{extra}"
+        extra += 1
+    taken.add(identity)
+    if node.kind == ProvisionKind.SCHEDULE:
+        for child in node.children:
+            _untangle(child)
     return Provision(
-        id=f"{act_id}/{node.path}",
+        id=identity,
         kind=node.kind,
         number=node.number,
         heading=node.heading or None,
@@ -698,5 +846,5 @@ def _freeze(node: _Node, act_id: str) -> Provision:
         pdf_page=node.page,
         status=node.status,
         amendment_notes=tuple(node.notes),
-        children=tuple(_freeze(child, act_id) for child in node.children),
+        children=tuple(_freeze(child, act_id, identity, taken) for child in node.children),
     )

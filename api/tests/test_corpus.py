@@ -1,6 +1,9 @@
+import pytest
+
+from pramaan.corpus.build import Correction, correct
 from pramaan.corpus.pages import MARK_CLOSE, MARK_OPEN, Document, Line
 from pramaan.corpus.tree import parse_act
-from pramaan.law import Provision, ProvisionStatus
+from pramaan.law import ContentsEntry, Provision, ProvisionStatus
 
 ACT = "invented-boats-1950"
 
@@ -44,6 +47,8 @@ Illustrations
 (2) The Court may waive the penalty.
 =THE FIRST SCHEDULE
 The Ganga.
+=STATEMENT OF OBJECTS AND REASONS
+Boats sink too often.
 """
 
 
@@ -85,8 +90,8 @@ def test_provisions_get_the_ids_a_lawyer_would_expect() -> None:
         "s3a/1",
         "s3a/1/proviso-1",
         "s3a/1/explanation-1",
-        "s3a/illustration-a",
-        "s3a/illustration-b",
+        "s3a/1/illustration-a",
+        "s3a/1/illustration-b",
         "s3a/2",
         "sch1",
     ]
@@ -114,3 +119,68 @@ def test_an_omitted_section_is_kept_and_marked() -> None:
     assert section.status is ProvisionStatus.OMITTED
     assert section.heading == "Licences"
     assert section.text.startswith("Omitted by the Boats")
+
+
+FERRIES = """
+ARRANGEMENT OF SECTIONS
+1. Short title.
+2. The Ferry Board.
+Side note.
+3. Fares.
+"""
+
+
+def ferries(
+    section_2: str, section_3: str = "*3. Fares.—A ferry may charge a fare."
+) -> dict[str, Provision]:
+    body = f"""
+An Act to regulate ferries.
+*1. Short title.—This Act may be called the Ferries Act, 1951.
+{section_2.strip()}
+{section_3}
+"""
+    document = Document(tuple(lines(FERRIES, 1) + lines(body, 2)), {})
+    _, provisions = parse_act(document, "ferries-1951")
+    return {p.id.removeprefix("ferries-1951/"): p for top in provisions for p in top.walk()}
+
+
+@pytest.mark.parametrize("title", ["=STATE AMENDMENT", "*STATE AMENEDMENT", "*Orissa"])
+def test_state_amendments_are_left_out(title: str) -> None:
+    act = ferries(f"""
+*2. The Ferry Board.—There shall be a Board.
+{title}
+*Amendment of section 2.—After section 2 the following section shall be inserted, namely:—
+*2A. Lanterns.—A ferry shall carry a lantern.
+""")
+    assert list(act) == ["preamble", "s1", "s2", "s3"]
+    assert act["s2"].text == "There shall be a Board."
+
+
+def test_a_side_note_inside_a_section_does_not_end_it() -> None:
+    act = ferries("""
+*2. The Ferry Board.—There shall be a Board.
+*Side note.—The Board shall meet twice a year.
+""")
+    assert act["s2"].text.endswith("The Board shall meet twice a year.")
+
+
+def test_a_misprinted_number_is_corrected_from_the_heading() -> None:
+    act = ferries("*2. The Ferry Board.—There shall be a Board.", "8. Fares.—Fares are free.")
+    assert act["s3"].text == "Fares are free."
+
+
+def test_corrections_repair_the_printed_contents() -> None:
+    def entry(number: str, heading: str) -> ContentsEntry:
+        return ContentsEntry(number=number, heading=heading)
+
+    printed = (entry("1", "Title"), entry("1", "Fares"), entry("4", "Boats"), entry("4", "Boat"))
+    fixed = correct(
+        printed,
+        (
+            Correction(number="2", heading="Fares", printed_as="1", reason="Misprint."),
+            Correction(number="3", heading="Tolls", after="2", reason="Left out."),
+            Correction(number="4", heading="Boat", remove=True, reason="Listed twice."),
+        ),
+    )
+    assert [e.number for e in fixed] == ["1", "2", "3", "4"]
+    assert fixed[-1].heading == "Boats"
