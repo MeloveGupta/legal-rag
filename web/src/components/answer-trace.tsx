@@ -12,6 +12,7 @@ const STAGES: Record<string, string> = {
 
 const FOUND_BY: Record<Answer["trace"]["candidates"][number]["found_by"][number], string> = {
   direct: "named in the question",
+  mapping: "the old or new version of a section named in the question",
   keyword: "matching words",
   vector: "similar meaning",
   cross_reference: "mentioned by another section",
