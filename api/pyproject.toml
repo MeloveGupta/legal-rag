@@ -15,8 +15,13 @@ dependencies = [
 pramaan = "pramaan.cli:main"
 
 [dependency-groups]
+corpus = [
+    "pypdfium2>=5.16.0",
+]
 dev = [
+    {include-group = "corpus"},
     "mypy>=2.5.0",
+    "numpy>=2.4",
     "pytest>=9.2.0",
     "ruff>=0.17.8",
     "uvicorn>=0.58.0",
@@ -40,6 +45,10 @@ strict = true
 packages = ["pramaan"]
 mypy_path = "src"
 plugins = ["pydantic.mypy"]
+
+[[tool.mypy.overrides]]
+module = "pypdfium2.*"
+ignore_missing_imports = true
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

@@ -1,0 +1,333 @@
+{
+ "id": "indian-wireless-telegraphy-1933",
+ "title": "The Indian Wireless Telegraphy Act, 1933",
+ "cite_as": "Indian Wireless Telegraphy Act, 1933",
+ "aliases": [
+  "Indian Wireless Telegraphy Act",
+  "Wireless Telegraphy Act"
+ ],
+ "act_number": "17 of 1933",
+ "year": 1933,
+ "status": "in_force",
+ "in_force_from": "1934-01-01",
+ "source": {
+  "url": "https://indiacode.gov.in/server/api/core/bitstreams/44bf0ec5-5465-4f16-9f64-7dea565e5aff/content",
+  "publisher": "India Code, Legislative Department, Government of India",
+  "sha256": "9c4afb46702bc34f332afd03efcc305a9dd42fb288826cbfbdbe7d2d9f90bae4",
+  "retrieved_on": "2026-12-24"
+ },
+ "printed_contents": [
+  {
+   "number": "1",
+   "heading": "Short title, extent and commencement"
+  },
+  {
+   "number": "2",
+   "heading": "Definitions"
+  },
+  {
+   "number": "3",
+   "heading": "Prohibition of possession of wireless telegraphy apparatus without license"
+  },
+  {
+   "number": "4",
+   "heading": "Power of Central Government to exempt persons from provisions of the Act"
+  },
+  {
+   "number": "5",
+   "heading": "Licenses"
+  },
+  {
+   "number": "6",
+   "heading": "Offence and penalty"
+  },
+  {
+   "number": "7",
+   "heading": "Power of search"
+  },
+  {
+   "number": "8",
+   "heading": "Apparatus confiscated or having no owner to be property of Central Government"
+  },
+  {
+   "number": "9",
+   "heading": "[Repealed.]"
+  },
+  {
+   "number": "10",
+   "heading": "Power of Central Government to make rules"
+  },
+  {
+   "number": "11",
+   "heading": "Saving of Indian Telegraph Act, 1885"
+  }
+ ],
+ "provisions": [
+  {
+   "id": "indian-wireless-telegraphy-1933/preamble",
+   "kind": "preamble",
+   "text": "An Act to regulate the possession of wireless telegraphy apparatus. WHEREAS it is expedient to regulate the possession of wireless telegraphy apparatus in India; It is hereby enacted as follows:—",
+   "pdf_page": 2,
+   "amendment_notes": [
+    "Subs. by Act 31 of 1949, s. 2, for “the Provinces”."
+   ]
+  },
+  {
+   "id": "indian-wireless-telegraphy-1933/s1",
+   "kind": "section",
+   "number": "1",
+   "heading": "Short title, extent and commencement",
+   "pdf_page": 2,
+   "children": [
+    {
+     "id": "indian-wireless-telegraphy-1933/s1/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "This Act may be called the Indian Wireless Telegraphy Act, 1933.",
+     "pdf_page": 2
+    },
+    {
+     "id": "indian-wireless-telegraphy-1933/s1/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "It extends to the whole of India .",
+     "pdf_page": 2,
+     "amendment_notes": [
+      "Subs. by s. 3, ibid., for certain words.",
+      "The words “except the State of Hyderabad”, which had been added by the A.O. 1950, omitted by Act 3 of 1951, s. 3 and the Schedule."
+     ]
+    },
+    {
+     "id": "indian-wireless-telegraphy-1933/s1/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "It shall come into force on such dates as the Central Government may, by notification in the Official Gazette, appoint.",
+     "pdf_page": 2,
+     "amendment_notes": [
+      "1st January, 1934; see Gazette of India, 1933, Part I, p. 1131."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "indian-wireless-telegraphy-1933/s2",
+   "kind": "section",
+   "number": "2",
+   "heading": "Definitions",
+   "text": "In this Act, unless there is anything repugnant in the subject or context,—",
+   "pdf_page": 2,
+   "children": [
+    {
+     "id": "indian-wireless-telegraphy-1933/s2/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "“wireless communication” means any transmission, emission or reception of signs, signals, writing, images and sounds, or intelligence of any nature by means of electricity, magnetism, or Radio waves or Hertizian waves, without the use of wires or other continuous electrical conductors between the transmitting and the receiving apparatus;",
+     "pdf_page": 2,
+     "amendment_notes": [
+      "Subs. by Act 15 of 1961, s. 4, for clause (1)."
+     ],
+     "children": [
+      {
+       "id": "indian-wireless-telegraphy-1933/s2/1/explanation-1",
+       "kind": "explanation",
+       "text": "“Radio waves” or “Hertizian waves” means electro-magnetic waves of frequencies lower than 3,000 gigacyles per second propagated in space without artificial guide; (2) “wireless telegraphy apparatus” means any apparatus, appliance, instrument or material used or capable of use in wireless communication, and includes any article determined by rule made under section 10 to be wireless telegraphy apparatus, but does not include any such apparatus, appliance, instrument or material commonly used for other electrical purposes, unless it has been specially designed or adapted for wireless communication or forms part of some apparatus, appliance, instrument or material specially so designed or adapted, nor any article determined by rule made under section 10 not to be wireless telegraphy apparatus; (2A) “wireless transmitter” means any apparatus, appliance, instrument or material used or capable of use for transmission or emission of wireless communication; (3) “prescribed” means prescribed by rules made under section 10.",
+       "pdf_page": 2,
+       "amendment_notes": [
+        "The word “and” omitted by Act 31 of 1949, s. 4.",
+        "Subs. by Act 15 of 1961, s. 4, for clause (2A) which was inserted by Act 31 of 1949, s. 4."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "indian-wireless-telegraphy-1933/s3",
+   "kind": "section",
+   "number": "3",
+   "heading": "Prohibition of possession of wireless telegraphy apparatus without license",
+   "text": "Save as provided by section 4, no person shall possess wireless telegraphy apparatus except under and in accordance with a license issued under this Act.",
+   "pdf_page": 2
+  },
+  {
+   "id": "indian-wireless-telegraphy-1933/s4",
+   "kind": "section",
+   "number": "4",
+   "heading": "Power of Central Government to exempt persons from provisions of the Act",
+   "text": "The Central Government may by rules made under this Act exempt any person or any class of persons from the provisions of this Act either generally or subject to prescribed conditions, or in respect of specified wireless telegraphy apparatus.",
+   "pdf_page": 2
+  },
+  {
+   "id": "indian-wireless-telegraphy-1933/s5",
+   "kind": "section",
+   "number": "5",
+   "heading": "Licenses",
+   "text": "The telegraph authority constituted under the Indian Telegraph Act, 1885 (13 of 1885), shall be the authority competent to issue licenses to possess wireless telegraphy apparatus under this Act, and may issue licenses in such manner, on such conditions and subject to such payments as may be prescribed.",
+   "pdf_page": 3
+  },
+  {
+   "id": "indian-wireless-telegraphy-1933/s6",
+   "kind": "section",
+   "number": "6",
+   "heading": "Offence and penalty",
+   "pdf_page": 3,
+   "children": [
+    {
+     "id": "indian-wireless-telegraphy-1933/s6/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "Whoever possesses any wireless telegraphy apparatus, other than a wireless transmitter, in contravention of the provisions of section 3 shall be punished, in the case of the first offence, with fine which may extend to one hundred rupees, and, in the case of a second or subsequent offence, with fine which may extend to two hundred and fifty rupees.",
+     "pdf_page": 3,
+     "amendment_notes": [
+      "Subs. by Act 31 of 1949, s. 5, for “wireless telegraphy apparatus”."
+     ]
+    },
+    {
+     "id": "indian-wireless-telegraphy-1933/s6/1a",
+     "kind": "subsection",
+     "number": "1A",
+     "text": "Whoever possesses any wireless transmitter in contravention of the provisions of section 3 shall be be punished with imprisonment which may extend to three years, or with fine which may extend to one thousand rupees, or with both.",
+     "pdf_page": 3,
+     "amendment_notes": [
+      "Ins. by s. 6, ibid."
+     ]
+    },
+    {
+     "id": "indian-wireless-telegraphy-1933/s6/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "For the purposes of this section a Court may presume that a person possesses wireless telegraphy apparatus if such apparatus is under his ostensible charge, or is located in any premises or place over which he has effective control.",
+     "pdf_page": 3
+    },
+    {
+     "id": "indian-wireless-telegraphy-1933/s6/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "If in the trial of an offence under this section the accused is convicted the Court shall decide whether any apparatus in respect of which an offence has been committed should be confiscated, and, if it so decides, may order confiscation accordingly.",
+     "pdf_page": 3
+    }
+   ]
+  },
+  {
+   "id": "indian-wireless-telegraphy-1933/s7",
+   "kind": "section",
+   "number": "7",
+   "heading": "Power of search",
+   "text": "Any officer specially empowered by the Central Government in this behalf may may search any building, vessel or place in which he has reason to believe that any wireless telegraphy apparatus, in respect of which an offence punishable under section 6 has been committed, is kept or concealed, and take possession thereof.",
+   "pdf_page": 3,
+   "amendment_notes": [
+    "Subs. by s. 5, ibid., for section 7.",
+    "For such notification see Gazette of India, 1951, Pt. II, Sec. 3, p. 1910."
+   ]
+  },
+  {
+   "id": "indian-wireless-telegraphy-1933/s8",
+   "kind": "section",
+   "number": "8",
+   "heading": "Apparatus confiscated or having no owner to be property of Central Government",
+   "text": "All wireless telegraphy apparatus confiscated under the provisions of sub-section (3) of section 6, and all wireless telegraphy apparatus having no ostensible owner shall be the property of the Central Government.",
+   "pdf_page": 3
+  },
+  {
+   "id": "indian-wireless-telegraphy-1933/s9",
+   "kind": "section",
+   "number": "9",
+   "text": "[Power of Court to direct payment of fines to prescribed authority] Ceased to have effect by the A.O. 1937 and rep. by the Repealing and Amending Act, 1940 (32 of 1940), s. 2 and Sch. 1.",
+   "pdf_page": 3,
+   "status": "repealed"
+  },
+  {
+   "id": "indian-wireless-telegraphy-1933/s10",
+   "kind": "section",
+   "number": "10",
+   "heading": "Power of Central Government to make rules",
+   "pdf_page": 3,
+   "children": [
+    {
+     "id": "indian-wireless-telegraphy-1933/s10/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "The Central Government may, by notification in the Official Gazette, make rules for the purpose of carrying into effect the provisions of this Act.",
+     "pdf_page": 3,
+     "amendment_notes": [
+      "For the Indian Wireless Telegraphy (Possession) Rules, 1938, made under this section, see Gazette of India, 1933, Pt. I, p. 1131."
+     ]
+    },
+    {
+     "id": "indian-wireless-telegraphy-1933/s10/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "In particular and without prejudice to the generality of the foregoing power, such rules may provide for—",
+     "pdf_page": 3,
+     "children": [
+      {
+       "id": "indian-wireless-telegraphy-1933/s10/2/i",
+       "kind": "subclause",
+       "number": "i",
+       "text": "determining that any article or class of article shall be or shall not be wireless telegraphy apparatus for the purposes of this Act;",
+       "pdf_page": 3
+      },
+      {
+       "id": "indian-wireless-telegraphy-1933/s10/2/ii",
+       "kind": "subclause",
+       "number": "ii",
+       "text": "the exemption of persons or classes of persons under section 4 from the provisions of this Act;",
+       "pdf_page": 3
+      },
+      {
+       "id": "indian-wireless-telegraphy-1933/s10/2/iii",
+       "kind": "subclause",
+       "number": "iii",
+       "text": "the manner of and the conditions governing the issue, renewal, suspension and cancellation of licenses, the form of licenses and the payments to be made for the issue and renewal of licenses;",
+       "pdf_page": 3
+      },
+      {
+       "id": "indian-wireless-telegraphy-1933/s10/2/iv",
+       "kind": "subclause",
+       "number": "iv",
+       "text": "the maintenance of records containing details of the acquisition and disposal by sale or otherwise of wireless telegraphy apparatus possessed by dealers in wireless telegraphy apparatus;",
+       "pdf_page": 4
+      },
+      {
+       "id": "indian-wireless-telegraphy-1933/s10/2/v",
+       "kind": "subclause",
+       "number": "v",
+       "text": "the conditions governing the sale of wireless telegraphy apparatus by dealers in the manufacturers of such apparatus.",
+       "pdf_page": 4,
+       "amendment_notes": [
+        "The word “and” rep. by Act 32 of 1940, s. 2 and Schedule I.",
+        "Clause (vi) rep.by s. 2 and Schedule I, ibid."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "indian-wireless-telegraphy-1933/s10/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "In making a rule under this section the Central Government may direct that a breach of it shall be punishable with fine which may extend to one hundred rupees.",
+     "pdf_page": 4
+    },
+    {
+     "id": "indian-wireless-telegraphy-1933/s10/4",
+     "kind": "subsection",
+     "number": "4",
+     "text": "Every rule made under this section shall be laid as soon as may be after it is made before each House of Parliament while it is in session for a total period of thirty days which may be comprised in one session or in two or more successive sessions, and if, before the expiry of the session immediately following the session or the successive sessions aforesaid, both Houses agree in making any modification in the rule or both Houses agree that the rule should not be made, the rule shall thereafter have effect only in such modified form or be of no effect, as the case may be; so however, that any such modification or annulment shall be without prejudice to the validity of anything previously done under that rule.",
+     "pdf_page": 4,
+     "amendment_notes": [
+      "Ins. by Act 15 of 1961, s. 5.",
+      "Subs. by Act 4 of 1986, s. 2 and Schedule, for certain words (w.e.f. 15-5-1986)."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "indian-wireless-telegraphy-1933/s11",
+   "kind": "section",
+   "number": "11",
+   "heading": "Saving of Indian Telegraph Act, 1885",
+   "text": "Nothing in this Act contained shall authorise the doing of anything prohibited under the Indian Telegraph Act, 1885 (13 of 1885), and no license issued under this Act shall authorise any person to do anything for the doing of which a license or permission under the Indian Telegraph Act, 1885, is necessary. ________",
+   "pdf_page": 4
+  }
+ ]
+}

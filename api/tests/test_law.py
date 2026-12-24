@@ -94,10 +94,25 @@ def _path(*steps: tuple[str, str, str | None]) -> tuple[Provision, ...]:
             "BNS Schedule 1, Order XXI, r. 5",
         ),
         (_path(("ch6", "chapter", "VI")), "BNS Chapter VI"),
+        (
+            _path(
+                ("sch1", "schedule", "1"), ("sch1/part2", "part", "II"), ("sch1/3", "entry", "3")
+            ),
+            "BNS Schedule 1, Part II, entry 3",
+        ),
     ],
 )
 def test_citation_labels(path: tuple[Provision, ...], expected: str) -> None:
     assert citation_label("BNS", path) == expected
+
+
+def test_a_list_in_a_schedule_is_named() -> None:
+    schedule, union_list, entry = _path(
+        ("sch7", "schedule", "7"), ("sch7/list1", "part", "I"), ("sch7/list1/97", "entry", "97")
+    )
+    union_list = union_list.model_copy(update={"heading": "List I\u2014Union List"})
+    label = citation_label("Constitution", (schedule, union_list, entry))
+    assert label == "Constitution Schedule 7, List I, entry 97"
 
 
 def test_a_dropped_section_has_no_successor() -> None:

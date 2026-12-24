@@ -1,0 +1,1432 @@
+{
+ "id": "public-liability-insurance-1991",
+ "title": "The Public Liability Insurance Act, 1991",
+ "cite_as": "Public Liability Insurance Act, 1991",
+ "aliases": [
+  "Public Liability Insurance Act"
+ ],
+ "act_number": "6 of 1991",
+ "year": 1991,
+ "status": "in_force",
+ "in_force_from": "1991-04-01",
+ "source": {
+  "url": "https://indiacode.gov.in/server/api/core/bitstreams/77c73fe7-6b65-46ab-81b9-7e52b811909e/content",
+  "publisher": "India Code, Legislative Department, Government of India",
+  "sha256": "aa59e5481be32ae7b94d2da83c141ff754c3fd469a598c83ec556298f974689c",
+  "retrieved_on": "2026-12-24"
+ },
+ "printed_contents": [
+  {
+   "number": "1",
+   "heading": "Short title and commencement"
+  },
+  {
+   "number": "2",
+   "heading": "Definitions"
+  },
+  {
+   "number": "3",
+   "heading": "Liability to give relief in certain cases on principle of no fault"
+  },
+  {
+   "number": "4",
+   "heading": "Duty of owner to take out insurance policies"
+  },
+  {
+   "number": "5",
+   "heading": "Verification and publication of accident by Collector"
+  },
+  {
+   "number": "6",
+   "heading": "Application for claim for relief"
+  },
+  {
+   "number": "7",
+   "heading": "Award of relief"
+  },
+  {
+   "number": "7A",
+   "heading": "Establishment of Environmental Relief Fund"
+  },
+  {
+   "number": "8",
+   "heading": "Provisions as to other right to claim compensation for death, etc"
+  },
+  {
+   "number": "9",
+   "heading": "Power to call for information"
+  },
+  {
+   "number": "10",
+   "heading": "Power of entry and inspection"
+  },
+  {
+   "number": "11",
+   "heading": "Power of search and seizure"
+  },
+  {
+   "number": "12",
+   "heading": "Power to give directions"
+  },
+  {
+   "number": "13",
+   "heading": "Power to make application to Courts for restraining owner from handling hazardous substances"
+  },
+  {
+   "number": "14",
+   "heading": "Penalty for contravention"
+  },
+  {
+   "number": "15",
+   "heading": "Penalty for non-compliance of directions"
+  },
+  {
+   "number": "15A",
+   "heading": "Adjudicating officer"
+  },
+  {
+   "number": "15B",
+   "heading": "Appeal"
+  },
+  {
+   "number": "16",
+   "heading": "[Omitted.]"
+  },
+  {
+   "number": "17",
+   "heading": "Penalty for contravention by Government Department"
+  },
+  {
+   "number": "17A",
+   "heading": "Penalty amount to be credited to Environmental Relief Fund"
+  },
+  {
+   "number": "17B",
+   "heading": "Offence for failure to pay penalty or additional penalty"
+  },
+  {
+   "number": "18",
+   "heading": "Cognizance of offences"
+  },
+  {
+   "number": "19",
+   "heading": "Power to delegate"
+  },
+  {
+   "number": "20",
+   "heading": "Protection of action taken in good faith"
+  },
+  {
+   "number": "21",
+   "heading": "Advisory Committee"
+  },
+  {
+   "number": "22",
+   "heading": "Effect of other laws"
+  },
+  {
+   "number": "23",
+   "heading": "Power to make rules"
+  }
+ ],
+ "provisions": [
+  {
+   "id": "public-liability-insurance-1991/preamble",
+   "kind": "preamble",
+   "text": "An Act to provide for public liability insurance for the purpose of providing immediate relief to the persons affected by accident occurring while handling any hazardous substance and for matters connected therewith or incidental thereto. BE it enacted by Parliament in the Forty-first Year of The Republic of India as follows: —",
+   "pdf_page": 4
+  },
+  {
+   "id": "public-liability-insurance-1991/s1",
+   "kind": "section",
+   "number": "1",
+   "heading": "Short title and commencement",
+   "pdf_page": 4,
+   "children": [
+    {
+     "id": "public-liability-insurance-1991/s1/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "This Act may be called the Public Liability Insurance Act, 1991.",
+     "pdf_page": 4
+    },
+    {
+     "id": "public-liability-insurance-1991/s1/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "It shall come into force on such date as the Central Government may, by notification, appoint.",
+     "pdf_page": 4,
+     "amendment_notes": [
+      "1st April, 1991, vide Notifn. No. G.S.R 253, dated 27th March, 1991, see Gazette of India Ordinary, Part II s. 3(i)."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "public-liability-insurance-1991/s2",
+   "kind": "section",
+   "number": "2",
+   "heading": "Definitions",
+   "text": "In this Act, unless the context otherwise requires,—",
+   "pdf_page": 4,
+   "children": [
+    {
+     "id": "public-liability-insurance-1991/s2/a",
+     "kind": "clause",
+     "number": "a",
+     "text": "“accident” means an accident involving a fortuitous or sudden or unintended occurrence while handling any hazardous substance resulting in continuous or intermittent or repeated exposure to death of, or injury to, any person or damage to any property but does not include an accident by reason only of war or radio-activity;",
+     "pdf_page": 4,
+     "amendment_notes": [
+      "Subs. by Act 11 of 1992, s. 2, for cl. (a) (w.e.f. 31-1-1992)."
+     ]
+    },
+    {
+     "id": "public-liability-insurance-1991/s2/b",
+     "kind": "clause",
+     "number": "b",
+     "text": "“Collector” means the Collector having jurisdiction over the area in which the accident occurs;",
+     "pdf_page": 4
+    },
+    {
+     "id": "public-liability-insurance-1991/s2/c",
+     "kind": "clause",
+     "number": "c",
+     "text": "“handling”, in relation to any hazardous substance, means the manufacture, processing, treatment, package, storage, transportation by vehicle, use, collection, destruction, conversion, offering for sale, transfer or the like of such hazardous substance;",
+     "pdf_page": 4
+    },
+    {
+     "id": "public-liability-insurance-1991/s2/d",
+     "kind": "clause",
+     "number": "d",
+     "text": "“hazardous substance” means any substance or preparation which is defined as hazardous substance under the Environment (Protection) Act, 1986 (29 of 1986), and exceeding such quantity as may be specified, by notification, by the Central Government;",
+     "pdf_page": 4
+    },
+    {
+     "id": "public-liability-insurance-1991/s2/e",
+     "kind": "clause",
+     "number": "e",
+     "text": "“insurance” means insurance against liability under sub-section (1) of section 3;",
+     "pdf_page": 4
+    },
+    {
+     "id": "public-liability-insurance-1991/s2/f",
+     "kind": "clause",
+     "number": "f",
+     "text": "“notification” means a notification published in the official Gazette;",
+     "pdf_page": 4
+    },
+    {
+     "id": "public-liability-insurance-1991/s2/g",
+     "kind": "clause",
+     "number": "g",
+     "text": "“owner” means a person who owns, or has control over handling, any hazardous substance at the time of accident and includes,—",
+     "pdf_page": 4,
+     "amendment_notes": [
+      "Subs. by s. 2, ibid., for cl. (g) (w.e.f. 31-1-1992)."
+     ],
+     "children": [
+      {
+       "id": "public-liability-insurance-1991/s2/g/i",
+       "kind": "subclause",
+       "number": "i",
+       "text": "in the case of firm, any of its partners;",
+       "pdf_page": 4
+      },
+      {
+       "id": "public-liability-insurance-1991/s2/g/ii",
+       "kind": "subclause",
+       "number": "ii",
+       "text": "in the case of an association, any of its members; and",
+       "pdf_page": 4
+      },
+      {
+       "id": "public-liability-insurance-1991/s2/g/iii",
+       "kind": "subclause",
+       "number": "iii",
+       "text": "in the case of a company, any of its directors, managers, secretaries or other officers who is directly in charge of, and is responsible to, the company for the conduct of the business of the company;",
+       "pdf_page": 4
+      }
+     ]
+    },
+    {
+     "id": "public-liability-insurance-1991/s2/h",
+     "kind": "clause",
+     "number": "h",
+     "text": "“prescribed” means prescribed by rules made under this Act;",
+     "pdf_page": 4
+    },
+    {
+     "id": "public-liability-insurance-1991/s2/ha",
+     "kind": "clause",
+     "number": "ha",
+     "text": "“property” includes any private property or public property affected or damaged by any unit or undertaking, due to manufacture, processing, treatment, package, storage, transportation, use, collection, destruction, conversion, transfer or such other processes of hazardous substance;",
+     "pdf_page": 4,
+     "amendment_notes": [
+      "Ins. by Act 18 of 2023, s. 2 and Sch. (w.e.f. 1-4-2024)."
+     ]
+    },
+    {
+     "id": "public-liability-insurance-1991/s2/hb",
+     "kind": "clause",
+     "number": "hb",
+     "text": "“Relief Fund” means the Environmental Relief Fund established under section 7A;",
+     "pdf_page": 4,
+     "amendment_notes": [
+      "Ins. by Act 11 of 1992, s. 2 (w.e.f. 31-1-1992).",
+      "Cl. (ha) shall be renumbered as cl. (hb) thereof by Act 18 of 2023, s. 2 and Sch. (w.e.f. 1-4-2024)."
+     ]
+    },
+    {
+     "id": "public-liability-insurance-1991/s2/i",
+     "kind": "clause",
+     "number": "i",
+     "text": "“rules” means rules made under this Act;",
+     "pdf_page": 4
+    },
+    {
+     "id": "public-liability-insurance-1991/s2/j",
+     "kind": "clause",
+     "number": "j",
+     "text": "“vehicle” means any mode of surface transport other than railways;",
+     "pdf_page": 5
+    },
+    {
+     "id": "public-liability-insurance-1991/s2/k",
+     "kind": "clause",
+     "number": "k",
+     "text": "words and expressions used and not defined in this Act but defined in the Transfer of Property Act, 1882 (4 of 1882), and the Environment (Protection) Act,1986 (29 of 1986), shall have the meanings respectively assigned to them in those Acts.",
+     "pdf_page": 5,
+     "amendment_notes": [
+      "Ins. by Act 18 of 2023, s. 2 and Sch. (w.e.f. 1-4-2024)."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "public-liability-insurance-1991/s3",
+   "kind": "section",
+   "number": "3",
+   "heading": "Liability to give relief in certain cases on principle of no fault",
+   "pdf_page": 5,
+   "children": [
+    {
+     "id": "public-liability-insurance-1991/s3/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "Where death or injury to any person (other than a workman) or damage to any property has resulted from an accident, the owner shall be liable to reimburse such amount, or provide such other relief as may be prescribed, for—",
+     "pdf_page": 5,
+     "amendment_notes": [
+      "Subs. by s. 2 and Sch., ibid., for sub-section (1) (w.e.f. 1-4-2024)."
+     ],
+     "children": [
+      {
+       "id": "public-liability-insurance-1991/s3/1/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "death due to fatal accident;",
+       "pdf_page": 5
+      },
+      {
+       "id": "public-liability-insurance-1991/s3/1/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "medical expenses incurred due to total or partial disability;",
+       "pdf_page": 5
+      },
+      {
+       "id": "public-liability-insurance-1991/s3/1/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "loss of wages due to partial disability;",
+       "pdf_page": 5
+      },
+      {
+       "id": "public-liability-insurance-1991/s3/1/d",
+       "kind": "clause",
+       "number": "d",
+       "text": "other injury or sickness;",
+       "pdf_page": 5
+      },
+      {
+       "id": "public-liability-insurance-1991/s3/1/e",
+       "kind": "clause",
+       "number": "e",
+       "text": "damage to private property; or",
+       "pdf_page": 5
+      },
+      {
+       "id": "public-liability-insurance-1991/s3/1/f",
+       "kind": "clause",
+       "number": "f",
+       "text": "such other loss or damage, as may be prescribed.",
+       "pdf_page": 5
+      }
+     ]
+    },
+    {
+     "id": "public-liability-insurance-1991/s3/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "In any claim for relief under sub-section (1) (hereinafter referred to in this Act as claim for relief), the claimant shall not be required to plead and establish that the death, injury or damage in respect of which the claim has been made was due to any wrongful act, neglect or default of any person.",
+     "pdf_page": 5
+    },
+    {
+     "id": "public-liability-insurance-1991/s3/explanation-1",
+     "kind": "explanation",
+     "text": "For the purposes of this section,— (i) “workman” has the meaning assigned to it in the Workmen’s Compensation Act, 1923 (8 of 1923); (ii) “injury” includes permanent total or permanent partial disability or sickness resulting out of an accident.",
+     "pdf_page": 5
+    }
+   ]
+  },
+  {
+   "id": "public-liability-insurance-1991/s4",
+   "kind": "section",
+   "number": "4",
+   "heading": "Duty of owner to take out insurance policies",
+   "pdf_page": 5,
+   "children": [
+    {
+     "id": "public-liability-insurance-1991/s4/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "Every owner of any undertaking shall take out, before he starts handling any hazardous substance, one or more insurance policies for such undertaking or unit providing for contracts of insurance whereby he is insured against liability to give such relief or reimburse such amount referred to in sub-section (1) of section 3.",
+     "pdf_page": 5,
+     "amendment_notes": [
+      "Subs. by s. 2 and Sch., ibid., for sub-section (1) (w.e.f. 1-4-2024)."
+     ],
+     "children": [
+      {
+       "id": "public-liability-insurance-1991/s4/1/explanation-1",
+       "kind": "explanation",
+       "text": "For the purposes of this sub-section, it is hereby clarified that any undertaking having separate consent to operate under— (i) the Water (Prevention and Control of Pollution) Act, 1974 (6 of 1974); and (ii) the Air (Prevention and Control of Pollution) Act, 1981 (14 of 1981), shall be treated as a separate unit:",
+       "pdf_page": 5
+      },
+      {
+       "id": "public-liability-insurance-1991/s4/1/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that any owner handling any hazardous substance immediately before the commencement of the Jan Vishwas (Amendment of Provisions) Act, 2023 shall take out such insurance policy or policies as soon as may be and in any case within a period of one year from commencement of that Act.",
+       "pdf_page": 5
+      }
+     ]
+    },
+    {
+     "id": "public-liability-insurance-1991/s4/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "Every owner shall get the insurance policy, referred to in sub-section (1), renewed from time to time before the expiry of the period of validity thereof so that the insurance policies may remain in force throughout the period during which such handling is continued.",
+     "pdf_page": 5
+    },
+    {
+     "id": "public-liability-insurance-1991/s4/2a",
+     "kind": "subsection",
+     "number": "2A",
+     "text": "An insurance policy taken out or renewed by an owner for any undertaking or unit shall be for an amount which shall not be less than the amount of the paid-up capital of that undertaking or unit handling any hazardous substance owned or controlled by that owner and may extend to such amount as may be prescribed but not exceeding five hundred crore rupees.",
+     "pdf_page": 5,
+     "amendment_notes": [
+      "Ins. by Act 11 of 1992, s. 3 (w.e.f. 31-1-1992).",
+      "Subs. by Act 18 of 2013, s. 2 and Sch., for sub-section (2A) (w.e.f. 1-4-2024)."
+     ],
+     "children": [
+      {
+       "id": "public-liability-insurance-1991/s4/2a/explanation-1",
+       "kind": "explanation",
+       "text": "For the purposes of this sub-section “paid-up capital”, in relation to an owner not being a company, means the market value of all assets and stocks of the undertaking on the date of contract of insurance.",
+       "pdf_page": 6
+      }
+     ]
+    },
+    {
+     "id": "public-liability-insurance-1991/s4/2b",
+     "kind": "subsection",
+     "number": "2B",
+     "text": "The liability of the insurer under one assurance policy shall not exceed the amount specified in the terms of the contract of insurance in that insurance policy.",
+     "pdf_page": 6
+    },
+    {
+     "id": "public-liability-insurance-1991/s4/2c",
+     "kind": "subsection",
+     "number": "2C",
+     "text": "Every owner shall also, together with the amount of premium, pay to the insurer, for being credited to the Relief Fund established under section 7A, such further amount, not exceeding the sum equivalent to the amount of premium, as may be prescribed.",
+     "pdf_page": 6
+    },
+    {
+     "id": "public-liability-insurance-1991/s4/2d",
+     "kind": "subsection",
+     "number": "2D",
+     "text": "The insurer shall remit to the authority specified in sub-section (3) of section 7A the amount received from the owner under sub-section (2C) for being credited to the Relief Fund in such manner and within such period as may be prescribed and where the insurer fails to so remit the amount, it shall be recoverable from the insurer as arrears of land revenue or of public demand.",
+     "pdf_page": 6
+    },
+    {
+     "id": "public-liability-insurance-1991/s4/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "The Central Government may, by notification, exempt from the operation of sub-section (1) any owner, namely:—",
+     "pdf_page": 6,
+     "children": [
+      {
+       "id": "public-liability-insurance-1991/s4/3/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "the Central Government;",
+       "pdf_page": 6
+      },
+      {
+       "id": "public-liability-insurance-1991/s4/3/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "any State Government;",
+       "pdf_page": 6
+      },
+      {
+       "id": "public-liability-insurance-1991/s4/3/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "any corporation owned or controlled by the Central Government or a State Government; or",
+       "pdf_page": 6
+      },
+      {
+       "id": "public-liability-insurance-1991/s4/3/d",
+       "kind": "clause",
+       "number": "d",
+       "text": "any local authority:",
+       "pdf_page": 6
+      },
+      {
+       "id": "public-liability-insurance-1991/s4/3/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that no such order shall be made in relation to such owner unless a fund has been established and is maintained by that owner in accordance with the rules made in this behalf for meeting any liability under sub-section (1) of section 3.",
+       "pdf_page": 6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "public-liability-insurance-1991/s5",
+   "kind": "section",
+   "number": "5",
+   "heading": "Verification and publication of accident by Collector",
+   "text": "Whenever it comes to the notice of the Collector that an accident has occurred at any place within his jurisdiction, he shall verify the occurrence of such accident and cause publicity to be given in such manner as he deems fit for inviting applications under sub-section (1) of section 6.",
+   "pdf_page": 6
+  },
+  {
+   "id": "public-liability-insurance-1991/s6",
+   "kind": "section",
+   "number": "6",
+   "heading": "Application for claim for relief",
+   "pdf_page": 6,
+   "children": [
+    {
+     "id": "public-liability-insurance-1991/s6/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "An application for claim for relief may be made—",
+     "pdf_page": 6,
+     "children": [
+      {
+       "id": "public-liability-insurance-1991/s6/1/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "by the person who has sustained the injury;",
+       "pdf_page": 6
+      },
+      {
+       "id": "public-liability-insurance-1991/s6/1/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "by the owner of the property to which the damage has been caused;",
+       "pdf_page": 6
+      },
+      {
+       "id": "public-liability-insurance-1991/s6/1/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "where death has resulted from the accident, by all or any of the legal representatives of the deceased; or",
+       "pdf_page": 6
+      },
+      {
+       "id": "public-liability-insurance-1991/s6/1/d",
+       "kind": "clause",
+       "number": "d",
+       "text": "by any agent duly authorised by such person or owner of such property or all or any of the legal representatives of the deceased, as the case may be:",
+       "pdf_page": 6
+      },
+      {
+       "id": "public-liability-insurance-1991/s6/1/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that where all the legal representatives of the deceased have not joined in any such application for relief, the application shall be made on behalf of or for the benefit of all the legal representatives of the deceased and the legal representatives who have not so joined shall be impleaded as respondents to the application.",
+       "pdf_page": 6
+      }
+     ]
+    },
+    {
+     "id": "public-liability-insurance-1991/s6/1a",
+     "kind": "subsection",
+     "number": "1A",
+     "text": "Where any damage has been caused to any public property or private property due to manufacture, processing, treatment, package, storage, transportation, use, collection, destruction, conversion, transfer or such other processes, of such hazardous substance, an application for claim for restoration of the property may be made by the owner of the property or such other person, as may be prescribed, to the Collector.",
+     "pdf_page": 6,
+     "amendment_notes": [
+      "Ins. by Act 18 of 2023, s. 2 and Sch. (w.e.f. 1-4-2024)."
+     ]
+    },
+    {
+     "id": "public-liability-insurance-1991/s6/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "Every application under sub-section (1) shall be made to the Collector and shall be in such form, contain such particulars and shall be accompanied by such documents as may be prescribed.",
+     "pdf_page": 6
+    },
+    {
+     "id": "public-liability-insurance-1991/s6/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "No application for relief shall be entertained unless it is made within five years of the occurrence of the accident.",
+     "pdf_page": 7
+    }
+   ]
+  },
+  {
+   "id": "public-liability-insurance-1991/s7",
+   "kind": "section",
+   "number": "7",
+   "heading": "Award of relief",
+   "pdf_page": 7,
+   "children": [
+    {
+     "id": "public-liability-insurance-1991/s7/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "On receipt of an application under sub-section (1) of section 6, the Collector shall, after giving notice of the application to the owner and after giving the parties an opportunity of being heard, hold an inquiry into the claim or, each of the claims, and may make an award determining the amount of relief which appears to him to be just and specifying the person or persons to whom such amount of relief shall be paid.",
+     "pdf_page": 7
+    },
+    {
+     "id": "public-liability-insurance-1991/s7/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "The Collector shall arrange to deliver copies of the award to the parties concerned expeditiously and in any case within a period of fifteen days from the date of the award.",
+     "pdf_page": 7
+    },
+    {
+     "id": "public-liability-insurance-1991/s7/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "When an award is made under this section,—",
+     "pdf_page": 7,
+     "amendment_notes": [
+      "Subs. by Act 11 of 1992, s. 4, for sub-section (3) (w.e.f. 31-1-1992)."
+     ],
+     "children": [
+      {
+       "id": "public-liability-insurance-1991/s7/3/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "the insurer, who is required to pay any amount in terms of such award and to the extent specified in sub-section (2B) of section 4, shall, within a period of thirty days of the date of announcement of the award, deposit that amount in such manner as the Collector may direct;",
+       "pdf_page": 7
+      },
+      {
+       "id": "public-liability-insurance-1991/s7/3/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "the Collector shall arrange to pay from the Relief Fund, in terms of such award and in accordance with the scheme made under section 7A, to the person or persons referred to in sub-section (1) such amount as may be specified in that scheme;",
+       "pdf_page": 7
+      },
+      {
+       "id": "public-liability-insurance-1991/s7/3/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "the owner shall, within such period, deposit such amount in such manner as the Collector may direct.",
+       "pdf_page": 7
+      }
+     ]
+    },
+    {
+     "id": "public-liability-insurance-1991/s7/4",
+     "kind": "subsection",
+     "number": "4",
+     "text": "In holding any inquiry under sub-section (1), the Collector may, subject to any rules made in this behalf, follow such summary procedure as he thinks fit.",
+     "pdf_page": 7
+    },
+    {
+     "id": "public-liability-insurance-1991/s7/5",
+     "kind": "subsection",
+     "number": "5",
+     "text": "The Collector shall have all the powers of Civil Court for the purpose of taking evidence on oath and of enforcing the attendance of witnesses and of compelling the discovery and production of documents and material objects and for such other purposes as may be prescribed; and the Collector shall be deemed to be a Civil Court for all the purposes of section 195 and Chapter XXVI of the Code of Criminal Procedure, 1973 (2 of 1974).",
+     "pdf_page": 7
+    },
+    {
+     "id": "public-liability-insurance-1991/s7/6",
+     "kind": "subsection",
+     "number": "6",
+     "text": "Where the insurer or the owner against whom the award is made under sub-section (1) fails to deposit the amount of such award within the period specified under sub-section (3), such amount shall be recoverable from the owner, or as the case may be, the insurer as arrears of land revenue or of public demand.",
+     "pdf_page": 7
+    },
+    {
+     "id": "public-liability-insurance-1991/s7/7",
+     "kind": "subsection",
+     "number": "7",
+     "text": "A claim for relief in respect of death of, or injury to, any person or damage to any property shall be disposed of as expeditiously as possible and every endeavour shall be made to dispose of such claim within three months of the receipt of the application for relief under sub-section (1) of section 6.",
+     "pdf_page": 7
+    },
+    {
+     "id": "public-liability-insurance-1991/s7/8",
+     "kind": "subsection",
+     "number": "8",
+     "text": "Where an owner is likely to remove or dispose of his property with the object of evading payment by him of any amount of award, the Collector may, in accordance with the provisions of rules 1 to 4 of Order XXXIX of the First Schedule to the Code of Civil Procedure, 1908 (5 of 1908), grant a temporary injunction to restrain such act.",
+     "pdf_page": 7,
+     "amendment_notes": [
+      "Ins. by s. 4, ibid. (w.e.f. 31-1-1992)."
+     ]
+    },
+    {
+     "id": "public-liability-insurance-1991/s7/9",
+     "kind": "subsection",
+     "number": "9",
+     "text": "Where the environment is affected or damaged due to manufacture, processing, treatment, package, storage, transportation, use, collection, destruction, conversion, transfer or such other processes, of such hazardouss substance, the Central Government may, on an application made by the Central Pollution Control Board or the State Pollution Control Board, as the case may be, allocate the fund from the Environmental Relief Fund for restoration of the damage so caused in the manner as may be prescribed.",
+     "pdf_page": 7,
+     "amendment_notes": [
+      "Ins. by Act 18 of 2023, s. 2 and Sch. (w.e.f. 1-4-2024)."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "public-liability-insurance-1991/s7a",
+   "kind": "section",
+   "number": "7A",
+   "heading": "Establishment of Environmental Relief Fund",
+   "pdf_page": 7,
+   "amendment_notes": [
+    "Ins. by Act 11 of 1992, s. 5, (w.e.f. 31-1-1992)."
+   ],
+   "children": [
+    {
+     "id": "public-liability-insurance-1991/s7a/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "The Central Government may, by notification, establish a fund to be known as the Environmental Relief Fund.",
+     "pdf_page": 7
+    },
+    {
+     "id": "public-liability-insurance-1991/s7a/1a",
+     "kind": "subsection",
+     "number": "1A",
+     "text": "There shall be credited to the Relief Fund established under sub-section (1)—",
+     "pdf_page": 8,
+     "amendment_notes": [
+      "Ins. by Act 18 of 2023, s. 2 and Sch. (w.e.f. 1-4-2024)."
+     ],
+     "children": [
+      {
+       "id": "public-liability-insurance-1991/s7a/1a/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "the amount referred to in sub-section (2C) of section 4;",
+       "pdf_page": 8
+      },
+      {
+       "id": "public-liability-insurance-1991/s7a/1a/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "the amount of penalty imposed under this Act;",
+       "pdf_page": 8
+      },
+      {
+       "id": "public-liability-insurance-1991/s7a/1a/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "the interest or other income received out of investments made from the Fund; and",
+       "pdf_page": 8
+      },
+      {
+       "id": "public-liability-insurance-1991/s7a/1a/d",
+       "kind": "clause",
+       "number": "d",
+       "text": "any other amount from such sources, as may be prescribed.",
+       "pdf_page": 8
+      }
+     ]
+    },
+    {
+     "id": "public-liability-insurance-1991/s7a/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "The Relief Fund shall be utilised for paying, in accordance with the provisions of this Act and the scheme made under sub-section (3), relief under the award made by the Collector under section 7.",
+     "pdf_page": 8
+    },
+    {
+     "id": "public-liability-insurance-1991/s7a/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "The Central Government may, by notification, make a scheme specifying the authority in which the Relief Fund shall vest, the manner in which the Relief Fund shall be administered, the form and the manner in which money shall be drawn from the Relief Fund and for all other matters connected with or incidental to the administration of the Relief Fund and the payment of relief therefrom.",
+     "pdf_page": 8
+    }
+   ]
+  },
+  {
+   "id": "public-liability-insurance-1991/s8",
+   "kind": "section",
+   "number": "8",
+   "heading": "Provisions as to other right to claim compensation for death, etc",
+   "pdf_page": 8,
+   "children": [
+    {
+     "id": "public-liability-insurance-1991/s8/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "The right to claim relief under sub-section (1) of section 3 in respect of death of, or injury to, any person or damage to any property shall be in addition to any other right to claim compensation in respect thereof under any other law for the time being in force.",
+     "pdf_page": 8
+    },
+    {
+     "id": "public-liability-insurance-1991/s8/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "Notwithstanding anything contained in sub-section (1), where in respect of death of, or injury to, any person or damage to any property, the owner, liable to give claim for relief, is also liable to pay compensation under any other law, the amount of such compensation shall be reduced by the amount of relief paid under this Act.",
+     "pdf_page": 8
+    }
+   ]
+  },
+  {
+   "id": "public-liability-insurance-1991/s9",
+   "kind": "section",
+   "number": "9",
+   "heading": "Power to call for information",
+   "text": "Any person authorised by the Central Government may, for the purposes of ascertaining whether any requirements of this Act or of any rule or of any direction given under this Act have been compiled with, require any owner to submit to that person such information as that person may reasonably think necessary.",
+   "pdf_page": 8
+  },
+  {
+   "id": "public-liability-insurance-1991/s10",
+   "kind": "section",
+   "number": "10",
+   "heading": "Power of entry and inspection",
+   "text": "Any person, authorised by the Central Government in this behalf, shall have a right to enter, at all reasonable times with such assistance as he considers necessary, any place, premises or vehicle, where hazardous substance is handled for the purpose of determining whether any provisions of this Act or of any rule or of any direction given under this Act is being or has been compiled with and such owner is bound to render all assistance to such person.",
+   "pdf_page": 8
+  },
+  {
+   "id": "public-liability-insurance-1991/s11",
+   "kind": "section",
+   "number": "11",
+   "heading": "Power of search and seizure",
+   "pdf_page": 8,
+   "children": [
+    {
+     "id": "public-liability-insurance-1991/s11/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "If a person, authorised by the Central Government in this behalf, has reason to believe that handling of any hazardous substance is taking place in any place, premises or vehicle, in contravention of sub-section (1) of section 4, he may enter into and search such place, premises or vehicle for such handling of hazardous substance.",
+     "pdf_page": 8
+    },
+    {
+     "id": "public-liability-insurance-1991/s11/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "Where, as a result of any search under sub-section (1) any handling of hazardous substance has been found in relation to which contravention of sub-section (1) of section 4 has taken place, he may seize such hazardous substance and other things which, in his opinion, will be useful for, or relevant to, any proceeding under this Act:",
+     "pdf_page": 8,
+     "children": [
+      {
+       "id": "public-liability-insurance-1991/s11/2/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that where it is not practicable to seize any such substance or thing, he may serve on the owner an order that the owner shall not remove, part with, or otherwise deal with, the hazardous substance and such other things except with the previous permission of that person.",
+       "pdf_page": 8
+      }
+     ]
+    },
+    {
+     "id": "public-liability-insurance-1991/s11/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "He may, if he has reason to believe that it is expedient so to do to prevent an accident dispose of the hazardous substance seized under sub-section (2) immediately in such manner as he may deem fit.",
+     "pdf_page": 8
+    },
+    {
+     "id": "public-liability-insurance-1991/s11/4",
+     "kind": "subsection",
+     "number": "4",
+     "text": "All expenses incurred by him in the disposal of hazardous substances under sub-section (3) shall be recoverable from the owner as arrears of land revenue or of public demand.",
+     "pdf_page": 8
+    }
+   ]
+  },
+  {
+   "id": "public-liability-insurance-1991/s12",
+   "kind": "section",
+   "number": "12",
+   "heading": "Power to give directions",
+   "text": "Notwithstanding anything contained in any other law but subject to the provisions of this Act, the Central Government may, in exercise of its powers and performance of its functions under this Act, issue such directions in writing as it may deem fit for the purposes of this Act to any owner or any person, officer, authority or agency and such owner, person, officer, authority or agency shall be bound to comply with such directions.",
+   "pdf_page": 8,
+   "children": [
+    {
+     "id": "public-liability-insurance-1991/s12/explanation-1",
+     "kind": "explanation",
+     "text": "For the removal of doubts, it is hereby declared that the power to issue directions under this section includes the power to direct— (a) prohibition or regulation of the handling of any hazardous substance; or (b) stoppage or regulation of the supply of electricity, water or any other service.",
+     "pdf_page": 9
+    }
+   ]
+  },
+  {
+   "id": "public-liability-insurance-1991/s13",
+   "kind": "section",
+   "number": "13",
+   "heading": "Power to make application to Courts for restraining owner from handling hazardous substances",
+   "pdf_page": 9,
+   "children": [
+    {
+     "id": "public-liability-insurance-1991/s13/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "If the Central Government or any person authorised by that Government in this behalf has reason to believe that any owner has been handling any hazardous substance in contravention of any of the provisions of this Act, that Government or, as the case may be, that person may make an application to a Court, not inferior to that of a Metropolitan Magistrate or a Judicial Magistrate of first class for restraining such owner from such handling.",
+     "pdf_page": 9
+    },
+    {
+     "id": "public-liability-insurance-1991/s13/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "On receipt of the application under sub-section (1), the Court may make such order as it deems fit.",
+     "pdf_page": 9
+    },
+    {
+     "id": "public-liability-insurance-1991/s13/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "Where under sub-section (2), the Court makes an order restraining any owner from handling hazardous substance, it may, in that order—",
+     "pdf_page": 9,
+     "children": [
+      {
+       "id": "public-liability-insurance-1991/s13/3/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "direct such owner to desist from such handling;",
+       "pdf_page": 9
+      },
+      {
+       "id": "public-liability-insurance-1991/s13/3/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "authorise the Central Government or, as the case may be, the person referred to in sub-section (1), if the direction under clause (a) is not complied with by the owner to whom such direction is issued, to implement the direction in such manner as may be specified by the Court.",
+       "pdf_page": 9
+      }
+     ]
+    },
+    {
+     "id": "public-liability-insurance-1991/s13/4",
+     "kind": "subsection",
+     "number": "4",
+     "text": "All expenses incurred by the Central Government, or as the case may be, the person in implementing the directions of Court under clause (b) of sub-section (3), shall be recoverable from the owner as arrears of land revenue or of public demand.",
+     "pdf_page": 9
+    }
+   ]
+  },
+  {
+   "id": "public-liability-insurance-1991/s14",
+   "kind": "section",
+   "number": "14",
+   "heading": "Penalty for contravention",
+   "pdf_page": 9,
+   "amendment_notes": [
+    "Subs. by Act 18 of 2023, s. 2 and Sch. for sections 14 and 15 (w.e.f. 1-4-2024)."
+   ],
+   "children": [
+    {
+     "id": "public-liability-insurance-1991/s14/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "Where any person contravenes any of the provisions of sub-section (1), sub-section (2), sub-section (2A) or sub-section (2C) of section 4, he shall be liable to penalty equal to the amount of annual premium for insurance policy and may extend to twice the amount of such premium.",
+     "pdf_page": 9
+    },
+    {
+     "id": "public-liability-insurance-1991/s14/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "Where contravention under subsection (1) continues, an additional penalty may be imposed by the adjudicating officer, which shall not exceed the amount of premium to be paid, for each month or part thereof during which the contravention continues.",
+     "pdf_page": 9
+    }
+   ]
+  },
+  {
+   "id": "public-liability-insurance-1991/s15",
+   "kind": "section",
+   "number": "15",
+   "heading": "Penalty for non-compliance of directions",
+   "pdf_page": 9,
+   "children": [
+    {
+     "id": "public-liability-insurance-1991/s15/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "Where any person does not comply with any direction issued under section 12, he shall be liable to penalty which shall not be less than ten thousand rupees which may extend to fifteen lakh rupees.",
+     "pdf_page": 9
+    },
+    {
+     "id": "public-liability-insurance-1991/s15/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "Where any person continues non-compliance under sub-section (1), he shall be liable to additional penalty to be imposed by the adjudicating officer, which shall not be less than ten thousand rupees for every day during which such non-compliance continues.",
+     "pdf_page": 9
+    },
+    {
+     "id": "public-liability-insurance-1991/s15/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "Where any owner does not comply with the direction issued under section 9 or obstructs any person in discharge of his functions under section 10 or under sub-sections (1), (2) or (3) of section 11, he shall be liable to penalty which shall not be less than ten thousand rupees but which may extend to fifteen lakh rupees.",
+     "pdf_page": 9
+    },
+    {
+     "id": "public-liability-insurance-1991/s15/4",
+     "kind": "subsection",
+     "number": "4",
+     "text": "Where any person continues non-compliance under sub-section (3), he shall be liable to additional penalty of ten thousand rupees for every day during which such non-compliance continues.",
+     "pdf_page": 9
+    }
+   ]
+  },
+  {
+   "id": "public-liability-insurance-1991/s15a",
+   "kind": "section",
+   "number": "15A",
+   "heading": "Adjudicating officer",
+   "pdf_page": 9,
+   "children": [
+    {
+     "id": "public-liability-insurance-1991/s15a/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "The Central Government, for the purposes of determining the penalties under sections 14 or 15, may appoint the District Magistrate having jurisdiction over the area or an officer not below the rank of Director to the Government of India or an officer not below the rank of Joint Secretary to the State Government, to be the adjudicating officer, to hold an inquiry and impose penalty in the manner, as may be prescribed:",
+     "pdf_page": 9,
+     "children": [
+      {
+       "id": "public-liability-insurance-1991/s15a/1/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that the Central Government may appoint as many adjudicating officers as may be required.",
+       "pdf_page": 10
+      }
+     ]
+    },
+    {
+     "id": "public-liability-insurance-1991/s15a/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "The adjudicating officer may summon and enforce the attendance of any person acquainted with the facts and circumstances of the case to give evidence or to produce any document, which in the opinion of the adjudicating officer, may be useful for, or relevant to, the subject matter of the inquiry and if, on such inquiry, he is satisfied that the person concerned has failed to comply with the provisions of sub-section (1), sub-section (2), sub-section (2A) or sub-section (2C) of section 4 and section 12, he may determine such penalty as he thinks fit under the provisions of sections 14 and 15:",
+     "pdf_page": 10,
+     "children": [
+      {
+       "id": "public-liability-insurance-1991/s15a/2/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that no such penalty shall be imposed without giving the person concerned a reasonable opportunity of being heard.",
+       "pdf_page": 10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "public-liability-insurance-1991/s15b",
+   "kind": "section",
+   "number": "15B",
+   "heading": "Appeal",
+   "pdf_page": 10,
+   "children": [
+    {
+     "id": "public-liability-insurance-1991/s15b/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "Whoever aggrieved by the order, passed by the adjudicating officer under section 15A, may prefer an appeal to the National Green Tribunal established under section 3 of the National Green Tribunal Act, 2010 (19 of 2010).",
+     "pdf_page": 10
+    },
+    {
+     "id": "public-liability-insurance-1991/s15b/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "Every appeal under sub-section (1) shall be filed within sixty days from the date on which the copy of the order made by the adjudicating officer is received by the aggrieved person.",
+     "pdf_page": 10
+    },
+    {
+     "id": "public-liability-insurance-1991/s15b/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "The Tribunal may, after giving the parties to the appeal an opportunity of being heard, pass such order as it thinks fit, confirming, modifying or setting aside the order appealed against.",
+     "pdf_page": 10
+    },
+    {
+     "id": "public-liability-insurance-1991/s15b/4",
+     "kind": "subsection",
+     "number": "4",
+     "text": "Where an appeal is preferred against any order of the adjudicating officer under sub-section (1), such appeal shall not be entertained by the Tribunal unless such person has deposited with the Tribunal ten per cent. of the amount of the penalty imposed by the adjudicating officer.",
+     "pdf_page": 10
+    }
+   ]
+  },
+  {
+   "id": "public-liability-insurance-1991/s16",
+   "kind": "section",
+   "number": "16",
+   "heading": "Offences by companies",
+   "text": "Omitted by the Jan Vishwas (Amendment of Provisions) Act, 2023 (18 of 2023), s. 2 and Schedule (w.e.f. 1-4-2024).",
+   "pdf_page": 10,
+   "status": "omitted"
+  },
+  {
+   "id": "public-liability-insurance-1991/s17",
+   "kind": "section",
+   "number": "17",
+   "heading": "Penalty for contravention by Government Department",
+   "pdf_page": 10,
+   "amendment_notes": [
+    "Subs. by Act 18 of 2023, s. 2 and Sch. for section 17 (w.e.f. 1-4-2024)."
+   ],
+   "children": [
+    {
+     "id": "public-liability-insurance-1991/s17/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "Where contravention of any provision of this Act has been committed by any Department of the Central Government or State Government, the Head of the Department shall be liable to penalty equal to one month of his basic salary:",
+     "pdf_page": 10,
+     "children": [
+      {
+       "id": "public-liability-insurance-1991/s17/1/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that he shall not be liable for such contravention, if he proves that the contravention was committed without his knowledge or instructions or that he exercised all due diligence to prevent such contravention.",
+       "pdf_page": 10
+      }
+     ]
+    },
+    {
+     "id": "public-liability-insurance-1991/s17/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "Where any contravention under sub-section (1) is attributable to any neglect on the part of, any officer, other than the Head of the Department, he shall be liable to penalty equal to one month of his basic salary:",
+     "pdf_page": 10,
+     "children": [
+      {
+       "id": "public-liability-insurance-1991/s17/2/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that he shall not be liable for the contravention, if he proves that he exercised all due diligence to avoid such contravention.",
+       "pdf_page": 10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "public-liability-insurance-1991/s17a",
+   "kind": "section",
+   "number": "17A",
+   "heading": "Penalty amount to be credited to Environmental Relief Fund",
+   "text": "Where any penalty or additional penalty, as the case may be, is imposed under section 14 or section 15 or section 17, the amount of such penalty shall be credited to the Environmental Relief Fund established under section 7A.",
+   "pdf_page": 10
+  },
+  {
+   "id": "public-liability-insurance-1991/s17b",
+   "kind": "section",
+   "number": "17B",
+   "heading": "Offence for failure to pay penalty or additional penalty",
+   "pdf_page": 10,
+   "children": [
+    {
+     "id": "public-liability-insurance-1991/s17b/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "Where any person fails to pay the penalty or additional penalty imposed for—",
+     "pdf_page": 10,
+     "children": [
+      {
+       "id": "public-liability-insurance-1991/s17b/1/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "contravention or continued contravention under section 14 or 17, as the case may be; or",
+       "pdf_page": 10
+      },
+      {
+       "id": "public-liability-insurance-1991/s17b/1/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "non-compliance of the directions issued under section 15, within ninety days of such imposition, he shall be liable for imprisonment which may extend to three years or with fine which may extend up to fifteen lakh rupees, or with both.",
+       "pdf_page": 10
+      }
+     ]
+    },
+    {
+     "id": "public-liability-insurance-1991/s17b/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "Where any offence under subsection (1) has been committed by a company, every person who, at the time the offence was committed, was directly in charge of, and was responsible to, the company for the conduct of the business of the company, as well as the company, shall be deemed to be guilty of such offence and shall be liable to be proceeded against and punished accordingly:",
+     "pdf_page": 10,
+     "children": [
+      {
+       "id": "public-liability-insurance-1991/s17b/2/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that nothing contained in this sub-section shall render any such person liable to any punishment provided in this Act, if he proves that the offence was committed without his knowledge or that he exercised all due diligence to prevent the commission of such offence.",
+       "pdf_page": 11
+      }
+     ]
+    },
+    {
+     "id": "public-liability-insurance-1991/s17b/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "Notwithstanding anything contained in sub-section (2), where an offence under this Act has been committed by a company and it is proved that the offence has been committed with the consent or connivance of, or is attributable to any neglect on the part of, any director, manager, secretary or other officer of the company, such director, manager, secretary or other officer shall also be deemed to be guilty of that offence and shall be liable to be proceeded against and punished accordingly.",
+     "pdf_page": 11
+    },
+    {
+     "id": "public-liability-insurance-1991/s17b/explanation-1",
+     "kind": "explanation",
+     "text": "For the purposes of this section,— (a) “company” means any body corporate and includes a firm or other association of individuals; (b) “director” includes director of the company and in relation to a firm, a partner in the firm.",
+     "pdf_page": 11
+    }
+   ]
+  },
+  {
+   "id": "public-liability-insurance-1991/s18",
+   "kind": "section",
+   "number": "18",
+   "heading": "Cognizance of offences",
+   "text": "No court shall take cognizance of any offence under this Act except on a complaint made by—",
+   "pdf_page": 11,
+   "children": [
+    {
+     "id": "public-liability-insurance-1991/s18/a",
+     "kind": "clause",
+     "number": "a",
+     "text": "the Central Government or any authority or officer authorised in this behalf by that Government; or",
+     "pdf_page": 11
+    },
+    {
+     "id": "public-liability-insurance-1991/s18/b",
+     "kind": "clause",
+     "number": "b",
+     "text": "any person who has given notice of not less than sixty days in the manner prescribed, of the alleged offence and of his intention to make a complaint, to the Central Government or the authority or officer authorised as aforesaid.",
+     "pdf_page": 11
+    }
+   ]
+  },
+  {
+   "id": "public-liability-insurance-1991/s19",
+   "kind": "section",
+   "number": "19",
+   "heading": "Power to delegate",
+   "text": "The Central Government may, by notification, delegate, subject to such conditions and limitations as may be specified in the notification, such of its powers and functions under this Act (except the power under section 23) as it may deem necessary or expedient to any person (including any officer, authority or other agency).",
+   "pdf_page": 11
+  },
+  {
+   "id": "public-liability-insurance-1991/s20",
+   "kind": "section",
+   "number": "20",
+   "heading": "Protection of action taken in good faith",
+   "text": "No suit, prosecution or other legal proceeding shall lie against the Government or the person, officer, authority or other agency in respect of anything which is done or intended to be done in good faith in pursuance of this Act or the rules made or orders or directions issued thereunder.",
+   "pdf_page": 11
+  },
+  {
+   "id": "public-liability-insurance-1991/s21",
+   "kind": "section",
+   "number": "21",
+   "heading": "Advisory Committee",
+   "pdf_page": 11,
+   "children": [
+    {
+     "id": "public-liability-insurance-1991/s21/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "The Central Government may, from time to time, constitute an Advisory Committee on the matters relating to the insurance policy under this Act.",
+     "pdf_page": 11
+    },
+    {
+     "id": "public-liability-insurance-1991/s21/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "The Advisory Committee shall consist of—",
+     "pdf_page": 11,
+     "children": [
+      {
+       "id": "public-liability-insurance-1991/s21/2/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "three officers representing the Central Government;",
+       "pdf_page": 11
+      },
+      {
+       "id": "public-liability-insurance-1991/s21/2/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "two persons representing the insurers;",
+       "pdf_page": 11
+      },
+      {
+       "id": "public-liability-insurance-1991/s21/2/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "two persons representing the owners; and",
+       "pdf_page": 11
+      },
+      {
+       "id": "public-liability-insurance-1991/s21/2/d",
+       "kind": "clause",
+       "number": "d",
+       "text": "two persons from amongst the experts of insurance or hazardous substances, to be appointed by the Central Government.",
+       "pdf_page": 11
+      }
+     ]
+    },
+    {
+     "id": "public-liability-insurance-1991/s21/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "The Chairman of the Advisory Committee shall be one of the members representing the Central Government, nominated in this behalf by that Government.",
+     "pdf_page": 11
+    }
+   ]
+  },
+  {
+   "id": "public-liability-insurance-1991/s22",
+   "kind": "section",
+   "number": "22",
+   "heading": "Effect of other laws",
+   "text": "The provisions of this Act and any rules made thereunder shall have effect notwithstanding anything inconsistent therewith contained in any other law.",
+   "pdf_page": 11
+  },
+  {
+   "id": "public-liability-insurance-1991/s23",
+   "kind": "section",
+   "number": "23",
+   "heading": "Power to make rules",
+   "pdf_page": 11,
+   "children": [
+    {
+     "id": "public-liability-insurance-1991/s23/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "The Central Government may, by notification, make rules for carrying out the purposes of this Act.",
+     "pdf_page": 11
+    },
+    {
+     "id": "public-liability-insurance-1991/s23/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "In particular, and without prejudice to the generality of the foregoing power, such rules may provide for all or any of the following matters, namely—",
+     "pdf_page": 12,
+     "children": [
+      {
+       "id": "public-liability-insurance-1991/s23/2/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "such amount under subsection (2A) of section 4;",
+       "pdf_page": 12,
+       "amendment_notes": [
+        "Ins. by Act 11 of 1992, s. 7 (w.e.f. 31-1-1992).",
+        "Subs. by Act 18 of 2023, s. 2 and Sch. for cl. (a) (w.e.f. 1-4-2024)."
+       ]
+      },
+      {
+       "id": "public-liability-insurance-1991/s23/2/aa",
+       "kind": "clause",
+       "number": "aa",
+       "text": "the amount required to be paid by every owner for being credited to the Relief Fund under sub-section (2C) of section 4;",
+       "pdf_page": 12
+      },
+      {
+       "id": "public-liability-insurance-1991/s23/2/ab",
+       "kind": "clause",
+       "number": "ab",
+       "text": "the manner in which and the period within which the amount received from the owner is required to be remitted by the insurer under sub-section (2D) of section 4;",
+       "pdf_page": 12
+      },
+      {
+       "id": "public-liability-insurance-1991/s23/2/ac",
+       "kind": "clause",
+       "number": "ac",
+       "text": "establishment and maintenance of fund under sub-section (3) of section 4;",
+       "pdf_page": 12,
+       "amendment_notes": [
+        "Cl. (a) shall be re-lettered as cl. (ac) by Act 11 of 1992, s. 7, (w.e.f. 31-1-1992)."
+       ]
+      },
+      {
+       "id": "public-liability-insurance-1991/s23/2/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "the form of application and the particulars to be given therein and the documents to accompany such application under sub-section (2) of section 6;",
+       "pdf_page": 12
+      },
+      {
+       "id": "public-liability-insurance-1991/s23/2/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "the procedure for holding an inquiry under sub-section (4) of section 7;",
+       "pdf_page": 12
+      },
+      {
+       "id": "public-liability-insurance-1991/s23/2/d",
+       "kind": "clause",
+       "number": "d",
+       "text": "the purposes for which the Collector shall have powers of a Civil Court under sub-section (5) of section 7;",
+       "pdf_page": 12
+      },
+      {
+       "id": "public-liability-insurance-1991/s23/2/e",
+       "kind": "clause",
+       "number": "e",
+       "text": "the manner in which notice of the offence and of the intention to make a complaint to the Central Government shall be given under clause (b) of section 18;",
+       "pdf_page": 12
+      },
+      {
+       "id": "public-liability-insurance-1991/s23/2/ea",
+       "kind": "clause",
+       "number": "ea",
+       "text": "amount or relief and any other loss or damage under sub-section (1) of section 3;",
+       "pdf_page": 12,
+       "amendment_notes": [
+        "Ins. by Act 18 of 2023, s. 2 and Sch. (w.e.f. 1-4-2024)."
+       ]
+      },
+      {
+       "id": "public-liability-insurance-1991/s23/2/eb",
+       "kind": "clause",
+       "number": "eb",
+       "text": "such other person under sub-section (1A) of section 6;",
+       "pdf_page": 12
+      },
+      {
+       "id": "public-liability-insurance-1991/s23/2/ec",
+       "kind": "clause",
+       "number": "ec",
+       "text": "manner of allocation of fund for restoration of damage under sub-section (9) of section 7;",
+       "pdf_page": 12
+      },
+      {
+       "id": "public-liability-insurance-1991/s23/2/ed",
+       "kind": "clause",
+       "number": "ed",
+       "text": "any other amount from other sources under clause (d) of sub-section (1A) of section 7A;",
+       "pdf_page": 12
+      },
+      {
+       "id": "public-liability-insurance-1991/s23/2/ee",
+       "kind": "clause",
+       "number": "ee",
+       "text": "manner of holding inquiry and imposing penalty under sub-section (1) of section 15A;",
+       "pdf_page": 12
+      },
+      {
+       "id": "public-liability-insurance-1991/s23/2/f",
+       "kind": "clause",
+       "number": "f",
+       "text": "any other matter which is required to be, or may be, prescribed.",
+       "pdf_page": 12
+      }
+     ]
+    },
+    {
+     "id": "public-liability-insurance-1991/s23/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "Every rule or scheme made under this Act shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session for a total period of thirty days which may be comprised in one session or in two or more successive sessions, and if, before the expiry of the session immediately following the session or the successive sessions aforesaid, both Houses agree in making any modification in the rule or scheme or both Houses agree that the rule or scheme should not be made, the rule or scheme shall thereafter have effect only in such modified form or be of no effect, as the case may be; so, however, that any such modification or annulment shall be without prejudice to the validity of anything previously done under that rule or scheme. THE SCHEDULE— Omitted by the Jan Vishwas (Amendment of Provisions) Act, 2023 (18 of 2023), s. 2 and Schedule (w.e.f. 1-4-2024).",
+     "pdf_page": 12,
+     "amendment_notes": [
+      "Subs. by Act 11 of 1992, s. 7, for “rule” (w.e.f. 31-1-1992).",
+      "Subs. by Act 11 of 1992, s. 7, for “rule” (w.e.f. 31-1-1992).",
+      "Subs. by Act 11 of 1992, s. 7, for “rule” (w.e.f. 31-1-1992).",
+      "Subs. by Act 11 of 1992, s. 7, for “rule” (w.e.f. 31-1-1992).",
+      "Subs. by Act 11 of 1992, s. 7, for “rule” (w.e.f. 31-1-1992)."
+     ]
+    }
+   ]
+  }
+ ]
+}

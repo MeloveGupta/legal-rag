@@ -4,8 +4,8 @@ Ask a question about Indian law in plain words and get an answer in which every 
 a section number and an exact quote. Code checks each quote against the text of the Act before
 the answer is shown. When the Acts do not cover the question, Pramaan says so.
 
-> **Version 2 is being built.** The data format, database, API and site skeleton are in place, and
-> run on an invented sample Act. Real Acts, search and AI answers come next.
+> **Version 2 is being built.** The Acts, search, answers and site are in place. Until
+> the Acts are loaded into a database, the site runs on an invented sample Act.
 > [Version 1](https://github.com/MeloveGupta/legal-rag/tree/e391ff7ebefe868012b0a867433af797fdf20089)
 > remains in the history. Version 2 shares no code or data with it.
 
@@ -16,6 +16,7 @@ the answer is shown. When the Acts do not cover the question, Pramaan says so.
 | `api/` | Python and FastAPI: the law's data format, checks, database and HTTP API |
 | `web/` | Next.js site |
 | `contract/` | The API's OpenAPI file, exported from `api/`. The site's TypeScript types come from it |
+| `acts/`, `mappings/` | 824 central Acts and the Constitution, and links from the old criminal laws to the new |
 | `docs/decisions/` | Why things are the way they are |
 
 An Act is stored as a tree of chapters, sections, sub-sections and provisos, each with a stable
@@ -41,6 +42,17 @@ uv run pramaan load path/to/acts/*.json    # loads the files that pass the check
 
 To fill the live database, run **Load the Acts** in the repository's Actions tab. It needs the
 `DATABASE_URL` Actions secret, and loads `acts/*.json` and `mappings/old-to-new.json`.
+
+To read the Acts again from [India Code](https://indiacode.gov.in)'s PDFs, in `api/`:
+
+```sh
+uv run python -m pramaan.corpus.catalog                                  # refresh the list of Acts
+uv run python -m pramaan.corpus.build ../acts --cache /tmp/pdfs          # add ids to build only some
+uv run python -m pramaan.corpus.mappings ../acts ../mappings/old-to-new.json --cache /tmp/pdfs
+```
+
+[How the Acts are read and checked](docs/decisions/0009-acts-from-india-code.md), and what is
+missing.
 
 ## Check it
 

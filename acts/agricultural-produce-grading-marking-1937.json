@@ -1,0 +1,946 @@
+{
+ "id": "agricultural-produce-grading-marking-1937",
+ "title": "The Agricultural Produce (Grading and Marking) Act, 1937",
+ "cite_as": "Agricultural Produce (Grading and Marking) Act, 1937",
+ "aliases": [
+  "Agricultural Produce (Grading and Marking) Act"
+ ],
+ "act_number": "1 of 1937",
+ "year": 1937,
+ "status": "in_force",
+ "in_force_from": "1937-02-24",
+ "source": {
+  "url": "https://indiacode.gov.in/server/api/core/bitstreams/328d9aac-b789-4e32-8be4-7759a57d9311/content",
+  "publisher": "India Code, Legislative Department, Government of India",
+  "sha256": "0334a9f8d677b9ea31df9ef93a585d59b2bef117c540834a59ae1f662c8f2ff9",
+  "retrieved_on": "2026-12-24"
+ },
+ "printed_contents": [
+  {
+   "number": "1",
+   "heading": "Short title and extent"
+  },
+  {
+   "number": "2",
+   "heading": "Explanations"
+  },
+  {
+   "number": "3",
+   "heading": "Prescription of grade designations"
+  },
+  {
+   "number": "3A",
+   "heading": "Powers of entry, inspection and search"
+  },
+  {
+   "number": "3B",
+   "heading": "Powers of the authorised officer to seize agricultural produce"
+  },
+  {
+   "number": "4",
+   "heading": "Penalty for unauthorised marking with grade designation mark"
+  },
+  {
+   "number": "5",
+   "heading": "Penalty for counterfeiting grade designation mark"
+  },
+  {
+   "number": "5A",
+   "heading": "Penalty for selling migraded articles"
+  },
+  {
+   "number": "5B",
+   "heading": "Power to prescribe compulsory grade designations in respect of certain articles"
+  },
+  {
+   "number": "5C",
+   "heading": "Institution of prosecution"
+  },
+  {
+   "number": "6",
+   "heading": "Extension of application of Act"
+  }
+ ],
+ "provisions": [
+  {
+   "id": "agricultural-produce-grading-marking-1937/preamble",
+   "kind": "preamble",
+   "text": "An Act to provide for the grading and marking of agricultural and other produce. WHEREAS it is expedient to provide for the grading and marking of agricultural and other produce; It is hereby enacted as follows:",
+   "pdf_page": 2,
+   "amendment_notes": [
+    "Ins. by Act 13 of 1942, s. 2 (w.e.f. 24-2-1937).",
+    "Ins. by Act 13 of 1942, s. 2 (w.e.f. 24-2-1937)."
+   ]
+  },
+  {
+   "id": "agricultural-produce-grading-marking-1937/s1",
+   "kind": "section",
+   "number": "1",
+   "heading": "Short title and extent",
+   "pdf_page": 2,
+   "children": [
+    {
+     "id": "agricultural-produce-grading-marking-1937/s1/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "This Act may be called the Agricultural Produce (Grading and Marking) Act, 1937.",
+     "pdf_page": 2
+    },
+    {
+     "id": "agricultural-produce-grading-marking-1937/s1/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "It extends to the whole of India .",
+     "pdf_page": 2,
+     "amendment_notes": [
+      "Subs. by the A.O. 1948, for sub-section (2).",
+      "The words “except the State of Jammu and Kashmir” omitted by Act 25 of 1960, s. 2 (w.e.f. 27-8-1960)."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "agricultural-produce-grading-marking-1937/s2",
+   "kind": "section",
+   "number": "2",
+   "heading": "Explanations",
+   "text": "In this Act, unless the contrary appears from the subject or context,—",
+   "pdf_page": 2,
+   "children": [
+    {
+     "id": "agricultural-produce-grading-marking-1937/s2/a",
+     "kind": "clause",
+     "number": "a",
+     "text": "“agricultural produce” includes all produce of agriculture or horticulture and all articles of food or drink wholly or partly manufactured from any such produce, and fleeces and the skins of animals;",
+     "pdf_page": 2
+    },
+    {
+     "id": "agricultural-produce-grading-marking-1937/s2/b",
+     "kind": "clause",
+     "number": "b",
+     "text": "“counterfeit” has the meaning assigned to that word by section 28 of the Indian Penal Code (45 of 1860);",
+     "pdf_page": 2
+    },
+    {
+     "id": "agricultural-produce-grading-marking-1937/s2/c",
+     "kind": "clause",
+     "number": "c",
+     "text": "“covering” includes any vessel, box, crate, wrapper, tray or other container;",
+     "pdf_page": 2
+    },
+    {
+     "id": "agricultural-produce-grading-marking-1937/s2/d",
+     "kind": "clause",
+     "number": "d",
+     "text": "“grade designation” means a designation prescribed as indicative of the quality of any scheduled article;",
+     "pdf_page": 2
+    },
+    {
+     "id": "agricultural-produce-grading-marking-1937/s2/e",
+     "kind": "clause",
+     "number": "e",
+     "text": "“grade designation mark” means a mark prescribed as representing a particular grade designation;",
+     "pdf_page": 2
+    },
+    {
+     "id": "agricultural-produce-grading-marking-1937/s2/f",
+     "kind": "clause",
+     "number": "f",
+     "text": "“quality”, in relation to any article, includes the state and condition of the article;",
+     "pdf_page": 2
+    },
+    {
+     "id": "agricultural-produce-grading-marking-1937/s2/g",
+     "kind": "clause",
+     "number": "g",
+     "text": "“prescribed” means prescribed by rules made under this Act;",
+     "pdf_page": 2
+    },
+    {
+     "id": "agricultural-produce-grading-marking-1937/s2/h",
+     "kind": "clause",
+     "number": "h",
+     "text": "“scheduled article” means an article included in the Schedule;",
+     "pdf_page": 2,
+     "amendment_notes": [
+      "The word “and” omitted by Act 76 of 1986, s. 2 (w.e.f. 15-4-1987)."
+     ]
+    },
+    {
+     "id": "agricultural-produce-grading-marking-1937/s2/i",
+     "kind": "clause",
+     "number": "i",
+     "text": "an article is said to be marked with a grade designation mark, if the article itself is marked with a grade designation mark or any covering containing or label attached to such article is so marked;",
+     "pdf_page": 2
+    },
+    {
+     "id": "agricultural-produce-grading-marking-1937/s2/j",
+     "kind": "clause",
+     "number": "j",
+     "text": "an article is said to be migraded if,—",
+     "pdf_page": 2,
+     "amendment_notes": [
+      "Ins. by s. 2, ibid. (w.e.f. 15-4-1987)."
+     ],
+     "children": [
+      {
+       "id": "agricultural-produce-grading-marking-1937/s2/j/i",
+       "kind": "subclause",
+       "number": "i",
+       "text": "the article is not of the quality prescribed for the grade designation with which it is marked;",
+       "pdf_page": 2
+      },
+      {
+       "id": "agricultural-produce-grading-marking-1937/s2/j/ii",
+       "kind": "subclause",
+       "number": "ii",
+       "text": "the composition of the article offered for grading is altered in any way after a sample has been drawn for analysis and determination of the grade designation of the article in accordance with the rules made under this Act;",
+       "pdf_page": 2
+      },
+      {
+       "id": "agricultural-produce-grading-marking-1937/s2/j/iii",
+       "kind": "subclause",
+       "number": "iii",
+       "text": "the article is tampered with in any manner; and",
+       "pdf_page": 3
+      },
+      {
+       "id": "agricultural-produce-grading-marking-1937/s2/j/iv",
+       "kind": "subclause",
+       "number": "iv",
+       "text": "any false claim is made for the quality prescribed for its grade designation, upon the label or through advertisement or in any other manner.",
+       "pdf_page": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "agricultural-produce-grading-marking-1937/s3",
+   "kind": "section",
+   "number": "3",
+   "heading": "Prescription of grade designations",
+   "pdf_page": 3,
+   "children": [
+    {
+     "id": "agricultural-produce-grading-marking-1937/s3/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "The Central Government may, after previous publication by notification in the Official Gazette, make rules to carry out the provisions of this Act.",
+     "pdf_page": 3,
+     "amendment_notes": [
+      "Section 3 re-numbered as sub-section (1) thereof by Act 20 of 1983, s. 2 and the Schedule (w.e.f. 15-3-1984).",
+      "Subs. by Act 76 of 1986, s. 3, for “make rules—” (w.e.f. 15-4-1987)."
+     ]
+    },
+    {
+     "id": "agricultural-produce-grading-marking-1937/s3/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "In particular, and without prejudice to the generality of the foregoing power, such rules may provide for all or any of the following matters, namely:—",
+     "pdf_page": 3,
+     "children": [
+      {
+       "id": "agricultural-produce-grading-marking-1937/s3/2/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "fixing grade designations to indicate the quality of any scheduled article;",
+       "pdf_page": 3
+      },
+      {
+       "id": "agricultural-produce-grading-marking-1937/s3/2/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "defining the quality indicated by every grade designation;",
+       "pdf_page": 3
+      },
+      {
+       "id": "agricultural-produce-grading-marking-1937/s3/2/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "specifying grade designation marks to represent particular grade designations;",
+       "pdf_page": 3
+      },
+      {
+       "id": "agricultural-produce-grading-marking-1937/s3/2/d",
+       "kind": "clause",
+       "number": "d",
+       "text": "authorising a person or a body of persons, subject to any prescribed conditions, to mark with a grade designation mark any article in respect of which such mark has been prescribed or any covering containing or label attached to any such article;",
+       "pdf_page": 3
+      },
+      {
+       "id": "agricultural-produce-grading-marking-1937/s3/2/e",
+       "kind": "clause",
+       "number": "e",
+       "text": "specifying the conditions referred to in clause (d) including in respect of any article conditions as to the manner of marking, the manner in which the article shall be packed, the type of covering to be used, and the quantity by weight, number or otherwise to be included in each covering;",
+       "pdf_page": 3
+      },
+      {
+       "id": "agricultural-produce-grading-marking-1937/s3/2/f",
+       "kind": "clause",
+       "number": "f",
+       "text": "providing for the payment of any expenses incurred in connection with the manufacture or use of any implement necessary for the reproduction of a grade designation mark or with the manufacture or use of any covering or label marked with a grade designation mark or with measures for the control of the quality of articles marked with grade designation marks including testing of samples and inspection of such articles or with any publicity work carried out to promote the sale of any class of such articles;",
+       "pdf_page": 3,
+       "amendment_notes": [
+        "Ins. by Act 20 of 1943, s. 2 (w.e.f. 13-8-1943).",
+        "The word “and” omitted by Act 76 of 1986, s. 3 (w.e.f. 15-4-1987)."
+       ]
+      },
+      {
+       "id": "agricultural-produce-grading-marking-1937/s3/2/g",
+       "kind": "clause",
+       "number": "g",
+       "text": "providing for the confiscation and disposal of produce marked otherwise than in accordance with the prescribed conditions with a grade designation mark;",
+       "pdf_page": 3
+      },
+      {
+       "id": "agricultural-produce-grading-marking-1937/s3/2/h",
+       "kind": "clause",
+       "number": "h",
+       "text": "any other matter which is required to be, or may be, prescribed.",
+       "pdf_page": 3,
+       "amendment_notes": [
+        "Ins. by s. 3, ibid. (w.e.f. 15-4-1987)."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "agricultural-produce-grading-marking-1937/s3/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "Every rule made by the Central Government under this Act shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty days which may be comprised in one session or in two or more successive sessions, and if, before the expiry of the session immediately following the session or the successive sessions aforesaid, both Houses agree in making any modification in the rule or both Houses agree that the rule should not be made, the rule shall thereafter have effect only in such modified form or be of no effect, as the case may be; so, however, that any such modification or annulment shall be without prejudice to the validity of anything previously done under that rule.",
+     "pdf_page": 3,
+     "amendment_notes": [
+      "Ins. by Act 20 of 1983, s. 2 and the Schedule (w.e.f. 15-3-1984).",
+      "Sub-section (2) re-numbered as sub-section (3) thereof by Act 76 of 1986, s. 3 (w.e.f. 15-4-1987)."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "agricultural-produce-grading-marking-1937/s3a",
+   "kind": "section",
+   "number": "3A",
+   "heading": "Powers of entry, inspection and search",
+   "pdf_page": 4,
+   "amendment_notes": [
+    "Ins. by Act 76 of 1986, s. 4 (w.e.f. 15-4-1987)."
+   ],
+   "children": [
+    {
+     "id": "agricultural-produce-grading-marking-1937/s3a/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "Any officer of the Central Government or a State Government or any authority, being an officer of a gazette drank or of equivalent rank, authorised by the Central government may, if he has reason to believe that any provision of this Act or the rules made thereunder has been, or is being, contravened, enter any premises at any reasonable time and make necessary inspection of, and search for, the agricultural produce in relation to which such contravention has been, or is being, made.",
+     "pdf_page": 4
+    },
+    {
+     "id": "agricultural-produce-grading-marking-1937/s3a/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "Every authorisation made under sub-section (1) shall be deemed to be a warrant referred to in section 93 of the Code of Criminal Procedure, 1973 (2 of 1974).",
+     "pdf_page": 4
+    }
+   ]
+  },
+  {
+   "id": "agricultural-produce-grading-marking-1937/s3b",
+   "kind": "section",
+   "number": "3B",
+   "heading": "Powers of the authorised officer to seize agricultural produce",
+   "pdf_page": 4,
+   "children": [
+    {
+     "id": "agricultural-produce-grading-marking-1937/s3b/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "An officer authorised under sub-section (1) of Section 3A may seize and detain any agricultural produce in relation to which an offence under this Act or the rules made thereunder is being, or appears to have been, committed, or which is intended or likely to be used in the commission of such offence:",
+     "pdf_page": 4,
+     "children": [
+      {
+       "id": "agricultural-produce-grading-marking-1937/s3b/1/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that where any agricultural produce seized under this sub-section is subject to speedy or natural decay, the officer so authorised may dispose of such produce in such manner as may be prescribed.",
+       "pdf_page": 4
+      }
+     ]
+    },
+    {
+     "id": "agricultural-produce-grading-marking-1937/s3b/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "The provisions of section 102 of the Code of Criminal Procedure, 1973 (2 of 1974) shall apply to every seizure made under this section.",
+     "pdf_page": 4
+    }
+   ]
+  },
+  {
+   "id": "agricultural-produce-grading-marking-1937/s4",
+   "kind": "section",
+   "number": "4",
+   "heading": "Penalty for unauthorised marking with grade designation mark",
+   "text": "Whoever marks any scheduled article with a grade designation mark, not being authorised to do so by rule made under section 3, shall be punishable with imprisonment for a term not exceeding six months and fine not exceeding five thousand rupees.",
+   "pdf_page": 4,
+   "amendment_notes": [
+    "Subs. by s. 5, ibid., for “with fine which may extend to five hundred rupees” (w.e.f. 15-4-1987)."
+   ]
+  },
+  {
+   "id": "agricultural-produce-grading-marking-1937/s5",
+   "kind": "section",
+   "number": "5",
+   "heading": "Penalty for counterfeiting grade designation mark",
+   "text": "Whoever counterfeits any grade designation mark or has in his possession any die, plate or other instrument for the purpose of counterfeiting a grade designation mark shall be punishable with imprisonment for a term not exceeding exceeding three years and fine not exceeding five thousand rupees.",
+   "pdf_page": 4,
+   "amendment_notes": [
+    "Subs. by s. 6, ibid., for “with imprisonment which may extend to two years, or with fine, or with both” (w.e.f. 15-4-1987)."
+   ]
+  },
+  {
+   "id": "agricultural-produce-grading-marking-1937/s5a",
+   "kind": "section",
+   "number": "5A",
+   "heading": "Penalty for selling migraded articles",
+   "text": "Whoever sells any scheduled article which is migraded shall be punishable with imprisonment for a term not exceeding six months and fine not exceeding five thousand rupees.",
+   "pdf_page": 4,
+   "amendment_notes": [
+    "Ins. by s. 7, ibid. (w.e.f. 15-4-1987)."
+   ]
+  },
+  {
+   "id": "agricultural-produce-grading-marking-1937/s5b",
+   "kind": "section",
+   "number": "5B",
+   "heading": "Power to prescribe compulsory grade designations in respect of certain articles",
+   "pdf_page": 4,
+   "children": [
+    {
+     "id": "agricultural-produce-grading-marking-1937/s5b/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "Where the Central Government is of opinion that it is necessary in the public interest or for the protection of consumers that any scheduled article or class of articles shall not be sold or distributed except after such article or class of articles is marked with the grade designation mark, it may, by notification in the Official Gazette, make a declaration to that effect.",
+     "pdf_page": 4
+    },
+    {
+     "id": "agricultural-produce-grading-marking-1937/s5b/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "Any notification issued under sub-section (1) shall specify the area or areas in relation to which the notification shall have effect.",
+     "pdf_page": 4
+    },
+    {
+     "id": "agricultural-produce-grading-marking-1937/s5b/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "Where a notification under sub-section (1) is issued in respect of any area or areas, no person shall sell or offer to sell or distribute or offer to distribute any scheduled article or class thereof in the area or areas except in accordance with the provisions of this Act or the rules made thereunder.",
+     "pdf_page": 4
+    },
+    {
+     "id": "agricultural-produce-grading-marking-1937/s5b/4",
+     "kind": "subsection",
+     "number": "4",
+     "text": "Whoever contravenes the provisions of this section shall be punishable with imprisonment for a term not exceeding six months and fine not exceeding five thousand rupees.",
+     "pdf_page": 5
+    }
+   ]
+  },
+  {
+   "id": "agricultural-produce-grading-marking-1937/s5c",
+   "kind": "section",
+   "number": "5C",
+   "heading": "Institution of prosecution",
+   "text": "No court shall take cognizance of an offence punishable under this Act except upon a complaint in writing made by—",
+   "pdf_page": 5,
+   "children": [
+    {
+     "id": "agricultural-produce-grading-marking-1937/s5c/a",
+     "kind": "clause",
+     "number": "a",
+     "text": "the Central Government or the State Government or any officer authorised by it in writing; or",
+     "pdf_page": 5
+    },
+    {
+     "id": "agricultural-produce-grading-marking-1937/s5c/b",
+     "kind": "clause",
+     "number": "b",
+     "text": "the person aggrieved; or",
+     "pdf_page": 5
+    },
+    {
+     "id": "agricultural-produce-grading-marking-1937/s5c/c",
+     "kind": "clause",
+     "number": "c",
+     "text": "a recognised consumer association, whether the person aggrieved is a member of that association or not.",
+     "pdf_page": 5
+    },
+    {
+     "id": "agricultural-produce-grading-marking-1937/s5c/explanation-1",
+     "kind": "explanation",
+     "text": "For the purposes of this section, “recognised consumer association” means a voluntary consumer association registered under the Companies Act, 1956 (1 of 1956) or any other law for the time being in force.",
+     "pdf_page": 5
+    }
+   ]
+  },
+  {
+   "id": "agricultural-produce-grading-marking-1937/s6",
+   "kind": "section",
+   "number": "6",
+   "heading": "Extension of application of Act",
+   "text": "The Central Government, after such consultation as it thinks fit of the interests likely to be affected, may by notification in the Official Gazette declare that the provisions of this Act shall apply to an article of agricultural produce not included in the Schedule or to an article other than an article of agricultural produce and on the publication of such notification such article shall be deemed to be included in the Schedule.",
+   "pdf_page": 5,
+   "amendment_notes": [
+    "Ins. by Act 13 of 1942, s. 3 (w.e.f. 24-2-1937)."
+   ]
+  },
+  {
+   "id": "agricultural-produce-grading-marking-1937/sch1",
+   "kind": "schedule",
+   "text": "(See section 2)",
+   "pdf_page": 6,
+   "children": [
+    {
+     "id": "agricultural-produce-grading-marking-1937/sch1/1",
+     "kind": "entry",
+     "number": "1",
+     "text": "Fruit.",
+     "pdf_page": 6
+    },
+    {
+     "id": "agricultural-produce-grading-marking-1937/sch1/2",
+     "kind": "entry",
+     "number": "2",
+     "text": "Vegetables.",
+     "pdf_page": 6
+    },
+    {
+     "id": "agricultural-produce-grading-marking-1937/sch1/3",
+     "kind": "entry",
+     "number": "3",
+     "text": "Eggs.",
+     "pdf_page": 6
+    },
+    {
+     "id": "agricultural-produce-grading-marking-1937/sch1/4",
+     "kind": "entry",
+     "number": "4",
+     "text": "Dairy produce.",
+     "pdf_page": 6
+    },
+    {
+     "id": "agricultural-produce-grading-marking-1937/sch1/5",
+     "kind": "entry",
+     "number": "5",
+     "text": "Tobacco.",
+     "pdf_page": 6
+    },
+    {
+     "id": "agricultural-produce-grading-marking-1937/sch1/6",
+     "kind": "entry",
+     "number": "6",
+     "text": "Coffee.",
+     "pdf_page": 6
+    },
+    {
+     "id": "agricultural-produce-grading-marking-1937/sch1/7",
+     "kind": "entry",
+     "number": "7",
+     "text": "Hides and Skins.",
+     "pdf_page": 6
+    },
+    {
+     "id": "agricultural-produce-grading-marking-1937/sch1/8",
+     "kind": "entry",
+     "number": "8",
+     "text": "Fruit products.",
+     "pdf_page": 6
+    },
+    {
+     "id": "agricultural-produce-grading-marking-1937/sch1/9",
+     "kind": "entry",
+     "number": "9",
+     "text": "Atta.",
+     "pdf_page": 6
+    },
+    {
+     "id": "agricultural-produce-grading-marking-1937/sch1/10",
+     "kind": "entry",
+     "number": "10",
+     "text": "Oilseeds.",
+     "pdf_page": 6
+    },
+    {
+     "id": "agricultural-produce-grading-marking-1937/sch1/11",
+     "kind": "entry",
+     "number": "11",
+     "text": "Vegetable oils (including hydrogenated oils and vegetable fats).",
+     "pdf_page": 6
+    },
+    {
+     "id": "agricultural-produce-grading-marking-1937/sch1/12",
+     "kind": "entry",
+     "number": "12",
+     "text": "Cotton.",
+     "pdf_page": 6
+    },
+    {
+     "id": "agricultural-produce-grading-marking-1937/sch1/13",
+     "kind": "entry",
+     "number": "13",
+     "text": "Rice.",
+     "pdf_page": 6
+    },
+    {
+     "id": "agricultural-produce-grading-marking-1937/sch1/14",
+     "kind": "entry",
+     "number": "14",
+     "text": "Lac.",
+     "pdf_page": 6
+    },
+    {
+     "id": "agricultural-produce-grading-marking-1937/sch1/15",
+     "kind": "entry",
+     "number": "15",
+     "text": "Wheat",
+     "pdf_page": 6
+    },
+    {
+     "id": "agricultural-produce-grading-marking-1937/sch1/16",
+     "kind": "entry",
+     "number": "16",
+     "text": "Sann Hemp.",
+     "pdf_page": 6
+    },
+    {
+     "id": "agricultural-produce-grading-marking-1937/sch1/17",
+     "kind": "entry",
+     "number": "17",
+     "text": "Sugarcane gur (Jaggery).",
+     "pdf_page": 6
+    },
+    {
+     "id": "agricultural-produce-grading-marking-1937/sch1/18",
+     "kind": "entry",
+     "number": "18",
+     "text": "Myrobalans.",
+     "pdf_page": 6
+    },
+    {
+     "id": "agricultural-produce-grading-marking-1937/sch1/19",
+     "kind": "entry",
+     "number": "19",
+     "text": "Bura.",
+     "pdf_page": 6
+    },
+    {
+     "id": "agricultural-produce-grading-marking-1937/sch1/20",
+     "kind": "entry",
+     "number": "20",
+     "text": "Wool and Goat Hair.",
+     "pdf_page": 6
+    },
+    {
+     "id": "agricultural-produce-grading-marking-1937/sch1/21",
+     "kind": "entry",
+     "number": "21",
+     "text": "Bristles.",
+     "pdf_page": 6
+    },
+    {
+     "id": "agricultural-produce-grading-marking-1937/sch1/22",
+     "kind": "entry",
+     "number": "22",
+     "text": "Rosin and Turpentine.",
+     "pdf_page": 6
+    },
+    {
+     "id": "agricultural-produce-grading-marking-1937/sch1/23",
+     "kind": "entry",
+     "number": "23",
+     "text": "Arecanuts.",
+     "pdf_page": 6
+    },
+    {
+     "id": "agricultural-produce-grading-marking-1937/sch1/24",
+     "kind": "entry",
+     "number": "24",
+     "text": "Essential Oil.",
+     "pdf_page": 6
+    },
+    {
+     "id": "agricultural-produce-grading-marking-1937/sch1/25",
+     "kind": "entry",
+     "number": "25",
+     "text": "Cashewnut.",
+     "pdf_page": 6
+    },
+    {
+     "id": "agricultural-produce-grading-marking-1937/sch1/26",
+     "kind": "entry",
+     "number": "26",
+     "text": "Cardamom.",
+     "pdf_page": 6
+    },
+    {
+     "id": "agricultural-produce-grading-marking-1937/sch1/27",
+     "kind": "entry",
+     "number": "27",
+     "text": "Pepper.",
+     "pdf_page": 6
+    },
+    {
+     "id": "agricultural-produce-grading-marking-1937/sch1/28",
+     "kind": "entry",
+     "number": "28",
+     "text": "Ginger.",
+     "pdf_page": 6
+    },
+    {
+     "id": "agricultural-produce-grading-marking-1937/sch1/29",
+     "kind": "entry",
+     "number": "29",
+     "text": "Honey.",
+     "pdf_page": 6
+    },
+    {
+     "id": "agricultural-produce-grading-marking-1937/sch1/30",
+     "kind": "entry",
+     "number": "30",
+     "text": "Curry Powder.",
+     "pdf_page": 6
+    },
+    {
+     "id": "agricultural-produce-grading-marking-1937/sch1/31",
+     "kind": "entry",
+     "number": "31",
+     "text": "Kapok.",
+     "pdf_page": 6
+    },
+    {
+     "id": "agricultural-produce-grading-marking-1937/sch1/32",
+     "kind": "entry",
+     "number": "32",
+     "text": "Raw Jute.",
+     "pdf_page": 7
+    },
+    {
+     "id": "agricultural-produce-grading-marking-1937/sch1/33",
+     "kind": "entry",
+     "number": "33",
+     "text": "Paddy.",
+     "pdf_page": 7
+    },
+    {
+     "id": "agricultural-produce-grading-marking-1937/sch1/34",
+     "kind": "entry",
+     "number": "34",
+     "text": "Millets.",
+     "pdf_page": 7
+    },
+    {
+     "id": "agricultural-produce-grading-marking-1937/sch1/35",
+     "kind": "entry",
+     "number": "35",
+     "text": "Mesta.",
+     "pdf_page": 7
+    },
+    {
+     "id": "agricultural-produce-grading-marking-1937/sch1/36",
+     "kind": "entry",
+     "number": "36",
+     "text": "Chilies.",
+     "pdf_page": 7
+    },
+    {
+     "id": "agricultural-produce-grading-marking-1937/sch1/37",
+     "kind": "entry",
+     "number": "37",
+     "text": "Turmeric.",
+     "pdf_page": 7
+    },
+    {
+     "id": "agricultural-produce-grading-marking-1937/sch1/38",
+     "kind": "entry",
+     "number": "38",
+     "text": "Tapioca Chips and Tapioca Flour",
+     "pdf_page": 7
+    },
+    {
+     "id": "agricultural-produce-grading-marking-1937/sch1/39",
+     "kind": "entry",
+     "number": "39",
+     "text": "Sisal and Aloe Fibres.",
+     "pdf_page": 7
+    },
+    {
+     "id": "agricultural-produce-grading-marking-1937/sch1/40",
+     "kind": "entry",
+     "number": "40",
+     "text": "Oil cakes.",
+     "pdf_page": 7
+    },
+    {
+     "id": "agricultural-produce-grading-marking-1937/sch1/41",
+     "kind": "entry",
+     "number": "41",
+     "text": "Condiments and Spices. (Other than pepper, ginger, cashewnut, cardamom, chillies and turmeric, to which the provisions of the Act have already been applied.)",
+     "pdf_page": 7
+    },
+    {
+     "id": "agricultural-produce-grading-marking-1937/sch1/42",
+     "kind": "entry",
+     "number": "42",
+     "text": "Pulses.",
+     "pdf_page": 7
+    },
+    {
+     "id": "agricultural-produce-grading-marking-1937/sch1/43",
+     "kind": "entry",
+     "number": "43",
+     "text": "Walnut.",
+     "pdf_page": 7
+    },
+    {
+     "id": "agricultural-produce-grading-marking-1937/sch1/44",
+     "kind": "entry",
+     "number": "44",
+     "text": "Animal casings (cattle, buffaloes, sheep, goats and pigs).",
+     "pdf_page": 7
+    },
+    {
+     "id": "agricultural-produce-grading-marking-1937/sch1/45",
+     "kind": "entry",
+     "number": "45",
+     "text": "Guar Gum.",
+     "pdf_page": 7
+    },
+    {
+     "id": "agricultural-produce-grading-marking-1937/sch1/46",
+     "kind": "entry",
+     "number": "46",
+     "text": "Karaya Gum.",
+     "pdf_page": 7
+    },
+    {
+     "id": "agricultural-produce-grading-marking-1937/sch1/47",
+     "kind": "entry",
+     "number": "47",
+     "text": "Senna Leaves and Pods.",
+     "pdf_page": 7
+    },
+    {
+     "id": "agricultural-produce-grading-marking-1937/sch1/48",
+     "kind": "entry",
+     "number": "48",
+     "text": "Palmyra fibre.",
+     "pdf_page": 7
+    },
+    {
+     "id": "agricultural-produce-grading-marking-1937/sch1/49",
+     "kind": "entry",
+     "number": "49",
+     "text": "Catechu.",
+     "pdf_page": 7
+    },
+    {
+     "id": "agricultural-produce-grading-marking-1937/sch1/50",
+     "kind": "entry",
+     "number": "50",
+     "text": "Tendu Leaves.",
+     "pdf_page": 7
+    },
+    {
+     "id": "agricultural-produce-grading-marking-1937/sch1/51",
+     "kind": "entry",
+     "number": "51",
+     "text": "Water Chest-nut.",
+     "pdf_page": 7
+    },
+    {
+     "id": "agricultural-produce-grading-marking-1937/sch1/52",
+     "kind": "entry",
+     "number": "52",
+     "text": "Mushrooms.",
+     "pdf_page": 7
+    },
+    {
+     "id": "agricultural-produce-grading-marking-1937/sch1/53",
+     "kind": "entry",
+     "number": "53",
+     "text": "Poppy seed.",
+     "pdf_page": 7
+    },
+    {
+     "id": "agricultural-produce-grading-marking-1937/sch1/54",
+     "kind": "entry",
+     "number": "54",
+     "text": "Cashew-shell Oil (Liquid).",
+     "pdf_page": 7
+    },
+    {
+     "id": "agricultural-produce-grading-marking-1937/sch1/55",
+     "kind": "entry",
+     "number": "55",
+     "text": "Beeswax.",
+     "pdf_page": 7
+    },
+    {
+     "id": "agricultural-produce-grading-marking-1937/sch1/56",
+     "kind": "entry",
+     "number": "56",
+     "text": "Gram (Cicer arietinum).",
+     "pdf_page": 7
+    },
+    {
+     "id": "agricultural-produce-grading-marking-1937/sch1/57",
+     "kind": "entry",
+     "number": "57",
+     "text": "Jowar (Sorghum vulgare).",
+     "pdf_page": 7
+    },
+    {
+     "id": "agricultural-produce-grading-marking-1937/sch1/58",
+     "kind": "entry",
+     "number": "58",
+     "text": "Maize (Zea mays).",
+     "pdf_page": 7
+    },
+    {
+     "id": "agricultural-produce-grading-marking-1937/sch1/59",
+     "kind": "entry",
+     "number": "59",
+     "text": "Barley (Hordeum vulgare).",
+     "pdf_page": 7
+    },
+    {
+     "id": "agricultural-produce-grading-marking-1937/sch1/60",
+     "kind": "entry",
+     "number": "60",
+     "text": "Ragi (Eleusio coracana).",
+     "pdf_page": 7
+    },
+    {
+     "id": "agricultural-produce-grading-marking-1937/sch1/61",
+     "kind": "entry",
+     "number": "61",
+     "text": "Bajra (Pennisetum typhoides).",
+     "pdf_page": 7
+    },
+    {
+     "id": "agricultural-produce-grading-marking-1937/sch1/62",
+     "kind": "entry",
+     "number": "62",
+     "text": "Sheekakai powder.",
+     "pdf_page": 7
+    },
+    {
+     "id": "agricultural-produce-grading-marking-1937/sch1/63",
+     "kind": "entry",
+     "number": "63",
+     "text": "Compounded asafoetida. —————",
+     "pdf_page": 7
+    }
+   ]
+  }
+ ]
+}

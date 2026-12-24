@@ -1,0 +1,979 @@
+{
+ "id": "dock-workers-regulation-employment-1948",
+ "title": "The Dock Workers (Regulation of Employment) Act, 1948",
+ "cite_as": "Dock Workers (Regulation of Employment) Act, 1948",
+ "aliases": [
+  "Dock Workers (Regulation of Employment) Act"
+ ],
+ "act_number": "9 of 1948",
+ "year": 1948,
+ "status": "in_force",
+ "in_force_from": "1948-03-04",
+ "source": {
+  "url": "https://indiacode.gov.in/server/api/core/bitstreams/54a62576-1da9-46cc-8283-71917b35c17b/content",
+  "publisher": "India Code, Legislative Department, Government of India",
+  "sha256": "998487e9e657a4fc8a8419b62c0a4f270a4e02ff520ddea831ee0e296d4992b1",
+  "retrieved_on": "2026-12-24"
+ },
+ "printed_contents": [
+  {
+   "number": "1",
+   "heading": "Short title and extent"
+  },
+  {
+   "number": "2",
+   "heading": "Definitions"
+  },
+  {
+   "number": "3",
+   "heading": "Scheme for ensuring regular employment of workers"
+  },
+  {
+   "number": "3A",
+   "heading": "Authority for imposing penalty, appeal and procedure thereof"
+  },
+  {
+   "number": "4",
+   "heading": "Making, variation and revocation of schemes"
+  },
+  {
+   "number": "5",
+   "heading": "Advisory Committees"
+  },
+  {
+   "number": "5A",
+   "heading": "Dock Labour Boards"
+  },
+  {
+   "number": "5B",
+   "heading": "Functions of a Board"
+  },
+  {
+   "number": "5C",
+   "heading": "Accounts and audit"
+  },
+  {
+   "number": "5D",
+   "heading": "Annual report"
+  },
+  {
+   "number": "5E",
+   "heading": "Annual report and audited accounts, to be laid before Parliament or Legislature"
+  },
+  {
+   "number": "6",
+   "heading": "Inspectors"
+  },
+  {
+   "number": "6A",
+   "heading": "Power to order inquiry"
+  },
+  {
+   "number": "6B",
+   "heading": "Power to supersede a Board"
+  },
+  {
+   "number": "6C",
+   "heading": "Acts or proceeding of Board and Advisory Committee not to be invalidated"
+  },
+  {
+   "number": "7",
+   "heading": "[Omitted.]"
+  },
+  {
+   "number": "7A",
+   "heading": "[Omitted.]"
+  },
+  {
+   "number": "8",
+   "heading": "Power to make rules"
+  },
+  {
+   "number": "8A",
+   "heading": "Schemes and rules to be laid before Parliament"
+  },
+  {
+   "number": "9",
+   "heading": "Saving"
+  }
+ ],
+ "provisions": [
+  {
+   "id": "dock-workers-regulation-employment-1948/preamble",
+   "kind": "preamble",
+   "text": "An Act to provide for regulating the employment of dock workers. WHEREAS it is expedient to provide for regulating the employment of dock workers; It is hereby enacted as follows:—",
+   "pdf_page": 4
+  },
+  {
+   "id": "dock-workers-regulation-employment-1948/s1",
+   "kind": "section",
+   "number": "1",
+   "heading": "Short title and extent",
+   "pdf_page": 4,
+   "children": [
+    {
+     "id": "dock-workers-regulation-employment-1948/s1/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "This Act may be called the Dock Workers (Regulation of Employment) Act, 1948.",
+     "pdf_page": 4
+    },
+    {
+     "id": "dock-workers-regulation-employment-1948/s1/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "It extends to the whole of India except the State of Jammu and Kashmir*.",
+     "pdf_page": 4,
+     "amendment_notes": [
+      "Subs. by Act 3 of 1951, s. 3 and Sch., for “except part B States”"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dock-workers-regulation-employment-1948/s2",
+   "kind": "section",
+   "number": "2",
+   "heading": "Definitions",
+   "text": "In this Act, unless there is anything repugnant in the subject or context,—",
+   "pdf_page": 4,
+   "children": [
+    {
+     "id": "dock-workers-regulation-employment-1948/s2/a",
+     "kind": "clause",
+     "number": "a",
+     "text": "“Board” means a Dock Labour Board established under section 5A;",
+     "pdf_page": 4,
+     "amendment_notes": [
+      "Ins. by Act 8 of 1962, s. 2 (w.e.f. 1-6-1962)."
+     ]
+    },
+    {
+     "id": "dock-workers-regulation-employment-1948/s2/aa",
+     "kind": "clause",
+     "number": "aa",
+     "text": "“cargo” includes anything carried or to be carried in a ship or other vessel;",
+     "pdf_page": 4,
+     "amendment_notes": [
+      "Clause (a) re-lettered as clause (aa) by s. 2, ibid, (w.e.f. 1-6-1962)."
+     ]
+    },
+    {
+     "id": "dock-workers-regulation-employment-1948/s2/b",
+     "kind": "clause",
+     "number": "b",
+     "text": "“dock worker” means a person employed or to be employed in, or in the vicinity of, any port on work in connection with the loading, unloading, movement or storage of cargoes, or work in connection with the preparation of ships or other vessels for the receipt or discharge of cargoes or leaving port;",
+     "pdf_page": 4
+    },
+    {
+     "id": "dock-workers-regulation-employment-1948/s2/c",
+     "kind": "clause",
+     "number": "c",
+     "text": "“employer”, in relation to a dock worker, means the person by whom he is employed or to be employed as aforesaid;",
+     "pdf_page": 4
+    },
+    {
+     "id": "dock-workers-regulation-employment-1948/s2/d",
+     "kind": "clause",
+     "number": "d",
+     "text": "“Government” means, in relation to any major port, the Central Government and, in relation to any other port, the State Government;",
+     "pdf_page": 4
+    },
+    {
+     "id": "dock-workers-regulation-employment-1948/s2/e",
+     "kind": "clause",
+     "number": "e",
+     "text": "“scheme” means a scheme made under this Act.",
+     "pdf_page": 4
+    }
+   ]
+  },
+  {
+   "id": "dock-workers-regulation-employment-1948/s3",
+   "kind": "section",
+   "number": "3",
+   "heading": "Scheme for ensuring regular employment of workers",
+   "pdf_page": 4,
+   "children": [
+    {
+     "id": "dock-workers-regulation-employment-1948/s3/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "Provision may be made by a scheme for the registration of dock workers and employers with a view to ensuring greater regularity of employment and for regulating the employment of dock workers, whether registered or not, in a port.",
+     "pdf_page": 4,
+     "amendment_notes": [
+      "Ins. by s. 3, ibid. (w.e.f. 1-6-1962)."
+     ]
+    },
+    {
+     "id": "dock-workers-regulation-employment-1948/s3/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "In particular, a scheme may provide—",
+     "pdf_page": 4,
+     "children": [
+      {
+       "id": "dock-workers-regulation-employment-1948/s3/2/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "for the application of the scheme to such classes of dock workers and employers as may be specified therein;",
+       "pdf_page": 4
+      },
+      {
+       "id": "dock-workers-regulation-employment-1948/s3/2/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "for defining the obligations of dock workers and employers subject to the fulfilment of which the scheme may apply to them and the circumstances in which the scheme shall cease to apply to any dock workers or employers;",
+       "pdf_page": 4
+      },
+      {
+       "id": "dock-workers-regulation-employment-1948/s3/2/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "for regulating the recruitment and entry into the scheme of dock workers, and the registration of dock workers and employers, including the maintenance of registers, the removal either temporarily or permanently, of names from the registers and the imposition of fees for registration;",
+       "pdf_page": 4,
+       "amendment_notes": [
+        "Subs. by s. 3, ibid., for “and their registration” (w.e.f. 1-6-1962)."
+       ]
+      },
+      {
+       "id": "dock-workers-regulation-employment-1948/s3/2/d",
+       "kind": "clause",
+       "number": "d",
+       "text": "for regulating the employment of dock workers, whether registered or not, and the terms and conditions of such employment, including rates of remuneration, hours of work and conditions as to holidays and pay in respect thereof;",
+       "pdf_page": 5
+      },
+      {
+       "id": "dock-workers-regulation-employment-1948/s3/2/e",
+       "kind": "clause",
+       "number": "e",
+       "text": "for securing that, in respect of periods during which employment, or full employment, is not available for dock workers to whom the scheme applies and who are available for work, such workers will, subject to the conditions of the scheme, receive a minimum pay;",
+       "pdf_page": 5
+      },
+      {
+       "id": "dock-workers-regulation-employment-1948/s3/2/f",
+       "kind": "clause",
+       "number": "f",
+       "text": "for prohibiting, restricting or otherwise controlling the employment of dock workers to whom the scheme does not apply and the employment of dock workers by employers to whom the scheme does not apply;",
+       "pdf_page": 5
+      },
+      {
+       "id": "dock-workers-regulation-employment-1948/s3/2/ff",
+       "kind": "clause",
+       "number": "ff",
+       "text": "for creating such fund or funds as may be necessary or expedient for the purposes of the scheme and for the administration of such fund or funds;",
+       "pdf_page": 5,
+       "amendment_notes": [
+        "Ins. by Act 49 of 1980, s. 2."
+       ]
+      },
+      {
+       "id": "dock-workers-regulation-employment-1948/s3/2/g",
+       "kind": "clause",
+       "number": "g",
+       "text": "for the training of dock workers, in so far as satisfactory provision therefore does not exist apart from the scheme;",
+       "pdf_page": 5,
+       "amendment_notes": [
+        "The words “and welfare” omitted by Act 54 of 1986, s. 23 (w.e.f. 15-4-1987)."
+       ]
+      },
+      {
+       "id": "dock-workers-regulation-employment-1948/s3/2/gg",
+       "kind": "clause",
+       "number": "gg",
+       "text": "for the welfare of the officers and other staff of the Board;",
+       "pdf_page": 5,
+       "amendment_notes": [
+        "Ins. by Act 31 of 1970, s. 2",
+        "Omitted by Act 54 of 1986, s. 23 (w.e.f. 15-4-1987)."
+       ],
+       "children": [
+        {
+         "id": "dock-workers-regulation-employment-1948/s3/2/gg/i",
+         "kind": "subclause",
+         "number": "i",
+         "text": "for the manner in which, and the persons by whom, the cost of operating the scheme is to be defrayed;",
+         "pdf_page": 5
+        },
+        {
+         "id": "dock-workers-regulation-employment-1948/s3/2/gg/j",
+         "kind": "subclause",
+         "number": "j",
+         "text": "for constituting, the authority to be responsible for the administration of the scheme;",
+         "pdf_page": 5,
+         "amendment_notes": [
+          "Subs. by Act 29 of 1949, s. 2, for clause (j).",
+          "The words “whether as a body corporate or otherwise” omitted by Act 8 of 1962, s. 3 (w.e.f. 1-6-1962)."
+         ]
+        },
+        {
+         "id": "dock-workers-regulation-employment-1948/s3/2/gg/k",
+         "kind": "subclause",
+         "number": "k",
+         "text": "for such incidental and supplementary matters as may be necessary or expedient for the purposes of the scheme.",
+         "pdf_page": 5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dock-workers-regulation-employment-1948/s3/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "A scheme may further provide that contravention of any provision thereof shall be subject to a penalty, which shall not exceed,––",
+     "pdf_page": 5,
+     "amendment_notes": [
+      "Subs. by Act 8 of 2026, s. 2 and Sch., for sub-section (3) (w.e.f. 1-7-2026)."
+     ],
+     "children": [
+      {
+       "id": "dock-workers-regulation-employment-1948/s3/3/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "five thousand rupees in respect of first contravention; and",
+       "pdf_page": 5
+      },
+      {
+       "id": "dock-workers-regulation-employment-1948/s3/3/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "ten thousand rupees in respect of second and subsequent contravention.",
+       "pdf_page": 5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dock-workers-regulation-employment-1948/s3a",
+   "kind": "section",
+   "number": "3A",
+   "heading": "Authority for imposing penalty, appeal and procedure thereof",
+   "pdf_page": 5,
+   "amendment_notes": [
+    "Ins. by s. 2 and Sch., ibid. (w.e.f. 1-7-2026)."
+   ],
+   "children": [
+    {
+     "id": "dock-workers-regulation-employment-1948/s3a/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "The Deputy Chairman, Calcutta Dock Labour Board, shall be the adjudicating authority for the purpose holding an inquiry and imposing penalty for contravention of a scheme in accordance with sub-section (3) of section 3, in such manner as may be prescribed by rules:",
+     "pdf_page": 5,
+     "children": [
+      {
+       "id": "dock-workers-regulation-employment-1948/s3a/1/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that no such penalty shall be imposed without giving the person concerned a reasonable opportunity of being heard.",
+       "pdf_page": 5
+      }
+     ]
+    },
+    {
+     "id": "dock-workers-regulation-employment-1948/s3a/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "Any person aggrieved by an order of the adjudicating officer under sub-section (1), may, within thirty days from the date of receipt of such order, prefer an appeal to the Chairman, Calcutta Dock Labour Board, who shall be the appellate authority, in such form and manner as may be prescribed by rules.",
+     "pdf_page": 6
+    },
+    {
+     "id": "dock-workers-regulation-employment-1948/s3a/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "An appeal may be admitted after the expiry of the said period of thirty days if the appellant satisfies the appellate authority that he had sufficient cause for not preferring the appeal within that period.",
+     "pdf_page": 6
+    },
+    {
+     "id": "dock-workers-regulation-employment-1948/s3a/4",
+     "kind": "subsection",
+     "number": "4",
+     "text": "The appellate authority may, after giving the parties to the appeal an opportunity of being heard, pass such an order as he may deem fit.",
+     "pdf_page": 6
+    },
+    {
+     "id": "dock-workers-regulation-employment-1948/s3a/5",
+     "kind": "subsection",
+     "number": "5",
+     "text": "An appeal under sub-section (2) shall be disposed of within sixty days from the date of filing.",
+     "pdf_page": 6
+    },
+    {
+     "id": "dock-workers-regulation-employment-1948/s3a/6",
+     "kind": "subsection",
+     "number": "6",
+     "text": "If penalty imposed by the adjudicating officer under sub-section (1) or by an order of the appellate authority under sub-section (4), as the case may be, is not deposited, the amount shall be recovered as an arrear of land revenue.",
+     "pdf_page": 6
+    }
+   ]
+  },
+  {
+   "id": "dock-workers-regulation-employment-1948/s4",
+   "kind": "section",
+   "number": "4",
+   "heading": "Making, variation and revocation of schemes",
+   "pdf_page": 6,
+   "children": [
+    {
+     "id": "dock-workers-regulation-employment-1948/s4/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "The Government may, by notification in the Official Gazette and subject to the condition of previous publication, make one or more schemes for a port or group of ports, and may in the like manner and subject to the like condition add to, amend, vary or revoke any scheme made by it.",
+     "pdf_page": 6
+    },
+    {
+     "id": "dock-workers-regulation-employment-1948/s4/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "The provisions of section 23 of the General Clauses Act, 1897 (10 of 1897) shall apply to the exercise of a power given by sub-section (1) as they apply to the exercise of a power given by a Central Act to make rules subject to the condition of previous publication.",
+     "pdf_page": 6
+    },
+    {
+     "id": "dock-workers-regulation-employment-1948/s4/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "The Government may direct the port authority of any port to prepare, in accordance with such instructions as may from time to time be given to it, one or more draft schemes for the port, and the port authority shall comply with such direction.",
+     "pdf_page": 6
+    }
+   ]
+  },
+  {
+   "id": "dock-workers-regulation-employment-1948/s5",
+   "kind": "section",
+   "number": "5",
+   "heading": "Advisory Committees",
+   "pdf_page": 6,
+   "children": [
+    {
+     "id": "dock-workers-regulation-employment-1948/s5/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "The Government may, or if it decides to make any scheme under section 4, shall, constitute an Advisory Committee, to advise upon such matters arising out of the administration of this Act or any scheme made thereunder as the Government may refer to it for advice.",
+     "pdf_page": 6
+    },
+    {
+     "id": "dock-workers-regulation-employment-1948/s5/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "The members of the Advisory Committee shall be appointed by the Government and shall be of such number and chosen in such manner as may be prescribed by rules made under this Act:",
+     "pdf_page": 6,
+     "amendment_notes": [
+      "Subs. by Act 8 of 1962, s. 4, for sub-section (2) (w.e.f. 1-6-1962)."
+     ],
+     "children": [
+      {
+       "id": "dock-workers-regulation-employment-1948/s5/2/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that the Advisory Committee shall include an equal number of members representing— (i) the Government, (ii) the dock workers, and (iii) the employers of dock workers, and shipping companies.",
+       "pdf_page": 6
+      }
+     ]
+    },
+    {
+     "id": "dock-workers-regulation-employment-1948/s5/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "The Chairman of the Advisory Committee shall be one of the members appointed to represent the Government, nominated in this behalf by the Government.",
+     "pdf_page": 6
+    },
+    {
+     "id": "dock-workers-regulation-employment-1948/s5/4",
+     "kind": "subsection",
+     "number": "4",
+     "text": "The Government shall publish in the Official Gazette the names of all members of the Advisory Committee.",
+     "pdf_page": 6,
+     "amendment_notes": [
+      "Omitted by s. 4, ibid. (w.e.f. 1-6-1962)."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dock-workers-regulation-employment-1948/s5a",
+   "kind": "section",
+   "number": "5A",
+   "heading": "Dock Labour Boards",
+   "pdf_page": 7,
+   "amendment_notes": [
+    "Ins. by Act 8 of 1962, s. 5 (w.e.f. 1-6-1962)."
+   ],
+   "children": [
+    {
+     "id": "dock-workers-regulation-employment-1948/s5a/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "The Government may, by notification in the Official Gazette, establish a Dock Labour Board for a port or group of ports to be known by such name as may be specified in the notification.",
+     "pdf_page": 7
+    },
+    {
+     "id": "dock-workers-regulation-employment-1948/s5a/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "Every such Board shall be a body corporate with the name aforesaid, having perpetual succession and a common seal with power to acquire, hold and dispose of property and to contract and may, by that name, sue and be sued.",
+     "pdf_page": 7
+    },
+    {
+     "id": "dock-workers-regulation-employment-1948/s5a/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "Every such Board shall consist of a Chairman and such number of other members as may he appointed by the Government:",
+     "pdf_page": 7,
+     "children": [
+      {
+       "id": "dock-workers-regulation-employment-1948/s5a/3/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that every such Board shall include an equal number of members representing— (i) the Government, (ii) the dock workers, and (iii) the employers of dock workers, and shipping companies.",
+       "pdf_page": 7
+      }
+     ]
+    },
+    {
+     "id": "dock-workers-regulation-employment-1948/s5a/4",
+     "kind": "subsection",
+     "number": "4",
+     "text": "The Chairman of a Board shall be one of the members appointed to represent the Government, and nominated in this behalf by the Government.",
+     "pdf_page": 7
+    }
+   ]
+  },
+  {
+   "id": "dock-workers-regulation-employment-1948/s5b",
+   "kind": "section",
+   "number": "5B",
+   "heading": "Functions of a Board",
+   "pdf_page": 7,
+   "children": [
+    {
+     "id": "dock-workers-regulation-employment-1948/s5b/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "A Board shall be responsible for administering the scheme for the port or group of ports for which it has been established and shall exercise such powers and perform such functions as may be conferred on it by the scheme.",
+     "pdf_page": 7
+    },
+    {
+     "id": "dock-workers-regulation-employment-1948/s5b/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "In the exercise of its powers and the discharge of its functions, a Board shall be bound by such directions as the Government may, for reasons to be stated in writing, give to it from time to time.",
+     "pdf_page": 7
+    }
+   ]
+  },
+  {
+   "id": "dock-workers-regulation-employment-1948/s5c",
+   "kind": "section",
+   "number": "5C",
+   "heading": "Accounts and audit",
+   "pdf_page": 7,
+   "children": [
+    {
+     "id": "dock-workers-regulation-employment-1948/s5c/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "Every Board shall maintain proper accounts and other relevant records and prepare an annual statement of accounts, including a balance-sheet in such form as may be prescribed by rules made under this Act.",
+     "pdf_page": 7
+    },
+    {
+     "id": "dock-workers-regulation-employment-1948/s5c/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "The accounts of the Board shall be audited annually by the Comptroller and Auditor General of India or by such other auditors qualified to act as auditors of companies under the law for the time being in force relating to companies, as the Government may appoint.",
+     "pdf_page": 7
+    },
+    {
+     "id": "dock-workers-regulation-employment-1948/s5c/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "The auditors shall, at all reasonable times, have access to the books of accounts and other documents of the Board and may, for the purposes of the audit, call for such explanation and information as they may require or examine any member or officer of the Board.",
+     "pdf_page": 7
+    },
+    {
+     "id": "dock-workers-regulation-employment-1948/s5c/4",
+     "kind": "subsection",
+     "number": "4",
+     "text": "The auditors shall forward to the Government a copy of their report together with an audited copy of the accounts of the Board.",
+     "pdf_page": 7
+    },
+    {
+     "id": "dock-workers-regulation-employment-1948/s5c/5",
+     "kind": "subsection",
+     "number": "5",
+     "text": "The cost of the audit as determined by the Government shall be paid out of the funds of the Board.",
+     "pdf_page": 7
+    }
+   ]
+  },
+  {
+   "id": "dock-workers-regulation-employment-1948/s5d",
+   "kind": "section",
+   "number": "5D",
+   "heading": "Annual report",
+   "text": "Every Board shall prepare, in such form and at such time in each financial year as may be specified by rules made under this Act, its annual report, giving full accounts of its activities during the previous financial year, and submit a copy thereof to the Government.",
+   "pdf_page": 7,
+   "amendment_notes": [
+    "Ins. by Act 56 of 1988, s. 2."
+   ]
+  },
+  {
+   "id": "dock-workers-regulation-employment-1948/s5e",
+   "kind": "section",
+   "number": "5E",
+   "heading": "Annual report and audited accounts, to be laid before Parliament or Legislature",
+   "text": "The annual report, and the audited accounts of the Board, together with auditor’s report thereon and a review by the Government on the working of the Board, shall, within a period of nine months of the close of the financial year, be laid before each House of Parliament, if such report and accounts have been submitted to the Central Government, and before the Legislature of the State, if such report and accounts have been submitted to the State Government:",
+   "pdf_page": 7,
+   "children": [
+    {
+     "id": "dock-workers-regulation-employment-1948/s5e/proviso-1",
+     "kind": "proviso",
+     "text": "Provided that where such report, accounts and the review are not laid before Parliament or, as the case may be, before the Legislature of the State within the said period, the same shall be so laid thereafter along with the reasons for the delay.",
+     "pdf_page": 8
+    }
+   ]
+  },
+  {
+   "id": "dock-workers-regulation-employment-1948/s6",
+   "kind": "section",
+   "number": "6",
+   "heading": "Inspectors",
+   "pdf_page": 8,
+   "children": [
+    {
+     "id": "dock-workers-regulation-employment-1948/s6/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "The Government may, by notification in the Official Gazette, appoint such persons as it thinks fit to be Inspectors for the purposes of this Act at such ports as may be specified in the notification.",
+     "pdf_page": 8
+    },
+    {
+     "id": "dock-workers-regulation-employment-1948/s6/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "Every Inspector shall be deemed to be a public servant within the meaning of the Indian Penal Code (45 of 1860).",
+     "pdf_page": 8
+    },
+    {
+     "id": "dock-workers-regulation-employment-1948/s6/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "An Inspector may, at any port for which he is appointed,—",
+     "pdf_page": 8,
+     "children": [
+      {
+       "id": "dock-workers-regulation-employment-1948/s6/3/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "enter, with such assistance (if any) as he thinks fit, any premises or vessel where dock workers are employed;",
+       "pdf_page": 8
+      },
+      {
+       "id": "dock-workers-regulation-employment-1948/s6/3/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "require any authority or person to produce any register, muster-roll or other document relating to the employment of dock workers, and examine such document;",
+       "pdf_page": 8
+      },
+      {
+       "id": "dock-workers-regulation-employment-1948/s6/3/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "take on the spot or otherwise the evidence of any person for the purpose of ascertaining whether the provisions of any scheme made for the port are, or have been, complied with.",
+       "pdf_page": 8
+      }
+     ]
+    },
+    {
+     "id": "dock-workers-regulation-employment-1948/s6/4",
+     "kind": "subsection",
+     "number": "4",
+     "text": "The Government may, by notification in the Official Gazette, prescribed the manner in which and the persons by whom complaints regarding contravention of any provision of a scheme may be made to an Inspector and the duties of the Inspector in relation to such complaints.",
+     "pdf_page": 8
+    }
+   ]
+  },
+  {
+   "id": "dock-workers-regulation-employment-1948/s6a",
+   "kind": "section",
+   "number": "6A",
+   "heading": "Power to order inquiry",
+   "pdf_page": 8,
+   "amendment_notes": [
+    "Ins. by Act 8 of 1962, s. 6 (w.e.f. 1-6-1962)."
+   ],
+   "children": [
+    {
+     "id": "dock-workers-regulation-employment-1948/s6a/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "The Government may, at any time, appoint any person to investigate or inquire into the working of a Board and submit a report to the Government.",
+     "pdf_page": 8
+    },
+    {
+     "id": "dock-workers-regulation-employment-1948/s6a/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "The Board shall give to the person so appointed all facilities for the proper conduct of the investigation or inquiry and furnish to him such documents, accounts or information in the possession of the Board as he may require.",
+     "pdf_page": 8
+    }
+   ]
+  },
+  {
+   "id": "dock-workers-regulation-employment-1948/s6b",
+   "kind": "section",
+   "number": "6B",
+   "heading": "Power to supersede a Board",
+   "pdf_page": 8,
+   "children": [
+    {
+     "id": "dock-workers-regulation-employment-1948/s6b/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "If, on consideration of the report under section 6A or otherwise, the Government is of opinion—",
+     "pdf_page": 8,
+     "children": [
+      {
+       "id": "dock-workers-regulation-employment-1948/s6b/1/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "that, on account of a grave emergency, a Board is unable to perform its functions, or",
+       "pdf_page": 8
+      },
+      {
+       "id": "dock-workers-regulation-employment-1948/s6b/1/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "that a Board has persistently made default in the discharge of its functions or has exceeded or abused its powers, the Government may, by notification in the Official Gazette, supersede the Board for such period as may be specified in the notification:",
+       "pdf_page": 8
+      },
+      {
+       "id": "dock-workers-regulation-employment-1948/s6b/1/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that, before issuing a notification under this sub-section on any of the grounds mentioned in clause (b), the Government shall give a reasonable opportunity to the Board to show cause why it should not be superseded and shall consider the explanations and objections, if any, of the Board.",
+       "pdf_page": 8
+      }
+     ]
+    },
+    {
+     "id": "dock-workers-regulation-employment-1948/s6b/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "Upon the publication of a notification under sub-section (1),—",
+     "pdf_page": 8,
+     "children": [
+      {
+       "id": "dock-workers-regulation-employment-1948/s6b/2/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "all the members of the Board shall, as from the date of such publication, vacate their offices as such members;",
+       "pdf_page": 8
+      },
+      {
+       "id": "dock-workers-regulation-employment-1948/s6b/2/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "all the powers and functions which may be exercised or performed by the Board shall, during the period of supersession, be exercised or performed by such person as may be specified in the notification;",
+       "pdf_page": 9
+      },
+      {
+       "id": "dock-workers-regulation-employment-1948/s6b/2/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "all funds and other property vested in the Board shall, during the period of supersession, vest in the Government.",
+       "pdf_page": 9
+      }
+     ]
+    },
+    {
+     "id": "dock-workers-regulation-employment-1948/s6b/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "On the expiration of the period of supersession specified in the notification issued under sub-section (1), the Government may—",
+     "pdf_page": 9,
+     "children": [
+      {
+       "id": "dock-workers-regulation-employment-1948/s6b/3/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "extend the period of supersession for such further period as it may consider necessary; or",
+       "pdf_page": 9
+      },
+      {
+       "id": "dock-workers-regulation-employment-1948/s6b/3/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "re-establish the Board in the manner provided in section 5 A.",
+       "pdf_page": 9
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dock-workers-regulation-employment-1948/s6c",
+   "kind": "section",
+   "number": "6C",
+   "heading": "Acts or proceeding of Board and Advisory Committee not to be invalidated",
+   "text": "No act or proceeding of a Board or the Advisory Committee shall be invalid merely by reason of—",
+   "pdf_page": 9,
+   "children": [
+    {
+     "id": "dock-workers-regulation-employment-1948/s6c/a",
+     "kind": "clause",
+     "number": "a",
+     "text": "any vacancy in, or any defect in the constitution of, the Board or the Advisory Committee, or",
+     "pdf_page": 9
+    },
+    {
+     "id": "dock-workers-regulation-employment-1948/s6c/b",
+     "kind": "clause",
+     "number": "b",
+     "text": "any defect in the appointment of a person acting as a member of the Board or the Advisory Committee, or",
+     "pdf_page": 9
+    },
+    {
+     "id": "dock-workers-regulation-employment-1948/s6c/c",
+     "kind": "clause",
+     "number": "c",
+     "text": "any irregularity in the procedure of the Board or the Advisory Committee not affecting the merits of the case.",
+     "pdf_page": 9
+    }
+   ]
+  },
+  {
+   "id": "dock-workers-regulation-employment-1948/s7",
+   "kind": "section",
+   "number": "7",
+   "heading": "Cognizance of offences",
+   "text": "Omitted by the Jan Vishwas (Amendment of Provisions) Act, 2026 (8 of 2026), s. 2 and Sch. (w.e.f. 1-7-2026).",
+   "pdf_page": 9,
+   "status": "omitted"
+  },
+  {
+   "id": "dock-workers-regulation-employment-1948/s7a",
+   "kind": "section",
+   "number": "7A",
+   "heading": "Offences by companies",
+   "text": "Omitted by s. 2 and Sch., ibid. (w.e.f. 1-7-2026).",
+   "pdf_page": 9,
+   "status": "omitted",
+   "amendment_notes": [
+    "Ins. by Act 31 of 1970, s. 3."
+   ]
+  },
+  {
+   "id": "dock-workers-regulation-employment-1948/s8",
+   "kind": "section",
+   "number": "8",
+   "heading": "Power to make rules",
+   "pdf_page": 9,
+   "amendment_notes": [
+    "Ins. by Act 8 of 1962, s. 7 (w.e.f. 1-6-1962)."
+   ],
+   "children": [
+    {
+     "id": "dock-workers-regulation-employment-1948/s8/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "The Government may, by notification in the Official Gazette, make rules to give effect to the provisions of this Act.",
+     "pdf_page": 9
+    },
+    {
+     "id": "dock-workers-regulation-employment-1948/s8/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "In particular and without prejudice to the generality of the forgoing power, such rules may provide for—",
+     "pdf_page": 9,
+     "children": [
+      {
+       "id": "dock-workers-regulation-employment-1948/s8/2/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "the compositions of the Advisory Committee and Boards and the manner in which members of the Advisory Committee and the Boards shall be chosen;",
+       "pdf_page": 9
+      },
+      {
+       "id": "dock-workers-regulation-employment-1948/s8/2/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "the term of office of, and the manner of filling casual vacancies among, the members of a Board or the Advisory Committee;",
+       "pdf_page": 9
+      },
+      {
+       "id": "dock-workers-regulation-employment-1948/s8/2/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "the meetings of a Board and the Advisory Committee, the quorum for such meetings and the conduct of business thereat;",
+       "pdf_page": 9
+      },
+      {
+       "id": "dock-workers-regulation-employment-1948/s8/2/d",
+       "kind": "clause",
+       "number": "d",
+       "text": "the conditions subject to which, and the mode in which, contracts may be entered into by or on behalf of a Board;",
+       "pdf_page": 9
+      },
+      {
+       "id": "dock-workers-regulation-employment-1948/s8/2/e",
+       "kind": "clause",
+       "number": "e",
+       "text": "the allowances, if any, payable to the members of a Board or the Advisory Committee;",
+       "pdf_page": 9
+      },
+      {
+       "id": "dock-workers-regulation-employment-1948/s8/2/f",
+       "kind": "clause",
+       "number": "f",
+       "text": "the disqualifications for membership of a Board;",
+       "pdf_page": 9
+      },
+      {
+       "id": "dock-workers-regulation-employment-1948/s8/2/g",
+       "kind": "clause",
+       "number": "g",
+       "text": "the form in which a Board shall prepare its annual statement of accounts and the balance-sheet.",
+       "pdf_page": 9
+      },
+      {
+       "id": "dock-workers-regulation-employment-1948/s8/2/ga",
+       "kind": "clause",
+       "number": "ga",
+       "text": "the manner of holding an inquiry and imposing penalties under sub-section (1) of section 3A;",
+       "pdf_page": 9,
+       "amendment_notes": [
+        "Ins. by Act 8 of 2026, s. 2 and Sch. (w.e.f. 1-7-2026)."
+       ]
+      },
+      {
+       "id": "dock-workers-regulation-employment-1948/s8/2/gb",
+       "kind": "clause",
+       "number": "gb",
+       "text": "the form and manner of preferring appeal to the appellate authority against the order of adjudicating officer under sub-section (2) of section 3A.",
+       "pdf_page": 10,
+       "amendment_notes": [
+        "Omitted by Act 49 of 1980, s. 4."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dock-workers-regulation-employment-1948/s8a",
+   "kind": "section",
+   "number": "8A",
+   "heading": "Schemes and rules to be laid before Parliament",
+   "text": "Every scheme and every rule made under this Act by the Central Government shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty days which may be comprised in one session or in two or more successive sessions, and if, before the expiry of the session immediately following the session or the successive sessions aforesaid, both Houses agree in making any modification in the scheme or rule or both Houses agree that the scheme or rule should not be made, the scheme or rule shall thereafter have effect only in such modified form or be of no effect, as the case may be; so, however, that any such modification or annulment shall be without prejudice to the validity of anything previously done under that scheme or rule.",
+   "pdf_page": 10,
+   "amendment_notes": [
+    "Ins. by s. 5, ibid."
+   ]
+  },
+  {
+   "id": "dock-workers-regulation-employment-1948/s9",
+   "kind": "section",
+   "number": "9",
+   "heading": "Saving",
+   "text": "Every Dock Labour Board established for a port or a group of ports before the commencement of the Dock Workers (Regulation of Employment) Amendment Act, 1962 (8 of 1962) under a scheme made under section 4, and functioning as such immediately before such commencement shall be deemed to be a Board established under section 5A and, accordingly, all the provisions of this Act shall apply to every such Board.",
+   "pdf_page": 10
+  }
+ ]
+}

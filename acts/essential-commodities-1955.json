@@ -1,0 +1,1857 @@
+{
+ "id": "essential-commodities-1955",
+ "title": "The Essential Commodities Act, 1955",
+ "cite_as": "Essential Commodities Act, 1955",
+ "aliases": [
+  "Essential Commodities Act"
+ ],
+ "act_number": "10 of 1955",
+ "year": 1955,
+ "status": "in_force",
+ "in_force_from": "1955-04-01",
+ "source": {
+  "url": "https://indiacode.gov.in/server/api/core/bitstreams/dd5ed497-5cbb-4990-8946-bbae7e3151ac/content",
+  "publisher": "India Code, Legislative Department, Government of India",
+  "sha256": "42f5cf5185294eefd77f6f84c5767a73cd2c4a12e1331ad22241cbe1161d30df",
+  "retrieved_on": "2026-12-24"
+ },
+ "printed_contents": [
+  {
+   "number": "1",
+   "heading": "Short title and extent"
+  },
+  {
+   "number": "2",
+   "heading": "Definitions"
+  },
+  {
+   "number": "2A",
+   "heading": "Essential commodities declaration, etc"
+  },
+  {
+   "number": "3",
+   "heading": "Powers to control production, supply, distribution, etc., of essential commodities"
+  },
+  {
+   "number": "4",
+   "heading": "Imposition of duties on State Governments, etc"
+  },
+  {
+   "number": "5",
+   "heading": "Delegation of powers"
+  },
+  {
+   "number": "6",
+   "heading": "Effect of orders inconsistent with other enactments"
+  },
+  {
+   "number": "6A",
+   "heading": "Confiscation of essential commodity"
+  },
+  {
+   "number": "6B",
+   "heading": "Issue of showcause notice before confiscation of foodgrains, etc"
+  },
+  {
+   "number": "6C",
+   "heading": "Appeal"
+  },
+  {
+   "number": "6D",
+   "heading": "Award of confiscation not to interfere with other punishments"
+  },
+  {
+   "number": "6E",
+   "heading": "Bar of jurisdiction in certain cases"
+  },
+  {
+   "number": "7",
+   "heading": "Penalties"
+  },
+  {
+   "number": "7A",
+   "heading": "Power of Central Government to recover certain amounts as arrears of land revenue"
+  },
+  {
+   "number": "8",
+   "heading": "Attempts and abetment"
+  },
+  {
+   "number": "9",
+   "heading": "False statement"
+  },
+  {
+   "number": "10",
+   "heading": "Offences by companies"
+  },
+  {
+   "number": "10A",
+   "heading": "Offences to be cognizable"
+  },
+  {
+   "number": "10AA",
+   "heading": "Power to arrest"
+  },
+  {
+   "number": "10B",
+   "heading": "Power of court to publish name, place of business, etc., of companies convicted under the Act"
+  },
+  {
+   "number": "10C",
+   "heading": "Presumption of culpable mental state"
+  },
+  {
+   "number": "11",
+   "heading": "Cognizance of offences"
+  },
+  {
+   "number": "12",
+   "heading": "Special provision regarding fine"
+  },
+  {
+   "number": "12A",
+   "heading": "Power to try summarily"
+  },
+  {
+   "number": "12B",
+   "heading": "Grant of injunction, etc., by civil courts"
+  },
+  {
+   "number": "13",
+   "heading": "Presumption as to orders"
+  },
+  {
+   "number": "14",
+   "heading": "Burden of proof in certain cases"
+  },
+  {
+   "number": "15",
+   "heading": "Protection of action taken under Act"
+  },
+  {
+   "number": "15A",
+   "heading": "Prosecution of public servants"
+  },
+  {
+   "number": "16",
+   "heading": "Repeals and savings"
+  }
+ ],
+ "provisions": [
+  {
+   "id": "essential-commodities-1955/preamble",
+   "kind": "preamble",
+   "text": "An Act to provide, in the interest of the general public, for the control of the production, supply and distribution of, and trade and commerce, in certain commodities. BE it enacted by Parliament in the Sixth Year of the Republic of India as follows:―",
+   "pdf_page": 4
+  },
+  {
+   "id": "essential-commodities-1955/s1",
+   "kind": "section",
+   "number": "1",
+   "heading": "Short title and extent",
+   "pdf_page": 4,
+   "children": [
+    {
+     "id": "essential-commodities-1955/s1/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "This Act may be called the Essential Commodities Act, 1955.",
+     "pdf_page": 4
+    },
+    {
+     "id": "essential-commodities-1955/s1/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "It extends to the whole of India .",
+     "pdf_page": 4,
+     "amendment_notes": [
+      "The words “except the State of Jammu and Kashmir” omitted by Act 25 of 1968, s. 2 and the Sch. (w.e.f. 15-8-1968)."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "essential-commodities-1955/s2",
+   "kind": "section",
+   "number": "2",
+   "heading": "Definitions",
+   "text": "In this Act, unless the context otherwise requires,―",
+   "pdf_page": 4,
+   "children": [
+    {
+     "id": "essential-commodities-1955/s2/ia",
+     "kind": "clause",
+     "number": "ia",
+     "text": "“Collector” includes an Additional Collector and such other officer, not below the rank of Sub-Divisional Officer, as may be authorised by the Collector to perform the functions and exercise the powers of the Collector under this Act;",
+     "pdf_page": 4,
+     "amendment_notes": [
+      "Ins. by Act 92 of 1976, s. 2 (w.e.f. 2-9-1976).",
+      "Cl. (a) omitted by Act 54 of 2006, s. 2 (w.e.f. 12-2-2007)."
+     ]
+    },
+    {
+     "id": "essential-commodities-1955/s2/b",
+     "kind": "clause",
+     "number": "b",
+     "text": "“food-crops” include crops of sugarcane;",
+     "pdf_page": 4
+    },
+    {
+     "id": "essential-commodities-1955/s2/c",
+     "kind": "clause",
+     "number": "c",
+     "text": "“notified order” means an order notified in the Official Gazette;",
+     "pdf_page": 4
+    },
+    {
+     "id": "essential-commodities-1955/s2/cc",
+     "kind": "clause",
+     "number": "cc",
+     "text": "“order” includes a direction issued thereunder;",
+     "pdf_page": 4,
+     "amendment_notes": [
+      "Ins. by Act 36 of 1967, s. 2 (w.e.f. 30-12-1967)."
+     ]
+    },
+    {
+     "id": "essential-commodities-1955/s2/d",
+     "kind": "clause",
+     "number": "d",
+     "text": "“State Government”, in relation to a Union territory, means the administrator thereof;",
+     "pdf_page": 4,
+     "amendment_notes": [
+      "Subs. by the Adaptation of Laws (No. 3) Order, 1956, for clause (d)."
+     ]
+    },
+    {
+     "id": "essential-commodities-1955/s2/e",
+     "kind": "clause",
+     "number": "e",
+     "text": "“sugar” means―",
+     "pdf_page": 4,
+     "amendment_notes": [
+      "Ins. by Act 36 of 1967, s. 2 (w.e.f. 30-12-1967)."
+     ],
+     "children": [
+      {
+       "id": "essential-commodities-1955/s2/e/i",
+       "kind": "subclause",
+       "number": "i",
+       "text": "any form of sugar containing more than ninety per cent. of sucrose, including sugar candy;",
+       "pdf_page": 4
+      },
+      {
+       "id": "essential-commodities-1955/s2/e/ii",
+       "kind": "subclause",
+       "number": "ii",
+       "text": "khandsari sugar or bura sugar or crushed sugar or any sugar in crystalline or powdered form; or",
+       "pdf_page": 4
+      },
+      {
+       "id": "essential-commodities-1955/s2/e/iii",
+       "kind": "subclause",
+       "number": "iii",
+       "text": "sugar in process in vacuum pan sugar factory or raw sugar produced therein.",
+       "pdf_page": 4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "essential-commodities-1955/s2a",
+   "kind": "section",
+   "number": "2A",
+   "heading": "Essential commodities declaration, etc",
+   "pdf_page": 5,
+   "amendment_notes": [
+    "Ins. by Act 54 of 2006, s. 3 (w.e.f. 12-2-2007)."
+   ],
+   "children": [
+    {
+     "id": "essential-commodities-1955/s2a/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "For the purposes of this Act, “essential commodity” means a commodity specified in the Schedule.",
+     "pdf_page": 5
+    },
+    {
+     "id": "essential-commodities-1955/s2a/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "Subject to the provisions of sub-section (4), the Central Government may, if it is satisfied that it is necessary so to do in the public interest and for reasons to be specified in the notification published in the Official Gazette, amend the Schedule so as to―",
+     "pdf_page": 5,
+     "children": [
+      {
+       "id": "essential-commodities-1955/s2a/2/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "add a commodity to the said Schedule;",
+       "pdf_page": 5
+      },
+      {
+       "id": "essential-commodities-1955/s2a/2/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "remove any commodity from the said Schedule, in consultation with the State Governments.",
+       "pdf_page": 5
+      }
+     ]
+    },
+    {
+     "id": "essential-commodities-1955/s2a/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "Any notification issued under sub-section (2) may also direct that an entry shall be made against such commodity in the said Schedule declaring that such commodity shall be deemed to be an essential commodity for such period not exceeding six months to be specified in the notification:",
+     "pdf_page": 5,
+     "children": [
+      {
+       "id": "essential-commodities-1955/s2a/3/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that the Central Government may, in the public interest and for reasons to be specified, by notification in the Official Gazette, extend such period beyond the said six months.",
+       "pdf_page": 5
+      }
+     ]
+    },
+    {
+     "id": "essential-commodities-1955/s2a/4",
+     "kind": "subsection",
+     "number": "4",
+     "text": "The Central Government may exercise its powers under sub-section (2) in respect of the commodity to which Parliament has power to make laws by virtue of Entry 33 in List III in the Seventh Schedule to the Constitution.",
+     "pdf_page": 5
+    },
+    {
+     "id": "essential-commodities-1955/s2a/5",
+     "kind": "subsection",
+     "number": "5",
+     "text": "Every notification issued under sub-section (2) shall be laid, as soon as may be after it is issued, before both Houses of Parliament.",
+     "pdf_page": 5
+    }
+   ]
+  },
+  {
+   "id": "essential-commodities-1955/s3",
+   "kind": "section",
+   "number": "3",
+   "heading": "Powers to control production, supply, distribution, etc., of essential commodities",
+   "pdf_page": 5,
+   "children": [
+    {
+     "id": "essential-commodities-1955/s3/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "If the Central Government is of opinion that it is necessary or expedient so to do for maintaining or increasing supplies of any essential commodity or for securing their equitable distribution and availability at fair prices, or for securing any essential commodity for the defence of India or the efficient conduct of military operations, it may, by order, provide for regulating or prohibiting the production, supply and distribution thereof and trade and commerce therein.",
+     "pdf_page": 5,
+     "amendment_notes": [
+      "Ins. by Act 36 of 1967, s. 3 (w.e.f. 30-12-1967).",
+      "Sub-section (1A) omitted by Act 40 of 2021, s. 3 (w.e.f. 30-11-2021)."
+     ]
+    },
+    {
+     "id": "essential-commodities-1955/s3/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "Without prejudice to the generality of the powers conferred by sub-section (1), an order made thereunder may provide―",
+     "pdf_page": 6,
+     "children": [
+      {
+       "id": "essential-commodities-1955/s3/2/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "for regulating by licences, permits or otherwise the production or manufacture of any essential commodity;",
+       "pdf_page": 6
+      },
+      {
+       "id": "essential-commodities-1955/s3/2/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "for bringing under cultivation any waste or arable land, whether appurtenant to a building or not, for the growing thereon of food-crops generally or of specified food-crops, and for otherwise maintaining or increasing the cultivation of food-crops generally, or of specified food-crops;",
+       "pdf_page": 6
+      },
+      {
+       "id": "essential-commodities-1955/s3/2/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "for controlling the price at which any essential commodity may be bought or sold;",
+       "pdf_page": 6
+      },
+      {
+       "id": "essential-commodities-1955/s3/2/d",
+       "kind": "clause",
+       "number": "d",
+       "text": "for regulating by licences, permits or otherwise the storage, transport, distribution, disposal, acquisition, use or consumption of, any essential commodity;",
+       "pdf_page": 6
+      },
+      {
+       "id": "essential-commodities-1955/s3/2/e",
+       "kind": "clause",
+       "number": "e",
+       "text": "for prohibiting the withholding from sale of any essential commodity ordinarily kept for sale;",
+       "pdf_page": 6
+      },
+      {
+       "id": "essential-commodities-1955/s3/2/f",
+       "kind": "clause",
+       "number": "f",
+       "text": "for requiring any person holding in stock, or engaged in the production, or in the business of buying or selling, of any essential commodity,―",
+       "pdf_page": 6,
+       "amendment_notes": [
+        "Subs. by Act 92 of 1976, s. 3, for cl. (f)."
+       ],
+       "children": [
+        {
+         "id": "essential-commodities-1955/s3/2/f/a",
+         "kind": "paragraph",
+         "number": "a",
+         "text": "to sell the whole or a specified part of the quantity held in stock or produced or received by him, or",
+         "pdf_page": 6
+        },
+        {
+         "id": "essential-commodities-1955/s3/2/f/b",
+         "kind": "paragraph",
+         "number": "b",
+         "text": "in the case of any such commodity which is likely to be produced or received by him, to sell the whole or a specified part of such commodity when produced or received by him, to the Central Government or a State Government or to an officer or agent of such Government or to a Corporation owned or controlled by such Government or to such other person or class of persons and in such circumstances as may be specified in the order.",
+         "pdf_page": 6
+        },
+        {
+         "id": "essential-commodities-1955/s3/2/f/explanation-1",
+         "kind": "explanation",
+         "number": "1",
+         "text": "An order made under this clause in relation to foodgrains, edible oilseeds or edible oils, may, having regard to the estimated production, in the concerned area, of such foodgrains, edible oilseeds and edible oils, fix the quantity to be sold by the producers in such area and may also fix, or provide for the fixation of, such quantity on a graded basis, having regard to the aggregate of the area held by, or under the cultivation of, the producers.",
+         "pdf_page": 6
+        },
+        {
+         "id": "essential-commodities-1955/s3/2/f/explanation-2",
+         "kind": "explanation",
+         "number": "2",
+         "text": "For the purpose of this clause, “production” with its grammatical variations and cognate expressions includes manufacture of edible oils and sugar;",
+         "pdf_page": 6
+        }
+       ]
+      },
+      {
+       "id": "essential-commodities-1955/s3/2/g",
+       "kind": "clause",
+       "number": "g",
+       "text": "for regulating or prohibiting any class of commercial or financial transactions relating to foodstuffs which, in the opinion of the authority making the order, are, or, if unregulated, are likely to be, detrimental to the public interest;",
+       "pdf_page": 6,
+       "amendment_notes": [
+        "The words “or cotton textiles” omitted by Act 54 of 2006, s. 4 (w.e.f. 12-2-2007)."
+       ]
+      },
+      {
+       "id": "essential-commodities-1955/s3/2/h",
+       "kind": "clause",
+       "number": "h",
+       "text": "for collecting any information or statistics with a view to regulating or prohibiting any of the aforesaid matters;",
+       "pdf_page": 6
+      },
+      {
+       "id": "essential-commodities-1955/s3/2/i",
+       "kind": "clause",
+       "number": "i",
+       "text": "for requiring persons engaged in the production, supply or distribution of or trade and commerce in, any essential commodity to maintain and produce for inspection such books, accounts and records relating to their business and to furnish such information relating thereto, as may be specified in the order;",
+       "pdf_page": 6,
+       "children": [
+        {
+         "id": "essential-commodities-1955/s3/2/i/ii",
+         "kind": "subclause",
+         "number": "ii",
+         "text": "for the grant or issue of licences, permits or other documents, the charging of fees therefore, the deposit of such sum, if any, as may be specified in the order as security for the due performance of the conditions of any such licence, permit or other document, the forfeiture of the sum so deposited or any part thereof for contravention of any such conditions, and the adjudication of such forfeiture by such authority as may be specified in the order;",
+         "pdf_page": 7,
+         "amendment_notes": [
+          "Ins. by Act 17 of 1961, s. 2."
+         ]
+        },
+        {
+         "id": "essential-commodities-1955/s3/2/i/j",
+         "kind": "subclause",
+         "number": "j",
+         "text": "for any incidental and supplementary matters, including, in particular, the entry, search or examination of premises, aircraft, vessels, vehicles or other conveyances and animals, and the seizure by a person authorised to make such entry, search or examination,—",
+         "pdf_page": 7,
+         "amendment_notes": [
+          "Subs. by Act 66 of 1971, s. 2, for cl. (j) (w.e.f. 23-12-1971)."
+         ],
+         "children": [
+          {
+           "id": "essential-commodities-1955/s3/2/i/j/i",
+           "kind": "paragraph",
+           "number": "i",
+           "text": "of any articles in respect of which such person has reason to believe that a contravention of the order has been, is being, or is about to be, committed and any packages, coverings or receptacles in which such articles are found;",
+           "pdf_page": 7
+          },
+          {
+           "id": "essential-commodities-1955/s3/2/i/j/ii",
+           "kind": "paragraph",
+           "number": "ii",
+           "text": "of any aircraft, vessel, vehicle or other conveyance or animal used in carrying such articles, if such person has reason to believe that such aircraft, vessel, vehicle or other conveyance or animal is liable to be forfeited under the provisions of this Act;",
+           "pdf_page": 7
+          },
+          {
+           "id": "essential-commodities-1955/s3/2/i/j/iii",
+           "kind": "paragraph",
+           "number": "iii",
+           "text": "of any books of accounts and documents which in the opinion of such person, may be useful for, or relevant to, any proceeding under this Act and the person from whose custody such books of accounts or documents are seized shall be entitled to make copies thereof or to take extracts therefrom in the presence of an officer having the custody of such books of accounts or documents.",
+           "pdf_page": 7,
+           "amendment_notes": [
+            "Subs. by Act 92 of 1976, s. 3, for sub-clause (iii)."
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "essential-commodities-1955/s3/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "Where any person sells any essential commodity in compliance with an order made with reference to clause (f) of sub-section (2), there shall be paid to him the price therefore as hereinafter provided,―",
+     "pdf_page": 7,
+     "children": [
+      {
+       "id": "essential-commodities-1955/s3/3/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "where the price can, consistently with the controlled price, if any, fixed under this section, be agreed upon, the agreed price;",
+       "pdf_page": 7
+      },
+      {
+       "id": "essential-commodities-1955/s3/3/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "where no such agreement can be reached, the price calculated with reference to the controlled price, if any;",
+       "pdf_page": 7
+      },
+      {
+       "id": "essential-commodities-1955/s3/3/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "where neither clause (a) nor clause (b) applies, the price calculated at the market rate prevailing in the locality at the date of sale.",
+       "pdf_page": 7
+      }
+     ]
+    },
+    {
+     "id": "essential-commodities-1955/s3/3a",
+     "kind": "subsection",
+     "number": "3A",
+     "pdf_page": 7,
+     "amendment_notes": [
+      "Ins. by Act 13 of 1957, s. 2 (w.e.f. 4-6-1957)."
+     ],
+     "children": [
+      {
+       "id": "essential-commodities-1955/s3/3a/i",
+       "kind": "subclause",
+       "number": "i",
+       "text": "If the Central Government is of opinion that it is necessary so to do for controlling the rise in prices, or preventing the hoarding, of any food-stuff in any locality, it may, by notification in the Official Gazette, direct that notwithstanding anything contained in sub-section (3), the price at which the food-stuff shall be sold in the locality in compliance with an order made with reference to clause (f) of sub-section (2) shall be regulated in accordance with the provisions of this sub-section.",
+       "pdf_page": 7
+      },
+      {
+       "id": "essential-commodities-1955/s3/3a/ii",
+       "kind": "subclause",
+       "number": "ii",
+       "text": "Any notification issued under this sub-section shall remain in force for such period not exceeding three months as may be specified in the notification.",
+       "pdf_page": 7
+      },
+      {
+       "id": "essential-commodities-1955/s3/3a/iii",
+       "kind": "subclause",
+       "number": "iii",
+       "text": "Where, after the issue of a notification under this sub-section, any person sells foodstuff of the kind specified therein and in the locality so specified, in compliance with an order made with reference to clause (f) of sub-section (2), there shall be paid to the seller as the price therefor―",
+       "pdf_page": 7,
+       "children": [
+        {
+         "id": "essential-commodities-1955/s3/3a/iii/a",
+         "kind": "paragraph",
+         "number": "a",
+         "text": "where the price can, consistently with the controlled price of the foodstuff, if any, fixed under this section, be agreed upon, the agreed price;",
+         "pdf_page": 7
+        },
+        {
+         "id": "essential-commodities-1955/s3/3a/iii/b",
+         "kind": "paragraph",
+         "number": "b",
+         "text": "where no such agreement can be reached, the price calculated with reference to the controlled price, if any;",
+         "pdf_page": 7
+        },
+        {
+         "id": "essential-commodities-1955/s3/3a/iii/c",
+         "kind": "paragraph",
+         "number": "c",
+         "text": "where neither clause (a) nor clause (b) applies, the price calculated with reference to average market rate prevailing in the locality during the period of three months immediately preceding the date of the notification.",
+         "pdf_page": 8
+        }
+       ]
+      },
+      {
+       "id": "essential-commodities-1955/s3/3a/iv",
+       "kind": "subclause",
+       "number": "iv",
+       "text": "For the purposes of sub-clause (c) of clause (iii), the average market rate prevailing in the locality shall be determined by an officer authorised by the Central Government in this behalf, with reference to the prevailing market rates for which published figures are available in respect of that locality or of a neighbouring locality; and the average market rate so determined shall be final and shall not be called in question in any court.",
+       "pdf_page": 8
+      }
+     ]
+    },
+    {
+     "id": "essential-commodities-1955/s3/3b",
+     "kind": "subsection",
+     "number": "3B",
+     "text": "Where any person is required, by an order made with reference to clause (f) of sub-section (2), to sell to the Central Government or a State Government or to an officer or agent of such Government or to a Corporation owned or controlled by such Government, any grade or variety of foodgrains, edible oilseeds or edible oils in relation to which no notification has been issued under sub-section (3A), or such notification having been issued, has ceased to be in force, there shall be paid to the person concerned, notwithstanding anything to the contrary contained in sub-section (3), an amount equal to the procurement price of such foodgrains, edible oilseeds or edible oils, as the case may be, specified by the State Government, with the previous approval of the Central Government having regard to―",
+     "pdf_page": 8,
+     "amendment_notes": [
+      "Subs. by Act 92 of 1976, s. 3, for sub-section (3B)."
+     ],
+     "children": [
+      {
+       "id": "essential-commodities-1955/s3/3b/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "the controlled price, if any, fixed under this section or by or under any other law for the time being in force for such grade or variety of foodgrains, edible oilseeds or edible oils;",
+       "pdf_page": 8
+      },
+      {
+       "id": "essential-commodities-1955/s3/3b/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "the general crop prospects;",
+       "pdf_page": 8
+      },
+      {
+       "id": "essential-commodities-1955/s3/3b/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "the need for making such grade or variety of foodgrains, edible oilseeds or edible oils available at reasonable prices to the consumers, particularly the vulnerable sections of the consumers; and",
+       "pdf_page": 8
+      },
+      {
+       "id": "essential-commodities-1955/s3/3b/d",
+       "kind": "clause",
+       "number": "d",
+       "text": "the recommendations, if any, of the Agricultural Prices Commission with regard to the price of the concerned grade or variety of foodgrains, edible oilseeds or edible oils.",
+       "pdf_page": 8
+      }
+     ]
+    },
+    {
+     "id": "essential-commodities-1955/s3/3c",
+     "kind": "subsection",
+     "number": "3C",
+     "text": "Where any producer is required by an order made with reference to clause (f) of sub-section (2) to sell any kind of sugar (whether to the Central Government or to a State Government or to an officer or agent of such Government or to any other person or class of persons) whether a notification was issued under sub-section (3A) or otherwise, then, notwithstanding anything contained in sub-section (3), there shall be paid to that producer only such amount as the Central Government may, by order, determine, having regard to—",
+     "pdf_page": 8,
+     "amendment_notes": [
+      "Subs. by Act 36 of 2009, s. 2, for sub-section (3C) and the Explanations (w.e.f. 1-10-2009)."
+     ],
+     "children": [
+      {
+       "id": "essential-commodities-1955/s3/3c/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "the fair and remunerative price, if any, determined by the Central Government as the price of sugarcane to be taken into account under this section;",
+       "pdf_page": 8
+      },
+      {
+       "id": "essential-commodities-1955/s3/3c/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "the manufacturing cost of sugar;",
+       "pdf_page": 8
+      },
+      {
+       "id": "essential-commodities-1955/s3/3c/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "the duty or tax, if any, paid or payable thereon; and",
+       "pdf_page": 8
+      },
+      {
+       "id": "essential-commodities-1955/s3/3c/d",
+       "kind": "clause",
+       "number": "d",
+       "text": "a reasonable return on the capital employed in the business of manufacturing of sugar:",
+       "pdf_page": 8
+      },
+      {
+       "id": "essential-commodities-1955/s3/3c/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that the Central Government may determine different prices, from time to time, for different areas or factories or varieties of sugar:",
+       "pdf_page": 8
+      },
+      {
+       "id": "essential-commodities-1955/s3/3c/proviso-2",
+       "kind": "proviso",
+       "text": "Provided further that where any provisional determination of price of levy sugar has been done in respect of sugar produced up to the sugar season 2008-2009, the final determination of price may be undertaken in accordance with the provisions of this sub-section as it stood immediately before the 1st day of October, 2009. Explanation I.— For the purposes of this sub-section,— (a) “fair and remunerative price” means the price of sugarcane determined by the Central Government under this section; (b) “manufacturing cost of sugar” means the net cost incurred on conversion of sugarcane into sugar including net cost of transportation of sugarcane from the purchase centre to the factory gate, to the extent it is borne by the producer; (c) “producer” means a person carrying on the business of manufacturing sugar; (d) “reasonable return on the capital employed” means the return on net fixed assets plus working capital of a producer in relation to manufacturing of sugar including procurement of sugarcane at a fair and remunerative price determined under this section.",
+       "pdf_page": 8,
+       "amendment_notes": [
+        "The existing Explanation numbered as Explanation I by Act 35 of 2010, s. 2 (w.e.f. 1-10-2009)."
+       ]
+      },
+      {
+       "id": "essential-commodities-1955/s3/3c/explanation-ii",
+       "kind": "explanation",
+       "number": "II",
+       "text": "For the removal of doubts, it is hereby declared that the expressions “fair and remunerative price” referred to in clause (a), “manufacturing cost of sugar” referred to in clause (b) and “reasonable return on the capital employed” referred to in clause (d), of this sub-section do not include the price paid or payable under any order or any enactment of any State Government and any price agreed to between the producer and the grower or a sugarcane growers’ co-operative society.",
+       "pdf_page": 9,
+       "amendment_notes": [
+        "Explanation IIins. by Act 35 of 2010, s. 2 (w.e.f. 1-10-2009)."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "essential-commodities-1955/s3/3d",
+     "kind": "subsection",
+     "number": "3D",
+     "text": "The Central Government may direct that no producer, importer or exporter shall sell or otherwise dispose of or deliver any kind of sugar or remove any kind of sugar from the bonded godowns of the factory in which it is produced, whether such godowns are situated within the premises of the factory or outside or from the warehouses of the importers or exporters, as the case may be except under and in accordance with the direction issued by the Government:",
+     "pdf_page": 9,
+     "amendment_notes": [
+      "Ins. by Act 37 of 2003, s. 2 (w.e.f.14-6-2009)."
+     ],
+     "children": [
+      {
+       "id": "essential-commodities-1955/s3/3d/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that this sub-section shall not affect the pledging of such sugar by any producer or importer in favour of any scheduled bank as defined in clause (e) of section 2 of the Reserve Bank of India Act, 1934 (2 of 1934) or any corresponding new bank constituted under section 3 of the Banking Companies (Acquisition and Transfer of Undertakings) Act, 1970 (5 of 1970), so, however, that no such hank shall sell the sugar pledged to it except under and in accordance with a direction issued by the Central Government.",
+       "pdf_page": 9
+      }
+     ]
+    },
+    {
+     "id": "essential-commodities-1955/s3/3e",
+     "kind": "subsection",
+     "number": "3E",
+     "text": "The Central Government may, from time to time, by general or special order, direct any producer or importer or exporter or recognised dealer or any class of producers or recognised dealers, to take action regarding production, maintenance of stocks, storage, sale, grading, packing, marking, weighment, disposal, delivery and distribution of any kind of sugar in the manner specified in the direction.",
+     "pdf_page": 9,
+     "children": [
+      {
+       "id": "essential-commodities-1955/s3/3e/explanation-1",
+       "kind": "explanation",
+       "text": "For the purposes of sub-section (3D) and this sub-section,― (a) “producer” means a person carrying on the business of manufacturing sugar; (b) “recognised dealer” means a person carrying on the business of purchasing, selling or distributing sugar; (c) “sugar” includes plantation white sugar, raw sugar and refined sugar, whether indigenously produced or imported.",
+       "pdf_page": 9
+      }
+     ]
+    },
+    {
+     "id": "essential-commodities-1955/s3/4",
+     "kind": "subsection",
+     "number": "4",
+     "text": "If the Central Government is of opinion that it is necessary so to do for maintaining or increasing the production and supply of an essential commodity, it may, by order, authorise any person (hereinafter referred to as an authorised controller) to exercise, with respect to the whole or any part of any such undertaking engaged in the production and supply of the commodity as may be specified in the order such functions of control as may be provided therein and so long as such order is in force with respect to any undertaking or part thereof,―",
+     "pdf_page": 9,
+     "children": [
+      {
+       "id": "essential-commodities-1955/s3/4/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "the authorised controller shall exercise his functions in accordance with any instructions given to him by the Central Government, so, however, that he shall not have any power to give any direction inconsistent with the provisions of any enactment or any instrument determining the functions of the persons in-charge of the management of the undertaking, except in so far as may be specifically provided by the order; and",
+       "pdf_page": 9
+      },
+      {
+       "id": "essential-commodities-1955/s3/4/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "the undertaking or part shall be carried on in accordance with any directions given by the authorised controller under the provisions of the order, and any person having any functions of management in relation to the undertaking or part shall comply with any such directions.",
+       "pdf_page": 10
+      }
+     ]
+    },
+    {
+     "id": "essential-commodities-1955/s3/5",
+     "kind": "subsection",
+     "number": "5",
+     "text": "An order made under this section shall,―",
+     "pdf_page": 10,
+     "children": [
+      {
+       "id": "essential-commodities-1955/s3/5/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "in the case of an order of a general nature or affecting a class of persons, be notified in the Official Gazette; and",
+       "pdf_page": 10
+      },
+      {
+       "id": "essential-commodities-1955/s3/5/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "in the case of an order directed to a specified individual be served on such individual―",
+       "pdf_page": 10,
+       "children": [
+        {
+         "id": "essential-commodities-1955/s3/5/b/i",
+         "kind": "subclause",
+         "number": "i",
+         "text": "by delivering or tendering it to that individual, or",
+         "pdf_page": 10
+        },
+        {
+         "id": "essential-commodities-1955/s3/5/b/ii",
+         "kind": "subclause",
+         "number": "ii",
+         "text": "if it cannot be so delivered or tendered, by affixing it on the outer door or some other conspicuous part of the premises in which that individual lives, and a written report thereof shall be prepared and witnessed by two persons living in the neighbourhood.",
+         "pdf_page": 10
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "essential-commodities-1955/s3/6",
+     "kind": "subsection",
+     "number": "6",
+     "text": "Every order made under this section by the Central Government or by any officer or authority of the Central Government shall be laid before both Houses of Parliament, as soon as may be, after it is made.",
+     "pdf_page": 10
+    }
+   ]
+  },
+  {
+   "id": "essential-commodities-1955/s4",
+   "kind": "section",
+   "number": "4",
+   "heading": "Imposition of duties on State Governments, etc",
+   "text": "An order made under section 3 may confer powers and impose duties upon the Central Government or the State Government or officers and authorities of Central Government or State Government, and may contain directions to any State Government or to officers and authorities thereof as to the exercise of any such powers or the discharge of any such duties.",
+   "pdf_page": 12
+  },
+  {
+   "id": "essential-commodities-1955/s5",
+   "kind": "section",
+   "number": "5",
+   "heading": "Delegation of powers",
+   "text": "The Central Government may, by notified order, direct that the power to make orders or issue notifications under section 3 shall, in relation to such matters and subject to such conditions, if any, as may be specified in the direction, be exercisable also by―",
+   "pdf_page": 12,
+   "amendment_notes": [
+    "Subs. by Act 66 of 1971, s. 3, for “the power to make orders under section 3” (w.e.f. 23-12-1971)."
+   ],
+   "children": [
+    {
+     "id": "essential-commodities-1955/s5/a",
+     "kind": "clause",
+     "number": "a",
+     "text": "such officer or authority subordinate to the Central Government; or",
+     "pdf_page": 12
+    },
+    {
+     "id": "essential-commodities-1955/s5/b",
+     "kind": "clause",
+     "number": "b",
+     "text": "such State Government or such officer or such authority subordinate to a State Government, as may be specified in the direction.",
+     "pdf_page": 12
+    }
+   ]
+  },
+  {
+   "id": "essential-commodities-1955/s6",
+   "kind": "section",
+   "number": "6",
+   "heading": "Effect of orders inconsistent with other enactments",
+   "text": "Any order made under section 3 shall have effect notwithstanding anything inconsistent therewith contained in any enactment other than this Act or any instrument having effect by virtue of any enactment other than this Act.",
+   "pdf_page": 12
+  },
+  {
+   "id": "essential-commodities-1955/s6a",
+   "kind": "section",
+   "number": "6A",
+   "heading": "Confiscation of essential commodity",
+   "pdf_page": 13,
+   "amendment_notes": [
+    "Ins. by Act 25 of 1966, s. 3 (w.e.f. 3-9-1966)."
+   ],
+   "children": [
+    {
+     "id": "essential-commodities-1955/s6a/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "Where any essential commodity is seized in pursuance of an order made under section 3 in relation thereto, a report of such seizure shall, without unreasonable delay, be made to the Collector of the district or the Presidency-town in which such essential commodity is seized and whether or not a prosecution is instituted for the contravention of such order, the Collector may, if he thinks it expedient so to do, direct the essential commodity so seized to be produced for inspection before him, and if he is satisfied that there has been a contravention of the order, may order confiscation of―",
+     "pdf_page": 13,
+     "amendment_notes": [
+      "S. 6A renumbered as sub-section (1) thereof by Act 92 of 1976, s. 4 (w.e.f. 2-9-1976).",
+      "Subs. by Act 36 of 1967, s. 4, for “foodgrains, edible oilseeds or edible oils are seized” (w.e.f. 30-12-1967).",
+      "Subs. by Act 92 of 1976, s. 4, for “it may be produced without any unreasonable delay, before” (w.e.f. 2-9-1976).",
+      "Subs. by Act 36 of 1967, s. 4, for “foodgrains, edible oilseeds or edible oils are seized” (w.e.f. 30-12-1967).",
+      "Subs. by s. 4, ibid., for “if satisfied” (w.e.f. 2-9-1976).",
+      "Subs. by Act 30 of 1974, s. 4, for “may order confiscation of the essential commodity so seized” (w.e.f. 22-6-1974)."
+     ],
+     "children": [
+      {
+       "id": "essential-commodities-1955/s6a/1/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "the essential commodity so seized;",
+       "pdf_page": 13
+      },
+      {
+       "id": "essential-commodities-1955/s6a/1/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "any package, covering or receptacle in which such essential commodity is found; and",
+       "pdf_page": 13
+      },
+      {
+       "id": "essential-commodities-1955/s6a/1/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "any animal, vehicle, vessel or other conveyance used in carrying such essential commodity:",
+       "pdf_page": 13
+      },
+      {
+       "id": "essential-commodities-1955/s6a/1/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that without prejudice to any action which may be taken under any other provision of this Act, no foodgrains or edible oilseeds seized in pursuance of an order made under section 3 in relation thereto from a producer shall, if the seized foodgrains or edible oilseeds have been produced by him, be confiscated under this section:",
+       "pdf_page": 13
+      },
+      {
+       "id": "essential-commodities-1955/s6a/1/proviso-2",
+       "kind": "proviso",
+       "text": "Provided further that in the case of any animal, vehicle, vessel or other conveyance used for the carriage of goods or passengers for hire, the owner of such animal, vehicle, vessel or other conveyance shall be given an option to pay, in lieu of its confiscation, a fine not exceeding the market price at the date of seizure of the essential commodity sought to be carried by such animal, vehicle, vessel or other conveyance.",
+       "pdf_page": 13,
+       "amendment_notes": [
+        "Ins. by Act 92 of 1976, s. 4."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "essential-commodities-1955/s6a/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "Where the Collector, on receiving a report of seizure or on inspection of any essential commodity under sub-section (1), is of the opinion that the essential commodity is subject to speedy and natural decay or it is otherwise expedient in the public interest so to do, he may―",
+     "pdf_page": 13,
+     "children": [
+      {
+       "id": "essential-commodities-1955/s6a/2/i",
+       "kind": "subclause",
+       "number": "i",
+       "text": "order the same to be sold at the controlled price, if any, fixed for such essential commodity under this Act or under any other law for the time being in force; or",
+       "pdf_page": 13
+      },
+      {
+       "id": "essential-commodities-1955/s6a/2/ii",
+       "kind": "subclause",
+       "number": "ii",
+       "text": "where no such price is fixed, order the same to be sold by public auction:",
+       "pdf_page": 13
+      },
+      {
+       "id": "essential-commodities-1955/s6a/2/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that in case of foodgrains, the Collector may, for its equitable distribution and availability at fair prices, order the same to be sold through fair price shops at the price fixed by the Central Government or by the State Government, as the case may be, for the retail sale of such foodgrains to the public.",
+       "pdf_page": 13
+      }
+     ]
+    },
+    {
+     "id": "essential-commodities-1955/s6a/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "Where any essential commodity is sold, as aforesaid the sale proceeds thereof, after deduction of the expenses of any such sale or auction or other incidental expenses relating thereto, shall―",
+     "pdf_page": 13,
+     "children": [
+      {
+       "id": "essential-commodities-1955/s6a/3/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "where no order or confiscation is ultimately passed by the Collector,",
+       "pdf_page": 13
+      },
+      {
+       "id": "essential-commodities-1955/s6a/3/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "where an order passed on appeal under sub-section (1) of section 6C so requires, or",
+       "pdf_page": 13
+      },
+      {
+       "id": "essential-commodities-1955/s6a/3/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "where in a prosecution instituted for the contravention of the order in respect of which an order of confiscation has been made under this section, the person concerned is acquitted, be paid to the owner thereof or the person from whom it is seized.",
+       "pdf_page": 13
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "essential-commodities-1955/s6b",
+   "kind": "section",
+   "number": "6B",
+   "heading": "Issue of showcause notice before confiscation of foodgrains, etc",
+   "pdf_page": 16,
+   "children": [
+    {
+     "id": "essential-commodities-1955/s6b/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "No order confiscating any essential commodity, package, covering, receptacle, animal, vehicle, vessel or other conveyance shall be made under section 6A unless the owner of such essential commodity package, covering, receptacle, animal, vehicle, vessel or other conveyance or the person from whom it is seized―",
+     "pdf_page": 16,
+     "amendment_notes": [
+      "S. 6B renumbered as sub-section (1) thereof by Act 30 of 1974, s. 5 (w.e.f. 22-6-1974).",
+      "Subs. by Act 36 of 1967, s. 5, for “any foodgrain, edible oilseeds or edible oils” (w.e.f. 30-12-1967).",
+      "Subs. by Act 30 of 1974, s. 5, for “essential commodity” (w.e.f. 22-6-1974).",
+      "Subs. by Act 36 of 1967, s. 5, for “any foodgrain, edible oilseeds or edible oils” (w.e.f. 30-12-1967).",
+      "Subs. by Act 36 of 1967, s. 5, for “they are seized” (w.e.f. 30-12-1967)."
+     ],
+     "children": [
+      {
+       "id": "essential-commodities-1955/s6b/1/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "is given a notice in writing informing him of the grounds on which it is proposed to confiscate the essential commodity package, covering, receptacle, animal, vehicle, vessel or other conveyance];",
+       "pdf_page": 16,
+       "amendment_notes": [
+        "Subs. by Act 30 of 1974, s. 5, for “essential commodity” (w.e.f. 22-6-1974)."
+       ]
+      },
+      {
+       "id": "essential-commodities-1955/s6b/1/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "is given an opportunity of making a presentation in wiring within such reasonable time as may be specified in the notice against the ground of confiscation; and",
+       "pdf_page": 16
+      },
+      {
+       "id": "essential-commodities-1955/s6b/1/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "is given a reasonable opportunity of being heard in the matter.]",
+       "pdf_page": 16
+      }
+     ]
+    },
+    {
+     "id": "essential-commodities-1955/s6b/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "Without prejudice to the provisions of sub-section (1), no order confiscating any animal, vehicle, vessel or other conveyance shall be made under section 6A if the owner of the animal, vehicle vessel or other conveyance proves to the satisfaction of the Collector that it was used in carrying the essential commodity without the knowledge or connivance of the owner himself, his agent, if any, and the person in charge of the animal, vehicle, vessel or other conveyance and that each of them had taken all reasonable and necessary precautions against such use.",
+     "pdf_page": 16,
+     "amendment_notes": [
+      "Ins. by Act 30 of 1974, s. 5 (w.e.f. 22-6-1974).)"
+     ]
+    },
+    {
+     "id": "essential-commodities-1955/s6b/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "No order confiscating any essential commodity, package covering, receptacle, animal, vehicle, vessel or other conveyance shall be invalid merely by reason of any defect or irregularity in the notice given under clause (a) of sub-section (1), if, in giving such notice, the provisions of that clause have been substantially complied with.",
+     "pdf_page": 16,
+     "amendment_notes": [
+      "Ins. by Act 92 of 1976, s. 5 (w.e.f. 2-9-1976)."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "essential-commodities-1955/s6c",
+   "kind": "section",
+   "number": "6C",
+   "heading": "Appeal",
+   "pdf_page": 17,
+   "children": [
+    {
+     "id": "essential-commodities-1955/s6c/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "Any person aggrieved by an order of confiscation under section 6A may, within one month from the date of the communication to him of such order, appeal to the State Government concerned and the state Government shall, after giving an opportunity to the appellant to be heard, pass such order as it may think fit, confirming, modifying or annulling the order appealed against.",
+     "pdf_page": 17
+    },
+    {
+     "id": "essential-commodities-1955/s6c/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "Where an order under section 6A is modified or annulled by the State Government, or where in a prosecution instituted for the contravention of the order in respect of which an order of confiscation has been made under section 6A, the person concerned is acquitted, and in either case it is not possible for any reason to return the essential commodity seized , such persons shall, except as provided by sub-section (3) of section 6A, be paid the price therefore as if the essential commodity, had been sold to the Government with reasonable interest calculated from the day of the seizure of the essential commodity ; and such price shall be determined―",
+     "pdf_page": 17,
+     "amendment_notes": [
+      "Subs. by Act 36 of 1967, s. 6, for “return the foodgrains or edible oilseeds or edible oils seized” (w.e.f. 30-12-1967).",
+      "Subs. by Act 92 of 1976, s. 6, for “such person shall be paid”.",
+      "Subs. by Act 36 of 1967, s. 6, for “as if the foodgrains, edible oilseeds or edible oils, as the case may be,” (w.e.f. 30- 12-1967).",
+      "Subs. by s. 6, ibid., for “articles” (w.e.f. 30-12-1967).",
+      "Subs. by s. 6, ibid., for “and such price shall be determined in accordance with the provisions of sub-section (3B) of section 3” (w.e.f. 30-12-1967)."
+     ],
+     "children": [
+      {
+       "id": "essential-commodities-1955/s6c/2/i",
+       "kind": "subclause",
+       "number": "i",
+       "text": "in the case of foodgrains, edible oilseeds or edible oils, in accordance with the provisions of sub-section (3B) of section 3;",
+       "pdf_page": 17
+      },
+      {
+       "id": "essential-commodities-1955/s6c/2/ii",
+       "kind": "subclause",
+       "number": "ii",
+       "text": "in the case of sugar, in accordance with the provisions of sub-section (3C) of section 3; and",
+       "pdf_page": 17
+      },
+      {
+       "id": "essential-commodities-1955/s6c/2/iii",
+       "kind": "subclause",
+       "number": "iii",
+       "text": "in the case of any other essential commodity, in accordance with the provisions of sub-section (3) of section 3. 1. Subs. by Act 18 of 1981, s. 5 for certain words (w.e.f. 1-9-1982). 2. Subs. by s. 5, ibid., for “such judicial authority” (w.e.f. 1-9-1981).",
+       "pdf_page": 17
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "essential-commodities-1955/s6d",
+   "kind": "section",
+   "number": "6D",
+   "heading": "Award of confiscation not to interfere with other punishments",
+   "text": "The award of any confiscation under this Act by the Collector shall not prevent the infliction of any punishment to which the person affected thereby is liable under this Act.]",
+   "pdf_page": 18
+  },
+  {
+   "id": "essential-commodities-1955/s6e",
+   "kind": "section",
+   "number": "6E",
+   "heading": "Bar of jurisdiction in certain cases",
+   "text": "Whenever any essential commodity is seized in pursuance of an order made under section 3 in relation thereto, or any package, covering or receptacle in which such essential commodity is found, or any animal, vehicle, vessel or other conveyance used in carrying such essential commodity is seized pending confiscation under section 6A, the Collector, or, as the case may be, the State Government concerned under section 6C shall have, and, notwithstanding anything to the contrary contained in any other law for the time being in force, any court, tribunal or other authority shall not have, jurisdiction to make orders with regard to the possession, delivery, disposal, release or distribution of such essential commodity, package, covering, receptacle, animal, vehicle, vessel or other conveyance.",
+   "pdf_page": 18,
+   "amendment_notes": [
+    "Subs. by Act 42 of 1986, s. 2, for section 6E (w.e.f. 9-9-1986)."
+   ]
+  },
+  {
+   "id": "essential-commodities-1955/s7",
+   "kind": "section",
+   "number": "7",
+   "heading": "Penalties",
+   "pdf_page": 19,
+   "children": [
+    {
+     "id": "essential-commodities-1955/s7/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "If any person contravenes any order made under section 3,―",
+     "pdf_page": 19,
+     "amendment_notes": [
+      "Subs. by Act 30 of 1974, s. 6, for sub-sections (1) and (2) (w.e.f. 22-6-1974)."
+     ],
+     "children": [
+      {
+       "id": "essential-commodities-1955/s7/1/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "he shall be punishable,―",
+       "pdf_page": 19,
+       "children": [
+        {
+         "id": "essential-commodities-1955/s7/1/a/i",
+         "kind": "subclause",
+         "number": "i",
+         "text": "in the case of an order made with reference to clause (h) or clause (i) of sub-section (2) of that section, with imprisonment for a term which may extend to one year and shall also be liable to fine, and",
+         "pdf_page": 19
+        },
+        {
+         "id": "essential-commodities-1955/s7/1/a/ii",
+         "kind": "subclause",
+         "number": "ii",
+         "text": "in the case of any other order, with imprisonment for a term which shall not be less than three months but which may extend to seven years and shall also be liable to fine:",
+         "pdf_page": 19
+        },
+        {
+         "id": "essential-commodities-1955/s7/1/a/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that the court may, for any adequate and special reasons to be mentioned in the judgment, impose a sentence of imprisonment for a term of less than three months;",
+         "pdf_page": 19
+        }
+       ]
+      },
+      {
+       "id": "essential-commodities-1955/s7/1/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "any property in respect of which the order has been contravened shall be forfeited to the Government;",
+       "pdf_page": 19
+      },
+      {
+       "id": "essential-commodities-1955/s7/1/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "any package, covering or receptacle in which the property is found and any animal, vehicle, vessel or other conveyance used in carrying the property shall, if the court so orders, be forfeited to the Government.",
+       "pdf_page": 19
+      }
+     ]
+    },
+    {
+     "id": "essential-commodities-1955/s7/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "If any person to whom a direction is given under clause (b) of sub-section (4) of section 3 fails to comply with the direction, he shall be punishable with imprisonment for a term which shall not be less than three months but which may extend to seven years and shall also be liable to fine:",
+     "pdf_page": 19,
+     "children": [
+      {
+       "id": "essential-commodities-1955/s7/2/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that the court may, for any adequate and special reasons to be mentioned in the judgment, impose a sentence of imprisonment for a term of less than three months.",
+       "pdf_page": 19
+      }
+     ]
+    },
+    {
+     "id": "essential-commodities-1955/s7/2a",
+     "kind": "subsection",
+     "number": "2A",
+     "text": "If any person convicted of an offence under sub-clause (ii) of clause (a) of sub-section (1) or under sub-section (2) is again convicted of an offence under the same provision, he shall be punishable with imprisonment for the second and for every subsequent offence for a term which shall not be less than six months but which may extend to seven years and shall also be liable to fine:",
+     "pdf_page": 19,
+     "children": [
+      {
+       "id": "essential-commodities-1955/s7/2a/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that the court may, for any adequate and special reasons to be mentioned in the judgment, impose a sentence of imprisonment for a term of less than six months.",
+       "pdf_page": 19
+      }
+     ]
+    },
+    {
+     "id": "essential-commodities-1955/s7/2b",
+     "kind": "subsection",
+     "number": "2B",
+     "text": "For the purposes of sub-sections (1), (2) and (2A), the fact that an offence under sub-clause (ii) of clause (a) of sub-section (1) or under sub-section (2) has caused no substantial harm to the general public or to any individual shall be an adequate and special reason for awarding a sentence of imprisonment for a term of less than three months or six months, as the case may be.",
+     "pdf_page": 19
+    },
+    {
+     "id": "essential-commodities-1955/s7/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "Where a person having been convicted of an offence under sub-section (1) is again convicted of an offence under that sub-section for contravention of an order in respect of an essential commodity, the court by which such person is convicted shall, in addition to any penalty which may be imposed on him under that sub-section, by order, direct that that person shall not carry on any business in that essential commodity for such period, not being less than six months, as may be specified by the Court in the Order.",
+     "pdf_page": 19,
+     "amendment_notes": [
+      "Ins. by Act 36 of 1967, s. 7 (w.e.f. 30-12-1967)."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "essential-commodities-1955/s7a",
+   "kind": "section",
+   "number": "7A",
+   "heading": "Power of Central Government to recover certain amounts as arrears of land revenue",
+   "pdf_page": 19,
+   "amendment_notes": [
+    "Ins. by Act 34 of 1984, s. 2 (w.e.f. 1-7-1984)."
+   ],
+   "children": [
+    {
+     "id": "essential-commodities-1955/s7a/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "Where any person, liable to―",
+     "pdf_page": 19,
+     "children": [
+      {
+       "id": "essential-commodities-1955/s7a/1/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "pay any amount in pursuance of any order made under section 3, or",
+       "pdf_page": 19
+      },
+      {
+       "id": "essential-commodities-1955/s7a/1/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "deposit any amount to the credit of any Account or Fund constituted by or in pursuance of any order made under that section, makes any default in paying or depositing the whole or any part of such amount, the amount in respect of which such default has been made shall [whether such order was made before or after the commencement of the Essential Commodities (Amendment) Act, 1984 (34 of 1984), and whether the liability of such person to pay or deposit such amount arose before or after such commencement] be recoverable by Government together with simple interest due thereon computed at the rate of fifteen per cent. per annum from the date of such default to the date of recovery of such amount, as an arrear of land revenue or as a public demand.",
+       "pdf_page": 19,
+       "amendment_notes": [
+        "Subs. by Act 42 of 1986, s. 3, for “six per cent.” (w.e.f. 8-9-1986).",
+        "Ins. by s. 3, ibid (w.e.f. 8-9-1986)."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "essential-commodities-1955/s7a/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "The amount recovered under sub-section (1) shall be dealt with in accordance with the order under which the liability to pay or deposit such amount arose.",
+     "pdf_page": 20
+    },
+    {
+     "id": "essential-commodities-1955/s7a/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "Notwithstanding anything contained in any other law for the time being in force or any contract to the contrary, no court, tribunal or other authority shall grant any injunction or make any order prohibiting or restraining any Government from recovering any amount as an arrear of land revenue or as a public demand in pursuance of the provisions of sub-section (1).",
+     "pdf_page": 20,
+     "amendment_notes": [
+      "Ins. by s. 3, ibid (w.e.f. 8-9-1986)."
+     ]
+    },
+    {
+     "id": "essential-commodities-1955/s7a/4",
+     "kind": "subsection",
+     "number": "4",
+     "text": "If any order, in pursuance of which any amount has been recovered by Government as an arrear of land revenue or as a public demand under sub-section (1) is declared by a competent court, after giving to the Government a reasonable opportunity of being heard, to be invalid, the Government shall refund the amount so recovered by it to the person from whom it was recovered, together with simple interest due thereon, computed at the rate of fifteen per cent. per annum, from the date of recovery of such amount to the date on which such refund is made.",
+     "pdf_page": 20,
+     "amendment_notes": [
+      "Ins. by s. 3, ibid (w.e.f. 8-9-1986).",
+      "Subs. by Act 42 of 1986, s. 3, for “six per cent.” (w.e.f. 8-9-1986)."
+     ]
+    },
+    {
+     "id": "essential-commodities-1955/s7a/explanation-1",
+     "kind": "explanation",
+     "text": "For the purposes of this section, “Government” means the Government by which the concerned order under section 3 was made or where such order was made by an officer or authority subordinate to any Government, that Government.",
+     "pdf_page": 20
+    }
+   ]
+  },
+  {
+   "id": "essential-commodities-1955/s8",
+   "kind": "section",
+   "number": "8",
+   "heading": "Attempts and abetment",
+   "text": "Any person who attempts to contravene, or abets a contravention of, any order made under section 3 shall be deemed to have contravened that order.",
+   "pdf_page": 20,
+   "children": [
+    {
+     "id": "essential-commodities-1955/s8/proviso-1",
+     "kind": "proviso",
+     "text": "Provided that where a person has abetted the contravention of any order for the purpose of procuring any essential commodity of the nature mentioned in sub-clause (iv-a) or sub-clause (v) of clause (a) of Section 2 for his own use or for the use of any member of his family or for the use of any person dependent on him, and not for the purpose of carrying on any business or trade in such essential commodity, the court may, notwithstanding anything contained in Section 7 and for reasons to be mentioned in the judgment, impose a sentence of fine only.",
+     "pdf_page": 20,
+     "amendment_notes": [
+      "Proviso added by Act 18 of 1981, s. 8 (w.e.f. 1-9-1982)."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "essential-commodities-1955/s9",
+   "kind": "section",
+   "number": "9",
+   "heading": "False statement",
+   "text": "If any person,―",
+   "pdf_page": 20,
+   "children": [
+    {
+     "id": "essential-commodities-1955/s9/i",
+     "kind": "subclause",
+     "number": "i",
+     "text": "when required by any order made under section 3 to make any statement or furnish any information, makes any statement or furnishes any information which is false in any material particular and which he knows or has reasonable cause to believe to be false, or does not believe to be true, or",
+     "pdf_page": 20
+    },
+    {
+     "id": "essential-commodities-1955/s9/ii",
+     "kind": "subclause",
+     "number": "ii",
+     "text": "makes any such statement as aforesaid in any book, account, record, declaration, return or other document which he is required by any such order to maintain or furnish, he shall be punishable with imprisonment for a term which may extend to five years or with fine, or with both.",
+     "pdf_page": 20,
+     "amendment_notes": [
+      "Subs. by Act 36 of 1967, s. 8, for “three years” (w.e.f. 30-12-1967)."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "essential-commodities-1955/s10",
+   "kind": "section",
+   "number": "10",
+   "heading": "Offences by companies",
+   "pdf_page": 21,
+   "children": [
+    {
+     "id": "essential-commodities-1955/s10/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "If the person contravening an order made under section 3 is a company, every person who, at the time the contravention was committed, was in charge of, and was responsible to, the company for the conduct of the business of the company as well as the company, shall be deemed to be guilty of the contravention and shall be liable to be proceeded against and punished accordingly:",
+     "pdf_page": 21,
+     "children": [
+      {
+       "id": "essential-commodities-1955/s10/1/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that nothing contained in this sub-section shall render any such person liable to any punishment if he proves that the contravention took place without his knowledge or that he exercised all due diligence to prevent such contravention.",
+       "pdf_page": 21
+      }
+     ]
+    },
+    {
+     "id": "essential-commodities-1955/s10/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "Notwithstanding anything contained in sub-section (1), where an offence under this Act has been committed by a company and it is proved that the offence has been committed with the consent or connivance of, or is attributable to any neglect on the part of, any director, manager, secretary or other officer of the company, such director, manager, secretary or other officer shall also be deemed to be guilty of that offence and shall be liable to be proceeded against and punished accordingly.",
+     "pdf_page": 21
+    },
+    {
+     "id": "essential-commodities-1955/s10/explanation-1",
+     "kind": "explanation",
+     "text": "For the purposes of this section,― (a) “company” means any body corporate, and includes a firm or other association of individuals; and (b) “director” in relation to a firm means a partner in the firm.",
+     "pdf_page": 21
+    }
+   ]
+  },
+  {
+   "id": "essential-commodities-1955/s10a",
+   "kind": "section",
+   "number": "10A",
+   "heading": "Offences to be cognizable",
+   "text": "Notwithstanding anything contained in the Code of Criminal Procedure, 1973 (2 of 1974) every offence punishable under this Act shall be “cognizable and non-bailable.",
+   "pdf_page": 21,
+   "amendment_notes": [
+    "Ins. by Act 36 of 1967, s. 9 (w.e.f. 30-12-1967).",
+    "Subs. by Act 30 of 1974, s. 7, for “the Code of Criminal Procedure, 1898 (5 of 1898)” (w.e.f. 22-6-1974).",
+    "Ins. by Act 18 of 1981, s. 9 (w.e.f. 1-9-1982)."
+   ]
+  },
+  {
+   "id": "essential-commodities-1955/s10aa",
+   "kind": "section",
+   "number": "10AA",
+   "heading": "Power to arrest",
+   "text": "Notwithstanding anything contained in the Code of Criminal Procedure, 1973 (2 of 1974), no officer below the rank of an officer in charge of a police station or any police officer authorised by him in this behalf in writing, shall arrest any person accused of committing an offence punishable under this Act.",
+   "pdf_page": 21,
+   "amendment_notes": [
+    "Ins. by Act 34 of 1993, s. 4 (w.e.f. 27-8-1992)."
+   ]
+  },
+  {
+   "id": "essential-commodities-1955/s10b",
+   "kind": "section",
+   "number": "10B",
+   "heading": "Power of court to publish name, place of business, etc., of companies convicted under the Act",
+   "pdf_page": 21,
+   "amendment_notes": [
+    "Ins. by Act 30 of 1974, s. 8 (w.e.f. 22-6-1974)."
+   ],
+   "children": [
+    {
+     "id": "essential-commodities-1955/s10b/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "Where any company is convicted under this Act, it shall be competent for the court convicting the company to cause the name and place of business of the company, nature of the contravention, the fact that the company has been so convicted and such other particulars as the court may consider to be appropriate in the circumstances of the case, to be published at the expense of the company in such newspapers or in such other manner as the court may direct.",
+     "pdf_page": 21
+    },
+    {
+     "id": "essential-commodities-1955/s10b/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "No publication under sub-section (1) shall be made until the period for preferring an appeal against the orders of the court has expired without any appeal having been preferred, or such an appeal, having been preferred, has been disposed of.",
+     "pdf_page": 21
+    },
+    {
+     "id": "essential-commodities-1955/s10b/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "The expenses of any publication under sub-section (1) shall be recoverable from the company as if it were a fine imposed by the court.",
+     "pdf_page": 21
+    },
+    {
+     "id": "essential-commodities-1955/s10b/explanation-1",
+     "kind": "explanation",
+     "text": "For the purposes of this section, “company” has the meaning assigned to it in clause (a) of the Explanation of section 10.",
+     "pdf_page": 21
+    }
+   ]
+  },
+  {
+   "id": "essential-commodities-1955/s10c",
+   "kind": "section",
+   "number": "10C",
+   "heading": "Presumption of culpable mental state",
+   "pdf_page": 21,
+   "children": [
+    {
+     "id": "essential-commodities-1955/s10c/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "In any prosecution for any offence under this Act which requires a culpable mental state on the part of the accused, the court shall presume the existence of such mental state but it shall be a defence for the accused to prove the fact that he had no such mental state with respect to the act charged as an offence in that prosecution.",
+     "pdf_page": 21
+    },
+    {
+     "id": "essential-commodities-1955/s10c/explanation-1",
+     "kind": "explanation",
+     "text": "In this section, “culpable mental state” includes intention, motive, knowledge of a fact and the belief in, or reason to believe, a fact.",
+     "pdf_page": 21
+    },
+    {
+     "id": "essential-commodities-1955/s10c/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "For the purposes of this section, a fact is said to be proved only when the court believes it to exist beyond reasonable doubt and not merely when its existence is established by a preponderance of probability.",
+     "pdf_page": 21
+    }
+   ]
+  },
+  {
+   "id": "essential-commodities-1955/s11",
+   "kind": "section",
+   "number": "11",
+   "heading": "Cognizance of offences",
+   "text": "No Court shall take cognizance of any offence punishable under this Act except on a report in writing of the facts constituting such offence made by a person who is a public servant as defined in section 21 of the Indian Penal Code (45 of I860) or any person aggrieved or any recognised consumer association, whether such person is a member of that association or not.",
+   "pdf_page": 21,
+   "amendment_notes": [
+    "Ins. by Act 73 of 1986, s. 2 (w.e.f. 1-5-1987)."
+   ],
+   "children": [
+    {
+     "id": "essential-commodities-1955/s11/explanation-1",
+     "kind": "explanation",
+     "text": "For the purposes of this section and section 12AA, “recognised consumer association” means a voluntary consumer association registered under the Companies Act, 1956 (1 of 1956) or any other law for the time being in force.",
+     "pdf_page": 21,
+     "amendment_notes": [
+      "Added by s. 2, ibid. (w.e.f. 1-5-1987)."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "essential-commodities-1955/s12",
+   "kind": "section",
+   "number": "12",
+   "heading": "Special provision regarding fine",
+   "text": "Notwithstanding anything contained in section 29 of the Code of Criminal Procedure, 1973 (2 of 1974), it shall be lawful for any Metropolitan Magistrate, or any Judicial Magistrate of the first class specially empowered by the State Government in this behalf, to pass a sentence of fine exceeding five thousand rupees on any person convicted of contravening any order made under section 3.",
+   "pdf_page": 22,
+   "amendment_notes": [
+    "Subs. by Act 30 of 1974, s. 9 (w.e.f. 22-6-1974)."
+   ]
+  },
+  {
+   "id": "essential-commodities-1955/s12a",
+   "kind": "section",
+   "number": "12A",
+   "heading": "Power to try summarily",
+   "pdf_page": 22,
+   "amendment_notes": [
+    "Ins. by Act 47 of 1964, s. 2."
+   ],
+   "children": [
+    {
+     "id": "essential-commodities-1955/s12a/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "If the Central Government is of opinion that a situation has arisen where, in the interests of production, supply or distribution of any essential commodity not being an essential commodity referred to in clause (a) of sub-section (2) or trade or commerce therein and other relevant considerations, it is necessary that the contravention of any order made under section 3 in relation to such essential commodity should be tried summarily, the Central Government may, by notification in the Official Gazette specify such order to be a special order for purposes of summary trial under this section, and every such notification shall be laid, as soon as may be after it is issued, before both Houses of Parliament:",
+     "pdf_page": 22,
+     "amendment_notes": [
+      "Subs. by Act 30 of 1974, s. 10, for “any essential commodity” (w.e.f. 22-6-1974)."
+     ],
+     "children": [
+      {
+       "id": "essential-commodities-1955/s12a/1/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that― (a) every such notification issued after the commencement of the Essential Commodities (Amendment) Act, 1971, shall, unless sooner rescinded, cease to operate at the expiration of two years after the publication of such notification in the Official Gazette; (b) every such notification in force immediately before such commencement shall, unless sooner rescinded, cease to operate at the expiration of two years after such commencement:",
+       "pdf_page": 22,
+       "amendment_notes": [
+        "The Proviso added by Act 66 of 1971, s. 5 (w.e.f. 23-12-1971)."
+       ]
+      },
+      {
+       "id": "essential-commodities-1955/s12a/1/proviso-2",
+       "kind": "proviso",
+       "text": "Provided further that nothing in the foregoing proviso shall affect any case relating to the contravention of a special order specified in any such notification if proceedings by way of summary trial have commenced before that notification is rescinded or ceases to operate and the provisions of this section shall continue to apply to that case as if that notification had not been rescinded or had not ceased to operate.",
+       "pdf_page": 22
+      }
+     ]
+    },
+    {
+     "id": "essential-commodities-1955/s12a/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "Notwithstanding anything contained in the Code of Criminal Procedure, 1973 (2 of 1974) all offences relating to―",
+     "pdf_page": 22,
+     "amendment_notes": [
+      "Subs. by Act 30 of 1974, s. 10, for sub-section (2) (w.e.f. 22-6-1974)."
+     ],
+     "children": [
+      {
+       "id": "essential-commodities-1955/s12a/2/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "the contravention of an order made under section 3 with respect to―",
+       "pdf_page": 22,
+       "amendment_notes": [
+        "Sub-clause (i) omitted by Act 54 of 2006, s. 5 (w.e.f. 12-2-2007)."
+       ],
+       "children": [
+        {
+         "id": "essential-commodities-1955/s12a/2/a/ii",
+         "kind": "subclause",
+         "number": "ii",
+         "text": "foodstuffs, including edible oilseeds and oil; or",
+         "pdf_page": 22
+        },
+        {
+         "id": "essential-commodities-1955/s12a/2/a/iii",
+         "kind": "subclause",
+         "number": "iii",
+         "text": "drugs; and",
+         "pdf_page": 22
+        }
+       ]
+      },
+      {
+       "id": "essential-commodities-1955/s12a/2/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "where any notification issued under sub-section (1) in relation to a special order is in force, the contravention of such special order, shall be tried in a summary way by a Judicial Magistrate of the first class specially empowered in this behalf by the State Government or by a Metropolitan Magistrate and the provisions of sections 262 to 265 (both inclusive) of the said Code shall, as far as may be, apply to such trial:",
+       "pdf_page": 22
+      },
+      {
+       "id": "essential-commodities-1955/s12a/2/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that, in the case of any conviction in a summary trial under this section, it shall be lawful for the Magistrate to pass a sentence of imprisonment for a term not exceeding one year:",
+       "pdf_page": 22
+      },
+      {
+       "id": "essential-commodities-1955/s12a/2/proviso-2",
+       "kind": "proviso",
+       "text": "Provided further that when at the commencement of, or in the course of, a summary trial under this section, it appears to the Magistrate that the nature of the case is such that a sentence of imprisonment for a term exceeding one year may have to be passed or that it is, for any other reason, undesirable to try the case summarily, the Magistrate shall, after hearing the parties, record an order to that effect and thereafter recall any witnesses who may have been examined and proceed to hear or re-hear the case in the manner provided by the said Code.",
+       "pdf_page": 23
+      }
+     ]
+    },
+    {
+     "id": "essential-commodities-1955/s12a/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "Notwithstanding anything to the contrary contained in the Code of Criminal Procedure, 1973 (2 of 1974), there shall be no appeal by a convicted person in any case tried summarily under this section in which the Magistrate passes a sentence of imprisonment not exceeding one month, and of fine not exceeding two thousand rupees, whether or not any order of forfeiture of property or an order under section 452 of the said Code is made in addition to such sentences, but an appeal shall lie where any sentence in excess of the aforesaid limits is passed by the Magistrate.",
+     "pdf_page": 23,
+     "amendment_notes": [
+      "Subs. by Act 30 of 1974, s. 10, for “the Code of Criminal Procedure, 1898 (5 of 1898)” (w.e.f. 22-6-1974).",
+      "Subs. by s. 10, ibid., for “or of fine not exceeding two thousand rupees, or both” (w.e.f. 22-6-1974).",
+      "Subs. by s. 10, ibid., for “section 517” (w.e.f. 22-6-1974).",
+      "The words “of imprisonment or fine” omitted by s. 10, ibid. (w.e.f. 22-6-1974)."
+     ]
+    },
+    {
+     "id": "essential-commodities-1955/s12a/4",
+     "kind": "subsection",
+     "number": "4",
+     "text": "All cases relating to the contravention of an order referred to in clause (a) of sub-section (2), not being a special order, and pending before a Magistrate immediately before the commencement of the Essential Commodities (Amendment) Act, 1974 (30 of 1974), and, where any notification is issued under sub-section (1) in relation to a special order, all cases relating to the contravention of such special order and pending before a Magistrate immediately before the date of the issue of such notification, shall, if no witnesses have been examined before such commencement or the said date, as the case may be, be tried in a summary way under this section, and if any such case is pending before a Magistrate who is not competent to try the same in a summary way under this section, it shall be forwarded to a Magistrate so competent.",
+     "pdf_page": 23,
+     "amendment_notes": [
+      "Subs. by s. 10, ibid., for sub-section (4) (w.e.f. 22-6-1974)."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "essential-commodities-1955/s12b",
+   "kind": "section",
+   "number": "12B",
+   "heading": "Grant of injunction, etc., by civil courts",
+   "text": "No civil court shall grant an injunction or make any order for any other relief, against the Central Government or any State Government or a Public officer in respect of any Act done or purporting to be done by such Government, or such officer in his official capacity, under this Act or any order made thereunder, until after notice of the application for such injunction or other relief has been given to such Government or officer.",
+   "pdf_page": 23,
+   "amendment_notes": [
+    "Ins by s. 11, ibid. (w.e.f. 22-6-1974)."
+   ]
+  },
+  {
+   "id": "essential-commodities-1955/s13",
+   "kind": "section",
+   "number": "13",
+   "heading": "Presumption as to orders",
+   "text": "Where an order purports to have been made and signed by an authority in exercise of any power conferred by or under this Act, a court shall presume that such order was so made by that authority within the meaning of the Indian Evidence Act, 1872 (1 of 1872).",
+   "pdf_page": 23
+  },
+  {
+   "id": "essential-commodities-1955/s14",
+   "kind": "section",
+   "number": "14",
+   "heading": "Burden of proof in certain cases",
+   "text": "Where a person is prosecuted for contravening any order made under section 3 which prohibits him from doing any act or being in possession of a thing without lawful authority or without a permit, licence or other document, the burden of proving that he has such authority, permit, licence or other document shall be on him.",
+   "pdf_page": 23
+  },
+  {
+   "id": "essential-commodities-1955/s15",
+   "kind": "section",
+   "number": "15",
+   "heading": "Protection of action taken under Act",
+   "pdf_page": 23,
+   "children": [
+    {
+     "id": "essential-commodities-1955/s15/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "No suit, prosecution or other legal proceeding shall lie against any person for anything which is in good faith done or intended to be done in pursuance of any order made under section 3.",
+     "pdf_page": 23
+    },
+    {
+     "id": "essential-commodities-1955/s15/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "No suit or other legal proceeding shall lie against the Government for any damage caused or likely to be caused by anything which is in good faith done or intended to be done in pursuance of any order made under section 3.",
+     "pdf_page": 23
+    }
+   ]
+  },
+  {
+   "id": "essential-commodities-1955/s15a",
+   "kind": "section",
+   "number": "15A",
+   "heading": "Prosecution of public servants",
+   "text": "Where any person who is a public servant is accused of any offence alleged to have been committed by him while acting or purporting to act in the discharge of his duty in pursuance of an order made under section 3, no court shall take cognizance of such offence except with the previous sanction―",
+   "pdf_page": 24,
+   "amendment_notes": [
+    "Ins. by Act 92 of 1976, s. 8 (w.e.f. 2-9-1976)."
+   ],
+   "children": [
+    {
+     "id": "essential-commodities-1955/s15a/a",
+     "kind": "clause",
+     "number": "a",
+     "text": "of the Central Government, in the case of a person who is employed or, as the case may be, was at the time of commission of the alleged offence employed, in connection with the affairs of the Union;",
+     "pdf_page": 24
+    },
+    {
+     "id": "essential-commodities-1955/s15a/b",
+     "kind": "clause",
+     "number": "b",
+     "text": "of the State Government, in the case of a person who is employed or, as the case may be, was at the time of commission of the alleged offence employed, in connection with the affairs of the State.",
+     "pdf_page": 24
+    }
+   ]
+  },
+  {
+   "id": "essential-commodities-1955/s16",
+   "kind": "section",
+   "number": "16",
+   "heading": "Repeals and savings",
+   "pdf_page": 24,
+   "children": [
+    {
+     "id": "essential-commodities-1955/s16/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "The following laws are hereby repealed:―",
+     "pdf_page": 24,
+     "children": [
+      {
+       "id": "essential-commodities-1955/s16/1/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "the Essential Commodities Ordinance, 1955 (1 of 1955);",
+       "pdf_page": 24
+      },
+      {
+       "id": "essential-commodities-1955/s16/1/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "any other law in force in any State immediately before the commencement of this Act in so far as such law controls or authorises the control of the production, supply and distribution of, and trade and commerce in, any essential commodity.",
+       "pdf_page": 24
+      }
+     ]
+    },
+    {
+     "id": "essential-commodities-1955/s16/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "Notwithstanding such repeal, any order made or deemed to be made by any authority whatsoever, under any law repealed hereby and in force immediately before the commencement of this Act, shall, in so far as such order may be made under this Act, be deemed to be made under this Act and continue in force, and accordingly any appointment made, licence or permit granted or direction issued under any such order and in force immediately before such commencement shall continue in force until and unless it is superseded by any appointment made, licence or permit granted or direction issued under this Act.",
+     "pdf_page": 24
+    },
+    {
+     "id": "essential-commodities-1955/s16/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "The provision of sub-section (2) shall be without prejudice to the provision contained in section 6 of the General Clauses Act, 1897 (10 of 1897), which shall also apply to the repeal of the Ordinance or other law referred to in sub-section (1) as if such Ordinance or other law had been an enactment.",
+     "pdf_page": 24
+    }
+   ]
+  },
+  {
+   "id": "essential-commodities-1955/sch1",
+   "kind": "schedule",
+   "text": "(See section 2A) ESSENTIAL COMMODITIES",
+   "pdf_page": 25,
+   "children": [
+    {
+     "id": "essential-commodities-1955/sch1/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "drugs.",
+     "pdf_page": 25,
+     "children": [
+      {
+       "id": "essential-commodities-1955/sch1/1/explanation-1",
+       "kind": "explanation",
+       "text": "For the purposes of this Schedule, “drugs” has the meaning assigned to it in clause (b) of section 3 of the Drugs and Cosmetics Act, 1940 (23 o 1940);",
+       "pdf_page": 25
+      }
+     ]
+    },
+    {
+     "id": "essential-commodities-1955/sch1/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "fertilizer, whether inorganic, organic or mixed;",
+     "pdf_page": 25
+    },
+    {
+     "id": "essential-commodities-1955/sch1/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "foodstuffs, including edible oilseeds and oils;",
+     "pdf_page": 25
+    },
+    {
+     "id": "essential-commodities-1955/sch1/4",
+     "kind": "subsection",
+     "number": "4",
+     "text": "hank yarn made wholly from cotton;",
+     "pdf_page": 25
+    },
+    {
+     "id": "essential-commodities-1955/sch1/5",
+     "kind": "subsection",
+     "number": "5",
+     "text": "petroleum and petroleum products;",
+     "pdf_page": 25
+    },
+    {
+     "id": "essential-commodities-1955/sch1/6",
+     "kind": "subsection",
+     "number": "6",
+     "text": "raw jute andjute textiles;",
+     "pdf_page": 25
+    },
+    {
+     "id": "essential-commodities-1955/sch1/7",
+     "kind": "subsection",
+     "number": "7",
+     "pdf_page": 25,
+     "children": [
+      {
+       "id": "essential-commodities-1955/sch1/7/i",
+       "kind": "subclause",
+       "number": "i",
+       "text": "seeds of food-crops and seeds of fruits and vegetables;",
+       "pdf_page": 25
+      },
+      {
+       "id": "essential-commodities-1955/sch1/7/ii",
+       "kind": "subclause",
+       "number": "ii",
+       "text": "seeds of cattle fodder; and",
+       "pdf_page": 25
+      },
+      {
+       "id": "essential-commodities-1955/sch1/7/iii",
+       "kind": "subclause",
+       "number": "iii",
+       "text": "jute seeds.",
+       "pdf_page": 25
+      },
+      {
+       "id": "essential-commodities-1955/sch1/7/iv",
+       "kind": "subclause",
+       "number": "iv",
+       "text": "cotton seed.",
+       "pdf_page": 25,
+       "amendment_notes": [
+        "Ins. by S.O. 2988(E), dated 22nd December, 2010."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "essential-commodities-1955/sch1/8",
+     "kind": "subsection",
+     "number": "8",
+     "text": "masks (2ply & 3ply surgical masks, N95 masks) & hand sanitizers.",
+     "pdf_page": 25,
+     "amendment_notes": [
+      "Added by Notification No. S.O. 1087(E) (w.e.f. 13-3-2020)."
+     ]
+    }
+   ]
+  }
+ ]
+}

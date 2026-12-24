@@ -197,14 +197,21 @@ def citation_label(cite_as: str, path: tuple[Provision, ...]) -> str:
     """The way a lawyer would write it: "BNS s. 103(1), proviso".
 
     ``path`` runs from the top of the Act down to the cited provision. Chapters and parts are
-    left out, because section numbers are unique without them.
+    left out, because section numbers are unique without them. Inside a schedule they are not, so
+    a part of a schedule is kept.
     """
     skipped = {ProvisionKind.PART, ProvisionKind.CHAPTER, ProvisionKind.HEADING}
-    parts = [p for p in path if p.kind not in skipped] or [path[-1]]
+    in_schedule = path[0].kind == ProvisionKind.SCHEDULE
+    parts = [
+        p for p in path if p.kind not in skipped or (in_schedule and p.kind == ProvisionKind.PART)
+    ] or [path[-1]]
     label = cite_as
     for index, part in enumerate(parts):
         separator = " " if index == 0 else ", "
-        if part.kind in _BRACKETED and part.number:
+        if part.kind == ProvisionKind.PART and (part.heading or "").startswith("List "):
+            # The Constitution's Seventh Schedule has three lists, each numbered from 1.
+            label += f"{separator}List {part.number or ''}".rstrip()
+        elif part.kind in _BRACKETED and part.number:
             label += f"({part.number})"
         elif part.kind in _PREFIX:
             label += f"{separator}{_PREFIX[part.kind]}{part.number or ''}".rstrip()

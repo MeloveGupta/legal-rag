@@ -1,0 +1,4602 @@
+{
+ "id": "indian-ports-2025",
+ "title": "The Indian Ports Act, 2025",
+ "cite_as": "Indian Ports Act, 2025",
+ "aliases": [
+  "Indian Ports Act",
+  "Ports Act"
+ ],
+ "act_number": "27 of 2025",
+ "year": 2025,
+ "status": "in_force",
+ "in_force_from": "2026-04-01",
+ "source": {
+  "url": "https://indiacode.gov.in/server/api/core/bitstreams/c192e24d-957f-46db-b860-673f86140c30/content",
+  "publisher": "India Code, Legislative Department, Government of India",
+  "sha256": "287f44ae320a1fd5819da4549ed9134fe6027555abe9d5462c7e47bc531307a7",
+  "retrieved_on": "2026-12-24"
+ },
+ "printed_contents": [
+  {
+   "number": "1",
+   "heading": "Short title, commencement and application"
+  },
+  {
+   "number": "2",
+   "heading": "Definitions"
+  },
+  {
+   "number": "3",
+   "heading": "Establishment of Council"
+  },
+  {
+   "number": "4",
+   "heading": "Powers of Chairperson"
+  },
+  {
+   "number": "5",
+   "heading": "Vacancies, etc., not to invalidate proceedings of Council"
+  },
+  {
+   "number": "6",
+   "heading": "Functions of Council"
+  },
+  {
+   "number": "7",
+   "heading": "Employees of Council"
+  },
+  {
+   "number": "8",
+   "heading": "Grants by Central Government"
+  },
+  {
+   "number": "9",
+   "heading": "Delegation of powers of Council"
+  },
+  {
+   "number": "10",
+   "heading": "Port operations"
+  },
+  {
+   "number": "11",
+   "heading": "Notification of new port and alteration of port limits"
+  },
+  {
+   "number": "12",
+   "heading": "Adherence to national perspective plan and guidelines issued by Council"
+  },
+  {
+   "number": "13",
+   "heading": "Establishment of State Maritime Board"
+  },
+  {
+   "number": "14",
+   "heading": "Transfer of assets and liabilities, etc"
+  },
+  {
+   "number": "15",
+   "heading": "Functions of State Maritime Board"
+  },
+  {
+   "number": "16",
+   "heading": "Resolution of disputes"
+  },
+  {
+   "number": "17",
+   "heading": "Civil court not to have jurisdiction"
+  },
+  {
+   "number": "18",
+   "heading": "Appointment of conservator, harbour master and other port officers"
+  },
+  {
+   "number": "19",
+   "heading": "Powers of conservator to issue directions"
+  },
+  {
+   "number": "20",
+   "heading": "Removal of obstructions within port limits"
+  },
+  {
+   "number": "21",
+   "heading": "Power to specify restrictions on activities within port limits"
+  },
+  {
+   "number": "22",
+   "heading": "Fouling of moorings"
+  },
+  {
+   "number": "23",
+   "heading": "Power to board vessels and enter buildings"
+  },
+  {
+   "number": "24",
+   "heading": "Appointment and powers of health officer and prevention of contagious diseases"
+  },
+  {
+   "number": "25",
+   "heading": "Indemnity of Government against act or default of port officers or pilot"
+  },
+  {
+   "number": "26",
+   "heading": "Damage to property of port"
+  },
+  {
+   "number": "27",
+   "heading": "Warping"
+  },
+  {
+   "number": "28",
+   "heading": "Master to take order to extinguish fire"
+  },
+  {
+   "number": "29",
+   "heading": "Offences in connection with safety of vessels, etc"
+  },
+  {
+   "number": "30",
+   "heading": "Unauthorised person not to search for lost stores"
+  },
+  {
+   "number": "31",
+   "heading": "Injuring banks or shores of port prohibited"
+  },
+  {
+   "number": "32",
+   "heading": "Moving of vessels without pilot or permission of harbour master or port officer"
+  },
+  {
+   "number": "33",
+   "heading": "Port officer to co-operate in manoeuvres for defence of port"
+  },
+  {
+   "number": "34",
+   "heading": "Authority and Director-General to regulate certain activities"
+  },
+  {
+   "number": "35",
+   "heading": "Definitions"
+  },
+  {
+   "number": "36",
+   "heading": "Reception facilities"
+  },
+  {
+   "number": "37",
+   "heading": "Direction to provide adequate reception facilities"
+  },
+  {
+   "number": "38",
+   "heading": "Port waste reception and handling plans"
+  },
+  {
+   "number": "39",
+   "heading": "Advance waste notice"
+  },
+  {
+   "number": "40",
+   "heading": "Delivery of vessel-generated waste"
+  },
+  {
+   "number": "41",
+   "heading": "Charges for vessel-generated waste"
+  },
+  {
+   "number": "42",
+   "heading": "Audit of ports"
+  },
+  {
+   "number": "43",
+   "heading": "Maintenance of information on portal"
+  },
+  {
+   "number": "44",
+   "heading": "Measures for prevention or containment of pollution"
+  },
+  {
+   "number": "45",
+   "heading": "Directions for securing compliance"
+  },
+  {
+   "number": "46",
+   "heading": "Levy of fees and other charges"
+  },
+  {
+   "number": "47",
+   "heading": "Port tariff"
+  },
+  {
+   "number": "48",
+   "heading": "Receipt of fees or other charges"
+  },
+  {
+   "number": "49",
+   "heading": "Owner, agent or master to report arrival"
+  },
+  {
+   "number": "50",
+   "heading": "Detention and sale on refusal to pay fees or other charges"
+  },
+  {
+   "number": "51",
+   "heading": "Grant of port-clearance"
+  },
+  {
+   "number": "52",
+   "heading": "Master not to evade payment of fees or other charges"
+  },
+  {
+   "number": "53",
+   "heading": "Offences and penalties"
+  },
+  {
+   "number": "53A",
+   "heading": "Compounding of certain offences"
+  },
+  {
+   "number": "54",
+   "heading": "Authority for imposition of penalty and procedure therefor"
+  },
+  {
+   "number": "55",
+   "heading": "Cognizance of offences"
+  },
+  {
+   "number": "56",
+   "heading": "Penalty for wilful failure to comply with orders of Dispute Resolution Committee"
+  },
+  {
+   "number": "57",
+   "heading": "Penalty for failure to furnish information, etc"
+  },
+  {
+   "number": "58",
+   "heading": "Recovery of fine or penalty"
+  },
+  {
+   "number": "59",
+   "heading": "Recovery of expenses and damages"
+  },
+  {
+   "number": "60",
+   "heading": "Cost of distress"
+  },
+  {
+   "number": "61",
+   "heading": "Magistrate to determine amount to be levied in case of dispute"
+  },
+  {
+   "number": "62",
+   "heading": "Place of trial and jurisdiction"
+  },
+  {
+   "number": "63",
+   "heading": "Offences by companies"
+  },
+  {
+   "number": "64",
+   "heading": "Service of documents"
+  },
+  {
+   "number": "65",
+   "heading": "Hoisting unlawful colours in port"
+  },
+  {
+   "number": "66",
+   "heading": "Emergency preparedness and response plan"
+  },
+  {
+   "number": "67",
+   "heading": "Reporting of incident"
+  },
+  {
+   "number": "68",
+   "heading": "Shore based welfare services for seafarers"
+  },
+  {
+   "number": "69",
+   "heading": "Port community system and vessel traffic service"
+  },
+  {
+   "number": "70",
+   "heading": "Order for securing compliance"
+  },
+  {
+   "number": "71",
+   "heading": "Prior clearance"
+  },
+  {
+   "number": "72",
+   "heading": "Obligations of ports under international conventions"
+  },
+  {
+   "number": "73",
+   "heading": "Notification of mega port"
+  },
+  {
+   "number": "74",
+   "heading": "Chairperson, members, officers and employees of Council, etc., to be public servants"
+  },
+  {
+   "number": "75",
+   "heading": "Application of certain laws"
+  },
+  {
+   "number": "76",
+   "heading": "Power of Central Government to make rules"
+  },
+  {
+   "number": "77",
+   "heading": "Power of State Government to make rules"
+  },
+  {
+   "number": "78",
+   "heading": "Power of Central Government to make rules in consultation with State Governments"
+  },
+  {
+   "number": "79",
+   "heading": "Power of Council to make regulations"
+  },
+  {
+   "number": "80",
+   "heading": "Power of Council to issue guidelines"
+  },
+  {
+   "number": "81",
+   "heading": "Laying of rules and regulations before Parliament and State Legislature"
+  },
+  {
+   "number": "82",
+   "heading": "Protection of action taken in good faith"
+  },
+  {
+   "number": "83",
+   "heading": "Power to amend Second Schedule"
+  },
+  {
+   "number": "84",
+   "heading": "Power to remove difficulties"
+  },
+  {
+   "number": "85",
+   "heading": "Repeal and savings"
+  }
+ ],
+ "provisions": [
+  {
+   "id": "indian-ports-2025/preamble",
+   "kind": "preamble",
+   "text": "An Act to consolidate the law relating to ports, promote integrated port development, facilitate ease of doing business and ensure the optimum utilisation of India’s coastline; establish and empower State Maritime Boards for effective management of ports other than major ports; establish the Maritime State Development Council for fostering structured growth and development of the port sector; provide for the management of pollution, disaster, emergencies, security, safety, navigation, and data at ports; ensure compliance with India’s obligations under international instruments to which it is a party; take measures for the conservation of ports; provide for adjudicatory mechanisms for the redressal of port-related disputes; and address matters connected therewith or incidental thereto. BE it enacted by Parliament in the Seventy-sixth Year of the Republic of India as follows:—",
+   "pdf_page": 6
+  },
+  {
+   "id": "indian-ports-2025/ch1",
+   "kind": "chapter",
+   "number": "I",
+   "heading": "PRELIMINARY",
+   "pdf_page": 6,
+   "children": [
+    {
+     "id": "indian-ports-2025/s1",
+     "kind": "section",
+     "number": "1",
+     "heading": "Short title, commencement and application",
+     "pdf_page": 6,
+     "children": [
+      {
+       "id": "indian-ports-2025/s1/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "This Act may be called the Indian Ports Act, 2025.",
+       "pdf_page": 6
+      },
+      {
+       "id": "indian-ports-2025/s1/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "It shall come into force on such date as the Central Government may, by notification in the Official Gazette, appoint; and different dates may be appointed for different provisions of this Act and any reference in any such provision to the commencement of this Act shall be construed as a reference to the commencement of that provision.",
+       "pdf_page": 6,
+       "amendment_notes": [
+        "1st April, 2026, vide Notifin. No. S.O. 1499(E), dated 23rd March, 2026, Extraordinary, see Gazette of India, Part II 3(ii)."
+       ]
+      },
+      {
+       "id": "indian-ports-2025/s1/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "Save as otherwise provided in this Act, the provisions of this Act,—",
+       "pdf_page": 6,
+       "children": [
+        {
+         "id": "indian-ports-2025/s1/3/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "shall apply to—",
+         "pdf_page": 6,
+         "children": [
+          {
+           "id": "indian-ports-2025/s1/3/a/i",
+           "kind": "subclause",
+           "number": "i",
+           "text": "all ports to which the provisions of the Indian Ports Act, 1908 (15 of 1908) applied immediately before the date of commencement of this Act;",
+           "pdf_page": 6
+          },
+          {
+           "id": "indian-ports-2025/s1/3/a/ii",
+           "kind": "subclause",
+           "number": "ii",
+           "text": "all new ports notified under sub-section (1) of section 11;",
+           "pdf_page": 6
+          },
+          {
+           "id": "indian-ports-2025/s1/3/a/iii",
+           "kind": "subclause",
+           "number": "iii",
+           "text": "any part of the navigable rivers or channels leading to such ports as may be notified by the appropriate Government in such form and manner as may be prescribed by the Central Government in consultation with the State Government;",
+           "pdf_page": 6
+          },
+          {
+           "id": "indian-ports-2025/s1/3/a/iv",
+           "kind": "subclause",
+           "number": "iv",
+           "text": "all vessels within port limits; and",
+           "pdf_page": 6
+          },
+          {
+           "id": "indian-ports-2025/s1/3/a/v",
+           "kind": "subclause",
+           "number": "v",
+           "text": "all aircrafts making use of any part of the port, while on water, as they apply in relation to vessels; and",
+           "pdf_page": 6
+          }
+         ]
+        },
+        {
+         "id": "indian-ports-2025/s1/3/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "shall not apply to—",
+         "pdf_page": 6,
+         "children": [
+          {
+           "id": "indian-ports-2025/s1/3/b/i",
+           "kind": "subclause",
+           "number": "i",
+           "text": "such port or navigable rivers or channels or vessels or class thereof, as the Central Government may, by notification, specify in this behalf;",
+           "pdf_page": 6
+          },
+          {
+           "id": "indian-ports-2025/s1/3/b/ii",
+           "kind": "subclause",
+           "number": "ii",
+           "text": "any vessel or aircraft making use of any part of the port belonging to or exclusively servicing, for military or non-commercial service of the Government, the Indian Navy, Indian Coast Guard, customs authorities, Central Armed Forces and police and other agencies as may be notified by the Central Government;",
+           "pdf_page": 6
+          },
+          {
+           "id": "indian-ports-2025/s1/3/b/iii",
+           "kind": "subclause",
+           "number": "iii",
+           "text": "any vessel belonging to or in the service of the Central Government or the State Government; or",
+           "pdf_page": 6
+          },
+          {
+           "id": "indian-ports-2025/s1/3/b/iv",
+           "kind": "subclause",
+           "number": "iv",
+           "text": "any foreign vessel of war.",
+           "pdf_page": 6
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "indian-ports-2025/s2",
+     "kind": "section",
+     "number": "2",
+     "heading": "Definitions",
+     "pdf_page": 7,
+     "children": [
+      {
+       "id": "indian-ports-2025/s2/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "In this Act, unless the context otherwise requires,—",
+       "pdf_page": 7,
+       "children": [
+        {
+         "id": "indian-ports-2025/s2/1/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "“appropriate Government” or “Government”, in relation to major ports, means the Central Government; and in relation to ports other than major ports, means the State Government;",
+         "pdf_page": 7
+        },
+        {
+         "id": "indian-ports-2025/s2/1/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "“Authority”, in relation to—",
+         "pdf_page": 7,
+         "children": [
+          {
+           "id": "indian-ports-2025/s2/1/b/i",
+           "kind": "subclause",
+           "number": "i",
+           "text": "major ports, means—",
+           "pdf_page": 7,
+           "children": [
+            {
+             "id": "indian-ports-2025/s2/1/b/i/a",
+             "kind": "paragraph",
+             "number": "A",
+             "text": "the Board of Major Port Authority; or",
+             "pdf_page": 7
+            },
+            {
+             "id": "indian-ports-2025/s2/1/b/i/b",
+             "kind": "paragraph",
+             "number": "B",
+             "text": "the board of directors, in case a port is registered as a company under the Companies Act, 2013 (18 of 2013); and",
+             "pdf_page": 7
+            }
+           ]
+          },
+          {
+           "id": "indian-ports-2025/s2/1/b/ii",
+           "kind": "subclause",
+           "number": "ii",
+           "text": "ports other than major ports, means the State Maritime Board of each State;",
+           "pdf_page": 7
+          }
+         ]
+        },
+        {
+         "id": "indian-ports-2025/s2/1/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "“Board of Major Port Authority” means the Board constituted by the Central Government under sub-section (1) of section 3 of the Major Port Authorities Act, 2021 (1 of 2021), for each major port;",
+         "pdf_page": 7
+        },
+        {
+         "id": "indian-ports-2025/s2/1/d",
+         "kind": "clause",
+         "number": "d",
+         "text": "“Chairperson” means the Chairperson of the Council;",
+         "pdf_page": 7
+        },
+        {
+         "id": "indian-ports-2025/s2/1/e",
+         "kind": "clause",
+         "number": "e",
+         "text": "“coastal waters” means any part of the territorial waters of India, along with any part of the adjoining maritime zones of India within the meaning of the Territorial Waters, Continental Shelf, Exclusive Economic Zone and Other Maritime Zones Act, 1976 (80 of 1976), or any other law for the time being in force;",
+         "pdf_page": 7
+        },
+        {
+         "id": "indian-ports-2025/s2/1/f",
+         "kind": "clause",
+         "number": "f",
+         "text": "“concessionaire” means any person who has been granted any right, licence, permit or authorisation, by whatever name called, by the Government or the Authority, including by way of a concession agreement, for conducting all or any activity within a port;",
+         "pdf_page": 7
+        },
+        {
+         "id": "indian-ports-2025/s2/1/g",
+         "kind": "clause",
+         "number": "g",
+         "text": "“conservator” means a person or body of persons appointed for each port or two or more ports by the Government under sub-section (1) of section 18;",
+         "pdf_page": 7
+        },
+        {
+         "id": "indian-ports-2025/s2/1/h",
+         "kind": "clause",
+         "number": "h",
+         "text": "“convention” means an international convention to which India is a party;",
+         "pdf_page": 7
+        },
+        {
+         "id": "indian-ports-2025/s2/1/i",
+         "kind": "clause",
+         "number": "i",
+         "text": "“Council” means the Maritime State Development Council established under section 3;",
+         "pdf_page": 7
+        },
+        {
+         "id": "indian-ports-2025/s2/1/j",
+         "kind": "clause",
+         "number": "j",
+         "text": "“equipment”, in relation to a vessel, includes boats, tackle, machinery, boilers, cargo handling gear, pumps and any fitting, anchor, propeller, apparels, furniture, life-saving appliances of every description, spars, masts, rigging and sails, fog signals, lights, shapes and signals of distress, medicines and medical and surgical stores and appliances, charts, radio installations, appliances for preventing, detecting or extinguishing fires, buckets, compasses, axes, lanterns, loading and discharging gears and appliances of all kinds and all other stores and spares or articles belonging to or to be used in connection with or necessary for navigation, propulsion, security, pollution prevention and safety of the vessel;",
+         "pdf_page": 7
+        },
+        {
+         "id": "indian-ports-2025/s2/1/k",
+         "kind": "clause",
+         "number": "k",
+         "text": "“existing port” means every port to which the provisions of the Indian Ports Act, 1908 (15 of 1908) applied, immediately before the commencement of this Act;",
+         "pdf_page": 7
+        },
+        {
+         "id": "indian-ports-2025/s2/1/l",
+         "kind": "clause",
+         "number": "l",
+         "text": "“Magistrate” means a person exercising powers of the Magistrate under the Bharatiya Nagarik Suraksha Sanhita, 2023 (46 of 2023);",
+         "pdf_page": 7
+        },
+        {
+         "id": "indian-ports-2025/s2/1/m",
+         "kind": "clause",
+         "number": "m",
+         "text": "“major port” means any port declared as such by the Central Government by notification in the Official Gazette, to be a major port;",
+         "pdf_page": 7
+        },
+        {
+         "id": "indian-ports-2025/s2/1/n",
+         "kind": "clause",
+         "number": "n",
+         "text": "“master”, in relation to any vessel or aircraft making use of any port, means any person having for the time being the command or charge of the vessel or the aircraft, not being a pilot or harbour master or conservator of the port;",
+         "pdf_page": 7
+        },
+        {
+         "id": "indian-ports-2025/s2/1/o",
+         "kind": "clause",
+         "number": "o",
+         "text": "“mega port” means major port or port other than major port, classified as a mega port under section 73;",
+         "pdf_page": 7
+        },
+        {
+         "id": "indian-ports-2025/s2/1/p",
+         "kind": "clause",
+         "number": "p",
+         "text": "“mooring” means a fixed or floating structure or device which is used for the berthing and unberthing of any vessel or aircraft making use of a port, including shifting along the quayside, or is required for the safe operation of a waterborne vessel in the port or in the waterway access to the port;",
+         "pdf_page": 8
+        },
+        {
+         "id": "indian-ports-2025/s2/1/q",
+         "kind": "clause",
+         "number": "q",
+         "text": "“new port” means any port, other than an existing port, notified under sub-section (1) of section 11;",
+         "pdf_page": 8
+        },
+        {
+         "id": "indian-ports-2025/s2/1/r",
+         "kind": "clause",
+         "number": "r",
+         "text": "“notification” means a notification published in the Official Gazette and the term “notify” or “notified”, shall be construed accordingly;",
+         "pdf_page": 8
+        },
+        {
+         "id": "indian-ports-2025/s2/1/s",
+         "kind": "clause",
+         "number": "s",
+         "text": "“owner”, in relation to—",
+         "pdf_page": 8,
+         "children": [
+          {
+           "id": "indian-ports-2025/s2/1/s/i",
+           "kind": "subclause",
+           "number": "i",
+           "text": "goods, includes any consignor, consignee, shipper or agent for the sale, custody, loading or unloading of such goods; and",
+           "pdf_page": 8
+          },
+          {
+           "id": "indian-ports-2025/s2/1/s/ii",
+           "kind": "subclause",
+           "number": "ii",
+           "text": "any vessel or aircraft making use of any port, includes any registered owner, charterer, consignee or mortgagee in possession thereof;",
+           "pdf_page": 8
+          }
+         ]
+        },
+        {
+         "id": "indian-ports-2025/s2/1/t",
+         "kind": "clause",
+         "number": "t",
+         "text": "“pilot” means any person for the time being authorised by the Government to pilot vessels;",
+         "pdf_page": 8
+        },
+        {
+         "id": "indian-ports-2025/s2/1/u",
+         "kind": "clause",
+         "number": "u",
+         "text": "“port” includes any terminal, offshore terminal, shipyard, repair yard, ship breaking yard, bunkering station, captive jetties or roadstead or port facility or single buoy mooring which is normally used for the fuelling, re-fuelling, loading, unloading, embarkation or disembarkation of passengers, warehousing, building or repair or anchoring of vessels, or any other place at which a vessel can call, and any part of the navigable river or channel to which this Act extends, but shall not include any ship recycling activities;",
+         "pdf_page": 8
+        },
+        {
+         "id": "indian-ports-2025/s2/1/v",
+         "kind": "clause",
+         "number": "v",
+         "text": "“port facility” means any location or area including anchorages or awaiting berths or approaches from seaward as determined by the Central Government, or such designated authority as the Central Government may, by notification, specify, where interface between vessels or a vessel and a port takes place;",
+         "pdf_page": 8
+        },
+        {
+         "id": "indian-ports-2025/s2/1/w",
+         "kind": "clause",
+         "number": "w",
+         "text": "“port limits” means the defined boundaries of the area of a port notified under sub-section (1) of section 11;",
+         "pdf_page": 8
+        },
+        {
+         "id": "indian-ports-2025/s2/1/x",
+         "kind": "clause",
+         "number": "x",
+         "text": "“port officer” means the conservator or harbour master or such other officers appointed under sub-sections (1) and (2) of section 18;",
+         "pdf_page": 8
+        },
+        {
+         "id": "indian-ports-2025/s2/1/y",
+         "kind": "clause",
+         "number": "y",
+         "text": "“port service provider” means a person who carries out all or any of the port works;",
+         "pdf_page": 8
+        },
+        {
+         "id": "indian-ports-2025/s2/1/z",
+         "kind": "clause",
+         "number": "z",
+         "text": "“port tariff” means a scale of rates published under sub-section (2) of section 47 for the fees or other charges leviable under section 46;",
+         "pdf_page": 8
+        },
+        {
+         "id": "indian-ports-2025/s2/1/za",
+         "kind": "clause",
+         "number": "za",
+         "text": "“port user” means any person who avails the services of a port including port works;",
+         "pdf_page": 8
+        },
+        {
+         "id": "indian-ports-2025/s2/1/zb",
+         "kind": "clause",
+         "number": "zb",
+         "text": "“port works” includes,—",
+         "pdf_page": 8,
+         "children": [
+          {
+           "id": "indian-ports-2025/s2/1/zb/i",
+           "kind": "subclause",
+           "number": "i",
+           "text": "designing, constructing, extending, maintaining, removing or demolishing—",
+           "pdf_page": 8,
+           "children": [
+            {
+             "id": "indian-ports-2025/s2/1/zb/i/a",
+             "kind": "paragraph",
+             "number": "a",
+             "text": "maritime structures and other buildings, structures, machineries, equipment and enclosures;",
+             "pdf_page": 8
+            },
+            {
+             "id": "indian-ports-2025/s2/1/zb/i/b",
+             "kind": "paragraph",
+             "number": "b",
+             "text": "railways, roads, bridges and embankments;",
+             "pdf_page": 8
+            }
+           ]
+          },
+          {
+           "id": "indian-ports-2025/s2/1/zb/ii",
+           "kind": "subclause",
+           "number": "ii",
+           "text": "reclaiming land from the sea or a river and dredging;",
+           "pdf_page": 8
+          },
+          {
+           "id": "indian-ports-2025/s2/1/zb/iii",
+           "kind": "subclause",
+           "number": "iii",
+           "text": "supplying water, fuel or electricity to the port;",
+           "pdf_page": 8
+          },
+          {
+           "id": "indian-ports-2025/s2/1/zb/iv",
+           "kind": "subclause",
+           "number": "iv",
+           "text": "providing labour to the port;",
+           "pdf_page": 8
+          },
+          {
+           "id": "indian-ports-2025/s2/1/zb/v",
+           "kind": "subclause",
+           "number": "v",
+           "text": "construction of dry docks, cruise terminal and water transport terminal;",
+           "pdf_page": 8
+          },
+          {
+           "id": "indian-ports-2025/s2/1/zb/vi",
+           "kind": "subclause",
+           "number": "vi",
+           "text": "construction of port infrastructure; and",
+           "pdf_page": 8
+          },
+          {
+           "id": "indian-ports-2025/s2/1/zb/vii",
+           "kind": "subclause",
+           "number": "vii",
+           "text": "any other services as may be notified by the Government;",
+           "pdf_page": 8
+          }
+         ]
+        },
+        {
+         "id": "indian-ports-2025/s2/1/zc",
+         "kind": "clause",
+         "number": "zc",
+         "text": "“prescribed” means prescribed by rules made by the appropriate Government or by the Central Government in consultation with the State Government under this Act;",
+         "pdf_page": 9
+        },
+        {
+         "id": "indian-ports-2025/s2/1/zd",
+         "kind": "clause",
+         "number": "zd",
+         "text": "“regulations” means regulations made by the Council under this Act;",
+         "pdf_page": 9
+        },
+        {
+         "id": "indian-ports-2025/s2/1/ze",
+         "kind": "clause",
+         "number": "ze",
+         "text": "“Schedule” means a Schedule annexed to this Act;",
+         "pdf_page": 9
+        },
+        {
+         "id": "indian-ports-2025/s2/1/zf",
+         "kind": "clause",
+         "number": "zf",
+         "text": "“security” means maritime security and includes any measures undertaken by the owners or operators or persons in charge of the vessels or management of port facilities, offshore installations and other marine organisations or establishments, or undertaken by the Central Government, to protect ports or vessels or any person or thing relating directly or indirectly to maritime navigation,—",
+         "pdf_page": 9,
+         "children": [
+          {
+           "id": "indian-ports-2025/s2/1/zf/i",
+           "kind": "subclause",
+           "number": "i",
+           "text": "against terrorism, sabotage, stowaways, illegal migrants, asylum seekers, piracy, armed robbery, seizure or pilferage; and",
+           "pdf_page": 9
+          },
+          {
+           "id": "indian-ports-2025/s2/1/zf/ii",
+           "kind": "subclause",
+           "number": "ii",
+           "text": "against any other hostile act or influence, which threatens the security in the maritime transport sector;",
+           "pdf_page": 9
+          }
+         ]
+        },
+        {
+         "id": "indian-ports-2025/s2/1/zg",
+         "kind": "clause",
+         "number": "zg",
+         "text": "“State” means any State or Union territory in India having coastal location;",
+         "pdf_page": 9
+        },
+        {
+         "id": "indian-ports-2025/s2/1/zh",
+         "kind": "clause",
+         "number": "zh",
+         "text": "“State Government”, in relation to a Union territory, means the Administrator thereof;",
+         "pdf_page": 9
+        },
+        {
+         "id": "indian-ports-2025/s2/1/zi",
+         "kind": "clause",
+         "number": "zi",
+         "text": "“State Maritime Board” means the State Maritime Board referred to in sub-section (1) of section 13;",
+         "pdf_page": 9
+        },
+        {
+         "id": "indian-ports-2025/s2/1/zj",
+         "kind": "clause",
+         "number": "zj",
+         "text": "“vessel” includes every description of water craft used or capable of being used in the marine environment, such as ship, boat, sailing vessel, fishing vessel, submersible, semi-submersible, hydrofoils, non-displacement crafts, amphibious crafts, wing-in-ground crafts, pleasure crafts, barges, lighters, mobile offshore drilling units, mobile offshore units, or of any other description whether fitted with mechanical means of propulsion or not.",
+         "pdf_page": 9
+        }
+       ]
+      },
+      {
+       "id": "indian-ports-2025/s2/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Words and expressions used and not defined in this Act but defined in the Major Port Authorities Act, 2021 (1 of 2021) or the Merchant Shipping Act, 1958 (44 of 1958), shall have the meanings respectively assigned to them in those Acts.",
+       "pdf_page": 9
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "indian-ports-2025/ch2",
+   "kind": "chapter",
+   "number": "II",
+   "heading": "MARITIME STATE DEVELOPMENT COUNCIL",
+   "pdf_page": 9,
+   "children": [
+    {
+     "id": "indian-ports-2025/s3",
+     "kind": "section",
+     "number": "3",
+     "heading": "Establishment of Council",
+     "pdf_page": 9,
+     "children": [
+      {
+       "id": "indian-ports-2025/s3/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The Central Government shall, by notification, establish, for the purposes of this Act, a Council to be called the Maritime State Development Council.",
+       "pdf_page": 9
+      },
+      {
+       "id": "indian-ports-2025/s3/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The Council shall consist of the following members, ex officio, namely:—",
+       "pdf_page": 9,
+       "children": [
+        {
+         "id": "indian-ports-2025/s3/2/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "the Union Minister for Ports, Shipping and Waterways who shall be the Chairperson;",
+         "pdf_page": 9
+        },
+        {
+         "id": "indian-ports-2025/s3/2/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "the Minister-in-charge of ports of each State;",
+         "pdf_page": 9
+        },
+        {
+         "id": "indian-ports-2025/s3/2/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "the Minister-in-charge of the Union territory of Puducherry and the Administrators of all other coastal Union territories;",
+         "pdf_page": 9
+        },
+        {
+         "id": "indian-ports-2025/s3/2/d",
+         "kind": "clause",
+         "number": "d",
+         "text": "an officer equivalent in rank to the Secretary of the Government of India in the Indian Navy dealing with coastal security, to be nominated by the Central Government in the Ministry of Defence;",
+         "pdf_page": 9
+        },
+        {
+         "id": "indian-ports-2025/s3/2/e",
+         "kind": "clause",
+         "number": "e",
+         "text": "an officer equivalent in rank to the Secretary of the Government of India in the Indian Coast Guard dealing with coastal security, to be nominated by the Central Government in the Ministry of Defence;",
+         "pdf_page": 9
+        },
+        {
+         "id": "indian-ports-2025/s3/2/f",
+         "kind": "clause",
+         "number": "f",
+         "text": "the Secretary to the Government of India in the Ministry of Ports, Shipping and Waterways, who shall be the Member Secretary of the Council.",
+         "pdf_page": 9
+        }
+       ]
+      },
+      {
+       "id": "indian-ports-2025/s3/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "The Chairperson may invite such persons to the meetings of the Council, in such manner and subject to such conditions as may be specified by regulations.",
+       "pdf_page": 9
+      },
+      {
+       "id": "indian-ports-2025/s3/4",
+       "kind": "subsection",
+       "number": "4",
+       "text": "The Council shall transact business at its meetings in such manner as may be specified by regulations.",
+       "pdf_page": 10
+      },
+      {
+       "id": "indian-ports-2025/s3/5",
+       "kind": "subsection",
+       "number": "5",
+       "text": "No member shall receive any remuneration for the performance of its functions under this Act.",
+       "pdf_page": 10
+      },
+      {
+       "id": "indian-ports-2025/s3/6",
+       "kind": "subsection",
+       "number": "6",
+       "text": "Notwithstanding anything in any other law for the time being in force, the office of a member of the Council shall not be deemed to be an office of profit.",
+       "pdf_page": 10
+      }
+     ]
+    },
+    {
+     "id": "indian-ports-2025/s4",
+     "kind": "section",
+     "number": "4",
+     "heading": "Powers of Chairperson",
+     "text": "The Chairperson shall have the powers of general superintendence and directions in the conduct of the affairs of the Council and shall discharge other powers and functions of the Council as may be assigned to him under this Act.",
+     "pdf_page": 10
+    },
+    {
+     "id": "indian-ports-2025/s5",
+     "kind": "section",
+     "number": "5",
+     "heading": "Vacancies, etc., not to invalidate proceedings of Council",
+     "text": "No act or proceeding of the Council shall be invalid merely by reason of,—",
+     "pdf_page": 10,
+     "children": [
+      {
+       "id": "indian-ports-2025/s5/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "any vacancy in, or any defect in the constitution of, the Council; or",
+       "pdf_page": 10
+      },
+      {
+       "id": "indian-ports-2025/s5/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "any defect in the appointment of a person acting as a member of the Council; or",
+       "pdf_page": 10
+      },
+      {
+       "id": "indian-ports-2025/s5/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "any irregularity in the procedure of the Council not affecting the merits of the case.",
+       "pdf_page": 10
+      }
+     ]
+    },
+    {
+     "id": "indian-ports-2025/s6",
+     "kind": "section",
+     "number": "6",
+     "heading": "Functions of Council",
+     "pdf_page": 10,
+     "children": [
+      {
+       "id": "indian-ports-2025/s6/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The Council shall,—",
+       "pdf_page": 10,
+       "children": [
+        {
+         "id": "indian-ports-2025/s6/1/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "make recommendations to the Government on,—",
+         "pdf_page": 10,
+         "children": [
+          {
+           "id": "indian-ports-2025/s6/1/a/i",
+           "kind": "subclause",
+           "number": "i",
+           "text": "the adequacy of the existing legal framework or statutory compliances, with a view to provide for a more efficient and conducive framework for ports in India;",
+           "pdf_page": 10
+          },
+          {
+           "id": "indian-ports-2025/s6/1/a/ii",
+           "kind": "subclause",
+           "number": "ii",
+           "text": "measures to facilitate growth of the port sector and to promote competition and efficiency in the operation of ports;",
+           "pdf_page": 10
+          },
+          {
+           "id": "indian-ports-2025/s6/1/a/iii",
+           "kind": "subclause",
+           "number": "iii",
+           "text": "port connectivity and assessing the requirement of other infrastructure through road, rail, inland waterways transport, pipeline and conveyor;",
+           "pdf_page": 10
+          },
+          {
+           "id": "indian-ports-2025/s6/1/a/iv",
+           "kind": "subclause",
+           "number": "iv",
+           "text": "any other matter relating to ports, as the Council may decide; and",
+           "pdf_page": 10
+          },
+          {
+           "id": "indian-ports-2025/s6/1/a/v",
+           "kind": "subclause",
+           "number": "v",
+           "text": "any other matter as may be referred to it by the Central Government or the State Government;",
+           "pdf_page": 10
+          }
+         ]
+        },
+        {
+         "id": "indian-ports-2025/s6/1/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "discharge the following functions, in consultation with the Central Government and the State Governments, namely:—",
+         "pdf_page": 10,
+         "children": [
+          {
+           "id": "indian-ports-2025/s6/1/b/i",
+           "kind": "subclause",
+           "number": "i",
+           "text": "to advise the Central Government on the formulation of the national perspective plan referred to in section 12;",
+           "pdf_page": 10
+          },
+          {
+           "id": "indian-ports-2025/s6/1/b/ii",
+           "kind": "subclause",
+           "number": "ii",
+           "text": "issue guidelines in respect of the following, namely:—",
+           "pdf_page": 10,
+           "children": [
+            {
+             "id": "indian-ports-2025/s6/1/b/ii/a",
+             "kind": "paragraph",
+             "number": "A",
+             "text": "the data or information to be collected by ports and the manner of collection, storage, updation and submission of such data or information to the Council;",
+             "pdf_page": 10
+            },
+            {
+             "id": "indian-ports-2025/s6/1/b/ii/b",
+             "kind": "paragraph",
+             "number": "B",
+             "text": "to provide for the manner in which any information, records, data and research studies relating to ports, shall be disseminated, including the grant of public access thereto;",
+             "pdf_page": 10
+            },
+            {
+             "id": "indian-ports-2025/s6/1/b/ii/c",
+             "kind": "paragraph",
+             "number": "C",
+             "text": "for ensuring transparency of port tariff;",
+             "pdf_page": 10
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "id": "indian-ports-2025/s6/1/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "perform such other functions including administrative and financial functions as may be entrusted to it by the Central Government.",
+         "pdf_page": 10
+        }
+       ]
+      },
+      {
+       "id": "indian-ports-2025/s6/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "While discharging its functions, the Council shall exercise transparency and take into account the optimum management and utilisation of the available coastline, appropriate cost of logistics through multi-modality, national development priorities, sustainability and issues of national security.",
+       "pdf_page": 10
+      },
+      {
+       "id": "indian-ports-2025/s6/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "Where the Council considers it expedient so to do for the purpose of discharging its functions under sub-section (1), it may, by order in writing, call upon the Authority, port or any person, at any time to furnish in writing, such information as the Council may require.",
+       "pdf_page": 10
+      }
+     ]
+    },
+    {
+     "id": "indian-ports-2025/s7",
+     "kind": "section",
+     "number": "7",
+     "heading": "Employees of Council",
+     "pdf_page": 11,
+     "children": [
+      {
+       "id": "indian-ports-2025/s7/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The Central Government may make available to the Council such officers and employees as it considers necessary for the efficient discharge of the functions of the Council under this Act.",
+       "pdf_page": 11
+      },
+      {
+       "id": "indian-ports-2025/s7/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The salary and allowances payable to, and the other conditions of service of the employees of the Council shall be such as may be prescribed by the Central Government.",
+       "pdf_page": 11
+      }
+     ]
+    },
+    {
+     "id": "indian-ports-2025/s8",
+     "kind": "section",
+     "number": "8",
+     "heading": "Grants by Central Government",
+     "text": "The Central Government may, after due appropriation made by Parliament by law in this behalf, make to the Council grants of such sums of money as are required by it to discharge its functions under this Act.",
+     "pdf_page": 11
+    },
+    {
+     "id": "indian-ports-2025/s9",
+     "kind": "section",
+     "number": "9",
+     "heading": "Delegation of powers of Council",
+     "text": "The Council may, by general or special order in writing, delegate to any member or employee of the Council, subject to such conditions, if any, as may be specified in the order, such of its powers and functions under this Act, except the power to make regulations or to issue guidelines, as it may deem necessary.",
+     "pdf_page": 11
+    }
+   ]
+  },
+  {
+   "id": "indian-ports-2025/ch3",
+   "kind": "chapter",
+   "number": "III",
+   "heading": "PORT AND PORT LIMITS",
+   "pdf_page": 11,
+   "children": [
+    {
+     "id": "indian-ports-2025/s10",
+     "kind": "section",
+     "number": "10",
+     "heading": "Port operations",
+     "text": "No port shall commence or carry on operations therein unless it is,—",
+     "pdf_page": 11,
+     "children": [
+      {
+       "id": "indian-ports-2025/s10/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "an existing port; or",
+       "pdf_page": 11
+      },
+      {
+       "id": "indian-ports-2025/s10/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "a new port notified under sub-section (1) of section 11:",
+       "pdf_page": 11
+      },
+      {
+       "id": "indian-ports-2025/s10/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that the Government may, by notification, declare a port or part thereof non-operational in the following cases, namely:— (i) if such port or part thereof has been non-operational for a continuous period of ten years; or (ii) in the interest of national security; or (iii) for any other reason, as the Government may deem fit.",
+       "pdf_page": 11
+      }
+     ]
+    },
+    {
+     "id": "indian-ports-2025/s11",
+     "kind": "section",
+     "number": "11",
+     "heading": "Notification of new port and alteration of port limits",
+     "pdf_page": 11,
+     "children": [
+      {
+       "id": "indian-ports-2025/s11/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The Government may notify a new port and alter the limits of any port:",
+       "pdf_page": 11,
+       "children": [
+        {
+         "id": "indian-ports-2025/s11/1/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that any notification issued under this sub-section for alteration of port limits shall not have retrospective effect.",
+         "pdf_page": 11
+        }
+       ]
+      },
+      {
+       "id": "indian-ports-2025/s11/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The Central Government in consultation with State Government shall prescribe the norms, form and manner for declaring a new port and for altering the port limits under sub-section (1).",
+       "pdf_page": 11
+      }
+     ]
+    },
+    {
+     "id": "indian-ports-2025/s12",
+     "kind": "section",
+     "number": "12",
+     "heading": "Adherence to national perspective plan and guidelines issued by Council",
+     "pdf_page": 11,
+     "children": [
+      {
+       "id": "indian-ports-2025/s12/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The Central Government may formulate a national perspective plan so as to meet the requirements of the maritime trade and to prioritise associated infrastructure development.",
+       "pdf_page": 11
+      },
+      {
+       "id": "indian-ports-2025/s12/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The Central Government, State Governments and the Authority shall endeavour to adhere to the national perspective plan formulated by the Central Government and the guidelines issued by the Council.",
+       "pdf_page": 11
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "indian-ports-2025/ch4",
+   "kind": "chapter",
+   "number": "IV",
+   "heading": "STATE MARITIME BOARDS",
+   "pdf_page": 11,
+   "children": [
+    {
+     "id": "indian-ports-2025/s13",
+     "kind": "section",
+     "number": "13",
+     "heading": "Establishment of State Maritime Board",
+     "pdf_page": 11,
+     "children": [
+      {
+       "id": "indian-ports-2025/s13/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "Every State Maritime Board established or constituted by the State Government under the Acts specified in the Third Schedule, shall be deemed to be duly established or constituted for the purposes of this Act:",
+       "pdf_page": 11,
+       "children": [
+        {
+         "id": "indian-ports-2025/s13/1/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that where the State Maritime Board has not been established or constituted, the State Government may, by notification, establish a State Maritime Board within six months from the date of commencement of this Act:",
+         "pdf_page": 11
+        },
+        {
+         "id": "indian-ports-2025/s13/1/proviso-2",
+         "kind": "proviso",
+         "text": "Provided further that where the functions of the State Maritime Board are discharged by a body of persons or a department of the State Government, that Government may notify such body of persons or department, as the State Maritime Board for the purposes of this Act.",
+         "pdf_page": 12
+        }
+       ]
+      },
+      {
+       "id": "indian-ports-2025/s13/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The State Maritime Board shall be a distinct legal entity, having perpetual succession and a common seal, with power, subject to the provisions of this Act, to acquire, hold and dispose of property, both movable and immovable, and to contract and shall, by the said name, sue or be sued.",
+       "pdf_page": 12
+      },
+      {
+       "id": "indian-ports-2025/s13/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "The head office of the State Maritime Board shall be at such place as the State Government may, by notification, specify in this behalf.",
+       "pdf_page": 12
+      }
+     ]
+    },
+    {
+     "id": "indian-ports-2025/s14",
+     "kind": "section",
+     "number": "14",
+     "heading": "Transfer of assets and liabilities, etc",
+     "pdf_page": 12,
+     "children": [
+      {
+       "id": "indian-ports-2025/s14/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "On and from the date of establishment or the date of notification of the State Maritime Board under sub-section (1) of section 13, the State Government shall transfer to the State Maritime Board, and vest, amongst other things,—",
+       "pdf_page": 12,
+       "children": [
+        {
+         "id": "indian-ports-2025/s14/1/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "all port land, property, assets, funds, interest in property and all rights to levy rates vested in the State Government;",
+         "pdf_page": 12
+        },
+        {
+         "id": "indian-ports-2025/s14/1/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "all rates, fees, rents and other sums of money due to the State Government; and",
+         "pdf_page": 12
+        },
+        {
+         "id": "indian-ports-2025/s14/1/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "every employee serving under the State Government before such date solely or mainly for or in connection with affairs of the port.",
+         "pdf_page": 12
+        }
+       ]
+      },
+      {
+       "id": "indian-ports-2025/s14/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "All debts, obligations and liabilities incurred, all contracts entered into and all matters and things engaged to be done with or for the State Government till the date of establishment or the date of notification of the State Maritime Board under sub-section (1) of section 13, shall be deemed to have been incurred, entered into or done by, with or for the State Maritime Board, and all suits or other legal proceedings instituted by or against the State Government till the date of establishment or the date of notification of the State Maritime Board, be continued or instituted by or against the State Maritime Board.",
+       "pdf_page": 12
+      }
+     ]
+    },
+    {
+     "id": "indian-ports-2025/s15",
+     "kind": "section",
+     "number": "15",
+     "heading": "Functions of State Maritime Board",
+     "pdf_page": 12,
+     "children": [
+      {
+       "id": "indian-ports-2025/s15/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "Every State Maritime Board shall be responsible for the effective administration, control and management of ports other than major ports within the territory of the respective State and for the said purpose, shall perform the following functions, namely:—",
+       "pdf_page": 12,
+       "children": [
+        {
+         "id": "indian-ports-2025/s15/1/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "initiating plans for development of ports;",
+         "pdf_page": 12
+        },
+        {
+         "id": "indian-ports-2025/s15/1/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "promoting the use, development and improvement of ports;",
+         "pdf_page": 12
+        },
+        {
+         "id": "indian-ports-2025/s15/1/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "executing such works within or outside the limits of ports and providing such appliances to ports, as the Board may deem expedient or necessary;",
+         "pdf_page": 12
+        },
+        {
+         "id": "indian-ports-2025/s15/1/d",
+         "kind": "clause",
+         "number": "d",
+         "text": "exercising licensing functions in respect of infrastructure and services of ports;",
+         "pdf_page": 12
+        },
+        {
+         "id": "indian-ports-2025/s15/1/e",
+         "kind": "clause",
+         "number": "e",
+         "text": "exercising supervision and control over all port works, including port works contracted out to third parties;",
+         "pdf_page": 12
+        },
+        {
+         "id": "indian-ports-2025/s15/1/f",
+         "kind": "clause",
+         "number": "f",
+         "text": "regulating and controlling navigation within the limits and the approaches to the ports;",
+         "pdf_page": 12
+        },
+        {
+         "id": "indian-ports-2025/s15/1/g",
+         "kind": "clause",
+         "number": "g",
+         "text": "fixing of port tariff;",
+         "pdf_page": 12
+        },
+        {
+         "id": "indian-ports-2025/s15/1/h",
+         "kind": "clause",
+         "number": "h",
+         "text": "developing new ports, subject to obtaining security clearance as per the guidelines issued by the Central Government;",
+         "pdf_page": 12
+        },
+        {
+         "id": "indian-ports-2025/s15/1/i",
+         "kind": "clause",
+         "number": "i",
+         "text": "protecting ecological balance and safeguarding social and environmental issues;",
+         "pdf_page": 12
+        },
+        {
+         "id": "indian-ports-2025/s15/1/j",
+         "kind": "clause",
+         "number": "j",
+         "text": "advising or issuing directions in relation to matters referred to the Board by the State Government;",
+         "pdf_page": 12
+        },
+        {
+         "id": "indian-ports-2025/s15/1/k",
+         "kind": "clause",
+         "number": "k",
+         "text": "providing or ensuring the provision of such other services and facilities which may be considered necessary for the efficient operation of ports;",
+         "pdf_page": 12
+        },
+        {
+         "id": "indian-ports-2025/s15/1/l",
+         "kind": "clause",
+         "number": "l",
+         "text": "ensuring compliance with the provisions of this Act and the rules made thereunder;",
+         "pdf_page": 12
+        },
+        {
+         "id": "indian-ports-2025/s15/1/m",
+         "kind": "clause",
+         "number": "m",
+         "text": "carrying out all other functions that are or may be notified by the State Government.",
+         "pdf_page": 12
+        }
+       ]
+      },
+      {
+       "id": "indian-ports-2025/s15/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The State Maritime Board shall ensure transparency in the exercise of its powers and discharging of its functions.",
+       "pdf_page": 13
+      },
+      {
+       "id": "indian-ports-2025/s15/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "The State Maritime Board may, for the purposes of discharging its functions under sub-section (1), issue such directions from time to time, in writing, to any port or port officer, as it may consider necessary, and such port or port officer shall comply with such directions.",
+       "pdf_page": 13
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "indian-ports-2025/ch5",
+   "kind": "chapter",
+   "number": "V",
+   "heading": "ADJUDICATION OF DISPUTES",
+   "pdf_page": 13,
+   "children": [
+    {
+     "id": "indian-ports-2025/s16",
+     "kind": "section",
+     "number": "16",
+     "heading": "Resolution of disputes",
+     "pdf_page": 13,
+     "children": [
+      {
+       "id": "indian-ports-2025/s16/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "Every State Government shall, by notification, constitute a Dispute Resolution Committee consisting of not less than three members, for the purposes of adjudicating any dispute arising between ports other than major ports, concessionaires, port users and port service providers within the State, unless the parties have agreed to arbitration or any other dispute resolution mechanism forming part of the concession agreement, licence, permit or authorisation.",
+       "pdf_page": 13
+      },
+      {
+       "id": "indian-ports-2025/s16/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "An application for adjudication of any dispute referred to in sub-section (1) shall be made to the State Maritime Board in such form and manner as may be prescribed by the State Government and the State Maritime Board shall refer the application to the Dispute Resolution Committee.",
+       "pdf_page": 13
+      },
+      {
+       "id": "indian-ports-2025/s16/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "The Dispute Resolution Committee shall, after giving the parties an opportunity of being heard, pass an order in writing within a period of six months from the date of receipt of the application by it:",
+       "pdf_page": 13,
+       "children": [
+        {
+         "id": "indian-ports-2025/s16/3/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that where the Dispute Resolution Committee is unable to dispose of such dispute within the stipulated period of six months, it may extend the period of disposal up to three months at a time, with reasons to be recorded in writing, but such period including extended period, shall not exceed twelve months in any case.",
+         "pdf_page": 13
+        }
+       ]
+      },
+      {
+       "id": "indian-ports-2025/s16/4",
+       "kind": "subsection",
+       "number": "4",
+       "text": "The Dispute Resolution Committee shall, for the purposes of discharging its function under sub-section (1), have the same powers as are vested in a civil court under the Code of Civil Procedure, 1908 (5 of 1908), while trying a suit in respect of the following matters, namely:—",
+       "pdf_page": 13,
+       "children": [
+        {
+         "id": "indian-ports-2025/s16/4/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "the discovery and production of books of account and other documents;",
+         "pdf_page": 13
+        },
+        {
+         "id": "indian-ports-2025/s16/4/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "summoning and enforcing the attendance of persons and examining them on oath;",
+         "pdf_page": 13
+        },
+        {
+         "id": "indian-ports-2025/s16/4/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "issuing commissions for the examination of witnesses or documents; and",
+         "pdf_page": 13
+        },
+        {
+         "id": "indian-ports-2025/s16/4/d",
+         "kind": "clause",
+         "number": "d",
+         "text": "any other matter which may be prescribed by the State Government.",
+         "pdf_page": 13
+        }
+       ]
+      },
+      {
+       "id": "indian-ports-2025/s16/5",
+       "kind": "subsection",
+       "number": "5",
+       "text": "Any party aggrieved by an order of the Dispute Resolution Committee under sub-section (3), may prefer an appeal to the High Court of the appropriate jurisdiction, within sixty days from the date on which a copy of the order is received by the party.",
+       "pdf_page": 13
+      }
+     ]
+    },
+    {
+     "id": "indian-ports-2025/s17",
+     "kind": "section",
+     "number": "17",
+     "heading": "Civil court not to have jurisdiction",
+     "text": "No civil court shall have jurisdiction to entertain any suit or proceeding in respect of any matter which the Dispute Resolution Committee is empowered by or under this Act to determine.",
+     "pdf_page": 13
+    }
+   ]
+  },
+  {
+   "id": "indian-ports-2025/ch6",
+   "kind": "chapter",
+   "number": "VI",
+   "heading": "PORT OFFICER",
+   "pdf_page": 13,
+   "children": [
+    {
+     "id": "indian-ports-2025/s18",
+     "kind": "section",
+     "number": "18",
+     "heading": "Appointment of conservator, harbour master and other port officers",
+     "pdf_page": 13,
+     "children": [
+      {
+       "id": "indian-ports-2025/s18/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The Government shall appoint such officers or body of persons to be the conservator for every port, or for two or more ports.",
+       "pdf_page": 13
+      },
+      {
+       "id": "indian-ports-2025/s18/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Every port shall appoint a harbour master or such other officers of the port as may be prescribed by the appropriate Government.",
+       "pdf_page": 13
+      },
+      {
+       "id": "indian-ports-2025/s18/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "The terms and conditions of service of the officers appointed under sub-sections (1) and (2) shall be such as may be prescribed by the appropriate Government.",
+       "pdf_page": 13
+      },
+      {
+       "id": "indian-ports-2025/s18/4",
+       "kind": "subsection",
+       "number": "4",
+       "text": "The conservator shall be subject to the control of the Government and the Authority.",
+       "pdf_page": 13
+      },
+      {
+       "id": "indian-ports-2025/s18/5",
+       "kind": "subsection",
+       "number": "5",
+       "text": "All officers operating in a port shall be subject to the supervision and control of the conservator.",
+       "pdf_page": 13
+      },
+      {
+       "id": "indian-ports-2025/s18/6",
+       "kind": "subsection",
+       "number": "6",
+       "text": "The conservator may, with the approval of the Government, delegate such of its powers to such persons, as may be prescribed by the appropriate Government.",
+       "pdf_page": 14
+      }
+     ]
+    },
+    {
+     "id": "indian-ports-2025/s19",
+     "kind": "section",
+     "number": "19",
+     "heading": "Powers of conservator to issue directions",
+     "pdf_page": 14,
+     "children": [
+      {
+       "id": "indian-ports-2025/s19/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "Subject to the provisions of this Act, the conservator may, with respect to any vessel within the port, issue such directions as may be necessary for carrying out the provisions of this Act or the rules made thereunder.",
+       "pdf_page": 14
+      },
+      {
+       "id": "indian-ports-2025/s19/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Without prejudice to the generality of the foregoing power, the conservator may issue directions relating to all or any of the following matters, namely:—",
+       "pdf_page": 14,
+       "children": [
+        {
+         "id": "indian-ports-2025/s19/2/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "the berthing, mooring or anchoring including the method of anchoring, of a vessel;",
+         "pdf_page": 14
+        },
+        {
+         "id": "indian-ports-2025/s19/2/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "the removal of the vessel from any place within the port to any other place and the time within which such removal is to be effected;",
+         "pdf_page": 14
+        },
+        {
+         "id": "indian-ports-2025/s19/2/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "the regulation, restriction or prohibition of movement of vessels in the port and the approaches to the port;",
+         "pdf_page": 14
+        },
+        {
+         "id": "indian-ports-2025/s19/2/d",
+         "kind": "clause",
+         "number": "d",
+         "text": "requiring the master of any vessel to place at his disposal, such number of crew as may be deemed fit, for the purpose of preventing or extinguishing fire or for any other matter under this Act;",
+         "pdf_page": 14
+        },
+        {
+         "id": "indian-ports-2025/s19/2/e",
+         "kind": "clause",
+         "number": "e",
+         "text": "prohibiting any vessel from entering or leaving the port, where such vessel fails to comply with the provisions of this Act or any other law for the time being in force or the rules, regulations or directions issued thereunder;",
+         "pdf_page": 14
+        },
+        {
+         "id": "indian-ports-2025/s19/2/f",
+         "kind": "clause",
+         "number": "f",
+         "text": "cutting, or causing to be cut, any warp or rope endangering the safety of any vessel in the port.",
+         "pdf_page": 14
+        }
+       ]
+      },
+      {
+       "id": "indian-ports-2025/s19/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "If any person refuses or neglects to obey any direction of the conservator under this section, the conservator may cause or cause to be done, all necessary acts for execution of the directions and may hire and employ suitable persons for this purpose, and all expenses incurred in this behalf shall be recoverable from the person for such refusal or neglect.",
+       "pdf_page": 14
+      }
+     ]
+    },
+    {
+     "id": "indian-ports-2025/s20",
+     "kind": "section",
+     "number": "20",
+     "heading": "Removal of obstructions within port limits",
+     "pdf_page": 14,
+     "children": [
+      {
+       "id": "indian-ports-2025/s20/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The conservator may remove, or cause to be removed, either on his own or through external agency or through a port officer, any obstruction in any part of a port, which in his opinion obstructs the operation of a port or part thereof or any other work on any part of the shore or bank within the port limits.",
+       "pdf_page": 14
+      },
+      {
+       "id": "indian-ports-2025/s20/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The owner of any such obstruction shall be liable to pay the reasonable expenses of the removal thereof.",
+       "pdf_page": 14
+      },
+      {
+       "id": "indian-ports-2025/s20/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "If the owner of any such obstruction fails to pay the reasonable expenses incurred in the removal thereof, the conservator may sell the vessels, wreck, material or any other thing forming the obstruction in public auction and recover expenses incurred for such removal from the proceeds of the sale, and shall pay the surplus of such proceeds, or deliver the unsold parts of the obstruction, to the person entitled to receive the same and if no such person is available, the conservator shall cause the same to be kept and deposited in such manner as the Government directs.",
+       "pdf_page": 14
+      },
+      {
+       "id": "indian-ports-2025/s20/4",
+       "kind": "subsection",
+       "number": "4",
+       "text": "The conservator may, if necessary, from time to time, realise the expenses of keeping the obstruction, together with the expenses of sale, by a further sale of such part of the obstruction as may remain unsold.",
+       "pdf_page": 14
+      },
+      {
+       "id": "indian-ports-2025/s20/5",
+       "kind": "subsection",
+       "number": "5",
+       "text": "If the obstruction exists on account of any permit, grant, licence or other lawful instrument issued by the Government, then the conservator shall report the same to the Government, and, with the previous sanction of the Government, cause the same to be removed or altered in such manner, making reasonable compensation to the owner of such obstruction, to be determined on the basis of such factors, as may be prescribed by the appropriate Government.",
+       "pdf_page": 14
+      },
+      {
+       "id": "indian-ports-2025/s20/explanation-1",
+       "kind": "explanation",
+       "text": "For the purposes of this section, the term “obstruction” includes any structure or a vessel or wreck or part thereof, or any material such as cargo, bunker or pollutant or such other thing or any public nuisance, impeding or likely to impede the operation of the port.",
+       "pdf_page": 14
+      }
+     ]
+    },
+    {
+     "id": "indian-ports-2025/s21",
+     "kind": "section",
+     "number": "21",
+     "heading": "Power to specify restrictions on activities within port limits",
+     "text": "The Government may, by notification, specify restrictions on certain activities within port limits which may cause any impediment to the navigation in a port.",
+     "pdf_page": 15
+    },
+    {
+     "id": "indian-ports-2025/s22",
+     "kind": "section",
+     "number": "22",
+     "heading": "Fouling of moorings",
+     "pdf_page": 15,
+     "children": [
+      {
+       "id": "indian-ports-2025/s22/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "If any vessel hooks or gets foul of any of the buoys or moorings laid down by the conservator in a port, the master of such vessel or any other person shall not, except in case of emergency, lift the buoys or moorings for the purpose of unhooking or getting clear from the same without the assistance of the conservator.",
+       "pdf_page": 15
+      },
+      {
+       "id": "indian-ports-2025/s22/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The conservator, immediately on receiving notice of any emergency, under sub-section (1), shall assist and superintend the clearing of such vessel and the master of such vessel shall, upon demand, pay such reasonable expenses as may be incurred in clearing the same.",
+       "pdf_page": 15
+      }
+     ]
+    },
+    {
+     "id": "indian-ports-2025/s23",
+     "kind": "section",
+     "number": "23",
+     "heading": "Power to board vessels and enter buildings",
+     "pdf_page": 15,
+     "children": [
+      {
+       "id": "indian-ports-2025/s23/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The conservator, or any person appointed under this Act to receive fees or charges related to any vessel, may, when necessary for the performance of duties under this Act, board any vessel or enter any building or place within the port limits, either alone or accompanied by any other person or body of persons.",
+       "pdf_page": 15
+      },
+      {
+       "id": "indian-ports-2025/s23/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "No master of a vessel or any person in possession or occupation of the building or place shall without lawful excuse refuse the conservator or any person or body of persons to board or enter such vessel, building or place.",
+       "pdf_page": 15
+      }
+     ]
+    },
+    {
+     "id": "indian-ports-2025/s24",
+     "kind": "section",
+     "number": "24",
+     "heading": "Appointment and powers of health officer and prevention of contagious diseases",
+     "pdf_page": 15,
+     "children": [
+      {
+       "id": "indian-ports-2025/s24/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The Government may appoint an empanelled medical practitioner as the health officer to carry out the functions of the health officer at any port.",
+       "pdf_page": 15
+      },
+      {
+       "id": "indian-ports-2025/s24/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The health officer shall possess such qualification, experience and be subject to such other terms and conditions of service as may be prescribed by the appropriate Government.",
+       "pdf_page": 15
+      },
+      {
+       "id": "indian-ports-2025/s24/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "The health officer shall, subject to the control of the Government, have the following powers, within the port limits, namely:—",
+       "pdf_page": 15,
+       "children": [
+        {
+         "id": "indian-ports-2025/s24/3/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "to inspect the provisions, water, sanitation and accommodation within vessels;",
+         "pdf_page": 15
+        },
+        {
+         "id": "indian-ports-2025/s24/3/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "to enter or board any vessel and medically examine all or any of the seafarers on board the vessel;",
+         "pdf_page": 15
+        },
+        {
+         "id": "indian-ports-2025/s24/3/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "to require and enforce the production of the log-book and any other books, papers or documents as may be deemed necessary for the purpose of enquiring into the health and medical condition of persons on board the vessel;",
+         "pdf_page": 15
+        },
+        {
+         "id": "indian-ports-2025/s24/3/d",
+         "kind": "clause",
+         "number": "d",
+         "text": "to summon and question any person for any purpose, to require responses from the person questioned, and to make and sign a declaration affirming the truth of the statements made by such person.",
+         "pdf_page": 15
+        }
+       ]
+      },
+      {
+       "id": "indian-ports-2025/s24/4",
+       "kind": "subsection",
+       "number": "4",
+       "text": "Whenever any infectious or contagious disease has broken out or is reasonably suspected to break out at any port or part thereof, the appropriate Government may—",
+       "pdf_page": 15,
+       "children": [
+        {
+         "id": "indian-ports-2025/s24/4/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "declare such port or part thereof as an infected zone, and require all persons coming out from an infected zone to be medically inspected or examined by a health officer; and",
+         "pdf_page": 15
+        },
+        {
+         "id": "indian-ports-2025/s24/4/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "prescribe the measures to be taken at such infected zone.",
+         "pdf_page": 15
+        }
+       ]
+      },
+      {
+       "id": "indian-ports-2025/s24/5",
+       "kind": "subsection",
+       "number": "5",
+       "text": "Whenever any infectious or contagious disease has broken out or is reasonably suspected to break out in vessels arriving at, or being in, any port,—",
+       "pdf_page": 15,
+       "children": [
+        {
+         "id": "indian-ports-2025/s24/5/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "the conservator shall take such action, and pass such directions to such persons for the prevention or containment of the spread of any infectious or contagious disease, as may be prescribed by the Central Government in consultation with the State Government;",
+         "pdf_page": 15
+        },
+        {
+         "id": "indian-ports-2025/s24/5/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "the master shall report the particulars of any such disease to the Government or the conservator in such manner as may be prescribed by the Central Government in consultation with the State Government.",
+         "pdf_page": 15
+        }
+       ]
+      },
+      {
+       "id": "indian-ports-2025/s24/6",
+       "kind": "subsection",
+       "number": "6",
+       "text": "The health officer, along with such person or body of persons authorised by the Government, may board the vessel for medical inspection of vessels and of persons on board the vessels.",
+       "pdf_page": 16
+      }
+     ]
+    },
+    {
+     "id": "indian-ports-2025/s25",
+     "kind": "section",
+     "number": "25",
+     "heading": "Indemnity of Government against act or default of port officers or pilot",
+     "text": "The Government shall not be liable for any act or default of any conservator, harbour master or other port officers or of any deputy or assistant of any of the authorities aforesaid or of any person acting under the control or direction of any such authority, deputy or assistant, or for any act or default of any pilot or for any damage sustained by any vessel in consequence of any defect in any of the moorings, hawsers or other things belonging to the Government which may be used by the vessel:",
+     "pdf_page": 16,
+     "children": [
+      {
+       "id": "indian-ports-2025/s25/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that nothing in this section shall protect the Government from a suit in respect of any act done by or under the express order or sanction of the Government.",
+       "pdf_page": 16
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "indian-ports-2025/ch7",
+   "kind": "chapter",
+   "number": "VII",
+   "heading": "SAFETY AND CONSERVATION OF PORTS",
+   "pdf_page": 16,
+   "children": [
+    {
+     "id": "indian-ports-2025/s26",
+     "kind": "section",
+     "number": "26",
+     "heading": "Damage to property of port",
+     "pdf_page": 16,
+     "children": [
+      {
+       "id": "indian-ports-2025/s26/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "No person shall, without lawful excuse, remove, destroy or damage any property including any pier or wharf belonging to, or in the custody or possession of, the port, or hinder or prevent such property from being used or operated in the manner it is intended to be used or operated.",
+       "pdf_page": 16
+      },
+      {
+       "id": "indian-ports-2025/s26/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Any person who does any act in violation of the provisions of sub-section (1), shall, in addition to any other penalty specified under column (4) of the Second Schedule, be liable to pay such expenses, as the conservator may determine to be just and reasonable, on the basis of such factors, as may be prescribed by the appropriate Government for any loss, destruction or damage suffered by the port, including the expenses of any inspection or survey carried out, having regard to the circumstances of the case.",
+       "pdf_page": 16
+      }
+     ]
+    },
+    {
+     "id": "indian-ports-2025/s27",
+     "kind": "section",
+     "number": "27",
+     "heading": "Warping",
+     "text": "Every master of a vessel in any port shall, when directed by the conservator, permit warps or hawsers to be made fast to the vessel for the purpose of warping any other vessel in the port, and shall not allow any such warp or hawser to be let go until so directed by the conservator.",
+     "pdf_page": 16
+    },
+    {
+     "id": "indian-ports-2025/s28",
+     "kind": "section",
+     "number": "28",
+     "heading": "Master to take order to extinguish fire",
+     "text": "Every master of a vessel lying in any port shall take order to extinguish any fire on the vessel, and co-operate with the conservator or any person acting under the authority of the conservator, in extinguishing or attempting to extinguish any fire on the vessel.",
+     "pdf_page": 16
+    },
+    {
+     "id": "indian-ports-2025/s29",
+     "kind": "section",
+     "number": "29",
+     "heading": "Offences in connection with safety of vessels, etc",
+     "pdf_page": 16,
+     "children": [
+      {
+       "id": "indian-ports-2025/s29/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "No person shall wilfully and without lawful excuse,—",
+       "pdf_page": 16,
+       "children": [
+        {
+         "id": "indian-ports-2025/s29/1/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "loosen or remove from its moorings or from its fastenings any vessel in the port without leave or authority from the master or owner of such vessel; or",
+         "pdf_page": 16
+        },
+        {
+         "id": "indian-ports-2025/s29/1/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "lift, injure, make a vessel fast to, loosen or set adrift any moorings, buoys, beacons or sea or landmarks; or",
+         "pdf_page": 16
+        },
+        {
+         "id": "indian-ports-2025/s29/1/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "discharge any firearm in the port; or",
+         "pdf_page": 16
+        },
+        {
+         "id": "indian-ports-2025/s29/1/d",
+         "kind": "clause",
+         "number": "d",
+         "text": "do or omit to do any act on board any vessel in the port which has caused or likely to cause fire; or",
+         "pdf_page": 16
+        },
+        {
+         "id": "indian-ports-2025/s29/1/e",
+         "kind": "clause",
+         "number": "e",
+         "text": "use a vessel in the port which is in such a state that by reason of the defective condition of its hull, equipment or machinery, or by reason of under-manning or otherwise, the life of any person or the safety of any other vessel navigating in the port is likely to be endangered.",
+         "pdf_page": 16
+        }
+       ]
+      },
+      {
+       "id": "indian-ports-2025/s29/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "No master of a vessel shall cause or suffer any warp or hawser attached to his vessel to be left out in any port in such a manner as to endanger the safety of any other vessel navigating in the port.",
+       "pdf_page": 16
+      },
+      {
+       "id": "indian-ports-2025/s29/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "No person shall grave, bream or smoke any vessel in the port, or boil or heat any pitch, tar, resin, dammar, turpentine oil or other such combustible matter on board any vessel within port limits, if such act is prohibited by the Government, or contrary to the orders or directions of the conservator.",
+       "pdf_page": 16
+      }
+     ]
+    },
+    {
+     "id": "indian-ports-2025/s30",
+     "kind": "section",
+     "number": "30",
+     "heading": "Unauthorised person not to search for lost stores",
+     "text": "No person, without the permission of the conservator shall, in any port, creep or sweep for anchors, cables or other stores lost or supposed to be lost therein.",
+     "pdf_page": 17
+    },
+    {
+     "id": "indian-ports-2025/s31",
+     "kind": "section",
+     "number": "31",
+     "heading": "Injuring banks or shores of port prohibited",
+     "text": "No person shall, except with the permission of the conservator and under the supervision of such person as may be appointed by the conservator, in any port,—",
+     "pdf_page": 17,
+     "children": [
+      {
+       "id": "indian-ports-2025/s31/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "disturb the existing waterbed or geophysical structures or any artificial protection or constructions or shore of the port; or",
+       "pdf_page": 17
+      },
+      {
+       "id": "indian-ports-2025/s31/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "sink or bury in any part of such bank or shore, whether the same is public or private property, any mooring-post, anchor or any other thing; or",
+       "pdf_page": 17
+      },
+      {
+       "id": "indian-ports-2025/s31/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "do any other thing which is likely to cause damage to such bank or shore.",
+       "pdf_page": 17
+      }
+     ]
+    },
+    {
+     "id": "indian-ports-2025/s32",
+     "kind": "section",
+     "number": "32",
+     "heading": "Moving of vessels without pilot or permission of harbour master or port officer",
+     "pdf_page": 17,
+     "children": [
+      {
+       "id": "indian-ports-2025/s32/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "No vessel shall enter, leave or be moved in any port without having a pilot, harbour master or any port officer on board, unless,—",
+       "pdf_page": 17,
+       "children": [
+        {
+         "id": "indian-ports-2025/s32/1/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "upon application to the proper officer the master was unable to procure a pilot, harbour master or port officer to go on board the vessel;",
+         "pdf_page": 17
+        },
+        {
+         "id": "indian-ports-2025/s32/1/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "an authority in writing has been obtained from the conservator or any officer authorised to give such authority:",
+         "pdf_page": 17
+        },
+        {
+         "id": "indian-ports-2025/s32/1/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that the Government may, by notification, direct that in any port as may be specified therein, the provisions of this sub-section shall not apply to sailing vessels of any measurement not exceeding a measurement so specified therein.",
+         "pdf_page": 17
+        }
+       ]
+      },
+      {
+       "id": "indian-ports-2025/s32/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Notwithstanding anything in sub-section (1), the owner or master of a vessel, shall be answerable for any loss or damage caused by the vessel or by any fault of the navigation of the vessel.",
+       "pdf_page": 17
+      }
+     ]
+    },
+    {
+     "id": "indian-ports-2025/s33",
+     "kind": "section",
+     "number": "33",
+     "heading": "Port officer to co-operate in manoeuvres for defence of port",
+     "text": "A port officer shall, if required by an officer authorised by a general or special order of the Central Government, co-operate as directed by the officer, in carrying out manoeuvres related to the defence of the port in time of war, or for the security of the port against sub-conventional or non-traditional threats, or natural disasters, and, if necessary, temporarily make available the services of their staff, vessels, property, equipment or other resources:",
+     "pdf_page": 17,
+     "children": [
+      {
+       "id": "indian-ports-2025/s33/proviso-1",
+       "kind": "proviso",
+       "text": "Provided that the Central Government shall bear the running expenses of vessels placed at the disposal of such officer in respect of the period during which they are so at his disposal, and be responsible for any damage thereto.",
+       "pdf_page": 17
+      },
+      {
+       "id": "indian-ports-2025/s33/explanation-1",
+       "kind": "explanation",
+       "text": "For the purposes of this section, the expression “running expenses” shall include all expenses incurred in connection with the use of the vessels other than any charges for their hire or for the wages of the officers and crews of such vessels.",
+       "pdf_page": 17
+      }
+     ]
+    },
+    {
+     "id": "indian-ports-2025/s34",
+     "kind": "section",
+     "number": "34",
+     "heading": "Authority and Director-General to regulate certain activities",
+     "pdf_page": 17,
+     "children": [
+      {
+       "id": "indian-ports-2025/s34/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The Authority may issue guidelines for the purposes of regulating the following matters and activities, namely:—",
+       "pdf_page": 17,
+       "children": [
+        {
+         "id": "indian-ports-2025/s34/1/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "the vessel movement and safety of navigation, including determining the schedules and procedural protocols for vessel entry, departure, and transit within port limits;",
+         "pdf_page": 17
+        },
+        {
+         "id": "indian-ports-2025/s34/1/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "assigning the berths, including designating specific berths, stations, and areas for vessel docking in the port;",
+         "pdf_page": 17
+        },
+        {
+         "id": "indian-ports-2025/s34/1/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "the anchor and equipment management, focusing on the correct stowage and positioning of cargo gear, anchors, and other external apparatus on vessels;",
+         "pdf_page": 17
+        },
+        {
+         "id": "indian-ports-2025/s34/1/d",
+         "kind": "clause",
+         "number": "d",
+         "text": "the cargo and passenger operations, including regulating locations and methods for passenger embarkation and loading and unloading of cargo;",
+         "pdf_page": 17
+        },
+        {
+         "id": "indian-ports-2025/s34/1/e",
+         "kind": "clause",
+         "number": "e",
+         "text": "standards for bunkering practices and equipment for vessel fueling operations;",
+         "pdf_page": 17
+        },
+        {
+         "id": "indian-ports-2025/s34/1/f",
+         "kind": "clause",
+         "number": "f",
+         "text": "specifying the requirements for the clear passage to ensure designated safe passage areas are maintained near docking structures and within port limits;",
+         "pdf_page": 18
+        },
+        {
+         "id": "indian-ports-2025/s34/1/g",
+         "kind": "clause",
+         "number": "g",
+         "text": "standards and procedure for mooring and anchoring of vessels and related equipment;",
+         "pdf_page": 18
+        },
+        {
+         "id": "indian-ports-2025/s34/1/h",
+         "kind": "clause",
+         "number": "h",
+         "text": "specifying the access and usage protocols for Government-owned docking and storage facilities;",
+         "pdf_page": 18
+        },
+        {
+         "id": "indian-ports-2025/s34/1/i",
+         "kind": "clause",
+         "number": "i",
+         "text": "standards and procedures for licensing various maritime transport vessels and the conditions for licence renewal or revocation;",
+         "pdf_page": 18
+        },
+        {
+         "id": "indian-ports-2025/s34/1/j",
+         "kind": "clause",
+         "number": "j",
+         "text": "specifying protocols for the consistent and safe use of visual and signal aids by vessels and ports;",
+         "pdf_page": 18
+        },
+        {
+         "id": "indian-ports-2025/s34/1/k",
+         "kind": "clause",
+         "number": "k",
+         "text": "standards relating to occupational health, safety and security of dock workers, seafarers and port visitors; and",
+         "pdf_page": 18
+        },
+        {
+         "id": "indian-ports-2025/s34/1/l",
+         "kind": "clause",
+         "number": "l",
+         "text": "the protocols to ensure seafarer and port workers’welfare-related resources and activities.",
+         "pdf_page": 18
+        }
+       ]
+      },
+      {
+       "id": "indian-ports-2025/s34/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The Director-General may also issue such guidelines on any of the matters and activities specified in sub-section (1), as may be deemed necessary, from time to time.",
+       "pdf_page": 18
+      },
+      {
+       "id": "indian-ports-2025/s34/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "Any guidelines issued by the Authority under sub-section (1), shall be in conformity with the guidelines issued by the Director-General under sub-section (2).",
+       "pdf_page": 18
+      },
+      {
+       "id": "indian-ports-2025/s34/explanation-1",
+       "kind": "explanation",
+       "text": "For the purposes of this section, “Director-General” means the Director-General appointed under the Merchant Shipping Act, 1958 (44 of 1958).",
+       "pdf_page": 18
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "indian-ports-2025/ch8",
+   "kind": "chapter",
+   "number": "VIII",
+   "heading": "PREVENTION, CONTAINMENT OF POLLUTION AND RESPONSE",
+   "pdf_page": 18,
+   "children": [
+    {
+     "id": "indian-ports-2025/s35",
+     "kind": "section",
+     "number": "35",
+     "heading": "Definitions",
+     "text": "In this Chapter, unless the context otherwise requires,—",
+     "pdf_page": 18,
+     "children": [
+      {
+       "id": "indian-ports-2025/s35/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "“Ballast Water Management Convention” means the International Convention for the Control and Management of Ships’Ballast Water and Sediments, 2004;",
+       "pdf_page": 18
+      },
+      {
+       "id": "indian-ports-2025/s35/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "“cargo residues” means the remnants of any cargo material on board which remain on the deck or in holds or tanks following loading and unloading, including loading and unloading excess or spillage, whether in wet or dry condition or entrained in wash-water, but does not include cargo dust remaining on the deck after sweeping or dust of the external surfaces of the vessel;",
+       "pdf_page": 18
+      },
+      {
+       "id": "indian-ports-2025/s35/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "“MARPOL Convention” means the International Convention for the Prevention of Pollution from Ships, 1973, including its Protocol of 1978;",
+       "pdf_page": 18
+      },
+      {
+       "id": "indian-ports-2025/s35/d",
+       "kind": "clause",
+       "number": "d",
+       "text": "“reception facility” means any facility which is fixed, floating or mobile and capable of providing the service of receiving the waste from vessels;",
+       "pdf_page": 18
+      },
+      {
+       "id": "indian-ports-2025/s35/e",
+       "kind": "clause",
+       "number": "e",
+       "text": "“waste from vessels” or “vessel-generated waste” means every waste, including cargo residues, which is generated during the service of a vessel or during loading, unloading and cleaning operations and which falls within the scope of Annexes I, II, IV, V and VI to the MARPOL Convention and the Ballast Water Management Convention.",
+       "pdf_page": 18
+      }
+     ]
+    },
+    {
+     "id": "indian-ports-2025/s36",
+     "kind": "section",
+     "number": "36",
+     "heading": "Reception facilities",
+     "text": "Every port shall provide reception facilities adequate to meet the needs of vessels without causing undue delay to vessels, in compliance with the provisions relating to reception facilities specified in Annexes I, II, IV, V and VI of the MARPOL Convention or with the requirements of Article 5 of the Ballast Water Management Convention, as applicable, based on such conditions as may be prescribed by the Central Government in consultation with the State Government.",
+     "pdf_page": 18,
+     "children": [
+      {
+       "id": "indian-ports-2025/s36/explanation-1",
+       "kind": "explanation",
+       "text": "For the purposes of this section, the term “adequate” means capable of receiving the types and quantities of wastes from vessels normally using that port, taking into account the operational needs of the port users, its size and geographical location and the types of vessels calling at that port.",
+       "pdf_page": 18
+      }
+     ]
+    },
+    {
+     "id": "indian-ports-2025/s37",
+     "kind": "section",
+     "number": "37",
+     "heading": "Direction to provide adequate reception facilities",
+     "text": "Where in respect of any port it appears to the Central Government, on the basis of the audit conducted under section 42 or otherwise, that the port has no reception facilities or if the port has such facilities, those facilities are not adequate within the meaning of section 36, the Central Government or an officer authorised by it may, by order in writing, direct the port to provide, or arrange for the provision of, such reception facilities as may be specified in that order.",
+     "pdf_page": 18
+    },
+    {
+     "id": "indian-ports-2025/s38",
+     "kind": "section",
+     "number": "38",
+     "heading": "Port waste reception and handling plans",
+     "pdf_page": 19,
+     "children": [
+      {
+       "id": "indian-ports-2025/s38/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "Every port shall prepare a port waste reception and handling plan in such form and manner as may be prescribed by the Central Government in consultation with the State Government.",
+       "pdf_page": 19
+      },
+      {
+       "id": "indian-ports-2025/s38/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Upon approval of the port waste reception and handling plan by the Central Government, such plan shall be implemented by the port.",
+       "pdf_page": 19
+      },
+      {
+       "id": "indian-ports-2025/s38/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "Every port shall communicate such information about the port waste reception and handling plan to vessels in such manner as may be prescribed by the Central Government in consultation with the State Government.",
+       "pdf_page": 19
+      }
+     ]
+    },
+    {
+     "id": "indian-ports-2025/s39",
+     "kind": "section",
+     "number": "39",
+     "heading": "Advance waste notice",
+     "text": "The operator, agent or master of a vessel bound for India shall submit an advance waste notice to the port of call in such form and manner and within such time period as may be prescribed by the Central Government in consultation with the State Government.",
+     "pdf_page": 19
+    },
+    {
+     "id": "indian-ports-2025/s40",
+     "kind": "section",
+     "number": "40",
+     "heading": "Delivery of vessel-generated waste",
+     "pdf_page": 19,
+     "children": [
+      {
+       "id": "indian-ports-2025/s40/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "Subject to such conditions as may be prescribed by the Central Government in consultation with the State Government, the master of a vessel calling at a port shall, before leaving that port, deliver all its vessel-generated waste carried on board to a reception facility.",
+       "pdf_page": 19
+      },
+      {
+       "id": "indian-ports-2025/s40/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Upon delivery, the port where the waste was delivered shall issue the waste delivery receipt to the master of the vessel in such form and manner as may be prescribed by the Central Government in consultation with the State Government.",
+       "pdf_page": 19
+      }
+     ]
+    },
+    {
+     "id": "indian-ports-2025/s41",
+     "kind": "section",
+     "number": "41",
+     "heading": "Charges for vessel-generated waste",
+     "pdf_page": 19,
+     "children": [
+      {
+       "id": "indian-ports-2025/s41/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "A port providing reception facilities or a person providing such facilities by arrangement with the port may levy such charges for the use of the facilities.",
+       "pdf_page": 19
+      },
+      {
+       "id": "indian-ports-2025/s41/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The reception facility provided at the port shall be made available for use by any vessel subject to such conditions as may be imposed by the port and on payment of the charges referred to in sub-section (1).",
+       "pdf_page": 19
+      }
+     ]
+    },
+    {
+     "id": "indian-ports-2025/s42",
+     "kind": "section",
+     "number": "42",
+     "heading": "Audit of ports",
+     "pdf_page": 19,
+     "children": [
+      {
+       "id": "indian-ports-2025/s42/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The Central Government shall audit every port at such intervals and in such manner as may be prescribed by the Central Government in consultation with the State Government.",
+       "pdf_page": 19
+      },
+      {
+       "id": "indian-ports-2025/s42/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The audit under sub-section (1) shall be carried out for the purposes of checking the availability and adequacy of reception facilities in accordance with this Chapter and the rules made thereunder, and shall include audit of such pollution containment equipment as may be specified by the Central Government, from time to time.",
+       "pdf_page": 19
+      }
+     ]
+    },
+    {
+     "id": "indian-ports-2025/s43",
+     "kind": "section",
+     "number": "43",
+     "heading": "Maintenance of information on portal",
+     "text": "The following information shall be uploaded electronically in such manner and by such persons as may be notified by the Central Government, namely:—",
+     "pdf_page": 19,
+     "children": [
+      {
+       "id": "indian-ports-2025/s43/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "advance waste notice under section 39;",
+       "pdf_page": 19
+      },
+      {
+       "id": "indian-ports-2025/s43/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "waste delivery receipt under sub-section (2) of section 40;",
+       "pdf_page": 19
+      },
+      {
+       "id": "indian-ports-2025/s43/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "request by a vessel for availing reception facilities; and",
+       "pdf_page": 19
+      },
+      {
+       "id": "indian-ports-2025/s43/d",
+       "kind": "clause",
+       "number": "d",
+       "text": "such other matters as may be notified by the Central Government.",
+       "pdf_page": 19
+      }
+     ]
+    },
+    {
+     "id": "indian-ports-2025/s44",
+     "kind": "section",
+     "number": "44",
+     "heading": "Measures for prevention or containment of pollution",
+     "pdf_page": 19,
+     "children": [
+      {
+       "id": "indian-ports-2025/s44/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "Every port shall report the particulars of any incident that threatens or is likely to pose a threat of pollution to the coastal waters or related interests, to the Government, in such manner as may be prescribed by the Central Government in consultation with the State Government.",
+       "pdf_page": 19
+      },
+      {
+       "id": "indian-ports-2025/s44/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Where the Central Government is satisfied that an incident which threatens or is likely to pose a threat of pollution to the coastal waters or related interests has taken place or is likely to take place, it may direct the port or State Government or the Authority or organisation, as may be applicable, to take such action for the prevention or containment or threat of such pollution in accordance with the applicable law.",
+       "pdf_page": 19
+      },
+      {
+       "id": "indian-ports-2025/s44/explanation-1",
+       "kind": "explanation",
+       "text": "For the purposes of this section, the expression “coastal waters” shall mean and include any part of the territorial waters of India, along with any part of the adjoining maritime zones of India or any marine area adjacent thereto over which India has, or, may hereafter have, exclusive jurisdiction in regard to control of marine pollution under the Territorial Waters, Continental Shelf, Exclusive Economic Zone and Other Maritime Zones Act, 1976 (80 of 1976), or any other law for time being in force.",
+       "pdf_page": 20
+      }
+     ]
+    },
+    {
+     "id": "indian-ports-2025/s45",
+     "kind": "section",
+     "number": "45",
+     "heading": "Directions for securing compliance",
+     "text": "The Government may issue directions to any port or port officer to comply with any of the provisions of this Chapter.",
+     "pdf_page": 20
+    }
+   ]
+  },
+  {
+   "id": "indian-ports-2025/ch9",
+   "kind": "chapter",
+   "number": "IX",
+   "heading": "LEVY OF FEES AND OTHER CHARGES",
+   "pdf_page": 20,
+   "children": [
+    {
+     "id": "indian-ports-2025/s46",
+     "kind": "section",
+     "number": "46",
+     "heading": "Levy of fees and other charges",
+     "text": "There shall be leviable such fees or other charges in each of the ports in respect of—",
+     "pdf_page": 20,
+     "children": [
+      {
+       "id": "indian-ports-2025/s46/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "consideration payable to the port by owners or agents of vessels or shippers in lieu of services rendered by such port including but not limited to—",
+       "pdf_page": 20,
+       "children": [
+        {
+         "id": "indian-ports-2025/s46/a/i",
+         "kind": "subclause",
+         "number": "i",
+         "text": "providing usage of or access to all or any part of the port;",
+         "pdf_page": 20
+        },
+        {
+         "id": "indian-ports-2025/s46/a/ii",
+         "kind": "subclause",
+         "number": "ii",
+         "text": "loading or unloading of cargo;",
+         "pdf_page": 20
+        },
+        {
+         "id": "indian-ports-2025/s46/a/iii",
+         "kind": "subclause",
+         "number": "iii",
+         "text": "embarking or disembarking of passengers;",
+         "pdf_page": 20
+        },
+        {
+         "id": "indian-ports-2025/s46/a/iv",
+         "kind": "subclause",
+         "number": "iv",
+         "text": "storage of materials;",
+         "pdf_page": 20
+        },
+        {
+         "id": "indian-ports-2025/s46/a/v",
+         "kind": "subclause",
+         "number": "v",
+         "text": "supplying provisions or equipment to vessels;",
+         "pdf_page": 20
+        },
+        {
+         "id": "indian-ports-2025/s46/a/vi",
+         "kind": "subclause",
+         "number": "vi",
+         "text": "handling, storing and transporting goods on land adjoining ports and for the handling of passengers carried by the vessels;",
+         "pdf_page": 20
+        },
+        {
+         "id": "indian-ports-2025/s46/a/vii",
+         "kind": "subclause",
+         "number": "vii",
+         "text": "embarking or disembarking of masters, crew and other personnel, if payable;",
+         "pdf_page": 20
+        },
+        {
+         "id": "indian-ports-2025/s46/a/viii",
+         "kind": "subclause",
+         "number": "viii",
+         "text": "repairing of vessel;",
+         "pdf_page": 20
+        },
+        {
+         "id": "indian-ports-2025/s46/a/ix",
+         "kind": "subclause",
+         "number": "ix",
+         "text": "providing aids to navigation within the port limits;",
+         "pdf_page": 20
+        },
+        {
+         "id": "indian-ports-2025/s46/a/x",
+         "kind": "subclause",
+         "number": "x",
+         "text": "carrying passengers or goods between vessels in the port or port approaches;",
+         "pdf_page": 20
+        },
+        {
+         "id": "indian-ports-2025/s46/a/xi",
+         "kind": "subclause",
+         "number": "xi",
+         "text": "stevedoring, landing and shipping of passengers or goods from or to such vessels;",
+         "pdf_page": 20
+        },
+        {
+         "id": "indian-ports-2025/s46/a/xii",
+         "kind": "subclause",
+         "number": "xii",
+         "text": "wharfage, storage or demurrage of goods on any such place;",
+         "pdf_page": 20
+        },
+        {
+         "id": "indian-ports-2025/s46/a/xiii",
+         "kind": "subclause",
+         "number": "xiii",
+         "text": "pilotage and berth hire;",
+         "pdf_page": 20
+        },
+        {
+         "id": "indian-ports-2025/s46/a/xiv",
+         "kind": "subclause",
+         "number": "xiv",
+         "text": "towage; and",
+         "pdf_page": 20
+        },
+        {
+         "id": "indian-ports-2025/s46/a/xv",
+         "kind": "subclause",
+         "number": "xv",
+         "text": "waterfront royalty;",
+         "pdf_page": 20
+        }
+       ]
+      },
+      {
+       "id": "indian-ports-2025/s46/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "consideration payable by or to the port for port works pertaining to the maintenance of ports;",
+       "pdf_page": 20
+      },
+      {
+       "id": "indian-ports-2025/s46/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "realisations from usage of land and property belonging to, or in the possession or occupation of, the Authority.",
+       "pdf_page": 20
+      }
+     ]
+    },
+    {
+     "id": "indian-ports-2025/s47",
+     "kind": "section",
+     "number": "47",
+     "heading": "Port tariff",
+     "pdf_page": 20,
+     "children": [
+      {
+       "id": "indian-ports-2025/s47/1",
+       "kind": "subsection",
+       "number": "1",
+       "pdf_page": 20,
+       "children": [
+        {
+         "id": "indian-ports-2025/s47/1/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "The port tariff for every major port shall be fixed by—",
+         "pdf_page": 20,
+         "children": [
+          {
+           "id": "indian-ports-2025/s47/1/a/i",
+           "kind": "subclause",
+           "number": "i",
+           "text": "the Board of Major Port Authority or such person or body of persons authorised by it; or",
+           "pdf_page": 20
+          },
+          {
+           "id": "indian-ports-2025/s47/1/a/ii",
+           "kind": "subclause",
+           "number": "ii",
+           "text": "the board of directors, in case a port is registered as a company under the Companies Act, 2013 (18 of 2013);",
+           "pdf_page": 20
+          }
+         ]
+        },
+        {
+         "id": "indian-ports-2025/s47/1/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "the port tariff for every port other than major port shall be fixed by the respective State Maritime Boards or such concessionaire as may be authorised by the concerned State Maritime Board.",
+         "pdf_page": 21
+        }
+       ]
+      },
+      {
+       "id": "indian-ports-2025/s47/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The port tariff fixed under sub-section (1) shall be published electronically by the Authority or concessionaire or person or body of persons, responsible for fixing the port tariff.",
+       "pdf_page": 21
+      },
+      {
+       "id": "indian-ports-2025/s47/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "The port tariff fixed under sub-section (1) shall come into effect after expiry of a period of thirty days from the date of its publication.",
+       "pdf_page": 21
+      },
+      {
+       "id": "indian-ports-2025/s47/4",
+       "kind": "subsection",
+       "number": "4",
+       "text": "The Council may issue guidelines on any matter relating to transparency of port tariff including the components thereof.",
+       "pdf_page": 21
+      },
+      {
+       "id": "indian-ports-2025/s47/5",
+       "kind": "subsection",
+       "number": "5",
+       "text": "The Authority may, based on any recommendation by the Government, in special cases exempt or, remit the whole or any portion of the fees or other charges due or payable under this Act.",
+       "pdf_page": 21
+      }
+     ]
+    },
+    {
+     "id": "indian-ports-2025/s48",
+     "kind": "section",
+     "number": "48",
+     "heading": "Receipt of fees or other charges",
+     "pdf_page": 21,
+     "children": [
+      {
+       "id": "indian-ports-2025/s48/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The Government shall, by notification, authorise at any port, an officer or body of persons who may receive the fees or other charges payable under this Act and to expend the receipts thereof, subject to such conditions as may be specified in the notification.",
+       "pdf_page": 21
+      },
+      {
+       "id": "indian-ports-2025/s48/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The officer or body of persons authorised to receive fees or other charges, shall issue a receipt in lieu of such fees or other charges, in such form and manner as may be prescribed by the appropriate Government, containing the following particulars, namely:—",
+       "pdf_page": 21,
+       "children": [
+        {
+         "id": "indian-ports-2025/s48/2/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "name of the issuing office;",
+         "pdf_page": 21
+        },
+        {
+         "id": "indian-ports-2025/s48/2/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "the port or place at which the fees or other charges due or payable is paid; and",
+         "pdf_page": 21
+        },
+        {
+         "id": "indian-ports-2025/s48/2/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "the name, gross tonnage and other proper description of the vessel in respect of which the payment is made, as applicable.",
+         "pdf_page": 21
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "indian-ports-2025/s49",
+     "kind": "section",
+     "number": "49",
+     "heading": "Owner, agent or master to report arrival",
+     "text": "The owner, agent or master of every vessel liable to pay any other fees or other charges shall, on arrival of such vessel within the port limits, report her arrival to the conservator in such form, manner and within such time as may be prescribed by the Central Government in consultation with the State Government.",
+     "pdf_page": 21
+    },
+    {
+     "id": "indian-ports-2025/s50",
+     "kind": "section",
+     "number": "50",
+     "heading": "Detention and sale on refusal to pay fees or other charges",
+     "pdf_page": 21,
+     "children": [
+      {
+       "id": "indian-ports-2025/s50/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "If the master of any vessel in respect of which any fees or other charges are payable under this Act refuses or fails to pay the same on demand, the officer or body of persons authorised under sub-section (1) of section 48 may detain or arrest the vessel or any part thereof, until the amount due is paid.",
+       "pdf_page": 21
+      },
+      {
+       "id": "indian-ports-2025/s50/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "In case any part of the fees or other charges, or of the costs of the detention or arrest or of the keeping of the vessel detained or arrested remains unpaid for fifteen days after any such detention or arrest, such officer or body of persons may cause the vessel detained or arrested to be sold, and with the proceeds of such sale, may recover the fees or other charges and the cost including the costs of sale remaining unpaid, and shall render the surplus, if any, to the master of the vessel upon demand:",
+       "pdf_page": 21,
+       "children": [
+        {
+         "id": "indian-ports-2025/s50/2/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that where such vessel is already arrested under the order of a court or other authority, the authority appointed to receive fees or other charges, may sell the vessel or part thereof only with the prior permission of such court or other authority and recover the fees or other charges due and the costs including costs of sale remaining unpaid, and disburse the surplus, if any, in accordance with the orders or directions of such court or other authority.",
+         "pdf_page": 21
+        }
+       ]
+      },
+      {
+       "id": "indian-ports-2025/s50/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "Where the sale proceeds of the vessel is insufficient to satisfy the fees or other charges due and the cost including the costs of sale remains unpaid, the authority appointed to receive such fees or other charges due may, by order in writing direct the owner of the vessel to pay the unpaid balance, within one month of issuance of such order.",
+       "pdf_page": 21
+      }
+     ]
+    },
+    {
+     "id": "indian-ports-2025/s51",
+     "kind": "section",
+     "number": "51",
+     "heading": "Grant of port-clearance",
+     "text": "No port-clearance shall be granted to any vessel until the owner or master or agent or port user has paid or secured to the satisfaction of the officer granting the clearance the amount of all fees or charges, and of all fines, penalties and expenses to which the vessel or her owner or master is liable under this Act.",
+     "pdf_page": 21
+    },
+    {
+     "id": "indian-ports-2025/s52",
+     "kind": "section",
+     "number": "52",
+     "heading": "Master not to evade payment of fees or other charges",
+     "pdf_page": 22,
+     "children": [
+      {
+       "id": "indian-ports-2025/s52/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "No master of a vessel shall evade the payment of any fees or other charges required to be paid under this Act.",
+       "pdf_page": 22
+      },
+      {
+       "id": "indian-ports-2025/s52/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "In any proceeding before a Magistrate, any document issued by the officer empowered to grant port-clearance under section 51 stating that the master has evaded such payment shall be sufficient proof of the evasion, unless the master shows to the satisfaction of the Magistrate that the departure of the vessel without payment of the sum was caused by stress of weather, or that there was lawful or reasonable ground for such departure.",
+       "pdf_page": 22
+      },
+      {
+       "id": "indian-ports-2025/s52/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "Any Magistrate having jurisdiction under this Act in any port to which the vessel may proceed, or in which she may be found, shall be deemed to have jurisdiction in any proceeding under this section.",
+       "pdf_page": 22
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "indian-ports-2025/ch10",
+   "kind": "chapter",
+   "number": "X",
+   "heading": "PENALTIES AND PROCEDURES",
+   "pdf_page": 22,
+   "children": [
+    {
+     "id": "indian-ports-2025/s53",
+     "kind": "section",
+     "number": "53",
+     "heading": "Offences and penalties",
+     "pdf_page": 22,
+     "children": [
+      {
+       "id": "indian-ports-2025/s53/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "Whoever contravenes any provision of this Act or fails to comply with any provision thereof, shall be liable to penalty under this Act and, if, in respect of any offence or contravention no punishment or penalty is specially provided, shall be liable to penalty which may extend to ten thousand rupees, and if the breach is a continuing one, with further penalty which may extend to one thousand rupees for every day, after the first day, during which the breach continues.",
+       "pdf_page": 22
+      },
+      {
+       "id": "indian-ports-2025/s53/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The offences mentioned in column (2) of the First Schedule, shall be punishable to the extent of punishment mentioned in the corresponding column (4) of that Schedule against the offence specified in column (2) of that Schedule.",
+       "pdf_page": 22,
+       "children": [
+        {
+         "id": "indian-ports-2025/s53/2/explanation-1",
+         "kind": "explanation",
+         "text": "For the purposes of this sub-section, where any offence is attributable to a port under column (2) of the First Schedule, the fine specified for such offence under column (4) thereof, shall be payable by the Authority; or by the concessionaire where such port is operated by the conservator.",
+         "pdf_page": 22
+        }
+       ]
+      },
+      {
+       "id": "indian-ports-2025/s53/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "Whoever contravenes any provision mentioned in column (2) of the Second Schedule, shall be liable to the extent of penalty mentioned in the corresponding column (4) of that Schedule against the contravention specified in column (2) of that Schedule.",
+       "pdf_page": 22
+      }
+     ]
+    },
+    {
+     "id": "indian-ports-2025/s53a",
+     "kind": "section",
+     "number": "53A",
+     "heading": "Compounding of certain offences",
+     "pdf_page": 22,
+     "amendment_notes": [
+      "Ins. by Act 8 of 2026, s. 2 and Sch. (w.e.f. 01.07.2026)."
+     ],
+     "children": [
+      {
+       "id": "indian-ports-2025/s53a/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "Notwithstanding anything contained in the Bharatiya Nagarik Suraksha Sanhita, 2023 (46 of 2023), the offences under sub-section (3) of section 29, section 30 and section 31, which are punishable to the extent of punishment specified in the First Schedule under sub-section (2) of section 53 of this Act may, before or after the institution of prosecution, be compounded by the conservator on payment for credit to the appropriate Government of such sum and in such manner as may be notified by the appropriate Government:",
+       "pdf_page": 22,
+       "children": [
+        {
+         "id": "indian-ports-2025/s53a/1/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that such sum shall not, in any case, exceed the maximum amount of the fine which may be imposed under this Act for the offences so compounded:",
+         "pdf_page": 22
+        },
+        {
+         "id": "indian-ports-2025/s53a/1/proviso-2",
+         "kind": "proviso",
+         "text": "Provided further that in case of second and subsequent offence, the same shall not be compounded.",
+         "pdf_page": 22
+        }
+       ]
+      },
+      {
+       "id": "indian-ports-2025/s53a/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The officer referred to in sub-section (1) shall exercise the powers to compound an offence, subject to the direction, control and supervision of the appropriate Government.",
+       "pdf_page": 22
+      },
+      {
+       "id": "indian-ports-2025/s53a/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "Every application for the compounding of an offence shall be made in such form and manner as may be notified by the appropriate Government.",
+       "pdf_page": 22
+      },
+      {
+       "id": "indian-ports-2025/s53a/4",
+       "kind": "subsection",
+       "number": "4",
+       "text": "Where any offence is compounded before the institution of any prosecution, no prosecution shall be instituted against the offender in relation to whom the offence is so compounded.",
+       "pdf_page": 22
+      },
+      {
+       "id": "indian-ports-2025/s53a/5",
+       "kind": "subsection",
+       "number": "5",
+       "text": "Where the compounding of any offence is made after the institution of any prosecution, such composition shall be brought by the officer referred to in sub-section (1), in writing, to the notice of the court in which the prosecution is pending and on such notice for compounding the offence being given, the person against whom the offence is so compounded shall be discharged.",
+       "pdf_page": 22
+      },
+      {
+       "id": "indian-ports-2025/s53a/6",
+       "kind": "subsection",
+       "number": "6",
+       "text": "Any person who fails to comply with an order of compounding made by the officer referred to in sub-section (1), shall be liable to pay a sum equivalent to twenty per cent. of the maximum fine provided for the offence, in addition to fine provided for the said offence.",
+       "pdf_page": 23
+      },
+      {
+       "id": "indian-ports-2025/s53a/7",
+       "kind": "subsection",
+       "number": "7",
+       "text": "No offence punishable under this Act shall be compounded except in accordance with the provisions of this section.",
+       "pdf_page": 23
+      }
+     ]
+    },
+    {
+     "id": "indian-ports-2025/s54",
+     "kind": "section",
+     "number": "54",
+     "heading": "Authority for imposition of penalty and procedure therefor",
+     "pdf_page": 23,
+     "amendment_notes": [
+      "Subs. by Act 8 of 2026, s. 2 and Sch., for s. 54 (w.e.f. 01.07.2026)."
+     ],
+     "children": [
+      {
+       "id": "indian-ports-2025/s54/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The authority for imposing the penalty under the Second Schedule with regard to contravention listed under sub-section (3) of section 15, where the contravention is by port officer, shall be the conservator and where the contravention is by the port, shall be such officer, as may be notified by the State Government.",
+       "pdf_page": 23
+      },
+      {
+       "id": "indian-ports-2025/s54/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "For the purpose of imposition of penalty under this Chapter, where the conservator is a body of persons, the authority for imposition of penalty shall mean, one person appointed from amongst such body of persons, in such manner as may be prescribed by the appropriate Government.",
+       "pdf_page": 23
+      },
+      {
+       "id": "indian-ports-2025/s54/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "The authority for imposing the penalty under the Second Schedule with regard to contraventions listed under section 19, section 20, sub-section (1) of section 22, section 23, sub-section (1) of section 26, sub-section (1) of section 32, section 39, sub-section (1) of section 40, section 41, section 43, sub-section (2) of section 47, section 49, sub-section (1) of section 52, section 57, section 65 shall be the conservator.",
+       "pdf_page": 23
+      },
+      {
+       "id": "indian-ports-2025/s54/4",
+       "kind": "subsection",
+       "number": "4",
+       "text": "The authority for imposing the penalty under the Second Schedule with regard to section 36, section 37, sub-section (1) of section 38, sub-section (2) of section 38, sub-section (3) of section 38, sub-section (1) of section 44, sub-section (2) of section 44, sub-section (1) of section 66, sub-section (4) of section 66, section 67, section 68, sub-section (1) of section 69 and sub-section (2) of section 69 shall be the concerned principal officer under the Merchant Shipping Act, 2025 (24 of 2025).",
+       "pdf_page": 23
+      },
+      {
+       "id": "indian-ports-2025/s54/5",
+       "kind": "subsection",
+       "number": "5",
+       "text": "Before imposing any penalty specified under the Second Schedule, the parties shall be given an opportunity of being heard.",
+       "pdf_page": 23
+      },
+      {
+       "id": "indian-ports-2025/s54/6",
+       "kind": "subsection",
+       "number": "6",
+       "text": "Every order of imposition of penalty under this section shall be in writing.",
+       "pdf_page": 23
+      }
+     ]
+    },
+    {
+     "id": "indian-ports-2025/s55",
+     "kind": "section",
+     "number": "55",
+     "heading": "Cognizance of offences",
+     "text": "No Court inferior to that of a Judicial Magistrate of the first class shall take cognizance of any offence specified under the First Schedule.",
+     "pdf_page": 23
+    },
+    {
+     "id": "indian-ports-2025/s56",
+     "kind": "section",
+     "number": "56",
+     "heading": "Penalty for wilful failure to comply with orders of Dispute Resolution Committee",
+     "text": "Any person who wilfully fails to comply with any order of the Dispute Resolution Committee against which no appeal has been preferred, shall be liable to a penalty which may extend to one lakh rupees, and in addition, penalty which may extend to one thousand rupees for every day during which such default continues.",
+     "pdf_page": 23
+    },
+    {
+     "id": "indian-ports-2025/s57",
+     "kind": "section",
+     "number": "57",
+     "heading": "Penalty for failure to furnish information, etc",
+     "text": "No person shall,—",
+     "pdf_page": 23,
+     "children": [
+      {
+       "id": "indian-ports-2025/s57/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "make any statement or furnish any document which the person knows or has reason to believe to be false in any material particular; or",
+       "pdf_page": 23
+      },
+      {
+       "id": "indian-ports-2025/s57/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "omit to state any material fact knowing it to be material; or",
+       "pdf_page": 23
+      },
+      {
+       "id": "indian-ports-2025/s57/c",
+       "kind": "clause",
+       "number": "c",
+       "text": "wilfully alter, suppress or destroy any document which is required to be furnished.",
+       "pdf_page": 23
+      }
+     ]
+    },
+    {
+     "id": "indian-ports-2025/s58",
+     "kind": "section",
+     "number": "58",
+     "heading": "Recovery of fine or penalty",
+     "text": "Any fine imposed by the Magistrate under the First Schedule, or, penalty imposed under the Second Schedule, may be recovered by distress and sale of the vessel or part thereof, as may be deemed necessary.",
+     "pdf_page": 23,
+     "amendment_notes": [
+      "The words “by the conservator” omitted by s. 2 and Sch., ibid. (w.e.f. 01.07.2026)."
+     ]
+    },
+    {
+     "id": "indian-ports-2025/s59",
+     "kind": "section",
+     "number": "59",
+     "heading": "Recovery of expenses and damages",
+     "pdf_page": 23,
+     "children": [
+      {
+       "id": "indian-ports-2025/s59/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "Any dispute as to the sum to be paid as expenses or damages under this Act shall be determined by a Magistrate upon an application made for that purpose by either of the disputing parties.",
+       "pdf_page": 23
+      },
+      {
+       "id": "indian-ports-2025/s59/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Any sum payable as expenses or damages under this Act which does not exceed twenty thousand rupees may be recovered by the conservator or the Magistrate, as if it were a penalty or fine.",
+       "pdf_page": 24
+      }
+     ]
+    },
+    {
+     "id": "indian-ports-2025/s60",
+     "kind": "section",
+     "number": "60",
+     "heading": "Cost of distress",
+     "text": "Whenever any penalty, fine, expenses or damages is or are levied under this Act by distress and sale, the cost of distress and sale may be levied in addition to such penalty, fine, expenses or damages, and in the same manner.",
+     "pdf_page": 24
+    },
+    {
+     "id": "indian-ports-2025/s61",
+     "kind": "section",
+     "number": "61",
+     "heading": "Magistrate to determine amount to be levied in case of dispute",
+     "text": "If any dispute arises concerning the amount leviable by any distress or arrest under this Act or the costs payable under section 60, the person making the distress or arrest may detain the goods seized or arrested, or the proceeds of the sale thereof, until the amount to be levied has been determined by a Magistrate who, upon an application made for that purpose, may determine the amount and award such costs to be paid by either of the parties to the other of them as the Magistrate may deem reasonable and payment of such costs if not paid on demand, shall be enforced as if they were a fine.",
+     "pdf_page": 24
+    },
+    {
+     "id": "indian-ports-2025/s62",
+     "kind": "section",
+     "number": "62",
+     "heading": "Place of trial and jurisdiction",
+     "pdf_page": 24,
+     "children": [
+      {
+       "id": "indian-ports-2025/s62/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "Any person committing any offence under this Act may be tried for such offence in any place in which that person may be found, or before any Magistrate having jurisdiction over any district or place adjoining the port in which the offence takes place, or in any court in which that person may be tried under any other law for time being in force.",
+       "pdf_page": 24
+      },
+      {
+       "id": "indian-ports-2025/s62/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The Magistrate referred to in sub-section (1) may exercise all the powers of a Magistrate under this Act in the same manner and to the same extent as if the offence had been committed locally within the limits of his jurisdiction, notwithstanding that the offence may not have been committed locally within such limits and in case any such Magistrate exercises the jurisdiction hereby vested in him, the offence shall be deemed, for all purposes, to have been committed locally within the limits of his jurisdiction.",
+       "pdf_page": 24
+      }
+     ]
+    },
+    {
+     "id": "indian-ports-2025/s63",
+     "kind": "section",
+     "number": "63",
+     "heading": "Offences by companies",
+     "pdf_page": 24,
+     "children": [
+      {
+       "id": "indian-ports-2025/s63/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "Where any offence under this Act has been committed by a company, every person who, at the time the offence was committed, was directly in charge of, and was responsible to, the company for the conduct of the business of the company, as well as the company, shall be deemed to be guilty of the offence and shall be liable to be proceeded against and punished accordingly:",
+       "pdf_page": 24,
+       "children": [
+        {
+         "id": "indian-ports-2025/s63/1/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that nothing in this sub-section shall render any such person liable to any punishment provided in this Act, if he proves that the offence was committed without his knowledge or that he exercised all due diligence to prevent the commission of such offence.",
+         "pdf_page": 24
+        }
+       ]
+      },
+      {
+       "id": "indian-ports-2025/s63/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Notwithstanding anything in sub-section (1), where an offence under this Act has been committed by a company and it is proved that the offence has been committed with the consent or connivance of, or is attributable to any neglect on the part of, any director, manager, secretary or other officer of the company, such director, manager, secretary or other officer shall also be deemed to be guilty of that offence and shall be liable to be proceeded against and punished accordingly.",
+       "pdf_page": 24
+      },
+      {
+       "id": "indian-ports-2025/s63/explanation-1",
+       "kind": "explanation",
+       "text": "For the purpose of this section,— (a) “company” means anybody corporate and includes a co-operative society, a firm, a limited liability partnership registered under the Limited Liability Partnership Act, 2008 (6 of 2009) or other association of individuals; and (b) “director”, in relation to a firm, means a partner in the firm.",
+       "pdf_page": 24
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "indian-ports-2025/ch11",
+   "kind": "chapter",
+   "number": "XI",
+   "heading": "MISCELLANEOUS",
+   "pdf_page": 24,
+   "children": [
+    {
+     "id": "indian-ports-2025/s64",
+     "kind": "section",
+     "number": "64",
+     "heading": "Service of documents",
+     "pdf_page": 24,
+     "children": [
+      {
+       "id": "indian-ports-2025/s64/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "Where, for the purposes of this Act any document is to be served on any person, that document may be served in any case by delivering a copy thereof personally to the person to be served or by leaving the same at his last place of residence, or by post.",
+       "pdf_page": 24
+      },
+      {
+       "id": "indian-ports-2025/s64/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "If the document is to be served—",
+       "pdf_page": 24,
+       "children": [
+        {
+         "id": "indian-ports-2025/s64/2/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "on the harbour master of a port, where there is one, by leaving the same for him at the port, with the person being or appearing to be in command of the port;",
+         "pdf_page": 24
+        },
+        {
+         "id": "indian-ports-2025/s64/2/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "on the master of a vessel, where there is one, by leaving the same for him on board that vessel, with the person being or appearing to be in command or charge of the vessel; and",
+         "pdf_page": 25
+        },
+        {
+         "id": "indian-ports-2025/s64/2/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "on the master of a vessel, or if there is no master and the vessel is in India, on the owner of the vessel, or, if such owner is not in India, on any agent of the owner residing in India, or, where no such agent is known or can be found, by affixing a copy thereof on the vessel or at a suitable place on the bridge.",
+         "pdf_page": 25
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "indian-ports-2025/s65",
+     "kind": "section",
+     "number": "65",
+     "heading": "Hoisting unlawful colours in port",
+     "pdf_page": 25,
+     "children": [
+      {
+       "id": "indian-ports-2025/s65/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "In any port where hoisting is mandated by the conservator, no vessel shall hoist, carry or wear, any flag, jack, pennant or colours, the use whereof is unlawful.",
+       "pdf_page": 25
+      },
+      {
+       "id": "indian-ports-2025/s65/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Every foreign vessel calling at a port in India shall hoist the flag of the flag State of the vessel and the flag of the Republic of India.",
+       "pdf_page": 25
+      }
+     ]
+    },
+    {
+     "id": "indian-ports-2025/s66",
+     "kind": "section",
+     "number": "66",
+     "heading": "Emergency preparedness and response plan",
+     "pdf_page": 25,
+     "children": [
+      {
+       "id": "indian-ports-2025/s66/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "Every port shall frame an emergency preparedness and response plan for the purposes of safety, security, disaster management and pollution incidents in accordance with applicable law.",
+       "pdf_page": 25
+      },
+      {
+       "id": "indian-ports-2025/s66/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The plan referred to in sub-section (1) shall be submitted to the Central Government for its approval in such manner as may be directed by the Central Government in consultation with the State Government.",
+       "pdf_page": 25
+      },
+      {
+       "id": "indian-ports-2025/s66/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "The Central Government may grant approval to the plan after taking into consideration such factors as may be notified by the Central Government in consultation with the State Government.",
+       "pdf_page": 25
+      },
+      {
+       "id": "indian-ports-2025/s66/4",
+       "kind": "subsection",
+       "number": "4",
+       "text": "The conservator may issue directions for the implementation of the approved plan and the Central Government may audit such implementation.",
+       "pdf_page": 25
+      },
+      {
+       "id": "indian-ports-2025/s66/5",
+       "kind": "subsection",
+       "number": "5",
+       "text": "The Central Government may, either suo motu or on the basis of an audit under sub-section (4), issue directions to any person in order to ensure compliance with the provisions of this section and put in place a national emergency response mechanism.",
+       "pdf_page": 25
+      }
+     ]
+    },
+    {
+     "id": "indian-ports-2025/s67",
+     "kind": "section",
+     "number": "67",
+     "heading": "Reporting of incident",
+     "text": "Every port shall report the particulars of any incident such as property damage, vessels sinking, vessel collisions or fire, in such manner as may be prescribed by the Central Government in consultation with the State Government.",
+     "pdf_page": 25
+    },
+    {
+     "id": "indian-ports-2025/s68",
+     "kind": "section",
+     "number": "68",
+     "heading": "Shore based welfare services for seafarers",
+     "text": "Every port shall provide such shore based welfare services as may be prescribed by the Central Government in consultation with the State Government, for seafarers of vessels calling at the port.",
+     "pdf_page": 25
+    },
+    {
+     "id": "indian-ports-2025/s69",
+     "kind": "section",
+     "number": "69",
+     "heading": "Port community system and vessel traffic service",
+     "pdf_page": 25,
+     "children": [
+      {
+       "id": "indian-ports-2025/s69/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The Central Government may, by notification, direct a port to adopt a mechanism for electronically integrating such port related data as may be notified by the Central Government in consultation with the State Government, with the port community system or any other centralised system.",
+       "pdf_page": 25
+      },
+      {
+       "id": "indian-ports-2025/s69/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Every port shall maintain vessel traffic service within the port limits in accordance with applicable law.",
+       "pdf_page": 25
+      },
+      {
+       "id": "indian-ports-2025/s69/explanation-1",
+       "kind": "explanation",
+       "text": "For the purposes of this section, the expressions,— (a) “port community system” means a secure electronic system integrating the trade related information submitted and exchanged therein, serving as a centralised portal for ports and other relevant stakeholders in accordance with the Convention on Facilitation of International Maritime Traffic, 1965 or any other requirement as may be directed by the Central Government; (b) “vessel traffic service” shall have the same meaning as assigned to it in the Marine Aids to Navigation Act, 2021 (20 of 2021).",
+       "pdf_page": 25
+      }
+     ]
+    },
+    {
+     "id": "indian-ports-2025/s70",
+     "kind": "section",
+     "number": "70",
+     "heading": "Order for securing compliance",
+     "text": "The Central Government may issue directions to such port, port facility, port officer, or person, to ensure compliance with any other laws for the time being in force and the provisions of the Merchant Shipping Act, 1958 (44 of 1958) relating to the safety and security of port facilities.",
+     "pdf_page": 25
+    },
+    {
+     "id": "indian-ports-2025/s71",
+     "kind": "section",
+     "number": "71",
+     "heading": "Prior clearance",
+     "text": "Any port undergoing a change in substantial ownership or effective control shall obtain a prior clearance from the Central Government or a person authorised by it, in such form and manner and within such time as may be notified by the Central Government in consultation with the State Government.",
+     "pdf_page": 26
+    },
+    {
+     "id": "indian-ports-2025/s72",
+     "kind": "section",
+     "number": "72",
+     "heading": "Obligations of ports under international conventions",
+     "text": "Every port shall ensure that the obligations, under the international conventions to which India is a party and as prescribed by the Central Government, are discharged in accordance with such conventions.",
+     "pdf_page": 26
+    },
+    {
+     "id": "indian-ports-2025/s73",
+     "kind": "section",
+     "number": "73",
+     "heading": "Notification of mega port",
+     "pdf_page": 26,
+     "children": [
+      {
+       "id": "indian-ports-2025/s73/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The Central Government may, in consultation with the State Government, by notification, specify the criteria for classification of a port as mega port.",
+       "pdf_page": 26
+      },
+      {
+       "id": "indian-ports-2025/s73/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The Central Government may notify any major port, which satisfies the criteria notified under sub-section (1), as a mega port.",
+       "pdf_page": 26
+      },
+      {
+       "id": "indian-ports-2025/s73/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "The Central Government may, in consultation with the State Government, notify any port other than major port, which satisfies the criteria notified under sub-section (1), as a mega port.",
+       "pdf_page": 26
+      },
+      {
+       "id": "indian-ports-2025/s73/4",
+       "kind": "subsection",
+       "number": "4",
+       "text": "Notwithstanding its classification as a mega port under this section, a port shall retain its status as either a major port or a port other than a major port, as applicable, and shall continue to be governed by the respective laws applicable to such port.",
+       "pdf_page": 26
+      }
+     ]
+    },
+    {
+     "id": "indian-ports-2025/s74",
+     "kind": "section",
+     "number": "74",
+     "heading": "Chairperson, members, officers and employees of Council, etc., to be public servants",
+     "text": "All members, officers and other employees of the Council shall be deemed, when acting or purporting to act in pursuance of any of the provisions of this Act, to be public servants within the meaning of clause (28) of section 2 of the Bharatiya Nyaya Sanhita, 2023 (45 of 2023).",
+     "pdf_page": 26
+    },
+    {
+     "id": "indian-ports-2025/s75",
+     "kind": "section",
+     "number": "75",
+     "heading": "Application of certain laws",
+     "text": "The provisions of this Act shall be in addition to and not in derogation of, the Major Port Authorities Act, 2021 (1 of 2021) and the Merchant Shipping Act, 1958 (44 of 1958), in so far as they relate to ports.",
+     "pdf_page": 26
+    },
+    {
+     "id": "indian-ports-2025/s76",
+     "kind": "section",
+     "number": "76",
+     "heading": "Power of Central Government to make rules",
+     "pdf_page": 26,
+     "children": [
+      {
+       "id": "indian-ports-2025/s76/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The Central Government may, by notification and subject to the condition of previous publication, make rules to carry out the provisions of this Act.",
+       "pdf_page": 26
+      },
+      {
+       "id": "indian-ports-2025/s76/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "In particular, and without prejudice to the generality of the foregoing power, such rules may provide for all or any of the following matters, namely:—",
+       "pdf_page": 26,
+       "children": [
+        {
+         "id": "indian-ports-2025/s76/2/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "the salary and allowances and other conditions of service of the employees of the Council under sub-section (2) of section 7;",
+         "pdf_page": 26
+        },
+        {
+         "id": "indian-ports-2025/s76/2/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "other officers of the port to be appointed under sub-section (2) of section 18;",
+         "pdf_page": 26
+        },
+        {
+         "id": "indian-ports-2025/s76/2/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "the terms and conditions of service of the officers under sub-section (3) of section 18;",
+         "pdf_page": 26
+        },
+        {
+         "id": "indian-ports-2025/s76/2/d",
+         "kind": "clause",
+         "number": "d",
+         "text": "the powers to be delegated by the conservator and the persons to whom such powers may be delegated under sub-section (6) of section 18;",
+         "pdf_page": 26
+        },
+        {
+         "id": "indian-ports-2025/s76/2/e",
+         "kind": "clause",
+         "number": "e",
+         "text": "the manner of removal or alteration of obstruction and factors for determining compensation under sub-section (5) of section 20;",
+         "pdf_page": 26
+        },
+        {
+         "id": "indian-ports-2025/s76/2/f",
+         "kind": "clause",
+         "number": "f",
+         "text": "the qualifications, experience and other terms and conditions of service of the health officer to be appointed under sub-section (2) of section 24;",
+         "pdf_page": 26
+        },
+        {
+         "id": "indian-ports-2025/s76/2/g",
+         "kind": "clause",
+         "number": "g",
+         "text": "the measures to be taken at infected zone under clause (b) of sub-section (4) of section 24;",
+         "pdf_page": 26
+        },
+        {
+         "id": "indian-ports-2025/s76/2/h",
+         "kind": "clause",
+         "number": "h",
+         "text": "the factors to be considered by the conservator in determining the expenses to be paid under sub-section (2) of section 26;",
+         "pdf_page": 26
+        },
+        {
+         "id": "indian-ports-2025/s76/2/i",
+         "kind": "clause",
+         "number": "i",
+         "text": "the form and manner of receipt of fees or other charges under sub-section (2) of section 48;",
+         "pdf_page": 26
+        },
+        {
+         "id": "indian-ports-2025/s76/2/j",
+         "kind": "clause",
+         "number": "j",
+         "text": "the manner of appointment of conservator from a body of persons under sub-section (2) of section 54;",
+         "pdf_page": 26
+        },
+        {
+         "id": "indian-ports-2025/s76/2/k",
+         "kind": "clause",
+         "number": "k",
+         "text": "the obligations to be discharged by the ports under section 72.",
+         "pdf_page": 26
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "indian-ports-2025/s77",
+     "kind": "section",
+     "number": "77",
+     "heading": "Power of State Government to make rules",
+     "pdf_page": 27,
+     "children": [
+      {
+       "id": "indian-ports-2025/s77/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The State Government may, by notification in the State Gazette and subject to the condition of previous publication, make rules to carry out the provisions of this Act.",
+       "pdf_page": 27
+      },
+      {
+       "id": "indian-ports-2025/s77/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "In particular, and without prejudice to the generality of the foregoing power, such rules may provide for all or any of the following matters, namely:—",
+       "pdf_page": 27,
+       "children": [
+        {
+         "id": "indian-ports-2025/s77/2/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "the form and manner of making an application for adjudication of disputes referred to the State Maritime Board under sub-section (2) of section 16;",
+         "pdf_page": 27
+        },
+        {
+         "id": "indian-ports-2025/s77/2/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "other matters in respect of which the State Maritime Board shall exercise powers of civil court under clause (d) of sub-section (4) of section 16;",
+         "pdf_page": 27
+        },
+        {
+         "id": "indian-ports-2025/s77/2/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "other officers of the port to be appointed under sub-section (2) of section 18;",
+         "pdf_page": 27
+        },
+        {
+         "id": "indian-ports-2025/s77/2/d",
+         "kind": "clause",
+         "number": "d",
+         "text": "the terms and conditions of service of officers under sub-section (3) of section 18;",
+         "pdf_page": 27
+        },
+        {
+         "id": "indian-ports-2025/s77/2/e",
+         "kind": "clause",
+         "number": "e",
+         "text": "the powers to be delegated by the conservator and the persons to whom such powers may be delegated under sub-section (6) of section 18;",
+         "pdf_page": 27
+        },
+        {
+         "id": "indian-ports-2025/s77/2/f",
+         "kind": "clause",
+         "number": "f",
+         "text": "the manner of removal or alteration of obstruction and factors for determining compensation under sub-section (5) of section 20;",
+         "pdf_page": 27
+        },
+        {
+         "id": "indian-ports-2025/s77/2/g",
+         "kind": "clause",
+         "number": "g",
+         "text": "the qualification, experience and other terms and conditions of service of the health officer to be appointed under sub-section (2) of section 24;",
+         "pdf_page": 27
+        },
+        {
+         "id": "indian-ports-2025/s77/2/h",
+         "kind": "clause",
+         "number": "h",
+         "text": "the measures to be taken at infected zone under clause (b) of sub-section (4) of section 24;",
+         "pdf_page": 27
+        },
+        {
+         "id": "indian-ports-2025/s77/2/i",
+         "kind": "clause",
+         "number": "i",
+         "text": "the factors to be considered by the conservator in determining the expenses to be paid under sub-section (2) of section 26;",
+         "pdf_page": 27
+        },
+        {
+         "id": "indian-ports-2025/s77/2/j",
+         "kind": "clause",
+         "number": "j",
+         "text": "the form and manner of receipt of fees or other charges under sub-section (2) of section 48;",
+         "pdf_page": 27
+        },
+        {
+         "id": "indian-ports-2025/s77/2/k",
+         "kind": "clause",
+         "number": "k",
+         "text": "the manner of appointment of conservator from a body of persons under sub-section (2) of section 54.",
+         "pdf_page": 27
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "indian-ports-2025/s78",
+     "kind": "section",
+     "number": "78",
+     "heading": "Power of Central Government to make rules in consultation with State Governments",
+     "pdf_page": 27,
+     "children": [
+      {
+       "id": "indian-ports-2025/s78/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The Central Government in consultation with the State Governments may, by notification, and subject to the condition of previous publication, make rules to carry out the provisions of this Act.",
+       "pdf_page": 27
+      },
+      {
+       "id": "indian-ports-2025/s78/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "In particular, and without prejudice to the generality of the foregoing power, such rules may provide for all or any of the following matters, namely:—",
+       "pdf_page": 27,
+       "children": [
+        {
+         "id": "indian-ports-2025/s78/2/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "the form and the manner of notification of any part of the navigable rivers or channels leading to ports under sub-clause (iii) of clause (a) of sub-section (3) of section 1;",
+         "pdf_page": 27
+        },
+        {
+         "id": "indian-ports-2025/s78/2/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "the norms, form and manner of notifying a new port and altering port limits under sub-section (2) of section 11;",
+         "pdf_page": 27
+        },
+        {
+         "id": "indian-ports-2025/s78/2/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "the action to be taken by the conservator and the directions to be issued to the persons under clause (a) of sub-section (5) of section 24;",
+         "pdf_page": 27
+        },
+        {
+         "id": "indian-ports-2025/s78/2/d",
+         "kind": "clause",
+         "number": "d",
+         "text": "the manner of reporting of disease by the master under clause (b) of sub-section (5) of section 24;",
+         "pdf_page": 27
+        },
+        {
+         "id": "indian-ports-2025/s78/2/e",
+         "kind": "clause",
+         "number": "e",
+         "text": "the conditions subject to which port shall provide reception facilities under section 36;",
+         "pdf_page": 27
+        },
+        {
+         "id": "indian-ports-2025/s78/2/f",
+         "kind": "clause",
+         "number": "f",
+         "text": "the form and manner of preparing port waste reception and handling plan under sub-section (1) of section 38;",
+         "pdf_page": 27
+        },
+        {
+         "id": "indian-ports-2025/s78/2/g",
+         "kind": "clause",
+         "number": "g",
+         "text": "the information about the port waste reception and handling plan and manner of communicating such information under sub-section (3) of section 38;",
+         "pdf_page": 27
+        },
+        {
+         "id": "indian-ports-2025/s78/2/h",
+         "kind": "clause",
+         "number": "h",
+         "text": "the form, manner and time for submitting an advance waste notice under section 39;",
+         "pdf_page": 27
+        },
+        {
+         "id": "indian-ports-2025/s78/2/i",
+         "kind": "clause",
+         "number": "i",
+         "text": "the conditions for delivery of vessel-generated waste under sub-section (1) of section 40;",
+         "pdf_page": 27
+        },
+        {
+         "id": "indian-ports-2025/s78/2/j",
+         "kind": "clause",
+         "number": "j",
+         "text": "the form and manner of issuance of waste delivery receipt under sub-section (2) of section 40;",
+         "pdf_page": 28
+        },
+        {
+         "id": "indian-ports-2025/s78/2/k",
+         "kind": "clause",
+         "number": "k",
+         "text": "the intervals and manner of conducting audit of ports under sub-section (1) of section 42;",
+         "pdf_page": 28
+        },
+        {
+         "id": "indian-ports-2025/s78/2/l",
+         "kind": "clause",
+         "number": "l",
+         "text": "the manner of reporting incidents under sub-section (1) of section 44;",
+         "pdf_page": 28
+        },
+        {
+         "id": "indian-ports-2025/s78/2/m",
+         "kind": "clause",
+         "number": "m",
+         "text": "the form, manner and time for reporting arrival of vessel at port under section 49;",
+         "pdf_page": 28
+        },
+        {
+         "id": "indian-ports-2025/s78/2/n",
+         "kind": "clause",
+         "number": "n",
+         "text": "the manner of reporting of incidents under section 67;",
+         "pdf_page": 28
+        },
+        {
+         "id": "indian-ports-2025/s78/2/o",
+         "kind": "clause",
+         "number": "o",
+         "text": "the provision of shore based welfare services under section 68.",
+         "pdf_page": 28
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "indian-ports-2025/s79",
+     "kind": "section",
+     "number": "79",
+     "heading": "Power of Council to make regulations",
+     "pdf_page": 28,
+     "children": [
+      {
+       "id": "indian-ports-2025/s79/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The Council may, by notification and subject to the condition of previous publication, make regulations consistent with this Act and the rules made thereunder to carry out the provisions of this Act.",
+       "pdf_page": 28
+      },
+      {
+       "id": "indian-ports-2025/s79/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "In particular, and without prejudice to the generality of the foregoing power, such regulations may provide for all or any of the following matters, namely:—",
+       "pdf_page": 28,
+       "children": [
+        {
+         "id": "indian-ports-2025/s79/2/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "the manner and conditions subject to which the Chairperson may invite persons to meetings of the Council under sub-section (3) of section 3;",
+         "pdf_page": 28
+        },
+        {
+         "id": "indian-ports-2025/s79/2/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "the manner of transaction of business at meetings of the Council under sub-section (4) of section 3;",
+         "pdf_page": 28
+        },
+        {
+         "id": "indian-ports-2025/s79/2/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "any such other matters which is to be, or may be, specified by regulations.",
+         "pdf_page": 28
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "indian-ports-2025/s80",
+     "kind": "section",
+     "number": "80",
+     "heading": "Power of Council to issue guidelines",
+     "pdf_page": 28,
+     "children": [
+      {
+       "id": "indian-ports-2025/s80/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The Council may, by notification, issue such guidelines consistent with this Act and the rules made thereunder to carry out the provisions of this Act.",
+       "pdf_page": 28
+      },
+      {
+       "id": "indian-ports-2025/s80/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "In particular, and without prejudice to the generality of the foregoing power, such guidelines may provide for all or any of the following matters, namely:—",
+       "pdf_page": 28,
+       "children": [
+        {
+         "id": "indian-ports-2025/s80/2/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "the data or information to be collected and manner of collection, storage, updation and submission of such data or information to the Council under item (A) of sub-clause (ii) of clause (b) of sub-section (1) of section 6;",
+         "pdf_page": 28
+        },
+        {
+         "id": "indian-ports-2025/s80/2/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "the manner of dissemination of information, records, data and research studies relating to ports, under item (B) of sub-clause (ii) of clause (b) of sub-section (1) of section 6;",
+         "pdf_page": 28
+        },
+        {
+         "id": "indian-ports-2025/s80/2/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "the matters in relation to the transparency of port tariff and its components under sub-section (4) of section 47;",
+         "pdf_page": 28
+        },
+        {
+         "id": "indian-ports-2025/s80/2/d",
+         "kind": "clause",
+         "number": "d",
+         "text": "such other matters as it may deem fit.",
+         "pdf_page": 28
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "indian-ports-2025/s81",
+     "kind": "section",
+     "number": "81",
+     "heading": "Laying of rules and regulations before Parliament and State Legislature",
+     "pdf_page": 28,
+     "children": [
+      {
+       "id": "indian-ports-2025/s81/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "Every rule made by the Central Government and every regulation made under this Act shall be laid, as soon as may be after it is made, before each House of Parliament, while it is in session, for a total period of thirty days which may be comprised in one session or in two or more successive sessions, and if, before the expiry of the session immediately following the session or the successive sessions aforesaid, both Houses agree in making any modification in the rule or regulation or both Houses agree that the rule or regulation should not be made, the rule or regulation shall thereafter have effect only in such modified form or be of no effect, as the case may be; so, however, that any such modification or annulment shall be without prejudice to the validity of anything previously done under that rule or regulation.",
+       "pdf_page": 28
+      },
+      {
+       "id": "indian-ports-2025/s81/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Every rule made by the State Government shall be laid, as soon as may be after it is made, before each House of the State Legislature where it consists of two Houses, or where such Legislature consists of one House, before that House.",
+       "pdf_page": 28
+      }
+     ]
+    },
+    {
+     "id": "indian-ports-2025/s82",
+     "kind": "section",
+     "number": "82",
+     "heading": "Protection of action taken in good faith",
+     "text": "No suit or other legal proceeding shall lie against the Central Government or the State Government or the Council or the Authority or the employees of the Government or the members or employees of the Council or the Authority, in respect of anything which is done or intended to be done or any action taken in good faith under this Act or any rules or regulations made thereunder.",
+     "pdf_page": 28
+    },
+    {
+     "id": "indian-ports-2025/s83",
+     "kind": "section",
+     "number": "83",
+     "heading": "Power to amend Second Schedule",
+     "pdf_page": 29,
+     "children": [
+      {
+       "id": "indian-ports-2025/s83/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The Central Government may, by notification, amend column (4) of the Second Schedule, increasing the amount of penalty which shall not exceed more than twice the amount of penalty when the Act was first enacted.",
+       "pdf_page": 29
+      },
+      {
+       "id": "indian-ports-2025/s83/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Every notification issued under sub-section (1), shall be laid before each House of Parliament as soon as may be after it is issued.",
+       "pdf_page": 29
+      }
+     ]
+    },
+    {
+     "id": "indian-ports-2025/s84",
+     "kind": "section",
+     "number": "84",
+     "heading": "Power to remove difficulties",
+     "pdf_page": 29,
+     "children": [
+      {
+       "id": "indian-ports-2025/s84/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "If any difficulty arises in giving effect to the provisions of this Act, the Central Government may, by order published in the Official Gazette, make such provisions not inconsistent with the provisions of this Act as may appear to it to be necessary or expedient for removing the difficulty:",
+       "pdf_page": 29,
+       "children": [
+        {
+         "id": "indian-ports-2025/s84/1/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that no such order shall be made after the expiry of a period of three years from the date of commencement of this Act.",
+         "pdf_page": 29
+        }
+       ]
+      },
+      {
+       "id": "indian-ports-2025/s84/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Every order made under this section shall be laid, as soon as may be after it is made, before each House of Parliament.",
+       "pdf_page": 29
+      }
+     ]
+    },
+    {
+     "id": "indian-ports-2025/s85",
+     "kind": "section",
+     "number": "85",
+     "heading": "Repeal and savings",
+     "pdf_page": 29,
+     "children": [
+      {
+       "id": "indian-ports-2025/s85/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "The Indian Ports Act, 1908 (15 of 1908) is hereby repealed.",
+       "pdf_page": 29
+      },
+      {
+       "id": "indian-ports-2025/s85/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Notwithstanding such repeal,—",
+       "pdf_page": 29,
+       "children": [
+        {
+         "id": "indian-ports-2025/s85/2/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "any notification, rule, regulation, bye-law, order or exemption made, issued or granted under the Act so repealed shall have effect as if it had been made, issued or granted under the provisions of this Act, till new notification, rule, regulation, bye-law, order or exemption is made, issued or granted under this Act;",
+         "pdf_page": 29
+        },
+        {
+         "id": "indian-ports-2025/s85/2/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "any office established or created, officer or person appointed and any body constituted under the Act so repealed shall continue and shall be deemed to have been established, created, appointed or constituted under this Act;",
+         "pdf_page": 29
+        },
+        {
+         "id": "indian-ports-2025/s85/2/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "any document referring to the Act so repealed shall be construed as referring to this Act or to the provision of this Act;",
+         "pdf_page": 29
+        },
+        {
+         "id": "indian-ports-2025/s85/2/d",
+         "kind": "clause",
+         "number": "d",
+         "text": "any fine or penalty levied under the Act so repealed may be recovered as if it had been levied under this Act;",
+         "pdf_page": 29
+        },
+        {
+         "id": "indian-ports-2025/s85/2/e",
+         "kind": "clause",
+         "number": "e",
+         "text": "any offence committed under the Act so repealed may be prosecuted and punished as if it had been committed under this Act;",
+         "pdf_page": 29
+        },
+        {
+         "id": "indian-ports-2025/s85/2/f",
+         "kind": "clause",
+         "number": "f",
+         "text": "any proceeding pending before any court under the Act so repealed may be tried or disposed of under the corresponding provisions of this Act;",
+         "pdf_page": 29
+        },
+        {
+         "id": "indian-ports-2025/s85/2/g",
+         "kind": "clause",
+         "number": "g",
+         "text": "any inspection, investigation or inquiry ordered to be done under the provisions of the Act so repealed shall continue to be proceeded with as if such inspection, investigation or inquiry is ordered to be done under the corresponding provisions of this Act.",
+         "pdf_page": 29
+        }
+       ]
+      },
+      {
+       "id": "indian-ports-2025/s85/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "The mention of particular matters in this section shall not be held to prejudice or affect the general application of section 6 of the General Clauses Act, 1897 (10 of 1897), with regard to the effect of repeals.",
+       "pdf_page": 29
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "indian-ports-2025/sch1",
+   "kind": "schedule",
+   "number": "1",
+   "text": "[See section 53A(1)] Punishment for certain offences Serial No. Offences Section to Punishment which offence is referred",
+   "pdf_page": 30,
+   "children": [
+    {
+     "id": "indian-ports-2025/sch1/1",
+     "kind": "subsection",
+     "number": "1",
+     "pdf_page": 30
+    },
+    {
+     "id": "indian-ports-2025/sch1/2",
+     "kind": "subsection",
+     "number": "2",
+     "pdf_page": 30
+    },
+    {
+     "id": "indian-ports-2025/sch1/3",
+     "kind": "subsection",
+     "number": "3",
+     "pdf_page": 30
+    },
+    {
+     "id": "indian-ports-2025/sch1/4",
+     "kind": "subsection",
+     "number": "4",
+     "pdf_page": 30
+    },
+    {
+     "id": "indian-ports-2025/sch1/1-2",
+     "kind": "entry",
+     "number": "1",
+     "text": "If any port commences or 10 Fine which may extend to one lakh rupees and in carries on operations in addition, a fine which may extend to ten thousand contravention of section 10 rupees for every day during which the offence continues after conviction.",
+     "pdf_page": 30
+    },
+    {
+     "id": "indian-ports-2025/sch1/2-2",
+     "kind": "entry",
+     "number": "2",
+     "text": "If any master of a vessel fails 27 Imprisonment which may extend to six months to permit warps or hawsers to be or fine which may extend to one lakh rupees or both. made fast or let go of any warps or hawsers in contravention of section 27",
+     "pdf_page": 30
+    },
+    {
+     "id": "indian-ports-2025/sch1/3-2",
+     "kind": "entry",
+     "number": "3",
+     "text": "If master omits to take order 28 Imprisonment which may extend to six months to extinguish the fire or obstructs or fine which may extend to one lakh rupees or both. the conservator or any person in extinguishing or attempting to extinguish the fire, in contravention of section 28",
+     "pdf_page": 30
+    },
+    {
+     "id": "indian-ports-2025/sch1/4-2",
+     "kind": "entry",
+     "number": "4",
+     "text": "If any person does or omits to 29(1) Imprisonment which may extend to six months do any act relating to safety of or fine which may extend to one lakh rupees or both. vessels in contravention of sub-section (1) of section 29",
+     "pdf_page": 30
+    },
+    {
+     "id": "indian-ports-2025/sch1/5",
+     "kind": "entry",
+     "number": "5",
+     "text": "If the master of the vessel 29(2) Imprisonment which may extend to six months causes or suffer any warp or or fine which may extend to one lakh rupees or both. hawser attached to his vessel to be left out in any port in contravention of sub-section (2) of section 29",
+     "pdf_page": 30
+    },
+    {
+     "id": "indian-ports-2025/sch1/6",
+     "kind": "entry",
+     "number": "6",
+     "text": "If any person commits any 29(3) Imprisonment which may extend to six months act in contravention of sub- or fine which may extend to one lakh rupees or both. section (3) of section 29",
+     "pdf_page": 30
+    },
+    {
+     "id": "indian-ports-2025/sch1/7",
+     "kind": "entry",
+     "number": "7",
+     "text": "If any unauthorised person 30 Imprisonment which may extend to six months searches for lost stores in or fine which may extend to one lakh rupees or both. contravention of section 30",
+     "pdf_page": 30
+    },
+    {
+     "id": "indian-ports-2025/sch1/8",
+     "kind": "entry",
+     "number": "8",
+     "text": "If any person injures any 31 Imprisonment which may extend to six months bank or shore in contravention of or fine which may extend to one lakh rupees or both. section 31",
+     "pdf_page": 30
+    },
+    {
+     "id": "indian-ports-2025/sch1/9",
+     "kind": "entry",
+     "number": "9",
+     "text": "If any port fails to obtain 71 Fine which may extend to fifty thousand prior clearance in contravention rupees. of section 71",
+     "pdf_page": 30
+    }
+   ]
+  },
+  {
+   "id": "indian-ports-2025/sch2",
+   "kind": "schedule",
+   "number": "2",
+   "text": "[See section 53(3)] Penalty for certain contraventions Serial No. Contravention Section Penalties",
+   "pdf_page": 31,
+   "children": [
+    {
+     "id": "indian-ports-2025/sch2/1",
+     "kind": "subsection",
+     "number": "1",
+     "pdf_page": 31
+    },
+    {
+     "id": "indian-ports-2025/sch2/2",
+     "kind": "subsection",
+     "number": "2",
+     "pdf_page": 31
+    },
+    {
+     "id": "indian-ports-2025/sch2/3",
+     "kind": "subsection",
+     "number": "3",
+     "pdf_page": 31
+    },
+    {
+     "id": "indian-ports-2025/sch2/4",
+     "kind": "subsection",
+     "number": "4",
+     "pdf_page": 31
+    },
+    {
+     "id": "indian-ports-2025/sch2/1-2",
+     "kind": "entry",
+     "number": "1",
+     "text": "If any port other than major 15(3) In case of contravention by a port officer, penalty port or port officer fails to which may extend to ten thousand rupees and in comply with directions of the addition, penalty not exceeding one thousand rupees State Maritime Board under sub- for every day during which such default continues. section (3) of section 15 In case of contravention by port, penalty which may extend to two lakh rupees and in addition, penalty not exceeding twenty thousand rupees for every day during which such default continues.",
+     "pdf_page": 31
+    },
+    {
+     "id": "indian-ports-2025/sch2/2-2",
+     "kind": "entry",
+     "number": "2",
+     "text": "If any person refuses or 19 Penalty which may extend to twenty thousand neglects to obey any direction of rupees and in addition, penalty not exceeding five the conservator issued under thousand rupees for every day during which such section 19 default continues.",
+     "pdf_page": 31
+    },
+    {
+     "id": "indian-ports-2025/sch2/3-2",
+     "kind": "entry",
+     "number": "3",
+     "text": "If any owner has without 20 Penalty which may extend to two lakh rupees lawful excuse caused any and in addition, penalty not exceeding twenty obstruction or impediment under thousand rupees for every day during which such section 20 default continues.",
+     "pdf_page": 31
+    },
+    {
+     "id": "indian-ports-2025/sch2/4-2",
+     "kind": "entry",
+     "number": "4",
+     "text": "If any master of a vessel or 22(1) Penalty which may extend to one lakh rupees. any other person lifts the buoys or moorings without assistance of the conservator in contravention of sub-section (1) of section 22",
+     "pdf_page": 31
+    },
+    {
+     "id": "indian-ports-2025/sch2/5",
+     "kind": "entry",
+     "number": "5",
+     "text": "If the master of the vessel, or 23 Penalty which may extend to ten thousand any person in possession or rupees for the first contravention and in addition, occupation of the building or penalty not exceeding ten thousand rupees for every place, without lawful excuse, day during which such default continues. refuses to allow the conservator or any person to board or enter such vessel, building or place in contravention of section 23",
+     "pdf_page": 31
+    },
+    {
+     "id": "indian-ports-2025/sch2/6",
+     "kind": "entry",
+     "number": "6",
+     "text": "If any person without lawful 26(1) Penalty which may extend to one lakh rupees excuse, removes, destroys or and in addition, expenses for any loss, destruction or damages any property in damage suffered by the port, including expenses of contravention of sub-section (1) any inspection or survey carried out. of section 26",
+     "pdf_page": 31
+    },
+    {
+     "id": "indian-ports-2025/sch2/7",
+     "kind": "entry",
+     "number": "7",
+     "text": "If any owner or master of a 32(1) Penalty which may extend to two lakh rupees. vessel enters, leaves or moves in any port in contravention of sub-section (1) of section 32",
+     "pdf_page": 31
+    },
+    {
+     "id": "indian-ports-2025/sch2/8",
+     "kind": "entry",
+     "number": "8",
+     "text": "If any port fails to provide 36 Penalty which may extend to two lakh rupees. adequate reception facilities in contravention of section 36",
+     "pdf_page": 31,
+     "children": [
+      {
+       "id": "indian-ports-2025/sch2/8/1",
+       "kind": "subsection",
+       "number": "1",
+       "pdf_page": 32
+      },
+      {
+       "id": "indian-ports-2025/sch2/8/2",
+       "kind": "subsection",
+       "number": "2",
+       "pdf_page": 32
+      },
+      {
+       "id": "indian-ports-2025/sch2/8/3",
+       "kind": "subsection",
+       "number": "3",
+       "pdf_page": 32
+      },
+      {
+       "id": "indian-ports-2025/sch2/8/4",
+       "kind": "subsection",
+       "number": "4",
+       "pdf_page": 32
+      }
+     ]
+    },
+    {
+     "id": "indian-ports-2025/sch2/9",
+     "kind": "entry",
+     "number": "9",
+     "text": "If any port fails to comply 37 Penalty which may extend to one lakh rupees with directions of the Central and in addition, penalty which may extend to twenty Government under section 37 thousand rupees for every day during which such default continues.",
+     "pdf_page": 32
+    },
+    {
+     "id": "indian-ports-2025/sch2/10",
+     "kind": "entry",
+     "number": "10",
+     "text": "If any port fails to prepare a 38(1) Penalty which may extend to one lakh rupees. port waste reception and handling plan in contravention of sub-section (1) of section 38",
+     "pdf_page": 32
+    },
+    {
+     "id": "indian-ports-2025/sch2/11",
+     "kind": "entry",
+     "number": "11",
+     "text": "If any port fails to implement 38(2) Penalty which may extend to one lakh rupees. the approved port waste reception and handling plan in contravention of sub-section (2) of section 38",
+     "pdf_page": 32
+    },
+    {
+     "id": "indian-ports-2025/sch2/12",
+     "kind": "entry",
+     "number": "12",
+     "text": "If any port fails to 38(3) Penalty which may extend to twenty thousand communicate any information to rupees. vessels in contravention of sub-section (3) of section 38",
+     "pdf_page": 32
+    },
+    {
+     "id": "indian-ports-2025/sch2/13",
+     "kind": "entry",
+     "number": "13",
+     "text": "If any operator, agent or 39 Penalty which may extend to twenty thousand master of a vessel fails to submit rupees. an advance waste notice in contravention of section 39",
+     "pdf_page": 32
+    },
+    {
+     "id": "indian-ports-2025/sch2/14",
+     "kind": "entry",
+     "number": "14",
+     "text": "If any master of a vessel fails 40(1) Penalty which may extend to one lakh rupees. to deliver all its vessel-generated waste to a reception facility in contravention of sub-section (1) of section 40",
+     "pdf_page": 32
+    },
+    {
+     "id": "indian-ports-2025/sch2/15",
+     "kind": "entry",
+     "number": "15",
+     "text": "If the owner or master of any 41 Penalty which may extend to twenty thousand vessel fails to pay the charges rupees and in addition, penalty which may extend to payable or fails to comply with two thousand rupees for every day during which such the conditions under section 41 default continues.",
+     "pdf_page": 32
+    },
+    {
+     "id": "indian-ports-2025/sch2/16",
+     "kind": "entry",
+     "number": "16",
+     "text": "If any person fails to upload 43 Penalty which may extend to ten thousand information on the portal in rupees. contravention of section 43",
+     "pdf_page": 32
+    },
+    {
+     "id": "indian-ports-2025/sch2/17",
+     "kind": "entry",
+     "number": "17",
+     "text": "If any port fails to report the 44(1) Penalty which may extend to one lakh rupees. particulars of any incident in contravention of sub-section (1) of section 44",
+     "pdf_page": 32
+    },
+    {
+     "id": "indian-ports-2025/sch2/18",
+     "kind": "entry",
+     "number": "18",
+     "text": "If any port fails to comply 44(2) Penalty which may extend to one lakh rupees with the directions issued by the and in addition, penalty which may extend to ten Central Government under thousand rupees for every day during which such sub-section (2) of section 44 default continues.",
+     "pdf_page": 32
+    },
+    {
+     "id": "indian-ports-2025/sch2/19",
+     "kind": "entry",
+     "number": "19",
+     "text": "If the Authority or 47(2) Penalty which may extend to fifty thousand concessionaire or person or body rupees and in addition, penalty which may extend to of persons fails to publish the five thousand rupees for every day during which port tariff in contravention of such default continues. sub-section (2) of section 47",
+     "pdf_page": 32,
+     "children": [
+      {
+       "id": "indian-ports-2025/sch2/19/1",
+       "kind": "subsection",
+       "number": "1",
+       "pdf_page": 33
+      },
+      {
+       "id": "indian-ports-2025/sch2/19/2",
+       "kind": "subsection",
+       "number": "2",
+       "pdf_page": 33
+      },
+      {
+       "id": "indian-ports-2025/sch2/19/3",
+       "kind": "subsection",
+       "number": "3",
+       "pdf_page": 33
+      },
+      {
+       "id": "indian-ports-2025/sch2/19/4",
+       "kind": "subsection",
+       "number": "4",
+       "pdf_page": 33
+      }
+     ]
+    },
+    {
+     "id": "indian-ports-2025/sch2/20",
+     "kind": "entry",
+     "number": "20",
+     "text": "If any owner, agent or master 49 Penalty which may extend to twenty thousand of a vessel fails to report the rupees. arrival of a vessel in contravention of section 49",
+     "pdf_page": 33
+    },
+    {
+     "id": "indian-ports-2025/sch2/21",
+     "kind": "entry",
+     "number": "21",
+     "text": "If any master of a vessel fails 52(1) Penalty which may extend to twice the amount to pay any fees or other charges of fees or other charges due, subject to a minimum of in contravention of twenty thousand rupees. sub-section (1) of section 52",
+     "pdf_page": 33
+    },
+    {
+     "id": "indian-ports-2025/sch2/22",
+     "kind": "entry",
+     "number": "22",
+     "text": "If any person fails to furnish 57 Penalty which may extend to two lakh rupees or furnishes information in and in addition, penalty which may extend to two contravention of section 57 thousand rupees for every day during which such default continues.",
+     "pdf_page": 33
+    },
+    {
+     "id": "indian-ports-2025/sch2/23",
+     "kind": "entry",
+     "number": "23",
+     "text": "If the master of any vessel 65 Penalty which may extend to twenty thousand unlawfully hoists or fails to hoist rupees. any flag in contravention of section 65",
+     "pdf_page": 33
+    },
+    {
+     "id": "indian-ports-2025/sch2/24",
+     "kind": "entry",
+     "number": "24",
+     "text": "If any port fails to prepare a 66(1) Penalty which may extend to two lakh rupees. safety, security, disaster management and pollution incident emergency preparedness and response plan in contravention of sub-section (1) of section 66",
+     "pdf_page": 33
+    },
+    {
+     "id": "indian-ports-2025/sch2/25",
+     "kind": "entry",
+     "number": "25",
+     "text": "If any port fails to comply 66(4) Penalty which may extend to two lakh rupees. with the directions issued by the conservator in contravention of sub-section (4) of section 66",
+     "pdf_page": 33
+    },
+    {
+     "id": "indian-ports-2025/sch2/26",
+     "kind": "entry",
+     "number": "26",
+     "text": "If any port fails to report 67 Penalty which may extend to one lakh rupees. particulars of any incident in contravention of section 67",
+     "pdf_page": 33
+    },
+    {
+     "id": "indian-ports-2025/sch2/27",
+     "kind": "entry",
+     "number": "27",
+     "text": "If any port fails to provide 68 Penalty which may extend to twenty thousand shore based welfare services in rupees. contravention of section 68",
+     "pdf_page": 33
+    },
+    {
+     "id": "indian-ports-2025/sch2/28",
+     "kind": "entry",
+     "number": "28",
+     "text": "If any port fails to comply 69(1) Penalty which may extend to fifty thousand with directions of the Central rupees. Government issued under sub-section (1) of section 69",
+     "pdf_page": 33
+    },
+    {
+     "id": "indian-ports-2025/sch2/29",
+     "kind": "entry",
+     "number": "29",
+     "text": "If any port fails to develop or 69(2) Penalty which may extend to one lakh rupees.] maintain a vessel traffic service in contravention of sub-section (2) of section 69",
+     "pdf_page": 33
+    }
+   ]
+  },
+  {
+   "id": "indian-ports-2025/sch3",
+   "kind": "schedule",
+   "number": "3",
+   "text": "[See section 13(1)] State Maritime Boards constituted or established under State Acts Serial No. Name of State Name of State Act Date of establishment Maritime Board",
+   "pdf_page": 34,
+   "children": [
+    {
+     "id": "indian-ports-2025/sch3/1",
+     "kind": "subsection",
+     "number": "1",
+     "pdf_page": 34
+    },
+    {
+     "id": "indian-ports-2025/sch3/2",
+     "kind": "subsection",
+     "number": "2",
+     "pdf_page": 34
+    },
+    {
+     "id": "indian-ports-2025/sch3/3",
+     "kind": "subsection",
+     "number": "3",
+     "pdf_page": 34
+    },
+    {
+     "id": "indian-ports-2025/sch3/4",
+     "kind": "subsection",
+     "number": "4",
+     "pdf_page": 34
+    },
+    {
+     "id": "indian-ports-2025/sch3/1-2",
+     "kind": "entry",
+     "number": "1",
+     "text": "Gujarat Maritime Board Gujarat Maritime Board The 3rd November, 1981 Act, 1981 (Gujarat Act No. 30 of 1981) Maharashtra",
+     "pdf_page": 34
+    },
+    {
+     "id": "indian-ports-2025/sch3/2-2",
+     "kind": "entry",
+     "number": "2",
+     "text": "Maharashtra Maritime The 4th October, 1996 Maritime Board Board Act, 1996 (Maharashtra Act XV of 1997) Tamil Nadu",
+     "pdf_page": 34
+    },
+    {
+     "id": "indian-ports-2025/sch3/3-2",
+     "kind": "entry",
+     "number": "3",
+     "text": "Tamil Nadu Maritime The 18th March, 1997 Maritime Board Board Act, 1995 (Tamil Nadu Act No. 4 of 1996)",
+     "pdf_page": 34
+    },
+    {
+     "id": "indian-ports-2025/sch3/4-2",
+     "kind": "entry",
+     "number": "4",
+     "text": "The West Bengal Maritime West Bengal Maritime The 1st October, 2015 Board Board Act, 2000 (West Bengal Act XXX of 2000)",
+     "pdf_page": 34
+    },
+    {
+     "id": "indian-ports-2025/sch3/5",
+     "kind": "entry",
+     "number": "5",
+     "text": "Karnataka Maritime Board Karnataka Maritime Board The 9th September, 2019 Act, 2015 (Karnataka Act 41 of 2017)",
+     "pdf_page": 34
+    },
+    {
+     "id": "indian-ports-2025/sch3/6",
+     "kind": "entry",
+     "number": "6",
+     "text": "Kerala Maritime Board Kerala Maritime Board The 2nd February, 2018 Act, 2017 (Kerala Act 16 of 2017)",
+     "pdf_page": 34
+    },
+    {
+     "id": "indian-ports-2025/sch3/7",
+     "kind": "entry",
+     "number": "7",
+     "text": "Andhra Pradesh Maritime Andhra Pradesh Maritime The 16th December, 2019 Board Board Act, 2018 (Andhra Pradesh Act No. 16 of 2019)",
+     "pdf_page": 34
+    },
+    {
+     "id": "indian-ports-2025/sch3/8",
+     "kind": "entry",
+     "number": "8",
+     "text": "Odisha State Maritime Odisha State Maritime The 28th March, 2022 Board Board Act, 2022 (Odisha Act No. 01 of 2022)",
+     "pdf_page": 34
+    }
+   ]
+  }
+ ]
+}

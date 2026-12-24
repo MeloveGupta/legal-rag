@@ -4,13 +4,9 @@
 `src/pramaan/questions.py`.
 
 Every answer was compared with the text of the Act it cites. The refusals were checked by searching
-824 central Acts for the section, amount or rule they ask about. Two of them concern the
-money-laundering and foreign exchange Acts, which were not in that set, and still need that check.
+the text of 825 central Acts for the section, amount or rule they ask about.
 
-> **Still to come:** 16 questions on the Constitution, once it is in the collection. They bring
-> `lookup`, `plain_language` and `several_sections` up to the targets below.
-
-| Kind | Target | What it tests |
+| Kind | Questions | What it tests |
 | --- | --- | --- |
 | `lookup` | 80 | The Act or section is named |
 | `plain_language` | 110 | A person describes a situation and names no Act |
@@ -41,4 +37,4 @@ money-laundering and foreign exchange Acts, which were not in that set, and stil
 uv run pramaan check-questions evaluation/questions.jsonl path/to/acts/*.json
 ```
 
-37 questions need Acts outside the first 50 collected. Leave them out when testing on fewer Acts.
+The check also fails when a question cites an Act that is not among the files, so pass all of them.

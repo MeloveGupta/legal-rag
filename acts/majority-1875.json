@@ -1,0 +1,117 @@
+{
+ "id": "majority-1875",
+ "title": "The Majority Act, 1875",
+ "cite_as": "Majority Act, 1875",
+ "aliases": [
+  "Majority Act"
+ ],
+ "act_number": "9 of 1875",
+ "year": 1875,
+ "status": "in_force",
+ "in_force_from": "1875-03-02",
+ "source": {
+  "url": "https://indiacode.gov.in/server/api/core/bitstreams/228302c7-e6bd-4b33-b73f-bbd6b161aed5/content",
+  "publisher": "India Code, Legislative Department, Government of India",
+  "sha256": "0ae54fa4d48a3fd69f8fb7988cc2242f8e91ccfc1013427ca8ea97d9a9b113bd",
+  "retrieved_on": "2026-12-24"
+ },
+ "printed_contents": [
+  {
+   "number": "1",
+   "heading": "Short title. Local extent. Commencement and operation"
+  },
+  {
+   "number": "2",
+   "heading": "Saving"
+  },
+  {
+   "number": "3",
+   "heading": "Age of majority of persons domiciled in India"
+  }
+ ],
+ "provisions": [
+  {
+   "id": "majority-1875/preamble",
+   "kind": "preamble",
+   "text": "An Act to amend the law respecting the age of majority. Preamble.—Whereas, in the case of persons domiciled in India it is expedient to specify the age of majority; It is hereby enacted as follows: —",
+   "pdf_page": 2,
+   "amendment_notes": [
+    "Subs. by Act 3 of 1951, s. 3 and the Schedule, for “Part A States and Part C States”.",
+    "Subs. by Act 33 of 1999, s. 2, for “to prolong the period of nonage, and to attain more uniformity and certainty respecting the age of majority that now exists” (w.e.f. 16-12-1999)."
+   ]
+  },
+  {
+   "id": "majority-1875/s1",
+   "kind": "section",
+   "number": "1",
+   "heading": "Short title",
+   "text": "This Act may be called the Majority Act, 1875. Local extent.—It extends to the whole of India except the State of Jammu and Kashmir; Commencement and operation.—and it shall come into force and have effect only on the expiration of three months from the passing thereof.",
+   "pdf_page": 2,
+   "amendment_notes": [
+    "The word “Indian” omitted by s. 3, ibid (w.e.f. 16-12-1999).",
+    "Subs. by the A.O. 1950, for the original para.",
+    "Subs. by Act 3 of 1951, s. 3 and the Schedule for “except Part B States”."
+   ]
+  },
+  {
+   "id": "majority-1875/s2",
+   "kind": "section",
+   "number": "2",
+   "heading": "Saving",
+   "text": "Nothing herein contained shall affect:—",
+   "pdf_page": 2,
+   "children": [
+    {
+     "id": "majority-1875/s2/a",
+     "kind": "clause",
+     "number": "a",
+     "text": "the capacity of any persons to act in the following matters (namely),—marriage, dower, divorce and adoption;",
+     "pdf_page": 2
+    },
+    {
+     "id": "majority-1875/s2/b",
+     "kind": "clause",
+     "number": "b",
+     "text": "the religion or religious rites and usages of any class of citizens of India; or",
+     "pdf_page": 2,
+     "amendment_notes": [
+      "Subs. by the A.O. 1950, for “His Majesty’s subjects in India”."
+     ]
+    },
+    {
+     "id": "majority-1875/s2/c",
+     "kind": "clause",
+     "number": "c",
+     "text": "the capacity of any person who before this Act comes into force has attained majority under the law applicable to him.",
+     "pdf_page": 2
+    }
+   ]
+  },
+  {
+   "id": "majority-1875/s3",
+   "kind": "section",
+   "number": "3",
+   "heading": "Age of majority of persons domiciled in India",
+   "pdf_page": 2,
+   "amendment_notes": [
+    "Subs. by Act 33 of 1999, s. 4, for sections 3 and 4 (w.e.f. 16-12-1999)."
+   ],
+   "children": [
+    {
+     "id": "majority-1875/s3/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "Every person domiciled in India shall attain the age of majority on his completing the age of eighteen years and not before.",
+     "pdf_page": 2
+    },
+    {
+     "id": "majority-1875/s3/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "In computing the age of any person, the day on which he was born is to be included as a whole day and he shall be deemed to have attained majority at the beginning of the eighteenth anniversary of that day.",
+     "pdf_page": 2
+    }
+   ]
+  }
+ ]
+}

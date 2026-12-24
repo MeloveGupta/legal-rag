@@ -1,0 +1,969 @@
+{
+ "id": "bilateral-netting-qualified-financial-contracts-2020",
+ "title": "The Bilateral Netting of Qualified Financial Contracts Act, 2020",
+ "cite_as": "Bilateral Netting of Qualified Financial Contracts Act, 2020",
+ "aliases": [
+  "Bilateral Netting of Qualified Financial Contracts Act"
+ ],
+ "act_number": "30 of 2020",
+ "year": 2020,
+ "status": "in_force",
+ "in_force_from": "2020-09-28",
+ "source": {
+  "url": "https://indiacode.gov.in/server/api/core/bitstreams/24df5f2c-d277-46bd-bce1-c24a81e1078f/content",
+  "publisher": "India Code, Legislative Department, Government of India",
+  "sha256": "633b4ba12c58748d0f4781eaa17e074cf9a8b133b747464dd5aad3f916a4a25e",
+  "retrieved_on": "2026-12-24"
+ },
+ "printed_contents": [
+  {
+   "number": "1",
+   "heading": "Short title and commencement"
+  },
+  {
+   "number": "2",
+   "heading": "Definitions"
+  },
+  {
+   "number": "3",
+   "heading": "Applicability of Act"
+  },
+  {
+   "number": "4",
+   "heading": "Powers of authority"
+  },
+  {
+   "number": "5",
+   "heading": "Enforceability of netting"
+  },
+  {
+   "number": "6",
+   "heading": "Invocation of close-out netting"
+  },
+  {
+   "number": "7",
+   "heading": "Net amount"
+  },
+  {
+   "number": "8",
+   "heading": "Limitations on powers of administration practitioner"
+  },
+  {
+   "number": "9",
+   "heading": "Power to amend Schedules"
+  },
+  {
+   "number": "10",
+   "heading": "Provisions of this Act to override other laws"
+  },
+  {
+   "number": "11",
+   "heading": "Power to remove difficulties"
+  }
+ ],
+ "provisions": [
+  {
+   "id": "bilateral-netting-qualified-financial-contracts-2020/preamble",
+   "kind": "preamble",
+   "text": "An Act to ensure financial stability and promote competitiveness in Indian financial markets by providing enforceability of bilateral netting of qualified financial contracts and for matters connected therewith or incidental thereto. BE it enacted by Parliament in the Seventy-first Year of the Republic of India as follows:—",
+   "pdf_page": 4
+  },
+  {
+   "id": "bilateral-netting-qualified-financial-contracts-2020/ch1",
+   "kind": "chapter",
+   "number": "I",
+   "heading": "PRELIMINARY",
+   "pdf_page": 4,
+   "children": [
+    {
+     "id": "bilateral-netting-qualified-financial-contracts-2020/s1",
+     "kind": "section",
+     "number": "1",
+     "heading": "Short title and commencement",
+     "pdf_page": 4,
+     "children": [
+      {
+       "id": "bilateral-netting-qualified-financial-contracts-2020/s1/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "This Act may be called the Bilateral Netting of Qualified Financial Contracts Act, 2020.",
+       "pdf_page": 4
+      },
+      {
+       "id": "bilateral-netting-qualified-financial-contracts-2020/s1/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "It shall come into force on such date as the Central Government may, by notification in the Official Gazette, appoint, and different dates may be appointed for different provisions of this Act.",
+       "pdf_page": 4,
+       "amendment_notes": [
+        "1st October, 2020, vide notification No. S.O. 3463(E), dated 1st October, 2020 see Gazette of India, Extraordinary, Part II, sec. 3 (ii)."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "bilateral-netting-qualified-financial-contracts-2020/s2",
+     "kind": "section",
+     "number": "2",
+     "heading": "Definitions",
+     "pdf_page": 4,
+     "children": [
+      {
+       "id": "bilateral-netting-qualified-financial-contracts-2020/s2/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "In this Act, unless the context otherwise requires,—",
+       "pdf_page": 4,
+       "children": [
+        {
+         "id": "bilateral-netting-qualified-financial-contracts-2020/s2/1/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "“administration” means proceedings of the nature of placing under administration and includes imposition of moratorium, reorganisation, winding up, liquidation (including any compulsory winding up procedure or proceeding), insolvency, bankruptcy, composition with creditors, receivership, conservatorship or any proceedings of nature similar to or resulting in any of the foregoing, initiated or commenced under any law for the time being in force, against a qualified financial market participant;",
+         "pdf_page": 4
+        },
+        {
+         "id": "bilateral-netting-qualified-financial-contracts-2020/s2/1/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "“administration practitioner” means the liquidator, receiver, trustee, conservator, resolution professional or any other person or entity, by whatever name called, which administers the affairs of a party subject to administration under any law for the time being in force;",
+         "pdf_page": 4
+        },
+        {
+         "id": "bilateral-netting-qualified-financial-contracts-2020/s2/1/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "“authority” means the Central Government or any of the regulatory authorities as specified in the First Schedule;",
+         "pdf_page": 4
+        },
+        {
+         "id": "bilateral-netting-qualified-financial-contracts-2020/s2/1/d",
+         "kind": "clause",
+         "number": "d",
+         "text": "“banking institution” means,—",
+         "pdf_page": 4,
+         "children": [
+          {
+           "id": "bilateral-netting-qualified-financial-contracts-2020/s2/1/d/i",
+           "kind": "subclause",
+           "number": "i",
+           "text": "scheduled bank as defined in clause (e) of section 2 of the Reserve Bank of India Act, 1934 (2 of 1934); and",
+           "pdf_page": 4
+          },
+          {
+           "id": "bilateral-netting-qualified-financial-contracts-2020/s2/1/d/ii",
+           "kind": "subclause",
+           "number": "ii",
+           "text": "any other bank as the Reserve Bank of India may specify;",
+           "pdf_page": 4
+          }
+         ]
+        },
+        {
+         "id": "bilateral-netting-qualified-financial-contracts-2020/s2/1/e",
+         "kind": "clause",
+         "number": "e",
+         "text": "“close-out netting” means a process involving termination of obligations under a qualified financial contract with a party in default and subsequent combining of positive and negative replacement values into a single net payable or receivable as set out in section 6;",
+         "pdf_page": 4
+        },
+        {
+         "id": "bilateral-netting-qualified-financial-contracts-2020/s2/1/f",
+         "kind": "clause",
+         "number": "f",
+         "text": "“collateral” means,—",
+         "pdf_page": 4,
+         "children": [
+          {
+           "id": "bilateral-netting-qualified-financial-contracts-2020/s2/1/f/i",
+           "kind": "subclause",
+           "number": "i",
+           "text": "money, in the form of cash, credited to an account in any currency, or a similar claim for repayment of money, such as a money market deposit;",
+           "pdf_page": 4
+          },
+          {
+           "id": "bilateral-netting-qualified-financial-contracts-2020/s2/1/f/ii",
+           "kind": "subclause",
+           "number": "ii",
+           "text": "securities of any kind, including debt and equity securities;",
+           "pdf_page": 4
+          },
+          {
+           "id": "bilateral-netting-qualified-financial-contracts-2020/s2/1/f/iii",
+           "kind": "subclause",
+           "number": "iii",
+           "text": "guarantees, letters of credit and obligations to reimburse; and",
+           "pdf_page": 4
+          },
+          {
+           "id": "bilateral-netting-qualified-financial-contracts-2020/s2/1/f/iv",
+           "kind": "subclause",
+           "number": "iv",
+           "text": "any asset commonly used as collateral under any law for the time being in force;",
+           "pdf_page": 4
+          }
+         ]
+        },
+        {
+         "id": "bilateral-netting-qualified-financial-contracts-2020/s2/1/g",
+         "kind": "clause",
+         "number": "g",
+         "text": "“collateral arrangement” means any margin, collateral or security arrangement or other credit enhancement related to or forming part of a netting agreement or one or more qualified financial contracts to which a netting agreement applies, and includes,—",
+         "pdf_page": 5,
+         "children": [
+          {
+           "id": "bilateral-netting-qualified-financial-contracts-2020/s2/1/g/i",
+           "kind": "subclause",
+           "number": "i",
+           "text": "a pledge or any other form of security interest in collateral, whether possessory or non-possessory;",
+           "pdf_page": 5
+          },
+          {
+           "id": "bilateral-netting-qualified-financial-contracts-2020/s2/1/g/ii",
+           "kind": "subclause",
+           "number": "ii",
+           "text": "a title transfer collateral arrangement; and",
+           "pdf_page": 5
+          },
+          {
+           "id": "bilateral-netting-qualified-financial-contracts-2020/s2/1/g/iii",
+           "kind": "subclause",
+           "number": "iii",
+           "text": "any guarantee, letter of credit or reimbursement obligation by or to a party to one or more qualified financial contracts, in respect of those qualified financial contracts; or a netting agreement;",
+           "pdf_page": 5
+          }
+         ]
+        },
+        {
+         "id": "bilateral-netting-qualified-financial-contracts-2020/s2/1/h",
+         "kind": "clause",
+         "number": "h",
+         "text": "“insolvent party” means the party to a qualified financial contract in relation to which insolvency, winding up, liquidation, resolution, administration or similar proceedings have been instituted under any law for the time being in force in India or under the laws of any other country, including of its incorporation;",
+         "pdf_page": 5
+        },
+        {
+         "id": "bilateral-netting-qualified-financial-contracts-2020/s2/1/i",
+         "kind": "clause",
+         "number": "i",
+         "text": "“margin” means the amount, form and type of collateral required as a performance bond for the purchase, sale or carrying of a qualified financial contract and includes—",
+         "pdf_page": 5,
+         "children": [
+          {
+           "id": "bilateral-netting-qualified-financial-contracts-2020/s2/1/i/a",
+           "kind": "paragraph",
+           "number": "A",
+           "text": "initial margin which protects the transacting parties from potential future exposure likely to arise from future changes in the mark-to-market value of the qualified financial contract during the close-out and replace the position in the event of counterparty default; and",
+           "pdf_page": 5
+          },
+          {
+           "id": "bilateral-netting-qualified-financial-contracts-2020/s2/1/i/b",
+           "kind": "paragraph",
+           "number": "B",
+           "text": "variation margin which protects the transacting parties from the current exposure that has already been incurred by one of the parties from changes in the mark-to-market value of the qualified financial contract after the transaction has been executed;",
+           "pdf_page": 5
+          }
+         ]
+        },
+        {
+         "id": "bilateral-netting-qualified-financial-contracts-2020/s2/1/j",
+         "kind": "clause",
+         "number": "j",
+         "text": "“netting” means determination of net claim or obligations after setting off or adjusting all the claims or obligations based or arising from mutual dealings between the parties to qualified financial contracts and includes close-out netting;",
+         "pdf_page": 5
+        },
+        {
+         "id": "bilateral-netting-qualified-financial-contracts-2020/s2/1/k",
+         "kind": "clause",
+         "number": "k",
+         "text": "“netting agreement” means an agreement that provides for netting, and includes,—",
+         "pdf_page": 5,
+         "children": [
+          {
+           "id": "bilateral-netting-qualified-financial-contracts-2020/s2/1/k/i",
+           "kind": "subclause",
+           "number": "i",
+           "text": "an agreement that provides for the netting of amounts due under two or more netting agreements; and",
+           "pdf_page": 5
+          },
+          {
+           "id": "bilateral-netting-qualified-financial-contracts-2020/s2/1/k/ii",
+           "kind": "subclause",
+           "number": "ii",
+           "text": "a collateral arrangement relating to or forming part of a netting agreement;",
+           "pdf_page": 5
+          }
+         ]
+        },
+        {
+         "id": "bilateral-netting-qualified-financial-contracts-2020/s2/1/l",
+         "kind": "clause",
+         "number": "l",
+         "text": "“non-insolvent party” means the party to a qualified financial contract that is not the insolvent party;",
+         "pdf_page": 5
+        },
+        {
+         "id": "bilateral-netting-qualified-financial-contracts-2020/s2/1/m",
+         "kind": "clause",
+         "number": "m",
+         "text": "“notification” means a notification published in the Official Gazette and the term “notify” shall be construed accordingly;",
+         "pdf_page": 5
+        },
+        {
+         "id": "bilateral-netting-qualified-financial-contracts-2020/s2/1/n",
+         "kind": "clause",
+         "number": "n",
+         "text": "“qualified financial contract” means a qualified financial contract notified by the authority under clause (a) of section 4;",
+         "pdf_page": 5
+        },
+        {
+         "id": "bilateral-netting-qualified-financial-contracts-2020/s2/1/o",
+         "kind": "clause",
+         "number": "o",
+         "text": "“qualified financial market participant” includes,—",
+         "pdf_page": 5,
+         "children": [
+          {
+           "id": "bilateral-netting-qualified-financial-contracts-2020/s2/1/o/i",
+           "kind": "subclause",
+           "number": "i",
+           "text": "a banking institution, or a non-banking financial company, or such other financial institution which is subject to regulation or prudential supervision by the Reserve Bank of India;",
+           "pdf_page": 5
+          },
+          {
+           "id": "bilateral-netting-qualified-financial-contracts-2020/s2/1/o/ii",
+           "kind": "subclause",
+           "number": "ii",
+           "text": "an individual, partnership firm, company, or any other person or body corporate whether incorporated under any law for the time being in force in India or under the laws of any other country and includes any international or regional development bank or other international or regional organisation;",
+           "pdf_page": 5
+          },
+          {
+           "id": "bilateral-netting-qualified-financial-contracts-2020/s2/1/o/iii",
+           "kind": "subclause",
+           "number": "iii",
+           "text": "an insurance or reinsurance company which is subject to regulation or prudential supervision by the Insurance Regulatory and Development Authority of India established under the Insurance Regulatory and Development Authority Act, 1999 (41 of 1999);",
+           "pdf_page": 5
+          },
+          {
+           "id": "bilateral-netting-qualified-financial-contracts-2020/s2/1/o/iv",
+           "kind": "subclause",
+           "number": "iv",
+           "text": "a pension fund regulated by the Pension Fund Regulatory and Development Authority established under the Pension Fund Regulatory and Development Authority Act, 2013 (23 of 2013);",
+           "pdf_page": 6
+          },
+          {
+           "id": "bilateral-netting-qualified-financial-contracts-2020/s2/1/o/v",
+           "kind": "subclause",
+           "number": "v",
+           "text": "a financial institution regulated by the International Financial Services Centres Authority established under the International Financial Services Centres Authority Act, 2019 (50 of 2019); and",
+           "pdf_page": 6
+          },
+          {
+           "id": "bilateral-netting-qualified-financial-contracts-2020/s2/1/o/vi",
+           "kind": "subclause",
+           "number": "vi",
+           "text": "any other entity notified by the relevant authority under clause (b) of section 4;",
+           "pdf_page": 6
+          }
+         ]
+        },
+        {
+         "id": "bilateral-netting-qualified-financial-contracts-2020/s2/1/p",
+         "kind": "clause",
+         "number": "p",
+         "text": "“Schedule” means the First Schedule or the Second Schedule to this Act;",
+         "pdf_page": 6
+        },
+        {
+         "id": "bilateral-netting-qualified-financial-contracts-2020/s2/1/q",
+         "kind": "clause",
+         "number": "q",
+         "text": "“title transfer collateral arrangement” means a margin, collateral or security arrangement related to a netting agreement based on the transfer of title to collateral, whether by outright sale or by way of security, including a sale and repurchase agreement, securities lending agreement, securities, buy or sell-back agreement or an irregular pledge.",
+         "pdf_page": 6
+        }
+       ]
+      },
+      {
+       "id": "bilateral-netting-qualified-financial-contracts-2020/s2/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Words and expressions used but not defined in this Act and defined in the Reserve Bank of India Act, 1934 (2 of 1934), the Insurance Act, 1938 (4 of 1938), the Banking Regulation Act,1949 (10 of 1949), the Securities Contracts (Regulation) Act, 1956 (42 of 1956), the Banking Companies (Acquisition and Transfer of Undertakings) Act, 1970 (5 of 1970), the Banking Companies (Acquisition and Transfer of Undertakings) Act, 1980 (40 of 1980), the Securities and Exchange Board of India Act,1992 (15 of 1992), the Foreign Exchange Management Act,1999 (42 of 1999), the Insurance Regulatory and Development Authority Act, 1999 (41 of 1999), the Payment and Settlement Systems Act, 2007 (51 of 2007), the Companies Act, 2013 (18 of 2013) the Pension Fund Regulatory and Development Authority Act, 2013 (23 of 2013) and the Insolvency and Bankruptcy Code, 2016 (31 of 2016), shall have the meanings respectively assigned to them in those enactments.",
+       "pdf_page": 6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bilateral-netting-qualified-financial-contracts-2020/ch2",
+   "kind": "chapter",
+   "number": "II",
+   "heading": "APPLICATION OF ACT",
+   "pdf_page": 6,
+   "children": [
+    {
+     "id": "bilateral-netting-qualified-financial-contracts-2020/s3",
+     "kind": "section",
+     "number": "3",
+     "heading": "Applicability of Act",
+     "text": "The provisions of this Act shall apply to a qualified financial contract entered into on a bilateral basis between qualified financial market participants, either under a netting agreement or otherwise, where at least one of such participants shall be an entity regulated by an authority specified in the First Schedule.",
+     "pdf_page": 6
+    },
+    {
+     "id": "bilateral-netting-qualified-financial-contracts-2020/s4",
+     "kind": "section",
+     "number": "4",
+     "heading": "Powers of authority",
+     "text": "The relevant authority may, by notification,—",
+     "pdf_page": 6,
+     "children": [
+      {
+       "id": "bilateral-netting-qualified-financial-contracts-2020/s4/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "designate any bilateral agreement or contract or transaction, or type of contract regulated by it, as qualified financial contract:",
+       "pdf_page": 6,
+       "children": [
+        {
+         "id": "bilateral-netting-qualified-financial-contracts-2020/s4/a/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that the contract, so designated under this clause, shall not include any contract,— (i) entered into between such parties and on such terms as the Central Government may, by notification, specify; or (ii) entered into on multilateral basis in accordance with the provisions of the Securities Contracts (Regulation) Act, 1956 (42 of 1956) and the Payment and Settlement Systems Act, 2007 (51 of 2007);",
+         "pdf_page": 6
+        }
+       ]
+      },
+      {
+       "id": "bilateral-netting-qualified-financial-contracts-2020/s4/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "specify any entity regulated by it, as a qualified financial market participant to deal in qualified financial contracts.",
+       "pdf_page": 6
+      }
+     ]
+    },
+    {
+     "id": "bilateral-netting-qualified-financial-contracts-2020/s5",
+     "kind": "section",
+     "number": "5",
+     "heading": "Enforceability of netting",
+     "pdf_page": 6,
+     "children": [
+      {
+       "id": "bilateral-netting-qualified-financial-contracts-2020/s5/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "Netting of the qualified financial contract shall be enforceable—",
+       "pdf_page": 6,
+       "children": [
+        {
+         "id": "bilateral-netting-qualified-financial-contracts-2020/s5/1/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "where such contract is entered into with a netting agreement, in accordance with the terms of the netting agreement:",
+         "pdf_page": 6,
+         "children": [
+          {
+           "id": "bilateral-netting-qualified-financial-contracts-2020/s5/1/a/proviso-1",
+           "kind": "proviso",
+           "text": "Provided that the inclusion of any non-qualified financial contract in a netting agreement shall not invalidate the enforceability of netting of qualified financial contract under such agreement; or",
+           "pdf_page": 6
+          }
+         ]
+        },
+        {
+         "id": "bilateral-netting-qualified-financial-contracts-2020/s5/1/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "where such contract is entered into without a netting agreement, in accordance with the provisions of section 6.",
+         "pdf_page": 7
+        }
+       ]
+      },
+      {
+       "id": "bilateral-netting-qualified-financial-contracts-2020/s5/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "A qualified financial contract shall not be void and shall be deemed never to have been void or unenforceable by reason of any law for the time being in force.",
+       "pdf_page": 7
+      },
+      {
+       "id": "bilateral-netting-qualified-financial-contracts-2020/s5/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "Close-out netting of a qualified financial contract shall be enforceable against an insolvent party, and, wherever applicable, against a guarantor or other person providing collateral or security for a party and shall not be affected or stopped or otherwise limited by:—",
+       "pdf_page": 7,
+       "children": [
+        {
+         "id": "bilateral-netting-qualified-financial-contracts-2020/s5/3/i",
+         "kind": "subclause",
+         "number": "i",
+         "text": "the appointment of, or any application for the appointment of, an administration practitioner, or",
+         "pdf_page": 7
+        },
+        {
+         "id": "bilateral-netting-qualified-financial-contracts-2020/s5/3/ii",
+         "kind": "subclause",
+         "number": "ii",
+         "text": "applicability of any provision of law relating to administration, or",
+         "pdf_page": 7
+        },
+        {
+         "id": "bilateral-netting-qualified-financial-contracts-2020/s5/3/iii",
+         "kind": "subclause",
+         "number": "iii",
+         "text": "any other provision of law that may be applicable to an insolvent party.",
+         "pdf_page": 7
+        }
+       ]
+      },
+      {
+       "id": "bilateral-netting-qualified-financial-contracts-2020/s5/4",
+       "kind": "subsection",
+       "number": "4",
+       "text": "Where a qualified financial market participant is subject to administration, then notwithstanding,—",
+       "pdf_page": 7,
+       "children": [
+        {
+         "id": "bilateral-netting-qualified-financial-contracts-2020/s5/4/i",
+         "kind": "subclause",
+         "number": "i",
+         "text": "any stay, injunction, avoidance, moratorium or similar proceedings or any other order of a court, tribunal or authority, or",
+         "pdf_page": 7
+        },
+        {
+         "id": "bilateral-netting-qualified-financial-contracts-2020/s5/4/ii",
+         "kind": "subclause",
+         "number": "ii",
+         "text": "any order of adjudication or dissolution or winding up or resolution or insolvency, or",
+         "pdf_page": 7
+        },
+        {
+         "id": "bilateral-netting-qualified-financial-contracts-2020/s5/4/iii",
+         "kind": "subclause",
+         "number": "iii",
+         "text": "any rule, regulation, scheme, direction, guideline, circular or order, made or issued under any law for the time being in force, close-out netting shall be applicable and nothing contained therein shall affect the validity of close-out netting under this Act.",
+         "pdf_page": 7
+        }
+       ]
+      },
+      {
+       "id": "bilateral-netting-qualified-financial-contracts-2020/s5/5",
+       "kind": "subsection",
+       "number": "5",
+       "text": "The amount payable or other claims to be made in accordance with the close-out netting under this Act shall be final, irrevocable and binding upon the parties to a qualified financial contract and upon the administration practitioner, of the party in administration.",
+       "pdf_page": 7
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bilateral-netting-qualified-financial-contracts-2020/ch3",
+   "kind": "chapter",
+   "number": "III",
+   "heading": "INVOCATION OF CLOSE-OUT NETTING",
+   "pdf_page": 7,
+   "children": [
+    {
+     "id": "bilateral-netting-qualified-financial-contracts-2020/s6",
+     "kind": "section",
+     "number": "6",
+     "heading": "Invocation of close-out netting",
+     "pdf_page": 7,
+     "children": [
+      {
+       "id": "bilateral-netting-qualified-financial-contracts-2020/s6/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "Close-out netting may be commenced by a notice given by one party to the other party of a qualified financial contract upon the occurrence of an event of default with respect to the other party or a termination event that may, in certain circumstances, occur automatically as specified in the netting agreement:",
+       "pdf_page": 7,
+       "children": [
+        {
+         "id": "bilateral-netting-qualified-financial-contracts-2020/s6/1/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that where any one of the parties to a netting agreement is subject to administration, then no prior notice to or consent of the party in insolvency, winding up, liquidation, administration or resolution proceeding, or to the administration practitioner of such proceeding, shall be required.",
+         "pdf_page": 7
+        },
+        {
+         "id": "bilateral-netting-qualified-financial-contracts-2020/s6/1/explanation-1",
+         "kind": "explanation",
+         "text": "For the purposes of this sub-section,— (i) “event of default” means failure to pay or deliver or honour the obligations of a qualified financial contract, or bankruptcy, or any other event as may be agreed upon by the parties in the agreement; and (ii) “termination event” means the occurrence of any event mentioned in the netting agreement which gives one or both parties the right to terminate relevant transactions under that agreement.",
+         "pdf_page": 7
+        }
+       ]
+      },
+      {
+       "id": "bilateral-netting-qualified-financial-contracts-2020/s6/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "The parties to a qualified financial contract shall ensure that all obligations owed by one party to another party under a qualified financial contract are reduced to or replaced with single net amount which has the following effect, namely:—",
+       "pdf_page": 7,
+       "children": [
+        {
+         "id": "bilateral-netting-qualified-financial-contracts-2020/s6/2/a",
+         "kind": "clause",
+         "number": "a",
+         "text": "the termination, liquidation or acceleration of any present or future payment or delivery rights or obligations arising under or in connection with any one or more qualified financial contracts to which a netting agreement applies;",
+         "pdf_page": 8
+        },
+        {
+         "id": "bilateral-netting-qualified-financial-contracts-2020/s6/2/b",
+         "kind": "clause",
+         "number": "b",
+         "text": "the calculation or estimation of a close-out value, market value, liquidation value or replacement value in respect of each right and obligation or group of rights and obligations terminated, liquidated or accelerated under clause (a) and the conversion of each such value into a single currency; and",
+         "pdf_page": 8
+        },
+        {
+         "id": "bilateral-netting-qualified-financial-contracts-2020/s6/2/c",
+         "kind": "clause",
+         "number": "c",
+         "text": "the determination of the net balance of the values calculated under clause (b), whether by operation of set-off or otherwise, giving rise to the obligation of one party to pay an amount equal to the net balance to the other party.",
+         "pdf_page": 8
+        }
+       ]
+      },
+      {
+       "id": "bilateral-netting-qualified-financial-contracts-2020/s6/3",
+       "kind": "subsection",
+       "number": "3",
+       "text": "Without prejudice to the provisions of any law for the time being in force requiring the realisation, appropriation or liquidation of collateral, and unless otherwise agreed by the parties, the realisation, appropriation or liquidation of collateral under a collateral arrangement shall take effect without any requirement of prior notice to, or consent from, any party, person or entity.",
+       "pdf_page": 8
+      },
+      {
+       "id": "bilateral-netting-qualified-financial-contracts-2020/s6/4",
+       "kind": "subsection",
+       "number": "4",
+       "text": "Close-out netting shall be applicable to all qualified financial market participants who are parties to a qualified financial contract notwithstanding anything to the contrary contained in any law specified in the Second Schedule or any other law pursuant to which any qualified financial market participant has been incorporated, constituted or is regulated.",
+       "pdf_page": 8
+      }
+     ]
+    },
+    {
+     "id": "bilateral-netting-qualified-financial-contracts-2020/s7",
+     "kind": "section",
+     "number": "7",
+     "heading": "Net amount",
+     "pdf_page": 8,
+     "children": [
+      {
+       "id": "bilateral-netting-qualified-financial-contracts-2020/s7/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "Where parties to the qualified financial contract enter into a netting agreement, the net amount payable under the close-out netting shall be determined in accordance with the terms of the netting agreement entered into by the parties.",
+       "pdf_page": 8
+      },
+      {
+       "id": "bilateral-netting-qualified-financial-contracts-2020/s7/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "In the absence of the netting agreement, where the parties to a qualified financial contract fail to agree on the sum with regard to the net amount payable under the close-out netting, such sum shall be determined through arbitration.",
+       "pdf_page": 8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bilateral-netting-qualified-financial-contracts-2020/ch4",
+   "kind": "chapter",
+   "number": "IV",
+   "heading": "LIMITATIONS ON POWERS OF ADMINISTRATION PRACTITIONER",
+   "pdf_page": 8,
+   "children": [
+    {
+     "id": "bilateral-netting-qualified-financial-contracts-2020/s8",
+     "kind": "section",
+     "number": "8",
+     "heading": "Limitations on powers of administration practitioner",
+     "text": "The administration practitioner shall not render or seek to render ineffective,—",
+     "pdf_page": 8,
+     "children": [
+      {
+       "id": "bilateral-netting-qualified-financial-contracts-2020/s8/a",
+       "kind": "clause",
+       "number": "a",
+       "text": "any transfer, substitution or exchange of cash, collateral or any other interests under or in connection with a netting agreement between the insolvent party and the non-insolvent party to a qualified financial contract; or",
+       "pdf_page": 8
+      },
+      {
+       "id": "bilateral-netting-qualified-financial-contracts-2020/s8/b",
+       "kind": "clause",
+       "number": "b",
+       "text": "any payment or delivery obligation incurred by the insolvent party and owing to the non-insolvent party under or in connection with a netting agreement on the grounds of it constituting a preference including a fraudulent preference or a transfer for undervalue, including during a suspect period by the insolvent party to the non-insolvent party.",
+       "pdf_page": 8
+      },
+      {
+       "id": "bilateral-netting-qualified-financial-contracts-2020/s8/explanation-1",
+       "kind": "explanation",
+       "text": "For the purposes of this clause, “suspect period” means the relevant period referred to in sub-section (4) of section 43 of the Insolvency and Bankruptcy Code, 2016 (31 of 2016) in respect of “preferential transaction” and in sub-section (1) of section 46 of the said Code in respect of “undervalued transaction”.",
+       "pdf_page": 8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bilateral-netting-qualified-financial-contracts-2020/ch5",
+   "kind": "chapter",
+   "number": "V",
+   "heading": "MISCELLANEOUS",
+   "pdf_page": 8,
+   "children": [
+    {
+     "id": "bilateral-netting-qualified-financial-contracts-2020/s9",
+     "kind": "section",
+     "number": "9",
+     "heading": "Power to amend Schedules",
+     "pdf_page": 8,
+     "children": [
+      {
+       "id": "bilateral-netting-qualified-financial-contracts-2020/s9/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "If the Central Government is satisfied that it is necessary or expedient so to do, it may, by notification, add to or otherwise amend the First Schedule or the Second Schedule and thereupon, the First Schedule or the Second Schedule, as the case may be, shall be deemed to have been amended accordingly.",
+       "pdf_page": 8
+      },
+      {
+       "id": "bilateral-netting-qualified-financial-contracts-2020/s9/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Every notification issued under sub-section (1) shall be laid, as soon as may be after it is issued, before each House of Parliament while it is in session, for a total period of thirty days which may be comprised in one session or in two or more successive sessions, and if, before the expiry of the session immediately following the session or the successive sessions aforesaid, both Houses agree in making any modification in the notification or both Houses agree that the notification should not be issued, the notification shall thereafter have effect only in such modified form or be of no effect, as the case may be; so, however, that any such modification or annulment shall be without prejudice to the validity of anything previously done under that notification.",
+       "pdf_page": 9
+      }
+     ]
+    },
+    {
+     "id": "bilateral-netting-qualified-financial-contracts-2020/s10",
+     "kind": "section",
+     "number": "10",
+     "heading": "Provisions of this Act to override other laws",
+     "text": "The provisions of this Act shall have effect, notwithstanding anything inconsistent therewith contained in any other law for the time being in force or any instrument having effect by virtue of any such law.",
+     "pdf_page": 9
+    },
+    {
+     "id": "bilateral-netting-qualified-financial-contracts-2020/s11",
+     "kind": "section",
+     "number": "11",
+     "heading": "Power to remove difficulties",
+     "pdf_page": 9,
+     "children": [
+      {
+       "id": "bilateral-netting-qualified-financial-contracts-2020/s11/1",
+       "kind": "subsection",
+       "number": "1",
+       "text": "If any difficulty arises in giving effect to the provisions of this Act, the Central Government may, by order, published in the Official Gazette, make such provisions not inconsistent with the provisions of this Act as may appear to it to be necessary or expedient for removing the difficulty:",
+       "pdf_page": 9,
+       "children": [
+        {
+         "id": "bilateral-netting-qualified-financial-contracts-2020/s11/1/proviso-1",
+         "kind": "proviso",
+         "text": "Provided that no order shall be made after the expiry of a period of three years from the date of commencement of this Act.",
+         "pdf_page": 9
+        }
+       ]
+      },
+      {
+       "id": "bilateral-netting-qualified-financial-contracts-2020/s11/2",
+       "kind": "subsection",
+       "number": "2",
+       "text": "Every order made under this section shall be laid, as soon as may be after it is made, before each House of Parliament.",
+       "pdf_page": 9
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bilateral-netting-qualified-financial-contracts-2020/sch1",
+   "kind": "schedule",
+   "number": "1",
+   "text": "[See sections 2(1) (c), (p) and 9(1)] Sl. No Name of the authority Act No.",
+   "pdf_page": 10,
+   "children": [
+    {
+     "id": "bilateral-netting-qualified-financial-contracts-2020/sch1/1",
+     "kind": "subsection",
+     "number": "1",
+     "pdf_page": 10
+    },
+    {
+     "id": "bilateral-netting-qualified-financial-contracts-2020/sch1/2",
+     "kind": "subsection",
+     "number": "2",
+     "pdf_page": 10
+    },
+    {
+     "id": "bilateral-netting-qualified-financial-contracts-2020/sch1/3",
+     "kind": "subsection",
+     "number": "3",
+     "pdf_page": 10
+    },
+    {
+     "id": "bilateral-netting-qualified-financial-contracts-2020/sch1/1-2",
+     "kind": "entry",
+     "number": "1",
+     "text": "The Reserve Bank of India, established under section 3 of the 2 of 1934. Reserve Bank of India Act, 1934.",
+     "pdf_page": 10
+    },
+    {
+     "id": "bilateral-netting-qualified-financial-contracts-2020/sch1/2-2",
+     "kind": "entry",
+     "number": "2",
+     "text": "The Securities and Exchange Board of India, established under 15 of 1992. section 3 of the Securities and Exchange Board of India Act, 1992.",
+     "pdf_page": 10
+    },
+    {
+     "id": "bilateral-netting-qualified-financial-contracts-2020/sch1/3-2",
+     "kind": "entry",
+     "number": "3",
+     "text": "The Insurance Regulatory and Development Authority of 41 of 1999. India, established under section 3 of the Insurance Regulatory and Development Authority Act, 1999.",
+     "pdf_page": 10
+    },
+    {
+     "id": "bilateral-netting-qualified-financial-contracts-2020/sch1/4",
+     "kind": "entry",
+     "number": "4",
+     "text": "The Pension Fund Regulatory and Development Authority, 23 of 2013. established under section 3 of the Pension Fund Regulatory and Development Authority Act, 2013.",
+     "pdf_page": 10
+    },
+    {
+     "id": "bilateral-netting-qualified-financial-contracts-2020/sch1/5",
+     "kind": "entry",
+     "number": "5",
+     "text": "The International Financial Services Centres Authority 50 of 2019. established under section 4 of the International Financial Services Centres Authority Act, 2019.",
+     "pdf_page": 10
+    }
+   ]
+  },
+  {
+   "id": "bilateral-netting-qualified-financial-contracts-2020/sch2",
+   "kind": "schedule",
+   "number": "2",
+   "text": "[See sections 6(4) and 9(1)] Sl. No Name of the enactment Act No",
+   "pdf_page": 11,
+   "children": [
+    {
+     "id": "bilateral-netting-qualified-financial-contracts-2020/sch2/1",
+     "kind": "subsection",
+     "number": "1",
+     "pdf_page": 11
+    },
+    {
+     "id": "bilateral-netting-qualified-financial-contracts-2020/sch2/2",
+     "kind": "subsection",
+     "number": "2",
+     "pdf_page": 11
+    },
+    {
+     "id": "bilateral-netting-qualified-financial-contracts-2020/sch2/3",
+     "kind": "subsection",
+     "number": "3",
+     "pdf_page": 11
+    },
+    {
+     "id": "bilateral-netting-qualified-financial-contracts-2020/sch2/1-2",
+     "kind": "entry",
+     "number": "1",
+     "text": "The Reserve Bank of India Act, 1934. 2 of 1934.",
+     "pdf_page": 11
+    },
+    {
+     "id": "bilateral-netting-qualified-financial-contracts-2020/sch2/2-2",
+     "kind": "entry",
+     "number": "2",
+     "text": "The Insurance Act, 1938. 4 of 1938.",
+     "pdf_page": 11
+    },
+    {
+     "id": "bilateral-netting-qualified-financial-contracts-2020/sch2/3-2",
+     "kind": "entry",
+     "number": "3",
+     "text": "The Banking Regulation Act, 1949. 10 of 1949.",
+     "pdf_page": 11
+    },
+    {
+     "id": "bilateral-netting-qualified-financial-contracts-2020/sch2/4",
+     "kind": "entry",
+     "number": "4",
+     "text": "The State Bank of India Act, 1955. 23 of 1955.",
+     "pdf_page": 11
+    },
+    {
+     "id": "bilateral-netting-qualified-financial-contracts-2020/sch2/5",
+     "kind": "entry",
+     "number": "5",
+     "text": "The Securities Contracts (Regulation) Act, 1956. 42 of 1956.",
+     "pdf_page": 11
+    },
+    {
+     "id": "bilateral-netting-qualified-financial-contracts-2020/sch2/6",
+     "kind": "entry",
+     "number": "6",
+     "text": "The Banking Companies (Acquisition and Transfer of 5 of 1970. Undertakings) Act, 1970.",
+     "pdf_page": 11
+    },
+    {
+     "id": "bilateral-netting-qualified-financial-contracts-2020/sch2/7",
+     "kind": "entry",
+     "number": "7",
+     "text": "The Regional Rural Bank Act, 1976. 21 of 1976.",
+     "pdf_page": 11
+    },
+    {
+     "id": "bilateral-netting-qualified-financial-contracts-2020/sch2/8",
+     "kind": "entry",
+     "number": "8",
+     "text": "The Banking Companies (Acquisition and Transfer of 40 of 1980. Undertakings) Act, 1980.",
+     "pdf_page": 11
+    },
+    {
+     "id": "bilateral-netting-qualified-financial-contracts-2020/sch2/9",
+     "kind": "entry",
+     "number": "9",
+     "text": "The Securities and Exchange Board of India Act, 1992. 15 of 1992.",
+     "pdf_page": 11
+    },
+    {
+     "id": "bilateral-netting-qualified-financial-contracts-2020/sch2/10",
+     "kind": "entry",
+     "number": "10",
+     "text": "The Foreign Exchange Management Act, 1999. 42 of 1999.",
+     "pdf_page": 11
+    },
+    {
+     "id": "bilateral-netting-qualified-financial-contracts-2020/sch2/11",
+     "kind": "entry",
+     "number": "11",
+     "text": "The Insurance Regulatory and Development Authority Act, 41 of 1999. 1999.",
+     "pdf_page": 11
+    },
+    {
+     "id": "bilateral-netting-qualified-financial-contracts-2020/sch2/12",
+     "kind": "entry",
+     "number": "12",
+     "text": "The Payment and Settlement Systems Act, 2007. 51 of 2007.",
+     "pdf_page": 11
+    },
+    {
+     "id": "bilateral-netting-qualified-financial-contracts-2020/sch2/13",
+     "kind": "entry",
+     "number": "13",
+     "text": "The Companies Act, 2013. 18 of 2013.",
+     "pdf_page": 11
+    },
+    {
+     "id": "bilateral-netting-qualified-financial-contracts-2020/sch2/14",
+     "kind": "entry",
+     "number": "14",
+     "text": "The Pension Fund Regulatory and Development Authority 23 of 2013. Act, 2013.",
+     "pdf_page": 11
+    },
+    {
+     "id": "bilateral-netting-qualified-financial-contracts-2020/sch2/15",
+     "kind": "entry",
+     "number": "15",
+     "text": "The Insolvency and Bankruptcy Code, 2016. 31 of 2016.",
+     "pdf_page": 11
+    }
+   ]
+  }
+ ]
+}

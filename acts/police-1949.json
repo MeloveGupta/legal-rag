@@ -1,0 +1,163 @@
+{
+ "id": "police-1949",
+ "title": "The Police Act, 1949",
+ "cite_as": "Police Act, 1949",
+ "act_number": "64 of 1949",
+ "year": 1949,
+ "status": "in_force",
+ "in_force_from": "1949-12-27",
+ "source": {
+  "url": "https://indiacode.gov.in/server/api/core/bitstreams/52ae0a95-a5f7-4e1f-bd71-7d5ee6dd3927/content",
+  "publisher": "India Code, Legislative Department, Government of India",
+  "sha256": "1ee81a52b8795c6ab9e5c39216727d2fad38d482807fdc3b34b457df4113055a",
+  "retrieved_on": "2026-12-24"
+ },
+ "printed_contents": [
+  {
+   "number": "1",
+   "heading": "Short title, extent and commencement"
+  },
+  {
+   "number": "2",
+   "heading": "Definition"
+  },
+  {
+   "number": "3",
+   "heading": "Constitution of general police-district embracing two or more Union territories"
+  },
+  {
+   "number": "4",
+   "heading": "Constitution of one police force for general police-district"
+  },
+  {
+   "number": "5",
+   "heading": "Superintendence and administration of police"
+  },
+  {
+   "number": "6",
+   "heading": "Application of the Police Act, 1861"
+  },
+  {
+   "number": "7",
+   "heading": "Saving"
+  }
+ ],
+ "provisions": [
+  {
+   "id": "police-1949/preamble",
+   "kind": "preamble",
+   "text": "An Act to provide for the constitution of a general police-district embracing two or more Union territories and for the establishment of a police force therefor. WHEREAS it is expedient to provide for the constitution of a general police-district embracing two or more Union territories and for the establishment of a police force therefor; It is hereby enacted as follows:—",
+   "pdf_page": 2,
+   "amendment_notes": [
+    "Subs. by the Adaptation of Laws (No. 3) Order, 1956, for “Chief Commissioners’ Provinces”.",
+    "Subs. by the Adaptation of Laws (No. 3) Order, 1956, for “Chief Commissioners’ Provinces”."
+   ]
+  },
+  {
+   "id": "police-1949/s1",
+   "kind": "section",
+   "number": "1",
+   "heading": "Short title, extent and commencement",
+   "pdf_page": 2,
+   "children": [
+    {
+     "id": "police-1949/s1/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "This Act may be called the Police Act, 1949.",
+     "pdf_page": 2
+    },
+    {
+     "id": "police-1949/s1/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "It extends to all the Union territories.",
+     "pdf_page": 2,
+     "amendment_notes": [
+      "Subs., ibid., for “Part C States”."
+     ]
+    },
+    {
+     "id": "police-1949/s1/3",
+     "kind": "subsection",
+     "number": "3",
+     "text": "It shall come into force in a Union territory on such date as the Central Government may, by notification in the Official Gazette, appoint in this behalf for such territory.",
+     "pdf_page": 2,
+     "amendment_notes": [
+      "Subs., ibid., for “Part C State.”",
+      "Subs., ibid., for “such state”."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "police-1949/s2",
+   "kind": "section",
+   "number": "2",
+   "heading": "Definition",
+   "text": "In this Act “general police-district” means the general police-district constituted under section 3.",
+   "pdf_page": 2
+  },
+  {
+   "id": "police-1949/s3",
+   "kind": "section",
+   "number": "3",
+   "heading": "Constitution of general police-district embracing two or more Union territories",
+   "text": "Notwithstanding anything contained in the Police Act, 1861 (5 of 1861), the Central Government may, by notification in the Official Gazette, constitute a general police-district embracing two or more Union territories.",
+   "pdf_page": 2,
+   "amendment_notes": [
+    "Subs. by the Adaptation of Laws (No. 3) Order, 1956, for “Chief Commissioners’ Provinces”."
+   ]
+  },
+  {
+   "id": "police-1949/s4",
+   "kind": "section",
+   "number": "4",
+   "heading": "Constitution of one police force for general police-district",
+   "text": "The entire police establishment in a general police-district shall be one police force and shall consist of such number of officers and men and shall be constituted in such manner as the Central Government may, by order, direct.",
+   "pdf_page": 2
+  },
+  {
+   "id": "police-1949/s5",
+   "kind": "section",
+   "number": "5",
+   "heading": "Superintendence and administration of police",
+   "pdf_page": 2,
+   "children": [
+    {
+     "id": "police-1949/s5/1",
+     "kind": "subsection",
+     "number": "1",
+     "text": "The superintendence of the police throughout a general police-district shall vest in, and be exercised by, the Central Government.",
+     "pdf_page": 2
+    },
+    {
+     "id": "police-1949/s5/2",
+     "kind": "subsection",
+     "number": "2",
+     "text": "The administration of the said police force shall vest in an officer, appointed in this behalf by the Central Government, who shall exercise in respect of that police force such of the powers exercisable by an Inspector-General of Police under the Police Act, 1861 (5 of 1861), as the Central Government may, by notification in the Official Gazette, specify in this behalf.",
+     "pdf_page": 2
+    }
+   ]
+  },
+  {
+   "id": "police-1949/s6",
+   "kind": "section",
+   "number": "6",
+   "heading": "Application of the Police Act, 1861",
+   "text": "Save as otherwise expressly provided in this Act, the provisions of the Police Act, 1861 (5 of 1861), shall apply to the police force constituted for the general police-district as if it were one police force constituted for a State, and members of the said police force shall have, in every part of any territory which is included in the general police-district, the same powers, duties and privileges, and shall be subject to the same liabilities, as they would have had, or would have been subject to, as police officers if they had formed a police establishment under one State Government.",
+   "pdf_page": 2,
+   "amendment_notes": [
+    "Subs., ibid., for “any State”."
+   ]
+  },
+  {
+   "id": "police-1949/s7",
+   "kind": "section",
+   "number": "7",
+   "heading": "Saving",
+   "text": "Nothing in this Act shall be deemed to affect the provisions contained in the Delhi Special Police Establishment Act, 1946 (25 of 1946).",
+   "pdf_page": 2
+  }
+ ]
+}
