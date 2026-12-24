@@ -1,5 +1,5 @@
 # Compares language models on the tuning questions. Run it by hand from the Actions tab. It uses
-# a throwaway database and more than half of a day's free Cloudflare allowance. Answers are kept
+# a throwaway database and most of a day's free Cloudflare allowance. Answers are kept
 # between runs, so a run that hits a daily limit carries on when it is started again the next day.
 # The result is on the run's summary page, and the answers can be downloaded there.
 name: Compare AI models
@@ -10,8 +10,11 @@ on:
       models:
         description: Models, as provider:model
         default: >-
-          cloudflare:@cf/google/gemma-4-26b-a4b-it cloudflare:@cf/zai-org/glm-4.7-flash
-          cloudflare:@cf/qwen/qwen3-30b-a3b-fp8 groq:openai/gpt-oss-120b
+          cloudflare:@cf/google/gemma-4-26b-a4b-it
+          cloudflare-no-thinking:@cf/google/gemma-4-26b-a4b-it
+          cloudflare-no-thinking:@cf/zai-org/glm-4.7-flash
+          cloudflare-no-thinking:@cf/qwen/qwen3-30b-a3b-fp8
+          groq:openai/gpt-oss-120b
       size:
         description: Questions to ask each model
         default: "42"

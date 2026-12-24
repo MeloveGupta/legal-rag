@@ -3,6 +3,7 @@
 import argparse
 import json
 import sys
+from functools import partial
 from pathlib import Path
 
 from pydantic import TypeAdapter, ValidationError
@@ -70,7 +71,11 @@ def _compare_search(args: argparse.Namespace) -> None:
 
 def _compare_models(args: argparse.Namespace) -> None:
     settings = Settings()
-    providers = {"cloudflare": cloudflare_chat, "groq": groq_chat}
+    providers = {
+        "cloudflare": cloudflare_chat,
+        "cloudflare-no-thinking": partial(cloudflare_chat, thinks=False),
+        "groq": groq_chat,
+    }
     models = {}
     for name in args.models:
         provider, _, model_id = name.partition(":")

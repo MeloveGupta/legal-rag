@@ -147,6 +147,22 @@ def test_a_provider_is_called_the_openai_way() -> None:
     assert json.loads(seen[0].content)["response_format"]["json_schema"]["schema"] == SCHEMA
 
 
+def test_thinking_can_be_turned_off() -> None:
+    seen: list[dict[str, Any]] = []
+
+    def handle(request: httpx.Request) -> httpx.Response:
+        seen.append(json.loads(request.content))
+        return httpx.Response(200, json={"choices": [{"message": {"content": "{}"}}]})
+
+    client = httpx.Client(transport=httpx.MockTransport(handle))
+    for thinks in (True, False):
+        OpenAICompatible(
+            "https://example.com", "key", "m", enforces_schema=False, thinks=thinks, client=client
+        ).complete("rules", "question", SCHEMA)
+    assert "chat_template_kwargs" not in seen[0]
+    assert seen[1]["chat_template_kwargs"] == {"enable_thinking": False}
+
+
 @pytest.mark.parametrize(
     ("response", "error"),
     [

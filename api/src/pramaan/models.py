@@ -52,12 +52,14 @@ class OpenAICompatible:
         model: str,
         *,
         enforces_schema: bool,
+        thinks: bool = True,
         client: httpx.Client | None = None,
     ) -> None:
         self._url = f"{base_url}/chat/completions"
         self._headers = {"Authorization": f"Bearer {api_key}"}
         self._model = model
         self._enforces_schema = enforces_schema
+        self._thinks = thinks
         self._client = client or httpx.Client(timeout=TIMEOUT_SECONDS)
 
     def complete(self, system: str, user: str, schema: dict[str, Any]) -> Reply:
@@ -75,6 +77,8 @@ class OpenAICompatible:
                 "type": "json_schema",
                 "json_schema": {"name": "answer", "strict": True, "schema": schema},
             }
+        if not self._thinks:
+            body["chat_template_kwargs"] = {"enable_thinking": False}
         try:
             response = self._client.post(self._url, headers=self._headers, json=body)
             if response.status_code == httpx.codes.TOO_MANY_REQUESTS:

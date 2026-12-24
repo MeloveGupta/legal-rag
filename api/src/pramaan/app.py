@@ -38,7 +38,7 @@ def _store(request: Request) -> Store:
     return cast(Store, request.app.state.store)
 
 
-def cloudflare_chat(settings: Settings, model: str) -> ChatModel | None:
+def cloudflare_chat(settings: Settings, model: str, *, thinks: bool = True) -> ChatModel | None:
     if not (settings.cloudflare_account_id and settings.cloudflare_api_token):
         return None
     return OpenAICompatible(
@@ -46,6 +46,7 @@ def cloudflare_chat(settings: Settings, model: str) -> ChatModel | None:
         settings.cloudflare_api_token.get_secret_value(),
         model,
         enforces_schema=False,
+        thinks=thinks,
     )
 
 
@@ -65,8 +66,8 @@ def chat_model(settings: Settings) -> ChatModel | None:
     models = [
         model
         for model in (
-            cloudflare_chat(settings, settings.cloudflare_model),
             groq_chat(settings, settings.groq_model),
+            cloudflare_chat(settings, settings.cloudflare_model),
         )
         if model
     ]
