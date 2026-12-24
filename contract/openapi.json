@@ -563,6 +563,18 @@
           "source_url": {
             "type": "string",
             "title": "Source Url"
+          },
+          "missing_change": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Missing Change",
+            "description": "Warn with this: a later change that the quoted text does not have."
           }
         },
         "additionalProperties": false,
@@ -903,6 +915,18 @@
             },
             "type": "array",
             "title": "Amendment Notes"
+          },
+          "missing_change": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Missing Change",
+            "description": "A later change to this provision, or around it, that the text lacks."
           },
           "children": {
             "items": {

@@ -182,7 +182,16 @@ _ACT_COLUMNS = (
     "id, title, cite_as, aliases, act_number, year, status, in_force_from, repealed_on, "
     "source, is_sample"
 )
-_PROVISION_FIELDS = ("id", "kind", "number", "heading", "text", "pdf_page", "status")
+_PROVISION_FIELDS = (
+    "id",
+    "kind",
+    "number",
+    "heading",
+    "text",
+    "pdf_page",
+    "status",
+    "missing_change",
+)
 
 
 def _build_tree(rows: Sequence[Row], root_parent: str | None) -> tuple[Provision, ...]:
@@ -234,7 +243,7 @@ class PostgresStore:
                 join outline o on p.parent_id = o.id
                 where o.kind <> all(%(units)s)
             )
-            select id, parent_id, kind, number, heading, pdf_page, status,
+            select id, parent_id, kind, number, heading, pdf_page, status, missing_change,
                    case when kind = any(%(units)s) and coalesce(heading, '') = ''
                         then left(text, %(length)s) else '' end as text,
                    '{}'::text[] as amendment_notes
@@ -377,6 +386,7 @@ def save_act(pool: Pool, act: Act) -> None:
                 provision.pdf_page,
                 provision.status,
                 list(provision.amendment_notes),
+                provision.missing_change,
             )
         )
         for child in provision.children:
@@ -407,8 +417,8 @@ def save_act(pool: Pool, act: Act) -> None:
         )
         cursor.executemany(
             "insert into provisions (id, act_id, parent_id, position, kind, number, heading, "
-            "text, pdf_page, status, amendment_notes) "
-            "values (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)",
+            "text, pdf_page, status, amendment_notes, missing_change) "
+            "values (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)",
             rows,
         )
         cursor.executemany(

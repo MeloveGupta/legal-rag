@@ -83,6 +83,9 @@ class ProvisionNode(Model):
     pdf_page: int
     status: ProvisionStatus
     amendment_notes: tuple[str, ...]
+    missing_change: str | None = Field(
+        None, description="A later change to this provision, or around it, that the text lacks."
+    )
     children: tuple["ProvisionNode", ...] = ()
 
 
@@ -126,6 +129,9 @@ class Citation(Model):
     end: int = Field(description="Where the quote ends, exclusive.")
     pdf_page: int = Field(ge=1)
     source_url: str
+    missing_change: str | None = Field(
+        None, description="Warn with this: a later change that the quoted text does not have."
+    )
 
     @model_validator(mode="after")
     def offsets_match_quote(self) -> Self:

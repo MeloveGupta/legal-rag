@@ -22,8 +22,9 @@ from pramaan.contract import (
     Stage,
     Trace,
 )
-from pramaan.law import ActStatus, Model, ProvisionId
+from pramaan.law import ActStatus, Model, ProvisionId, ProvisionKind
 from pramaan.models import ChatModel, ModelUnavailable, OutOfQuota
+from pramaan.passages import ROW_BREAK
 from pramaan.quotes import Span, find_quote
 from pramaan.reading import provision_page
 from pramaan.search import Hit, reference_to, search
@@ -34,10 +35,12 @@ SECTIONS_READ = 6
 LONGEST_SECTION = 5000
 MOST_TEXT = 16000
 RELATED = 3
+# Shorter pieces of text, such as "or", turn up in provisions they are not from.
+DISTINCT = 30
 
 # Change this when the prompt or the way sections are chosen changes, so that saved answers from
 # before are not used.
-VERSION = "1"
+VERSION = "2"
 
 INSTRUCTIONS = """\
 You answer questions about Indian law for people who are not lawyers. You are given numbered \
@@ -105,10 +108,15 @@ SCHEMA: dict[str, Any] = {
 
 
 class Line(NamedTuple):
-    """One provision's own words, as the model sees them."""
+    """A provision that the model was shown, whole or in part."""
 
     node: ProvisionNode
     page: ProvisionPage
+
+
+class Excerpt(NamedTuple):
+    node: ProvisionNode
+    text: str
 
 
 class Timer:
@@ -131,14 +139,32 @@ def _nodes(node: ProvisionNode) -> Iterator[ProvisionNode]:
         yield from _nodes(child)
 
 
-def _chosen_nodes(page: ProvisionPage, matched: str) -> list[ProvisionNode]:
+def _near(node: ProvisionNode, matched: str) -> str:
+    """The part of a provision that is in the passage that matched. From a table, its rows."""
+    if " ".join(node.text.split()) in " ".join(matched.split()):
+        return node.text
+    pieces = [" ".join(piece.split()) for piece in matched.splitlines()]
+    if node.kind == ProvisionKind.TABLE:
+        header, *rows = node.text.split(ROW_BREAK)
+        near = [
+            row
+            for row in rows
+            if any(piece in " ".join(row.split()) for piece in pieces if len(piece) >= DISTINCT)
+        ]
+        return ROW_BREAK.join([header, *near]) if near else ""
+    text = " ".join(node.text.split())
+    return " […] ".join(piece for piece in pieces if len(piece) >= DISTINCT and piece in text)
+
+
+def _excerpts(page: ProvisionPage, matched: str) -> list[Excerpt]:
     """A section's lines. From a very long one, its opening and the passage that matched."""
     nodes = [node for node in _nodes(page.provision) if node.text]
     if sum(len(node.text) for node in nodes) <= LONGEST_SECTION:
-        return nodes
-    matched = " ".join(matched.split())
-    near = [n for n in nodes[1:] if " ".join(n.text.split()) in matched]
-    return [nodes[0], *near]
+        return [Excerpt(node, node.text) for node in nodes]
+    near = [Excerpt(node, _near(node, matched)) for node in nodes]
+    if not near[0].text:
+        near[0] = Excerpt(nodes[0], nodes[0].text[:LONGEST_SECTION])
+    return [excerpt for excerpt in near if excerpt.text]
 
 
 def _read(store: Store, hits: list[Hit]) -> tuple[dict[str, Line], str, set[ProvisionId]]:
@@ -151,10 +177,10 @@ def _read(store: Store, hits: list[Hit]) -> tuple[dict[str, Line], str, set[Prov
         if len(used) == SECTIONS_READ:
             break
         page = provision_page(store, hit.found.passage.unit_id)
-        nodes = _chosen_nodes(page, hit.found.passage.body) if page else []
-        if page is None or not nodes:
+        excerpts = _excerpts(page, hit.found.passage.body) if page else []
+        if page is None or not excerpts:
             continue
-        length = sum(len(node.text) for node in nodes)
+        length = sum(len(excerpt.text) for excerpt in excerpts)
         if used and length > room:
             continue
         room -= length
@@ -164,11 +190,11 @@ def _read(store: Store, hits: list[Hit]) -> tuple[dict[str, Line], str, set[Prov
         blocks.append(
             f"\n{page.act.title}{repealed}, {page.provision.label}: {page.provision.heading or ''}"
         )
-        for number, node in enumerate(nodes, 1):
+        for number, (node, shown) in enumerate(excerpts, 1):
             key = f"{section}.{number}"
             lines[key] = Line(node, page)
             place = node.label.removeprefix(page.provision.label).strip(", ")
-            blocks.append(f"[{key}] {place + ' ' if place else ''}{node.text}")
+            blocks.append(f"[{key}] {place + ' ' if place else ''}{shown}")
     return lines, "\n".join(blocks).strip(), used
 
 
@@ -211,6 +237,7 @@ def _check(draft: _Draft, lines: dict[str, Line]) -> tuple[list[Claim], int]:
                     end=end,
                     pdf_page=node.pdf_page,
                     source_url=str(page.source.url),
+                    missing_change=node.missing_change,
                 )
             )
         if citations and len(citations) == len(claim.quotes):
