@@ -75,6 +75,20 @@ export default function AboutPage() {
           </ul>
         </section>
         <section>
+          <h2 className="subtitle">What happens to your question</h2>
+          <div className="mt-4 space-y-4">
+            <p>
+              Your question goes to a hosted AI service, which writes the answer. The question and
+              its answer are saved, so that asking the same thing again costs nothing. Please leave
+              out names and private details.
+            </p>
+            <p>
+              Each visitor gets a set number of new answers a day. To count them, Pramaan keeps a
+              scrambled form of your network address that changes daily, never the address itself.
+            </p>
+          </div>
+        </section>
+        <section>
           <h2 className="subtitle">How it is built</h2>
           <ul className="mt-4 list-disc space-y-3 pl-5">
             <li>Python and FastAPI, with no AI framework, so every step can be read and tested.</li>

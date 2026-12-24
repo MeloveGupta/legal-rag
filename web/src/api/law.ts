@@ -43,6 +43,13 @@ export const getProvision = cache(async (id: string) => {
   return response.status === 404 ? null : required(data, id);
 });
 
+/** Null when the API will not take the query because of its length. */
+export async function searchActs(query: string) {
+  const api = await serverApi();
+  const { data, response } = await api.GET("/api/v1/search", { params: { query: { q: query } } });
+  return response.status === 422 ? null : required(data, "search results").hits;
+}
+
 /** Old and new counterparts of a section, including those of its sub-sections. */
 export async function getMappings(node: ProvisionNode): Promise<MappingResult[]> {
   if (!isUnit(node.kind)) return [];

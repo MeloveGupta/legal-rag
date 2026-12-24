@@ -9,6 +9,7 @@ export type OutlineItem = Schemas["OutlineItem"];
 export type ProvisionNode = Schemas["ProvisionNode"];
 export type ProvisionPage = Schemas["ProvisionPage"];
 export type ProvisionRef = Schemas["ProvisionRef"];
+export type SearchHit = Schemas["SearchHit"];
 type Kind = Schemas["ProvisionKind"];
 
 const CONTAINERS = new Set<Kind>(["part", "chapter", "heading", "schedule", "order"]);
@@ -22,6 +23,8 @@ export const isUnit = (kind: Kind) => UNITS.has(kind);
 export const lawHref = (id: string) => `/acts/${id}`;
 
 export const askHref = (question: string) => `/ask?q=${encodeURIComponent(question)}`;
+
+export const searchHref = (query: string) => `/search?q=${encodeURIComponent(query)}`;
 
 export const pdfHref = (sourceUrl: string, page: number) => `${sourceUrl}#page=${page}`;
 

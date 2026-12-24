@@ -52,8 +52,8 @@ export default function Home() {
             sections. It does not guess.
           </p>
           <p>
-            It runs on free services, so AI answers can run out for the day. Reading the Acts and
-            matching old sections to new ones still work.
+            It runs on free services, so AI answers can run out for the day. Searching and
+            reading the Acts, and matching old sections to new ones, still work.
           </p>
         </div>
       </section>
