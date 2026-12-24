@@ -3,6 +3,7 @@
 import argparse
 import json
 import sys
+from collections.abc import Callable
 from functools import partial
 from pathlib import Path
 
@@ -15,6 +16,7 @@ from pramaan.law import Act, Mapping
 from pramaan.ledger import forget_answers
 from pramaan.migrate import migrate
 from pramaan.model_comparison import collect_answers, pick_questions, report
+from pramaan.models import ChatModel
 from pramaan.question_checks import find_question_problems, read_questions
 from pramaan.settings import Settings
 from pramaan.store import MemoryStore, Pool, PostgresStore, count_words, save_act, save_mappings
@@ -71,7 +73,7 @@ def _compare_search(args: argparse.Namespace) -> None:
 
 def _compare_models(args: argparse.Namespace) -> None:
     settings = Settings()
-    providers = {
+    providers: dict[str, Callable[[Settings, str], ChatModel | None]] = {
         "cloudflare": cloudflare_chat,
         "cloudflare-no-thinking": partial(cloudflare_chat, thinks=False),
         "groq": groq_chat,
