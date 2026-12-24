@@ -283,6 +283,16 @@
               }
             }
           },
+          "429": {
+            "description": "Too Many Requests",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Problem"
+                }
+              }
+            }
+          },
           "503": {
             "description": "Service Unavailable",
             "content": {
@@ -491,6 +501,7 @@
               "type": "string",
               "enum": [
                 "direct",
+                "mapping",
                 "keyword",
                 "vector",
                 "cross_reference"

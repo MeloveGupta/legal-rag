@@ -81,7 +81,7 @@ def test_passages_cover_every_word_and_stay_short(sample: MemoryStore) -> None:
 
 
 def _ids(store: Store, query: str) -> list[str]:
-    return [hit.passage.unit_id for hit in search(store, query, 10)]
+    return [hit.found.passage.unit_id for hit in search(store, query, 10)]
 
 
 @pytest.mark.parametrize(

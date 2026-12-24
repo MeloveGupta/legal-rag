@@ -5,6 +5,7 @@ description = "Answers about Indian law, with every quote checked against the st
 requires-python = ">=3.13,<3.14"
 dependencies = [
     "fastapi>=0.168.4",
+    "httpx>=0.29.0",
     "psycopg[binary,pool]>=3.3.11",
     "pydantic>=2.14.4",
     "pydantic-settings>=2.16.4",
@@ -15,7 +16,6 @@ pramaan = "pramaan.cli:main"
 
 [dependency-groups]
 dev = [
-    "httpx>=0.29.0",
     "mypy>=2.5.0",
     "pytest>=9.2.0",
     "ruff>=0.17.8",

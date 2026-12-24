@@ -220,7 +220,7 @@ export interface components {
         Candidate: {
             provision: components["schemas"]["ProvisionRef"];
             /** Found By */
-            found_by: ("direct" | "keyword" | "vector" | "cross_reference")[];
+            found_by: ("direct" | "mapping" | "keyword" | "vector" | "cross_reference")[];
             /** Score */
             score: number;
             /** Used */
@@ -740,6 +740,15 @@ export interface operations {
                 };
                 content: {
                     "application/json": components["schemas"]["HTTPValidationError"];
+                };
+            };
+            /** @description Too Many Requests */
+            429: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["Problem"];
                 };
             };
             /** @description Service Unavailable */

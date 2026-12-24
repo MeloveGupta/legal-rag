@@ -145,11 +145,14 @@ class AnswerStatus(StrEnum):
     LIMIT_REACHED = "limit_reached"
 
 
+FoundBy = Literal["direct", "mapping", "keyword", "vector", "cross_reference"]
+
+
 class Candidate(Model):
     """A provision that search considered."""
 
     provision: ProvisionRef
-    found_by: tuple[Literal["direct", "keyword", "vector", "cross_reference"], ...]
+    found_by: tuple[FoundBy, ...]
     score: float
     used: bool
 
