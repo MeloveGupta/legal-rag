@@ -1,5 +1,9 @@
 # Puts the Acts in this repository into the live database. Run it by hand from the Actions tab
-# after Acts or mappings change. It can be run again safely: each Act replaces its old version.
+# after Acts or mappings change. It can be run again safely: only what changed is loaded.
+#
+# The last step prepares the text for search by meaning. That uses a little over half of a day's
+# free Cloudflare allowance for every 35,000 passages, so the first time it takes two days. Run it
+# again on the next day until it says that no passages are left.
 name: Load the Acts
 
 on:
@@ -19,6 +23,8 @@ jobs:
         working-directory: api
     env:
       DATABASE_URL: ${{ secrets.DATABASE_URL }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
     steps:
       - name: The database secret is set
         working-directory: .
@@ -30,3 +36,4 @@ jobs:
       - run: uv run --no-default-groups pramaan load ../acts/*.json
       - if: hashFiles('mappings/old-to-new.json') != ''
         run: uv run --no-default-groups pramaan load-mappings ../mappings/old-to-new.json
+      - run: uv run --no-default-groups pramaan make-vectors

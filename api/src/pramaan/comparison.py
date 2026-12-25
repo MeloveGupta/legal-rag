@@ -9,13 +9,13 @@ import numpy as np
 from pramaan.embeddings import EMBEDDING_MODELS, RERANKER, Cloudflare, EmbeddingModel
 from pramaan.evaluation import DEPTHS, SearchResult, measure_search, score_search
 from pramaan.law import Act, ActStatus
+from pramaan.meaning import MODEL
 from pramaan.passages import passages
 from pramaan.questions import EvalQuestion, Split
 from pramaan.search import MeaningSearch
 from pramaan.store import Found, Store
 
 PART = 1000
-CHOSEN = next(model for model in EMBEDDING_MODELS if "qwen" in model.name)
 
 
 def check_models(cloudflare: Cloudflare) -> list[str]:
@@ -113,19 +113,6 @@ class VectorsInMemory:
         return list(best.values())
 
 
-class _MeaningOnly:
-    """A store whose keyword search finds nothing, to see what vectors do alone."""
-
-    def __init__(self, store: Store) -> None:
-        self._store = store
-
-    def __getattr__(self, name: str) -> object:
-        return getattr(self._store, name)
-
-    def keyword_search(self, query: str, act_ids: Sequence[str], limit: int) -> list[Found]:
-        return []
-
-
 def _heading(tuning: Sequence[EvalQuestion], acts: Sequence[Act]) -> list[str]:
     kinds = sorted({q.kind for q in tuning})
     return [
@@ -148,7 +135,7 @@ def compare_sizes(
 ) -> str:
     """How much shorter vectors, and a little help from keywords, change the chosen model."""
     tuning = [q for q in questions if q.split == Split.TUNING and not q.should_refuse]
-    vectors = VectorsInMemory(acts, CHOSEN, cloudflare.embed, saved)
+    vectors = VectorsInMemory(acts, MODEL, cloudflare.embed, saved)
     lines = _heading(tuning, acts)
     for size in (1024, 768, 512, 256):
         for shortlist in (None, 200):
@@ -181,17 +168,18 @@ def compare(
         _row("Keywords", measure_search(store, tuning)),
         _row("Keywords, reranked", measure_search(store, tuning, None, cloudflare.rerank)),
     ]
-    alone: Store = _MeaningOnly(store)  # type: ignore[assignment]
     for model in EMBEDDING_MODELS:
         name = model.name.rsplit("/", 1)[-1]
         print(f"Testing {name}.", flush=True)
         by_meaning: MeaningSearch = VectorsInMemory(acts, model, cloudflare.embed, saved)
         lines += [
-            _row(f"{name} alone", measure_search(alone, tuning, by_meaning)),
-            _row(f"Keywords and {name}", measure_search(store, tuning, by_meaning)),
+            _row(f"{name} alone", measure_search(store, tuning, by_meaning, keyword_weight=0)),
+            _row(
+                f"Keywords and {name}", measure_search(store, tuning, by_meaning, keyword_weight=1)
+            ),
             _row(
                 f"Keywords and {name}, reranked",
-                measure_search(store, tuning, by_meaning, cloudflare.rerank),
+                measure_search(store, tuning, by_meaning, cloudflare.rerank, 1),
             ),
         ]
     return "\n".join(lines) + "\n"

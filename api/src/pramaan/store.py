@@ -3,8 +3,10 @@
 import re
 from collections import defaultdict
 from collections.abc import Iterable, Sequence
+from hashlib import sha256
 from importlib import resources
 from typing import Any, NamedTuple, Protocol
+from uuid import NAMESPACE_URL, uuid5
 
 from psycopg.rows import dict_row
 from psycopg.types.json import Jsonb
@@ -19,6 +21,10 @@ from pramaan.references import NamedUnit
 Pool = ConnectionPool[Any]
 Row = dict[str, Any]
 SKELETON_TEXT_LENGTH = 200
+TEXTS = uuid5(NAMESPACE_URL, "pramaan/passages")
+# Change this when Acts are stored or cut into passages differently, so that all load again.
+LAYOUT = 1
+SAVED_BETWEEN_CLEANING = 50
 
 
 class Found(NamedTuple):
@@ -326,6 +332,43 @@ class PostgresStore:
         )
         return [_found(row) for row in rows]
 
+    def meaning_is_ready(self) -> bool:
+        return bool(self._rows("select ready from meaning")[0]["ready"])
+
+    def nearest(self, numbers: str, act_ids: Sequence[str], limit: int) -> list[Found]:
+        """The sections with the passages closest to a question's vector."""
+        rows = self._rows(
+            _NEAREST,
+            {
+                "numbers": numbers,
+                "act_ids": list(act_ids),
+                "repealed": ActStatus.REPEALED,
+                "shortlist": SHORTLIST,
+                "limit": limit,
+            },
+        )
+        return [_found(row) for row in rows]
+
+
+SHORTLIST = 200
+_NEAREST = """
+with question as (
+    select %(numbers)s::halfvec as numbers, binary_quantize(%(numbers)s::halfvec) as signs
+), shortlist as (
+    select s.unit_id, s.position, s.text_id, a.title as act_title
+    from question q, signs s join acts a on a.id = s.act_id
+    where case when cardinality(%(act_ids)s::text[]) > 0
+               then s.act_id = any(%(act_ids)s) else a.status <> %(repealed)s end
+    order by s.signs <~> q.signs limit %(shortlist)s
+), best as (
+    select distinct on (l.unit_id) l.*, 1 - (v.numbers <=> q.numbers) as score
+    from question q, shortlist l join vectors v on v.text_id = l.text_id
+    order by l.unit_id, score desc, l.position
+)
+select p.unit_id, p.position, p.label, p.heading, p.body, p.act_id, b.act_title, b.score
+from best b join passages p on p.unit_id = b.unit_id and p.position = b.position
+order by b.score desc, p.unit_id limit %(limit)s
+"""
 
 # Each query word that a passage contains adds its rarity times how prominent it is there, with
 # headings counting most. Words found in over a tenth of all passages are only used when there
@@ -398,8 +441,8 @@ def save_act(pool: Pool, act: Act) -> None:
     with pool.connection() as conn, conn.cursor() as cursor:
         cursor.execute("delete from acts where id = %s", (act.id,))
         cursor.execute(
-            f"insert into acts ({_ACT_COLUMNS}, units) "
-            "values (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)",
+            f"insert into acts ({_ACT_COLUMNS}, units, loaded_from) "
+            "values (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)",
             (
                 act.id,
                 act.title,
@@ -413,6 +456,7 @@ def save_act(pool: Pool, act: Act) -> None:
                 Jsonb(act.source.model_dump(mode="json")),
                 act.is_sample,
                 summarise(act).units,
+                _origin(act),
             ),
         )
         cursor.executemany(
@@ -422,10 +466,67 @@ def save_act(pool: Pool, act: Act) -> None:
             rows,
         )
         cursor.executemany(
-            "insert into passages (unit_id, position, act_id, label, heading, body) "
-            "values (%s, %s, %s, %s, %s, %s)",
-            [(p.unit_id, p.position, act.id, p.label, p.heading, p.body) for p in passages(act)],
+            "insert into passages (unit_id, position, act_id, label, heading, body, text_id) "
+            "values (%s, %s, %s, %s, %s, %s, %s)",
+            [
+                (
+                    p.unit_id,
+                    p.position,
+                    act.id,
+                    p.label,
+                    p.heading,
+                    p.body,
+                    uuid5(TEXTS, "\0".join([act.title, p.heading or "", p.body])),
+                )
+                for p in passages(act)
+            ],
         )
+        cursor.execute(
+            """
+            insert into signs
+            select p.unit_id, p.position, p.act_id, p.text_id, binary_quantize(v.numbers)
+            from passages p join vectors v on v.text_id = p.text_id
+            where p.act_id = %s
+            """,
+            (act.id,),
+        )
+
+
+def _origin(act: Act) -> str:
+    return sha256(f"{LAYOUT} {act.model_dump_json()}".encode()).hexdigest()
+
+
+def loaded_acts(pool: Pool) -> dict[str, str | None]:
+    with pool.connection() as conn:
+        return dict(conn.execute("select id, loaded_from from acts").fetchall())
+
+
+def save_changed(pool: Pool, acts: Iterable[Act]) -> int:
+    """Loads the Acts that differ from what is in the database. Returns how many did."""
+    before = loaded_acts(pool)
+    changed = [act for act in acts if before.get(act.id) != _origin(act)]
+    for number, act in enumerate(changed, 1):
+        save_act(pool, act)
+        if number % SAVED_BETWEEN_CLEANING == 0:
+            _reuse_space(pool)
+    return len(changed)
+
+
+def database_bytes(pool: Pool) -> int:
+    with pool.connection() as conn:
+        row = conn.execute("select pg_database_size(current_database())").fetchone()
+        return int(row[0]) if row else 0
+
+
+def _reuse_space(pool: Pool) -> None:
+    """Frees the room of replaced rows. Without this, a full load could outgrow the free
+    database before Postgres cleans up by itself."""
+    with pool.connection() as conn:
+        conn.autocommit = True
+        try:
+            conn.execute("vacuum provisions, passages, signs")
+        finally:
+            conn.autocommit = False
 
 
 def count_words(pool: Pool) -> None:

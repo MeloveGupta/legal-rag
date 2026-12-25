@@ -27,7 +27,7 @@ from pramaan.models import ChatModel, ModelUnavailable, OutOfQuota
 from pramaan.passages import ROW_BREAK
 from pramaan.quotes import Span, find_quote
 from pramaan.reading import provision_page
-from pramaan.search import Hit, reference_to, search
+from pramaan.search import Hit, MeaningSearch, reference_to, search
 from pramaan.store import Store
 
 CANDIDATES = 12
@@ -40,7 +40,7 @@ DISTINCT = 30
 
 # Change this when the prompt or the way sections are chosen changes, so that saved answers from
 # before are not used.
-VERSION = "2"
+VERSION = "3"
 
 INSTRUCTIONS = """\
 You answer questions about Indian law for people who are not lawyers. You are given numbered \
@@ -245,11 +245,13 @@ def _check(draft: _Draft, lines: dict[str, Line]) -> tuple[list[Claim], int]:
     return claims, len(draft.claims) - len(claims)
 
 
-def answer(store: Store, model: ChatModel, question: str) -> Answer:
+def answer(
+    store: Store, model: ChatModel, question: str, by_meaning: MeaningSearch | None = None
+) -> Answer:
     """Raises ``ModelUnavailable`` when every model failed for another reason than its quota."""
     timer = Timer()
     with timer.stage("search"):
-        hits = search(store, question, CANDIDATES)
+        hits = search(store, question, CANDIDATES, by_meaning)
         lines, text, used = _read(store, hits)
 
     claims: list[Claim] = []

@@ -96,7 +96,7 @@ def test_a_limit_per_minute_is_waited_out(
     waits: list[float] = []
     replies = [*(_out_of_quota(seconds=30) for _ in range(limits)), GOOD]
     answers = collect_answers(
-        store, {"a": Scripted(*replies)}, [LATE], tmp_path / "a.jsonl", waits.append
+        store, {"a": Scripted(*replies)}, [LATE], tmp_path / "a.jsonl", None, waits.append
     )
     assert (LATE.id in answers["a"]) == answered
     assert waits and all(25 < wait < 32 for wait in waits)

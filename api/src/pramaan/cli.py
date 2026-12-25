@@ -14,12 +14,22 @@ from pramaan.checks import find_problems
 from pramaan.embeddings import Cloudflare
 from pramaan.law import Act, Mapping
 from pramaan.ledger import forget_answers
+from pramaan.meaning import SearchByMeaning, make_vectors
 from pramaan.migrate import migrate
 from pramaan.model_comparison import collect_answers, pick_questions, report
 from pramaan.models import ChatModel
 from pramaan.question_checks import find_question_problems, read_questions
 from pramaan.settings import Settings
-from pramaan.store import MemoryStore, Pool, PostgresStore, count_words, save_act, save_mappings
+from pramaan.store import (
+    MemoryStore,
+    Pool,
+    PostgresStore,
+    count_words,
+    database_bytes,
+    save_act,
+    save_changed,
+    save_mappings,
+)
 
 
 def _open_pool() -> Pool:
@@ -91,8 +101,11 @@ def _compare_models(args: argparse.Namespace) -> None:
         models[name] = model
     questions = pick_questions(read_questions(args.questions), args.size)
     with _open_pool() as pool:
-        _fill_empty(pool, _read_acts(args.acts), args.mappings)
-        answers = collect_answers(PostgresStore(pool), models, questions, args.saved)
+        store = PostgresStore(pool)
+        if not store.meaning_is_ready():
+            sys.exit("Finish making vectors first, or the models would be judged on worse search.")
+        by_meaning = SearchByMeaning(store, _cloudflare())
+        answers = collect_answers(store, models, questions, args.saved, by_meaning)
     text = report(questions, answers)
     print(text)
     args.report.write_text(text, "utf-8")
@@ -143,15 +156,15 @@ def main() -> None:
     comparison.add_argument("--report", type=Path, required=True)
     models = commands.add_parser(
         "compare-models",
-        help="compare models on their answers, in an empty database that is only for this",
+        help="compare models on their answers, from the Acts already in the database",
     )
     models.add_argument("questions", type=Path)
-    models.add_argument("acts", nargs="+", type=Path)
     models.add_argument("--models", nargs="+", required=True, help="such as groq:llama-3")
-    models.add_argument("--mappings", type=Path, required=True)
     models.add_argument("--size", type=int, default=42, help="how many questions to ask")
     models.add_argument("--saved", type=Path, default=Path(".answers/answers.jsonl"))
     models.add_argument("--report", type=Path, required=True)
+    vectors = commands.add_parser("make-vectors", help="prepare loaded Acts for meaning search")
+    vectors.add_argument("--most", type=int, default=35_000, help="leaves allowance for visitors")
     commands.add_parser("migrate", help="bring the database schema up to date")
     contract = commands.add_parser("export-contract", help="write the OpenAPI file")
     contract.add_argument("file", type=Path)
@@ -169,11 +182,23 @@ def main() -> None:
         case "load":
             acts, all_passed = _read_checked(args.files)
             with _open_pool() as pool:
-                for act in acts:
-                    save_act(pool, act)
+                changed = save_changed(pool, acts)
                 count_words(pool)
                 forget_answers(pool)
-            print(f"Loaded {len(acts)} of {len(args.files)}.")
+                size = database_bytes(pool)
+            print(f"Loaded {changed}. The other {len(acts) - changed} had not changed.")
+            print(f"The database is {size / 1e6:.0f} MB.")
+        case "make-vectors":
+            with _open_pool() as pool:
+                made, missing = make_vectors(pool, _cloudflare(), args.most)
+                if made:
+                    # Better search can change any answer.
+                    forget_answers(pool)
+                size = database_bytes(pool)
+            print(f"The database is {size / 1e6:.0f} MB.")
+            print(f"Made {made} vectors. {missing} passages still need one.")
+            if missing:
+                print(f"::warning::Run this again after 00:00 UTC. {missing} passages are left.")
         case "load-mappings":
             rows = _read_mappings(args.file)
             with _open_pool() as pool:
