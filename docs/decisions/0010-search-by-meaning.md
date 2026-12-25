@@ -19,8 +19,8 @@ questions for which everything needed was among the first six sections:
 Giving keywords a smaller say, down to a tenth, still found less than meaning alone.
 
 **Shorter vectors.** Vectors keep 768 of their 1,024 numbers, which found everything for 82% of the
-questions instead of 83%. The whole library then takes about 430 MB of the 500 MB that Neon gives
-for free.
+questions instead of 83%. The whole library then takes about half of the 1 GB that Neon gives for
+free, which leaves room to grow.
 
 **No approximate index.** The signs of the numbers take one bit each. Postgres compares the
 question's signs with those of all 69,000 passages, and scores the best 200 in full. This changed

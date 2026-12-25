@@ -15,11 +15,11 @@ logger = logging.getLogger(__name__)
 
 MODEL: EmbeddingModel = next(m for m in EMBEDDING_MODELS if "qwen" in m.name)
 SIZE = 768
-"""Qwen's vectors can be cut short. The rest of the numbers would not fit in the free database."""
+"""Qwen's vectors can be cut short. The rest add little and take more room."""
 SAVED_AT_ONCE = 128
 READY_SHARE = 0.99
-MOST_BYTES = 490_000_000
-"""Neon's free database holds half a gigabyte. A full one could no longer save answers."""
+MOST_BYTES = 900_000_000
+"""Neon's free database holds 1 GB. A full one could no longer save answers."""
 
 
 def _written(numbers: Sequence[float]) -> str:
