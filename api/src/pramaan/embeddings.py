@@ -2,6 +2,8 @@
 
 import time
 from collections.abc import Sequence
+from concurrent.futures import ThreadPoolExecutor
+from functools import partial
 from typing import Any, NamedTuple
 
 import httpx
@@ -9,7 +11,9 @@ import httpx
 from pramaan.models import ModelUnavailable
 from pramaan.passages import Passage
 
-BATCH = 50
+# The most that Qwen's model takes in one request.
+BATCH = 32
+REQUESTS_AT_ONCE = 4
 ATTEMPTS = 5
 TASK = "Given a question about Indian law, retrieve the statute sections that answer it"
 
@@ -20,6 +24,9 @@ class EmbeddingModel(NamedTuple):
     name: str
     query: str
     passage: str
+    field: str = "text"
+    """Where the request holds the texts. Models differ, and the OpenAI-style endpoint, which
+    should hide that, turns down EmbeddingGemma 2."""
 
     def for_query(self, question: str) -> str:
         return self.query.format(question=question)
@@ -34,6 +41,7 @@ EMBEDDING_MODELS = (
         "@cf/google/embeddinggemma-2",
         query="task: search result | query: {question}",
         passage="title: {title} | text: {body}",
+        field="input",
     ),
     EmbeddingModel(
         "@cf/qwen/qwen3-embedding-0.6b",
@@ -68,16 +76,21 @@ class Cloudflare:
                 break
         raise ModelUnavailable(f"{path}: {problem}")
 
-    def embed(self, model: str, texts: Sequence[str]) -> list[list[float]]:
-        vectors: list[list[float]] = []
-        for start in range(0, len(texts), BATCH):
-            batch = list(texts[start : start + BATCH])
-            reply = self._post("/v1/embeddings", {"model": model, "input": batch})
-            rows = sorted(reply["data"], key=lambda row: row["index"])
-            if len(rows) != len(batch):
-                raise ModelUnavailable(f"{model} returned {len(rows)} of {len(batch)} vectors.")
-            vectors += [row["embedding"] for row in rows]
-        return vectors
+    def embed(self, model: EmbeddingModel, texts: Sequence[str]) -> list[list[float]]:
+        batches = [list(texts[start : start + BATCH]) for start in range(0, len(texts), BATCH)]
+        with ThreadPoolExecutor(REQUESTS_AT_ONCE) as threads:
+            return [
+                v for vectors in threads.map(partial(self._embed, model), batches) for v in vectors
+            ]
+
+    def _embed(self, model: EmbeddingModel, batch: list[str]) -> list[list[float]]:
+        reply = self._post(f"/run/{model.name}", {model.field: batch})
+        rows = reply.get("result", reply)["data"]
+        if len(rows) != len(batch):
+            raise ModelUnavailable(f"{model.name} returned {len(rows)} of {len(batch)} vectors.")
+        if isinstance(rows[0], dict):
+            return [row["embedding"] for row in sorted(rows, key=lambda row: row["index"])]
+        return list(rows)
 
     def rerank(self, query: str, texts: Sequence[str]) -> list[float]:
         """How well each text answers the question. Higher is better."""

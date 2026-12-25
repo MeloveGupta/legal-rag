@@ -6,7 +6,7 @@ import numpy as np
 import pytest
 
 from pramaan import embeddings
-from pramaan.comparison import VectorsInMemory, compare, pick_acts
+from pramaan.comparison import VectorsInMemory, check_models, compare, compare_sizes, pick_acts
 from pramaan.embeddings import EMBEDDING_MODELS, Cloudflare
 from pramaan.evaluation import measure_search, score_search
 from pramaan.law import Act
@@ -46,14 +46,16 @@ def fake_cloudflare(requests: list[httpx.Request]) -> Cloudflare:
     def handle(request: httpx.Request) -> httpx.Response:
         requests.append(request)
         body = json.loads(request.content)
-        if request.url.path.endswith("/v1/embeddings"):
+        model = next((m for m in EMBEDDING_MODELS if request.url.path.endswith(m.name)), None)
+        if model:
             words = ("late", "atlas", "appeal", "vote", "borrow")
-            data = [
-                {"index": i, "embedding": [0.1, *(float(w in t.lower()) for w in words)]}
-                for i, t in enumerate(body["input"])
-            ]
+            vectors = [[0.1, *(float(w in t.lower()) for w in words)] for t in body[model.field]]
+            assert len(vectors) <= 32
+            if model.field == "text":
+                return httpx.Response(200, json={"result": {"data": vectors}})
+            data = [{"index": i, "embedding": v} for i, v in enumerate(vectors)]
             # Out of order on purpose: the index decides.
-            return httpx.Response(200, json={"data": data[::-1]})
+            return httpx.Response(200, json={"result": {"data": data[::-1]}})
         response = [
             {"id": i, "score": float("appeal" in c["text"])} for i, c in enumerate(body["contexts"])
         ]
@@ -124,6 +126,24 @@ def test_cloudflare_is_tried_again_only_when_that_can_help(
         return httpx.Response(next(statuses), json={"data": data})
 
     cloudflare = Cloudflare("a", "t", httpx.Client(transport=httpx.MockTransport(handle)))
-    assert cloudflare.embed("m", ["text"]) == [[1.0]]
+    model = EMBEDDING_MODELS[0]
+    assert cloudflare.embed(model, ["text"]) == [[1.0]]
     with pytest.raises(ModelUnavailable, match="400"):
-        cloudflare.embed("m", ["text"])
+        cloudflare.embed(model, ["text"])
+
+
+def test_long_lists_are_embedded_in_order() -> None:
+    texts = [f"{'late' if n % 7 == 0 else 'x'} {n}" for n in range(100)]
+    for model in EMBEDDING_MODELS:
+        vectors = fake_cloudflare([]).embed(model, texts)
+        assert [v[1] for v in vectors] == [float(n % 7 == 0) for n in range(100)]
+
+
+def test_every_model_is_checked_before_the_long_run() -> None:
+    assert len(check_models(fake_cloudflare([]))) == len(EMBEDDING_MODELS) + 1
+
+
+def test_lengths_are_compared_for_the_chosen_model(store: Store, tmp_path: Path) -> None:
+    acts = list(MemoryStore.sample()._acts.values())
+    report = compare_sizes(store, acts, QUESTIONS, fake_cloudflare([]), tmp_path)
+    assert report.count(" numbers") == 32

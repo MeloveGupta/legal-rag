@@ -38,13 +38,14 @@ def measure_search(
     questions: Iterable[EvalQuestion],
     by_meaning: MeaningSearch | None = None,
     rerank: Reranker | None = None,
+    keyword_weight: float = 1,
 ) -> list[SearchResult]:
     """Runs search on every question that has an answer."""
     results = []
     for question in questions:
         if question.should_refuse:
             continue
-        hits = search(store, question.question, max(DEPTHS), by_meaning, rerank)
+        hits = search(store, question.question, max(DEPTHS), by_meaning, rerank, keyword_weight)
         found = [hit.found.passage.unit_id for hit in hits]
         results.append(
             SearchResult(
