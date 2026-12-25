@@ -32,8 +32,11 @@ class EmbeddingModel(NamedTuple):
         return self.query.format(question=question)
 
     def for_passage(self, act_title: str, passage: Passage) -> str:
-        title = f"{act_title}, {passage.heading}" if passage.heading else act_title
-        return self.passage.format(title=title, body=passage.body)
+        return self.for_text(act_title, passage.heading, passage.body)
+
+    def for_text(self, act_title: str, heading: str | None, body: str) -> str:
+        title = f"{act_title}, {heading}" if heading else act_title
+        return self.passage.format(title=title, body=body)
 
 
 EMBEDDING_MODELS = (
@@ -54,14 +57,21 @@ RERANKER = "@cf/baai/bge-reranker-base"
 
 
 class Cloudflare:
-    def __init__(self, account_id: str, api_token: str, client: httpx.Client | None = None) -> None:
+    def __init__(
+        self,
+        account_id: str,
+        api_token: str,
+        client: httpx.Client | None = None,
+        attempts: int = ATTEMPTS,
+    ) -> None:
+        self._attempts = attempts
         self._url = f"https://api.cloudflare.com/client/v4/accounts/{account_id}/ai"
         self._headers = {"Authorization": f"Bearer {api_token}"}
         self._client = client or httpx.Client(timeout=60)
 
     def _post(self, path: str, body: dict[str, Any]) -> Any:
         problem = ""
-        for attempt in range(ATTEMPTS):
+        for attempt in range(self._attempts):
             if attempt:
                 time.sleep(2**attempt)
             try:

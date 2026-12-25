@@ -84,6 +84,9 @@ class Provision(Model):
     amendment_notes: tuple[str, ...] = Field(
         (), description="Footnotes about amendments. Never mixed into the text."
     )
+    missing_change: str | None = Field(
+        None, description="A later change that the text does not have, so readers can be warned."
+    )
     children: tuple["Provision", ...] = ()
 
     def walk(self) -> Iterator["Provision"]:

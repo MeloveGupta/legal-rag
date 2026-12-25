@@ -5,6 +5,7 @@ from collections.abc import AsyncIterator
 from contextlib import asynccontextmanager
 from typing import Annotated, Any, cast
 
+import httpx
 from fastapi import Depends, FastAPI, HTTPException, Query, Request, Response
 
 from pramaan import answering, reading
@@ -23,15 +24,18 @@ from pramaan.contract import (
     SearchResults,
     Stats,
 )
+from pramaan.embeddings import Cloudflare
 from pramaan.law import ProvisionId
 from pramaan.ledger import Ledger
+from pramaan.meaning import SearchByMeaning
 from pramaan.models import ChatModel, FirstAvailable, ModelUnavailable, OpenAICompatible
 from pramaan.sample_answers import answer_from_samples
-from pramaan.search import search_results
+from pramaan.search import MeaningSearch, search_results
 from pramaan.settings import Settings
 from pramaan.store import MemoryStore, Pool, PostgresStore, Store
 
 logger = logging.getLogger(__name__)
+EMBEDDING_TIMEOUT_SECONDS = 4.0
 
 
 def _store(request: Request) -> Store:
@@ -74,10 +78,30 @@ def chat_model(settings: Settings) -> ChatModel | None:
     return FirstAvailable(models) if models else None
 
 
+def search_by_meaning(settings: Settings, store: PostgresStore) -> MeaningSearch | None:
+    if not (settings.cloudflare_account_id and settings.cloudflare_api_token):
+        return None
+    # One quick try: keywords are there when it fails, and a visitor is waiting.
+    cloudflare = Cloudflare(
+        settings.cloudflare_account_id,
+        settings.cloudflare_api_token.get_secret_value(),
+        httpx.Client(timeout=EMBEDDING_TIMEOUT_SECONDS),
+        attempts=1,
+    )
+    return SearchByMeaning(store, cloudflare)
+
+
 class Answerer:
     """Answers from the database, saving answers and limiting how many each visitor can ask for."""
 
-    def __init__(self, store: Store, model: ChatModel, ledger: Ledger) -> None:
+    def __init__(
+        self,
+        store: Store,
+        model: ChatModel,
+        ledger: Ledger,
+        by_meaning: MeaningSearch | None = None,
+    ) -> None:
+        self._by_meaning = by_meaning
         self._store = store
         self._model = model
         self._ledger = ledger
@@ -89,7 +113,7 @@ class Answerer:
         if not self._ledger.admit(address):
             raise HTTPException(429, "You have asked a lot today. Please come back tomorrow.")
         try:
-            answer = answering.answer(self._store, self._model, question)
+            answer = answering.answer(self._store, self._model, question, self._by_meaning)
         except ModelUnavailable as error:
             logger.warning("No answer: %s", error)
             raise HTTPException(503, "The AI service is not responding. Try again soon.") from None
@@ -122,6 +146,7 @@ def create_app(store: Store | None = None, answerer: Answerer | None = None) -> 
     async def lifespan(app: FastAPI) -> AsyncIterator[None]:
         if database_url is None:
             app.state.store = store or MemoryStore.sample()
+            app.state.by_meaning = None
             app.state.answerer = answerer
             yield
             return
@@ -134,6 +159,7 @@ def create_app(store: Store | None = None, answerer: Answerer | None = None) -> 
             kwargs={"prepare_threshold": None},
         ) as pool:
             app.state.store = PostgresStore(pool)
+            app.state.by_meaning = search_by_meaning(settings, app.state.store)
             model = chat_model(settings)
             ledger = Ledger(
                 pool,
@@ -141,7 +167,9 @@ def create_app(store: Store | None = None, answerer: Answerer | None = None) -> 
                 version=f"{answering.VERSION} {settings.cloudflare_model} {settings.groq_model}",
                 questions_per_visitor=settings.questions_per_visitor,
             )
-            app.state.answerer = Answerer(app.state.store, model, ledger) if model else None
+            app.state.answerer = (
+                Answerer(app.state.store, model, ledger, app.state.by_meaning) if model else None
+            )
             yield
 
     app = FastAPI(
@@ -187,10 +215,11 @@ def create_app(store: Store | None = None, answerer: Answerer | None = None) -> 
     @app.get("/api/v1/search", dependencies=[Depends(_cache)])
     def get_search(
         q: Annotated[str, Query(min_length=2, max_length=MAX_QUESTION_LENGTH)],
+        request: Request,
         store: StoreDep,
         limit: Annotated[int, Query(ge=1, le=50)] = 20,
     ) -> SearchResults:
-        return search_results(store, q, limit)
+        return search_results(store, q, limit, request.app.state.by_meaning)
 
     @app.get("/api/v1/mappings", dependencies=[Depends(_cache)])
     def get_mappings(provision_id: ProvisionId, store: StoreDep) -> list[MappingResult]:

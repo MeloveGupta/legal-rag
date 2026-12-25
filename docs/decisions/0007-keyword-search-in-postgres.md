@@ -12,4 +12,4 @@ count as much as "gratuity". Counting rarity ourselves needs one small table and
 ms on a laptop-sized machine. The text was 15 real Acts repeated, so real Acts may differ.
 
 **Limit.** Words must match. "Drunk" does not find "under the influence of alcohol". Search by
-meaning covers that, and comes with the choice of embedding model.
+meaning covers that, and since decision 10 keywords are only the backup.

@@ -15,6 +15,7 @@ from pramaan.evaluation import is_inside
 from pramaan.law import Model, ProvisionId
 from pramaan.models import ChatModel, ModelUnavailable
 from pramaan.questions import EvalQuestion, Split
+from pramaan.search import MeaningSearch
 from pramaan.store import Store
 
 LONGEST_WAIT_SECONDS = 120
@@ -41,11 +42,15 @@ def pick_questions(questions: Iterable[EvalQuestion], size: int) -> list[EvalQue
 
 
 def _ask(
-    store: Store, model: ChatModel, question: str, sleep: Callable[[float], None]
+    store: Store,
+    model: ChatModel,
+    question: str,
+    by_meaning: MeaningSearch | None,
+    sleep: Callable[[float], None],
 ) -> Answer | None:
     """Waits out a limit per minute. None when the day's allowance is used up."""
     for _ in range(ATTEMPTS):
-        result = answer(store, model, question)
+        result = answer(store, model, question, by_meaning)
         if result.answers_return_at is None:
             return result
         wait = (result.answers_return_at - datetime.now(UTC)).total_seconds()
@@ -60,6 +65,7 @@ def collect_answers(
     models: Mapping[str, ChatModel],
     questions: Sequence[EvalQuestion],
     saved: Path,
+    by_meaning: MeaningSearch | None = None,
     sleep: Callable[[float], None] = time.sleep,
 ) -> dict[str, dict[str, Answer | None]]:
     """Every model's answers by question id. None marks a reply that could not be used.
@@ -84,7 +90,7 @@ def collect_answers(
                 if question.id in answers[name]:
                     continue
                 try:
-                    result = _ask(store, model, question.question, sleep)
+                    result = _ask(store, model, question.question, by_meaning, sleep)
                 except ModelUnavailable as error:
                     print(f"{name}, {question.id}: {error}")
                     answers[name][question.id] = None

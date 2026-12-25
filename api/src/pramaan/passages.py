@@ -5,9 +5,18 @@ from textwrap import wrap
 
 from pydantic import Field
 
-from pramaan.law import UNITS, Act, Model, Provision, ProvisionId, citation_label
+from pramaan.law import (
+    UNITS,
+    Act,
+    Model,
+    Provision,
+    ProvisionId,
+    ProvisionKind,
+    citation_label,
+)
 
 MAX_LENGTH = 1200
+ROW_BREAK = " || "
 
 
 class Passage(Model):
@@ -18,10 +27,28 @@ class Passage(Model):
     body: str
 
 
+def _table_bodies(text: str) -> Iterator[str]:
+    """Cuts between rows, one row to a line, and repeats the header so that cells keep their
+    meaning. A row that is too long by itself is cut inside."""
+    header, *rows = text.split(ROW_BREAK)
+    room = max(MAX_LENGTH - len(header) - 1, MAX_LENGTH // 2)
+    lines: list[str] = []
+    for row in rows:
+        for piece in wrap(row, room, break_long_words=False):
+            if lines and sum(len(line) + 1 for line in lines) + len(piece) > room:
+                yield "\n".join([header, *lines])
+                lines = []
+            lines.append(piece)
+    yield "\n".join([header, *lines])
+
+
 def _bodies(unit: Provision) -> list[str]:
     """Joins neighbouring clauses while they fit, so that a passage never splits a short one."""
     bodies: list[str] = []
     for provision in unit.walk():
+        if provision.kind == ProvisionKind.TABLE and ROW_BREAK in provision.text:
+            bodies += _table_bodies(provision.text)
+            continue
         for piece in wrap(provision.text, MAX_LENGTH, break_long_words=False):
             if bodies and len(bodies[-1]) + len(piece) < MAX_LENGTH:
                 bodies[-1] += f"\n{piece}"

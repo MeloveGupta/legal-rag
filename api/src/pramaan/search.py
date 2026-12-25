@@ -13,6 +13,8 @@ SNIPPET_LENGTH = 220
 MOST_MATCHES = 5
 FUSED = 30
 """How many sections of each list are merged and reranked."""
+KEYWORD_WEIGHT = 0.0
+"""How much keywords count when search by meaning works."""
 RANK_OFFSET = 60
 """The usual constant for merging ranked lists. It keeps first places from deciding everything."""
 
@@ -45,7 +47,8 @@ def _named(store: Store, references: References) -> dict[str, tuple[Found, Found
 
 class MeaningSearch(Protocol):
     def __call__(self, query: str, act_ids: Sequence[str], limit: int) -> list[Found]:
-        """The sections whose meaning is closest. Chooses Acts as ``keyword_search`` does."""
+        """The sections whose meaning is closest. Chooses Acts as ``keyword_search`` does.
+        Empty when it cannot search, and then keywords are used."""
         ...
 
 
@@ -53,13 +56,14 @@ class Reranker(Protocol):
     def __call__(self, query: str, texts: Sequence[str]) -> list[float]: ...
 
 
-def _fuse(lists: dict[FoundBy, list[Found]]) -> list[Hit]:
+def _fuse(lists: dict[FoundBy, list[Found]], keyword_weight: float) -> list[Hit]:
     """Merges ranked lists by position, because their scores cannot be compared."""
     hits: dict[str, Hit] = {}
     for way, found in lists.items():
         for position, item in enumerate(found, 1):
             unit_id = item.passage.unit_id
-            score = 1 / (RANK_OFFSET + position)
+            weight = keyword_weight if way == "keyword" and len(lists) > 1 else 1
+            score = weight / (RANK_OFFSET + position)
             if unit_id in hits:
                 earlier = hits[unit_id]
                 hits[unit_id] = Hit(earlier.found, (*earlier.found_by, way), earlier.score + score)
@@ -85,14 +89,17 @@ def search(
     limit: int,
     by_meaning: MeaningSearch | None = None,
     rerank: Reranker | None = None,
+    keyword_weight: float = KEYWORD_WEIGHT,
 ) -> list[Hit]:
     references = find_references(query, store.acts())
     act_ids = [act.id for act in references.acts]
     depth = max(limit, FUSED) if by_meaning or rerank else limit
-    lists: dict[FoundBy, list[Found]] = {"keyword": store.keyword_search(query, act_ids, depth)}
-    if by_meaning:
-        lists["vector"] = by_meaning(query, act_ids, depth)
-    found = _fuse(lists)[:depth]
+    lists: dict[FoundBy, list[Found]] = {}
+    if by_meaning and (close := by_meaning(query, act_ids, depth)):
+        lists["vector"] = close
+    if keyword_weight or not lists:
+        lists["keyword"] = store.keyword_search(query, act_ids, depth)
+    found = _fuse(lists, keyword_weight)[:depth]
     ways = {hit.found.passage.unit_id: hit.found_by for hit in found}
 
     named = _named(store, references)
@@ -126,7 +133,9 @@ def _snippet(body: str, query: str) -> str:
     return shorten(" ".join(lines[start:]), SNIPPET_LENGTH, placeholder="…")
 
 
-def search_results(store: Store, query: str, limit: int) -> SearchResults:
+def search_results(
+    store: Store, query: str, limit: int, by_meaning: MeaningSearch | None = None
+) -> SearchResults:
     return SearchResults(
         query=query,
         hits=tuple(
@@ -135,6 +144,6 @@ def search_results(store: Store, query: str, limit: int) -> SearchResults:
                 act_title=hit.found.act_title,
                 snippet=_snippet(hit.found.passage.body, query),
             )
-            for hit in search(store, query, limit)
+            for hit in search(store, query, limit, by_meaning)
         ),
     )

@@ -64,7 +64,8 @@ def outline(store: Store, act_id: str) -> ActOutline | None:
 def _node(act: Act, path: Path) -> ProvisionNode:
     provision = path[-1]
     return ProvisionNode(
-        **provision.model_dump(exclude={"children"}),
+        **provision.model_dump(exclude={"children", "missing_change"}),
+        missing_change=next((p.missing_change for p in reversed(path) if p.missing_change), None),
         label=citation_label(act.cite_as, path),
         children=tuple(_node(act, (*path, child)) for child in provision.children),
     )

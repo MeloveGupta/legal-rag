@@ -250,6 +250,11 @@ export interface components {
             pdf_page: number;
             /** Source Url */
             source_url: string;
+            /**
+             * Missing Change
+             * @description Warn with this: a later change that the quoted text does not have.
+             */
+            missing_change?: string | null;
         };
         /** Claim */
         Claim: {
@@ -363,6 +368,11 @@ export interface components {
             status: components["schemas"]["ProvisionStatus"];
             /** Amendment Notes */
             amendment_notes: string[];
+            /**
+             * Missing Change
+             * @description A later change to this provision, or around it, that the text lacks.
+             */
+            missing_change?: string | null;
             /**
              * Children
              * @default []
