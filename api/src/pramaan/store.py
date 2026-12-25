@@ -34,6 +34,8 @@ class Found(NamedTuple):
     act_id: str
     act_title: str
     score: float
+    also: tuple[str, ...] = ()
+    """The next best passages of the same section, for one too long to read whole."""
 
 
 class Store(Protocol):
@@ -360,14 +362,17 @@ with question as (
     where case when cardinality(%(act_ids)s::text[]) > 0
                then s.act_id = any(%(act_ids)s) else a.status <> %(repealed)s end
     order by s.signs <~> q.signs limit %(shortlist)s
-), best as (
-    select distinct on (l.unit_id) l.*, 1 - (v.numbers <=> q.numbers) as score
-    from question q, shortlist l join vectors v on v.text_id = l.text_id
-    order by l.unit_id, score desc, l.position
+), scored as (
+    select p.*, l.act_title, 1 - (v.numbers <=> q.numbers) as score
+    from question q, shortlist l
+    join vectors v on v.text_id = l.text_id
+    join passages p on p.unit_id = l.unit_id and p.position = l.position
+), ranked as (
+    select *, row_number() over by_score as place,
+           array_agg(body) over (by_score rows between 1 following and 2 following) as also
+    from scored window by_score as (partition by unit_id order by score desc, position)
 )
-select p.unit_id, p.position, p.label, p.heading, p.body, p.act_id, b.act_title, b.score
-from best b join passages p on p.unit_id = b.unit_id and p.position = b.position
-order by b.score desc, p.unit_id limit %(limit)s
+select * from ranked where place = 1 order by score desc, unit_id limit %(limit)s
 """
 
 # Each query word that a passage contains adds its rarity times how prominent it is there, with
@@ -398,17 +403,20 @@ with total as (
     join acts a on a.id = s.act_id
     where case when cardinality(%(act_ids)s::text[]) > 0
                then s.act_id = any(%(act_ids)s) else a.status <> %(repealed)s end
-), best as (
-    select distinct on (unit_id) * from scored order by unit_id, score desc, position
+), ranked as (
+    select *, row_number() over by_score as place,
+           array_agg(body) over (by_score rows between 1 following and 2 following) as also
+    from scored window by_score as (partition by unit_id order by score desc, position)
 )
-select * from best order by score desc, unit_id limit %(limit)s
+select * from ranked where place = 1 order by score desc, unit_id limit %(limit)s
 """
 
 
 def _found(row: Row) -> Found:
     fields = ("unit_id", "position", "label", "heading", "body")
     passage = Passage(**{field: row[field] for field in fields})
-    return Found(passage, row["act_id"], row["act_title"], row["score"])
+    also = tuple(row.get("also") or ())
+    return Found(passage, row["act_id"], row["act_title"], row["score"], also)
 
 
 def save_act(pool: Pool, act: Act) -> None:

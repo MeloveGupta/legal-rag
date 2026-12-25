@@ -71,6 +71,21 @@ def test_the_model_reads_the_rows_that_matched_and_the_reader_is_warned(tables: 
     result = answer(tables, model, "What is the charge for an illuminated almanac?")
     assert HEADER in model.prompt
     assert ROWS[149] in model.prompt
-    assert ROWS[0] not in model.prompt
+    assert model.prompt.count("of the common kind") < len(ROWS) * 2 / 3
     assert result.status == AnswerStatus.ANSWERED
     assert result.claims[0].citations[0].missing_change == CHANGE
+
+
+def test_several_matching_parts_of_a_long_table_are_read(tables: Store) -> None:
+    if isinstance(tables, MemoryStore):
+        pytest.skip("The sample store keeps one passage of each section.")
+    model = Quoting()
+    answer(tables, model, "handwritten manuscripts, or an illuminated almanac")
+    assert ROWS[149] in model.prompt
+    assert "900 rupees" in model.prompt
+
+
+def test_a_named_section_is_read_where_it_matches(tables: Store) -> None:
+    model = Quoting()
+    answer(tables, model, "SLLA Schedule 9 entry 1 charge for an illuminated almanac")
+    assert ROWS[149] in model.prompt
