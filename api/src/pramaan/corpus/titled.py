@@ -26,7 +26,6 @@ from pramaan.corpus.pages import (
     text_of,
 )
 from pramaan.corpus.tables import BROKEN, Table, take_tables
-from pramaan.law import Provision
 
 _MARK = re.compile(f"{MARK_OPEN}[^{MARK_CLOSE}]*{MARK_CLOSE}")
 _NUMBERED = re.compile(rf"^((?:{_MARK.pattern}|\[)*\d{{1,3}}[A-Z]{{0,2}}\.)\s*(?=\S)")
@@ -52,27 +51,6 @@ _SPACED_OUT = {
     "under-takings": "undertakings",
     "1 0 % , i n case": "10%, in case",
 }
-
-_TAX_LAWS = "the Taxation and Other Laws (Amendment) Act, 2026 (21 of 2026)"
-_TRIBUNALS = "The Tribunals Reforms Act, 2026"
-_NOT_HERE = "The text here is from before that change."
-# The PDF is from 31 March 2026. These provisions have been amended since then.
-CHANGED_SINCE = {
-    "sch1": f"Substituted by {_TAX_LAWS}. {_NOT_HERE}",
-    "sch4": f"Sl. Nos. 13D to 13G and four Notes inserted by {_TAX_LAWS}. They are not here.",
-    "sch4/13a": f"Clauses (d) and (e) of column D amended by {_TAX_LAWS}. {_NOT_HERE}",
-    "sch4/13c": f"Clause (a) of column D omitted by {_TAX_LAWS}. {_NOT_HERE}",
-    "sch4/note-3": f"Clause (c) substituted by {_TAX_LAWS}. {_NOT_HERE}",
-    "sch5/5": f"Clause (b) of column D omitted by {_TAX_LAWS}. {_NOT_HERE}",
-    "s361/2": f"{_TRIBUNALS} provides for a new sub-section (2), which is not here.",
-}
-
-
-def note_later_changes(provision: Provision) -> Provision:
-    note = CHANGED_SINCE.get(provision.id.partition("/")[2])
-    notes = (*provision.amendment_notes, note) if note else provision.amendment_notes
-    children = tuple(note_later_changes(child) for child in provision.children)
-    return provision.model_copy(update={"amendment_notes": notes, "children": children})
 
 
 def read_titled_pdf(path: Path) -> Document:
