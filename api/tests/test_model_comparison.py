@@ -63,7 +63,7 @@ def test_kinds_take_turns_and_the_held_out_half_is_left_alone() -> None:
 def test_the_report_scores_each_model(store: Store, tmp_path: Path) -> None:
     models = {
         "good": Scripted(GOOD, ""),
-        "careless": Scripted("words that are not there", GOOD),
+        "careless": Scripted("words that are not there", "nor are these", GOOD),
         "broken": Scripted(ModelUnavailable("down"), ""),
     }
     answers = collect_answers(store, models, [LATE, THEFT], tmp_path / "answers.jsonl")
@@ -73,7 +73,7 @@ def test_the_report_scores_each_model(store: Store, tmp_path: Path) -> None:
         if (cells := [cell.strip() for cell in line.split("|")]) and len(cells) > 7
     }
     assert rows["good"] == ["1 of 1", "1 of 1", "1 of 1", "0 of 1", "0"]
-    assert rows["careless"] == ["0 of 1", "0 of 1", "0 of 1", "1 of 2", "0"]
+    assert rows["careless"] == ["0 of 1", "0 of 1", "0 of 1", "2 of 3", "0"]
     assert rows["broken"] == ["1 of 1", "0 of 0", "0 of 0", "0 of 0", "1"]
 
 

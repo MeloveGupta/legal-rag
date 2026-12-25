@@ -141,10 +141,9 @@ def _row(name: str, pairs: Sequence[tuple[EvalQuestion, Answer | None]]) -> str:
     kept = sum(len(r.claims) for r in results)
     dropped = sum(r.trace.claims_dropped for r in results)
     seconds = [
-        stage.milliseconds / 1000
+        sum(s.milliseconds for s in r.trace.stages if s.name.startswith("write")) / 1000
         for r in results
-        for stage in r.trace.stages
-        if stage.name == "write"
+        if r.trace.model
     ]
     cells = [
         name,

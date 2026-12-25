@@ -100,7 +100,7 @@ def search(
     if keyword_weight or not lists:
         lists["keyword"] = store.keyword_search(query, act_ids, depth)
     found = _fuse(lists, keyword_weight)[:depth]
-    ways = {hit.found.passage.unit_id: hit.found_by for hit in found}
+    ranked = {hit.found.passage.unit_id: hit for hit in found}
 
     named = _named(store, references)
     others = [hit for hit in found if hit.found.passage.unit_id not in named]
@@ -108,7 +108,13 @@ def search(
         others = _reranked(others, query, rerank)
     best = others[0].score if others and others[0].score > 0 else 1.0
     return [
-        *(Hit(item, (way, *ways.get(id_, ())), 1.0) for id_, (item, way) in named.items()),
+        *(
+            # The passage that matched says more than the section's opening.
+            Hit(ranked[id_].found, (way, *ranked[id_].found_by), 1.0)
+            if id_ in ranked
+            else Hit(item, (way,), 1.0)
+            for id_, (item, way) in named.items()
+        ),
         *(hit._replace(score=max(hit.score / best, 0.0)) for hit in others),
     ][:limit]
 

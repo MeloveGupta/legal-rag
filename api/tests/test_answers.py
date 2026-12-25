@@ -89,10 +89,33 @@ def test_a_claim_with_any_invented_quote_is_dropped(store: Store) -> None:
     assert result.trace.claims_dropped == 3
 
 
-def test_nothing_left_after_the_check_is_a_refusal(store: Store) -> None:
-    result = answer(store, FakeModel(("Prison.", ["shall be imprisoned"])), LATE)
+def test_nothing_left_after_two_tries_is_a_refusal(store: Store) -> None:
+    model = FakeModel(("Prison.", ["shall be imprisoned"]))
+    result = answer(store, model, LATE)
     assert result.status == AnswerStatus.NOT_COVERED
+    assert (len(model.prompts), result.trace.claims_dropped) == (2, 2)
     assert result.related
+
+
+def test_a_miscopied_quote_gets_a_second_try(store: Store) -> None:
+    class Careless(FakeModel):
+        def complete(self, system: str, user: str, schema: dict[str, Any]) -> Reply:
+            reply = super().complete(system, user, schema)
+            slip = len(self.prompts) == 1
+            return Reply(text=reply.text.replace("two", "2") if slip else reply.text, model="fake")
+
+    model = Careless(GOOD)
+    result = answer(store, model, LATE)
+    assert result.status == AnswerStatus.ANSWERED
+    assert "- pay a charge of 2 rupees" in model.prompts[1]
+    assert [s.name for s in result.trace.stages] == ["search", "write", "check", "write again"]
+
+
+@pytest.mark.parametrize("label", ["[1.1] (1) ", "(1) ", "(1)(a) ", "[1.1] "])
+def test_a_line_label_copied_with_the_quote_is_ignored(store: Store, label: str) -> None:
+    quote = "A borrower who returns a book after the loan period"
+    result = answer(store, FakeModel(("You pay.", [label + quote])), LATE)
+    assert result.claims[0].citations[0].quote == quote
 
 
 def test_the_model_is_not_called_when_nothing_was_found(store: Store) -> None:
