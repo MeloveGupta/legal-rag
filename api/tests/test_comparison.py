@@ -6,7 +6,7 @@ import numpy as np
 import pytest
 
 from pramaan import embeddings
-from pramaan.comparison import VectorsInMemory, check_models, compare, pick_acts
+from pramaan.comparison import VectorsInMemory, check_models, compare, compare_sizes, pick_acts
 from pramaan.embeddings import EMBEDDING_MODELS, Cloudflare
 from pramaan.evaluation import measure_search, score_search
 from pramaan.law import Act
@@ -141,3 +141,9 @@ def test_long_lists_are_embedded_in_order() -> None:
 
 def test_every_model_is_checked_before_the_long_run() -> None:
     assert len(check_models(fake_cloudflare([]))) == len(EMBEDDING_MODELS) + 1
+
+
+def test_lengths_are_compared_for_the_chosen_model(store: Store, tmp_path: Path) -> None:
+    acts = list(MemoryStore.sample()._acts.values())
+    report = compare_sizes(store, acts, QUESTIONS, fake_cloudflare([]), tmp_path)
+    assert report.count(" numbers") == 32

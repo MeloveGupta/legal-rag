@@ -15,6 +15,7 @@ from pramaan.search import MeaningSearch
 from pramaan.store import Found, Store
 
 PART = 1000
+CHOSEN = next(model for model in EMBEDDING_MODELS if "qwen" in model.name)
 
 
 def check_models(cloudflare: Cloudflare) -> list[str]:
@@ -62,6 +63,10 @@ class VectorsInMemory:
         self._rows = [(act, passage) for act in acts for passage in passages(act) if passage.body]
         self._vectors = self._load([model.for_passage(act.title, p) for act, p in self._rows])
         self._queries: dict[str, np.ndarray] = {}
+        self.size = self._vectors.shape[1]
+        """How many of each vector's first numbers to use."""
+        self.shortlist: int | None = None
+        """When set, this many passages are picked by the signs alone, then scored in full."""
 
     def _load(self, texts: list[str]) -> np.ndarray:
         """Vectors are saved a part at a time, because making them uses the free allowance. A
@@ -84,7 +89,18 @@ class VectorsInMemory:
     def __call__(self, query: str, act_ids: Sequence[str], limit: int) -> list[Found]:
         if query not in self._queries:
             self._queries[query] = self._normalised([self._model.for_query(query)])[0]
-        scores = self._vectors @ self._queries[query]
+        vector = self._queries[query][: self.size]
+        vectors = self._vectors[:, : self.size]
+        scores = vectors @ vector / np.linalg.norm(vectors, axis=1) / np.linalg.norm(vector)
+        if self.shortlist:
+            allowed = np.array(
+                [
+                    act.id in act_ids if act_ids else act.status != ActStatus.REPEALED
+                    for act, _ in self._rows
+                ]
+            )
+            same = ((vectors > 0) == (vector > 0)).sum(axis=1) - self.size * ~allowed
+            scores[np.argsort(-same, kind="stable")[self.shortlist :]] = -1
         best: dict[str, Found] = {}
         for index in np.argsort(-scores):
             act, passage = self._rows[index]
@@ -110,6 +126,40 @@ class _MeaningOnly:
         return []
 
 
+def _heading(tuning: Sequence[EvalQuestion], acts: Sequence[Act]) -> list[str]:
+    kinds = sorted({q.kind for q in tuning})
+    return [
+        f"{len(tuning)} tuning questions over {len(acts)} Acts. Each number is the share of "
+        "questions for which everything needed was among the first sections found.",
+        "",
+        "| Search | "
+        + " | ".join([*(f"First {d}" for d in DEPTHS), *(f"{k}, first 6" for k in kinds)])
+        + " |",
+        "| --- |" + " --- |" * (len(DEPTHS) + len(kinds)),
+    ]
+
+
+def compare_sizes(
+    store: Store,
+    acts: Sequence[Act],
+    questions: Sequence[EvalQuestion],
+    cloudflare: Cloudflare,
+    saved: Path,
+) -> str:
+    """How much shorter vectors, and a little help from keywords, change the chosen model."""
+    tuning = [q for q in questions if q.split == Split.TUNING and not q.should_refuse]
+    vectors = VectorsInMemory(acts, CHOSEN, cloudflare.embed, saved)
+    lines = _heading(tuning, acts)
+    for size in (1024, 768, 512, 256):
+        for shortlist in (None, 200):
+            for weight in (0, 0.1, 0.25, 0.5):
+                vectors.size, vectors.shortlist = size, shortlist
+                name = f"{size} numbers{', by signs first' if shortlist else ''}, keywords {weight}"
+                found = measure_search(store, tuning, vectors, keyword_weight=weight)
+                lines.append(_row(name, found))
+    return "\n".join(lines) + "\n"
+
+
 def _row(name: str, results: list[SearchResult]) -> str:
     scores = {score.kind: score.complete for score in score_search(results)}
     shares = [scores["all"][depth] for depth in DEPTHS]
@@ -126,15 +176,8 @@ def compare(
 ) -> str:
     """A Markdown table, on the tuning half only. The held-out half waits for the final test."""
     tuning = [q for q in questions if q.split == Split.TUNING and not q.should_refuse]
-    kinds = sorted({q.kind for q in tuning})
     lines = [
-        f"{len(tuning)} tuning questions over {len(acts)} Acts. Each number is the share of "
-        "questions for which everything needed was among the first sections found.",
-        "",
-        "| Search | "
-        + " | ".join([*(f"First {d}" for d in DEPTHS), *(f"{k}, first 6" for k in kinds)])
-        + " |",
-        "| --- |" + " --- |" * (len(DEPTHS) + len(kinds)),
+        *_heading(tuning, acts),
         _row("Keywords", measure_search(store, tuning)),
         _row("Keywords, reranked", measure_search(store, tuning, None, cloudflare.rerank)),
     ]

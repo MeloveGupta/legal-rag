@@ -59,7 +59,7 @@ def _cloudflare() -> Cloudflare:
 
 def _compare_search(args: argparse.Namespace) -> None:
     # Only the tests need numpy, so the deployed API does without it.
-    from pramaan.comparison import check_models, compare, pick_acts
+    from pramaan.comparison import check_models, compare, compare_sizes, pick_acts
 
     cloudflare = _cloudflare()
     print("\n".join(check_models(cloudflare)), flush=True)
@@ -69,7 +69,8 @@ def _compare_search(args: argparse.Namespace) -> None:
     acts = pick_acts(_read_acts(args.acts), questions, args.passages)
     with _open_pool() as pool:
         _fill_empty(pool, acts, args.mappings)
-        report = compare(PostgresStore(pool), acts, questions, cloudflare, args.saved)
+        run = compare_sizes if args.sizes else compare
+        report = run(PostgresStore(pool), acts, questions, cloudflare, args.saved)
     print(report)
     args.report.write_text(report, "utf-8")
 
@@ -135,6 +136,9 @@ def main() -> None:
     comparison.add_argument("acts", nargs="+", type=Path)
     comparison.add_argument("--mappings", type=Path, required=True)
     comparison.add_argument("--passages", type=int, default=15_000, help="0 checks the models only")
+    comparison.add_argument(
+        "--sizes", action="store_true", help="compare vector lengths for the chosen model instead"
+    )
     comparison.add_argument("--saved", type=Path, default=Path(".vectors"))
     comparison.add_argument("--report", type=Path, required=True)
     models = commands.add_parser(

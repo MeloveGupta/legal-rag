@@ -53,13 +53,14 @@ class Reranker(Protocol):
     def __call__(self, query: str, texts: Sequence[str]) -> list[float]: ...
 
 
-def _fuse(lists: dict[FoundBy, list[Found]]) -> list[Hit]:
+def _fuse(lists: dict[FoundBy, list[Found]], keyword_weight: float) -> list[Hit]:
     """Merges ranked lists by position, because their scores cannot be compared."""
     hits: dict[str, Hit] = {}
     for way, found in lists.items():
         for position, item in enumerate(found, 1):
             unit_id = item.passage.unit_id
-            score = 1 / (RANK_OFFSET + position)
+            weight = keyword_weight if way == "keyword" else 1
+            score = weight / (RANK_OFFSET + position)
             if unit_id in hits:
                 earlier = hits[unit_id]
                 hits[unit_id] = Hit(earlier.found, (*earlier.found_by, way), earlier.score + score)
@@ -85,6 +86,7 @@ def search(
     limit: int,
     by_meaning: MeaningSearch | None = None,
     rerank: Reranker | None = None,
+    keyword_weight: float = 1,
 ) -> list[Hit]:
     references = find_references(query, store.acts())
     act_ids = [act.id for act in references.acts]
@@ -92,7 +94,7 @@ def search(
     lists: dict[FoundBy, list[Found]] = {"keyword": store.keyword_search(query, act_ids, depth)}
     if by_meaning:
         lists["vector"] = by_meaning(query, act_ids, depth)
-    found = _fuse(lists)[:depth]
+    found = _fuse(lists, keyword_weight)[:depth]
     ways = {hit.found.passage.unit_id: hit.found_by for hit in found}
 
     named = _named(store, references)

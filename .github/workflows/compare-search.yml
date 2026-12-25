@@ -9,6 +9,9 @@ on:
       passages:
         description: Passages to search through (0 only checks that the models answer)
         default: "15000"
+      sizes:
+        description: Compare vector lengths for the chosen model instead of comparing models
+        type: boolean
 
 permissions:
   contents: read
@@ -35,6 +38,7 @@ jobs:
       CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
       CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
       PASSAGES: ${{ inputs.passages }}
+      SIZES: ${{ inputs.sizes && '--sizes' || '' }}
     steps:
       - uses: actions/checkout@v7
       - uses: astral-sh/setup-uv@v7
@@ -46,7 +50,7 @@ jobs:
           restore-keys: vectors-
       - run: >-
           uv run pramaan compare-search evaluation/questions.jsonl ../acts/*.json
-          --mappings ../mappings/old-to-new.json --passages "$PASSAGES"
+          --mappings ../mappings/old-to-new.json --passages "$PASSAGES" $SIZES
           --report "$GITHUB_STEP_SUMMARY"
       # Also after a failure, so that the next run carries on from there.
       - if: always() && hashFiles('api/.vectors/*.npy') != ''
