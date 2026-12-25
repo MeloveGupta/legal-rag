@@ -18,13 +18,18 @@ from pydantic import TypeAdapter
 from pramaan.checks import find_problems
 from pramaan.corpus.catalog import CatalogEntry, fetch, file_url, read_catalog
 from pramaan.corpus.pages import Document, read_pdf
-from pramaan.corpus.titled import note_later_changes, read_titled_pdf
+from pramaan.corpus.titled import read_titled_pdf
 from pramaan.corpus.tree import ParseError, names_act, parse_act
-from pramaan.law import Act, ContentsEntry, Model, Source
+from pramaan.law import Act, ContentsEntry, Model, Provision, Source
 
 INDIA_CODE = "India Code, Legislative Department, Government of India"
 INCOME_TAX_DEPARTMENT = "Income Tax Department, Government of India"
 CORRECTIONS = Path(__file__).with_name("corrections.json")
+
+# Later changes that the official PDFs lack, by provision, as a sentence for the reader.
+MISSING_CHANGES: dict[str, str] = json.loads(
+    Path(__file__).with_name("missing_changes.json").read_text("utf-8")
+)
 
 
 class Correction(Model):
@@ -54,6 +59,13 @@ def correct(
         elif fix.remove:
             entries.remove(entry)
     return tuple(entries)
+
+
+def warn(provision: Provision, changes: dict[str, str]) -> Provision:
+    """Marks the provisions whose official PDF is behind the law."""
+    children = tuple(warn(child, changes) for child in provision.children)
+    change = changes.get(provision.id)
+    return provision.model_copy(update={"missing_change": change, "children": children})
 
 
 def download(file: str, cache: Path, page: str | None = None) -> Path:
@@ -87,8 +99,6 @@ def build(
                 continue
             contents, provisions = parse_act(document, entry.id)
             contents = correct(contents, corrections)
-            if document.titled:
-                provisions = tuple(note_later_changes(p) for p in provisions)
         except (ParseError, ValueError) as error:
             problems = [str(error)]
             continue
@@ -104,7 +114,7 @@ def build(
                 }
             ),
             printed_contents=contents,
-            provisions=provisions,
+            provisions=tuple(warn(p, MISSING_CHANGES) for p in provisions),
         )
         problems = find_problems(act)
         if not problems:

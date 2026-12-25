@@ -1,12 +1,14 @@
+from pathlib import Path
+
 import pytest
 
-from pramaan.corpus.build import Correction, correct
+from pramaan.corpus.build import MISSING_CHANGES, Correction, correct
 from pramaan.corpus.mappings import Sections, says_the_same
 from pramaan.corpus.pages import MARK_CLOSE, MARK_OPEN, Document, Line
 from pramaan.corpus.tables import Cell, Row, Table
 from pramaan.corpus.titled import rearrange
 from pramaan.corpus.tree import parse_act
-from pramaan.law import ContentsEntry, Provision, ProvisionKind, ProvisionStatus
+from pramaan.law import Act, ContentsEntry, Provision, ProvisionKind, ProvisionStatus
 
 ACT = "invented-boats-1950"
 
@@ -346,3 +348,16 @@ ken fee.
     assert found["s1/2/note-1"].text == "Rafts are boats."
     assert found["sch1/2"].text == "Ships | 1960"
     assert found["sch1/note-1"].text == "A canoe has no sail."
+
+
+def test_every_warning_is_on_a_provision_that_exists() -> None:
+    acts = Path(__file__).parents[2] / "acts"
+    warned = {
+        provision.id: provision.missing_change
+        for act_id in {provision_id.partition("/")[0] for provision_id in MISSING_CHANGES}
+        for provision in Act.model_validate_json(
+            (acts / f"{act_id}.json").read_text("utf-8")
+        ).walk()
+        if provision.missing_change
+    }
+    assert warned == MISSING_CHANGES

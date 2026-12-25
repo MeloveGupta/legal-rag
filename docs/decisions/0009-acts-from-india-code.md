@@ -51,12 +51,17 @@ for their repeal, but we found no notice that the repeal has started.
 - The Income-tax Act, 1961, which India Code no longer lists because the 2025 Act repealed it.
 - Changes to the Income-tax Act, 2025 after 31 March 2026. The Taxation and Other Laws
   (Amendment) Act, 2026 changed Schedules I, IV and V, and the Tribunals Reforms Act, 2026 provides
-  for a new section 361(2). Those provisions carry a note that says so.
+  for a new section 361(2).
+- The wording of article 370 that has applied since August 2019. The Constitution's PDF still prints
+  the old article, and gives the new wording in Appendix III.
 - Amendments made by a State to a central Act. They are left out on purpose.
 - Order VII, rules 3 to 10, of the Civil Procedure Code, and section 17 of the Environment
   (Protection) Act. The official PDFs leave them out.
 - The layout of tables, except in the Income-tax Act, 2025. Their words are there, read row by row,
   so columns can mix.
+
+Where the official text is behind the law, `missing_changes.json` says so for each provision, so that
+an answer that cites it can warn the reader.
 
 **Limit.** The Constitution is as printed on 10 September 2026. Other Acts are as current as India
 Code's PDF was in December 2026.
