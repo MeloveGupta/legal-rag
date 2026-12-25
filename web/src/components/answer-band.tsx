@@ -3,7 +3,9 @@
 import { useEffect, useRef } from "react";
 
 import { wordsOf, type Answer, type ProvisionPage } from "@/lib/law";
+import { readable } from "@/lib/tables";
 
+import { MissingChange } from "./missing-change";
 import { usePrintStage } from "./use-print-stage";
 
 const TIME = new Intl.DateTimeFormat("en-IN", {
@@ -97,12 +99,13 @@ export function AnswerBand({
           <figure className="max-w-3xl">
             <blockquote className="text-[1.4rem] leading-snug font-semibold tracking-[-0.02em]">
               <span ref={quoted} className="opacity-0">
-                {citation.quote.replace(/\s+/g, " ").trim()}
+                {readable(citation.quote).replace(/\s+/g, " ").trim()}
               </span>
             </blockquote>
             <figcaption className="mt-3">
               {citation.act_title}, {citation.provision.label}. Matched word for word.
             </figcaption>
+            <MissingChange>{citation.missing_change}</MissingChange>
           </figure>
         )}
       </div>

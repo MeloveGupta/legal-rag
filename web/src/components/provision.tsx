@@ -5,6 +5,9 @@ import {
   type Citation,
   type ProvisionNode,
 } from "@/lib/law";
+import { headerRows, readTable, type Cell } from "@/lib/tables";
+
+import { MissingChange } from "./missing-change";
 
 /** A quoted stretch of a provision's text, and the claim that relies on it. */
 export type Quote = Pick<Citation, "start" | "end"> & { provisionId: string; claim: number };
@@ -14,6 +17,8 @@ type Shared = {
   activeClaim?: number;
   /** The provision a link pointed at, picked out from the section around it. */
   target?: string;
+  /** The warning already given for the provision around this one, so that it is not repeated. */
+  warned?: string | null;
 };
 
 /** The words of a provision and everything beneath it, set out as the Act prints them. */
@@ -22,7 +27,7 @@ export function ProvisionBody({ node, ...shared }: Shared & { node: ProvisionNod
     <>
       <ProvisionText node={node} {...shared} />
       {node.children.map((child) => (
-        <Provision key={child.id} node={child} {...shared} />
+        <Provision key={child.id} node={child} {...shared} warned={node.missing_change} />
       ))}
     </>
   );
@@ -51,17 +56,29 @@ function Provision({ node, ...shared }: Shared & { node: ProvisionNode }) {
   );
 }
 
-function ProvisionText({ node, quotes = [], activeClaim }: Shared & { node: ProvisionNode }) {
+function ProvisionText({
+  node,
+  quotes = [],
+  activeClaim,
+  warned,
+}: Shared & { node: ProvisionNode }) {
   const own = quotes.filter((quote) => quote.provisionId === node.id);
+  // The API counts characters as Python does, by code point.
+  const characters = Array.from(node.text);
   return (
     <>
+      <MissingChange>{node.missing_change === warned ? null : node.missing_change}</MissingChange>
       {node.status !== "in_force" && (
         <p className="font-sans font-semibold text-alert">{PROVISION_STATUS[node.status]}</p>
       )}
-      {node.text && (
-        <p className="whitespace-pre-line">
-          <QuotedText text={node.text} quotes={own} activeClaim={activeClaim} />
-        </p>
+      {node.kind === "table" ? (
+        <Table label={node.label} characters={characters} quotes={own} activeClaim={activeClaim} />
+      ) : (
+        node.text && (
+          <p className="whitespace-pre-line">
+            <QuotedText characters={characters} quotes={own} activeClaim={activeClaim} />
+          </p>
+        )
       )}
       {node.amendment_notes.map((note) => (
         <p key={note} className="mt-1 font-sans text-[0.9375rem] text-muted">
@@ -72,24 +89,70 @@ function ProvisionText({ node, quotes = [], activeClaim }: Shared & { node: Prov
   );
 }
 
+type Quoted = { quotes: Quote[]; activeClaim?: number };
+
+/** A table of the Act. It scrolls sideways where the screen is narrower than its columns. */
+function Table({ label, characters, ...marks }: Quoted & { label: string; characters: string[] }) {
+  const rows = readTable(characters);
+  const width = Math.max(...rows.map((row) => row.length));
+  const header = headerRows(rows);
+  const cells = (row: Cell[], Tag: "th" | "td") =>
+    row.map((cell, column) => (
+      <Tag
+        key={column}
+        // The Acts print a short row's last cell across the columns that are left.
+        colSpan={column === row.length - 1 ? width - column : 1}
+        className={`border border-rule px-3 py-2 text-left align-top ${Tag === "th" ? "bg-tint font-semibold" : ""} ${column === 0 ? "" : "min-w-36 sm:min-w-28"}`}
+      >
+        <QuotedText {...cell} {...marks} />
+      </Tag>
+    ));
+  return (
+    <div
+      // It scrolls, so a keyboard has to be able to reach it.
+      tabIndex={0}
+      role="region"
+      aria-label={label}
+      className="my-4 overflow-x-auto"
+    >
+      <table className="w-full border-collapse font-sans text-base leading-snug">
+        <thead>
+          {rows.slice(0, header).map((row, index) => (
+            <tr key={index}>{cells(row, "th")}</tr>
+          ))}
+        </thead>
+        <tbody>
+          {rows.slice(header).map((row, index) => (
+            <tr key={index}>{cells(row, "td")}</tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  );
+}
+
+/** ``start`` is where these characters begin in the provision, which is what quotes count from. */
 function QuotedText({
-  text,
+  characters,
+  start: from = 0,
   quotes,
   activeClaim,
-}: {
-  text: string;
-  quotes: Quote[];
-  activeClaim?: number;
-}) {
-  if (quotes.length === 0) return text;
-  // The API counts characters as Python does, by code point.
-  const characters = Array.from(text);
-  const cuts = new Set([0, characters.length, ...quotes.flatMap(({ start, end }) => [start, end])]);
+}: Quoted & { characters: string[]; start?: number }) {
+  const last = characters.length;
+  const inside = quotes
+    .map((quote) => ({
+      claim: quote.claim,
+      start: Math.max(0, quote.start - from),
+      end: Math.min(last, quote.end - from),
+    }))
+    .filter(({ start, end }) => start < end);
+  if (inside.length === 0) return characters.join("");
+  const cuts = new Set([0, last, ...inside.flatMap(({ start, end }) => [start, end])]);
   const edges = [...cuts].sort((a, b) => a - b);
   return edges.slice(0, -1).map((start, index) => {
     const end = edges[index + 1];
     const words = characters.slice(start, end).join("");
-    const claims = quotes.filter((q) => q.start <= start && q.end >= end).map((q) => q.claim);
+    const claims = inside.filter((q) => q.start <= start && q.end >= end).map((q) => q.claim);
     if (claims.length === 0) return <span key={start}>{words}</span>;
     return (
       <mark

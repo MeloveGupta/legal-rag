@@ -1,5 +1,7 @@
 import type { components } from "@/api/schema";
 
+import { readable } from "./tables";
+
 type Schemas = components["schemas"];
 export type ActSummary = Schemas["ActSummary"];
 export type Answer = Schemas["Answer"];
@@ -70,7 +72,7 @@ export const periodOf = (year: number) => PERIODS.findLast((period) => year >= p
 
 /** Every word of a provision, in order and on one line. */
 export function wordsOf(node: ProvisionNode): string {
-  return [node.text, ...node.children.map(wordsOf)].join(" ").replace(/\s+/g, " ").trim();
+  return [readable(node.text), ...node.children.map(wordsOf)].join(" ").replace(/\s+/g, " ").trim();
 }
 
 export const PROVISION_STATUS: Record<ProvisionNode["status"], string> = {
