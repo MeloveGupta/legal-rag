@@ -4,8 +4,10 @@ import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 
 import { lawHref, type Answer, type ProvisionPage } from "@/lib/law";
+import { readable } from "@/lib/tables";
 
 import { Logo } from "./logo";
+import { OutOfDate } from "./missing-change";
 import { ProvisionBody, type Quote } from "./provision";
 import { SourceLinks } from "./source-links";
 
@@ -38,7 +40,7 @@ export function AnswerWithSources({ answer, pages }: { answer: Answer; pages: Pr
   }, [active]);
 
   return (
-    <div className="grid items-start gap-x-16 gap-y-12 lg:grid-cols-[minmax(0,5fr)_minmax(0,6fr)]">
+    <div className="grid grid-cols-1 items-start gap-x-16 gap-y-12 lg:grid-cols-[minmax(0,5fr)_minmax(0,6fr)]">
       <ol className="flex flex-col gap-1 max-lg:gap-8">
         {answer.claims.map((claim, index) => (
           <li
@@ -54,26 +56,28 @@ export function AnswerWithSources({ answer, pages }: { answer: Answer; pages: Pr
               {claim.text}
             </button>
             <ul className="mt-2.5 hidden flex-wrap gap-x-5 text-base text-ink lg:flex">
-              {claim.citations.map(({ provision }) => (
+              {claim.citations.map(({ provision, missing_change }) => (
                 <li key={provision.id} className="flex items-center gap-2">
                   <Logo className="h-4" />
                   <Link className="link" href={lawHref(provision.id)}>
                     {provision.label}
                   </Link>
+                  {missing_change && <OutOfDate />}
                 </li>
               ))}
             </ul>
             <ul className="mt-4 space-y-3 lg:hidden">
-              {claim.citations.map(({ provision, quote, start }) => (
+              {claim.citations.map(({ provision, quote, start, missing_change }) => (
                 <li key={`${provision.id}:${start}`}>
                   <q className="font-statute text-xl leading-relaxed">
                     <mark className="quote" data-active="true">
-                      {quote}
+                      {readable(quote)}
                     </mark>
                   </q>{" "}
                   <Link className="link whitespace-nowrap" href={lawHref(provision.id)}>
                     {provision.label}
                   </Link>
+                  {missing_change && <OutOfDate />}
                 </li>
               ))}
             </ul>

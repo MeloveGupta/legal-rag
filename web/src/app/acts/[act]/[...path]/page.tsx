@@ -65,7 +65,7 @@ async function Section({ id }: { id: string }) {
           <strong className="text-alert"> This Act has been repealed.</strong>
         )}
       </p>
-      <div className="mt-10 grid items-start gap-x-14 gap-y-10 lg:grid-cols-[minmax(0,1fr)_20rem]">
+      <div className="mt-10 grid grid-cols-1 items-start gap-x-14 gap-y-10 lg:grid-cols-[minmax(0,1fr)_20rem]">
         <article className="border-t-[3px] border-text pt-7">
           <div className="mb-8 max-w-[42rem] font-statute text-[1.35rem] leading-[1.6]">
             <ProvisionBody node={provision} target={id === provision.id ? undefined : id} />

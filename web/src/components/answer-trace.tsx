@@ -7,6 +7,7 @@ const STAGES: Record<string, string> = {
   search: "Search the Acts",
   rerank: "Rank what was found",
   write: "Write the answer",
+  "write again": "Write the answer again",
   check: "Check every quote",
 };
 
@@ -42,8 +43,8 @@ export function AnswerTrace({ trace }: Pick<Answer, "trace">) {
           </ul>
           <h3 className="mt-8 label">Where the time went, {seconds(total)} in all</h3>
           <ol className="mt-2 space-y-2">
-            {trace.stages.map((stage) => (
-              <li key={stage.name}>
+            {trace.stages.map((stage, index) => (
+              <li key={index}>
                 <div className="flex justify-between gap-4">
                   <span>{STAGES[stage.name] ?? stage.name}</span>
                   <span className="tabular-nums">{seconds(stage.milliseconds)}</span>

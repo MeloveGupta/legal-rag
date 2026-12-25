@@ -6,6 +6,7 @@ import { Suspense } from "react";
 import { searchActs } from "@/api/law";
 import { Loading, PageIntro } from "@/components/page-intro";
 import { askHref, lawHref, type SearchHit } from "@/lib/law";
+import { readable } from "@/lib/tables";
 
 export const metadata: Metadata = {
   title: "Search",
@@ -104,7 +105,7 @@ function Hit({ hit: { provision, act_title, snippet }, query }: { hit: SearchHit
       </h2>
       <p className="text-muted">{act_title}</p>
       <p className="mt-3 font-statute text-xl leading-relaxed">
-        <Snippet text={snippet} query={query} />
+        <Snippet text={readable(snippet)} query={query} />
       </p>
     </li>
   );

@@ -168,7 +168,7 @@ async function Comparison({ page, lookup }: { page: ProvisionPage; lookup: React
             </div>
           ))}
         </div>
-        <div className="mt-14 grid items-start gap-x-16 gap-y-6 lg:grid-cols-2">
+        <div className="mt-14 grid grid-cols-1 items-start gap-x-16 gap-y-6 lg:grid-cols-2">
           <SectionSheets pages={[page]} />
           {others.size > 0 && (
             <div>
