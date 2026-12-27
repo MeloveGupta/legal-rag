@@ -4,8 +4,8 @@ import pytest
 
 from pramaan.corpus.build import MISSING_CHANGES, Correction, correct
 from pramaan.corpus.mappings import Sections, says_the_same
-from pramaan.corpus.pages import MARK_CLOSE, MARK_OPEN, Document, Line
-from pramaan.corpus.tables import Cell, Row, Table
+from pramaan.corpus.pages import MARK_CLOSE, MARK_OPEN, Char, Document, Line
+from pramaan.corpus.tables import Cell, Row, Table, _grids, _Rule, _with_fraction
 from pramaan.corpus.titled import rearrange
 from pramaan.corpus.tree import parse_act
 from pramaan.law import Act, ContentsEntry, Provision, ProvisionKind, ProvisionStatus
@@ -315,6 +315,28 @@ def test_a_table_goes_on_over_the_page() -> None:
         "Sl. No. | Boat | Fee || 1. | Raft | Ten || 2. | A canoe, or any other boat | Five"
         " || 3. | Ship | Nil"
     )
+
+
+def test_an_empty_row_after_the_repeated_header_is_skipped() -> None:
+    first = table(1, "Sl. No.|Boat|Fee", "1.|Raft, or")
+    assert first.absorb(table(2, "Sl. No.|Boat|Fee", "||", "|a canoe|Ten"))
+    assert first.text() == "Sl. No. | Boat | Fee || 1. | Raft, or a canoe | Ten"
+
+
+def test_a_table_close_to_the_edge_of_its_cell_stays_a_table() -> None:
+    def box(left: float, right: float, bottom: float, top: float) -> tuple[list[_Rule], ...]:
+        across = [_Rule(y, left, right) for y in (bottom, top)]
+        return across, [_Rule(x, bottom, top) for x in (left, right)]
+
+    outer, inner = box(0, 100, 0, 100), box(5, 98.5, 5, 95)
+    grids = list(_grids(outer[0] + inner[0], outer[1] + inner[1]))
+    assert sorted(grid.xs for grid in grids) == [[0, 100], [5, 98.5]]
+
+
+def test_an_underlined_less_than_sign_is_read_as_at_most() -> None:
+    signs = [Char(text, 10, False, x, x + 6, 50) for x, text in ((0, "<"), (6, " "), (12, "5"))]
+    read = _with_fraction(signs, _Rule(49, 0, 9), 200)
+    assert "".join(char.text for char in read) == "\u2264 5"
 
 
 def test_the_income_tax_layout_is_read() -> None:
