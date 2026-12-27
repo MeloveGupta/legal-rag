@@ -17,7 +17,8 @@ from pramaan.corpus.pages import MARK_CLOSE, MARK_OPEN, Char, rows_of, text_of
 CELL = " | "
 ROW = " || "
 BROKEN = "\ue002"  # where a line ended in a hyphen, which may or may not belong to the word
-_NEAR = 2.0  # points between two lines that are meant to touch
+_NEAR = 2.0  # points between two lines that are meant to be one
+_TOUCH = 1.0  # points between two lines that meet. A table can end 1.5 points inside its cell.
 
 
 @dataclass(frozen=True)
@@ -28,8 +29,8 @@ class _Rule:
     start: float
     end: float
 
-    def covers(self, at: float, point: float) -> bool:
-        return abs(self.at - at) <= _NEAR and self.start - _NEAR <= point <= self.end + _NEAR
+    def covers(self, at: float, point: float, near: float = _NEAR) -> bool:
+        return abs(self.at - at) <= near and self.start - near <= point <= self.end + near
 
 
 @dataclass
@@ -73,6 +74,7 @@ class Table:
         while rows and heads and _letters(rows[0]) == heads[0]:  # the header is printed again
             rows.pop(0)
             heads.pop(0)
+        rows = [row for row in rows if row.text().strip(" |")]  # an empty row can follow the header
         if rows and self.rows and _is_unfinished(self.rows[-1], rows[0]):
             _carry_on(self.rows[-1], rows.pop(0))
         self.rows += rows
@@ -193,8 +195,8 @@ def _with_fraction(chars: list[Char], bar: _Rule, middle: float) -> list[Char]:
     words = [
         "".join(text_of(row, None) for row in rows_of(part)).strip() for part in (above, below)
     ]
-    if words[0] == "<":
-        return [replace(c, text="\u2264") if c in above else c for c in chars]
+    if words[0].startswith("<"):  # the bar can be long enough to reach the next character
+        return [replace(c, text="\u2264") if c in above and c.text == "<" else c for c in chars]
     # The same short line, centred, is printed under each chapter's number.
     if not all(words) or abs((bar.start + bar.end) / 2 - middle) < 1:
         return chars
@@ -228,8 +230,12 @@ def _grids(across: list[_Rule], down: list[_Rule]) -> Iterator[_Grid]:
             crossing = group[1] if is_across else group[0]
             along = group[0] if is_across else group[1]
             touches = any(
-                rule.covers(rule.at, c.at) and c.covers(c.at, rule.at) for c in crossing
-            ) or any(rule.covers(a.at, a.start) or rule.covers(a.at, a.end) for a in along)
+                rule.covers(rule.at, c.at, _TOUCH) and c.covers(c.at, rule.at, _TOUCH)
+                for c in crossing
+            ) or any(
+                rule.covers(a.at, a.start, _TOUCH) or rule.covers(a.at, a.end, _TOUCH)
+                for a in along
+            )
             if touches:
                 joined = (joined[0] + group[0], joined[1] + group[1])
             else:
