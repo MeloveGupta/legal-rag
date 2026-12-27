@@ -5,7 +5,7 @@ import {
   type Citation,
   type ProvisionNode,
 } from "@/lib/law";
-import { headerRows, readTable, type Cell } from "@/lib/tables";
+import { headerRows, readScheduleText, readTable, type Cell } from "@/lib/tables";
 
 import { MissingChange } from "./missing-change";
 
@@ -72,7 +72,33 @@ function ProvisionText({
         <p className="font-sans font-semibold text-alert">{PROVISION_STATUS[node.status]}</p>
       )}
       {node.kind === "table" ? (
-        <Table label={node.label} characters={characters} quotes={own} activeClaim={activeClaim} />
+        <Table
+          label={node.label}
+          rows={readTable(characters)}
+          quotes={own}
+          activeClaim={activeClaim}
+        />
+      ) : node.text.includes(" | ") ? (
+        readScheduleText(characters).map((block, index) =>
+          "table" in block ? (
+            <Table
+              key={index}
+              label={node.label}
+              rows={block.table}
+              quotes={own}
+              activeClaim={activeClaim}
+            />
+          ) : (
+            <div key={index} className="mt-3">
+              {block.column && (
+                <p className="font-sans text-[0.9375rem] text-muted">{block.column}</p>
+              )}
+              <p>
+                <QuotedText {...block.words} quotes={own} activeClaim={activeClaim} />
+              </p>
+            </div>
+          ),
+        )
       ) : (
         node.text && (
           <p className="whitespace-pre-line">
@@ -92,8 +118,7 @@ function ProvisionText({
 type Quoted = { quotes: Quote[]; activeClaim?: number };
 
 /** A table of the Act. It scrolls sideways where the screen is narrower than its columns. */
-function Table({ label, characters, ...marks }: Quoted & { label: string; characters: string[] }) {
-  const rows = readTable(characters);
+function Table({ label, rows, ...marks }: Quoted & { label: string; rows: Cell[][] }) {
   const width = Math.max(...rows.map((row) => row.length));
   const header = headerRows(rows);
   const cells = (row: Cell[], Tag: "th" | "td") =>

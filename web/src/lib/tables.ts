@@ -35,3 +35,37 @@ export function headerRows(rows: Cell[][]) {
 
 /** Words quoted from a table, with a dot where one cell ends and the next begins. */
 export const readable = (words: string) => words.replace(/\s*\|[\s|]*/g, " · ");
+
+export type Block = { column?: string; words: Cell } | { table: Cell[][] };
+
+const TITLE = "Sl. No.";
+
+/**
+ * Reads a schedule that is laid out as a table. Its rows are provisions of their own, numbered in
+ * column A, so a row's words begin at column B. The opening words of a schedule, or a cell of a row,
+ * can run on into the titles of a table.
+ */
+export function readScheduleText(characters: string[]): Block[] {
+  const rows = readTable(characters);
+  const [first, ...rest] = rows;
+  if (rows.length === 1) return columns(first);
+  if (headerRows(rows) < 2) return [{ table: rows }];
+
+  const joined = first[first.length - rest[0].length];
+  const at = joined?.characters.join("").lastIndexOf(TITLE) ?? -1;
+  if (at < 0) return [{ table: rows }];
+  const split = Array.from(joined.characters.join("").slice(0, at)).length;
+  const before = [
+    ...first.slice(0, first.length - rest[0].length),
+    { characters: joined.characters.slice(0, split), start: joined.start },
+  ];
+  const title = { characters: joined.characters.slice(split), start: joined.start + split };
+  const titles = [title, ...first.slice(first.length - rest[0].length + 1)];
+  return [...columns(before), { table: [titles, ...rest] }];
+}
+
+const columns = (cells: Cell[]): Block[] =>
+  cells.map((words, index) => ({
+    column: cells.length > 1 ? `Column ${String.fromCharCode(66 + index)}` : undefined,
+    words,
+  }));
