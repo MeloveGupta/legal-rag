@@ -127,16 +127,34 @@ def _share(outcomes: Sequence[bool]) -> str:
     return f"{sum(outcomes)} of {len(outcomes)}"
 
 
+def _is_right(question: EvalQuestion, result: Answer) -> bool:
+    if question.should_refuse:
+        return result.status == AnswerStatus.NOT_COVERED
+    return _cites_all(question, result)
+
+
+def _was_shown(question: EvalQuestion, result: Answer) -> bool:
+    return _covers(question, (c.provision.id for c in result.trace.candidates if c.used))
+
+
+def _miss(question: EvalQuestion, result: Answer) -> str:
+    """One line that shows a person what went wrong."""
+    if question.should_refuse:
+        wanted = f"should refuse: {question.reference_answer}"
+    else:
+        wanted = "needs " + ", ".join(group[0] for group in question.needs)
+        wanted += "" if _was_shown(question, result) else " (search did not find all of it)"
+    said = " ".join(
+        f"{claim.text} [{', '.join(c.provision.label for c in claim.citations)}]"
+        for claim in result.claims
+    )
+    return f"- {question.id}, {question.question} **Wanted:** {wanted} **Got:** {said or 'refused'}"
+
+
 def _row(name: str, pairs: Sequence[tuple[EvalQuestion, Answer | None]]) -> str:
     refusals = [r for q, r in pairs if q.should_refuse and r]
     # Search is measured elsewhere, so a model is judged only where it was shown what it needed.
-    shown = [
-        (q, r)
-        for q, r in pairs
-        if not q.should_refuse
-        and r
-        and _covers(q, (c.provision.id for c in r.trace.candidates if c.used))
-    ]
+    shown = [(q, r) for q, r in pairs if not q.should_refuse and r and _was_shown(q, r)]
     results = [r for _, r in pairs if r]
     kept = sum(len(r.claims) for r in results)
     dropped = sum(r.trace.claims_dropped for r in results)
@@ -174,4 +192,7 @@ def report(
         "| --- |" + " --- |" * 6,
         *(_row(name, [(q, given[q.id]) for q in shared]) for name, given in answers.items()),
     ]
+    for name, given in answers.items():
+        lines += ["", f"### Misses of {name}", ""]
+        lines += [_miss(q, r) for q in shared if (r := given[q.id]) and not _is_right(q, r)]
     return "\n".join(lines) + "\n"

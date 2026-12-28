@@ -8,7 +8,7 @@ import httpx
 
 from pramaan.law import Model
 
-TIMEOUT_SECONDS = 40.0
+TIMEOUT_SECONDS = 20.0
 
 
 class Reply(Model):

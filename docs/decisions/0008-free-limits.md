@@ -15,4 +15,4 @@ seconds and twice went past the 40 second limit. Groq's free allowance is the sm
 **Privacy.** Visitors are counted by a keyed hash of their address that changes every day. The
 address itself is never stored. Questions are saved with their answers, without the visitor.
 
-**Open.** The first model is a starting point. The test questions will decide which one stays.
+**Models.** Decision 11 says how the models were chosen.
