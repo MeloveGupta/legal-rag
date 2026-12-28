@@ -77,6 +77,14 @@ def test_the_report_scores_each_model(store: Store, tmp_path: Path) -> None:
     assert rows["broken"] == ["1 of 1", "0 of 0", "0 of 0", "0 of 0", "1"]
 
 
+def test_the_report_shows_what_went_wrong(store: Store, tmp_path: Path) -> None:
+    models = {"eager": Scripted("", GOOD)}
+    answers = collect_answers(store, models, [LATE, THEFT], tmp_path / "answers.jsonl")
+    late, theft = report([LATE, THEFT], answers).splitlines()[-2:]
+    assert f"needs {ACT}/s5/1 **Got:** refused" in late
+    assert "should refuse: x **Got:** x [SLLA s. 5(1)]" in theft
+
+
 def test_a_later_run_carries_on(store: Store, tmp_path: Path) -> None:
     saved = tmp_path / "answers.jsonl"
     first = {"a": Scripted(GOOD, _out_of_quota(hours=5)), "b": Scripted(GOOD, "")}

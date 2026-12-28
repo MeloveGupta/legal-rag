@@ -10,10 +10,7 @@ on:
       models:
         description: Models, as provider:model
         default: >-
-          cloudflare:@cf/google/gemma-4-26b-a4b-it
           cloudflare-no-thinking:@cf/google/gemma-4-26b-a4b-it
-          cloudflare-no-thinking:@cf/zai-org/glm-4.7-flash
-          cloudflare-no-thinking:@cf/qwen/qwen3-30b-a3b-fp8
           groq:openai/gpt-oss-120b
       size:
         description: Questions to ask each model

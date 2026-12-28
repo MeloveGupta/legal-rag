@@ -71,7 +71,7 @@ def chat_model(settings: Settings) -> ChatModel | None:
         model
         for model in (
             groq_chat(settings, settings.groq_model),
-            cloudflare_chat(settings, settings.cloudflare_model),
+            cloudflare_chat(settings, settings.cloudflare_model, thinks=False),
         )
         if model
     ]
