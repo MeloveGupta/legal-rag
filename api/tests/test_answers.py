@@ -127,7 +127,10 @@ def test_the_model_is_not_called_when_nothing_was_found(store: Store) -> None:
 def test_the_model_is_told_when_an_act_is_repealed(store: Store) -> None:
     model = FakeModel()
     answer(store, model, "s. 9 Old Sample Libraries Act")
-    assert "1951 (this Act is repealed), SLA 1951 s. 9: Fines" in model.prompts[0]
+    assert (
+        "1951 (this Act is repealed), SLA 1951 s. 9 (replaced by SLLA s. 5): Fines"
+        in model.prompts[0]
+    )
     assert "[2.1] (1) A borrower who returns a book after the loan period" in model.prompts[0]
 
 

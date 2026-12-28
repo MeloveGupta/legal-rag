@@ -11,8 +11,11 @@ kind. Answers and citations count only where search had found the sections neede
 | Gemma 4 26B, thinking | not scored | not scored | not scored | 25 of 42 | |
 | GLM 4.7 Flash, no thinking | 9 of 14 | 21 of 21 | 20 of 21 | 0 of 42 | 2.3 s |
 
-GLM found slightly more, but answered 5 of the 14 questions that the library cannot answer. A
-missing answer is better than a wrong one. With thinking on, Gemma ran out of time or of words.
+GLM found slightly more, but answered 5 of the 14 questions that the library cannot answer. In
+three it said, fairly, that the amount is not in the Act. In one it described a judgment that is
+not in the library, and cited an unrelated section for it. A missing answer is better than that.
+Gemma's three misses were all about which new section replaced an old one. The Acts do not say, so
+the prompt now does, from the official tables. With thinking on, Gemma ran out of time or of words.
 Qwen3 30B failed on every question, and Cloudflare lists it as deprecated.
 
 **Open.** GPT-OSS 120B on Groq, which is asked first, has answered only 5 of the 42 questions so
